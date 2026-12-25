@@ -2,7 +2,7 @@
 
 100 ranked out of 60,740 developers who list Iran on GitHub. Entry needs about 591 followers. Updated 2026-12-25.
 
-0 of the 3 people checked so far published commits co-authored with Claude in the past year.
+0 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -11,7 +11,7 @@
 | 1 | <a href="https://github.com/thecompez"><img src="https://avatars.githubusercontent.com/u/4066299?s=48" width="24" height="24" alt=""></a> [thecompez](https://github.com/thecompez)<br><sub>COMPΞZ</sub> | **812** | 5,953 | 85d | +501% | 0 | 1,005 | 0 | ▁▁▁▁▁▁▁▂▂▂█▇ |
 | 2 | <a href="https://github.com/VIDAKHOSHPEY22"><img src="https://avatars.githubusercontent.com/u/162012108?s=48" width="24" height="24" alt=""></a> [VIDAKHOSHPEY22](https://github.com/VIDAKHOSHPEY22)<br><sub>Vida Khoshpey </sub> | **731** | 3,039 | 214d | -39% | 0 | 1,286 | 0 | ▁▁▁▁▁▂▂█▆▄▄▃ |
 | 3 | <a href="https://github.com/Arash-abraham"><img src="https://avatars.githubusercontent.com/u/82562395?s=48" width="24" height="24" alt=""></a> [Arash-abraham](https://github.com/Arash-abraham)<br><sub>Arash</sub> | **713** | 1,234 | 1d | +50% | 3 | 785 | 0 | ▄▃▇██▅▂▄▃▅▄▂ |
-| 4 | <a href="https://github.com/ALIILAPRO"><img src="https://avatars.githubusercontent.com/u/27723504?s=48" width="24" height="24" alt=""></a> [ALIILAPRO](https://github.com/ALIILAPRO)<br><sub>Ali. B</sub> | **711** | 70,282 | 260d | +29% | 0 | 951 | · | ▅▆▂▂▃▆▅▆▇▆█▇ |
+| 4 | <a href="https://github.com/ALIILAPRO"><img src="https://avatars.githubusercontent.com/u/27723504?s=48" width="24" height="24" alt=""></a> [ALIILAPRO](https://github.com/ALIILAPRO)<br><sub>Ali. B</sub> | **711** | 70,282 | 260d | +29% | 0 | 951 | 0 | ▅▆▂▂▃▆▅▆▇▆█▇ |
 | 5 | <a href="https://github.com/EhsanShahbazii"><img src="https://avatars.githubusercontent.com/u/93768870?s=48" width="24" height="24" alt=""></a> [EhsanShahbazii](https://github.com/EhsanShahbazii)<br><sub>Ehsan Shahbazi</sub> | **710** | 2,756 | 370d | -32% | 0 | 825 | · | ▂▂▂▂▃▄▃▃█▄▄▃ |
 | 6 | <a href="https://github.com/Arbabpouri"><img src="https://avatars.githubusercontent.com/u/88272644?s=48" width="24" height="24" alt=""></a> [Arbabpouri](https://github.com/Arbabpouri)<br><sub>MohammadMahdi Arbabpouri</sub> | **706** | 1,415 | 23d | +197% | 0 | 661 | · | ▁▂▁▁▁▂▂▂▃█▂▄ |
 | 7 | <a href="https://github.com/HamiParsa"><img src="https://avatars.githubusercontent.com/u/227557537?s=48" width="24" height="24" alt=""></a> [HamiParsa](https://github.com/HamiParsa)<br><sub>Hami</sub> | **694** | 11,400 | 15d | -98% | 0 | 1,144 | · | ▁▁▁▁▁▁▂█▂▁▁▁ |

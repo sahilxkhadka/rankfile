@@ -2,7 +2,7 @@
 
 102 ranked out of 46,602 developers who list Ireland on GitHub. Entry needs about 314 followers. Updated 2026-12-25.
 
-3 of the 3 people checked so far published commits co-authored with Claude in the past year.
+4 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -11,7 +11,7 @@
 | 1 | <a href="https://github.com/tashfeenahmed"><img src="https://avatars.githubusercontent.com/u/9307356?s=48" width="24" height="24" alt=""></a> [tashfeenahmed](https://github.com/tashfeenahmed)<br><sub>Tashfeen</sub> | **933** | 4,817 | 107d | +119% | 4 | 2,833 | unclear | ▁█▂▂▂▄▃▂▃▄▄▇ |
 | 2 | <a href="https://github.com/guibranco"><img src="https://avatars.githubusercontent.com/u/3362854?s=48" width="24" height="24" alt=""></a> [guibranco](https://github.com/guibranco)<br><sub>Guilherme Branco Stracini</sub> | **907** | 13,090 | 25d | +15% | 7,892 | 927 | 503 <sub>17.4%</sub> | ▂▃▄▆▅▅▆▄▄▄█▃ |
 | 3 | <a href="https://github.com/rjrodger"><img src="https://avatars.githubusercontent.com/u/138608?s=48" width="24" height="24" alt=""></a> [rjrodger](https://github.com/rjrodger)<br><sub>Richard Rodger</sub> | **894** | 42,851 | 5d | -48% | 10 | 555 | 23,568 <sub>69.8%</sub> | ▁▁▁▁▃▂▅▄█▅▃▃ |
-| 4 | <a href="https://github.com/stack72"><img src="https://avatars.githubusercontent.com/u/227823?s=48" width="24" height="24" alt=""></a> [stack72](https://github.com/stack72)<br><sub>Paul Stack</sub> | **892** | 6,979 | 222d | +28% | 84 | 497 | · | ▃▄▆▇▅▆▆▆▇▇▇█ |
+| 4 | <a href="https://github.com/stack72"><img src="https://avatars.githubusercontent.com/u/227823?s=48" width="24" height="24" alt=""></a> [stack72](https://github.com/stack72)<br><sub>Paul Stack</sub> | **892** | 6,979 | 222d | +28% | 84 | 497 | 2,257 <sub>56%</sub> | ▃▄▆▇▅▆▆▆▇▇▇█ |
 | 5 | <a href="https://github.com/ematipico"><img src="https://avatars.githubusercontent.com/u/602478?s=48" width="24" height="24" alt=""></a> [ematipico](https://github.com/ematipico)<br><sub>Emanuele Stoppa</sub> | **867** | 5,086 | 19d | -12% | 2,384 | 932 | · | ▃▆▇█▇▆▅▅▇▆▆▃ |
 | 6 | <a href="https://github.com/azjezz"><img src="https://avatars.githubusercontent.com/u/29315886?s=48" width="24" height="24" alt=""></a> [azjezz](https://github.com/azjezz)<br><sub>Seifeddine Gmati</sub> | **865** | 7,138 | 81d | +266% | 255 | 466 | · | ▁▂▅▄▃▂▂▂▄▅▄█ |
 | 7 | <a href="https://github.com/urschrei"><img src="https://avatars.githubusercontent.com/u/131862?s=48" width="24" height="24" alt=""></a> [urschrei](https://github.com/urschrei)<br><sub>Stephan Hügel</sub> | **860** | 3,287 | 1d | +12% | 75 | 373 | · | ▂▄▁▃▆▅█▅▅█▇▅ |
@@ -152,7 +152,8 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/rjrodger"><img src="https://avatars.githubusercontent.com/u/138608?s=48" width="24" height="24" alt=""></a> [rjrodger](https://github.com/rjrodger)<br><sub>Richard Rodger</sub> | **23,568 <sub>69.8%</sub>** | ▁▁▁▁▃▂▅▄█▅▃▃ |
-| 2 | <a href="https://github.com/guibranco"><img src="https://avatars.githubusercontent.com/u/3362854?s=48" width="24" height="24" alt=""></a> [guibranco](https://github.com/guibranco)<br><sub>Guilherme Branco Stracini</sub> | **503 <sub>17.4%</sub>** | ▂▃▄▆▅▅▆▄▄▄█▃ |
+| 2 | <a href="https://github.com/stack72"><img src="https://avatars.githubusercontent.com/u/227823?s=48" width="24" height="24" alt=""></a> [stack72](https://github.com/stack72)<br><sub>Paul Stack</sub> | **2,257 <sub>56%</sub>** | ▃▄▆▇▅▆▆▆▇▇▇█ |
+| 3 | <a href="https://github.com/guibranco"><img src="https://avatars.githubusercontent.com/u/3362854?s=48" width="24" height="24" alt=""></a> [guibranco](https://github.com/guibranco)<br><sub>Guilherme Branco Stracini</sub> | **503 <sub>17.4%</sub>** | ▂▃▄▆▅▅▆▄▄▄█▃ |
 
 </details>
 

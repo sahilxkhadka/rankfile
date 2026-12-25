@@ -2,7 +2,7 @@
 
 100 ranked out of 7,775 developers who list Iraq on GitHub. Entry needs about 57 followers. Updated 2026-12-25.
 
-1 of the 3 people checked so far published commits co-authored with Claude in the past year.
+2 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -11,7 +11,7 @@
 | 1 | <a href="https://github.com/tatsumoto-ren"><img src="https://avatars.githubusercontent.com/u/69171671?s=48" width="24" height="24" alt=""></a> [tatsumoto-ren](https://github.com/tatsumoto-ren)<br><sub>Ren Tatsumoto</sub> | **753** | 3,557 | 1d | +27% | 8 | 792 | 0 | ▃▃▃▅▅▃▄▆▆▆▆█ |
 | 2 | <a href="https://github.com/Islam-Raad-dev"><img src="https://avatars.githubusercontent.com/u/261770703?s=48" width="24" height="24" alt=""></a> [Islam-Raad-dev](https://github.com/Islam-Raad-dev)<br><sub>Islam Raad</sub> | **749** | 5,589 | 0d | -16% | 9 | 416 | 0 | ▁▁▃██▅▃▂▂▂▂▂ |
 | 3 | <a href="https://github.com/sajjad-salam"><img src="https://avatars.githubusercontent.com/u/110976991?s=48" width="24" height="24" alt=""></a> [sajjad-salam](https://github.com/sajjad-salam)<br><sub>sajjad&#95;salam</sub> | **698** | 198 | 12d | -24% | 0 | 2,989 | 5 <sub>3.4%</sub> | ▄▅▂▄▁▁█▃▃▅▄▂ |
-| 4 | <a href="https://github.com/ultradevx"><img src="https://avatars.githubusercontent.com/u/77267002?s=48" width="24" height="24" alt=""></a> [ultradevx](https://github.com/ultradevx)<br><sub>Mohammed Khalid</sub> | **646** | 757 | 4d | +2,870% | 105 | 73 | · | ▁▁▁▁▁▁▁▁▁▁▁█ |
+| 4 | <a href="https://github.com/ultradevx"><img src="https://avatars.githubusercontent.com/u/77267002?s=48" width="24" height="24" alt=""></a> [ultradevx](https://github.com/ultradevx)<br><sub>Mohammed Khalid</sub> | **646** | 757 | 4d | +2,870% | 105 | 73 | 17 <sub>14.3%</sub> | ▁▁▁▁▁▁▁▁▁▁▁█ |
 | 5 | <a href="https://github.com/itsmbaqer"><img src="https://avatars.githubusercontent.com/u/29139715?s=48" width="24" height="24" alt=""></a> [itsmbaqer](https://github.com/itsmbaqer)<br><sub>Muhammed Baqer Ahmed </sub> | **630** | 138 | 49d | +429% | 0 | 71 | · | ▂▁▁▁▁▂▂▂▂▄▄█ |
 | 6 | <a href="https://github.com/Aziz-AXG"><img src="https://avatars.githubusercontent.com/u/74980212?s=48" width="24" height="24" alt=""></a> [Aziz-AXG](https://github.com/Aziz-AXG)<br><sub>Aziz falah</sub> | **604** | 46 | 19d | +52% | 0 | 3,586 | · | ▂▃▃▃▃▄▄▃▄▂▅█ |
 | 7 | <a href="https://github.com/TARQkop"><img src="https://avatars.githubusercontent.com/u/210092720?s=48" width="24" height="24" alt=""></a> [TARQkop](https://github.com/TARQkop)<br><sub>TARIQ</sub> | **590** | 265 | 24d | -47% | 0 | 217 | · | ▁▂▃▃▆▅▇▇█▄▅▃ |
@@ -149,7 +149,8 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/sajjad-salam"><img src="https://avatars.githubusercontent.com/u/110976991?s=48" width="24" height="24" alt=""></a> [sajjad-salam](https://github.com/sajjad-salam)<br><sub>sajjad&#95;salam</sub> | **5 <sub>3.4%</sub>** | ▄▅▂▄▁▁█▃▃▅▄▂ |
+| 1 | <a href="https://github.com/ultradevx"><img src="https://avatars.githubusercontent.com/u/77267002?s=48" width="24" height="24" alt=""></a> [ultradevx](https://github.com/ultradevx)<br><sub>Mohammed Khalid</sub> | **17 <sub>14.3%</sub>** | ▁▁▁▁▁▁▁▁▁▁▁█ |
+| 2 | <a href="https://github.com/sajjad-salam"><img src="https://avatars.githubusercontent.com/u/110976991?s=48" width="24" height="24" alt=""></a> [sajjad-salam](https://github.com/sajjad-salam)<br><sub>sajjad&#95;salam</sub> | **5 <sub>3.4%</sub>** | ▄▅▂▄▁▁█▃▃▅▄▂ |
 
 </details>
 

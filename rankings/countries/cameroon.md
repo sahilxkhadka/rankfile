@@ -2,7 +2,7 @@
 
 100 ranked out of 6,546 developers who list Cameroon on GitHub. Entry needs about 52 followers. Updated 2026-12-25.
 
-3 of the 4 people checked so far published commits co-authored with Claude in the past year.
+3 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/iws3"><img src="https://avatars.githubusercontent.com/u/193780176?s=48" width="24" height="24" alt=""></a> [iws3](https://github.com/iws3)<br><sub>Fonyuy Gita</sub> | **823** | 10,313 | 4d | 0% | 74 | 82 | 38 <sub>0.5%</sub> | ▁▂▄█▄▂▁▁▂▂▁▁ |
 | 3 | <a href="https://github.com/AssahBismarkabah"><img src="https://avatars.githubusercontent.com/u/134822946?s=48" width="24" height="24" alt=""></a> [AssahBismarkabah](https://github.com/AssahBismarkabah)<br><sub>Assah Bismark</sub> | **786** | 1,695 | 4d | +55% | 85 | 272 | 1 <sub>0.1%</sub> | ▂▃▃▅▅▆▆▆▃██▇ |
 | 4 | <a href="https://github.com/ln-dev7"><img src="https://avatars.githubusercontent.com/u/62269693?s=48" width="24" height="24" alt=""></a> [ln-dev7](https://github.com/ln-dev7)<br><sub>LN</sub> | **778** | 2,270 | 76d | +195% | 0 | 1,274 | 457 <sub>9.9%</sub> | ▁▂▂▃▃▄▂▂▄▆▆█ |
-| 5 | <a href="https://github.com/Awambeng"><img src="https://avatars.githubusercontent.com/u/114798938?s=48" width="24" height="24" alt=""></a> [Awambeng](https://github.com/Awambeng) | **757** | 1,329 | 0d | +113% | 219 | 120 | · | ▂▂▂▄▃▄▂▃▄▅█▅ |
+| 5 | <a href="https://github.com/Awambeng"><img src="https://avatars.githubusercontent.com/u/114798938?s=48" width="24" height="24" alt=""></a> [Awambeng](https://github.com/Awambeng) | **757** | 1,329 | 0d | +113% | 219 | 120 | 0 | ▂▂▂▄▃▄▂▃▄▅█▅ |
 | 6 | <a href="https://github.com/Blair2004"><img src="https://avatars.githubusercontent.com/u/5265663?s=48" width="24" height="24" alt=""></a> [Blair2004](https://github.com/Blair2004)<br><sub>Blair Jersyer</sub> | **753** | 537 | 1d | +93% | 76 | 178 | · | ▂▃▂▃▃▃▂▂▃█▃▁ |
 | 7 | <a href="https://github.com/Arielpetit"><img src="https://avatars.githubusercontent.com/u/111531313?s=48" width="24" height="24" alt=""></a> [Arielpetit](https://github.com/Arielpetit)<br><sub>arielpetit</sub> | **747** | 1,662 | 5d | +31% | 97 | 535 | · | ▂▇▄▃▁▃▃▄█▅█▇ |
 | 8 | <a href="https://github.com/BorisGautier"><img src="https://avatars.githubusercontent.com/u/26621264?s=48" width="24" height="24" alt=""></a> [BorisGautier](https://github.com/BorisGautier)<br><sub>Boris Gautier </sub> | **736** | 796 | 0d | +2% | 116 | 132 | · | ▄▄▃█▆▇▄▄▄▄▇▂ |

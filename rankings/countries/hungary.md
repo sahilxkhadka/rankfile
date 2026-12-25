@@ -2,7 +2,7 @@
 
 102 ranked out of 27,005 developers who list Hungary on GitHub. Entry needs about 127 followers. Updated 2026-12-25.
 
-3 of the 3 people checked so far published commits co-authored with Claude in the past year.
+4 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -11,7 +11,7 @@
 | 1 | <a href="https://github.com/sagikazarmark"><img src="https://avatars.githubusercontent.com/u/1226384?s=48" width="24" height="24" alt=""></a> [sagikazarmark](https://github.com/sagikazarmark)<br><sub>Márk Sági-Kazár</sub> | **922** | 11,021 | 180d | -8% | 847 | 1,406 | 393 <sub>4.3%</sub> | ▃▂▃▄▆▃▆▅█▇▆▅ |
 | 2 | <a href="https://github.com/zkochan"><img src="https://avatars.githubusercontent.com/u/1927579?s=48" width="24" height="24" alt=""></a> [zkochan](https://github.com/zkochan)<br><sub>Zoltan Kochan</sub> | **909** | 13,436 | 257d | +21% | 1,911 | 2,285 | 1,080 <sub>17.9%</sub> | ▂▂▄▅█▅▂▃▅▄▅▃ |
 | 3 | <a href="https://github.com/asciimoo"><img src="https://avatars.githubusercontent.com/u/20240?s=48" width="24" height="24" alt=""></a> [asciimoo](https://github.com/asciimoo)<br><sub>Adam Tauber</sub> | **878** | 2,509 | 320d | +3% | 226 | 1,544 | 14 <sub>0.2%</sub> | ▂▅█▇▄▅▄▄▅▄▆▄ |
-| 4 | <a href="https://github.com/andrasbacsai"><img src="https://avatars.githubusercontent.com/u/5845193?s=48" width="24" height="24" alt=""></a> [andrasbacsai](https://github.com/andrasbacsai)<br><sub>Andras Bacsai</sub> | **876** | 11,319 | 118d | +96% | 3 | 2,027 | · | ▃▃▅▅▄▄▃▃▅▆█▅ |
+| 4 | <a href="https://github.com/andrasbacsai"><img src="https://avatars.githubusercontent.com/u/5845193?s=48" width="24" height="24" alt=""></a> [andrasbacsai](https://github.com/andrasbacsai)<br><sub>Andras Bacsai</sub> | **876** | 11,319 | 118d | +96% | 3 | 2,027 | unclear | ▃▃▅▅▄▄▃▃▅▆█▅ |
 | 5 | <a href="https://github.com/vigoo"><img src="https://avatars.githubusercontent.com/u/2292489?s=48" width="24" height="24" alt=""></a> [vigoo](https://github.com/vigoo)<br><sub>Daniel Vigovszky</sub> | **856** | 5,734 | 54d | +164% | 613 | 127 | · | ▂▂█▄▃▂▂▂▄▅▅▅ |
 | 6 | <a href="https://github.com/daroczig"><img src="https://avatars.githubusercontent.com/u/495736?s=48" width="24" height="24" alt=""></a> [daroczig](https://github.com/daroczig)<br><sub>Gergely Daróczi</sub> | **845** | 2,488 | 195d | +209% | 388 | 419 | · | ▃▅▄▄▃▄▂▂▄▆█▆ |
 | 7 | <a href="https://github.com/bugadani"><img src="https://avatars.githubusercontent.com/u/977627?s=48" width="24" height="24" alt=""></a> [bugadani](https://github.com/bugadani)<br><sub>Dániel Buga</sub> | **844** | 4,606 | 11d | +39% | 1,057 | 149 | · | ▃▄▄▅▃▅▄▅▄▄█▅ |

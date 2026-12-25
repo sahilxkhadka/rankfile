@@ -2,7 +2,7 @@
 
 [Wander Score](score.md) · [Contributions](contributions.md) · [Claude co-pilots](claude.md) · [Current streak](streak.md) · [Momentum](momentum.md) · [Code reviews](reviews.md) · **Followers**
 
-Top 100 of 8,254 ranked developers in 82 countries.
+Top 100 of 10,239 ranked developers in 102 countries.
 
 | # | Developer | Country | Followers | Year |
 |--:|:--|:--|--:|:--|
