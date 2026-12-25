@@ -2,25 +2,25 @@
 
 102 ranked out of 1,265,587 developers who list India on GitHub. Entry needs about 2,093 followers. Updated 2026-12-25.
 
-1 of the 1 people checked so far published commits co-authored with Claude in the past year.
+8 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/debpalash"><img src="https://avatars.githubusercontent.com/u/4178343?s=48" width="24" height="24" alt=""></a> [debpalash](https://github.com/debpalash)<br><sub>Palash Debnath</sub> | **940** | 12,776 | 4d | +46% | 11 | 2,485 | unclear | ▁▁▁▁▂▄▄▃▆▄█▅ |
-| 2 | <a href="https://github.com/sayakpaul"><img src="https://avatars.githubusercontent.com/u/22957388?s=48" width="24" height="24" alt=""></a> [sayakpaul](https://github.com/sayakpaul)<br><sub>Sayak Paul</sub> | **899** | 2,724 | 5d | -18% | 1,015 | 3,352 | · | ▄▅▄▆▅█▅▆█▅▆▄ |
-| 3 | <a href="https://github.com/aasimansari1"><img src="https://avatars.githubusercontent.com/u/161616901?s=48" width="24" height="24" alt=""></a> [aasimansari1](https://github.com/aasimansari1)<br><sub>Mohd Aasim Ansari</sub> | **860** | 5,360 | 10d | -87% | 0 | 2,158 | · | ▁▁▁▁█▂▂▂▁▁▁▁ |
-| 4 | <a href="https://github.com/kovidgoyal"><img src="https://avatars.githubusercontent.com/u/1308621?s=48" width="24" height="24" alt=""></a> [kovidgoyal](https://github.com/kovidgoyal)<br><sub>Kovid Goyal</sub> | **847** | 8,115 | 370d | +139% | 0 | 5,929 | · | ▃▂▂▃▂▂▃▃▃▃▅█ |
-| 5 | <a href="https://github.com/thetutlage"><img src="https://avatars.githubusercontent.com/u/1706381?s=48" width="24" height="24" alt=""></a> [thetutlage](https://github.com/thetutlage)<br><sub>Harminder Virk</sub> | **837** | 2,021 | 13d | +1,358% | 48 | 2,638 | · | ▂▂▂▂▂▂▁▁▁▂▇█ |
-| 6 | <a href="https://github.com/arpitbbhayani"><img src="https://avatars.githubusercontent.com/u/4745789?s=48" width="24" height="24" alt=""></a> [arpitbbhayani](https://github.com/arpitbbhayani)<br><sub>Arpit Bhayani</sub> | **812** | 1,516 | 192d | -17% | 13 | 8,392 | · | ▁▃▃▄▃▄▅▄▆█▃▃ |
-| 7 | <a href="https://github.com/codewithdhruba01"><img src="https://avatars.githubusercontent.com/u/146111647?s=48" width="24" height="24" alt=""></a> [codewithdhruba01](https://github.com/codewithdhruba01)<br><sub>Dhrubaraj Pati</sub> | **807** | 1,875 | 1d | -20% | 9 | 2,659 | · | ▆█▇▆▃▄▅▆▆▄▅▅ |
-| 8 | <a href="https://github.com/PatilShreyas"><img src="https://avatars.githubusercontent.com/u/19620536?s=48" width="24" height="24" alt=""></a> [PatilShreyas](https://github.com/PatilShreyas)<br><sub>Shreyas Patil</sub> | **807** | 473 | 0d | -24% | 7 | 2,550 | · | ▂▃▅█▃▆▃▆█▅▇▃ |
-| 9 | <a href="https://github.com/farhan7reza7"><img src="https://avatars.githubusercontent.com/u/108195448?s=48" width="24" height="24" alt=""></a> [farhan7reza7](https://github.com/farhan7reza7)<br><sub>Farhan Reza</sub> | **786** | 64,645 | 0d | -24% | 0 | 2,454 | · | ▁▁▁█▁▁▁▁▁▁▁▁ |
-| 10 | <a href="https://github.com/LondheShubham153"><img src="https://avatars.githubusercontent.com/u/23608523?s=48" width="24" height="24" alt=""></a> [LondheShubham153](https://github.com/LondheShubham153)<br><sub>Shubham Londhe</sub> | **768** | 1,226 | 0d | +8% | 17 | 11,331 | · | ▂▃▅▂▃▆▃▄▆█▅▁ |
-| 11 | <a href="https://github.com/hiteshchoudhary"><img src="https://avatars.githubusercontent.com/u/11613311?s=48" width="24" height="24" alt=""></a> [hiteshchoudhary](https://github.com/hiteshchoudhary)<br><sub>Hitesh Choudhary</sub> | **744** | 221 | 29d | +91% | 0 | 62,073 | · | ▂▄▃▄▃▂▂▅▅▇█▇ |
-| 12 | <a href="https://github.com/Sunil56224972"><img src="https://avatars.githubusercontent.com/u/180283757?s=48" width="24" height="24" alt=""></a> [Sunil56224972](https://github.com/Sunil56224972)<br><sub>Sunil</sub> | **740** | 1,464 | 0d | +37% | 0 | 2,226 | · | ▁▁▅█▇▇▄▄▅██▁ |
-| 13 | <a href="https://github.com/anuraghazra"><img src="https://avatars.githubusercontent.com/u/35374649?s=48" width="24" height="24" alt=""></a> [anuraghazra](https://github.com/anuraghazra)<br><sub>Anurag Hazra</sub> | **732** | 212 | 0d | +350% | 126 | 15,006 | · | ▁▂▂▁▁▁▁▁▂▁█▃ |
+| 2 | <a href="https://github.com/sayakpaul"><img src="https://avatars.githubusercontent.com/u/22957388?s=48" width="24" height="24" alt=""></a> [sayakpaul](https://github.com/sayakpaul)<br><sub>Sayak Paul</sub> | **899** | 2,724 | 5d | -18% | 1,015 | 3,352 | 156 <sub>4.3%</sub> | ▄▅▄▆▅█▅▆█▅▆▄ |
+| 3 | <a href="https://github.com/aasimansari1"><img src="https://avatars.githubusercontent.com/u/161616901?s=48" width="24" height="24" alt=""></a> [aasimansari1](https://github.com/aasimansari1)<br><sub>Mohd Aasim Ansari</sub> | **860** | 5,360 | 10d | -87% | 0 | 2,158 | 29 <sub>0.7%</sub> | ▁▁▁▁█▂▂▂▁▁▁▁ |
+| 4 | <a href="https://github.com/kovidgoyal"><img src="https://avatars.githubusercontent.com/u/1308621?s=48" width="24" height="24" alt=""></a> [kovidgoyal](https://github.com/kovidgoyal)<br><sub>Kovid Goyal</sub> | **847** | 8,115 | 370d | +139% | 0 | 5,929 | 68 <sub>0.2%</sub> | ▃▂▂▃▂▂▃▃▃▃▅█ |
+| 5 | <a href="https://github.com/thetutlage"><img src="https://avatars.githubusercontent.com/u/1706381?s=48" width="24" height="24" alt=""></a> [thetutlage](https://github.com/thetutlage)<br><sub>Harminder Virk</sub> | **837** | 2,021 | 13d | +1,358% | 48 | 2,638 | 37 <sub>2.1%</sub> | ▂▂▂▂▂▂▁▁▁▂▇█ |
+| 6 | <a href="https://github.com/arpitbbhayani"><img src="https://avatars.githubusercontent.com/u/4745789?s=48" width="24" height="24" alt=""></a> [arpitbbhayani](https://github.com/arpitbbhayani)<br><sub>Arpit Bhayani</sub> | **812** | 1,516 | 192d | -17% | 13 | 8,392 | 0 | ▁▃▃▄▃▄▅▄▆█▃▃ |
+| 7 | <a href="https://github.com/codewithdhruba01"><img src="https://avatars.githubusercontent.com/u/146111647?s=48" width="24" height="24" alt=""></a> [codewithdhruba01](https://github.com/codewithdhruba01)<br><sub>Dhrubaraj Pati</sub> | **807** | 1,875 | 1d | -20% | 9 | 2,659 | 0 | ▆█▇▆▃▄▅▆▆▄▅▅ |
+| 8 | <a href="https://github.com/PatilShreyas"><img src="https://avatars.githubusercontent.com/u/19620536?s=48" width="24" height="24" alt=""></a> [PatilShreyas](https://github.com/PatilShreyas)<br><sub>Shreyas Patil</sub> | **807** | 473 | 0d | -24% | 7 | 2,550 | 6 <sub>2.2%</sub> | ▂▃▅█▃▆▃▆█▅▇▃ |
+| 9 | <a href="https://github.com/farhan7reza7"><img src="https://avatars.githubusercontent.com/u/108195448?s=48" width="24" height="24" alt=""></a> [farhan7reza7](https://github.com/farhan7reza7)<br><sub>Farhan Reza</sub> | **786** | 64,645 | 0d | -24% | 0 | 2,454 | 0 | ▁▁▁█▁▁▁▁▁▁▁▁ |
+| 10 | <a href="https://github.com/LondheShubham153"><img src="https://avatars.githubusercontent.com/u/23608523?s=48" width="24" height="24" alt=""></a> [LondheShubham153](https://github.com/LondheShubham153)<br><sub>Shubham Londhe</sub> | **768** | 1,226 | 0d | +8% | 17 | 11,331 | unclear | ▂▃▅▂▃▆▃▄▆█▅▁ |
+| 11 | <a href="https://github.com/hiteshchoudhary"><img src="https://avatars.githubusercontent.com/u/11613311?s=48" width="24" height="24" alt=""></a> [hiteshchoudhary](https://github.com/hiteshchoudhary)<br><sub>Hitesh Choudhary</sub> | **744** | 221 | 29d | +91% | 0 | 62,073 | 108 <sub>35.2%</sub> | ▂▄▃▄▃▂▂▅▅▇█▇ |
+| 12 | <a href="https://github.com/Sunil56224972"><img src="https://avatars.githubusercontent.com/u/180283757?s=48" width="24" height="24" alt=""></a> [Sunil56224972](https://github.com/Sunil56224972)<br><sub>Sunil</sub> | **740** | 1,464 | 0d | +37% | 0 | 2,226 | 0 | ▁▁▅█▇▇▄▄▅██▁ |
+| 13 | <a href="https://github.com/anuraghazra"><img src="https://avatars.githubusercontent.com/u/35374649?s=48" width="24" height="24" alt=""></a> [anuraghazra](https://github.com/anuraghazra)<br><sub>Anurag Hazra</sub> | **732** | 212 | 0d | +350% | 126 | 15,006 | 0 | ▁▂▂▁▁▁▁▁▂▁█▃ |
 | 14 | <a href="https://github.com/amitshekhariitbhu"><img src="https://avatars.githubusercontent.com/u/9877145?s=48" width="24" height="24" alt=""></a> [amitshekhariitbhu](https://github.com/amitshekhariitbhu)<br><sub>AMIT SHEKHAR</sub> | **731** | 1,842 | 73d | +174% | 0 | 9,135 | · | ▁▂▂▆▅█▄▂▃▅█▅ |
 | 15 | <a href="https://github.com/Prince-Mendiratta"><img src="https://avatars.githubusercontent.com/u/54077356?s=48" width="24" height="24" alt=""></a> [Prince-Mendiratta](https://github.com/Prince-Mendiratta)<br><sub>Prince Mendiratta</sub> | **716** | 1,021 | 0d | -89% | 1 | 4,767 | · | ▁▂▁▁▂▂▂▆█▁▁▂ |
 | 16 | <a href="https://github.com/ravi-yadav-23"><img src="https://avatars.githubusercontent.com/u/176812589?s=48" width="24" height="24" alt=""></a> [ravi-yadav-23](https://github.com/ravi-yadav-23)<br><sub>Ravi Yadav</sub> | **715** | 1,517 | 4d | +34% | 1 | 2,182 | · | ▁▄▂▄▂▅▄▃▄▂█▅ |
@@ -149,7 +149,14 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/sayakpaul"><img src="https://avatars.githubusercontent.com/u/22957388?s=48" width="24" height="24" alt=""></a> [sayakpaul](https://github.com/sayakpaul)<br><sub>Sayak Paul</sub> | **156 <sub>4.3%</sub>** | ▄▅▄▆▅█▅▆█▅▆▄ |
+| 2 | <a href="https://github.com/hiteshchoudhary"><img src="https://avatars.githubusercontent.com/u/11613311?s=48" width="24" height="24" alt=""></a> [hiteshchoudhary](https://github.com/hiteshchoudhary)<br><sub>Hitesh Choudhary</sub> | **108 <sub>35.2%</sub>** | ▂▄▃▄▃▂▂▅▅▇█▇ |
+| 3 | <a href="https://github.com/kovidgoyal"><img src="https://avatars.githubusercontent.com/u/1308621?s=48" width="24" height="24" alt=""></a> [kovidgoyal](https://github.com/kovidgoyal)<br><sub>Kovid Goyal</sub> | **68 <sub>0.2%</sub>** | ▃▂▂▃▂▂▃▃▃▃▅█ |
+| 4 | <a href="https://github.com/thetutlage"><img src="https://avatars.githubusercontent.com/u/1706381?s=48" width="24" height="24" alt=""></a> [thetutlage](https://github.com/thetutlage)<br><sub>Harminder Virk</sub> | **37 <sub>2.1%</sub>** | ▂▂▂▂▂▂▁▁▁▂▇█ |
+| 5 | <a href="https://github.com/aasimansari1"><img src="https://avatars.githubusercontent.com/u/161616901?s=48" width="24" height="24" alt=""></a> [aasimansari1](https://github.com/aasimansari1)<br><sub>Mohd Aasim Ansari</sub> | **29 <sub>0.7%</sub>** | ▁▁▁▁█▂▂▂▁▁▁▁ |
+| 6 | <a href="https://github.com/PatilShreyas"><img src="https://avatars.githubusercontent.com/u/19620536?s=48" width="24" height="24" alt=""></a> [PatilShreyas](https://github.com/PatilShreyas)<br><sub>Shreyas Patil</sub> | **6 <sub>2.2%</sub>** | ▂▃▅█▃▆▃▆█▅▇▃ |
 
 </details>
 

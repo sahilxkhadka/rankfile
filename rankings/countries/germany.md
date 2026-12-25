@@ -2,7 +2,7 @@
 
 100 ranked out of 352,478 developers who list Germany on GitHub. Entry needs about 2,060 followers. Updated 2026-12-25.
 
-5 of the 7 people checked so far published commits co-authored with Claude in the past year.
+11 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,13 +15,13 @@
 | 5 | <a href="https://github.com/nikic"><img src="https://avatars.githubusercontent.com/u/216080?s=48" width="24" height="24" alt=""></a> [nikic](https://github.com/nikic)<br><sub>Nikita Popov</sub> | **942** | 4,115 | 110d | +65% | 2,499 | 6,675 | unclear | ▄▆▄▄▄▆▅▂▆▆█▇ |
 | 6 | <a href="https://github.com/sharkdp"><img src="https://avatars.githubusercontent.com/u/4209276?s=48" width="24" height="24" alt=""></a> [sharkdp](https://github.com/sharkdp)<br><sub>David Peter</sub> | **939** | 2,551 | 0d | +182% | 556 | 8,620 | 0 | ▃▄▃▃▁▂▂▃▃█▆▆ |
 | 7 | <a href="https://github.com/changkun"><img src="https://avatars.githubusercontent.com/u/5498964?s=48" width="24" height="24" alt=""></a> [changkun](https://github.com/changkun)<br><sub>Changkun Ou</sub> | **938** | 34,146 | 5d | +41% | 7 | 4,858 | 591 <sub>2%</sub> | ▁▁▂▂▂▅▄▃█▇▆▅ |
-| 8 | <a href="https://github.com/phil-opp"><img src="https://avatars.githubusercontent.com/u/1131315?s=48" width="24" height="24" alt=""></a> [phil-opp](https://github.com/phil-opp)<br><sub>Philipp Oppermann</sub> | **934** | 5,024 | 63d | +70% | 794 | 3,162 | · | ▂▂▂▂▁▃▄▅▄▃██ |
-| 9 | <a href="https://github.com/gunnarmorling"><img src="https://avatars.githubusercontent.com/u/28612?s=48" width="24" height="24" alt=""></a> [gunnarmorling](https://github.com/gunnarmorling)<br><sub>Gunnar Morling</sub> | **924** | 4,242 | 14d | +77% | 84 | 2,761 | · | ▂▂▃▄▃▄▃▃██▇█ |
-| 10 | <a href="https://github.com/posva"><img src="https://avatars.githubusercontent.com/u/664177?s=48" width="24" height="24" alt=""></a> [posva](https://github.com/posva)<br><sub>Eduardo San Martin Morote</sub> | **919** | 3,509 | 20d | +35% | 269 | 6,616 | · | ▄▇▄▅▃▅▅▂▇▄▆█ |
-| 11 | <a href="https://github.com/sebastianbergmann"><img src="https://avatars.githubusercontent.com/u/25218?s=48" width="24" height="24" alt=""></a> [sebastianbergmann](https://github.com/sebastianbergmann)<br><sub>Sebastian Bergmann</sub> | **919** | 8,158 | 6d | +249% | 2 | 7,674 | · | ▂▂▂▃▃▂▂▂▃▄█▃ |
-| 12 | <a href="https://github.com/d4rken"><img src="https://avatars.githubusercontent.com/u/1439229?s=48" width="24" height="24" alt=""></a> [d4rken](https://github.com/d4rken)<br><sub>Matthias Urhahn</sub> | **917** | 15,556 | 0d | +90% | 2 | 2,393 | · | ▁▂▂▂▃▂▂▃▅▂█▅ |
-| 13 | <a href="https://github.com/schickling"><img src="https://avatars.githubusercontent.com/u/1567498?s=48" width="24" height="24" alt=""></a> [schickling](https://github.com/schickling)<br><sub>Johannes Schickling</sub> | **913** | 2,875 | 214d | +500% | 219 | 2,483 | · | ▂▃▂▃▁▂▂▂▂▇█▃ |
-| 14 | <a href="https://github.com/sokra"><img src="https://avatars.githubusercontent.com/u/1365881?s=48" width="24" height="24" alt=""></a> [sokra](https://github.com/sokra)<br><sub>Tobias Koppers</sub> | **911** | 2,101 | 5d | -6% | 638 | 9,617 | · | ▂▄▇▄▂▅█▆▅▇▇▅ |
+| 8 | <a href="https://github.com/phil-opp"><img src="https://avatars.githubusercontent.com/u/1131315?s=48" width="24" height="24" alt=""></a> [phil-opp](https://github.com/phil-opp)<br><sub>Philipp Oppermann</sub> | **934** | 5,024 | 63d | +70% | 794 | 3,162 | 1,943 <sub>62.6%</sub> | ▂▂▂▂▁▃▄▅▄▃██ |
+| 9 | <a href="https://github.com/gunnarmorling"><img src="https://avatars.githubusercontent.com/u/28612?s=48" width="24" height="24" alt=""></a> [gunnarmorling](https://github.com/gunnarmorling)<br><sub>Gunnar Morling</sub> | **924** | 4,242 | 14d | +77% | 84 | 2,761 | 1 | ▂▂▃▄▃▄▃▃██▇█ |
+| 10 | <a href="https://github.com/posva"><img src="https://avatars.githubusercontent.com/u/664177?s=48" width="24" height="24" alt=""></a> [posva](https://github.com/posva)<br><sub>Eduardo San Martin Morote</sub> | **919** | 3,509 | 20d | +35% | 269 | 6,616 | 4 <sub>0.1%</sub> | ▄▇▄▅▃▅▅▂▇▄▆█ |
+| 11 | <a href="https://github.com/sebastianbergmann"><img src="https://avatars.githubusercontent.com/u/25218?s=48" width="24" height="24" alt=""></a> [sebastianbergmann](https://github.com/sebastianbergmann)<br><sub>Sebastian Bergmann</sub> | **919** | 8,158 | 6d | +249% | 2 | 7,674 | 0 | ▂▂▂▃▃▂▂▂▃▄█▃ |
+| 12 | <a href="https://github.com/d4rken"><img src="https://avatars.githubusercontent.com/u/1439229?s=48" width="24" height="24" alt=""></a> [d4rken](https://github.com/d4rken)<br><sub>Matthias Urhahn</sub> | **917** | 15,556 | 0d | +90% | 2 | 2,393 | 83 <sub>0.5%</sub> | ▁▂▂▂▃▂▂▃▅▂█▅ |
+| 13 | <a href="https://github.com/schickling"><img src="https://avatars.githubusercontent.com/u/1567498?s=48" width="24" height="24" alt=""></a> [schickling](https://github.com/schickling)<br><sub>Johannes Schickling</sub> | **913** | 2,875 | 214d | +500% | 219 | 2,483 | 550 <sub>24.7%</sub> | ▂▃▂▃▁▂▂▂▂▇█▃ |
+| 14 | <a href="https://github.com/sokra"><img src="https://avatars.githubusercontent.com/u/1365881?s=48" width="24" height="24" alt=""></a> [sokra](https://github.com/sokra)<br><sub>Tobias Koppers</sub> | **911** | 2,101 | 5d | -6% | 638 | 9,617 | 247 <sub>18.2%</sub> | ▂▄▇▄▂▅█▆▅▇▇▅ |
 | 15 | <a href="https://github.com/nlohmann"><img src="https://avatars.githubusercontent.com/u/159488?s=48" width="24" height="24" alt=""></a> [nlohmann](https://github.com/nlohmann)<br><sub>Niels Lohmann</sub> | **899** | 1,681 | 20d | +49% | 316 | 3,145 | · | ▁▁▁▁▁▁▃▆▇▆█▇ |
 | 16 | <a href="https://github.com/rusty1s"><img src="https://avatars.githubusercontent.com/u/6945922?s=48" width="24" height="24" alt=""></a> [rusty1s](https://github.com/rusty1s)<br><sub>Matthias Fey</sub> | **887** | 1,724 | 0d | -41% | 260 | 5,249 | · | ▆▇▅▆▄▆██▆▇▅▂ |
 | 17 | <a href="https://github.com/Neo23x0"><img src="https://avatars.githubusercontent.com/u/2851492?s=48" width="24" height="24" alt=""></a> [Neo23x0](https://github.com/Neo23x0)<br><sub>Florian Roth</sub> | **886** | 2,951 | 4d | +1,167% | 14 | 6,403 | · | ▂▂▁▁▃▁▁▂▁▆█▃ |
@@ -150,9 +150,14 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Leonxlnx"><img src="https://avatars.githubusercontent.com/u/219127460?s=48" width="24" height="24" alt=""></a> [Leonxlnx](https://github.com/Leonxlnx)<br><sub>Leon Lin</sub> | **13,946 <sub>47%</sub>** | ▁▂▁▂▄▃▂▄▂▃▅█ |
-| 2 | <a href="https://github.com/alexeygrigorev"><img src="https://avatars.githubusercontent.com/u/875246?s=48" width="24" height="24" alt=""></a> [alexeygrigorev](https://github.com/alexeygrigorev)<br><sub>Alexey Grigorev</sub> | **1,476 <sub>2.7%</sub>** | ▁▂▂▃▃▄▄▃█▇▆▅ |
-| 3 | <a href="https://github.com/schacon"><img src="https://avatars.githubusercontent.com/u/70?s=48" width="24" height="24" alt=""></a> [schacon](https://github.com/schacon)<br><sub>Scott Chacon</sub> | **1,397 <sub>11.4%</sub>** | ▂▂▁█▂▄▁▂▂█▇▂ |
-| 4 | <a href="https://github.com/changkun"><img src="https://avatars.githubusercontent.com/u/5498964?s=48" width="24" height="24" alt=""></a> [changkun](https://github.com/changkun)<br><sub>Changkun Ou</sub> | **591 <sub>2%</sub>** | ▁▁▂▂▂▅▄▃█▇▆▅ |
+| 2 | <a href="https://github.com/phil-opp"><img src="https://avatars.githubusercontent.com/u/1131315?s=48" width="24" height="24" alt=""></a> [phil-opp](https://github.com/phil-opp)<br><sub>Philipp Oppermann</sub> | **1,943 <sub>62.6%</sub>** | ▂▂▂▂▁▃▄▅▄▃██ |
+| 3 | <a href="https://github.com/alexeygrigorev"><img src="https://avatars.githubusercontent.com/u/875246?s=48" width="24" height="24" alt=""></a> [alexeygrigorev](https://github.com/alexeygrigorev)<br><sub>Alexey Grigorev</sub> | **1,476 <sub>2.7%</sub>** | ▁▂▂▃▃▄▄▃█▇▆▅ |
+| 4 | <a href="https://github.com/schacon"><img src="https://avatars.githubusercontent.com/u/70?s=48" width="24" height="24" alt=""></a> [schacon](https://github.com/schacon)<br><sub>Scott Chacon</sub> | **1,397 <sub>11.4%</sub>** | ▂▂▁█▂▄▁▂▂█▇▂ |
+| 5 | <a href="https://github.com/changkun"><img src="https://avatars.githubusercontent.com/u/5498964?s=48" width="24" height="24" alt=""></a> [changkun](https://github.com/changkun)<br><sub>Changkun Ou</sub> | **591 <sub>2%</sub>** | ▁▁▂▂▂▅▄▃█▇▆▅ |
+| 6 | <a href="https://github.com/schickling"><img src="https://avatars.githubusercontent.com/u/1567498?s=48" width="24" height="24" alt=""></a> [schickling](https://github.com/schickling)<br><sub>Johannes Schickling</sub> | **550 <sub>24.7%</sub>** | ▂▃▂▃▁▂▂▂▂▇█▃ |
+| 7 | <a href="https://github.com/sokra"><img src="https://avatars.githubusercontent.com/u/1365881?s=48" width="24" height="24" alt=""></a> [sokra](https://github.com/sokra)<br><sub>Tobias Koppers</sub> | **247 <sub>18.2%</sub>** | ▂▄▇▄▂▅█▆▅▇▇▅ |
+| 8 | <a href="https://github.com/d4rken"><img src="https://avatars.githubusercontent.com/u/1439229?s=48" width="24" height="24" alt=""></a> [d4rken](https://github.com/d4rken)<br><sub>Matthias Urhahn</sub> | **83 <sub>0.5%</sub>** | ▁▂▂▂▃▂▂▃▅▂█▅ |
+| 9 | <a href="https://github.com/posva"><img src="https://avatars.githubusercontent.com/u/664177?s=48" width="24" height="24" alt=""></a> [posva](https://github.com/posva)<br><sub>Eduardo San Martin Morote</sub> | **4 <sub>0.1%</sub>** | ▄▇▄▅▃▅▅▂▇▄▆█ |
 
 </details>
 

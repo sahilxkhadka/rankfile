@@ -2,7 +2,7 @@
 
 101 ranked out of 441,186 developers who list China on GitHub. Entry needs about 5,184 followers. Updated 2026-12-25.
 
-12 of the 12 people checked so far published commits co-authored with Claude in the past year.
+12 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,8 +20,8 @@
 | 10 | <a href="https://github.com/justjavac"><img src="https://avatars.githubusercontent.com/u/359395?s=48" width="24" height="24" alt=""></a> [justjavac](https://github.com/justjavac)<br><sub>迷渡</sub> | **943** | 4,535 | 54d | -9% | 27 | 17,296 | 10 <sub>0.1%</sub> | ▁▁▂▄▁▄█▆▄▃▆█ |
 | 11 | <a href="https://github.com/Huxpro"><img src="https://avatars.githubusercontent.com/u/5563315?s=48" width="24" height="24" alt=""></a> [Huxpro](https://github.com/Huxpro)<br><sub>Xuan Huang &#40;黄玄&#41;</sub> | **935** | 4,242 | 168d | +184% | 334 | 7,907 | 248 <sub>16.6%</sub> | ▁▁▂▁▁▁▁▄▄▅▆█ |
 | 12 | <a href="https://github.com/madeye"><img src="https://avatars.githubusercontent.com/u/627917?s=48" width="24" height="24" alt=""></a> [madeye](https://github.com/madeye)<br><sub>Max Lv</sub> | **931** | 5,342 | 22d | -81% | 33 | 5,241 | 3,356 <sub>63.5%</sub> | ▁▁▃▆▆█▅▅▄▂▁▁ |
-| 13 | <a href="https://github.com/mercyblitz"><img src="https://avatars.githubusercontent.com/u/533114?s=48" width="24" height="24" alt=""></a> [mercyblitz](https://github.com/mercyblitz)<br><sub>Mercy Ma</sub> | **928** | 5,269 | 1d | -16% | 7 | 8,076 | · | ▄▄▇▇▆█▇▄▃▃▆▂ |
-| 14 | <a href="https://github.com/jaywcjlove"><img src="https://avatars.githubusercontent.com/u/1680273?s=48" width="24" height="24" alt=""></a> [jaywcjlove](https://github.com/jaywcjlove)<br><sub>小弟调调</sub> | **915** | 8,887 | 345d | +21% | 12 | 9,602 | · | ▃▃██▃▄▅▅▆▆▆▆ |
+| 13 | <a href="https://github.com/mercyblitz"><img src="https://avatars.githubusercontent.com/u/533114?s=48" width="24" height="24" alt=""></a> [mercyblitz](https://github.com/mercyblitz)<br><sub>Mercy Ma</sub> | **928** | 5,269 | 1d | -16% | 7 | 8,076 | 0 | ▄▄▇▇▆█▇▄▃▃▆▂ |
+| 14 | <a href="https://github.com/jaywcjlove"><img src="https://avatars.githubusercontent.com/u/1680273?s=48" width="24" height="24" alt=""></a> [jaywcjlove](https://github.com/jaywcjlove)<br><sub>小弟调调</sub> | **915** | 8,887 | 345d | +21% | 12 | 9,602 | 0 | ▃▃██▃▄▅▅▆▆▆▆ |
 | 15 | <a href="https://github.com/dyc87112"><img src="https://avatars.githubusercontent.com/u/3391170?s=48" width="24" height="24" alt=""></a> [dyc87112](https://github.com/dyc87112)<br><sub>程序猿DD</sub> | **882** | 1,743 | 83d | +4% | 2 | 9,070 | · | ▅▆▆▅█▇▇▆█▆██ |
 | 16 | <a href="https://github.com/crossoverJie"><img src="https://avatars.githubusercontent.com/u/15684156?s=48" width="24" height="24" alt=""></a> [crossoverJie](https://github.com/crossoverJie) | **878** | 2,480 | 131d | +83% | 32 | 5,703 | · | ▁▂▃▃▂▂▁▂█▅▇▆ |
 | 17 | <a href="https://github.com/nihui"><img src="https://avatars.githubusercontent.com/u/171016?s=48" width="24" height="24" alt=""></a> [nihui](https://github.com/nihui) | **871** | 1,217 | 0d | +119% | 137 | 8,626 | · | ▄▄▃▂▄▃▂▃▅▇█▅ |
