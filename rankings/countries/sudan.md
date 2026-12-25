@@ -2,7 +2,7 @@
 
 100 ranked out of 2,522 developers who list Sudan on GitHub. Entry needs about 18 followers. Updated 2026-12-25.
 
-5 of the 7 people checked so far published commits co-authored with Claude in the past year.
+6 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/star4droid"><img src="https://avatars.githubusercontent.com/u/81539602?s=48" width="24" height="24" alt=""></a> [star4droid](https://github.com/star4droid)<br><sub>Star4Droid </sub> | **627** | 1,139 | 2d | +22% | 0 | 28 | 6 <sub>1.5%</sub> | ▂█▅█▄█▆▃▄▆▇▄ |
 | 5 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | 4 <sub>0.7%</sub> | ▂▂▂▁▂▂▂█▇▅▃▁ |
 | 6 | <a href="https://github.com/Tayeb-Ali"><img src="https://avatars.githubusercontent.com/u/9208109?s=48" width="24" height="24" alt=""></a> [Tayeb-Ali](https://github.com/Tayeb-Ali)<br><sub>Dr.ELTAYEB</sub> | **606** | 387 | 20d | +6% | 0 | 114 | 0 | ▃▃▂▁▂▂▂▂█▅▄▃ |
-| 7 | <a href="https://github.com/MohdMuslim92"><img src="https://avatars.githubusercontent.com/u/122816330?s=48" width="24" height="24" alt=""></a> [MohdMuslim92](https://github.com/MohdMuslim92)<br><sub>Mohammed Saeed</sub> | **598** | 90 | 4d | -31% | 0 | 104 | · | ▂▂▂▄▄▅▇█▇▅▇▃ |
+| 7 | <a href="https://github.com/MohdMuslim92"><img src="https://avatars.githubusercontent.com/u/122816330?s=48" width="24" height="24" alt=""></a> [MohdMuslim92](https://github.com/MohdMuslim92)<br><sub>Mohammed Saeed</sub> | **598** | 90 | 4d | -31% | 0 | 104 | 0 | ▂▂▂▄▄▅▇█▇▅▇▃ |
 | 8 | <a href="https://github.com/hacktolove"><img src="https://avatars.githubusercontent.com/u/87209980?s=48" width="24" height="24" alt=""></a> [hacktolove](https://github.com/hacktolove)<br><sub>Ashraf Alhaj</sub> | **580** | 107 | 2d | +92% | 0 | 24 | · | ▅▅▃▄▆▄▂▅▆▆█▇ |
 | 9 | <a href="https://github.com/hamoda-dev"><img src="https://avatars.githubusercontent.com/u/45687193?s=48" width="24" height="24" alt=""></a> [hamoda-dev](https://github.com/hamoda-dev)<br><sub>Mohammed Hamid Hamoda</sub> | **577** | 128 | 5d | +15% | 1 | 27 | · | ▇▄▂▄▃█▆▃█▅▇▇ |
 | 10 | <a href="https://github.com/amolood"><img src="https://avatars.githubusercontent.com/u/8304924?s=48" width="24" height="24" alt=""></a> [amolood](https://github.com/amolood)<br><sub>ABDALRAHMAN MOLOOD</sub> | **566** | 192 | 5d | +1,960% | 0 | 151 | · | ▁▁▁▁▂▃▁▁▁▃█▇ |
@@ -35,7 +35,7 @@
 | 25 | <a href="https://github.com/asimsharf"><img src="https://avatars.githubusercontent.com/u/19869586?s=48" width="24" height="24" alt=""></a> [asimsharf](https://github.com/asimsharf)<br><sub>Asim Abdelgadir</sub> | **440** | 40 | 0d | -84% | 0 | 41 | · | ▂▂▂▁▁▁▃█▃▂▂▁ |
 | 26 | <a href="https://github.com/obaaa8"><img src="https://avatars.githubusercontent.com/u/958473?s=48" width="24" height="24" alt=""></a> [obaaa8](https://github.com/obaaa8)<br><sub>محمود عبدالسميع التوم</sub> | **425** | 29 | 4d | +174% | 0 | 46 | · | ▁▁▁▁▃▂▂▂▅▅█▇ |
 | 27 | <a href="https://github.com/Amar-Dev1"><img src="https://avatars.githubusercontent.com/u/172403664?s=48" width="24" height="24" alt=""></a> [Amar-Dev1](https://github.com/Amar-Dev1)<br><sub>Amar</sub> | **419** | 174 | 0d | -65% | 0 | 57 | · | ▅▆▂▂▅█▃▅▇▁▁▁ |
-| 28 | <a href="https://github.com/stephen-morlex"><img src="https://avatars.githubusercontent.com/u/27579780?s=48" width="24" height="24" alt=""></a> [stephen-morlex](https://github.com/stephen-morlex)<br><sub>Stephen Victor</sub> | **408** | 591 | 0d | -15% | 0 | 25 | · | ▁▁▁▁▁▁▁▁█▅▂▂ |
+| 28 | <a href="https://github.com/stephen-morlex"><img src="https://avatars.githubusercontent.com/u/27579780?s=48" width="24" height="24" alt=""></a> [stephen-morlex](https://github.com/stephen-morlex)<br><sub>Stephen Victor</sub> | **408** | 591 | 0d | -15% | 0 | 25 | 238 <sub>55.6%</sub> | ▁▁▁▁▁▁▁▁█▅▂▂ |
 | 29 | <a href="https://github.com/AnasAlwaleed00"><img src="https://avatars.githubusercontent.com/u/60345758?s=48" width="24" height="24" alt=""></a> [AnasAlwaleed00](https://github.com/AnasAlwaleed00)<br><sub>Anas Alwaleed</sub> | **396** | 5 | 4d | +39% | 0 | 18 | · | ▆▇▅▄▃██▄▄▅██ |
 | 30 | <a href="https://github.com/HajMo"><img src="https://avatars.githubusercontent.com/u/50548630?s=48" width="24" height="24" alt=""></a> [HajMo](https://github.com/HajMo)<br><sub>Mohamed Elhaj</sub> | **396** | 6 | 6d | +397% | 0 | 42 | · | ▁▁▁▂▂▁▂▂▂█▃▃ |
 | 31 | <a href="https://github.com/vzool"><img src="https://avatars.githubusercontent.com/u/4952736?s=48" width="24" height="24" alt=""></a> [vzool](https://github.com/vzool)<br><sub>Abdelaziz Elrashed</sub> | **385** | 52 | 1d | +189% | 0 | 62 | · | ▂▂█▃▃▃▂▂▁▂▅▅ |
@@ -151,9 +151,10 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/altyebv"><img src="https://avatars.githubusercontent.com/u/193164502?s=48" width="24" height="24" alt=""></a> [altyebv](https://github.com/altyebv)<br><sub>Altayeb Abdeljalil </sub> | **1,464 <sub>49%</sub>** | ▁▂▂▂▂▂▁▁▄▅▄█ |
 | 2 | <a href="https://github.com/Maiz27"><img src="https://avatars.githubusercontent.com/u/91534137?s=48" width="24" height="24" alt=""></a> [Maiz27](https://github.com/Maiz27)<br><sub>Maged Faiz</sub> | **415 <sub>35.6%</sub>** | ▂▁▁▁▂▃▁▂▅█▁▁ |
-| 3 | <a href="https://github.com/Konson22"><img src="https://avatars.githubusercontent.com/u/76453981?s=48" width="24" height="24" alt=""></a> [Konson22](https://github.com/Konson22)<br><sub>Kon Akech</sub> | **35 <sub>22.2%</sub>** | ▂▃▂▃▃▄▅▇█▇▃▂ |
-| 4 | <a href="https://github.com/star4droid"><img src="https://avatars.githubusercontent.com/u/81539602?s=48" width="24" height="24" alt=""></a> [star4droid](https://github.com/star4droid)<br><sub>Star4Droid </sub> | **6 <sub>1.5%</sub>** | ▂█▅█▄█▆▃▄▆▇▄ |
-| 5 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **4 <sub>0.7%</sub>** | ▂▂▂▁▂▂▂█▇▅▃▁ |
+| 3 | <a href="https://github.com/stephen-morlex"><img src="https://avatars.githubusercontent.com/u/27579780?s=48" width="24" height="24" alt=""></a> [stephen-morlex](https://github.com/stephen-morlex)<br><sub>Stephen Victor</sub> | **238 <sub>55.6%</sub>** | ▁▁▁▁▁▁▁▁█▅▂▂ |
+| 4 | <a href="https://github.com/Konson22"><img src="https://avatars.githubusercontent.com/u/76453981?s=48" width="24" height="24" alt=""></a> [Konson22](https://github.com/Konson22)<br><sub>Kon Akech</sub> | **35 <sub>22.2%</sub>** | ▂▃▂▃▃▄▅▇█▇▃▂ |
+| 5 | <a href="https://github.com/star4droid"><img src="https://avatars.githubusercontent.com/u/81539602?s=48" width="24" height="24" alt=""></a> [star4droid](https://github.com/star4droid)<br><sub>Star4Droid </sub> | **6 <sub>1.5%</sub>** | ▂█▅█▄█▆▃▄▆▇▄ |
+| 6 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **4 <sub>0.7%</sub>** | ▂▂▂▁▂▂▂█▇▅▃▁ |
 
 </details>
 

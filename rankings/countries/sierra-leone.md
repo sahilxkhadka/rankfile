@@ -2,7 +2,7 @@
 
 100 ranked out of 1,050 developers who list Sierra Leone on GitHub. Entry needs about 5 followers. Updated 2026-12-25.
 
-4 of the 6 people checked so far published commits co-authored with Claude in the past year.
+5 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/walonCode"><img src="https://avatars.githubusercontent.com/u/193446375?s=48" width="24" height="24" alt=""></a> [walonCode](https://github.com/walonCode)<br><sub>Mohamed Lamin Walon Jalloh</sub> | **649** | 1,855 | 1d | +63% | 2 | 10 | 13 <sub>0.8%</sub> | ▂▂▁▂▁▂▃▁█▅█▄ |
 | 5 | <a href="https://github.com/EmmanuelKeifala"><img src="https://avatars.githubusercontent.com/u/54929076?s=48" width="24" height="24" alt=""></a> [EmmanuelKeifala](https://github.com/EmmanuelKeifala)<br><sub>Emmanuel Keifala</sub> | **617** | 454 | 6d | +33% | 1 | 6 | 0 | ▃▂▂▂▆█▁▄▃▄▃▄ |
 | 6 | <a href="https://github.com/dominicOT"><img src="https://avatars.githubusercontent.com/u/110516773?s=48" width="24" height="24" alt=""></a> [dominicOT](https://github.com/dominicOT)<br><sub>Dominic Oladapo-Tonade</sub> | **609** | 170 | 0d | -34% | 0 | 65 | 0 | ▄▇▃▃▂██▅▇▆▅▃ |
-| 7 | <a href="https://github.com/BarrieLAJ"><img src="https://avatars.githubusercontent.com/u/41100890?s=48" width="24" height="24" alt=""></a> [BarrieLAJ](https://github.com/BarrieLAJ)<br><sub>Alhaji Abubakarr Barrie</sub> | **534** | 123 | 3d | +263% | 0 | 20 | · | ▂▂▂▂▁▁▂▂▂█▃▃ |
+| 7 | <a href="https://github.com/BarrieLAJ"><img src="https://avatars.githubusercontent.com/u/41100890?s=48" width="24" height="24" alt=""></a> [BarrieLAJ](https://github.com/BarrieLAJ)<br><sub>Alhaji Abubakarr Barrie</sub> | **534** | 123 | 3d | +263% | 0 | 20 | 5 <sub>4.8%</sub> | ▂▂▂▂▁▁▂▂▂█▃▃ |
 | 8 | <a href="https://github.com/Barrie20"><img src="https://avatars.githubusercontent.com/u/65796868?s=48" width="24" height="24" alt=""></a> [Barrie20](https://github.com/Barrie20)<br><sub>Alpha Yerroh Barrie</sub> | **526** | 528 | 23d | -8% | 1 | 5 | · | ▁▁▁▁█▆▅▆▇▅▆▅ |
 | 9 | <a href="https://github.com/samuelmoiwa"><img src="https://avatars.githubusercontent.com/u/38554511?s=48" width="24" height="24" alt=""></a> [samuelmoiwa](https://github.com/samuelmoiwa)<br><sub>Moiwa</sub> | **526** | 121 | 5d | -28% | 0 | 47 | · | ▄▆▄▅▃▅█▃▅▃▅▃ |
 | 10 | <a href="https://github.com/stElmitchay"><img src="https://avatars.githubusercontent.com/u/106969604?s=48" width="24" height="24" alt=""></a> [stElmitchay](https://github.com/stElmitchay)<br><sub>Mitch</sub> | **525** | 952 | 4d | +63% | 0 | 42 | · | ▃▆▄▃▃▂▂▃▂▃▁█ |
@@ -152,6 +152,7 @@
 | 1 | <a href="https://github.com/mkk2026"><img src="https://avatars.githubusercontent.com/u/175357468?s=48" width="24" height="24" alt=""></a> [mkk2026](https://github.com/mkk2026)<br><sub>Momodu Kamara-Kolleh</sub> | **22 <sub>11.2%</sub>** | ▁▄▃▃▅█▄▃▄▂▆▃ |
 | 2 | <a href="https://github.com/bnjox"><img src="https://avatars.githubusercontent.com/u/61359802?s=48" width="24" height="24" alt=""></a> [bnjox](https://github.com/bnjox)<br><sub>Ben</sub> | **13 <sub>1.5%</sub>** | ▂▃▄▃▃▄▆█▂▂▂▂ |
 | 3 | <a href="https://github.com/walonCode"><img src="https://avatars.githubusercontent.com/u/193446375?s=48" width="24" height="24" alt=""></a> [walonCode](https://github.com/walonCode)<br><sub>Mohamed Lamin Walon Jalloh</sub> | **13 <sub>0.8%</sub>** | ▂▂▁▂▁▂▃▁█▅█▄ |
+| 4 | <a href="https://github.com/BarrieLAJ"><img src="https://avatars.githubusercontent.com/u/41100890?s=48" width="24" height="24" alt=""></a> [BarrieLAJ](https://github.com/BarrieLAJ)<br><sub>Alhaji Abubakarr Barrie</sub> | **5 <sub>4.8%</sub>** | ▂▂▂▂▁▁▂▂▂█▃▃ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 100 ranked out of 8,295 developers who list Tanzania on GitHub. Entry needs about 71 followers. Updated 2026-12-25.
 
-2 of the 6 people checked so far published commits co-authored with Claude in the past year.
+2 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/andylamax"><img src="https://avatars.githubusercontent.com/u/35181546?s=48" width="24" height="24" alt=""></a> [andylamax](https://github.com/andylamax) | **706** | 823 | 0d | +18% | 67 | 85 | 0 | █▅▃▅▄▄▆▃▃▃▅▅ |
 | 5 | <a href="https://github.com/BaharaJr"><img src="https://avatars.githubusercontent.com/u/41388684?s=48" width="24" height="24" alt=""></a> [BaharaJr](https://github.com/BaharaJr)<br><sub>Bennett Benedict</sub> | **689** | 399 | 3d | +33% | 0 | 130 | 0 | ▃▃▃▃▆▇▂▅▇▅█▅ |
 | 6 | <a href="https://github.com/nnkogift"><img src="https://avatars.githubusercontent.com/u/30342309?s=48" width="24" height="24" alt=""></a> [nnkogift](https://github.com/nnkogift)<br><sub>Gift Nnko</sub> | **676** | 423 | 1d | -47% | 9 | 81 | 57 <sub>19.3%</sub> | ▃▄▃█▇▄▆▄▅▃▂▃ |
-| 7 | <a href="https://github.com/neicore"><img src="https://avatars.githubusercontent.com/u/28825727?s=48" width="24" height="24" alt=""></a> [neicore](https://github.com/neicore) | **671** | 504 | 0d | +101% | 9 | 142 | · | ▁▂▂▃▂▂▂▂▃▂█▂ |
+| 7 | <a href="https://github.com/neicore"><img src="https://avatars.githubusercontent.com/u/28825727?s=48" width="24" height="24" alt=""></a> [neicore](https://github.com/neicore) | **671** | 504 | 0d | +101% | 9 | 142 | 0 | ▁▂▂▃▂▂▂▂▃▂█▂ |
 | 8 | <a href="https://github.com/APKnation"><img src="https://avatars.githubusercontent.com/u/189861655?s=48" width="24" height="24" alt=""></a> [APKnation](https://github.com/APKnation)<br><sub>apknation</sub> | **658** | 3,359 | 298d | -24% | 1 | 117 | · | ▁▁▄█▄█▇▆█▇▆▄ |
 | 9 | <a href="https://github.com/nassdaq"><img src="https://avatars.githubusercontent.com/u/130301357?s=48" width="24" height="24" alt=""></a> [nassdaq](https://github.com/nassdaq)<br><sub>Suleiman Nassdaq</sub> | **654** | 681 | 2d | -7% | 2 | 197 | · | ▂▅▅▅█▇▅▇▆▆▇▃ |
 | 10 | <a href="https://github.com/eddiegulay"><img src="https://avatars.githubusercontent.com/u/88213379?s=48" width="24" height="24" alt=""></a> [eddiegulay](https://github.com/eddiegulay)<br><sub>Eddie Gulay</sub> | **653** | 348 | 33d | -46% | 3 | 77 | · | ▂▂▂▁▃▃▇█▅▃▅▄ |

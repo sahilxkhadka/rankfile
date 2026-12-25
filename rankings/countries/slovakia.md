@@ -2,7 +2,7 @@
 
 100 ranked out of 10,793 developers who list Slovakia on GitHub. Entry needs about 89 followers. Updated 2026-12-25.
 
-4 of the 6 people checked so far published commits co-authored with Claude in the past year.
+4 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/ilyar"><img src="https://avatars.githubusercontent.com/u/761285?s=48" width="24" height="24" alt=""></a> [ilyar](https://github.com/ilyar)<br><sub>Ilyar</sub> | **796** | 2,497 | 42d | +63% | 69 | 147 | 0 | ▁▁▁▂▂▇▃▄▅█▅▄ |
 | 5 | <a href="https://github.com/xhyrom"><img src="https://avatars.githubusercontent.com/u/56601352?s=48" width="24" height="24" alt=""></a> [xhyrom](https://github.com/xhyrom)<br><sub>Jozef Steinhübl</sub> | **792** | 1,364 | 23d | +329% | 70 | 322 | 0 | ▃▄▃▅▂▂▂▂▁▂▂█ |
 | 6 | <a href="https://github.com/tkislan"><img src="https://avatars.githubusercontent.com/u/5370798?s=48" width="24" height="24" alt=""></a> [tkislan](https://github.com/tkislan)<br><sub>Tomas Kislan</sub> | **775** | 1,049 | 27d | +131% | 183 | 93 | 162 <sub>33.3%</sub> | ▂▄▃▃▃▄▃▄▄▆▆█ |
-| 7 | <a href="https://github.com/reneklacan"><img src="https://avatars.githubusercontent.com/u/1935686?s=48" width="24" height="24" alt=""></a> [reneklacan](https://github.com/reneklacan)<br><sub>René Klačan</sub> | **758** | 998 | 28d | +31% | 13 | 117 | · | ▂▄▃█▅▇▅▅▆█▄█ |
+| 7 | <a href="https://github.com/reneklacan"><img src="https://avatars.githubusercontent.com/u/1935686?s=48" width="24" height="24" alt=""></a> [reneklacan](https://github.com/reneklacan)<br><sub>René Klačan</sub> | **758** | 998 | 28d | +31% | 13 | 117 | 0 | ▂▄▃█▅▇▅▅▆█▄█ |
 | 8 | <a href="https://github.com/deathbeam"><img src="https://avatars.githubusercontent.com/u/5115805?s=48" width="24" height="24" alt=""></a> [deathbeam](https://github.com/deathbeam)<br><sub>Tomas Slusny</sub> | **755** | 2,076 | 284d | -19% | 10 | 153 | · | ▄▃▂▄█▅▄▄▇▄▅▄ |
 | 9 | <a href="https://github.com/zaggino"><img src="https://avatars.githubusercontent.com/u/1067319?s=48" width="24" height="24" alt=""></a> [zaggino](https://github.com/zaggino)<br><sub>Martin Zagora</sub> | **755** | 674 | 33d | +138% | 1 | 122 | · | ▁▃▃▂▃▅▃▃▃▅▇█ |
 | 10 | <a href="https://github.com/michaltakac"><img src="https://avatars.githubusercontent.com/u/6513576?s=48" width="24" height="24" alt=""></a> [michaltakac](https://github.com/michaltakac)<br><sub>Michal Takac</sub> | **745** | 1,427 | 86d | +1,837% | 0 | 99 | · | ▁▁▁▁▁▁▁▁▁▄▆█ |

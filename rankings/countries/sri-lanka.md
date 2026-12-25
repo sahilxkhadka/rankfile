@@ -2,7 +2,7 @@
 
 100 ranked out of 39,651 developers who list Sri Lanka on GitHub. Entry needs about 184 followers. Updated 2026-12-25.
 
-6 of the 6 people checked so far published commits co-authored with Claude in the past year.
+7 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/kasvith"><img src="https://avatars.githubusercontent.com/u/13379595?s=48" width="24" height="24" alt=""></a> [kasvith](https://github.com/kasvith)<br><sub>Kasun Vithanage</sub> | **784** | 1,488 | 5d | +124% | 2 | 397 | 15 <sub>1.1%</sub> | ▃▄▂▁▂▂▃▂▃▃▅█ |
 | 5 | <a href="https://github.com/Dinil-Thilakarathne"><img src="https://avatars.githubusercontent.com/u/126305123?s=48" width="24" height="24" alt=""></a> [Dinil-Thilakarathne](https://github.com/Dinil-Thilakarathne)<br><sub>Dinil Thilakarathne </sub> | **775** | 812 | 5d | +77% | 9 | 949 | 100 <sub>14.3%</sub> | ▄▃▂▂▂▄▄▂▃▂▄█ |
 | 6 | <a href="https://github.com/arunoda"><img src="https://avatars.githubusercontent.com/u/50838?s=48" width="24" height="24" alt=""></a> [arunoda](https://github.com/arunoda)<br><sub>Arunoda Susiripala</sub> | **763** | 3,657 | 34d | +165% | 0 | 2,625 | 558 <sub>18.3%</sub> | ▂▃▃▃▂▃▁▃▃▃▄█ |
-| 7 | <a href="https://github.com/ivantha"><img src="https://avatars.githubusercontent.com/u/14804283?s=48" width="24" height="24" alt=""></a> [ivantha](https://github.com/ivantha)<br><sub>Oshan Mudannayake</sub> | **762** | 1,249 | 104d | +396% | 211 | 195 | · | ▁▁▁▁▂▁▁▂▃▆█▃ |
+| 7 | <a href="https://github.com/ivantha"><img src="https://avatars.githubusercontent.com/u/14804283?s=48" width="24" height="24" alt=""></a> [ivantha](https://github.com/ivantha)<br><sub>Oshan Mudannayake</sub> | **762** | 1,249 | 104d | +396% | 211 | 195 | 151 <sub>19.5%</sub> | ▁▁▁▁▂▁▁▂▃▆█▃ |
 | 8 | <a href="https://github.com/nuuuwan"><img src="https://avatars.githubusercontent.com/u/1114457?s=48" width="24" height="24" alt=""></a> [nuuuwan](https://github.com/nuuuwan)<br><sub>Nuwan I. Senaratna</sub> | **760** | 121,772 | 370d | -11% | 4 | 302 | · | █▇▆▆▄▅▅▅▆▅▅▄ |
 | 9 | <a href="https://github.com/sajeetharan"><img src="https://avatars.githubusercontent.com/u/4833351?s=48" width="24" height="24" alt=""></a> [sajeetharan](https://github.com/sajeetharan)<br><sub>Sajeetharan</sub> | **752** | 1,749 | 0d | -69% | 122 | 616 | · | ▁▂▁▂▃▃▂█▇▃▂▂ |
 | 10 | <a href="https://github.com/shenald-dev"><img src="https://avatars.githubusercontent.com/u/245350826?s=48" width="24" height="24" alt=""></a> [shenald-dev](https://github.com/shenald-dev)<br><sub>Shenal Diluksha</sub> | **751** | 6,079 | 64d | +2,140% | 0 | 741 | · | ▁▁▂▅▇█▁▁▁▁▄▁ |
@@ -151,9 +151,10 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ravindu644"><img src="https://avatars.githubusercontent.com/u/126038496?s=48" width="24" height="24" alt=""></a> [ravindu644](https://github.com/ravindu644)<br><sub>Ravindu Deshan</sub> | **821 <sub>8.6%</sub>** | ▂▂▃▃▃▃▂▃▄▆█▆ |
 | 2 | <a href="https://github.com/arunoda"><img src="https://avatars.githubusercontent.com/u/50838?s=48" width="24" height="24" alt=""></a> [arunoda](https://github.com/arunoda)<br><sub>Arunoda Susiripala</sub> | **558 <sub>18.3%</sub>** | ▂▃▃▃▂▃▁▃▃▃▄█ |
-| 3 | <a href="https://github.com/Dinil-Thilakarathne"><img src="https://avatars.githubusercontent.com/u/126305123?s=48" width="24" height="24" alt=""></a> [Dinil-Thilakarathne](https://github.com/Dinil-Thilakarathne)<br><sub>Dinil Thilakarathne </sub> | **100 <sub>14.3%</sub>** | ▄▃▂▂▂▄▄▂▃▂▄█ |
-| 4 | <a href="https://github.com/kasvith"><img src="https://avatars.githubusercontent.com/u/13379595?s=48" width="24" height="24" alt=""></a> [kasvith](https://github.com/kasvith)<br><sub>Kasun Vithanage</sub> | **15 <sub>1.1%</sub>** | ▃▄▂▁▂▂▃▂▃▃▅█ |
-| 5 | <a href="https://github.com/NipunaRanasinghe"><img src="https://avatars.githubusercontent.com/u/29032600?s=48" width="24" height="24" alt=""></a> [NipunaRanasinghe](https://github.com/NipunaRanasinghe)<br><sub>Nipuna Ranasinghe</sub> | **2 <sub>0.1%</sub>** | ▂▂▂▃▃▃▃▄▅▄▇█ |
+| 3 | <a href="https://github.com/ivantha"><img src="https://avatars.githubusercontent.com/u/14804283?s=48" width="24" height="24" alt=""></a> [ivantha](https://github.com/ivantha)<br><sub>Oshan Mudannayake</sub> | **151 <sub>19.5%</sub>** | ▁▁▁▁▂▁▁▂▃▆█▃ |
+| 4 | <a href="https://github.com/Dinil-Thilakarathne"><img src="https://avatars.githubusercontent.com/u/126305123?s=48" width="24" height="24" alt=""></a> [Dinil-Thilakarathne](https://github.com/Dinil-Thilakarathne)<br><sub>Dinil Thilakarathne </sub> | **100 <sub>14.3%</sub>** | ▄▃▂▂▂▄▄▂▃▂▄█ |
+| 5 | <a href="https://github.com/kasvith"><img src="https://avatars.githubusercontent.com/u/13379595?s=48" width="24" height="24" alt=""></a> [kasvith](https://github.com/kasvith)<br><sub>Kasun Vithanage</sub> | **15 <sub>1.1%</sub>** | ▃▄▂▁▂▂▃▂▃▃▅█ |
+| 6 | <a href="https://github.com/NipunaRanasinghe"><img src="https://avatars.githubusercontent.com/u/29032600?s=48" width="24" height="24" alt=""></a> [NipunaRanasinghe](https://github.com/NipunaRanasinghe)<br><sub>Nipuna Ranasinghe</sub> | **2 <sub>0.1%</sub>** | ▂▂▂▃▃▃▃▄▅▄▇█ |
 
 </details>
 

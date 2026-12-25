@@ -2,7 +2,7 @@
 
 102 ranked out of 4,784 developers who list Paraguay on GitHub. Entry needs about 39 followers. Updated 2026-12-25.
 
-5 of the 6 people checked so far published commits co-authored with Claude in the past year.
+5 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/mathiasgrimm"><img src="https://avatars.githubusercontent.com/u/450069?s=48" width="24" height="24" alt=""></a> [mathiasgrimm](https://github.com/mathiasgrimm)<br><sub>Mathias Grimm</sub> | **761** | 1,128 | 16d | +173% | 6 | 94 | 370 <sub>40.9%</sub> | ▁▂▁▁▁▂▂▁▃▃▃█ |
 | 5 | <a href="https://github.com/melizeche"><img src="https://avatars.githubusercontent.com/u/484773?s=48" width="24" height="24" alt=""></a> [melizeche](https://github.com/melizeche)<br><sub>Marcelo Elizeche Landó</sub> | **704** | 1,097 | 1d | +74% | 103 | 390 | 6 <sub>0.4%</sub> | ▅▇▂▂▄▅▁▃▅▂▆█ |
 | 6 | <a href="https://github.com/cmelgarejo"><img src="https://avatars.githubusercontent.com/u/2163649?s=48" width="24" height="24" alt=""></a> [cmelgarejo](https://github.com/cmelgarejo)<br><sub>Christian Melgarejo</sub> | **680** | 376 | 152d | +88% | 2 | 86 | 0 | ▂▃▄▃▃▃▄▄▅██▆ |
-| 7 | <a href="https://github.com/nemesiscodex"><img src="https://avatars.githubusercontent.com/u/3976562?s=48" width="24" height="24" alt=""></a> [nemesiscodex](https://github.com/nemesiscodex)<br><sub>Julio Daniel Reyes</sub> | **677** | 420 | 82d | +332% | 2 | 208 | · | ▂▂▂▂▂▁▂▂▂▃█▆ |
+| 7 | <a href="https://github.com/nemesiscodex"><img src="https://avatars.githubusercontent.com/u/3976562?s=48" width="24" height="24" alt=""></a> [nemesiscodex](https://github.com/nemesiscodex)<br><sub>Julio Daniel Reyes</sub> | **677** | 420 | 82d | +332% | 2 | 208 | 0 | ▂▂▂▂▂▁▂▂▂▃█▆ |
 | 8 | <a href="https://github.com/kiquetal"><img src="https://avatars.githubusercontent.com/u/5652772?s=48" width="24" height="24" alt=""></a> [kiquetal](https://github.com/kiquetal)<br><sub>Enrique&#92;m&#47;Talavera</sub> | **657** | 3,549 | 363d | +43% | 0 | 59 | · | ▂▃▃▃▃▄▂▄▇▃█▆ |
 | 9 | <a href="https://github.com/replay"><img src="https://avatars.githubusercontent.com/u/195371?s=48" width="24" height="24" alt=""></a> [replay](https://github.com/replay)<br><sub>Mauro Stettler</sub> | **653** | 173 | 3d | +38% | 79 | 104 | · | ▄▅█▃▂▅▄▄▄▆▆▅ |
 | 10 | <a href="https://github.com/garyservin"><img src="https://avatars.githubusercontent.com/u/475165?s=48" width="24" height="24" alt=""></a> [garyservin](https://github.com/garyservin)<br><sub>Gary Servin</sub> | **639** | 149 | 0d | +80% | 78 | 154 | · | ▂▂▇▃▃▄▂▃▄▄█▂ |

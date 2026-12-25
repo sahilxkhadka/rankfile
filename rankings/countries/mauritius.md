@@ -2,7 +2,7 @@
 
 100 ranked out of 2,022 developers who list Mauritius on GitHub. Entry needs about 20 followers. Updated 2026-12-25.
 
-2 of the 6 people checked so far published commits co-authored with Claude in the past year.
+2 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/asvinb"><img src="https://avatars.githubusercontent.com/u/31818?s=48" width="24" height="24" alt=""></a> [asvinb](https://github.com/asvinb)<br><sub>Asvin Balloo</sub> | **724** | 2,033 | 0d | +33% | 364 | 31 | 48 <sub>3.1%</sub> | ▄▄▃▆▇▇▅▃▇█▇▄ |
 | 5 | <a href="https://github.com/BarbUk"><img src="https://avatars.githubusercontent.com/u/64371?s=48" width="24" height="24" alt=""></a> [BarbUk](https://github.com/BarbUk)<br><sub>Julien Virey</sub> | **700** | 750 | 2d | -12% | 7 | 48 | 0 | ▆█▄█▂▂▄▅▃▄▅▂ |
 | 6 | <a href="https://github.com/Abdur-rahmaanJ"><img src="https://avatars.githubusercontent.com/u/22630684?s=48" width="24" height="24" alt=""></a> [Abdur-rahmaanJ](https://github.com/Abdur-rahmaanJ)<br><sub>Abdur-Rahmaan Janhangeer</sub> | **695** | 1,763 | 5d | +626% | 9 | 728 | 0 | ▅▃▆▆▃▇▂▁▁█▄▄ |
-| 7 | <a href="https://github.com/w1am"><img src="https://avatars.githubusercontent.com/u/33353798?s=48" width="24" height="24" alt=""></a> [w1am](https://github.com/w1am)<br><sub>William Chong</sub> | **691** | 660 | 1d | -74% | 29 | 20 | · | ▁▁▃█▄▄▂▃▆▂▂▁ |
+| 7 | <a href="https://github.com/w1am"><img src="https://avatars.githubusercontent.com/u/33353798?s=48" width="24" height="24" alt=""></a> [w1am](https://github.com/w1am)<br><sub>William Chong</sub> | **691** | 660 | 1d | -74% | 29 | 20 | 0 | ▁▁▃█▄▄▂▃▆▂▂▁ |
 | 8 | <a href="https://github.com/k3ii"><img src="https://avatars.githubusercontent.com/u/48174999?s=48" width="24" height="24" alt=""></a> [k3ii](https://github.com/k3ii)<br><sub>Jain Ramchurn</sub> | **673** | 379 | 4d | -49% | 1 | 40 | · | ▁▃▃▃▅▃▃▅█▄▃▃ |
 | 9 | <a href="https://github.com/cedpoilly"><img src="https://avatars.githubusercontent.com/u/11003819?s=48" width="24" height="24" alt=""></a> [cedpoilly](https://github.com/cedpoilly)<br><sub>Cedric</sub> | **644** | 190 | 8d | -69% | 0 | 94 | · | ▂█▆▄▄▆▄▂▂▂▁▂ |
 | 10 | <a href="https://github.com/512banque"><img src="https://avatars.githubusercontent.com/u/3962578?s=48" width="24" height="24" alt=""></a> [512banque](https://github.com/512banque)<br><sub>Kevin Richard</sub> | **623** | 450 | 0d | -80% | 0 | 28 | · | ▁▁▃▂▄▂▃▅█▃▁▂ |

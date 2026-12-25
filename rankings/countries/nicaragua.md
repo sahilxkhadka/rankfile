@@ -2,7 +2,7 @@
 
 100 ranked out of 3,199 developers who list Nicaragua on GitHub. Entry needs about 26 followers. Updated 2026-12-25.
 
-5 of the 6 people checked so far published commits co-authored with Claude in the past year.
+6 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/paulomcnally"><img src="https://avatars.githubusercontent.com/u/181533?s=48" width="24" height="24" alt=""></a> [paulomcnally](https://github.com/paulomcnally)<br><sub>Paulo McNally</sub> | **702** | 2,787 | 4d | +97% | 0 | 211 | 1 <sub>0.1%</sub> | ▂▅▄▂▁▁▂▃▅▃▅█ |
 | 5 | <a href="https://github.com/staFF6773"><img src="https://avatars.githubusercontent.com/u/108166164?s=48" width="24" height="24" alt=""></a> [staFF6773](https://github.com/staFF6773)<br><sub>Not&#95;staff</sub> | **669** | 1,372 | 0d | -16% | 5 | 27 | 0 | ▃▂▃▃▂▄▅▅█▅▅▅ |
 | 6 | <a href="https://github.com/Xch4rt"><img src="https://avatars.githubusercontent.com/u/35347784?s=48" width="24" height="24" alt=""></a> [Xch4rt](https://github.com/Xch4rt)<br><sub>Pablo Gutiérrez</sub> | **667** | 2,199 | 1d | -14% | 1 | 27 | 11 <sub>0.5%</sub> | ▂▂▂▁▁▂▂▂█▆▃▁ |
-| 7 | <a href="https://github.com/franccesco"><img src="https://avatars.githubusercontent.com/u/6962824?s=48" width="24" height="24" alt=""></a> [franccesco](https://github.com/franccesco)<br><sub>Franccesco Orozco</sub> | **633** | 136 | 4d | -50% | 0 | 51 | · | ▂▂▁▃▃▃▄█▇▄▂▅ |
+| 7 | <a href="https://github.com/franccesco"><img src="https://avatars.githubusercontent.com/u/6962824?s=48" width="24" height="24" alt=""></a> [franccesco](https://github.com/franccesco)<br><sub>Franccesco Orozco</sub> | **633** | 136 | 4d | -50% | 0 | 51 | 63 <sub>63.6%</sub> | ▂▂▁▃▃▃▄█▇▄▂▅ |
 | 8 | <a href="https://github.com/Crdzbird"><img src="https://avatars.githubusercontent.com/u/7727498?s=48" width="24" height="24" alt=""></a> [Crdzbird](https://github.com/Crdzbird)<br><sub>Luis Cardoza Bird</sub> | **617** | 2,156 | 6d | +407% | 0 | 50 | · | ▁▁▁▁▁▁▂▂▁▂█▅ |
 | 9 | <a href="https://github.com/felixicaza"><img src="https://avatars.githubusercontent.com/u/38303370?s=48" width="24" height="24" alt=""></a> [felixicaza](https://github.com/felixicaza)<br><sub>Felix Icaza</sub> | **608** | 587 | 0d | +10% | 27 | 75 | · | ▄▅▄███▃▅▅▆▃▄ |
 | 10 | <a href="https://github.com/FreeAoi"><img src="https://avatars.githubusercontent.com/u/45021001?s=48" width="24" height="24" alt=""></a> [FreeAoi](https://github.com/FreeAoi)<br><sub>Free 公園</sub> | **605** | 260 | 3d | +31% | 6 | 31 | · | ▂▃▄▆▇█▂▆█▇▇▇ |
@@ -150,10 +150,11 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Steven-Mendez"><img src="https://avatars.githubusercontent.com/u/59342976?s=48" width="24" height="24" alt=""></a> [Steven-Mendez](https://github.com/Steven-Mendez)<br><sub>Steven Mendez</sub> | **297 <sub>16%</sub>** | ▂▂▂▂▃▂▃▃▃▄█▂ |
-| 2 | <a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=48" width="24" height="24" alt=""></a> [CrisLottz](https://github.com/CrisLottz)<br><sub>Cris Lottz</sub> | **22 <sub>2.7%</sub>** | ▁▁▁▁▁▂▂▂▂▂▅█ |
-| 3 | <a href="https://github.com/Xch4rt"><img src="https://avatars.githubusercontent.com/u/35347784?s=48" width="24" height="24" alt=""></a> [Xch4rt](https://github.com/Xch4rt)<br><sub>Pablo Gutiérrez</sub> | **11 <sub>0.5%</sub>** | ▂▂▂▁▁▂▂▂█▆▃▁ |
-| 4 | <a href="https://github.com/donmanueldev"><img src="https://avatars.githubusercontent.com/u/46093689?s=48" width="24" height="24" alt=""></a> [donmanueldev](https://github.com/donmanueldev)<br><sub>Manuel Duarte 🌋</sub> | **8 <sub>0.8%</sub>** | ▁▂▂▂▂▂▃▄▄▅▇█ |
-| 5 | <a href="https://github.com/paulomcnally"><img src="https://avatars.githubusercontent.com/u/181533?s=48" width="24" height="24" alt=""></a> [paulomcnally](https://github.com/paulomcnally)<br><sub>Paulo McNally</sub> | **1 <sub>0.1%</sub>** | ▂▅▄▂▁▁▂▃▅▃▅█ |
+| 2 | <a href="https://github.com/franccesco"><img src="https://avatars.githubusercontent.com/u/6962824?s=48" width="24" height="24" alt=""></a> [franccesco](https://github.com/franccesco)<br><sub>Franccesco Orozco</sub> | **63 <sub>63.6%</sub>** | ▂▂▁▃▃▃▄█▇▄▂▅ |
+| 3 | <a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=48" width="24" height="24" alt=""></a> [CrisLottz](https://github.com/CrisLottz)<br><sub>Cris Lottz</sub> | **22 <sub>2.7%</sub>** | ▁▁▁▁▁▂▂▂▂▂▅█ |
+| 4 | <a href="https://github.com/Xch4rt"><img src="https://avatars.githubusercontent.com/u/35347784?s=48" width="24" height="24" alt=""></a> [Xch4rt](https://github.com/Xch4rt)<br><sub>Pablo Gutiérrez</sub> | **11 <sub>0.5%</sub>** | ▂▂▂▁▁▂▂▂█▆▃▁ |
+| 5 | <a href="https://github.com/donmanueldev"><img src="https://avatars.githubusercontent.com/u/46093689?s=48" width="24" height="24" alt=""></a> [donmanueldev](https://github.com/donmanueldev)<br><sub>Manuel Duarte 🌋</sub> | **8 <sub>0.8%</sub>** | ▁▂▂▂▂▂▃▄▄▅▇█ |
+| 6 | <a href="https://github.com/paulomcnally"><img src="https://avatars.githubusercontent.com/u/181533?s=48" width="24" height="24" alt=""></a> [paulomcnally](https://github.com/paulomcnally)<br><sub>Paulo McNally</sub> | **1 <sub>0.1%</sub>** | ▂▅▄▂▁▁▂▃▅▃▅█ |
 
 </details>
 

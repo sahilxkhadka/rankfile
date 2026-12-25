@@ -2,7 +2,7 @@
 
 100 ranked out of 3,432 developers who list Senegal on GitHub. Entry needs about 45 followers. Updated 2026-12-25.
 
-2 of the 6 people checked so far published commits co-authored with Claude in the past year.
+2 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/Gblack98"><img src="https://avatars.githubusercontent.com/u/76962264?s=48" width="24" height="24" alt=""></a> [Gblack98](https://github.com/Gblack98)<br><sub>Ibrahima Gabar Diop</sub> | **680** | 571 | 0d | -22% | 8 | 85 | 7 <sub>2.4%</sub> | ▄██▇▂▃▇▅▅▄▆▃ |
 | 5 | <a href="https://github.com/tobianakondra"><img src="https://avatars.githubusercontent.com/u/226085793?s=48" width="24" height="24" alt=""></a> [tobianakondra](https://github.com/tobianakondra)<br><sub>Richard D.</sub> | **672** | 751 | 11d | +162% | 0 | 110 | 0 | ▁▁▁▂▂▂▃▁▃▃▆█ |
 | 6 | <a href="https://github.com/aloundoye"><img src="https://avatars.githubusercontent.com/u/45608228?s=48" width="24" height="24" alt=""></a> [aloundoye](https://github.com/aloundoye)<br><sub>Alassane Ndoye</sub> | **667** | 766 | 6d | +86% | 0 | 89 | 0 | ▁▂▄█▄▁▂▂▂▂▄▃ |
-| 7 | <a href="https://github.com/khossdev"><img src="https://avatars.githubusercontent.com/u/90140491?s=48" width="24" height="24" alt=""></a> [khossdev](https://github.com/khossdev)<br><sub>Alpha Diop</sub> | **650** | 670 | 0d | -89% | 1 | 47 | · | ▅███▆▇▅▅▄▁▁▁ |
+| 7 | <a href="https://github.com/khossdev"><img src="https://avatars.githubusercontent.com/u/90140491?s=48" width="24" height="24" alt=""></a> [khossdev](https://github.com/khossdev)<br><sub>Alpha Diop</sub> | **650** | 670 | 0d | -89% | 1 | 47 | 0 | ▅███▆▇▅▅▄▁▁▁ |
 | 8 | <a href="https://github.com/sibylassana95"><img src="https://avatars.githubusercontent.com/u/103085452?s=48" width="24" height="24" alt=""></a> [sibylassana95](https://github.com/sibylassana95)<br><sub>Lassana siby </sub> | **628** | 159 | 9d | +137% | 0 | 119 | · | ▃▄▃▃▂▃▃▄▃▅█▆ |
 | 9 | <a href="https://github.com/tonux"><img src="https://avatars.githubusercontent.com/u/882254?s=48" width="24" height="24" alt=""></a> [tonux](https://github.com/tonux)<br><sub>Tonux SAMB</sub> | **625** | 137 | 0d | +84% | 1 | 129 | · | ▄▇▇▇▅▂▃▃▆██▇ |
 | 10 | <a href="https://github.com/dofbi"><img src="https://avatars.githubusercontent.com/u/84446?s=48" width="24" height="24" alt=""></a> [dofbi](https://github.com/dofbi)<br><sub>dofbi.eth</sub> | **610** | 585 | 14d | +35% | 0 | 188 | · | ▁▂▂▂▂█▄▃▄▃▄▆ |

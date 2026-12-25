@@ -2,7 +2,7 @@
 
 102 ranked out of 42,856 developers who list Romania on GitHub. Entry needs about 194 followers. Updated 2026-12-25.
 
-6 of the 6 people checked so far published commits co-authored with Claude in the past year.
+7 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/dsaltares"><img src="https://avatars.githubusercontent.com/u/570314?s=48" width="24" height="24" alt=""></a> [dsaltares](https://github.com/dsaltares)<br><sub>David Saltares</sub> | **842** | 2,186 | 124d | +1,021% | 239 | 200 | 602 <sub>93.6%</sub> | ▁▁▂▁▁▁▁▁▁▃▁█ |
 | 5 | <a href="https://github.com/robertnisipeanu"><img src="https://avatars.githubusercontent.com/u/16354517?s=48" width="24" height="24" alt=""></a> [robertnisipeanu](https://github.com/robertnisipeanu)<br><sub>Robert Nisipeanu</sub> | **837** | 2,429 | 68d | +144% | 3 | 345 | unclear | ▁▁▁▂▂▂▃▃▃▃█▄ |
 | 6 | <a href="https://github.com/DavidHDev"><img src="https://avatars.githubusercontent.com/u/48634587?s=48" width="24" height="24" alt=""></a> [DavidHDev](https://github.com/DavidHDev)<br><sub>David</sub> | **817** | 1,088 | 12d | -19% | 110 | 3,361 | 20 <sub>0.4%</sub> | ▄▄▂▂▃▃▃▄█▃▄▆ |
-| 7 | <a href="https://github.com/ilg-ul"><img src="https://avatars.githubusercontent.com/u/362732?s=48" width="24" height="24" alt=""></a> [ilg-ul](https://github.com/ilg-ul)<br><sub>Liviu Grigore Ionescu</sub> | **812** | 5,637 | 10d | +138% | 1 | 401 | · | ▂▃▃▃▃▂▃▄▄▆▇█ |
+| 7 | <a href="https://github.com/ilg-ul"><img src="https://avatars.githubusercontent.com/u/362732?s=48" width="24" height="24" alt=""></a> [ilg-ul](https://github.com/ilg-ul)<br><sub>Liviu Grigore Ionescu</sub> | **812** | 5,637 | 10d | +138% | 1 | 401 | 1,280 <sub>26.1%</sub> | ▂▃▃▃▃▂▃▄▄▆▇█ |
 | 8 | <a href="https://github.com/vladfrangu"><img src="https://avatars.githubusercontent.com/u/17960496?s=48" width="24" height="24" alt=""></a> [vladfrangu](https://github.com/vladfrangu)<br><sub>Vlad Frangu</sub> | **805** | 901 | 17d | +83% | 442 | 468 | · | ▂▂▂▂▂▂▁▃▄▃▃█ |
 | 9 | <a href="https://github.com/adrianthedev"><img src="https://avatars.githubusercontent.com/u/1334409?s=48" width="24" height="24" alt=""></a> [adrianthedev](https://github.com/adrianthedev)<br><sub>Adrian Marin</sub> | **791** | 2,206 | 34d | -11% | 46 | 199 | · | ▂▃▃▅▂▆▅█▅▄▇▅ |
 | 10 | <a href="https://github.com/gabimoncha"><img src="https://avatars.githubusercontent.com/u/39256258?s=48" width="24" height="24" alt=""></a> [gabimoncha](https://github.com/gabimoncha) | **790** | 1,352 | 33d | +93% | 5 | 412 | · | ▂▃▂▂▂▂▂▂▇▃▆█ |
@@ -154,8 +154,9 @@
 | 1 | <a href="https://github.com/victorrentea"><img src="https://avatars.githubusercontent.com/u/12481094?s=48" width="24" height="24" alt=""></a> [victorrentea](https://github.com/victorrentea)<br><sub>Victor Rentea</sub> | **7,731 <sub>61.7%</sub>** | ▁▁▃█▂▂▂▃▆▅▅▃ |
 | 2 | <a href="https://github.com/cleanunicorn"><img src="https://avatars.githubusercontent.com/u/547012?s=48" width="24" height="24" alt=""></a> [cleanunicorn](https://github.com/cleanunicorn)<br><sub>Daniel Luca</sub> | **2,395 <sub>56.2%</sub>** | ▁▁▁▂▂▃▄▃▄▆█▅ |
 | 3 | <a href="https://github.com/cristicretu"><img src="https://avatars.githubusercontent.com/u/45521157?s=48" width="24" height="24" alt=""></a> [cristicretu](https://github.com/cristicretu)<br><sub>Cristian Crețu</sub> | **1,424 <sub>64.6%</sub>** | ▁▂▂▂▂▃▃▃▆▅▇█ |
-| 4 | <a href="https://github.com/dsaltares"><img src="https://avatars.githubusercontent.com/u/570314?s=48" width="24" height="24" alt=""></a> [dsaltares](https://github.com/dsaltares)<br><sub>David Saltares</sub> | **602 <sub>93.6%</sub>** | ▁▁▂▁▁▁▁▁▁▃▁█ |
-| 5 | <a href="https://github.com/DavidHDev"><img src="https://avatars.githubusercontent.com/u/48634587?s=48" width="24" height="24" alt=""></a> [DavidHDev](https://github.com/DavidHDev)<br><sub>David</sub> | **20 <sub>0.4%</sub>** | ▄▄▂▂▃▃▃▄█▃▄▆ |
+| 4 | <a href="https://github.com/ilg-ul"><img src="https://avatars.githubusercontent.com/u/362732?s=48" width="24" height="24" alt=""></a> [ilg-ul](https://github.com/ilg-ul)<br><sub>Liviu Grigore Ionescu</sub> | **1,280 <sub>26.1%</sub>** | ▂▃▃▃▃▂▃▄▄▆▇█ |
+| 5 | <a href="https://github.com/dsaltares"><img src="https://avatars.githubusercontent.com/u/570314?s=48" width="24" height="24" alt=""></a> [dsaltares](https://github.com/dsaltares)<br><sub>David Saltares</sub> | **602 <sub>93.6%</sub>** | ▁▁▂▁▁▁▁▁▁▃▁█ |
+| 6 | <a href="https://github.com/DavidHDev"><img src="https://avatars.githubusercontent.com/u/48634587?s=48" width="24" height="24" alt=""></a> [DavidHDev](https://github.com/DavidHDev)<br><sub>David</sub> | **20 <sub>0.4%</sub>** | ▄▄▂▂▃▃▃▄█▃▄▆ |
 
 </details>
 

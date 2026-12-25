@@ -2,7 +2,7 @@
 
 100 ranked out of 159,864 developers who list Russia on GitHub. Entry needs about 397 followers. Updated 2026-12-25.
 
-4 of the 6 people checked so far published commits co-authored with Claude in the past year.
+5 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/Dvurechensky"><img src="https://avatars.githubusercontent.com/u/46356631?s=48" width="24" height="24" alt=""></a> [Dvurechensky](https://github.com/Dvurechensky) | **782** | 9,009 | 73d | -13% | 0 | 3,097 | 0 | ▄▅▄█▇█▆▆▇▆▇▅ |
 | 5 | <a href="https://github.com/1t1sCooL"><img src="https://avatars.githubusercontent.com/u/137305666?s=48" width="24" height="24" alt=""></a> [1t1sCooL](https://github.com/1t1sCooL)<br><sub>Mikhail Alabugin</sub> | **780** | 1,672 | 0d | -35% | 1 | 892 | 125 <sub>12.7%</sub> | ▅▃▂▃▅█▆▅▅▄▅▂ |
 | 6 | <a href="https://github.com/AlariCode"><img src="https://avatars.githubusercontent.com/u/2528600?s=48" width="24" height="24" alt=""></a> [AlariCode](https://github.com/AlariCode)<br><sub>Anton Larichev</sub> | **775** | 1,103 | 27d | +206% | 2 | 884 | 426 <sub>37%</sub> | ▃▃▁▂▃▃▃▃▃▅▆█ |
-| 7 | <a href="https://github.com/mahenzon"><img src="https://avatars.githubusercontent.com/u/20804158?s=48" width="24" height="24" alt=""></a> [mahenzon](https://github.com/mahenzon)<br><sub>Suren Khorenyan</sub> | **757** | 1,969 | 47d | +103% | 0 | 535 | · | ▄█▅▅▅▃▄▃▃▄▆▇ |
+| 7 | <a href="https://github.com/mahenzon"><img src="https://avatars.githubusercontent.com/u/20804158?s=48" width="24" height="24" alt=""></a> [mahenzon](https://github.com/mahenzon)<br><sub>Suren Khorenyan</sub> | **757** | 1,969 | 47d | +103% | 0 | 535 | 30 <sub>2%</sub> | ▄█▅▅▅▃▄▃▃▄▆▇ |
 | 8 | <a href="https://github.com/dstogov"><img src="https://avatars.githubusercontent.com/u/2510034?s=48" width="24" height="24" alt=""></a> [dstogov](https://github.com/dstogov)<br><sub>Dmitry Stogov</sub> | **755** | 1,095 | 5d | +74% | 193 | 1,545 | · | ▂▃▂▃▃▅▂▃▆▄▅█ |
 | 9 | <a href="https://github.com/mrDIMAS"><img src="https://avatars.githubusercontent.com/u/2785135?s=48" width="24" height="24" alt=""></a> [mrDIMAS](https://github.com/mrDIMAS)<br><sub>Dmitry Stepanov</sub> | **745** | 1,137 | 0d | +51% | 16 | 530 | · | ▃▇█▃▃▂▂▂▃▃▄▃ |
 | 10 | <a href="https://github.com/Sega757"><img src="https://avatars.githubusercontent.com/u/110115549?s=48" width="24" height="24" alt=""></a> [Sega757](https://github.com/Sega757)<br><sub>Sega</sub> | **721** | 1,468 | 3d | +81% | 4 | 1,213 | · | ▁▁▁▁▁▁▁▃▅█▅▂ |
@@ -153,6 +153,7 @@
 | 2 | <a href="https://github.com/AlariCode"><img src="https://avatars.githubusercontent.com/u/2528600?s=48" width="24" height="24" alt=""></a> [AlariCode](https://github.com/AlariCode)<br><sub>Anton Larichev</sub> | **426 <sub>37%</sub>** | ▃▃▁▂▃▃▃▃▃▅▆█ |
 | 3 | <a href="https://github.com/1t1sCooL"><img src="https://avatars.githubusercontent.com/u/137305666?s=48" width="24" height="24" alt=""></a> [1t1sCooL](https://github.com/1t1sCooL)<br><sub>Mikhail Alabugin</sub> | **125 <sub>12.7%</sub>** | ▅▃▂▃▅█▆▅▅▄▅▂ |
 | 4 | <a href="https://github.com/StressOzz"><img src="https://avatars.githubusercontent.com/u/131419324?s=48" width="24" height="24" alt=""></a> [StressOzz](https://github.com/StressOzz) | **45 <sub>1.1%</sub>** | ██▅▇▄▃▅▆▇▄▄▃ |
+| 5 | <a href="https://github.com/mahenzon"><img src="https://avatars.githubusercontent.com/u/20804158?s=48" width="24" height="24" alt=""></a> [mahenzon](https://github.com/mahenzon)<br><sub>Suren Khorenyan</sub> | **30 <sub>2%</sub>** | ▄█▅▅▅▃▄▃▃▄▆▇ |
 
 </details>
 

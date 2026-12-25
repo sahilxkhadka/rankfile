@@ -2,7 +2,7 @@
 
 100 ranked out of 631 developers who list Turkmenistan on GitHub. Entry needs about 14 followers. Updated 2026-12-25.
 
-2 of the 6 people checked so far published commits co-authored with Claude in the past year.
+2 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/Dayanch437"><img src="https://avatars.githubusercontent.com/u/183587916?s=48" width="24" height="24" alt=""></a> [Dayanch437](https://github.com/Dayanch437)<br><sub>Salarov Dayanch Kemalovich</sub> | **561** | 93 | 4d | -43% | 0 | 21 | 24 <sub>35.3%</sub> | ▁▁▃▄▃▃▃▂█▃▃▂ |
 | 5 | <a href="https://github.com/erknvl"><img src="https://avatars.githubusercontent.com/u/7822696?s=48" width="24" height="24" alt=""></a> [erknvl](https://github.com/erknvl)<br><sub>Erkin Ovlyagulyyev</sub> | **552** | 53 | 6d | +44% | 2 | 29 | 0 | ▃▃▄▅▃▂▃▄▄▃▄█ |
 | 6 | <a href="https://github.com/atageldi194229"><img src="https://avatars.githubusercontent.com/u/75357565?s=48" width="24" height="24" alt=""></a> [atageldi194229](https://github.com/atageldi194229)<br><sub>Atageldi</sub> | **551** | 370 | 370d | 0% | 0 | 63 | 0 | ▇█▇█▇█▇▇█▇█▆ |
-| 7 | <a href="https://github.com/berdimyradov"><img src="https://avatars.githubusercontent.com/u/11317096?s=48" width="24" height="24" alt=""></a> [berdimyradov](https://github.com/berdimyradov)<br><sub>Berdimyradov Kerim</sub> | **545** | 232 | 0d | -47% | 0 | 24 | · | ▅█▇▅▃▄▄▂▂▁▃▁ |
+| 7 | <a href="https://github.com/berdimyradov"><img src="https://avatars.githubusercontent.com/u/11317096?s=48" width="24" height="24" alt=""></a> [berdimyradov](https://github.com/berdimyradov)<br><sub>Berdimyradov Kerim</sub> | **545** | 232 | 0d | -47% | 0 | 24 | 0 | ▅█▇▅▃▄▄▂▂▁▃▁ |
 | 8 | <a href="https://github.com/agamyratchariyev"><img src="https://avatars.githubusercontent.com/u/65080855?s=48" width="24" height="24" alt=""></a> [agamyratchariyev](https://github.com/agamyratchariyev)<br><sub>Agamyrat</sub> | **532** | 111 | 1d | -2% | 0 | 50 | · | ▄█▄▇▄▅▄▅▆▅▆▄ |
 | 9 | <a href="https://github.com/bridgecoresystems-cmd"><img src="https://avatars.githubusercontent.com/u/236211990?s=48" width="24" height="24" alt=""></a> [bridgecoresystems-cmd](https://github.com/bridgecoresystems-cmd)<br><sub>BridgeCore SYSTEMS</sub> | **526** | 87 | 187d | -34% | 0 | 117 | · | ▁▁▁▂▃▅█▅▅▅▅▃ |
 | 10 | <a href="https://github.com/bruno-keiko"><img src="https://avatars.githubusercontent.com/u/93909709?s=48" width="24" height="24" alt=""></a> [bruno-keiko](https://github.com/bruno-keiko)<br><sub>Bruno</sub> | **519** | 33 | 13d | +47% | 2 | 17 | · | ▂▃▃▃▃▄▄▅▆▆█▇ |

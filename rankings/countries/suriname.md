@@ -2,7 +2,7 @@
 
 102 ranked out of 269 developers who list Suriname on GitHub. Entry needs about 1 followers. Updated 2026-12-25.
 
-4 of the 6 people checked so far published commits co-authored with Claude in the past year.
+4 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/Beefy-py"><img src="https://avatars.githubusercontent.com/u/52549888?s=48" width="24" height="24" alt=""></a> [Beefy-py](https://github.com/Beefy-py)<br><sub>Kenny Hoft</sub> | **518** | 110 | 6d | +5% | 1 | 14 | 83 <sub>78.3%</sub> | ▅▅▅█▆▅▅▄▅▆▅▅ |
 | 5 | <a href="https://github.com/JhonatanJavierDev"><img src="https://avatars.githubusercontent.com/u/74806674?s=48" width="24" height="24" alt=""></a> [JhonatanJavierDev](https://github.com/JhonatanJavierDev)<br><sub>Jhonatan Javier Corella Pérez</sub> | **434** | 4 | 0d | +92% | 0 | 26 | 0 | ▂▃▅▃▂▂▂▄▃▅█▃ |
 | 6 | <a href="https://github.com/saifbechan"><img src="https://avatars.githubusercontent.com/u/211370?s=48" width="24" height="24" alt=""></a> [saifbechan](https://github.com/saifbechan)<br><sub>Saif Bechan</sub> | **389** | 15 | 0d | -38% | 0 | 9 | 0 | █▇▅▆▄▆▃▂▂▂▂▁ |
-| 7 | <a href="https://github.com/nerkarso"><img src="https://avatars.githubusercontent.com/u/25533683?s=48" width="24" height="24" alt=""></a> [nerkarso](https://github.com/nerkarso)<br><sub>Ner Karso</sub> | **386** | 117 | 2d | +2% | 0 | 41 | · | ▃▇▃▂█▃▃▇▅▄▅▆ |
+| 7 | <a href="https://github.com/nerkarso"><img src="https://avatars.githubusercontent.com/u/25533683?s=48" width="24" height="24" alt=""></a> [nerkarso](https://github.com/nerkarso)<br><sub>Ner Karso</sub> | **386** | 117 | 2d | +2% | 0 | 41 | 0 | ▃▇▃▂█▃▃▇▅▄▅▆ |
 | 8 | <a href="https://github.com/JoshKarta"><img src="https://avatars.githubusercontent.com/u/100480986?s=48" width="24" height="24" alt=""></a> [JoshKarta](https://github.com/JoshKarta)<br><sub>Josh K</sub> | **384** | 84 | 11d | +52% | 0 | 10 | · | ▂▂▁▂▁▄▂▃▄▂▄█ |
 | 9 | <a href="https://github.com/CreativeYudai"><img src="https://avatars.githubusercontent.com/u/70661045?s=48" width="24" height="24" alt=""></a> [CreativeYudai](https://github.com/CreativeYudai)<br><sub>Yudai Heber</sub> | **382** | 0 | 3d | +59% | 0 | 38 | · | ▄▇▅▄▄▇▄▅▆▇█▇ |
 | 10 | <a href="https://github.com/pawiromitchel"><img src="https://avatars.githubusercontent.com/u/11035568?s=48" width="24" height="24" alt=""></a> [pawiromitchel](https://github.com/pawiromitchel)<br><sub>Mitchel</sub> | **379** | 196 | 0d | +78% | 2 | 92 | · | ▁▃▁▁▁▁▁▁▃█▁▁ |

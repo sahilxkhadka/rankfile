@@ -2,7 +2,7 @@
 
 102 ranked out of 27,428 developers who list Saudi Arabia on GitHub. Entry needs about 125 followers. Updated 2026-12-25.
 
-3 of the 6 people checked so far published commits co-authored with Claude in the past year.
+4 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/mo9a7i"><img src="https://avatars.githubusercontent.com/u/1753262?s=48" width="24" height="24" alt=""></a> [mo9a7i](https://github.com/mo9a7i)<br><sub>Mohannad Faihan Otaibi</sub> | **726** | 21,253 | 0d | +8,023% | 2,343 | 429 | 0 | ▄▇█▂▁▁▁▁▁▇▁▁ |
 | 5 | <a href="https://github.com/shakiliitju"><img src="https://avatars.githubusercontent.com/u/84621547?s=48" width="24" height="24" alt=""></a> [shakiliitju](https://github.com/shakiliitju)<br><sub>Md. Shakil Hossain</sub> | **721** | 756 | 35d | +53% | 0 | 1,385 | 0 | ▅▆▃▆▅▆▄▃▅▅█▅ |
 | 6 | <a href="https://github.com/dalcinl"><img src="https://avatars.githubusercontent.com/u/294981?s=48" width="24" height="24" alt=""></a> [dalcinl](https://github.com/dalcinl)<br><sub>Lisandro Dalcin</sub> | **693** | 824 | 0d | -12% | 33 | 182 | 0 | ▂▄▃▅▇▄█▇▆▅▆▇ |
-| 7 | <a href="https://github.com/FarisHijazi"><img src="https://avatars.githubusercontent.com/u/47270244?s=48" width="24" height="24" alt=""></a> [FarisHijazi](https://github.com/FarisHijazi)<br><sub>Faris Hijazi</sub> | **691** | 1,286 | 6d | +509% | 0 | 163 | · | ▁▁▁▁▂▁▁▂▃▄██ |
+| 7 | <a href="https://github.com/FarisHijazi"><img src="https://avatars.githubusercontent.com/u/47270244?s=48" width="24" height="24" alt=""></a> [FarisHijazi](https://github.com/FarisHijazi)<br><sub>Faris Hijazi</sub> | **691** | 1,286 | 6d | +509% | 0 | 163 | 14 <sub>1.6%</sub> | ▁▁▁▁▂▁▁▂▃▄██ |
 | 8 | <a href="https://github.com/anqorithm"><img src="https://avatars.githubusercontent.com/u/61029571?s=48" width="24" height="24" alt=""></a> [anqorithm](https://github.com/anqorithm)<br><sub>Abdullah Alqahtani </sub> | **678** | 332 | 77d | +2,302% | 0 | 180 | · | ▁▁▁▁▁▁▁▁▁▂█▆ |
 | 9 | <a href="https://github.com/xlmnxp"><img src="https://avatars.githubusercontent.com/u/20779154?s=48" width="24" height="24" alt=""></a> [xlmnxp](https://github.com/xlmnxp)<br><sub>Salem Yaslem</sub> | **668** | 586 | 13d | +45% | 0 | 166 | · | ▁▂▂▂▂▂▂▇▆▆██ |
 | 10 | <a href="https://github.com/NawafSwe"><img src="https://avatars.githubusercontent.com/u/35840833?s=48" width="24" height="24" alt=""></a> [NawafSwe](https://github.com/NawafSwe)<br><sub>Nawaf Alsharqi</sub> | **661** | 204 | 5d | +33% | 0 | 195 | · | ▇▇█▄▇▃▅▄▆▄█▅ |
@@ -153,6 +153,7 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Vette1123"><img src="https://avatars.githubusercontent.com/u/26345237?s=48" width="24" height="24" alt=""></a> [Vette1123](https://github.com/Vette1123)<br><sub>Mohamed Gado</sub> | **278 <sub>3.4%</sub>** | ▁▁▁▁▁▂▃▃▄▄█▇ |
 | 2 | <a href="https://github.com/sja-thedude"><img src="https://avatars.githubusercontent.com/u/70269507?s=48" width="24" height="24" alt=""></a> [sja-thedude](https://github.com/sja-thedude)<br><sub>Syeda Juveria Afreen</sub> | **54 <sub>10.1%</sub>** | ▁▁▂▂▂▂▁▁▂▂██ |
+| 3 | <a href="https://github.com/FarisHijazi"><img src="https://avatars.githubusercontent.com/u/47270244?s=48" width="24" height="24" alt=""></a> [FarisHijazi](https://github.com/FarisHijazi)<br><sub>Faris Hijazi</sub> | **14 <sub>1.6%</sub>** | ▁▁▁▁▂▁▁▂▃▄██ |
 
 </details>
 

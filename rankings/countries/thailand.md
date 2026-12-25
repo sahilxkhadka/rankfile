@@ -2,7 +2,7 @@
 
 102 ranked out of 40,619 developers who list Thailand on GitHub. Entry needs about 219 followers. Updated 2026-12-25.
 
-5 of the 6 people checked so far published commits co-authored with Claude in the past year.
+6 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/bflatastic"><img src="https://avatars.githubusercontent.com/u/46063141?s=48" width="24" height="24" alt=""></a> [bflatastic](https://github.com/bflatastic)<br><sub>BFlat</sub> | **863** | 20,695 | 83d | +8,949% | 281 | 875 | unclear | ▁▁▁▁▁▁▁▁▁▆█▄ |
 | 5 | <a href="https://github.com/Aethersailor"><img src="https://avatars.githubusercontent.com/u/22260104?s=48" width="24" height="24" alt=""></a> [Aethersailor](https://github.com/Aethersailor) | **845** | 8,203 | 1d | -3% | 0 | 303 | 0 | ▄█▅▇▂▁▂▄▃▄▃▃ |
 | 6 | <a href="https://github.com/acoshift"><img src="https://avatars.githubusercontent.com/u/6111610?s=48" width="24" height="24" alt=""></a> [acoshift](https://github.com/acoshift)<br><sub>Thanatat Tamtan</sub> | **837** | 3,046 | 48d | -29% | 1 | 403 | 632 <sub>33.2%</sub> | ▁▁▁▁▂█▄▂▂▂▃▃ |
-| 7 | <a href="https://github.com/siriwatknp"><img src="https://avatars.githubusercontent.com/u/18292247?s=48" width="24" height="24" alt=""></a> [siriwatknp](https://github.com/siriwatknp)<br><sub>Siriwat K</sub> | **835** | 1,004 | 96d | +164% | 241 | 933 | · | ▆▄▅▄▄▄▂▂▄▅█▄ |
+| 7 | <a href="https://github.com/siriwatknp"><img src="https://avatars.githubusercontent.com/u/18292247?s=48" width="24" height="24" alt=""></a> [siriwatknp](https://github.com/siriwatknp)<br><sub>Siriwat K</sub> | **835** | 1,004 | 96d | +164% | 241 | 933 | 79 <sub>12.6%</sub> | ▆▄▅▄▄▄▂▂▄▅█▄ |
 | 8 | <a href="https://github.com/zacksiri"><img src="https://avatars.githubusercontent.com/u/134488?s=48" width="24" height="24" alt=""></a> [zacksiri](https://github.com/zacksiri)<br><sub>Zack Siri</sub> | **821** | 4,132 | 54d | +234% | 9 | 263 | · | ▂▂▂▂▂▂▁▂▄▅▅█ |
 | 9 | <a href="https://github.com/narze"><img src="https://avatars.githubusercontent.com/u/248741?s=48" width="24" height="24" alt=""></a> [narze](https://github.com/narze)<br><sub>Manassarn "Noom" Manoonchai</sub> | **816** | 1,509 | 54d | +83% | 27 | 822 | · | ▂▂▂▃▂▄▅▄▃▆█▇ |
 | 10 | <a href="https://github.com/mightyiam"><img src="https://avatars.githubusercontent.com/u/635591?s=48" width="24" height="24" alt=""></a> [mightyiam](https://github.com/mightyiam)<br><sub>Shahar "Dawn" Or</sub> | **815** | 1,596 | 19d | -35% | 77 | 446 | · | ▃▄▂▃▄█▅▆▅▂▃▆ |
@@ -155,6 +155,7 @@
 | 2 | <a href="https://github.com/dtinth"><img src="https://avatars.githubusercontent.com/u/193136?s=48" width="24" height="24" alt=""></a> [dtinth](https://github.com/dtinth)<br><sub>Thai Pangsakulyanont</sub> | **766 <sub>25.5%</sub>** | ▂▂▃▃▃▃▃▂▅▄▆█ |
 | 3 | <a href="https://github.com/acoshift"><img src="https://avatars.githubusercontent.com/u/6111610?s=48" width="24" height="24" alt=""></a> [acoshift](https://github.com/acoshift)<br><sub>Thanatat Tamtan</sub> | **632 <sub>33.2%</sub>** | ▁▁▁▁▂█▄▂▂▂▃▃ |
 | 4 | <a href="https://github.com/heypoom"><img src="https://avatars.githubusercontent.com/u/4714175?s=48" width="24" height="24" alt=""></a> [heypoom](https://github.com/heypoom)<br><sub>Phoomparin Mano</sub> | **343 <sub>6.2%</sub>** | ▅█▄▄▃▃▂▃▄▂▅▃ |
+| 5 | <a href="https://github.com/siriwatknp"><img src="https://avatars.githubusercontent.com/u/18292247?s=48" width="24" height="24" alt=""></a> [siriwatknp](https://github.com/siriwatknp)<br><sub>Siriwat K</sub> | **79 <sub>12.6%</sub>** | ▆▄▅▄▄▄▂▂▄▅█▄ |
 
 </details>
 

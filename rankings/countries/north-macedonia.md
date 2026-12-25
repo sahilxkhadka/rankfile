@@ -2,7 +2,7 @@
 
 100 ranked out of 4,749 developers who list North Macedonia on GitHub. Entry needs about 33 followers. Updated 2026-12-25.
 
-5 of the 6 people checked so far published commits co-authored with Claude in the past year.
+6 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/tino097"><img src="https://avatars.githubusercontent.com/u/2707446?s=48" width="24" height="24" alt=""></a> [tino097](https://github.com/tino097)<br><sub>Konstantin Sivakov</sub> | **797** | 2,008 | 12d | +40% | 384 | 168 | 179 <sub>7.7%</sub> | ▂▃▄█▇▅▃▃▆▅▇▄ |
 | 5 | <a href="https://github.com/bor0"><img src="https://avatars.githubusercontent.com/u/1620929?s=48" width="24" height="24" alt=""></a> [bor0](https://github.com/bor0)<br><sub>Boro Sitnikovski</sub> | **788** | 1,341 | 6d | +55% | 206 | 169 | 382 <sub>80.1%</sub> | ▄▆█▇▄▅▃▄▆▆▇▆ |
 | 6 | <a href="https://github.com/davorminchorov"><img src="https://avatars.githubusercontent.com/u/6518995?s=48" width="24" height="24" alt=""></a> [davorminchorov](https://github.com/davorminchorov)<br><sub>Davor Minchorov</sub> | **783** | 1,616 | 19d | +167% | 0 | 186 | 713 <sub>76.1%</sub> | ▁▁▂▂▁▂▂▂▃▃█▃ |
-| 7 | <a href="https://github.com/ivasilov"><img src="https://avatars.githubusercontent.com/u/568291?s=48" width="24" height="24" alt=""></a> [ivasilov](https://github.com/ivasilov)<br><sub>Ivan Vasilov</sub> | **775** | 1,159 | 7d | +28% | 513 | 81 | · | ▄▅▅▆▃▆▆▅▆█▇▇ |
+| 7 | <a href="https://github.com/ivasilov"><img src="https://avatars.githubusercontent.com/u/568291?s=48" width="24" height="24" alt=""></a> [ivasilov](https://github.com/ivasilov)<br><sub>Ivan Vasilov</sub> | **775** | 1,159 | 7d | +28% | 513 | 81 | 195 <sub>11%</sub> | ▄▅▅▆▃▆▆▅▆█▇▇ |
 | 8 | <a href="https://github.com/oliverlaz"><img src="https://avatars.githubusercontent.com/u/843172?s=48" width="24" height="24" alt=""></a> [oliverlaz](https://github.com/oliverlaz)<br><sub>Oliver Lazoroski</sub> | **774** | 2,415 | 5d | +204% | 933 | 114 | · | ▂▂▂▃▂▃▃▃▃▃█▇ |
 | 9 | <a href="https://github.com/andrejsshell"><img src="https://avatars.githubusercontent.com/u/44305048?s=48" width="24" height="24" alt=""></a> [andrejsshell](https://github.com/andrejsshell)<br><sub>Andrej</sub> | **753** | 1,253 | 5d | +53% | 55 | 182 | · | ▃▃▄▄▃▅▃▆▅▆█▄ |
 | 10 | <a href="https://github.com/gdarko"><img src="https://avatars.githubusercontent.com/u/5760249?s=48" width="24" height="24" alt=""></a> [gdarko](https://github.com/gdarko)<br><sub>Darko Gjorgjijoski</sub> | **727** | 2,328 | 0d | -50% | 21 | 121 | · | ▂▃▂▆▂▃▄▅█▅▃▂ |
@@ -151,9 +151,10 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/davorminchorov"><img src="https://avatars.githubusercontent.com/u/6518995?s=48" width="24" height="24" alt=""></a> [davorminchorov](https://github.com/davorminchorov)<br><sub>Davor Minchorov</sub> | **713 <sub>76.1%</sub>** | ▁▁▂▂▁▂▂▂▃▃█▃ |
 | 2 | <a href="https://github.com/bor0"><img src="https://avatars.githubusercontent.com/u/1620929?s=48" width="24" height="24" alt=""></a> [bor0](https://github.com/bor0)<br><sub>Boro Sitnikovski</sub> | **382 <sub>80.1%</sub>** | ▄▆█▇▄▅▃▄▆▆▇▆ |
-| 3 | <a href="https://github.com/tino097"><img src="https://avatars.githubusercontent.com/u/2707446?s=48" width="24" height="24" alt=""></a> [tino097](https://github.com/tino097)<br><sub>Konstantin Sivakov</sub> | **179 <sub>7.7%</sub>** | ▂▃▄█▇▅▃▃▆▅▇▄ |
-| 4 | <a href="https://github.com/martinmitrevski"><img src="https://avatars.githubusercontent.com/u/2971717?s=48" width="24" height="24" alt=""></a> [martinmitrevski](https://github.com/martinmitrevski)<br><sub>Martin Mitrevski</sub> | **170 <sub>22.5%</sub>** | ▂▃▃▃▂▃▂▃▂▃▇█ |
-| 5 | <a href="https://github.com/ZoranPandovski"><img src="https://avatars.githubusercontent.com/u/7192539?s=48" width="24" height="24" alt=""></a> [ZoranPandovski](https://github.com/ZoranPandovski)<br><sub>Zoran Pandovski</sub> | **18 <sub>1.8%</sub>** | ▁▂▂▆▄▅▃▆▇▅██ |
+| 3 | <a href="https://github.com/ivasilov"><img src="https://avatars.githubusercontent.com/u/568291?s=48" width="24" height="24" alt=""></a> [ivasilov](https://github.com/ivasilov)<br><sub>Ivan Vasilov</sub> | **195 <sub>11%</sub>** | ▄▅▅▆▃▆▆▅▆█▇▇ |
+| 4 | <a href="https://github.com/tino097"><img src="https://avatars.githubusercontent.com/u/2707446?s=48" width="24" height="24" alt=""></a> [tino097](https://github.com/tino097)<br><sub>Konstantin Sivakov</sub> | **179 <sub>7.7%</sub>** | ▂▃▄█▇▅▃▃▆▅▇▄ |
+| 5 | <a href="https://github.com/martinmitrevski"><img src="https://avatars.githubusercontent.com/u/2971717?s=48" width="24" height="24" alt=""></a> [martinmitrevski](https://github.com/martinmitrevski)<br><sub>Martin Mitrevski</sub> | **170 <sub>22.5%</sub>** | ▂▃▃▃▂▃▂▃▂▃▇█ |
+| 6 | <a href="https://github.com/ZoranPandovski"><img src="https://avatars.githubusercontent.com/u/7192539?s=48" width="24" height="24" alt=""></a> [ZoranPandovski](https://github.com/ZoranPandovski)<br><sub>Zoran Pandovski</sub> | **18 <sub>1.8%</sub>** | ▁▂▂▆▄▅▃▆▇▅██ |
 
 </details>
 
