@@ -2,5 +2,31 @@
   "candidatesPerCountry": 100,
   "pageSize": 10,
   "claudeQuery": "\"noreply@anthropic.com\"",
-  "searchIntervalMs": 2600
+  "searchIntervalMs": 3000,
+  "first": [
+    "nepal",
+    "japan",
+    "germany",
+    "nigeria",
+    "united-states",
+    "india",
+    "united-kingdom",
+    "netherlands",
+    "spain",
+    "italy",
+    "poland",
+    "indonesia",
+    "pakistan",
+    "south-korea",
+    "switzerland",
+    "sweden",
+    "kenya",
+    "mexico",
+    "vietnam",
+    "singapore",
+    "ukraine",
+    "turkiye",
+    "south-africa",
+    "egypt"
+  ]
 }

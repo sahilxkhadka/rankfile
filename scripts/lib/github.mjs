@@ -18,12 +18,12 @@ export class GitHub {
     await sleep(ms);
   }
 
-  async waitForLimit(response) {
+  async waitForLimit(response, what) {
     const retryAfter = Number(response.headers.get('retry-after'));
     const reset = Number(response.headers.get('x-ratelimit-reset')) * 1000 - Date.now();
     const empty = response.headers.get('x-ratelimit-remaining') === '0';
     const wait = retryAfter ? retryAfter * 1000 : empty ? Math.max(reset, 0) + 2000 : 60_000;
-    console.log(`  rate limited, waiting ${Math.round(wait / 1000)}s`);
+    console.log(`  ${what} rate limited, waiting ${Math.round(wait / 1000)}s`);
     await this.pause(wait);
   }
 
@@ -46,7 +46,7 @@ export class GitHub {
       const body = await response.json().catch(() => null);
       const limited = response.status === 429 || response.status === 403 || body?.errors?.some((e) => e.type === 'RATE_LIMITED');
       if (limited) {
-        await this.waitForLimit(response);
+        await this.waitForLimit(response, 'rankings');
         continue;
       }
       if (body?.data && !body.errors) return body.data;
@@ -64,7 +64,7 @@ export class GitHub {
       if (response?.ok) return (await response.json()).total_count;
       if (response?.status === 422) return null; // GitHub can't search this account's commits
       if (response?.status === 403 || response?.status === 429) {
-        await this.waitForLimit(response);
+        await this.waitForLimit(response, 'commit search');
         continue;
       }
       if (attempt >= 3) return null;
