@@ -65,6 +65,7 @@ async function collectCountry(country, visitors = []) {
   let seen = 0;
   let developers = 0;
   let size = settings.pageSize;
+  let smallUntil = 0;
   let skipped = 0;
   while (seen < settings.candidatesPerCountry) {
     if (github.timeLeft < 5000) throw new OutOfTime();
@@ -74,7 +75,9 @@ async function collectCountry(country, visitors = []) {
     } catch (error) {
       if (error instanceof OutOfTime || /401/.test(error.message)) throw error;
       if (size > 1) {
-        size = size > 3 ? 3 : 1; // one very busy account can time out a whole page
+        // One very busy account can time out a whole page. Go in small steps until past it.
+        smallUntil = Math.max(smallUntil, seen + size);
+        size = size > 3 ? 3 : 1;
         continue;
       }
       if (++skipped > 5) throw error;
@@ -87,7 +90,7 @@ async function collectCountry(country, visitors = []) {
     }
     if (!page.pageInfo.hasNextPage) break;
     after = page.pageInfo.endCursor;
-    if (size < settings.pageSize && seen % settings.pageSize === 0) size = settings.pageSize;
+    if (seen >= smallUntil) size = settings.pageSize;
   }
   if (rows.length === 0) throw new Error('no one found');
   const entryFollowers = Math.min(...rows.map((r) => r.followers));
@@ -169,16 +172,22 @@ async function collectRankings() {
     // A guest's country goes first, so that joining shows up on the next run.
     const waiting = (c) => (visitors.get(c.slug) ?? []).some((v) => !loadCountry(c.slug)?.users.some((u) => u.login === v.login));
     if (!only) queue.unshift(...countries.filter((c) => waiting(c) && !queue.includes(c)));
-    for (const country of queue) {
-      try {
-        await collectCountry(country, visitors.get(country.slug));
-        failures = 0;
-      } catch (error) {
-        if (error instanceof OutOfTime || /401/.test(error.message)) throw error;
-        console.log(`${country.name}: failed, keeping the last version (${error.message})`);
-        if (++failures >= 5) throw new Error('Five countries failed in a row, stopping.');
+    const worker = async () => {
+      for (let country = queue.shift(); country; country = queue.shift()) {
+        try {
+          await collectCountry(country, visitors.get(country.slug));
+          failures = 0;
+        } catch (error) {
+          if (error instanceof OutOfTime || /401/.test(error.message)) throw error;
+          console.log(`${country.name}: failed, keeping the last version (${error.message})`);
+          if (++failures >= 5) throw new Error('Five countries failed in a row, stopping.');
+        }
       }
-    }
+    };
+    // Two at a time. More would run into GitHub's limit on query time per minute.
+    const results = await Promise.allSettled([worker(), worker()]);
+    const failed = results.find((r) => r.status === 'rejected' && !(r.reason instanceof OutOfTime)) ?? results.find((r) => r.status === 'rejected');
+    if (failed) throw failed.reason;
   } finally {
     collecting = false;
   }
