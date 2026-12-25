@@ -55,7 +55,8 @@ export function parseCalendar(calendar) {
   return {
     weeks: calendar.weeks.map((week) => sum(week.contributionDays.map((day) => day.contributionCount))),
     weekdays,
-    activeDays: days.filter((count) => count > 0).length,
+    // The calendar rounds up to whole weeks, so count the last 365 days only.
+    activeDays: days.slice(-365).filter((count) => count > 0).length,
     streak: current,
     longestStreak: longest,
     momentum: momentum(days),

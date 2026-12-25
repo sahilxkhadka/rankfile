@@ -74,7 +74,7 @@ h1, h2 { font-weight: 900; line-height: 0.95; letter-spacing: -0.035em; text-wra
 .window { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; perspective: 1200px; }
 .opening { position: absolute; left: var(--gutter); bottom: clamp(32px, 9vh, 100px); max-width: min(1000px, 88vw); pointer-events: none; }
 .opening > * { pointer-events: auto; }
-.opening h1 { font-size: clamp(3.1rem, 8.8vw, 9rem); line-height: 0.86; letter-spacing: -0.055em; pointer-events: none; }
+.opening h1 { font-size: clamp(2.6rem, min(8.8vw, 14vh), 9rem); line-height: 0.86; letter-spacing: -0.055em; pointer-events: none; }
 .opening h1, .opening p, .arrival h1, .arrival p { -webkit-text-stroke: 0.2em var(--stage); paint-order: stroke fill; stroke-linejoin: round; }
 .opening h1, .arrival h1 { -webkit-text-stroke-width: 0.13em; }
 .opening h1 em { display: block; overflow: hidden; font-style: normal; padding: 0.1em 0.06em 0.02em 0; }
