@@ -2,7 +2,7 @@
 
 100 ranked out of 16,141 developers who list Ecuador on GitHub. Entry needs about 55 followers. Updated 2026-12-25.
 
-6 of the 8 people checked so far published commits co-authored with Claude in the past year.
+7 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/statick88"><img src="https://avatars.githubusercontent.com/u/4395506?s=48" width="24" height="24" alt=""></a> [statick88](https://github.com/statick88)<br><sub>Diego Medardo Saavedra García</sub> | **751** | 3,131 | 1d | +177% | 0 | 83 | 3 <sub>0.1%</sub> | ▂▃▃▃▂▅▃▃▂▅█▆ |
 | 7 | <a href="https://github.com/vargasjona"><img src="https://avatars.githubusercontent.com/u/23468720?s=48" width="24" height="24" alt=""></a> [vargasjona](https://github.com/vargasjona)<br><sub>Jonathan Vargas</sub> | **745** | 1,026 | 27d | +410% | 0 | 87 | 162 <sub>10.7%</sub> | ▁▂▂▂▂▂▁▁▃▃█▇ |
 | 8 | <a href="https://github.com/stsewd"><img src="https://avatars.githubusercontent.com/u/4975310?s=48" width="24" height="24" alt=""></a> [stsewd](https://github.com/stsewd)<br><sub>Santos Gallegos</sub> | **740** | 799 | 0d | +19% | 263 | 542 | 42 <sub>11.9%</sub> | ▂█▅▆▃▇▄▃▃▃▆▃ |
-| 9 | <a href="https://github.com/sauljabin"><img src="https://avatars.githubusercontent.com/u/5039802?s=48" width="24" height="24" alt=""></a> [sauljabin](https://github.com/sauljabin)<br><sub>Saúl Piña</sub> | **739** | 1,093 | 0d | -6% | 72 | 102 | · | ▁▂▂▂▂▄▃▁█▅▄▂ |
+| 9 | <a href="https://github.com/sauljabin"><img src="https://avatars.githubusercontent.com/u/5039802?s=48" width="24" height="24" alt=""></a> [sauljabin](https://github.com/sauljabin)<br><sub>Saúl Piña</sub> | **739** | 1,093 | 0d | -6% | 72 | 102 | 2 <sub>0.3%</sub> | ▁▂▂▂▂▄▃▁█▅▄▂ |
 | 10 | <a href="https://github.com/cristofima"><img src="https://avatars.githubusercontent.com/u/19628355?s=48" width="24" height="24" alt=""></a> [cristofima](https://github.com/cristofima)<br><sub>Cristopher Coronado</sub> | **712** | 1,690 | 7d | +86% | 0 | 77 | · | ▃▂▃▁▃▆▅▂▂█▂▅ |
 | 11 | <a href="https://github.com/devrchancay"><img src="https://avatars.githubusercontent.com/u/4138285?s=48" width="24" height="24" alt=""></a> [devrchancay](https://github.com/devrchancay)<br><sub>Ramón Chancay Ortega </sub> | **685** | 358 | 32d | +34% | 0 | 109 | · | ▁▃▅█▅▄▃▂▅▄▃▅ |
 | 12 | <a href="https://github.com/ronnypro1"><img src="https://avatars.githubusercontent.com/u/77854490?s=48" width="24" height="24" alt=""></a> [ronnypro1](https://github.com/ronnypro1)<br><sub>RN&#95;ny</sub> | **658** | 264 | 0d | +34% | 0 | 69 | · | ▄███▄▃▂▂▃▂▃▄ |
@@ -154,6 +154,7 @@
 | 3 | <a href="https://github.com/GianniCarlo"><img src="https://avatars.githubusercontent.com/u/14112819?s=48" width="24" height="24" alt=""></a> [GianniCarlo](https://github.com/GianniCarlo)<br><sub>Gianni Carlo</sub> | **87 <sub>5.5%</sub>** | ▁▂▂▃▂▂▄▃▅▆█▂ |
 | 4 | <a href="https://github.com/stsewd"><img src="https://avatars.githubusercontent.com/u/4975310?s=48" width="24" height="24" alt=""></a> [stsewd](https://github.com/stsewd)<br><sub>Santos Gallegos</sub> | **42 <sub>11.9%</sub>** | ▂█▅▆▃▇▄▃▃▃▆▃ |
 | 5 | <a href="https://github.com/statick88"><img src="https://avatars.githubusercontent.com/u/4395506?s=48" width="24" height="24" alt=""></a> [statick88](https://github.com/statick88)<br><sub>Diego Medardo Saavedra García</sub> | **3 <sub>0.1%</sub>** | ▂▃▃▃▂▅▃▃▂▅█▆ |
+| 6 | <a href="https://github.com/sauljabin"><img src="https://avatars.githubusercontent.com/u/5039802?s=48" width="24" height="24" alt=""></a> [sauljabin](https://github.com/sauljabin)<br><sub>Saúl Piña</sub> | **2 <sub>0.3%</sub>** | ▁▂▂▂▂▄▃▁█▅▄▂ |
 
 </details>
 

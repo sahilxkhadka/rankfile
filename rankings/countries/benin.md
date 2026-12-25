@@ -2,7 +2,7 @@
 
 100 ranked out of 2,722 developers who list Benin on GitHub. Entry needs about 33 followers. Updated 2026-12-25.
 
-6 of the 8 people checked so far published commits co-authored with Claude in the past year.
+7 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/wilfriedago"><img src="https://avatars.githubusercontent.com/u/68906789?s=48" width="24" height="24" alt=""></a> [wilfriedago](https://github.com/wilfriedago)<br><sub>Wilfried AGO</sub> | **680** | 813 | 3d | -4% | 5 | 39 | 265 <sub>38.1%</sub> | ▁▃▂▂▁▄▆▄▄▂█▃ |
 | 7 | <a href="https://github.com/tonyedgal"><img src="https://avatars.githubusercontent.com/u/78075405?s=48" width="24" height="24" alt=""></a> [tonyedgal](https://github.com/tonyedgal)<br><sub>Tony Edgal</sub> | **641** | 1,250 | 55d | +195% | 11 | 33 | 0 | ▁▂▂▁▁▁▂▃▃▄█▅ |
 | 8 | <a href="https://github.com/Marcellin752"><img src="https://avatars.githubusercontent.com/u/234269276?s=48" width="24" height="24" alt=""></a> [Marcellin752](https://github.com/Marcellin752)<br><sub>Ipamma Marcellin SAMBIENI</sub> | **637** | 309 | 2d | -69% | 0 | 55 | 0 | ▂▂▄▃▃▂▄█▅▂▃▂ |
-| 9 | <a href="https://github.com/tcisse"><img src="https://avatars.githubusercontent.com/u/97899569?s=48" width="24" height="24" alt=""></a> [tcisse](https://github.com/tcisse)<br><sub>AMIDOU Cissé</sub> | **624** | 171 | 118d | +133% | 0 | 33 | · | ▁▂▁▂▂▃▂▄▅█▆▇ |
+| 9 | <a href="https://github.com/tcisse"><img src="https://avatars.githubusercontent.com/u/97899569?s=48" width="24" height="24" alt=""></a> [tcisse](https://github.com/tcisse)<br><sub>AMIDOU Cissé</sub> | **624** | 171 | 118d | +133% | 0 | 33 | 4 <sub>3.1%</sub> | ▁▂▁▂▂▃▂▄▅█▆▇ |
 | 10 | <a href="https://github.com/Khaliq12345"><img src="https://avatars.githubusercontent.com/u/74500514?s=48" width="24" height="24" alt=""></a> [Khaliq12345](https://github.com/Khaliq12345)<br><sub>Khaliq Salawou</sub> | **616** | 506 | 0d | -56% | 1 | 41 | · | ▅▆█▄█▆▅▂▆▃▂▂ |
 | 11 | <a href="https://github.com/ChafikHadjAbdouRazack"><img src="https://avatars.githubusercontent.com/u/24951221?s=48" width="24" height="24" alt=""></a> [ChafikHadjAbdouRazack](https://github.com/ChafikHadjAbdouRazack)<br><sub>Chafik HADJ ABDOU RAZACK</sub> | **610** | 255 | 14d | +462% | 0 | 113 | · | ▃▆▅▅▁▂▂▁▂▂▃█ |
 | 12 | <a href="https://github.com/treasure567"><img src="https://avatars.githubusercontent.com/u/52765128?s=48" width="24" height="24" alt=""></a> [treasure567](https://github.com/treasure567)<br><sub>Treasure Uvietobore</sub> | **610** | 224 | 68d | +257% | 0 | 116 | · | ▃▅▆█▇▆▁▂▂▂▅▄ |
@@ -154,7 +154,8 @@
 | 3 | <a href="https://github.com/koladev32"><img src="https://avatars.githubusercontent.com/u/32314456?s=48" width="24" height="24" alt=""></a> [koladev32](https://github.com/koladev32)<br><sub>Mangabo  Kolawole</sub> | **35 <sub>8.9%</sub>** | ▁▁▁▁▁▁▁▂▁▃█▅ |
 | 4 | <a href="https://github.com/Tednoob17"><img src="https://avatars.githubusercontent.com/u/93818186?s=48" width="24" height="24" alt=""></a> [Tednoob17](https://github.com/Tednoob17)<br><sub>Tedsig42</sub> | **9 <sub>0.5%</sub>** | ▁▂▂▂▂▂▇█▅▃▇▁ |
 | 5 | <a href="https://github.com/1i0ne1"><img src="https://avatars.githubusercontent.com/u/71542962?s=48" width="24" height="24" alt=""></a> [1i0ne1](https://github.com/1i0ne1)<br><sub>Lionel SISSO</sub> | **4 <sub>0.1%</sub>** | ▁▂▄▄▂▄▃█▆▂▂▂ |
-| 6 | <a href="https://github.com/devalade"><img src="https://avatars.githubusercontent.com/u/74435372?s=48" width="24" height="24" alt=""></a> [devalade](https://github.com/devalade)<br><sub>Alade YESSOUFOU</sub> | **1 <sub>0.1%</sub>** | ▃▅▄█▅▄█▆▇▆▄▇ |
+| 6 | <a href="https://github.com/tcisse"><img src="https://avatars.githubusercontent.com/u/97899569?s=48" width="24" height="24" alt=""></a> [tcisse](https://github.com/tcisse)<br><sub>AMIDOU Cissé</sub> | **4 <sub>3.1%</sub>** | ▁▂▁▂▂▃▂▄▅█▆▇ |
+| 7 | <a href="https://github.com/devalade"><img src="https://avatars.githubusercontent.com/u/74435372?s=48" width="24" height="24" alt=""></a> [devalade](https://github.com/devalade)<br><sub>Alade YESSOUFOU</sub> | **1 <sub>0.1%</sub>** | ▃▅▄█▅▄█▆▇▆▄▇ |
 
 </details>
 

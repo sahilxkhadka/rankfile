@@ -2,7 +2,7 @@
 
 100 ranked out of 1,980 developers who list Bahrain on GitHub. Entry needs about 11 followers. Updated 2026-12-25.
 
-6 of the 8 people checked so far published commits co-authored with Claude in the past year.
+7 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/xCuzSkillz"><img src="https://avatars.githubusercontent.com/u/56883100?s=48" width="24" height="24" alt=""></a> [xCuzSkillz](https://github.com/xCuzSkillz)<br><sub>Ali M.</sub> | **657** | 293 | 64d | +25% | 11 | 61 | 23 <sub>11%</sub> | ▂▂▂▁▁▂▃▅█▅▆█ |
 | 7 | <a href="https://github.com/ExTBH"><img src="https://avatars.githubusercontent.com/u/84900328?s=48" width="24" height="24" alt=""></a> [ExTBH](https://github.com/ExTBH)<br><sub>Natheer Radhi</sub> | **653** | 169 | 13d | +265% | 0 | 108 | 57 <sub>42.5%</sub> | ▃▂▂▃▂▃▂▂▂▄█▄ |
 | 8 | <a href="https://github.com/fatema-maitham"><img src="https://avatars.githubusercontent.com/u/214379854?s=48" width="24" height="24" alt=""></a> [fatema-maitham](https://github.com/fatema-maitham)<br><sub>Fatema Maitham</sub> | **647** | 2,668 | 0d | -13% | 0 | 32 | 0 | ▁▁▂▄██▂▃▆█▁▁ |
-| 9 | <a href="https://github.com/Kwaddo"><img src="https://avatars.githubusercontent.com/u/139044444?s=48" width="24" height="24" alt=""></a> [Kwaddo](https://github.com/Kwaddo)<br><sub>Quad</sub> | **633** | 961 | 0d | +71% | 1 | 13 | · | ▁▁▂▁▁▃▃▂▆▆█▃ |
+| 9 | <a href="https://github.com/Kwaddo"><img src="https://avatars.githubusercontent.com/u/139044444?s=48" width="24" height="24" alt=""></a> [Kwaddo](https://github.com/Kwaddo)<br><sub>Quad</sub> | **633** | 961 | 0d | +71% | 1 | 13 | 3 <sub>0.5%</sub> | ▁▁▂▁▁▃▃▂▆▆█▃ |
 | 10 | <a href="https://github.com/eslam-allam"><img src="https://avatars.githubusercontent.com/u/86079760?s=48" width="24" height="24" alt=""></a> [eslam-allam](https://github.com/eslam-allam)<br><sub>Eslam Allam</sub> | **598** | 783 | 0d | +404% | 0 | 12 | · | ▂▂▂▅▄▃▂▂▁▃█▁ |
 | 11 | <a href="https://github.com/halalgami"><img src="https://avatars.githubusercontent.com/u/136950?s=48" width="24" height="24" alt=""></a> [halalgami](https://github.com/halalgami)<br><sub>Algam</sub> | **579** | 330 | 1d | +114% | 0 | 15 | · | ▁▁▁▂▂▂▃▂▅▆█▄ |
 | 12 | <a href="https://github.com/amali01"><img src="https://avatars.githubusercontent.com/u/140966242?s=48" width="24" height="24" alt=""></a> [amali01](https://github.com/amali01)<br><sub>Amjad Ali</sub> | **559** | 352 | 0d | +140% | 1 | 25 | · | ▁▁▁▂▂▁▂▂▄▆█▂ |
@@ -155,6 +155,7 @@
 | 4 | <a href="https://github.com/FnrDev"><img src="https://avatars.githubusercontent.com/u/53066189?s=48" width="24" height="24" alt=""></a> [FnrDev](https://github.com/FnrDev)<br><sub>Ahmed</sub> | **13 <sub>2.6%</sub>** | ▄▂▃▇▂▆▆▅▃▃▅█ |
 | 5 | <a href="https://github.com/aldoyh"><img src="https://avatars.githubusercontent.com/u/5215449?s=48" width="24" height="24" alt=""></a> [aldoyh](https://github.com/aldoyh)<br><sub>Hasan AlDoy</sub> | **8 <sub>0.9%</sub>** | ▂▃▂▄▃█▂▂▃▃▃▃ |
 | 6 | <a href="https://github.com/fairbird"><img src="https://avatars.githubusercontent.com/u/1761779?s=48" width="24" height="24" alt=""></a> [fairbird](https://github.com/fairbird)<br><sub>RAED</sub> | **4 <sub>0.1%</sub>** | ▅▆▅▆▄▅▅█▇▇▇▇ |
+| 7 | <a href="https://github.com/Kwaddo"><img src="https://avatars.githubusercontent.com/u/139044444?s=48" width="24" height="24" alt=""></a> [Kwaddo](https://github.com/Kwaddo)<br><sub>Quad</sub> | **3 <sub>0.5%</sub>** | ▁▁▂▁▁▃▃▂▆▆█▃ |
 
 </details>
 

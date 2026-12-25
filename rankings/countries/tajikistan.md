@@ -2,7 +2,7 @@
 
 100 ranked out of 1,949 developers who list Tajikistan on GitHub. Entry needs about 27 followers. Updated 2026-12-25.
 
-4 of the 7 people checked so far published commits co-authored with Claude in the past year.
+5 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/sr-44"><img src="https://avatars.githubusercontent.com/u/128609088?s=48" width="24" height="24" alt=""></a> [sr-44](https://github.com/sr-44)<br><sub>Shahrom</sub> | **567** | 134 | 35d | +176% | 1 | 33 | 0 | ▂▂▂▂▂▂▂▂▃▃▄█ |
 | 6 | <a href="https://github.com/itsisoev"><img src="https://avatars.githubusercontent.com/u/100797336?s=48" width="24" height="24" alt=""></a> [itsisoev](https://github.com/itsisoev)<br><sub>Daler</sub> | **554** | 155 | 6d | -16% | 0 | 32 | 0 | ▁▅▃▃▃▄▃▄█▅▂▅ |
 | 7 | <a href="https://github.com/Aidin78"><img src="https://avatars.githubusercontent.com/u/55242405?s=48" width="24" height="24" alt=""></a> [Aidin78](https://github.com/Aidin78)<br><sub>Aidin Sahebi</sub> | **553** | 579 | 0d | +92% | 0 | 97 | 158 <sub>28.2%</sub> | ▁▂▁▁▂▂▃▃▅▆█▃ |
-| 8 | <a href="https://github.com/faridun-dev"><img src="https://avatars.githubusercontent.com/u/121972180?s=48" width="24" height="24" alt=""></a> [faridun-dev](https://github.com/faridun-dev)<br><sub>Faridun Fatkhullozoda</sub> | **546** | 102 | 3d | +209% | 0 | 104 | · | ▂▃▄█▃▄▂▂▂▅▅▃ |
+| 8 | <a href="https://github.com/faridun-dev"><img src="https://avatars.githubusercontent.com/u/121972180?s=48" width="24" height="24" alt=""></a> [faridun-dev](https://github.com/faridun-dev)<br><sub>Faridun Fatkhullozoda</sub> | **546** | 102 | 3d | +209% | 0 | 104 | 5 <sub>6.8%</sub> | ▂▃▄█▃▄▂▂▂▅▅▃ |
 | 9 | <a href="https://github.com/bekov0004"><img src="https://avatars.githubusercontent.com/u/116736021?s=48" width="24" height="24" alt=""></a> [bekov0004](https://github.com/bekov0004)<br><sub>Bekov Anushevon</sub> | **532** | 1,023 | 10d | +166% | 0 | 29 | · | ▂▂▂▁▁▃▁▂▄▄█▄ |
 | 10 | <a href="https://github.com/dev-muhammad"><img src="https://avatars.githubusercontent.com/u/63408454?s=48" width="24" height="24" alt=""></a> [dev-muhammad](https://github.com/dev-muhammad)<br><sub>Muhammad Abdugafarov </sub> | **529** | 25 | 22d | +3% | 1 | 38 | · | ▃▄▄▃▃▅▇▆▇▇█▅ |
 | 11 | <a href="https://github.com/MrAghaei"><img src="https://avatars.githubusercontent.com/u/65438728?s=48" width="24" height="24" alt=""></a> [MrAghaei](https://github.com/MrAghaei)<br><sub>Mohammad Aghaei</sub> | **520** | 183 | 1d | -31% | 2 | 115 | · | ▂█▂▃▅▆▆▇▃▄▃▄ |
@@ -152,7 +152,8 @@
 | 1 | <a href="https://github.com/Aidin78"><img src="https://avatars.githubusercontent.com/u/55242405?s=48" width="24" height="24" alt=""></a> [Aidin78](https://github.com/Aidin78)<br><sub>Aidin Sahebi</sub> | **158 <sub>28.2%</sub>** | ▁▂▁▁▂▂▃▃▅▆█▃ |
 | 2 | <a href="https://github.com/Amsurur"><img src="https://avatars.githubusercontent.com/u/138652787?s=48" width="24" height="24" alt=""></a> [Amsurur](https://github.com/Amsurur)<br><sub>Muhammadsurur Abdulloev</sub> | **35 <sub>12.6%</sub>** | ▃▃▃▂▂█▆▄▄▅▅▇ |
 | 3 | <a href="https://github.com/veyxov"><img src="https://avatars.githubusercontent.com/u/78646870?s=48" width="24" height="24" alt=""></a> [veyxov](https://github.com/veyxov)<br><sub>Shekhov Ismoil</sub> | **7 <sub>0.5%</sub>** | ▂▂▂▃▄▇▆▃▃▃▆█ |
-| 4 | <a href="https://github.com/Bohirjon"><img src="https://avatars.githubusercontent.com/u/17494227?s=48" width="24" height="24" alt=""></a> [Bohirjon](https://github.com/Bohirjon)<br><sub>Bohirjon Akhmedov</sub> | **4 <sub>2.6%</sub>** | ▂▃▂▃▂▇▂▃▄▃█▇ |
+| 4 | <a href="https://github.com/faridun-dev"><img src="https://avatars.githubusercontent.com/u/121972180?s=48" width="24" height="24" alt=""></a> [faridun-dev](https://github.com/faridun-dev)<br><sub>Faridun Fatkhullozoda</sub> | **5 <sub>6.8%</sub>** | ▂▃▄█▃▄▂▂▂▅▅▃ |
+| 5 | <a href="https://github.com/Bohirjon"><img src="https://avatars.githubusercontent.com/u/17494227?s=48" width="24" height="24" alt=""></a> [Bohirjon](https://github.com/Bohirjon)<br><sub>Bohirjon Akhmedov</sub> | **4 <sub>2.6%</sub>** | ▂▃▂▃▂▇▂▃▄▃█▇ |
 
 </details>
 

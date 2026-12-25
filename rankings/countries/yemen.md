@@ -2,7 +2,7 @@
 
 100 ranked out of 3,578 developers who list Yemen on GitHub. Entry needs about 36 followers. Updated 2026-12-25.
 
-3 of the 7 people checked so far published commits co-authored with Claude in the past year.
+3 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/omaralalwi"><img src="https://avatars.githubusercontent.com/u/25439498?s=48" width="24" height="24" alt=""></a> [omaralalwi](https://github.com/omaralalwi)<br><sub>Omar Alalwi</sub> | **669** | 142 | 199d | +157% | 3 | 388 | 0 | ▁▂▂▂▂▃▂▄▃▄██ |
 | 6 | <a href="https://github.com/ahmed-aleryani"><img src="https://avatars.githubusercontent.com/u/14792877?s=48" width="24" height="24" alt=""></a> [ahmed-aleryani](https://github.com/ahmed-aleryani)<br><sub>Ahmed Aleryani</sub> | **660** | 307 | 6d | +420% | 2 | 62 | 4 <sub>3%</sub> | ▁▂▂▂▂▃▂▁▂▂▃█ |
 | 7 | <a href="https://github.com/WatheqAlshowaiter"><img src="https://avatars.githubusercontent.com/u/24838274?s=48" width="24" height="24" alt=""></a> [WatheqAlshowaiter](https://github.com/WatheqAlshowaiter)<br><sub>Watheq Alshowaiter</sub> | **652** | 194 | 12d | +121% | 1 | 409 | 2 <sub>1.5%</sub> | ▂▂▂▄▄▂▃▃▄▇█▅ |
-| 8 | <a href="https://github.com/w3ntao"><img src="https://avatars.githubusercontent.com/u/6308795?s=48" width="24" height="24" alt=""></a> [w3ntao](https://github.com/w3ntao)<br><sub>Wentao Liu</sub> | **647** | 1,508 | 5d | -53% | 0 | 39 | · | ▂▂▂▂▂▂▄█▇▂▄▄ |
+| 8 | <a href="https://github.com/w3ntao"><img src="https://avatars.githubusercontent.com/u/6308795?s=48" width="24" height="24" alt=""></a> [w3ntao](https://github.com/w3ntao)<br><sub>Wentao Liu</sub> | **647** | 1,508 | 5d | -53% | 0 | 39 | 0 | ▂▂▂▂▂▂▄█▇▂▄▄ |
 | 9 | <a href="https://github.com/aymanalhattami"><img src="https://avatars.githubusercontent.com/u/34315778?s=48" width="24" height="24" alt=""></a> [aymanalhattami](https://github.com/aymanalhattami)<br><sub>Ayman Alhattami</sub> | **646** | 104 | 2d | +26% | 5 | 132 | · | ▆█▅▆▃▄▃▄▅▄▇▃ |
 | 10 | <a href="https://github.com/MokarmDev"><img src="https://avatars.githubusercontent.com/u/139019058?s=48" width="24" height="24" alt=""></a> [MokarmDev](https://github.com/MokarmDev)<br><sub>Mokarm Mohammed</sub> | **621** | 289 | 0d | +90% | 0 | 47 | · | ▂▂▂▂▂▃▁▄▄▄█▃ |
 | 11 | <a href="https://github.com/AhmadHRai"><img src="https://avatars.githubusercontent.com/u/72130324?s=48" width="24" height="24" alt=""></a> [AhmadHRai](https://github.com/AhmadHRai)<br><sub>Ahmad Alrai</sub> | **613** | 546 | 0d | +68% | 0 | 411 | · | ▃▃▂▂▃▃▃▄▅▅██ |

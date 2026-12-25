@@ -2,7 +2,7 @@
 
 100 ranked out of 21,464 developers who list Uzbekistan on GitHub. Entry needs about 122 followers. Updated 2026-12-25.
 
-6 of the 7 people checked so far published commits co-authored with Claude in the past year.
+6 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/abbosch1k"><img src="https://avatars.githubusercontent.com/u/205307435?s=48" width="24" height="24" alt=""></a> [abbosch1k](https://github.com/abbosch1k)<br><sub>tasher</sub> | **644** | 2,961 | 0d | -48% | 0 | 160 | 0 | ▄█▆▇▅▇▆▆▅▄▅▁ |
 | 6 | <a href="https://github.com/aislam23"><img src="https://avatars.githubusercontent.com/u/20300261?s=48" width="24" height="24" alt=""></a> [aislam23](https://github.com/aislam23)<br><sub>Artem Islamov</sub> | **621** | 212 | 61d | +18% | 0 | 182 | 148 <sub>79.1%</sub> | ▁▂▂▂▂▃▃▄█▆▆▅ |
 | 7 | <a href="https://github.com/azamjonbro"><img src="https://avatars.githubusercontent.com/u/110798985?s=48" width="24" height="24" alt=""></a> [azamjonbro](https://github.com/azamjonbro)<br><sub>Azamjon Abdullayev</sub> | **614** | 1,677 | 0d | -93% | 7 | 127 | 351 <sub>23.1%</sub> | ▂▂▁▃▁▂▅▄█▁▁▁ |
-| 8 | <a href="https://github.com/Fayzimurod"><img src="https://avatars.githubusercontent.com/u/194051402?s=48" width="24" height="24" alt=""></a> [Fayzimurod](https://github.com/Fayzimurod)<br><sub>Dodgy</sub> | **612** | 6,361 | 2d | +29% | 0 | 191 | · | ▁█▁▁▁▁▁▁▁▁▁▁ |
+| 8 | <a href="https://github.com/Fayzimurod"><img src="https://avatars.githubusercontent.com/u/194051402?s=48" width="24" height="24" alt=""></a> [Fayzimurod](https://github.com/Fayzimurod)<br><sub>Dodgy</sub> | **612** | 6,361 | 2d | +29% | 0 | 191 | 0 | ▁█▁▁▁▁▁▁▁▁▁▁ |
 | 9 | <a href="https://github.com/vyacheslavhere"><img src="https://avatars.githubusercontent.com/u/91011801?s=48" width="24" height="24" alt=""></a> [vyacheslavhere](https://github.com/vyacheslavhere)<br><sub>Vyacheslav</sub> | **607** | 1,005 | 1d | -9% | 17 | 142 | · | ▃█▄▂▂▂▂▁▂▁▁▂ |
 | 10 | <a href="https://github.com/bexgboost"><img src="https://avatars.githubusercontent.com/u/56342698?s=48" width="24" height="24" alt=""></a> [bexgboost](https://github.com/bexgboost)<br><sub>Bex Tuychiev</sub> | **593** | 203 | 5d | +25% | 0 | 230 | · | ▂▄██▅▃▂▂▄▂▃▄ |
 | 11 | <a href="https://github.com/ibragimov-owner"><img src="https://avatars.githubusercontent.com/u/233426522?s=48" width="24" height="24" alt=""></a> [ibragimov-owner](https://github.com/ibragimov-owner)<br><sub>Ibragimov Muhammadali</sub> | **583** | 54 | 370d | 0% | 0 | 254 | · | ▅▆▅█▇█▇▇█▇█▆ |

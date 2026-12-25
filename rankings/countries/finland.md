@@ -2,7 +2,7 @@
 
 100 ranked out of 43,852 developers who list Finland on GitHub. Entry needs about 321 followers. Updated 2026-12-25.
 
-4 of the 8 people checked so far published commits co-authored with Claude in the past year.
+4 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/aloctavodia"><img src="https://avatars.githubusercontent.com/u/1338958?s=48" width="24" height="24" alt=""></a> [aloctavodia](https://github.com/aloctavodia)<br><sub>Osvaldo A Martin</sub> | **861** | 1,744 | 0d | +21% | 380 | 685 | 0 | ▃▆▄▅▄▆▄▄█▅▇█ |
 | 7 | <a href="https://github.com/lahma"><img src="https://avatars.githubusercontent.com/u/171892?s=48" width="24" height="24" alt=""></a> [lahma](https://github.com/lahma)<br><sub>Marko Lahma</sub> | **861** | 10,387 | 7d | +7% | 267 | 385 | 5,572 <sub>93.7%</sub> | ▁▁▂▂▁▁▂▅█▃▅▇ |
 | 8 | <a href="https://github.com/skx"><img src="https://avatars.githubusercontent.com/u/735291?s=48" width="24" height="24" alt=""></a> [skx](https://github.com/skx)<br><sub>Steve Kemp</sub> | **856** | 2,789 | 0d | -68% | 0 | 507 | 0 | ▁▁▄▂▄██▂▂▂▂▂ |
-| 9 | <a href="https://github.com/nikohoffren"><img src="https://avatars.githubusercontent.com/u/82566656?s=48" width="24" height="24" alt=""></a> [nikohoffren](https://github.com/nikohoffren)<br><sub>Niko Hoffrén</sub> | **854** | 3,691 | 6d | +10% | 736 | 647 | · | ▆▆▇▇█▆▆▆▅▆▅▇ |
+| 9 | <a href="https://github.com/nikohoffren"><img src="https://avatars.githubusercontent.com/u/82566656?s=48" width="24" height="24" alt=""></a> [nikohoffren](https://github.com/nikohoffren)<br><sub>Niko Hoffrén</sub> | **854** | 3,691 | 6d | +10% | 736 | 647 | 0 | ▆▆▇▇█▆▆▆▅▆▅▇ |
 | 10 | <a href="https://github.com/akheron"><img src="https://avatars.githubusercontent.com/u/70927?s=48" width="24" height="24" alt=""></a> [akheron](https://github.com/akheron)<br><sub>Petri Lehtinen</sub> | **848** | 2,386 | 0d | +79% | 239 | 523 | · | ▃█▇▆▆▅▂▃▅▆▅▅ |
 | 11 | <a href="https://github.com/bebraw"><img src="https://avatars.githubusercontent.com/u/166921?s=48" width="24" height="24" alt=""></a> [bebraw](https://github.com/bebraw)<br><sub>Juho Vepsäläinen</sub> | **848** | 7,330 | 4d | -63% | 0 | 2,227 | · | ▁▂▁▇█▆▆▆▅▂▃▃ |
 | 12 | <a href="https://github.com/akx"><img src="https://avatars.githubusercontent.com/u/58669?s=48" width="24" height="24" alt=""></a> [akx](https://github.com/akx)<br><sub>Aarni Koskela</sub> | **841** | 1,710 | 40d | +17% | 245 | 540 | · | ▂▃▄▄▂▆▆▅▅▃▇█ |

@@ -2,7 +2,7 @@
 
 100 ranked out of 5,023 developers who list Zimbabwe on GitHub. Entry needs about 35 followers. Updated 2026-12-25.
 
-7 of the 7 people checked so far published commits co-authored with Claude in the past year.
+8 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/codewithkin"><img src="https://avatars.githubusercontent.com/u/125105023?s=48" width="24" height="24" alt=""></a> [codewithkin](https://github.com/codewithkin)<br><sub>Kin Leon Zinzombe</sub> | **760** | 9,728 | 0d | -59% | 0 | 61 | 1,317 <sub>13.4%</sub> | █▅▄▃▆▇▄▅█▆▂▁ |
 | 6 | <a href="https://github.com/tate2301"><img src="https://avatars.githubusercontent.com/u/16937098?s=48" width="24" height="24" alt=""></a> [tate2301](https://github.com/tate2301)<br><sub>Atipamara</sub> | **739** | 3,010 | 1d | -17% | 1 | 45 | 701 <sub>28.3%</sub> | ▂▃▅▅▃▃▂▄█▇▂▃ |
 | 7 | <a href="https://github.com/fariraimasocha"><img src="https://avatars.githubusercontent.com/u/114150009?s=48" width="24" height="24" alt=""></a> [fariraimasocha](https://github.com/fariraimasocha)<br><sub>Farirai Masocha</sub> | **732** | 948 | 6d | +10% | 1 | 99 | 377 <sub>56.9%</sub> | ▇▆█▇▅▃▃▃▄▃▄▃ |
-| 8 | <a href="https://github.com/sehmaluva"><img src="https://avatars.githubusercontent.com/u/136622726?s=48" width="24" height="24" alt=""></a> [sehmaluva](https://github.com/sehmaluva)<br><sub>Malvin T. Machingura</sub> | **724** | 921 | 3d | +34% | 189 | 1,304 | · | ▃▅▅█▄▅▃▃▅▅▆▄ |
+| 8 | <a href="https://github.com/sehmaluva"><img src="https://avatars.githubusercontent.com/u/136622726?s=48" width="24" height="24" alt=""></a> [sehmaluva](https://github.com/sehmaluva)<br><sub>Malvin T. Machingura</sub> | **724** | 921 | 3d | +34% | 189 | 1,304 | 1 <sub>0.2%</sub> | ▃▅▅█▄▅▃▃▅▅▆▄ |
 | 9 | <a href="https://github.com/phoscoder"><img src="https://avatars.githubusercontent.com/u/42911769?s=48" width="24" height="24" alt=""></a> [phoscoder](https://github.com/phoscoder)<br><sub>Victor Phos</sub> | **707** | 920 | 13d | +49% | 0 | 59 | · | ▄▄▂▃▂▄▄▄▇██▆ |
 | 10 | <a href="https://github.com/DonnC"><img src="https://avatars.githubusercontent.com/u/47761288?s=48" width="24" height="24" alt=""></a> [DonnC](https://github.com/DonnC)<br><sub>Donald Chinhuru</sub> | **688** | 1,236 | 0d | +640% | 0 | 168 | · | ▁▂▃▂▂▂▂▁▁▂█▅ |
 | 11 | <a href="https://github.com/farmhutsoftwareteam"><img src="https://avatars.githubusercontent.com/u/108745208?s=48" width="24" height="24" alt=""></a> [farmhutsoftwareteam](https://github.com/farmhutsoftwareteam)<br><sub>Munyaradzi Makosa</sub> | **688** | 646 | 4d | +105% | 0 | 46 | · | ▁▂▂▂▃▄▃▄▅▆██ |
@@ -156,6 +156,7 @@
 | 5 | <a href="https://github.com/zinyando"><img src="https://avatars.githubusercontent.com/u/806774?s=48" width="24" height="24" alt=""></a> [zinyando](https://github.com/zinyando)<br><sub>Lennex Zinyando</sub> | **15 <sub>0.6%</sub>** | ▂▆▇███▃▁▁▂▄▅ |
 | 6 | <a href="https://github.com/KumaloWilson"><img src="https://avatars.githubusercontent.com/u/121590986?s=48" width="24" height="24" alt=""></a> [KumaloWilson](https://github.com/KumaloWilson)<br><sub>Wilson Kumalo</sub> | **11 <sub>1.4%</sub>** | ▆▅▄▄█▄▃▃▂▂▇▃ |
 | 7 | <a href="https://github.com/PraiseTechzw"><img src="https://avatars.githubusercontent.com/u/156639155?s=48" width="24" height="24" alt=""></a> [PraiseTechzw](https://github.com/PraiseTechzw)<br><sub>Praise Masunga</sub> | **2 <sub>0.1%</sub>** | ▃█▄▆▃▂▂▃▄▅▆▃ |
+| 8 | <a href="https://github.com/sehmaluva"><img src="https://avatars.githubusercontent.com/u/136622726?s=48" width="24" height="24" alt=""></a> [sehmaluva](https://github.com/sehmaluva)<br><sub>Malvin T. Machingura</sub> | **1 <sub>0.2%</sub>** | ▃▅▅█▄▅▃▃▅▅▆▄ |
 
 </details>
 

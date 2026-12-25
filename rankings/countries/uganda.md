@@ -2,7 +2,7 @@
 
 100 ranked out of 11,114 developers who list Uganda on GitHub. Entry needs about 77 followers. Updated 2026-12-25.
 
-3 of the 7 people checked so far published commits co-authored with Claude in the past year.
+3 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/mozzy11"><img src="https://avatars.githubusercontent.com/u/29783151?s=48" width="24" height="24" alt=""></a> [mozzy11](https://github.com/mozzy11)<br><sub>Mutesasira Moses</sub> | **746** | 2,973 | 12d | +231% | 881 | 97 | 189 <sub>11.6%</sub> | ▁▂▂▂▂▂▂▂▃▄██ |
 | 6 | <a href="https://github.com/KubanjaElijahEldred"><img src="https://avatars.githubusercontent.com/u/185238919?s=48" width="24" height="24" alt=""></a> [KubanjaElijahEldred](https://github.com/KubanjaElijahEldred)<br><sub>KUBANJA ELIJAH ELDRED</sub> | **742** | 778 | 1d | -32% | 1 | 322 | 0 | ▁▂▂▁▂▃█▆▃▅▅▂ |
 | 7 | <a href="https://github.com/HassanBahati"><img src="https://avatars.githubusercontent.com/u/65954740?s=48" width="24" height="24" alt=""></a> [HassanBahati](https://github.com/HassanBahati)<br><sub>Hassan Bahati</sub> | **719** | 750 | 0d | -12% | 78 | 158 | 0 | ▄█▅▇▅▅▅▅▆▆▅▄ |
-| 8 | <a href="https://github.com/kallyas"><img src="https://avatars.githubusercontent.com/u/60466044?s=48" width="24" height="24" alt=""></a> [kallyas](https://github.com/kallyas)<br><sub>Iden</sub> | **707** | 1,270 | 4d | +33% | 0 | 183 | · | ▃█▆▇█▄▅▂▄▄▅▆ |
+| 8 | <a href="https://github.com/kallyas"><img src="https://avatars.githubusercontent.com/u/60466044?s=48" width="24" height="24" alt=""></a> [kallyas](https://github.com/kallyas)<br><sub>Iden</sub> | **707** | 1,270 | 4d | +33% | 0 | 183 | 0 | ▃█▆▇█▄▅▂▄▄▅▆ |
 | 9 | <a href="https://github.com/codebender828"><img src="https://avatars.githubusercontent.com/u/21237954?s=48" width="24" height="24" alt=""></a> [codebender828](https://github.com/codebender828)<br><sub>Jonathan Bakebwa</sub> | **705** | 172 | 7d | +29% | 56 | 591 | · | ▃▂▅▅▇█▄▄▄█▄▃ |
 | 10 | <a href="https://github.com/Hussseinkizz"><img src="https://avatars.githubusercontent.com/u/59565430?s=48" width="24" height="24" alt=""></a> [Hussseinkizz](https://github.com/Hussseinkizz)<br><sub>Hussein Kizz ★</sub> | **695** | 1,060 | 15d | -6% | 1 | 128 | · | ▂▃▃▃▃█▆▄▇▅▇▄ |
 | 11 | <a href="https://github.com/shawal-mbalire"><img src="https://avatars.githubusercontent.com/u/99623436?s=48" width="24" height="24" alt=""></a> [shawal-mbalire](https://github.com/shawal-mbalire)<br><sub>Shawal Mbalire</sub> | **695** | 803 | 5d | +34% | 1 | 109 | · | ▁▅▅▆▆▃▂▃█▄▄█ |

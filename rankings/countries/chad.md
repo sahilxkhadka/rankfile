@@ -2,7 +2,7 @@
 
 100 ranked out of 352 developers who list Chad on GitHub. Entry needs about 3 followers. Updated 2026-12-25.
 
-1 of the 8 people checked so far published commits co-authored with Claude in the past year.
+1 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/Abdelkerim516"><img src="https://avatars.githubusercontent.com/u/165716982?s=48" width="24" height="24" alt=""></a> [Abdelkerim516](https://github.com/Abdelkerim516)<br><sub>ABDEL&#95;ABBO</sub> | **277** | 42 | 0d | -8% | 0 | 124 | 0 | ▅█▃▃▆▂▁▅▅▁▆▂ |
 | 7 | <a href="https://github.com/Wusa01"><img src="https://avatars.githubusercontent.com/u/252774550?s=48" width="24" height="24" alt=""></a> [Wusa01](https://github.com/Wusa01)<br><sub>MAHAMAT HAMID</sub> | **269** | 148 | 0d | -39% | 1 | 5 | 0 | ▁▁▁▁▁▁█▄▄▂▄▃ |
 | 8 | <a href="https://github.com/MAHAMAT-AHMAT"><img src="https://avatars.githubusercontent.com/u/132169638?s=48" width="24" height="24" alt=""></a> [MAHAMAT-AHMAT](https://github.com/MAHAMAT-AHMAT)<br><sub>Abou Zenab</sub> | **259** | 118 | 0d | +4% | 3 | 4 | 0 | ▆▁▇▁▁█▁▁▁▁▁▁ |
-| 9 | <a href="https://github.com/steveyandev"><img src="https://avatars.githubusercontent.com/u/142183898?s=48" width="24" height="24" alt=""></a> [steveyandev](https://github.com/steveyandev)<br><sub>Steve Yanyara</sub> | **259** | 45 | 0d | +15% | 0 | 4 | · | ▁▁▁▂▅▃▄▃▃█▁▂ |
+| 9 | <a href="https://github.com/steveyandev"><img src="https://avatars.githubusercontent.com/u/142183898?s=48" width="24" height="24" alt=""></a> [steveyandev](https://github.com/steveyandev)<br><sub>Steve Yanyara</sub> | **259** | 45 | 0d | +15% | 0 | 4 | 0 | ▁▁▁▂▅▃▄▃▃█▁▂ |
 | 10 | <a href="https://github.com/BenjosMB235"><img src="https://avatars.githubusercontent.com/u/166937143?s=48" width="24" height="24" alt=""></a> [BenjosMB235](https://github.com/BenjosMB235)<br><sub>MBAIRAM BENJAMIN BEASSOUM</sub> | **244** | 89 | 0d | -11% | 1 | 4 | · | ▁▁▆█▃▁▁▂▁▁▁▁ |
 | 11 | <a href="https://github.com/Djerade"><img src="https://avatars.githubusercontent.com/u/70259653?s=48" width="24" height="24" alt=""></a> [Djerade](https://github.com/Djerade)<br><sub>Djeradé Golbé Parfait</sub> | **237** | 87 | 1d | +25% | 0 | 8 | · | ▇▆▅█▅▂▁▁▁▂▃▄ |
 | 12 | <a href="https://github.com/AliAttyallahAli"><img src="https://avatars.githubusercontent.com/u/101755510?s=48" width="24" height="24" alt=""></a> [AliAttyallahAli](https://github.com/AliAttyallahAli)<br><sub>Ali Attyallah Ali</sub> | **220** | 176 | 0d | +96% | 0 | 13 | · | █▂▁▁▃▁▁▁▁▄▃▁ |

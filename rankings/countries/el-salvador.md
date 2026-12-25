@@ -2,7 +2,7 @@
 
 100 ranked out of 5,412 developers who list El Salvador on GitHub. Entry needs about 28 followers. Updated 2026-12-25.
 
-5 of the 8 people checked so far published commits co-authored with Claude in the past year.
+5 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/wmoralesdev"><img src="https://avatars.githubusercontent.com/u/45005491?s=48" width="24" height="24" alt=""></a> [wmoralesdev](https://github.com/wmoralesdev)<br><sub>Walter Morales</sub> | **699** | 902 | 26d | +94% | 0 | 74 | 95 <sub>13.3%</sub> | ▁▂▂▃▃▄▃▅▄▇█▆ |
 | 7 | <a href="https://github.com/Forte11Cuba"><img src="https://avatars.githubusercontent.com/u/113469736?s=48" width="24" height="24" alt=""></a> [Forte11Cuba](https://github.com/Forte11Cuba)<br><sub>Forte11</sub> | **698** | 2,202 | 2d | +290% | 32 | 41 | 24 <sub>1.5%</sub> | ▁▄▅▄▃▂▁▁▃█▃▃ |
 | 8 | <a href="https://github.com/DiazzzDev"><img src="https://avatars.githubusercontent.com/u/174159480?s=48" width="24" height="24" alt=""></a> [DiazzzDev](https://github.com/DiazzzDev)<br><sub>Edwin Díaz</sub> | **678** | 923 | 0d | -18% | 17 | 33 | 0 | ▂▂▃▃▆▇▇▇█▆█▄ |
-| 9 | <a href="https://github.com/FredyRivera-dev"><img src="https://avatars.githubusercontent.com/u/116135955?s=48" width="24" height="24" alt=""></a> [FredyRivera-dev](https://github.com/FredyRivera-dev)<br><sub>Fredy Rivera</sub> | **676** | 797 | 0d | +7% | 1 | 30 | · | █▅▄▄▄▄▃▄▄▄▄▄ |
+| 9 | <a href="https://github.com/FredyRivera-dev"><img src="https://avatars.githubusercontent.com/u/116135955?s=48" width="24" height="24" alt=""></a> [FredyRivera-dev](https://github.com/FredyRivera-dev)<br><sub>Fredy Rivera</sub> | **676** | 797 | 0d | +7% | 1 | 30 | 0 | █▅▄▄▄▄▃▄▄▄▄▄ |
 | 10 | <a href="https://github.com/MarvinQuevedo"><img src="https://avatars.githubusercontent.com/u/28677010?s=48" width="24" height="24" alt=""></a> [MarvinQuevedo](https://github.com/MarvinQuevedo)<br><sub>Marvin Quevedo</sub> | **675** | 680 | 5d | +59% | 1 | 31 | · | ▁▁▁▂▂▂▂▂██▅▄ |
 | 11 | <a href="https://github.com/beihaili"><img src="https://avatars.githubusercontent.com/u/90946134?s=48" width="24" height="24" alt=""></a> [beihaili](https://github.com/beihaili)<br><sub>bhbtc1337</sub> | **648** | 990 | 11d | +111% | 31 | 35 | · | ▂▂▄█▇▂▂▃▄▄▂█ |
 | 12 | <a href="https://github.com/saulhdev"><img src="https://avatars.githubusercontent.com/u/6044050?s=48" width="24" height="24" alt=""></a> [saulhdev](https://github.com/saulhdev)<br><sub>Saul Henriquez</sub> | **642** | 683 | 2d | +13% | 4 | 57 | · | ▄▄▃▃▄▃▅▄▅▄█▃ |

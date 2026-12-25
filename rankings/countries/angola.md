@@ -2,7 +2,7 @@
 
 100 ranked out of 6,346 developers who list Angola on GitHub. Entry needs about 52 followers. Updated 2026-12-25.
 
-3 of the 8 people checked so far published commits co-authored with Claude in the past year.
+3 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/Keybachira"><img src="https://avatars.githubusercontent.com/u/189608125?s=48" width="24" height="24" alt=""></a> [Keybachira](https://github.com/Keybachira)<br><sub>Aquiles&#95;Bachira</sub> | **601** | 5,662 | 11d | +1,885% | 1 | 55 | 0 | ▁▁▁▁▁▁▁▁▁▁█▅ |
 | 7 | <a href="https://github.com/CesaltinoFelix"><img src="https://avatars.githubusercontent.com/u/65049617?s=48" width="24" height="24" alt=""></a> [CesaltinoFelix](https://github.com/CesaltinoFelix)<br><sub>Cesaltino Félix</sub> | **573** | 154 | 11d | +47% | 0 | 97 | 0 | ▃▃▂▂▁▂▃▄▄▂▄█ |
 | 8 | <a href="https://github.com/ithustle"><img src="https://avatars.githubusercontent.com/u/5114680?s=48" width="24" height="24" alt=""></a> [ithustle](https://github.com/ithustle)<br><sub>Célio Garcia</sub> | **570** | 116 | 12d | +157% | 0 | 63 | 29 <sub>37.2%</sub> | ▁▂▂▃▂▄▃▃▁▃█▅ |
-| 9 | <a href="https://github.com/efeeseao"><img src="https://avatars.githubusercontent.com/u/39916301?s=48" width="24" height="24" alt=""></a> [efeeseao](https://github.com/efeeseao)<br><sub>Fernando dos Santos</sub> | **550** | 368 | 4d | +215% | 0 | 78 | · | ▁▁▂▃▂▂▁▁▃▃▂█ |
+| 9 | <a href="https://github.com/efeeseao"><img src="https://avatars.githubusercontent.com/u/39916301?s=48" width="24" height="24" alt=""></a> [efeeseao](https://github.com/efeeseao)<br><sub>Fernando dos Santos</sub> | **550** | 368 | 4d | +215% | 0 | 78 | 0 | ▁▁▂▃▂▂▁▁▃▃▂█ |
 | 10 | <a href="https://github.com/antonio-nicolau"><img src="https://avatars.githubusercontent.com/u/67912928?s=48" width="24" height="24" alt=""></a> [antonio-nicolau](https://github.com/antonio-nicolau)<br><sub>António Nicolau</sub> | **533** | 105 | 9d | +234% | 0 | 57 | · | ▂▂▂▂▂▂▃▂▂▂▇█ |
 | 11 | <a href="https://github.com/ortizdavid"><img src="https://avatars.githubusercontent.com/u/70776057?s=48" width="24" height="24" alt=""></a> [ortizdavid](https://github.com/ortizdavid)<br><sub>Ortiz David</sub> | **527** | 502 | 0d | +35% | 0 | 66 | · | ▂▄▅▆▂▃▂▃▆█▃▃ |
 | 12 | <a href="https://github.com/goncalveshigino"><img src="https://avatars.githubusercontent.com/u/62660875?s=48" width="24" height="24" alt=""></a> [goncalveshigino](https://github.com/goncalveshigino)<br><sub>Gonçalves  Higino </sub> | **511** | 34 | 5d | +185% | 0 | 86 | · | ▁▂▂▃▃▂▃▂▂▂█▅ |

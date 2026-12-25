@@ -2,7 +2,7 @@
 
 100 ranked out of 17,552 developers who list Venezuela on GitHub. Entry needs about 63 followers. Updated 2026-12-25.
 
-4 of the 7 people checked so far published commits co-authored with Claude in the past year.
+4 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/Samueru-sama"><img src="https://avatars.githubusercontent.com/u/36420837?s=48" width="24" height="24" alt=""></a> [Samueru-sama](https://github.com/Samueru-sama)<br><sub>Samuel</sub> | **823** | 4,675 | 46d | -35% | 70 | 87 | 0 | ▅█▅▇▄▅▃▄▇▂▄▃ |
 | 6 | <a href="https://github.com/hrodrig"><img src="https://avatars.githubusercontent.com/u/105245?s=48" width="24" height="24" alt=""></a> [hrodrig](https://github.com/hrodrig)<br><sub>Hermes Rodríguez</sub> | **788** | 4,679 | 1d | +70% | 3 | 67 | 0 | ▂▂▂▂▃▅▄▆▅██▆ |
 | 7 | <a href="https://github.com/jlcarrascof"><img src="https://avatars.githubusercontent.com/u/86327867?s=48" width="24" height="24" alt=""></a> [jlcarrascof](https://github.com/jlcarrascof)<br><sub>Javier Jesus Martínez Fariñas</sub> | **768** | 3,326 | 0d | +127% | 0 | 186 | 273 <sub>9.3%</sub> | █▇▆▅▃▄▃▄▂█▆▄ |
-| 8 | <a href="https://github.com/DtxdF"><img src="https://avatars.githubusercontent.com/u/40880686?s=48" width="24" height="24" alt=""></a> [DtxdF](https://github.com/DtxdF) | **747** | 3,967 | 0d | +14% | 3 | 97 | · | ▃█▄▄▂▃▄▆▃▆▅▃ |
+| 8 | <a href="https://github.com/DtxdF"><img src="https://avatars.githubusercontent.com/u/40880686?s=48" width="24" height="24" alt=""></a> [DtxdF](https://github.com/DtxdF) | **747** | 3,967 | 0d | +14% | 3 | 97 | 0 | ▃█▄▄▂▃▄▆▃▆▅▃ |
 | 9 | <a href="https://github.com/maxsteeel"><img src="https://avatars.githubusercontent.com/u/109047395?s=48" width="24" height="24" alt=""></a> [maxsteeel](https://github.com/maxsteeel)<br><sub>Max</sub> | **727** | 1,092 | 0d | -30% | 3 | 128 | · | ▃▂█▇▄▂▂▃▅▃▃▂ |
 | 10 | <a href="https://github.com/asdrubalivan"><img src="https://avatars.githubusercontent.com/u/1117046?s=48" width="24" height="24" alt=""></a> [asdrubalivan](https://github.com/asdrubalivan)<br><sub>Asdrúbal Iván Suárez Rivera</sub> | **695** | 454 | 1d | +55% | 8 | 80 | · | ▄█▃▃▃▇▂▄▅▅█▂ |
 | 11 | <a href="https://github.com/mardous"><img src="https://avatars.githubusercontent.com/u/37917778?s=48" width="24" height="24" alt=""></a> [mardous](https://github.com/mardous)<br><sub>Christian</sub> | **663** | 922 | 1d | -70% | 10 | 172 | · | ▆▄▄▅█▅▄▅▆▂▁▂ |

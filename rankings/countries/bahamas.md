@@ -2,7 +2,7 @@
 
 100 ranked out of 408 developers who list Bahamas on GitHub. Entry needs about 4 followers. Updated 2026-12-25.
 
-5 of the 8 people checked so far published commits co-authored with Claude in the past year.
+5 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/gtsbahamas"><img src="https://avatars.githubusercontent.com/u/164244816?s=48" width="24" height="24" alt=""></a> [gtsbahamas](https://github.com/gtsbahamas)<br><sub>Ty Wells</sub> | **424** | 493 | 33d | -10% | 0 | 6 | 292 <sub>56.3%</sub> | ▁▁▁▁▁▅▂█▅▃▃▇ |
 | 7 | <a href="https://github.com/ivoinestrachan"><img src="https://avatars.githubusercontent.com/u/70272280?s=48" width="24" height="24" alt=""></a> [ivoinestrachan](https://github.com/ivoinestrachan)<br><sub>Ivoine Strachan</sub> | **423** | 392 | 0d | -78% | 0 | 66 | 22 <sub>6.5%</sub> | ▁▁▁▃▅█▃▂▃▁▁▁ |
 | 8 | <a href="https://github.com/ryaustin"><img src="https://avatars.githubusercontent.com/u/4359874?s=48" width="24" height="24" alt=""></a> [ryaustin](https://github.com/ryaustin)<br><sub>Ryan</sub> | **416** | 5 | 0d | -59% | 0 | 12 | 0 | ▂▂▃▂▂▃▂▅█▃▃▁ |
-| 9 | <a href="https://github.com/Johndiddles"><img src="https://avatars.githubusercontent.com/u/48492384?s=48" width="24" height="24" alt=""></a> [Johndiddles](https://github.com/Johndiddles) | **381** | 83 | 0d | +19% | 0 | 37 | · | ▃▃▄▇▅▅▅▅█▇▆▇ |
+| 9 | <a href="https://github.com/Johndiddles"><img src="https://avatars.githubusercontent.com/u/48492384?s=48" width="24" height="24" alt=""></a> [Johndiddles](https://github.com/Johndiddles) | **381** | 83 | 0d | +19% | 0 | 37 | 0 | ▃▃▄▇▅▅▅▅█▇▆▇ |
 | 10 | <a href="https://github.com/dorson755"><img src="https://avatars.githubusercontent.com/u/68614535?s=48" width="24" height="24" alt=""></a> [dorson755](https://github.com/dorson755)<br><sub>Dorson Williams</sub> | **355** | 187 | 0d | -47% | 0 | 7 | · | ▃▄▂█▂▂▅▄▇▂▄▃ |
 | 11 | <a href="https://github.com/carlswann"><img src="https://avatars.githubusercontent.com/u/11665573?s=48" width="24" height="24" alt=""></a> [carlswann](https://github.com/carlswann)<br><sub>Carl Swann</sub> | **352** | 1 | 95d | +137% | 0 | 6 | · | ▁▁▁▁▁▂▄▃▃▅█▆ |
 | 12 | <a href="https://github.com/Clearwood"><img src="https://avatars.githubusercontent.com/u/11144110?s=48" width="24" height="24" alt=""></a> [Clearwood](https://github.com/Clearwood) | **343** | 6 | 0d | +42% | 3 | 87 | · | ▃█▃▆▃▁▂▂▅▆▄▂ |

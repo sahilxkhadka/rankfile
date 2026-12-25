@@ -2,7 +2,7 @@
 
 100 ranked out of 43,291 developers who list United Arab Emirates on GitHub. Entry needs about 282 followers. Updated 2026-12-25.
 
-7 of the 7 people checked so far published commits co-authored with Claude in the past year.
+8 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/NdekoCode"><img src="https://avatars.githubusercontent.com/u/85836702?s=48" width="24" height="24" alt=""></a> [NdekoCode](https://github.com/NdekoCode)<br><sub>Arick B</sub> | **853** | 6,905 | 5d | +753% | 25 | 294 | 129 <sub>1.9%</sub> | ▁▁▁▁▁▁▂▁▁▂█▄ |
 | 6 | <a href="https://github.com/jpuri"><img src="https://avatars.githubusercontent.com/u/2182307?s=48" width="24" height="24" alt=""></a> [jpuri](https://github.com/jpuri)<br><sub>Jyoti Puri</sub> | **844** | 1,378 | 0d | -34% | 490 | 1,194 | 3 <sub>0.4%</sub> | ▂▄▄▄▅▇▄▆█▄▇▂ |
 | 7 | <a href="https://github.com/ski043"><img src="https://avatars.githubusercontent.com/u/76267404?s=48" width="24" height="24" alt=""></a> [ski043](https://github.com/ski043)<br><sub>Jan</sub> | **835** | 2,717 | 3d | +356% | 3 | 944 | 2,134 <sub>58.7%</sub> | ▁▂▂▂▂▂▂▂▃▇▇█ |
-| 8 | <a href="https://github.com/ematvey"><img src="https://avatars.githubusercontent.com/u/481405?s=48" width="24" height="24" alt=""></a> [ematvey](https://github.com/ematvey)<br><sub>Matvey Ezhov</sub> | **834** | 5,473 | 6d | +46% | 0 | 288 | · | ▁▂▂▂▁▄▆▁▆▅█▅ |
+| 8 | <a href="https://github.com/ematvey"><img src="https://avatars.githubusercontent.com/u/481405?s=48" width="24" height="24" alt=""></a> [ematvey](https://github.com/ematvey)<br><sub>Matvey Ezhov</sub> | **834** | 5,473 | 6d | +46% | 0 | 288 | 3 <sub>0.1%</sub> | ▁▂▂▂▁▄▆▁▆▅█▅ |
 | 9 | <a href="https://github.com/saleem-hadad"><img src="https://avatars.githubusercontent.com/u/12780866?s=48" width="24" height="24" alt=""></a> [saleem-hadad](https://github.com/saleem-hadad)<br><sub>Saleem Hadad سليم حداد</sub> | **829** | 2,604 | 74d | +698% | 1 | 406 | · | ▂▂▂▂▁▁▂▁▂▃█▅ |
 | 10 | <a href="https://github.com/JinyangWang27"><img src="https://avatars.githubusercontent.com/u/42408214?s=48" width="24" height="24" alt=""></a> [JinyangWang27](https://github.com/JinyangWang27)<br><sub>Jinyang</sub> | **828** | 2,312 | 70d | +131% | 286 | 302 | · | ▂▂▂▆▇▆▄▂▃▃▆█ |
 | 11 | <a href="https://github.com/waterplea"><img src="https://avatars.githubusercontent.com/u/11832552?s=48" width="24" height="24" alt=""></a> [waterplea](https://github.com/waterplea)<br><sub>Alex Inkin</sub> | **817** | 1,949 | 0d | -12% | 889 | 419 | · | ▂▇▆▅▄▇▄▄█▄▆▅ |
@@ -155,7 +155,8 @@
 | 4 | <a href="https://github.com/NdekoCode"><img src="https://avatars.githubusercontent.com/u/85836702?s=48" width="24" height="24" alt=""></a> [NdekoCode](https://github.com/NdekoCode)<br><sub>Arick B</sub> | **129 <sub>1.9%</sub>** | ▁▁▁▁▁▁▂▁▁▂█▄ |
 | 5 | <a href="https://github.com/Gaurav-Gosain"><img src="https://avatars.githubusercontent.com/u/55647468?s=48" width="24" height="24" alt=""></a> [Gaurav-Gosain](https://github.com/Gaurav-Gosain)<br><sub>Gaurav Gosain</sub> | **56 <sub>0.2%</sub>** | ▁▁▁▁▁▁▂▃▄▇█▄ |
 | 6 | <a href="https://github.com/jpuri"><img src="https://avatars.githubusercontent.com/u/2182307?s=48" width="24" height="24" alt=""></a> [jpuri](https://github.com/jpuri)<br><sub>Jyoti Puri</sub> | **3 <sub>0.4%</sub>** | ▂▄▄▄▅▇▄▆█▄▇▂ |
-| 7 | <a href="https://github.com/knqyf263"><img src="https://avatars.githubusercontent.com/u/2253692?s=48" width="24" height="24" alt=""></a> [knqyf263](https://github.com/knqyf263)<br><sub>Teppei Fukuda</sub> | **2 <sub>0.1%</sub>** | ▄▆▅█▇▇▄▃▄▃▂▃ |
+| 7 | <a href="https://github.com/ematvey"><img src="https://avatars.githubusercontent.com/u/481405?s=48" width="24" height="24" alt=""></a> [ematvey](https://github.com/ematvey)<br><sub>Matvey Ezhov</sub> | **3 <sub>0.1%</sub>** | ▁▂▂▂▁▄▆▁▆▅█▅ |
+| 8 | <a href="https://github.com/knqyf263"><img src="https://avatars.githubusercontent.com/u/2253692?s=48" width="24" height="24" alt=""></a> [knqyf263](https://github.com/knqyf263)<br><sub>Teppei Fukuda</sub> | **2 <sub>0.1%</sub>** | ▄▆▅█▇▇▄▃▄▃▂▃ |
 
 </details>
 

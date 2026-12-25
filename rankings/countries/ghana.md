@@ -2,7 +2,7 @@
 
 100 ranked out of 18,162 developers who list Ghana on GitHub. Entry needs about 132 followers. Updated 2026-12-25.
 
-5 of the 9 people checked so far published commits co-authored with Claude in the past year.
+5 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/thedumbtechguy"><img src="https://avatars.githubusercontent.com/u/923493?s=48" width="24" height="24" alt=""></a> [thedumbtechguy](https://github.com/thedumbtechguy)<br><sub>TheDumbTechGuy</sub> | **758** | 1,339 | 10d | -5% | 5 | 178 | 39 <sub>3.6%</sub> | ▂▂▂▂▂▃▆▇▅▄▄█ |
 | 7 | <a href="https://github.com/mychidarko"><img src="https://avatars.githubusercontent.com/u/26604242?s=48" width="24" height="24" alt=""></a> [mychidarko](https://github.com/mychidarko)<br><sub>Michael Darko</sub> | **736** | 1,227 | 18d | +76% | 22 | 163 | 397 <sub>36.3%</sub> | ▂▂▂▂▂▃▃▅▄▄▆█ |
 | 8 | <a href="https://github.com/JohananOppongAmoateng"><img src="https://avatars.githubusercontent.com/u/88411614?s=48" width="24" height="24" alt=""></a> [JohananOppongAmoateng](https://github.com/JohananOppongAmoateng)<br><sub>Johanan Oppong Amoateng</sub> | **735** | 716 | 0d | -11% | 61 | 164 | 0 | ▃▄▄█▅█▇▃▄▅▅▂ |
-| 9 | <a href="https://github.com/arkhurst"><img src="https://avatars.githubusercontent.com/u/42737537?s=48" width="24" height="24" alt=""></a> [arkhurst](https://github.com/arkhurst)<br><sub>Fiifi Foh Arkhurst Jr.</sub> | **729** | 317 | 4d | +35% | 314 | 181 | · | ▃▄▅▇▅█▇▂▆▆█▅ |
+| 9 | <a href="https://github.com/arkhurst"><img src="https://avatars.githubusercontent.com/u/42737537?s=48" width="24" height="24" alt=""></a> [arkhurst](https://github.com/arkhurst)<br><sub>Fiifi Foh Arkhurst Jr.</sub> | **729** | 317 | 4d | +35% | 314 | 181 | 0 | ▃▄▅▇▅█▇▂▆▆█▅ |
 | 10 | <a href="https://github.com/Burkifa23"><img src="https://avatars.githubusercontent.com/u/97257798?s=48" width="24" height="24" alt=""></a> [Burkifa23](https://github.com/Burkifa23)<br><sub>Frank Kwizera</sub> | **724** | 1,214 | 3d | +126% | 1 | 447 | · | ▄▃▂▃▁▂▃▂▃▅█▃ |
 | 11 | <a href="https://github.com/Joeboy77"><img src="https://avatars.githubusercontent.com/u/136011166?s=48" width="24" height="24" alt=""></a> [Joeboy77](https://github.com/Joeboy77)<br><sub>Joseph Acheampong</sub> | **722** | 12,525 | 21d | -60% | 1 | 154 | · | ▇█▆▆▄▄▃▁▁▁▁▁ |
 | 12 | <a href="https://github.com/Clifftech123"><img src="https://avatars.githubusercontent.com/u/89735381?s=48" width="24" height="24" alt=""></a> [Clifftech123](https://github.com/Clifftech123)<br><sub> Isaiah Clifford Opoku</sub> | **720** | 599 | 4d | +1% | 3 | 189 | · | ▄▃▅▅▃▄▃█▇▆▇▆ |

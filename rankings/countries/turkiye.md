@@ -2,7 +2,7 @@
 
 100 ranked out of 138,639 developers who list Türkiye on GitHub. Entry needs about 771 followers. Updated 2026-12-25.
 
-6 of the 7 people checked so far published commits co-authored with Claude in the past year.
+7 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/cobanov"><img src="https://avatars.githubusercontent.com/u/29142615?s=48" width="24" height="24" alt=""></a> [cobanov](https://github.com/cobanov)<br><sub>Mert Cobanov</sub> | **890** | 3,457 | 103d | +114% | 84 | 3,173 | 1,654 <sub>51.1%</sub> | ▁▁▁▂▃▃▂▃▅▄▇█ |
 | 6 | <a href="https://github.com/onuralpszr"><img src="https://avatars.githubusercontent.com/u/1688848?s=48" width="24" height="24" alt=""></a> [onuralpszr](https://github.com/onuralpszr)<br><sub>Onuralp SEZER</sub> | **876** | 4,795 | 370d | +204% | 541 | 847 | 1 | ▁▂▂▂▂▂▂▂▅▇█▇ |
 | 7 | <a href="https://github.com/fcakyon"><img src="https://avatars.githubusercontent.com/u/34196005?s=48" width="24" height="24" alt=""></a> [fcakyon](https://github.com/fcakyon)<br><sub>fatih akyon</sub> | **861** | 1,893 | 124d | +147% | 50 | 836 | 2 <sub>0.1%</sub> | ▁▂▂▂▂▂▂▃▄▃█▇ |
-| 8 | <a href="https://github.com/buraksenyurt"><img src="https://avatars.githubusercontent.com/u/2705782?s=48" width="24" height="24" alt=""></a> [buraksenyurt](https://github.com/buraksenyurt)<br><sub>Burak Selim Senyurt</sub> | **826** | 1,937 | 1d | +133% | 210 | 2,464 | · | ▂▄▄▅▄▃▁▃▅▄█▅ |
+| 8 | <a href="https://github.com/buraksenyurt"><img src="https://avatars.githubusercontent.com/u/2705782?s=48" width="24" height="24" alt=""></a> [buraksenyurt](https://github.com/buraksenyurt)<br><sub>Burak Selim Senyurt</sub> | **826** | 1,937 | 1d | +133% | 210 | 2,464 | 156 <sub>9.4%</sub> | ▂▄▄▅▄▃▁▃▅▄█▅ |
 | 9 | <a href="https://github.com/saadeghi"><img src="https://avatars.githubusercontent.com/u/7342023?s=48" width="24" height="24" alt=""></a> [saadeghi](https://github.com/saadeghi)<br><sub>Pouya Saadeghi</sub> | **824** | 1,951 | 14d | -69% | 16 | 3,505 | · | ▃▃▃▄▃▅█▇▅▃▃▂ |
 | 10 | <a href="https://github.com/bahattinyunus"><img src="https://avatars.githubusercontent.com/u/83650878?s=48" width="24" height="24" alt=""></a> [bahattinyunus](https://github.com/bahattinyunus)<br><sub>Bahattin Yunus ÇETİN</sub> | **819** | 6,415 | 23d | +1,700% | 1 | 10,047 | · | ▂▁▁▂▂▁▁▁▁▁▁█ |
 | 11 | <a href="https://github.com/VB10"><img src="https://avatars.githubusercontent.com/u/17102578?s=48" width="24" height="24" alt=""></a> [VB10](https://github.com/VB10)<br><sub>Veli Bacik</sub> | **812** | 617 | 5d | +177% | 64 | 3,427 | · | ▂▃▃▂▂▂▂▃▃▅█▅ |
@@ -151,8 +151,9 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/cobanov"><img src="https://avatars.githubusercontent.com/u/29142615?s=48" width="24" height="24" alt=""></a> [cobanov](https://github.com/cobanov)<br><sub>Mert Cobanov</sub> | **1,654 <sub>51.1%</sub>** | ▁▁▁▂▃▃▂▃▅▄▇█ |
 | 2 | <a href="https://github.com/buger"><img src="https://avatars.githubusercontent.com/u/14009?s=48" width="24" height="24" alt=""></a> [buger](https://github.com/buger)<br><sub>Leonid Bugaev</sub> | **720 <sub>33.9%</sub>** | ▁▂▂▃▂▃▄▂▆██▂ |
-| 3 | <a href="https://github.com/sdogruyol"><img src="https://avatars.githubusercontent.com/u/990485?s=48" width="24" height="24" alt=""></a> [sdogruyol](https://github.com/sdogruyol)<br><sub>Serdar Dogruyol - Sedo セド</sub> | **9 <sub>0.1%</sub>** | ▁▂▁▂▁▁▂▃▄▅▄█ |
-| 4 | <a href="https://github.com/fcakyon"><img src="https://avatars.githubusercontent.com/u/34196005?s=48" width="24" height="24" alt=""></a> [fcakyon](https://github.com/fcakyon)<br><sub>fatih akyon</sub> | **2 <sub>0.1%</sub>** | ▁▂▂▂▂▂▂▃▄▃█▇ |
+| 3 | <a href="https://github.com/buraksenyurt"><img src="https://avatars.githubusercontent.com/u/2705782?s=48" width="24" height="24" alt=""></a> [buraksenyurt](https://github.com/buraksenyurt)<br><sub>Burak Selim Senyurt</sub> | **156 <sub>9.4%</sub>** | ▂▄▄▅▄▃▁▃▅▄█▅ |
+| 4 | <a href="https://github.com/sdogruyol"><img src="https://avatars.githubusercontent.com/u/990485?s=48" width="24" height="24" alt=""></a> [sdogruyol](https://github.com/sdogruyol)<br><sub>Serdar Dogruyol - Sedo セド</sub> | **9 <sub>0.1%</sub>** | ▁▂▁▂▁▁▂▃▄▅▄█ |
+| 5 | <a href="https://github.com/fcakyon"><img src="https://avatars.githubusercontent.com/u/34196005?s=48" width="24" height="24" alt=""></a> [fcakyon](https://github.com/fcakyon)<br><sub>fatih akyon</sub> | **2 <sub>0.1%</sub>** | ▁▂▂▂▂▂▂▃▄▃█▇ |
 
 </details>
 

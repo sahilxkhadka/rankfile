@@ -2,7 +2,7 @@
 
 100 ranked out of 7,528 developers who list Dominican Republic on GitHub. Entry needs about 53 followers. Updated 2026-12-25.
 
-6 of the 8 people checked so far published commits co-authored with Claude in the past year.
+6 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/Victor1890"><img src="https://avatars.githubusercontent.com/u/46900196?s=48" width="24" height="24" alt=""></a> [Victor1890](https://github.com/Victor1890)<br><sub>Victor Rosario</sub> | **758** | 1,328 | 9d | +85% | 25 | 64 | 111 <sub>15.9%</sub> | ▄▄▃▄▃▃▃▃▃▂█▆ |
 | 7 | <a href="https://github.com/xeno097"><img src="https://avatars.githubusercontent.com/u/42520800?s=48" width="24" height="24" alt=""></a> [xeno097](https://github.com/xeno097) | **734** | 979 | 0d | -24% | 573 | 101 | 64 <sub>15.5%</sub> | ▃▅▅▆▃▃▃▄█▃▄▄ |
 | 8 | <a href="https://github.com/KevRojo"><img src="https://avatars.githubusercontent.com/u/9065636?s=48" width="24" height="24" alt=""></a> [KevRojo](https://github.com/KevRojo)<br><sub>Kevin Rojo</sub> | **704** | 1,355 | 5d | +61% | 0 | 226 | 6 <sub>0.4%</sub> | ▁▁▁▂▇▃▂▂▆▄█▄ |
-| 9 | <a href="https://github.com/fraineralex"><img src="https://avatars.githubusercontent.com/u/89224196?s=48" width="24" height="24" alt=""></a> [fraineralex](https://github.com/fraineralex)<br><sub>Frainer Encarnación</sub> | **691** | 600 | 15d | +43% | 1 | 92 | · | ▆█▄▂▂█▆▃▄▆█▄ |
+| 9 | <a href="https://github.com/fraineralex"><img src="https://avatars.githubusercontent.com/u/89224196?s=48" width="24" height="24" alt=""></a> [fraineralex](https://github.com/fraineralex)<br><sub>Frainer Encarnación</sub> | **691** | 600 | 15d | +43% | 1 | 92 | 0 | ▆█▄▂▂█▆▃▄▆█▄ |
 | 10 | <a href="https://github.com/sgermosen"><img src="https://avatars.githubusercontent.com/u/23745678?s=48" width="24" height="24" alt=""></a> [sgermosen](https://github.com/sgermosen)<br><sub>Starling Germosen</sub> | **659** | 242 | 9d | +335% | 0 | 729 | · | ▁▂▂▂▁▂▂▂▂▂█▆ |
 | 11 | <a href="https://github.com/GianCastle"><img src="https://avatars.githubusercontent.com/u/6842883?s=48" width="24" height="24" alt=""></a> [GianCastle](https://github.com/GianCastle)<br><sub>Giancarlos Castillo</sub> | **657** | 229 | 0d | +119% | 0 | 54 | · | ▄▇▇▆█▅▃▃▃▃█▇ |
 | 12 | <a href="https://github.com/felixalguzman"><img src="https://avatars.githubusercontent.com/u/17243615?s=48" width="24" height="24" alt=""></a> [felixalguzman](https://github.com/felixalguzman)<br><sub>Félix Alejandro Guzmán</sub> | **632** | 262 | 0d | -62% | 0 | 88 | · | ▂█▅▄▅▅▄▄▂▂▂▂ |

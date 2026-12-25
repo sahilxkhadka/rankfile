@@ -2,7 +2,7 @@
 
 102 ranked out of 40,267 developers who list Belgium on GitHub. Entry needs about 356 followers. Updated 2026-12-25.
 
-6 of the 8 people checked so far published commits co-authored with Claude in the past year.
+7 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/maleadt"><img src="https://avatars.githubusercontent.com/u/383068?s=48" width="24" height="24" alt=""></a> [maleadt](https://github.com/maleadt)<br><sub>Tim Besard</sub> | **895** | 12,278 | 40d | +244% | 466 | 700 | 1,002 <sub>12.6%</sub> | ▂▂▂▃▂▃▂▂▄█▇▅ |
 | 7 | <a href="https://github.com/JanDeDobbeleer"><img src="https://avatars.githubusercontent.com/u/2492783?s=48" width="24" height="24" alt=""></a> [JanDeDobbeleer](https://github.com/JanDeDobbeleer)<br><sub>Jan De Dobbeleer</sub> | **874** | 2,550 | 4d | +82% | 100 | 4,099 | 1,795 <sub>53%</sub> | ▂▂▂▄▂▂▄▂▂▂█▁ |
 | 8 | <a href="https://github.com/duggytuxy"><img src="https://avatars.githubusercontent.com/u/61513268?s=48" width="24" height="24" alt=""></a> [duggytuxy](https://github.com/duggytuxy)<br><sub>Laurent Minne</sub> | **867** | 9,802 | 370d | +2% | 14 | 380 | 0 | ▂▆▇▇▆█▇▆█▆▇▇ |
-| 9 | <a href="https://github.com/estruyf"><img src="https://avatars.githubusercontent.com/u/2900833?s=48" width="24" height="24" alt=""></a> [estruyf](https://github.com/estruyf)<br><sub>Elio Struyf</sub> | **863** | 4,044 | 47d | +150% | 14 | 602 | · | ▂▄▃▃▂▃▂▄▄▇█▅ |
+| 9 | <a href="https://github.com/estruyf"><img src="https://avatars.githubusercontent.com/u/2900833?s=48" width="24" height="24" alt=""></a> [estruyf](https://github.com/estruyf)<br><sub>Elio Struyf</sub> | **863** | 4,044 | 47d | +150% | 14 | 602 | 952 <sub>27.6%</sub> | ▂▄▃▃▂▃▂▄▄▇█▅ |
 | 10 | <a href="https://github.com/maartenba"><img src="https://avatars.githubusercontent.com/u/485230?s=48" width="24" height="24" alt=""></a> [maartenba](https://github.com/maartenba)<br><sub>Maarten Balliauw</sub> | **858** | 2,556 | 11d | +234% | 258 | 836 | · | ▂▂▃▄▃▄▂▂▃▃▇█ |
 | 11 | <a href="https://github.com/MichaelDeBoey"><img src="https://avatars.githubusercontent.com/u/6643991?s=48" width="24" height="24" alt=""></a> [MichaelDeBoey](https://github.com/MichaelDeBoey)<br><sub>Michaël De Boey</sub> | **856** | 2,015 | 12d | +665% | 847 | 990 | · | ▃▂▂▂▂▂▂▂▂█▇▇ |
 | 12 | <a href="https://github.com/ja7ad"><img src="https://avatars.githubusercontent.com/u/56496801?s=48" width="24" height="24" alt=""></a> [ja7ad](https://github.com/ja7ad)<br><sub>Javad Rajabzadeh</sub> | **840** | 2,798 | 1d | +137% | 126 | 571 | · | ▁▁▁▂▁▂▂▂▃▂▃█ |
@@ -157,6 +157,7 @@
 | 4 | <a href="https://github.com/JoviDeCroock"><img src="https://avatars.githubusercontent.com/u/17125876?s=48" width="24" height="24" alt=""></a> [JoviDeCroock](https://github.com/JoviDeCroock)<br><sub>Jovi De Croock</sub> | **1,437 <sub>12.8%</sub>** | ▁▂▃▃▂▃▄▄▄▆▅█ |
 | 5 | <a href="https://github.com/NielsRogge"><img src="https://avatars.githubusercontent.com/u/48327001?s=48" width="24" height="24" alt=""></a> [NielsRogge](https://github.com/NielsRogge) | **1,154 <sub>27.2%</sub>** | ▃▄▄▄▄▄▄███▇▅ |
 | 6 | <a href="https://github.com/maleadt"><img src="https://avatars.githubusercontent.com/u/383068?s=48" width="24" height="24" alt=""></a> [maleadt](https://github.com/maleadt)<br><sub>Tim Besard</sub> | **1,002 <sub>12.6%</sub>** | ▂▂▂▃▂▃▂▂▄█▇▅ |
+| 7 | <a href="https://github.com/estruyf"><img src="https://avatars.githubusercontent.com/u/2900833?s=48" width="24" height="24" alt=""></a> [estruyf](https://github.com/estruyf)<br><sub>Elio Struyf</sub> | **952 <sub>27.6%</sub>** | ▂▄▃▃▂▃▂▄▄▇█▅ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 100 ranked out of 4,675 developers who list Bosnia and Herzegovina on GitHub. Entry needs about 30 followers. Updated 2026-12-25.
 
-5 of the 8 people checked so far published commits co-authored with Claude in the past year.
+5 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/miroslavpopovic"><img src="https://avatars.githubusercontent.com/u/1155797?s=48" width="24" height="24" alt=""></a> [miroslavpopovic](https://github.com/miroslavpopovic)<br><sub>Miroslav Popovic</sub> | **703** | 288 | 52d | +135% | 0 | 126 | 0 | ▁▁▂▂▂▂▂▃▃▄█▄ |
 | 7 | <a href="https://github.com/mstijak"><img src="https://avatars.githubusercontent.com/u/433394?s=48" width="24" height="24" alt=""></a> [mstijak](https://github.com/mstijak)<br><sub>Marko Stijak</sub> | **695** | 547 | 154d | +18% | 2 | 39 | 8 <sub>1.7%</sub> | ▁▂▁▂▂▂▁▄█▅▆▅ |
 | 8 | <a href="https://github.com/Arqu"><img src="https://avatars.githubusercontent.com/u/1760977?s=48" width="24" height="24" alt=""></a> [Arqu](https://github.com/Arqu)<br><sub>Asmir Avdicevic</sub> | **681** | 440 | 0d | -18% | 105 | 42 | 0 | ▂█▆▇▃▄▃▄▂▃▃▂ |
-| 9 | <a href="https://github.com/kemo"><img src="https://avatars.githubusercontent.com/u/100160?s=48" width="24" height="24" alt=""></a> [kemo](https://github.com/kemo) | **675** | 757 | 6d | +193% | 1 | 66 | · | ▁▂▃▅▃▂▄▂▅██▇ |
+| 9 | <a href="https://github.com/kemo"><img src="https://avatars.githubusercontent.com/u/100160?s=48" width="24" height="24" alt=""></a> [kemo](https://github.com/kemo) | **675** | 757 | 6d | +193% | 1 | 66 | 0 | ▁▂▃▅▃▂▄▂▅██▇ |
 | 10 | <a href="https://github.com/muhamed-didovic"><img src="https://avatars.githubusercontent.com/u/3872717?s=48" width="24" height="24" alt=""></a> [muhamed-didovic](https://github.com/muhamed-didovic)<br><sub>Muhamed</sub> | **665** | 1,647 | 141d | +177% | 0 | 53 | · | ▁▁▁▁▁▁▁▁▆▇█▂ |
 | 11 | <a href="https://github.com/MocLG"><img src="https://avatars.githubusercontent.com/u/143273094?s=48" width="24" height="24" alt=""></a> [MocLG](https://github.com/MocLG)<br><sub>Luka Gejak</sub> | **654** | 1,254 | 4d | +71% | 3 | 30 | · | █▄▄▃▅▆▅▂▂▂▆▆ |
 | 12 | <a href="https://github.com/penumbra23"><img src="https://avatars.githubusercontent.com/u/27889599?s=48" width="24" height="24" alt=""></a> [penumbra23](https://github.com/penumbra23)<br><sub>Branimir Malesevic</sub> | **643** | 131 | 5d | +238% | 32 | 45 | · | ▁▂▂▂▁▁▂▃▃▄█▅ |

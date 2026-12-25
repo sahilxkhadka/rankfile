@@ -2,7 +2,7 @@
 
 100 ranked out of 44,261 developers who list Denmark on GitHub. Entry needs about 331 followers. Updated 2026-12-25.
 
-5 of the 8 people checked so far published commits co-authored with Claude in the past year.
+5 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/ThomasVitale"><img src="https://avatars.githubusercontent.com/u/8523418?s=48" width="24" height="24" alt=""></a> [ThomasVitale](https://github.com/ThomasVitale)<br><sub>Thomas Vitale</sub> | **883** | 4,663 | 1d | +363% | 473 | 1,312 | 0 | ▁▂▃▃▂▃▂▂▁▂█▃ |
 | 7 | <a href="https://github.com/davsclaus"><img src="https://avatars.githubusercontent.com/u/477100?s=48" width="24" height="24" alt=""></a> [davsclaus](https://github.com/davsclaus)<br><sub>Claus Ibsen</sub> | **879** | 15,076 | 124d | +208% | 6,209 | 708 | 4,503 <sub>52.3%</sub> | ▂▂▂▁▂▃▃▂▃▅█▅ |
 | 8 | <a href="https://github.com/ErikEJ"><img src="https://avatars.githubusercontent.com/u/4169187?s=48" width="24" height="24" alt=""></a> [ErikEJ](https://github.com/ErikEJ)<br><sub>Erik Ejlskov Jensen</sub> | **879** | 1,637 | 7d | +45% | 229 | 1,650 | 3 <sub>0.5%</sub> | ▃▄▃█▅▅▃▃▃▃▅▄ |
-| 9 | <a href="https://github.com/yoshuawuyts"><img src="https://avatars.githubusercontent.com/u/2467194?s=48" width="24" height="24" alt=""></a> [yoshuawuyts](https://github.com/yoshuawuyts)<br><sub>Yosh</sub> | **871** | 1,399 | 3d | +312% | 241 | 3,420 | · | ▁▂▂▂▂▂▂▁▂▂▂█ |
+| 9 | <a href="https://github.com/yoshuawuyts"><img src="https://avatars.githubusercontent.com/u/2467194?s=48" width="24" height="24" alt=""></a> [yoshuawuyts](https://github.com/yoshuawuyts)<br><sub>Yosh</sub> | **871** | 1,399 | 3d | +312% | 241 | 3,420 | 0 | ▁▂▂▂▂▂▂▁▂▂▂█ |
 | 10 | <a href="https://github.com/Daniele-Cangi"><img src="https://avatars.githubusercontent.com/u/217463740?s=48" width="24" height="24" alt=""></a> [Daniele-Cangi](https://github.com/Daniele-Cangi)<br><sub>DaC</sub> | **865** | 5,449 | 22d | +50% | 3 | 408 | · | ▁▁▂▁▂▄▂▆▅▇▄█ |
 | 11 | <a href="https://github.com/akien-mga"><img src="https://avatars.githubusercontent.com/u/4701338?s=48" width="24" height="24" alt=""></a> [akien-mga](https://github.com/akien-mga)<br><sub>Rémi Verschelde</sub> | **860** | 1,808 | 0d | +82% | 852 | 1,804 | · | ██▆▆▂▃▂▂▂▄▃▃ |
 | 12 | <a href="https://github.com/FrederikBolding"><img src="https://avatars.githubusercontent.com/u/1561200?s=48" width="24" height="24" alt=""></a> [FrederikBolding](https://github.com/FrederikBolding)<br><sub>Frederik Bolding</sub> | **857** | 2,193 | 0d | +34% | 947 | 483 | · | ▃▆▄▆▅▆▅▄▅▅█▅ |

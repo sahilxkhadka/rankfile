@@ -2,7 +2,7 @@
 
 100 ranked out of 3,799 developers who list Zambia on GitHub. Entry needs about 42 followers. Updated 2026-12-25.
 
-4 of the 7 people checked so far published commits co-authored with Claude in the past year.
+5 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/marksikaundi"><img src="https://avatars.githubusercontent.com/u/58531374?s=48" width="24" height="24" alt=""></a> [marksikaundi](https://github.com/marksikaundi)<br><sub>Mark Sikaundi</sub> | **655** | 795 | 41d | +56% | 0 | 219 | 0 | ▅▇▆█▄▅▆▃▄▆▇▄ |
 | 6 | <a href="https://github.com/Doreen2002"><img src="https://avatars.githubusercontent.com/u/50717922?s=48" width="24" height="24" alt=""></a> [Doreen2002](https://github.com/Doreen2002)<br><sub>MwapeDoreen</sub> | **651** | 195 | 0d | -39% | 0 | 94 | 0 | ▄▇▆▄▃██▅▆▅▃▃ |
 | 7 | <a href="https://github.com/blessedjasonmwanza"><img src="https://avatars.githubusercontent.com/u/35315311?s=48" width="24" height="24" alt=""></a> [blessedjasonmwanza](https://github.com/blessedjasonmwanza)<br><sub>Blessed Jason Mwanza</sub> | **607** | 279 | 4d | +108% | 0 | 105 | 0 | ▂▂▃▃▁▃▂▃▃▃▅█ |
-| 8 | <a href="https://github.com/ElijahMwambazi"><img src="https://avatars.githubusercontent.com/u/62639996?s=48" width="24" height="24" alt=""></a> [ElijahMwambazi](https://github.com/ElijahMwambazi)<br><sub>Elijahhhh</sub> | **573** | 864 | 2d | +146% | 0 | 127 | · | ▁▁▁▅▃▁▃▁▃▃█▅ |
+| 8 | <a href="https://github.com/ElijahMwambazi"><img src="https://avatars.githubusercontent.com/u/62639996?s=48" width="24" height="24" alt=""></a> [ElijahMwambazi](https://github.com/ElijahMwambazi)<br><sub>Elijahhhh</sub> | **573** | 864 | 2d | +146% | 0 | 127 | 146 <sub>19.3%</sub> | ▁▁▁▅▃▁▃▁▃▃█▅ |
 | 9 | <a href="https://github.com/Mwapsam"><img src="https://avatars.githubusercontent.com/u/43408618?s=48" width="24" height="24" alt=""></a> [Mwapsam](https://github.com/Mwapsam)<br><sub>Samuel Chimfwembe</sub> | **556** | 219 | 3d | -5% | 0 | 52 | · | ▁▁▁▁▁▃▆▃█▆▆▄ |
 | 10 | <a href="https://github.com/ritchiemwewa"><img src="https://avatars.githubusercontent.com/u/74001397?s=48" width="24" height="24" alt=""></a> [ritchiemwewa](https://github.com/ritchiemwewa)<br><sub>Ritchie Mwewa</sub> | **553** | 663 | 0d | +10% | 0 | 311 | · | ▆█▃▂▁▂▂▂▂▂▁▃ |
 | 11 | <a href="https://github.com/AaronMk44"><img src="https://avatars.githubusercontent.com/u/77462566?s=48" width="24" height="24" alt=""></a> [AaronMk44](https://github.com/AaronMk44)<br><sub>Aaron Mkandawire</sub> | **538** | 486 | 0d | +161% | 0 | 51 | · | ▁▂▂▂▂▄▂▁▄▃█▄ |
@@ -151,8 +151,9 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/c00p75"><img src="https://avatars.githubusercontent.com/u/78291662?s=48" width="24" height="24" alt=""></a> [c00p75](https://github.com/c00p75)<br><sub>George M'sapenda</sub> | **600 <sub>58.4%</sub>** | ▁▂▂▂▂▂▂▂▃█▅▄ |
 | 2 | <a href="https://github.com/Isaac-Zimba-J"><img src="https://avatars.githubusercontent.com/u/74758329?s=48" width="24" height="24" alt=""></a> [Isaac-Zimba-J](https://github.com/Isaac-Zimba-J)<br><sub>Isaac J Zimba</sub> | **407 <sub>62.1%</sub>** | ▂▁▂▃▃▆▅▂▄▄█▇ |
-| 3 | <a href="https://github.com/engineervix"><img src="https://avatars.githubusercontent.com/u/7713776?s=48" width="24" height="24" alt=""></a> [engineervix](https://github.com/engineervix)<br><sub>Victor Miti</sub> | **8 <sub>0.4%</sub>** | ▄█▆▂▅▇▆▇▅▂▅▄ |
-| 4 | <a href="https://github.com/boniface"><img src="https://avatars.githubusercontent.com/u/550236?s=48" width="24" height="24" alt=""></a> [boniface](https://github.com/boniface)<br><sub>Boniface Kabaso</sub> | **1 <sub>0.2%</sub>** | ▂▄▂▂▂▃▂▄█▅▁▃ |
+| 3 | <a href="https://github.com/ElijahMwambazi"><img src="https://avatars.githubusercontent.com/u/62639996?s=48" width="24" height="24" alt=""></a> [ElijahMwambazi](https://github.com/ElijahMwambazi)<br><sub>Elijahhhh</sub> | **146 <sub>19.3%</sub>** | ▁▁▁▅▃▁▃▁▃▃█▅ |
+| 4 | <a href="https://github.com/engineervix"><img src="https://avatars.githubusercontent.com/u/7713776?s=48" width="24" height="24" alt=""></a> [engineervix](https://github.com/engineervix)<br><sub>Victor Miti</sub> | **8 <sub>0.4%</sub>** | ▄█▆▂▅▇▆▇▅▂▅▄ |
+| 5 | <a href="https://github.com/boniface"><img src="https://avatars.githubusercontent.com/u/550236?s=48" width="24" height="24" alt=""></a> [boniface](https://github.com/boniface)<br><sub>Boniface Kabaso</sub> | **1 <sub>0.2%</sub>** | ▂▄▂▂▂▃▂▄█▅▁▃ |
 
 </details>
 

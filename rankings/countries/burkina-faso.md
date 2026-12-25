@@ -2,7 +2,7 @@
 
 100 ranked out of 1,114 developers who list Burkina Faso on GitHub. Entry needs about 8 followers. Updated 2026-12-25.
 
-7 of the 8 people checked so far published commits co-authored with Claude in the past year.
+7 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/NICE-DEV226"><img src="https://avatars.githubusercontent.com/u/218308544?s=48" width="24" height="24" alt=""></a> [NICE-DEV226](https://github.com/NICE-DEV226)<br><sub>Azaël Wend-panga SAWADOGO </sub> | **642** | 1,364 | 0d | +196% | 21 | 37 | 3 <sub>0.3%</sub> | ▁▁▁▁▁▁▁▃▃▆█▄ |
 | 7 | <a href="https://github.com/faso-dev"><img src="https://avatars.githubusercontent.com/u/40303326?s=48" width="24" height="24" alt=""></a> [faso-dev](https://github.com/faso-dev)<br><sub>Clovis S.J Onadja</sub> | **629** | 89 | 8d | +104% | 0 | 104 | 0 | ▁▂▃▃▃▅▄▃▄▅█▇ |
 | 8 | <a href="https://github.com/jomvick"><img src="https://avatars.githubusercontent.com/u/217502378?s=48" width="24" height="24" alt=""></a> [jomvick](https://github.com/jomvick)<br><sub>koanda chekib</sub> | **612** | 1,162 | 1d | +134% | 1 | 10 | 1 <sub>0.1%</sub> | ▁▁▁▁▂▃▁▃▅▆█▆ |
-| 9 | <a href="https://github.com/PANK4SS"><img src="https://avatars.githubusercontent.com/u/187225425?s=48" width="24" height="24" alt=""></a> [PANK4SS](https://github.com/PANK4SS)<br><sub>Pankassi Jean-Louis Rayane BICABA</sub> | **592** | 868 | 0d | +575% | 9 | 42 | · | ▁▂▁▁▁▂▂▂▂█▇▄ |
+| 9 | <a href="https://github.com/PANK4SS"><img src="https://avatars.githubusercontent.com/u/187225425?s=48" width="24" height="24" alt=""></a> [PANK4SS](https://github.com/PANK4SS)<br><sub>Pankassi Jean-Louis Rayane BICABA</sub> | **592** | 868 | 0d | +575% | 9 | 42 | 0 | ▁▂▁▁▁▂▂▂▂█▇▄ |
 | 10 | <a href="https://github.com/serge-eric-kalaga"><img src="https://avatars.githubusercontent.com/u/73985179?s=48" width="24" height="24" alt=""></a> [serge-eric-kalaga](https://github.com/serge-eric-kalaga)<br><sub>KALAGA Serge Eric</sub> | **580** | 570 | 11d | +18% | 0 | 24 | · | ▃▅█▇▅▅▅▂▅▄▅▄ |
 | 11 | <a href="https://github.com/ao627515"><img src="https://avatars.githubusercontent.com/u/104501708?s=48" width="24" height="24" alt=""></a> [ao627515](https://github.com/ao627515)<br><sub>Abdoul Aziz Ouedraogo</sub> | **571** | 155 | 0d | -40% | 0 | 15 | · | ▆▆▄▃▆█▄▅▆▄▃▃ |
 | 12 | <a href="https://github.com/ArielShadrac"><img src="https://avatars.githubusercontent.com/u/155587622?s=48" width="24" height="24" alt=""></a> [ArielShadrac](https://github.com/ArielShadrac)<br><sub>Ouedraogo Fildouindé Ariel Shadrac</sub> | **569** | 1,360 | 0d | +54% | 6 | 39 | · | ▁▂▅▄█▄▂▁▂▃▁▂ |

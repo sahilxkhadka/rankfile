@@ -2,7 +2,7 @@
 
 99 ranked out of 11,203 developers who list Estonia on GitHub. Entry needs about 102 followers. Updated 2026-12-25.
 
-7 of the 8 people checked so far published commits co-authored with Claude in the past year.
+7 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/thomasklemm"><img src="https://avatars.githubusercontent.com/u/1100176?s=48" width="24" height="24" alt=""></a> [thomasklemm](https://github.com/thomasklemm)<br><sub>Thomas Klemm</sub> | **844** | 6,225 | 12d | +115% | 32 | 218 | 490 <sub>3.7%</sub> | ▁▁▂▄▂▃▃▃▃▅█▃ |
 | 7 | <a href="https://github.com/egonelbre"><img src="https://avatars.githubusercontent.com/u/192964?s=48" width="24" height="24" alt=""></a> [egonelbre](https://github.com/egonelbre)<br><sub>Egon Elbre</sub> | **842** | 8,055 | 31d | +37% | 22 | 606 | 574 <sub>5.6%</sub> | ▁▂▂▃▁▁▁█▃▆▄▆ |
 | 8 | <a href="https://github.com/asolntsev"><img src="https://avatars.githubusercontent.com/u/279773?s=48" width="24" height="24" alt=""></a> [asolntsev](https://github.com/asolntsev)<br><sub>Andrei Solntsev</sub> | **821** | 2,419 | 13d | +54% | 248 | 458 | 381 <sub>10.8%</sub> | ▆▆▄█▃▄▅▅▄▆▇▇ |
-| 9 | <a href="https://github.com/azdanov"><img src="https://avatars.githubusercontent.com/u/6123841?s=48" width="24" height="24" alt=""></a> [azdanov](https://github.com/azdanov)<br><sub>Anton Ždanov</sub> | **821** | 3,175 | 170d | +66% | 83 | 125 | · | ▁▂▃▂▄▄▃▄▆▆██ |
+| 9 | <a href="https://github.com/azdanov"><img src="https://avatars.githubusercontent.com/u/6123841?s=48" width="24" height="24" alt=""></a> [azdanov](https://github.com/azdanov)<br><sub>Anton Ždanov</sub> | **821** | 3,175 | 170d | +66% | 83 | 125 | 0 | ▁▂▃▂▄▄▃▄▆▆██ |
 | 10 | <a href="https://github.com/Param-Harrison"><img src="https://avatars.githubusercontent.com/u/2607519?s=48" width="24" height="24" alt=""></a> [Param-Harrison](https://github.com/Param-Harrison)<br><sub>Paramanantham Harrison</sub> | **820** | 5,379 | 0d | +272% | 6 | 102 | · | ▁▁▁▁▁▁▁▂▄▄█▄ |
 | 11 | <a href="https://github.com/andrii-bodnar"><img src="https://avatars.githubusercontent.com/u/29282228?s=48" width="24" height="24" alt=""></a> [andrii-bodnar](https://github.com/andrii-bodnar)<br><sub>Andrii Bodnar</sub> | **810** | 2,283 | 61d | +25% | 1,005 | 129 | · | ▂▄▅▄▂▅▆▅▇▆██ |
 | 12 | <a href="https://github.com/Siim"><img src="https://avatars.githubusercontent.com/u/44247?s=48" width="24" height="24" alt=""></a> [Siim](https://github.com/Siim)<br><sub>Siim Haugas</sub> | **808** | 5,818 | 117d | +397% | 0 | 133 | · | ▁▁▁▁▁▁▁▁▄▃▆█ |

@@ -2,7 +2,7 @@
 
 100 ranked out of 13,457 developers who list Algeria on GitHub. Entry needs about 149 followers. Updated 2026-12-25.
 
-6 of the 8 people checked so far published commits co-authored with Claude in the past year.
+6 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/hexxt-git"><img src="https://avatars.githubusercontent.com/u/88392191?s=48" width="24" height="24" alt=""></a> [hexxt-git](https://github.com/hexxt-git)<br><sub>Salah Zeghdani</sub> | **716** | 621 | 8d | +121% | 5 | 155 | 6 <sub>0.7%</sub> | ▂▂▂▃▂▂▃▃▃▃█▄ |
 | 7 | <a href="https://github.com/aimen08"><img src="https://avatars.githubusercontent.com/u/32209952?s=48" width="24" height="24" alt=""></a> [aimen08](https://github.com/aimen08)<br><sub>Aymen Hamza</sub> | **689** | 485 | 96d | +63% | 0 | 394 | 385 <sub>49%</sub> | ▂▂▂▃▂▃▃▄▅▄▆█ |
 | 8 | <a href="https://github.com/bkader"><img src="https://avatars.githubusercontent.com/u/4732702?s=48" width="24" height="24" alt=""></a> [bkader](https://github.com/bkader)<br><sub>Kader Bouyakoub</sub> | **679** | 10,249 | 10d | +125% | 0 | 227 | 0 | ▃▅▂▂▅▁▁▁▆█▄▁ |
-| 9 | <a href="https://github.com/yasserbdj96"><img src="https://avatars.githubusercontent.com/u/24677945?s=48" width="24" height="24" alt=""></a> [yasserbdj96](https://github.com/yasserbdj96)<br><sub>Boudjada Yasser</sub> | **670** | 783 | 1d | -54% | 0 | 1,160 | · | ▂▂▂▂▂█▄▁▂▂▁▁ |
+| 9 | <a href="https://github.com/yasserbdj96"><img src="https://avatars.githubusercontent.com/u/24677945?s=48" width="24" height="24" alt=""></a> [yasserbdj96](https://github.com/yasserbdj96)<br><sub>Boudjada Yasser</sub> | **670** | 783 | 1d | -54% | 0 | 1,160 | 0 | ▂▂▂▂▂█▄▁▂▂▁▁ |
 | 10 | <a href="https://github.com/MoussaabBadla"><img src="https://avatars.githubusercontent.com/u/106885435?s=48" width="24" height="24" alt=""></a> [MoussaabBadla](https://github.com/MoussaabBadla)<br><sub>Moussaab Badla</sub> | **664** | 330 | 7d | +21% | 4 | 195 | · | ▂▁▂▂▃▄▆▂▄▃▄█ |
 | 11 | <a href="https://github.com/01walid"><img src="https://avatars.githubusercontent.com/u/983020?s=48" width="24" height="24" alt=""></a> [01walid](https://github.com/01walid)<br><sub>Walid ZIOUCHE</sub> | **650** | 112 | 34d | +726% | 2 | 432 | · | ▁▁▁▂▁▂▁▁▂▆▃█ |
 | 12 | <a href="https://github.com/x4nth055"><img src="https://avatars.githubusercontent.com/u/37851086?s=48" width="24" height="24" alt=""></a> [x4nth055](https://github.com/x4nth055)<br><sub>Rockikz</sub> | **644** | 199 | 2d | +1% | 0 | 850 | · | ▃▄▃▃▄▅▆▄█▆█▄ |
