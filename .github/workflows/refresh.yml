@@ -9,9 +9,11 @@ on:
         description: Limit to these countries (comma-separated slugs)
         default: ''
   schedule:
-    # Weekly, to stay within a private repository's free Actions minutes.
-    # Once the repository is public, minutes are free: change this to daily.
+    # Weekly. Fits in a private repository's free Actions minutes.
     - cron: '17 2 * * 1'
+    # Every six hours, only when the repository variable REFRESH_OFTEN is "true".
+    # Turn that on once the repository is public, where minutes are free.
+    - cron: '43 */6 * * *'
 permissions:
   contents: write
 concurrency:
@@ -19,6 +21,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   refresh:
+    if: github.event.schedule != '43 */6 * * *' || vars.REFRESH_OFTEN == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 350
     steps:

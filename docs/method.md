@@ -38,6 +38,17 @@ Momentum compares the last 90 days with the 90 before: `(recent - before) / (bef
 - GitHub can't list people by contributions. Someone with few followers is missing until they add themselves.
 - Private contributions are shown but never ranked.
 
+## Keeping the data fresh
+
+The [Refresh rankings](../.github/workflows/refresh.yml) workflow runs weekly and starts with the country that has waited longest.
+
+- It commits every 10 minutes, so a run that stops early loses little and the next one carries on from there.
+- When GitHub fails or limits a request, that country keeps its last good rankings.
+- A result that looks wrong never replaces a good one: a list that shrinks by half, empty calendars, duplicates or incomplete rows.
+- The website is a static build of the last good data, so it stays up whatever happens to a refresh.
+
+Set the repository variable `REFRESH_OFTEN` to `true` to refresh every six hours.
+
 ## Not on the list?
 
 Add your username to [`config/guests.json`](../config/guests.json) in a pull request, and make sure your GitHub location names one country. The next refresh ranks you with everyone else, however many followers you have.

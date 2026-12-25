@@ -52,7 +52,7 @@ function Ranked({ country }: { country: Country }) {
           <div className="clay-panel"><h2>With Claude</h2>{country.checked ? <><strong>{claudeUse(country)}</strong><p>{country.checked >= 30 ? `${country.withClaude} of the ${country.checked}` : 'That many of the'} top developers checked so far shipped at least one public commit with Claude this year.</p></> : <p>Not checked yet. The next refresh picks this up.</p>}</div>
         </section>
         <LensTabs value={lens.key} onChange={(key) => set('lens', key === 'score' ? '' : key)} />
-        <p className="lens-note">{LENS_NOTES[lens.key]}</p>
+        <p className="lens-note">{LENS_NOTES[lens.key]} Updated {new Date(file.updatedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long' })}.</p>
         {file.cities.length > 0 && (
           <div className="cities" role="group" aria-label="City">
             <button aria-pressed={!city} onClick={() => set('city', '')}>All of {country.name}</button>

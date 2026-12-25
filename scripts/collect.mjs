@@ -86,7 +86,8 @@ async function collectCountry(country, visitors = []) {
     developers = page.userCount;
     seen += size;
     for (const node of page.nodes ?? []) {
-      if (node?.login && !isOptedOut(node.login)) rows.push(toRow(node));
+      // Followers change while we page through, so someone can turn up on two pages.
+      if (node?.login && !isOptedOut(node.login) && !rows.some((r) => r.login === node.login)) rows.push(toRow(node));
     }
     if (!page.pageInfo.hasNextPage) break;
     after = page.pageInfo.endCursor;

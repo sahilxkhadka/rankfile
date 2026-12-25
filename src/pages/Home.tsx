@@ -32,7 +32,7 @@ function Flight({ onSearch }: { onSearch: () => void }) {
 
   useGSAP(() => {
     const wide = matchMedia('(min-width: 861px)').matches;
-    const rest = wide ? { zoom: 1.3, x: 0.27, y: -0.14 } : { zoom: 0.8, x: 0.16, y: -0.37 };
+    const rest = wide ? { zoom: 1.3, x: 0.33, y: -0.14 } : { zoom: 0.8, x: 0.16, y: -0.37 };
     const near = wide ? { zoom: 1.75, x: 0.2, y: -0.06 } : { zoom: 1.0, x: 0, y: 0.1 };
     Object.assign(view.current, startView(rest));
     if (!stops.length) return;
@@ -234,7 +234,7 @@ function Boarding({ onSearch }: { onSearch: () => void }) {
     <section className="boarding">
       <h2>Your passport <br />is ready.</h2>
       <p>If you're ranked, you have a passport: your year, your stamps, and a badge for your README.</p>
-      <Magnetic><button className="button ink" onClick={onSearch}>Look yourself up</button></Magnetic>
+      <Magnetic><button className="button" onClick={onSearch}>Look yourself up</button></Magnetic>
     </section>
   );
 }

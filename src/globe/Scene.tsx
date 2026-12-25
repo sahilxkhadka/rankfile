@@ -92,7 +92,7 @@ export default function Scene({ view, countries, route }: GlobeProps) {
       const color = (name: string) => new THREE.Color(css.getPropertyValue(name).trim());
       (ocean.material as THREE.MeshBasicMaterial).color = color('--ocean');
       uniforms.land.value = color('--land');
-      uniforms.hot.value = color('--signal-ink');
+      uniforms.hot.value = color('--focus');
       (pins.material as THREE.MeshBasicMaterial).color = color('--pin');
       arcMaterial.color = color('--clay');
     };
