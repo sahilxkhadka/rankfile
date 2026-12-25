@@ -2,14 +2,16 @@
 
 100 ranked out of 6,348 developers who list Cyprus on GitHub. Entry needs about 78 followers. Updated 2026-12-25.
 
+4 of the 4 people checked so far published commits co-authored with Claude in the past year.
+
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-| 1 | <a href="https://github.com/FZambia"><img src="https://avatars.githubusercontent.com/u/1196565?s=48" width="24" height="24" alt=""></a> [FZambia](https://github.com/FZambia)<br><sub>Alexander Emelin</sub> | **842** | 2,460 | 9d | +42% | 8 | 474 | · | ▂▁▂▁▂▃▃▃█▇█▄ |
-| 2 | <a href="https://github.com/zloirock"><img src="https://avatars.githubusercontent.com/u/2213682?s=48" width="24" height="24" alt=""></a> [zloirock](https://github.com/zloirock)<br><sub>Denis Pushkarev</sub> | **840** | 1,658 | 25d | +694% | 62 | 7,522 | · | ▂▄▃▂▁▁▂▂▁▂▇█ |
-| 3 | <a href="https://github.com/polterguy"><img src="https://avatars.githubusercontent.com/u/8466933?s=48" width="24" height="24" alt=""></a> [polterguy](https://github.com/polterguy)<br><sub>Thomas Hansen</sub> | **791** | 2,188 | 7d | +290% | 0 | 247 | · | ▂▃▃▃▃▂▂▃▂▁█▇ |
-| 4 | <a href="https://github.com/andrewtelnov"><img src="https://avatars.githubusercontent.com/u/5655108?s=48" width="24" height="24" alt=""></a> [andrewtelnov](https://github.com/andrewtelnov)<br><sub>Andrew</sub> | **785** | 3,608 | 68d | +111% | 371 | 93 | · | ▂▂▃▅▃▃▃▂▄▅█▆ |
+| 1 | <a href="https://github.com/FZambia"><img src="https://avatars.githubusercontent.com/u/1196565?s=48" width="24" height="24" alt=""></a> [FZambia](https://github.com/FZambia)<br><sub>Alexander Emelin</sub> | **842** | 2,460 | 9d | +42% | 8 | 474 | 25 <sub>1%</sub> | ▂▁▂▁▂▃▃▃█▇█▄ |
+| 2 | <a href="https://github.com/zloirock"><img src="https://avatars.githubusercontent.com/u/2213682?s=48" width="24" height="24" alt=""></a> [zloirock](https://github.com/zloirock)<br><sub>Denis Pushkarev</sub> | **840** | 1,658 | 25d | +694% | 62 | 7,522 | 2 <sub>0.1%</sub> | ▂▄▃▂▁▁▂▂▁▂▇█ |
+| 3 | <a href="https://github.com/polterguy"><img src="https://avatars.githubusercontent.com/u/8466933?s=48" width="24" height="24" alt=""></a> [polterguy](https://github.com/polterguy)<br><sub>Thomas Hansen</sub> | **791** | 2,188 | 7d | +290% | 0 | 247 | 150 <sub>5.8%</sub> | ▂▃▃▃▃▂▂▃▂▁█▇ |
+| 4 | <a href="https://github.com/andrewtelnov"><img src="https://avatars.githubusercontent.com/u/5655108?s=48" width="24" height="24" alt=""></a> [andrewtelnov](https://github.com/andrewtelnov)<br><sub>Andrew</sub> | **785** | 3,608 | 68d | +111% | 371 | 93 | 208 <sub>8.5%</sub> | ▂▂▃▅▃▃▃▂▄▅█▆ |
 | 5 | <a href="https://github.com/chromealex"><img src="https://avatars.githubusercontent.com/u/5654506?s=48" width="24" height="24" alt=""></a> [chromealex](https://github.com/chromealex)<br><sub>Alex Silaev</sub> | **776** | 18,547 | 19d | +22,781% | 0 | 214 | · | ▁▁▁▁▁▁▁▁▁▁█▄ |
 | 6 | <a href="https://github.com/sakno"><img src="https://avatars.githubusercontent.com/u/1043452?s=48" width="24" height="24" alt=""></a> [sakno](https://github.com/sakno)<br><sub>Roman Sakno</sub> | **762** | 3,255 | 0d | +64% | 125 | 109 | · | ▅▅▃▂▄▂▄▄▄▄█▆ |
 | 7 | <a href="https://github.com/lisachenko"><img src="https://avatars.githubusercontent.com/u/640114?s=48" width="24" height="24" alt=""></a> [lisachenko](https://github.com/lisachenko)<br><sub>Alexander Lisachenko</sub> | **759** | 2,505 | 1d | -40% | 112 | 359 | · | ▂▁▁▃▂▂▁█▅▃▅▁ |
@@ -145,7 +147,12 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/andrewtelnov"><img src="https://avatars.githubusercontent.com/u/5655108?s=48" width="24" height="24" alt=""></a> [andrewtelnov](https://github.com/andrewtelnov)<br><sub>Andrew</sub> | **208 <sub>8.5%</sub>** | ▂▂▃▅▃▃▃▂▄▅█▆ |
+| 2 | <a href="https://github.com/polterguy"><img src="https://avatars.githubusercontent.com/u/8466933?s=48" width="24" height="24" alt=""></a> [polterguy](https://github.com/polterguy)<br><sub>Thomas Hansen</sub> | **150 <sub>5.8%</sub>** | ▂▃▃▃▃▂▂▃▂▁█▇ |
+| 3 | <a href="https://github.com/FZambia"><img src="https://avatars.githubusercontent.com/u/1196565?s=48" width="24" height="24" alt=""></a> [FZambia](https://github.com/FZambia)<br><sub>Alexander Emelin</sub> | **25 <sub>1%</sub>** | ▂▁▂▁▂▃▃▃█▇█▄ |
+| 4 | <a href="https://github.com/zloirock"><img src="https://avatars.githubusercontent.com/u/2213682?s=48" width="24" height="24" alt=""></a> [zloirock](https://github.com/zloirock)<br><sub>Denis Pushkarev</sub> | **2 <sub>0.1%</sub>** | ▂▄▃▂▁▁▂▂▁▂▇█ |
 
 </details>
 

@@ -20,7 +20,7 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 
 <!-- rankings:start -->
 
-**5,855 developers** ranked across **58 countries**. Last refresh: 2026-12-25.
+**7,246 developers** ranked across **72 countries**. Last refresh: 2026-12-25.
 
 ### World boards
 
@@ -48,64 +48,73 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 | 1 | <a href="https://github.com/noahgift"><img src="https://avatars.githubusercontent.com/u/58792?s=48" width="24" height="24" alt=""></a> [noahgift](https://github.com/noahgift)<br><sub>Noah Gift</sub> | 🇪🇸 [Spain](rankings/countries/spain.md) | **22,952 <sub>84.4%</sub>** | ▃▇█▄▃▃▁▂▄▄▇▅ |
 | 2 | <a href="https://github.com/alexey-milovidov"><img src="https://avatars.githubusercontent.com/u/18581488?s=48" width="24" height="24" alt=""></a> [alexey-milovidov](https://github.com/alexey-milovidov)<br><sub>Alexey Milovidov</sub> | 🇳🇱 [Netherlands](rankings/countries/netherlands.md) | **15,356 <sub>25.9%</sub>** | ▁▃▃▄▅▄▆██▇▆▇ |
 | 3 | <a href="https://github.com/Leonxlnx"><img src="https://avatars.githubusercontent.com/u/219127460?s=48" width="24" height="24" alt=""></a> [Leonxlnx](https://github.com/Leonxlnx)<br><sub>Leon Lin</sub> | 🇩🇪 [Germany](rankings/countries/germany.md) | **13,946 <sub>47%</sub>** | ▁▂▁▂▄▃▂▄▂▃▅█ |
-| 4 | <a href="https://github.com/jeffersongoncalves"><img src="https://avatars.githubusercontent.com/u/411493?s=48" width="24" height="24" alt=""></a> [jeffersongoncalves](https://github.com/jeffersongoncalves)<br><sub>Jefferson Gonçalves</sub> | 🇧🇷 [Brazil](rankings/countries/brazil.md) | **12,349 <sub>46.3%</sub>** | ▂▂▃▃▂▂▂▂█▄▆▇ |
-| 5 | <a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=48" width="24" height="24" alt=""></a> [akitaonrails](https://github.com/akitaonrails)<br><sub>Fabio Akita</sub> | 🇧🇷 [Brazil](rankings/countries/brazil.md) | **12,188 <sub>37.2%</sub>** | ▁▂▂▂▂▂▃▃▅▇█▃ |
-| 6 | <a href="https://github.com/behdad"><img src="https://avatars.githubusercontent.com/u/142891?s=48" width="24" height="24" alt=""></a> [behdad](https://github.com/behdad)<br><sub>Behdad Esfahbod</sub> | 🇨🇦 [Canada](rankings/countries/canada.md) | **10,932 <sub>39.5%</sub>** | ▁▂▄▄▁▁█▅▂▂▂▂ |
-| 7 | <a href="https://github.com/matz"><img src="https://avatars.githubusercontent.com/u/30733?s=48" width="24" height="24" alt=""></a> [matz](https://github.com/matz)<br><sub>Yukihiro "Matz" Matsumoto</sub> | 🇯🇵 [Japan](rankings/countries/japan.md) | **10,468 <sub>36.7%</sub>** | ▁▁▁▁▂▃▂▂▂▆▄█ |
-| 8 | <a href="https://github.com/mizchi"><img src="https://avatars.githubusercontent.com/u/73962?s=48" width="24" height="24" alt=""></a> [mizchi](https://github.com/mizchi)<br><sub>Kotaro Chikuba</sub> | 🇯🇵 [Japan](rankings/countries/japan.md) | **10,241 <sub>39.2%</sub>** | ▂▃▃▄▄▃▂▃▄▂▃█ |
-| 9 | <a href="https://github.com/oetiker"><img src="https://avatars.githubusercontent.com/u/429279?s=48" width="24" height="24" alt=""></a> [oetiker](https://github.com/oetiker)<br><sub>Tobias Oetiker</sub> | 🇨🇭 [Switzerland](rankings/countries/switzerland.md) | **8,102 <sub>77.6%</sub>** | ▁▂▂▃▁▅▃▆▄██▄ |
-| 10 | <a href="https://github.com/lidge-jun"><img src="https://avatars.githubusercontent.com/u/243035832?s=48" width="24" height="24" alt=""></a> [lidge-jun](https://github.com/lidge-jun)<br><sub>JUN</sub> | 🇰🇷 [South Korea](rankings/countries/south-korea.md) | **7,641 <sub>6.8%</sub>** | ▁▁▁▂▂▄▄▅▆▄▄█ |
+| 4 | <a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=48" width="24" height="24" alt=""></a> [ersinkoc](https://github.com/ersinkoc)<br><sub>Ersin KOÇ</sub> | 🇪🇪 [Estonia](rankings/countries/estonia.md) | **12,916 <sub>15.4%</sub>** | ▁▂▂▄▃▄▃▂▃▃█▇ |
+| 5 | <a href="https://github.com/jeffersongoncalves"><img src="https://avatars.githubusercontent.com/u/411493?s=48" width="24" height="24" alt=""></a> [jeffersongoncalves](https://github.com/jeffersongoncalves)<br><sub>Jefferson Gonçalves</sub> | 🇧🇷 [Brazil](rankings/countries/brazil.md) | **12,349 <sub>46.3%</sub>** | ▂▂▃▃▂▂▂▂█▄▆▇ |
+| 6 | <a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=48" width="24" height="24" alt=""></a> [akitaonrails](https://github.com/akitaonrails)<br><sub>Fabio Akita</sub> | 🇧🇷 [Brazil](rankings/countries/brazil.md) | **12,188 <sub>37.2%</sub>** | ▁▂▂▂▂▂▃▃▅▇█▃ |
+| 7 | <a href="https://github.com/behdad"><img src="https://avatars.githubusercontent.com/u/142891?s=48" width="24" height="24" alt=""></a> [behdad](https://github.com/behdad)<br><sub>Behdad Esfahbod</sub> | 🇨🇦 [Canada](rankings/countries/canada.md) | **10,932 <sub>39.5%</sub>** | ▁▂▄▄▁▁█▅▂▂▂▂ |
+| 8 | <a href="https://github.com/matz"><img src="https://avatars.githubusercontent.com/u/30733?s=48" width="24" height="24" alt=""></a> [matz](https://github.com/matz)<br><sub>Yukihiro "Matz" Matsumoto</sub> | 🇯🇵 [Japan](rankings/countries/japan.md) | **10,468 <sub>36.7%</sub>** | ▁▁▁▁▂▃▂▂▂▆▄█ |
+| 9 | <a href="https://github.com/mizchi"><img src="https://avatars.githubusercontent.com/u/73962?s=48" width="24" height="24" alt=""></a> [mizchi](https://github.com/mizchi)<br><sub>Kotaro Chikuba</sub> | 🇯🇵 [Japan](rankings/countries/japan.md) | **10,241 <sub>39.2%</sub>** | ▂▃▃▄▄▃▂▃▄▂▃█ |
+| 10 | <a href="https://github.com/oetiker"><img src="https://avatars.githubusercontent.com/u/429279?s=48" width="24" height="24" alt=""></a> [oetiker](https://github.com/oetiker)<br><sub>Tobias Oetiker</sub> | 🇨🇭 [Switzerland](rankings/countries/switzerland.md) | **8,102 <sub>77.6%</sub>** | ▁▂▂▃▁▅▃▆▄██▄ |
 
 ### Countries
 
-<details><summary><b>Africa</b> (12)</summary>
+<details><summary><b>Africa</b> (16)</summary>
 
 | Country | Developers | Number one | Score | Using Claude |
 |:--|--:|:--|--:|--:|
 | 🇩🇿 [Algeria](rankings/countries/algeria.md) | 13,457 | [youknowriad](https://github.com/youknowriad) | 871 | 4 of 5 |
-| 🇦🇴 [Angola](rankings/countries/angola.md) | 6,346 | [alberto-rj](https://github.com/alberto-rj) | 761 | 1 of 4 |
-| 🇧🇯 [Benin](rankings/countries/benin.md) | 2,722 | [koladev32](https://github.com/koladev32) | 755 | 4 of 4 |
-| 🇧🇼 [Botswana](rankings/countries/botswana.md) | 1,410 | [darula-hpp](https://github.com/darula-hpp) | 762 | 1 of 4 |
-| 🇧🇫 [Burkina Faso](rankings/countries/burkina-faso.md) | 1,114 | [spwoodcock](https://github.com/spwoodcock) | 794 | 4 of 4 |
-| 🇧🇮 [Burundi](rankings/countries/burundi.md) | 721 | [srugano](https://github.com/srugano) | 594 | 1 of 4 |
+| 🇦🇴 [Angola](rankings/countries/angola.md) | 6,346 | [alberto-rj](https://github.com/alberto-rj) | 761 | 2 of 5 |
+| 🇧🇯 [Benin](rankings/countries/benin.md) | 2,722 | [koladev32](https://github.com/koladev32) | 755 | 5 of 5 |
+| 🇧🇼 [Botswana](rankings/countries/botswana.md) | 1,410 | [darula-hpp](https://github.com/darula-hpp) | 762 | 2 of 5 |
+| 🇧🇫 [Burkina Faso](rankings/countries/burkina-faso.md) | 1,114 | [spwoodcock](https://github.com/spwoodcock) | 794 | 5 of 5 |
+| 🇧🇮 [Burundi](rankings/countries/burundi.md) | 721 | [srugano](https://github.com/srugano) | 594 | 1 of 5 |
 | 🇨🇲 [Cameroon](rankings/countries/cameroon.md) | 6,546 | [chojuninengu](https://github.com/chojuninengu) | 835 | 3 of 4 |
-| 🇹🇩 [Chad](rankings/countries/chad.md) | 352 | [adoumouangnamouemmanuel](https://github.com/adoumouangnamouemmanuel) | 527 | 1 of 3 |
+| 🇹🇩 [Chad](rankings/countries/chad.md) | 352 | [adoumouangnamouemmanuel](https://github.com/adoumouangnamouemmanuel) | 527 | 1 of 4 |
+| 🇨🇩 [DR Congo](rankings/countries/dr-congo.md) | 3,520 | [NdekoCode](https://github.com/NdekoCode) | 853 | 3 of 4 |
 | 🇪🇬 [Egypt](rankings/countries/egypt.md) | 83,164 | [A-Hemeda](https://github.com/A-Hemeda) | 889 | 3 of 5 |
+| 🇪🇹 [Ethiopia](rankings/countries/ethiopia.md) | 16,467 | [vernu](https://github.com/vernu) | 804 | 1 of 4 |
+| 🇬🇦 [Gabon](rankings/countries/gabon.md) | 544 | [Ggboykxz](https://github.com/Ggboykxz) | 646 | · |
+| 🇬🇭 [Ghana](rankings/countries/ghana.md) | 18,162 | [0x15BA88FF](https://github.com/0x15BA88FF) | 829 | · |
 | 🇰🇪 [Kenya](rankings/countries/kenya.md) | 52,105 | [StanleyMasinde](https://github.com/StanleyMasinde) | 807 | 5 of 15 |
 | 🇳🇬 [Nigeria](rankings/countries/nigeria.md) | 97,969 | [appcypher](https://github.com/appcypher) | 884 | 7 of 15 |
 | 🇿🇦 [South Africa](rankings/countries/south-africa.md) | 58,789 | [mattleibow](https://github.com/mattleibow) | 886 | 4 of 4 |
 
 </details>
 
-<details><summary><b>Americas</b> (11)</summary>
+<details><summary><b>Americas</b> (15)</summary>
 
 | Country | Developers | Number one | Score | Using Claude |
 |:--|--:|:--|--:|--:|
 | 🇦🇷 [Argentina](rankings/countries/argentina.md) | 116,727 | [Railly](https://github.com/Railly) | 908 | 15 of 20 |
-| 🇧🇸 [Bahamas](rankings/countries/bahamas.md) | 408 | [KINGH242](https://github.com/KINGH242) | 583 | 2 of 4 |
-| 🇧🇴 [Bolivia](rankings/countries/bolivia.md) | 7,656 | [nicobytes](https://github.com/nicobytes) | 819 | 2 of 4 |
+| 🇧🇸 [Bahamas](rankings/countries/bahamas.md) | 408 | [KINGH242](https://github.com/KINGH242) | 583 | 3 of 5 |
+| 🇧🇴 [Bolivia](rankings/countries/bolivia.md) | 7,656 | [nicobytes](https://github.com/nicobytes) | 819 | 2 of 5 |
 | 🇧🇷 [Brazil](rankings/countries/brazil.md) | 586,037 | [akitaonrails](https://github.com/akitaonrails) | 968 | 16 of 16 |
 | 🇨🇦 [Canada](rankings/countries/canada.md) | 276,043 | [airyland](https://github.com/airyland) | 946 | 13 of 16 |
-| 🇨🇱 [Chile](rankings/countries/chile.md) | 46,342 | [maria-rcks](https://github.com/maria-rcks) | 908 | 3 of 3 |
-| 🇨🇴 [Colombia](rankings/countries/colombia.md) | 83,396 | [goanpeca](https://github.com/goanpeca) | 839 | 2 of 3 |
-| 🇨🇷 [Costa Rica](rankings/countries/costa-rica.md) | 15,792 | [glittercowboy](https://github.com/glittercowboy) | 889 | 3 of 3 |
-| 🇨🇺 [Cuba](rankings/countries/cuba.md) | 2,711 | [apiad](https://github.com/apiad) | 884 | · |
+| 🇨🇱 [Chile](rankings/countries/chile.md) | 46,342 | [maria-rcks](https://github.com/maria-rcks) | 908 | 4 of 4 |
+| 🇨🇴 [Colombia](rankings/countries/colombia.md) | 83,396 | [goanpeca](https://github.com/goanpeca) | 839 | 2 of 4 |
+| 🇨🇷 [Costa Rica](rankings/countries/costa-rica.md) | 15,792 | [glittercowboy](https://github.com/glittercowboy) | 889 | 4 of 4 |
+| 🇨🇺 [Cuba](rankings/countries/cuba.md) | 2,711 | [apiad](https://github.com/apiad) | 884 | 2 of 4 |
+| 🇩🇴 [Dominican Republic](rankings/countries/dominican-republic.md) | 7,528 | [alanhamlett](https://github.com/alanhamlett) | 841 | 3 of 4 |
+| 🇪🇨 [Ecuador](rankings/countries/ecuador.md) | 16,141 | [mikehardy](https://github.com/mikehardy) | 880 | 2 of 4 |
+| 🇸🇻 [El Salvador](rankings/countries/el-salvador.md) | 5,412 | [KevLehman](https://github.com/KevLehman) | 794 | 3 of 4 |
+| 🇬🇹 [Guatemala](rankings/countries/guatemala.md) | 8,284 | [albizures](https://github.com/albizures) | 752 | · |
 | 🇲🇽 [Mexico](rankings/countries/mexico.md) | 71,073 | [DouweM](https://github.com/DouweM) | 892 | 12 of 15 |
 | 🇺🇸 [United States](rankings/countries/united-states.md) | 1,991,158 | [steipete](https://github.com/steipete) | 1000 | 12 of 15 |
 
 </details>
 
-<details open><summary><b>Asia</b> (16)</summary>
+<details open><summary><b>Asia</b> (17)</summary>
 
 | Country | Developers | Number one | Score | Using Claude |
 |:--|--:|:--|--:|--:|
 | 🇦🇫 [Afghanistan](rankings/countries/afghanistan.md) | 4,796 | [Nasratullah-Shafiq](https://github.com/Nasratullah-Shafiq) | 856 | 2 of 5 |
-| 🇦🇲 [Armenia](rankings/countries/armenia.md) | 8,886 | [dannote](https://github.com/dannote) | 901 | 2 of 4 |
-| 🇦🇿 [Azerbaijan](rankings/countries/azerbaijan.md) | 9,649 | [martian56](https://github.com/martian56) | 921 | 2 of 4 |
-| 🇧🇭 [Bahrain](rankings/countries/bahrain.md) | 1,980 | [fairbird](https://github.com/fairbird) | 760 | 4 of 4 |
+| 🇦🇲 [Armenia](rankings/countries/armenia.md) | 8,886 | [dannote](https://github.com/dannote) | 901 | 3 of 5 |
+| 🇦🇿 [Azerbaijan](rankings/countries/azerbaijan.md) | 9,649 | [martian56](https://github.com/martian56) | 921 | 2 of 5 |
+| 🇧🇭 [Bahrain](rankings/countries/bahrain.md) | 1,980 | [fairbird](https://github.com/fairbird) | 760 | 4 of 5 |
 | 🇧🇩 [Bangladesh](rankings/countries/bangladesh.md) | 156,455 | [NazmusSayad](https://github.com/NazmusSayad) | 908 | 10 of 16 |
-| 🇰🇭 [Cambodia](rankings/countries/cambodia.md) | 7,455 | [nirvn](https://github.com/nirvn) | 804 | 3 of 4 |
+| 🇰🇭 [Cambodia](rankings/countries/cambodia.md) | 7,455 | [nirvn](https://github.com/nirvn) | 804 | 4 of 5 |
 | 🇨🇳 [China](rankings/countries/china.md) | 441,186 | [xiaolai](https://github.com/xiaolai) | 987 | 13 of 16 |
+| 🇬🇪 [Georgia](rankings/countries/georgia.md) | 8,221 | [jkomyno](https://github.com/jkomyno) | 882 | · |
 | 🇮🇳 [India](rankings/countries/india.md) | 1,265,587 | [debpalash](https://github.com/debpalash) | 940 | 11 of 16 |
 | 🇮🇩 [Indonesia](rankings/countries/indonesia.md) | 185,495 | [hendisantika](https://github.com/hendisantika) | 927 | 12 of 16 |
 | 🇯🇵 [Japan](rankings/countries/japan.md) | 148,331 | [onevcat](https://github.com/onevcat) | 979 | 16 of 16 |
@@ -118,20 +127,25 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 
 </details>
 
-<details><summary><b>Europe</b> (18)</summary>
+<details><summary><b>Europe</b> (23)</summary>
 
 | Country | Developers | Number one | Score | Using Claude |
 |:--|--:|:--|--:|--:|
 | 🇦🇱 [Albania](rankings/countries/albania.md) | 2,892 | [selimaj-dev](https://github.com/selimaj-dev) | 746 | 5 of 5 |
-| 🇦🇹 [Austria](rankings/countries/austria.md) | 42,368 | [mitsuhiko](https://github.com/mitsuhiko) | 941 | 3 of 4 |
-| 🇧🇾 [Belarus](rankings/countries/belarus.md) | 25,915 | [Nice3point](https://github.com/Nice3point) | 852 | 1 of 4 |
-| 🇧🇪 [Belgium](rankings/countries/belgium.md) | 40,267 | [NielsRogge](https://github.com/NielsRogge) | 955 | 3 of 4 |
-| 🇧🇦 [Bosnia and Herzegovina](rankings/countries/bosnia-and-herzegovina.md) | 4,675 | [AleksaMCode](https://github.com/AleksaMCode) | 824 | 3 of 4 |
-| 🇧🇬 [Bulgaria](rankings/countries/bulgaria.md) | 27,474 | [ggerganov](https://github.com/ggerganov) | 964 | 4 of 4 |
-| 🇭🇷 [Croatia](rankings/countries/croatia.md) | 13,186 | [nibzard](https://github.com/nibzard) | 870 | · |
-| 🇨🇾 [Cyprus](rankings/countries/cyprus.md) | 6,348 | [FZambia](https://github.com/FZambia) | 842 | · |
+| 🇦🇹 [Austria](rankings/countries/austria.md) | 42,368 | [mitsuhiko](https://github.com/mitsuhiko) | 941 | 4 of 5 |
+| 🇧🇾 [Belarus](rankings/countries/belarus.md) | 25,915 | [Nice3point](https://github.com/Nice3point) | 852 | 2 of 5 |
+| 🇧🇪 [Belgium](rankings/countries/belgium.md) | 40,267 | [NielsRogge](https://github.com/NielsRogge) | 955 | 4 of 5 |
+| 🇧🇦 [Bosnia and Herzegovina](rankings/countries/bosnia-and-herzegovina.md) | 4,675 | [AleksaMCode](https://github.com/AleksaMCode) | 824 | 4 of 5 |
+| 🇧🇬 [Bulgaria](rankings/countries/bulgaria.md) | 27,474 | [ggerganov](https://github.com/ggerganov) | 964 | 4 of 5 |
+| 🇭🇷 [Croatia](rankings/countries/croatia.md) | 13,186 | [nibzard](https://github.com/nibzard) | 870 | 2 of 4 |
+| 🇨🇾 [Cyprus](rankings/countries/cyprus.md) | 6,348 | [FZambia](https://github.com/FZambia) | 842 | 4 of 4 |
+| 🇨🇿 [Czechia](rankings/countries/czechia.md) | 37,740 | [Borda](https://github.com/Borda) | 926 | 2 of 4 |
+| 🇩🇰 [Denmark](rankings/countries/denmark.md) | 44,261 | [davidpdrsn](https://github.com/davidpdrsn) | 897 | 3 of 4 |
+| 🇪🇪 [Estonia](rankings/countries/estonia.md) | 11,203 | [ersinkoc](https://github.com/ersinkoc) | 942 | 1 of 1 |
+| 🇫🇮 [Finland](rankings/countries/finland.md) | 43,852 | [penberg](https://github.com/penberg) | 923 | 1 of 1 |
 | 🇫🇷 [France](rankings/countries/france.md) | 243,727 | [crazy-max](https://github.com/crazy-max) | 950 | 12 of 16 |
 | 🇩🇪 [Germany](rankings/countries/germany.md) | 352,478 | [Leonxlnx](https://github.com/Leonxlnx) | 966 | 13 of 16 |
+| 🇬🇷 [Greece](rankings/countries/greece.md) | 32,414 | [gakonst](https://github.com/gakonst) | 947 | · |
 | 🇮🇹 [Italy](rankings/countries/italy.md) | 109,596 | [mcollina](https://github.com/mcollina) | 962 | 13 of 16 |
 | 🇳🇱 [Netherlands](rankings/countries/netherlands.md) | 109,134 | [frenck](https://github.com/frenck) | 958 | 13 of 15 |
 | 🇵🇱 [Poland](rankings/countries/poland.md) | 119,092 | [josevalim](https://github.com/josevalim) | 937 | 11 of 15 |

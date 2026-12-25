@@ -2,7 +2,7 @@
 
 100 ranked out of 721 developers who list Burundi on GitHub. Entry needs about 8 followers. Updated 2026-12-25.
 
-1 of the 4 people checked so far published commits co-authored with Claude in the past year.
+1 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/muco-rolle"><img src="https://avatars.githubusercontent.com/u/43722815?s=48" width="24" height="24" alt=""></a> [muco-rolle](https://github.com/muco-rolle)<br><sub>Trésor Muco</sub> | **571** | 34 | 7d | +426% | 0 | 101 | 0 | ▁▂▂▁▂▁▁▂▂▄█▇ |
 | 3 | <a href="https://github.com/Ndikuma"><img src="https://avatars.githubusercontent.com/u/114569011?s=48" width="24" height="24" alt=""></a> [Ndikuma](https://github.com/Ndikuma)<br><sub>Idris Ndikumana</sub> | **555** | 337 | 0d | -52% | 0 | 18 | 12 <sub>3.9%</sub> | █▆▂▃▅▆▅▃▄▃▃▂ |
 | 4 | <a href="https://github.com/INGANZAMARUMPU"><img src="https://avatars.githubusercontent.com/u/38755447?s=48" width="24" height="24" alt=""></a> [INGANZAMARUMPU](https://github.com/INGANZAMARUMPU)<br><sub>NKURUNZIZA</sub> | **529** | 72 | 11d | +40% | 0 | 73 | 0 | ▇█▅▆▆▆▃▆▅▇▆█ |
-| 5 | <a href="https://github.com/allyelvis"><img src="https://avatars.githubusercontent.com/u/155692151?s=48" width="24" height="24" alt=""></a> [allyelvis](https://github.com/allyelvis)<br><sub>Ally Elvis Nzeyimana</sub> | **517** | 509 | 0d | -32% | 0 | 16 | · | ▆█▂▂▁▁▁▁▁▁▁▁ |
+| 5 | <a href="https://github.com/allyelvis"><img src="https://avatars.githubusercontent.com/u/155692151?s=48" width="24" height="24" alt=""></a> [allyelvis](https://github.com/allyelvis)<br><sub>Ally Elvis Nzeyimana</sub> | **517** | 509 | 0d | -32% | 0 | 16 | 0 | ▆█▂▂▁▁▁▁▁▁▁▁ |
 | 6 | <a href="https://github.com/Advaxe"><img src="https://avatars.githubusercontent.com/u/105533385?s=48" width="24" height="24" alt=""></a> [Advaxe](https://github.com/Advaxe)<br><sub>Advaxe Ndayisenga</sub> | **473** | 3,178 | 0d | -48% | 0 | 18 | · | ▁▁▂▅▂█▂▂▇▃▃▁ |
 | 7 | <a href="https://github.com/AlexandervonWu"><img src="https://avatars.githubusercontent.com/u/44125342?s=48" width="24" height="24" alt=""></a> [AlexandervonWu](https://github.com/AlexandervonWu)<br><sub>Guanxuan Wu</sub> | **452** | 464 | 0d | +99% | 0 | 15 | · | ▁▃▃▃▂▃▂▄▃█▅▄ |
 | 8 | <a href="https://github.com/blasius"><img src="https://avatars.githubusercontent.com/u/14139534?s=48" width="24" height="24" alt=""></a> [blasius](https://github.com/blasius)<br><sub>Blaise NDUWIMANA</sub> | **449** | 623 | 1d | -8% | 0 | 99 | · | ▂▃▂▁▂█▂▄▂▃▂▂ |

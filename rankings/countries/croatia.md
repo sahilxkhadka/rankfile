@@ -2,14 +2,16 @@
 
 104 ranked out of 13,186 developers who list Croatia on GitHub. Entry needs about 95 followers. Updated 2026-12-25.
 
+2 of the 4 people checked so far published commits co-authored with Claude in the past year.
+
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-| 1 | <a href="https://github.com/nibzard"><img src="https://avatars.githubusercontent.com/u/6250945?s=48" width="24" height="24" alt=""></a> [nibzard](https://github.com/nibzard)<br><sub>Nikola Balic</sub> | **870** | 7,370 | 27d | +11% | 25 | 314 | · | ▅█▄▃▂▄▄▄▇▅▃▇ |
-| 2 | <a href="https://github.com/vladmandic"><img src="https://avatars.githubusercontent.com/u/57876960?s=48" width="24" height="24" alt=""></a> [vladmandic](https://github.com/vladmandic)<br><sub>Vladimir Mandic</sub> | **861** | 5,339 | 370d | +15% | 29 | 1,199 | · | ▆▇▆▇▆▆▅▆██▇▆ |
-| 3 | <a href="https://github.com/ralfbecher"><img src="https://avatars.githubusercontent.com/u/3512714?s=48" width="24" height="24" alt=""></a> [ralfbecher](https://github.com/ralfbecher)<br><sub>Ralfo Becher</sub> | **850** | 4,703 | 1d | -21% | 3 | 205 | · | ▁▂▂▅▂▅▄▄█▄▅▃ |
-| 4 | <a href="https://github.com/stsrki"><img src="https://avatars.githubusercontent.com/u/900302?s=48" width="24" height="24" alt=""></a> [stsrki](https://github.com/stsrki)<br><sub>Mladen Macanović</sub> | **799** | 1,304 | 3d | -9% | 30 | 615 | · | ▄▅▅█▄▄▃▆▄▅▄▃ |
+| 1 | <a href="https://github.com/nibzard"><img src="https://avatars.githubusercontent.com/u/6250945?s=48" width="24" height="24" alt=""></a> [nibzard](https://github.com/nibzard)<br><sub>Nikola Balic</sub> | **870** | 7,370 | 27d | +11% | 25 | 314 | 4,523 <sub>53.4%</sub> | ▅█▄▃▂▄▄▄▇▅▃▇ |
+| 2 | <a href="https://github.com/vladmandic"><img src="https://avatars.githubusercontent.com/u/57876960?s=48" width="24" height="24" alt=""></a> [vladmandic](https://github.com/vladmandic)<br><sub>Vladimir Mandic</sub> | **861** | 5,339 | 370d | +15% | 29 | 1,199 | 0 | ▆▇▆▇▆▆▅▆██▇▆ |
+| 3 | <a href="https://github.com/ralfbecher"><img src="https://avatars.githubusercontent.com/u/3512714?s=48" width="24" height="24" alt=""></a> [ralfbecher](https://github.com/ralfbecher)<br><sub>Ralfo Becher</sub> | **850** | 4,703 | 1d | -21% | 3 | 205 | 1,516 <sub>56.8%</sub> | ▁▂▂▅▂▅▄▄█▄▅▃ |
+| 4 | <a href="https://github.com/stsrki"><img src="https://avatars.githubusercontent.com/u/900302?s=48" width="24" height="24" alt=""></a> [stsrki](https://github.com/stsrki)<br><sub>Mladen Macanović</sub> | **799** | 1,304 | 3d | -9% | 30 | 615 | 0 | ▄▅▅█▄▄▃▆▄▅▄▃ |
 | 5 | <a href="https://github.com/infomiho"><img src="https://avatars.githubusercontent.com/u/2223680?s=48" width="24" height="24" alt=""></a> [infomiho](https://github.com/infomiho)<br><sub>Mihovil Ilakovac</sub> | **789** | 2,024 | 0d | -51% | 252 | 102 | · | ▃▄▂▂▂▃▅█▅▃▃▄ |
 | 6 | <a href="https://github.com/monorkin"><img src="https://avatars.githubusercontent.com/u/1655218?s=48" width="24" height="24" alt=""></a> [monorkin](https://github.com/monorkin)<br><sub>Stanko Krtalić</sub> | **788** | 1,974 | 4d | +188% | 50 | 165 | · | ▁▂▁▁▁▂▁▂▄▃▅█ |
 | 7 | <a href="https://github.com/stamparm"><img src="https://avatars.githubusercontent.com/u/921555?s=48" width="24" height="24" alt=""></a> [stamparm](https://github.com/stamparm)<br><sub>Miroslav Stampar</sub> | **762** | 3,853 | 370d | -14% | 0 | 2,958 | · | ▂▂▁▁▁▃▃▆▆▂▄█ |
@@ -149,7 +151,10 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/nibzard"><img src="https://avatars.githubusercontent.com/u/6250945?s=48" width="24" height="24" alt=""></a> [nibzard](https://github.com/nibzard)<br><sub>Nikola Balic</sub> | **4,523 <sub>53.4%</sub>** | ▅█▄▃▂▄▄▄▇▅▃▇ |
+| 2 | <a href="https://github.com/ralfbecher"><img src="https://avatars.githubusercontent.com/u/3512714?s=48" width="24" height="24" alt=""></a> [ralfbecher](https://github.com/ralfbecher)<br><sub>Ralfo Becher</sub> | **1,516 <sub>56.8%</sub>** | ▁▂▂▅▂▅▄▄█▄▅▃ |
 
 </details>
 

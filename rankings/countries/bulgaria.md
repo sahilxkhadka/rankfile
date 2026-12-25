@@ -2,7 +2,7 @@
 
 100 ranked out of 27,474 developers who list Bulgaria on GitHub. Entry needs about 187 followers. Updated 2026-12-25.
 
-4 of the 4 people checked so far published commits co-authored with Claude in the past year.
+4 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/bbatsov"><img src="https://avatars.githubusercontent.com/u/103882?s=48" width="24" height="24" alt=""></a> [bbatsov](https://github.com/bbatsov)<br><sub>Bozhidar Batsov</sub> | **958** | 9,888 | 6d | +6% | 218 | 4,832 | 10 <sub>0.1%</sub> | ▁▄▅▄▃▆█▄▃▅▇▄ |
 | 3 | <a href="https://github.com/bobbyiliev"><img src="https://avatars.githubusercontent.com/u/21223421?s=48" width="24" height="24" alt=""></a> [bobbyiliev](https://github.com/bobbyiliev)<br><sub>Bobby Iliev</sub> | **899** | 2,705 | 33d | +89% | 705 | 1,235 | 7 <sub>0.6%</sub> | ▅▆█▃▃▂▃▂▄▃▆▆ |
 | 4 | <a href="https://github.com/presmihaylov"><img src="https://avatars.githubusercontent.com/u/7642330?s=48" width="24" height="24" alt=""></a> [presmihaylov](https://github.com/presmihaylov)<br><sub>Pres Mihaylov</sub> | **883** | 3,464 | 370d | +89% | 335 | 480 | 557 <sub>31.3%</sub> | ▄▅▃▃▂▄▂▃▇▅▇█ |
-| 5 | <a href="https://github.com/ikawrakow"><img src="https://avatars.githubusercontent.com/u/48489457?s=48" width="24" height="24" alt=""></a> [ikawrakow](https://github.com/ikawrakow)<br><sub>Kawrakow</sub> | **866** | 2,026 | 26d | +66% | 833 | 419 | · | ▄▅▆▅▅▆▄▅▅▆█▇ |
+| 5 | <a href="https://github.com/ikawrakow"><img src="https://avatars.githubusercontent.com/u/48489457?s=48" width="24" height="24" alt=""></a> [ikawrakow](https://github.com/ikawrakow)<br><sub>Kawrakow</sub> | **866** | 2,026 | 26d | +66% | 833 | 419 | 0 | ▄▅▆▅▅▆▄▅▅▆█▇ |
 | 6 | <a href="https://github.com/zah"><img src="https://avatars.githubusercontent.com/u/175462?s=48" width="24" height="24" alt=""></a> [zah](https://github.com/zah) | **857** | 32,320 | 139d | +129% | 6 | 224 | · | ▁▂▁▃▃▄▃▃▅▆█▇ |
 | 7 | <a href="https://github.com/atodorov"><img src="https://avatars.githubusercontent.com/u/1002300?s=48" width="24" height="24" alt=""></a> [atodorov](https://github.com/atodorov)<br><sub>Alexander Todorov</sub> | **837** | 2,172 | 0d | +64% | 502 | 187 | · | ▃▄▄▄▃▅▄▂▄▂█▄ |
 | 8 | <a href="https://github.com/NikolaRHristov"><img src="https://avatars.githubusercontent.com/u/90222871?s=48" width="24" height="24" alt=""></a> [NikolaRHristov](https://github.com/NikolaRHristov)<br><sub>Nikola Hristov</sub> | **836** | 30,605 | 33d | +366% | 3 | 357 | · | ▁▂▁▂▂▃▁▂▂▂▂█ |

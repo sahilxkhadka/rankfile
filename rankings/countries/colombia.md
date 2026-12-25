@@ -2,7 +2,7 @@
 
 100 ranked out of 83,396 developers who list Colombia on GitHub. Entry needs about 194 followers. Updated 2026-12-25.
 
-2 of the 3 people checked so far published commits co-authored with Claude in the past year.
+2 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -11,7 +11,7 @@
 | 1 | <a href="https://github.com/goanpeca"><img src="https://avatars.githubusercontent.com/u/3627835?s=48" width="24" height="24" alt=""></a> [goanpeca](https://github.com/goanpeca)<br><sub>Gonzalo Peña-Castellanos</sub> | **839** | 5,329 | 51d | +19% | 113 | 533 | 3 <sub>0.1%</sub> | ▁▂▂▁▅▇▃▅▆▃█▅ |
 | 2 | <a href="https://github.com/dfbustosus"><img src="https://avatars.githubusercontent.com/u/66847915?s=48" width="24" height="24" alt=""></a> [dfbustosus](https://github.com/dfbustosus)<br><sub>David Bustos Usta</sub> | **805** | 3,720 | 227d | +111% | 0 | 463 | 1 | ▁▂▂▂▃▄▃▃▅▅▇█ |
 | 3 | <a href="https://github.com/jkdevcode"><img src="https://avatars.githubusercontent.com/u/174388386?s=48" width="24" height="24" alt=""></a> [jkdevcode](https://github.com/jkdevcode)<br><sub>Dario Zamora</sub> | **805** | 756 | 0d | -6% | 1 | 7,801 | 0 | ▅▆██▂▂▂▅█▅▅▃ |
-| 4 | <a href="https://github.com/ccordoba12"><img src="https://avatars.githubusercontent.com/u/365293?s=48" width="24" height="24" alt=""></a> [ccordoba12](https://github.com/ccordoba12)<br><sub>Carlos Cordoba</sub> | **795** | 1,180 | 0d | -12% | 351 | 726 | · | ▄▇▆█▃▅▆▅█▅▇▄ |
+| 4 | <a href="https://github.com/ccordoba12"><img src="https://avatars.githubusercontent.com/u/365293?s=48" width="24" height="24" alt=""></a> [ccordoba12](https://github.com/ccordoba12)<br><sub>Carlos Cordoba</sub> | **795** | 1,180 | 0d | -12% | 351 | 726 | 0 | ▄▇▆█▃▅▆▅█▅▇▄ |
 | 5 | <a href="https://github.com/germanescobar"><img src="https://avatars.githubusercontent.com/u/166389?s=48" width="24" height="24" alt=""></a> [germanescobar](https://github.com/germanescobar)<br><sub>German Escobar</sub> | **793** | 1,270 | 27d | -38% | 3 | 340 | · | ▂▂▂▃▃█▅▅▆▄▃▄ |
 | 6 | <a href="https://github.com/vtamara"><img src="https://avatars.githubusercontent.com/u/701221?s=48" width="24" height="24" alt=""></a> [vtamara](https://github.com/vtamara)<br><sub>Vladimir Támara Patiño</sub> | **782** | 3,231 | 75d | +13% | 0 | 290 | · | ▆▄▃█▇█▇▆▇▆▇█ |
 | 7 | <a href="https://github.com/andresmontoyat"><img src="https://avatars.githubusercontent.com/u/779399?s=48" width="24" height="24" alt=""></a> [andresmontoyat](https://github.com/andresmontoyat)<br><sub>Carlos Andrés Montoya Tobón</sub> | **763** | 2,172 | 1d | -51% | 1 | 269 | · | ▁▂▂▃▄█▇▇▆▆▄▂ |

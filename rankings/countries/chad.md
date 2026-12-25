@@ -2,7 +2,7 @@
 
 100 ranked out of 352 developers who list Chad on GitHub. Entry needs about 3 followers. Updated 2026-12-25.
 
-1 of the 3 people checked so far published commits co-authored with Claude in the past year.
+1 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -11,7 +11,7 @@
 | 1 | <a href="https://github.com/adoumouangnamouemmanuel"><img src="https://avatars.githubusercontent.com/u/125479958?s=48" width="24" height="24" alt=""></a> [adoumouangnamouemmanuel](https://github.com/adoumouangnamouemmanuel)<br><sub>Emmanuel Adoum</sub> | **527** | 2,155 | 0d | +31% | 1 | 28 | 73 <sub>3.5%</sub> | ▁▁▂▁▁▁▆▅▂▃█▅ |
 | 2 | <a href="https://github.com/Sanusihassan"><img src="https://avatars.githubusercontent.com/u/60857931?s=48" width="24" height="24" alt=""></a> [Sanusihassan](https://github.com/Sanusihassan)<br><sub>Sanusi Hassan</sub> | **502** | 258 | 0d | +36% | 0 | 6 | 0 | ▅█▃▆▄▆▅▂▄▃▅▅ |
 | 3 | <a href="https://github.com/fardin33"><img src="https://avatars.githubusercontent.com/u/144698964?s=48" width="24" height="24" alt=""></a> [fardin33](https://github.com/fardin33)<br><sub>Fardin Hassan Jihad</sub> | **474** | 308 | 1d | +2% | 0 | 5 | 0 | ▃▅▆█▆▄▂▁▅▃▃▃ |
-| 4 | <a href="https://github.com/Helionux"><img src="https://avatars.githubusercontent.com/u/161780751?s=48" width="24" height="24" alt=""></a> [Helionux](https://github.com/Helionux)<br><sub>Deoule-Allah Madjitoloum Heliodore</sub> | **441** | 179 | 7d | +43% | 0 | 224 | · | ▃▇▄█▆█▇▁▁▁▆▅ |
+| 4 | <a href="https://github.com/Helionux"><img src="https://avatars.githubusercontent.com/u/161780751?s=48" width="24" height="24" alt=""></a> [Helionux](https://github.com/Helionux)<br><sub>Deoule-Allah Madjitoloum Heliodore</sub> | **441** | 179 | 7d | +43% | 0 | 224 | 0 | ▃▇▄█▆█▇▁▁▁▆▅ |
 | 5 | <a href="https://github.com/cherifissa"><img src="https://avatars.githubusercontent.com/u/86322317?s=48" width="24" height="24" alt=""></a> [cherifissa](https://github.com/cherifissa)<br><sub>Mahamt cherif issa</sub> | **279** | 26 | 0d | +129% | 0 | 6 | · | ▁▃▁▄▁▁▁▂▅▆█▃ |
 | 6 | <a href="https://github.com/Abdelkerim516"><img src="https://avatars.githubusercontent.com/u/165716982?s=48" width="24" height="24" alt=""></a> [Abdelkerim516](https://github.com/Abdelkerim516)<br><sub>ABDEL&#95;ABBO</sub> | **277** | 42 | 0d | -8% | 0 | 124 | · | ▅█▃▃▆▂▁▅▅▁▆▂ |
 | 7 | <a href="https://github.com/Wusa01"><img src="https://avatars.githubusercontent.com/u/252774550?s=48" width="24" height="24" alt=""></a> [Wusa01](https://github.com/Wusa01)<br><sub>MAHAMAT HAMID</sub> | **269** | 148 | 0d | -39% | 1 | 5 | · | ▁▁▁▁▁▁█▄▄▂▄▃ |

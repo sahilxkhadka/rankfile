@@ -2,7 +2,7 @@
 
 100 ranked out of 1,114 developers who list Burkina Faso on GitHub. Entry needs about 8 followers. Updated 2026-12-25.
 
-4 of the 4 people checked so far published commits co-authored with Claude in the past year.
+5 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/traoreera"><img src="https://avatars.githubusercontent.com/u/68350805?s=48" width="24" height="24" alt=""></a> [traoreera](https://github.com/traoreera)<br><sub>Eliezer Traore</sub> | **736** | 1,973 | 5d | +154% | 1 | 13 | 39 <sub>2.9%</sub> | ▁▂▃█▄▃▂▃▄▆▇▆ |
 | 3 | <a href="https://github.com/Y4NN777"><img src="https://avatars.githubusercontent.com/u/171065166?s=48" width="24" height="24" alt=""></a> [Y4NN777](https://github.com/Y4NN777)<br><sub>Ragnang-Newende Yanis Axel DABO</sub> | **697** | 4,030 | 1d | +69% | 16 | 117 | 14 <sub>0.4%</sub> | ▂▂▁▁▁▃▁▂█▂▇█ |
 | 4 | <a href="https://github.com/mibienpanjoe"><img src="https://avatars.githubusercontent.com/u/221641553?s=48" width="24" height="24" alt=""></a> [mibienpanjoe](https://github.com/mibienpanjoe)<br><sub>PARE Mibienpan Joseph</sub> | **678** | 1,715 | 31d | +560% | 6 | 20 | 44 <sub>2.9%</sub> | ▁▂▁▂▁▁▂▂▂▅██ |
-| 5 | <a href="https://github.com/nanaelie"><img src="https://avatars.githubusercontent.com/u/91574567?s=48" width="24" height="24" alt=""></a> [nanaelie](https://github.com/nanaelie)<br><sub>Nana Elie </sub> | **642** | 672 | 1d | -20% | 0 | 19 | · | ▆▄▂▃▅▇▇▇█▂██ |
+| 5 | <a href="https://github.com/nanaelie"><img src="https://avatars.githubusercontent.com/u/91574567?s=48" width="24" height="24" alt=""></a> [nanaelie](https://github.com/nanaelie)<br><sub>Nana Elie </sub> | **642** | 672 | 1d | -20% | 0 | 19 | 4 <sub>0.7%</sub> | ▆▄▂▃▅▇▇▇█▂██ |
 | 6 | <a href="https://github.com/NICE-DEV226"><img src="https://avatars.githubusercontent.com/u/218308544?s=48" width="24" height="24" alt=""></a> [NICE-DEV226](https://github.com/NICE-DEV226)<br><sub>Azaël Wend-panga SAWADOGO </sub> | **642** | 1,364 | 0d | +196% | 21 | 37 | · | ▁▁▁▁▁▁▁▃▃▆█▄ |
 | 7 | <a href="https://github.com/faso-dev"><img src="https://avatars.githubusercontent.com/u/40303326?s=48" width="24" height="24" alt=""></a> [faso-dev](https://github.com/faso-dev)<br><sub>Clovis S.J Onadja</sub> | **629** | 89 | 8d | +104% | 0 | 104 | · | ▁▂▃▃▃▅▄▃▄▅█▇ |
 | 8 | <a href="https://github.com/jomvick"><img src="https://avatars.githubusercontent.com/u/217502378?s=48" width="24" height="24" alt=""></a> [jomvick](https://github.com/jomvick)<br><sub>koanda chekib</sub> | **612** | 1,162 | 1d | +134% | 1 | 10 | · | ▁▁▁▁▂▃▁▃▅▆█▆ |
@@ -152,6 +152,7 @@
 | 1 | <a href="https://github.com/mibienpanjoe"><img src="https://avatars.githubusercontent.com/u/221641553?s=48" width="24" height="24" alt=""></a> [mibienpanjoe](https://github.com/mibienpanjoe)<br><sub>PARE Mibienpan Joseph</sub> | **44 <sub>2.9%</sub>** | ▁▂▁▂▁▁▂▂▂▅██ |
 | 2 | <a href="https://github.com/traoreera"><img src="https://avatars.githubusercontent.com/u/68350805?s=48" width="24" height="24" alt=""></a> [traoreera](https://github.com/traoreera)<br><sub>Eliezer Traore</sub> | **39 <sub>2.9%</sub>** | ▁▂▃█▄▃▂▃▄▆▇▆ |
 | 3 | <a href="https://github.com/Y4NN777"><img src="https://avatars.githubusercontent.com/u/171065166?s=48" width="24" height="24" alt=""></a> [Y4NN777](https://github.com/Y4NN777)<br><sub>Ragnang-Newende Yanis Axel DABO</sub> | **14 <sub>0.4%</sub>** | ▂▂▁▁▁▃▁▂█▂▇█ |
+| 4 | <a href="https://github.com/nanaelie"><img src="https://avatars.githubusercontent.com/u/91574567?s=48" width="24" height="24" alt=""></a> [nanaelie](https://github.com/nanaelie)<br><sub>Nana Elie </sub> | **4 <sub>0.7%</sub>** | ▆▄▂▃▅▇▇▇█▂██ |
 
 </details>
 

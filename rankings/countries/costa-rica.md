@@ -2,7 +2,7 @@
 
 100 ranked out of 15,792 developers who list Costa Rica on GitHub. Entry needs about 51 followers. Updated 2026-12-25.
 
-3 of the 3 people checked so far published commits co-authored with Claude in the past year.
+4 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -11,7 +11,7 @@
 | 1 | <a href="https://github.com/glittercowboy"><img src="https://avatars.githubusercontent.com/u/186001655?s=48" width="24" height="24" alt=""></a> [glittercowboy](https://github.com/glittercowboy)<br><sub>TÂCHES</sub> | **889** | 4,403 | 96d | +232% | 117 | 1,288 | unclear | ▃▂▂▃▂▁▁▃▃▅█▄ |
 | 2 | <a href="https://github.com/skylartaylor"><img src="https://avatars.githubusercontent.com/u/26588250?s=48" width="24" height="24" alt=""></a> [skylartaylor](https://github.com/skylartaylor)<br><sub>skylar taylor</sub> | **870** | 11,154 | 48d | +52% | 383 | 119 | 187 <sub>0.4%</sub> | ▁▁▂█▂▁▁▂▂▂▂▃ |
 | 3 | <a href="https://github.com/jetm"><img src="https://avatars.githubusercontent.com/u/474838?s=48" width="24" height="24" alt=""></a> [jetm](https://github.com/jetm)<br><sub>Javier Tia</sub> | **849** | 5,823 | 33d | +116% | 434 | 74 | 1 | ▁▂▂▂▄▄▂▄▄▅▆█ |
-| 4 | <a href="https://github.com/salazarsebas"><img src="https://avatars.githubusercontent.com/u/112297389?s=48" width="24" height="24" alt=""></a> [salazarsebas](https://github.com/salazarsebas)<br><sub>Sebastián Salazar Solano</sub> | **837** | 5,344 | 18d | +232% | 577 | 84 | · | ▁▂▁▂▁▂▂▃▄▆█▆ |
+| 4 | <a href="https://github.com/salazarsebas"><img src="https://avatars.githubusercontent.com/u/112297389?s=48" width="24" height="24" alt=""></a> [salazarsebas](https://github.com/salazarsebas)<br><sub>Sebastián Salazar Solano</sub> | **837** | 5,344 | 18d | +232% | 577 | 84 | 2 | ▁▂▁▂▁▂▂▃▄▆█▆ |
 | 5 | <a href="https://github.com/xe-nvdk"><img src="https://avatars.githubusercontent.com/u/64545348?s=48" width="24" height="24" alt=""></a> [xe-nvdk](https://github.com/xe-nvdk)<br><sub>Ignacio Van Droogenbroeck</sub> | **830** | 4,492 | 55d | +216% | 135 | 88 | · | ▁▂▂▂▁▂▂▂▄▄▇█ |
 | 6 | <a href="https://github.com/Klerith"><img src="https://avatars.githubusercontent.com/u/3438503?s=48" width="24" height="24" alt=""></a> [Klerith](https://github.com/Klerith)<br><sub>Fernando Herrera</sub> | **807** | 750 | 0d | -41% | 2 | 15,671 | · | ▃▂▄▃▇▃▄▅█▄▄▃ |
 | 7 | <a href="https://github.com/fmontes"><img src="https://avatars.githubusercontent.com/u/751424?s=48" width="24" height="24" alt=""></a> [fmontes](https://github.com/fmontes)<br><sub>Freddy Montes</sub> | **792** | 1,685 | 0d | +14% | 108 | 261 | · | ▁▂▂▃▂▄▂▃▇▃█▃ |

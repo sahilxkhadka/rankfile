@@ -2,7 +2,7 @@
 
 100 ranked out of 9,649 developers who list Azerbaijan on GitHub. Entry needs about 85 followers. Updated 2026-12-25.
 
-2 of the 4 people checked so far published commits co-authored with Claude in the past year.
+2 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/nazarli-shabnam"><img src="https://avatars.githubusercontent.com/u/193402395?s=48" width="24" height="24" alt=""></a> [nazarli-shabnam](https://github.com/nazarli-shabnam)<br><sub>Shabnam</sub> | **873** | 9,913 | 288d | +62% | 443 | 145 | 51 <sub>0.9%</sub> | ▁▂▁▃▃▄▅▄▄▄█▇ |
 | 3 | <a href="https://github.com/nurullaibadov"><img src="https://avatars.githubusercontent.com/u/151769024?s=48" width="24" height="24" alt=""></a> [nurullaibadov](https://github.com/nurullaibadov)<br><sub>Nurulla Ibadov</sub> | **775** | 7,319 | 160d | +35% | 0 | 372 | 0 | ▁▂▂▂▁▁▂▆█▆█▆ |
 | 4 | <a href="https://github.com/Sadykhzadeh"><img src="https://avatars.githubusercontent.com/u/51178055?s=48" width="24" height="24" alt=""></a> [Sadykhzadeh](https://github.com/Sadykhzadeh)<br><sub>Azer Sadykhzadeh</sub> | **767** | 5,835 | 75d | +259% | 0 | 85 | 0 | ▁▁▁▁▁▂▂▄▃▆██ |
-| 5 | <a href="https://github.com/serkanalgur"><img src="https://avatars.githubusercontent.com/u/353690?s=48" width="24" height="24" alt=""></a> [serkanalgur](https://github.com/serkanalgur)<br><sub>Serkan Algur</sub> | **744** | 962 | 5d | -51% | 0 | 102 | · | ▁▂▂▂▂▂▂▇█▃▄▃ |
+| 5 | <a href="https://github.com/serkanalgur"><img src="https://avatars.githubusercontent.com/u/353690?s=48" width="24" height="24" alt=""></a> [serkanalgur](https://github.com/serkanalgur)<br><sub>Serkan Algur</sub> | **744** | 962 | 5d | -51% | 0 | 102 | 0 | ▁▂▂▂▂▂▂▇█▃▄▃ |
 | 6 | <a href="https://github.com/kamranbekirovyz"><img src="https://avatars.githubusercontent.com/u/59581562?s=48" width="24" height="24" alt=""></a> [kamranbekirovyz](https://github.com/kamranbekirovyz)<br><sub>Kamran Bekirov</sub> | **731** | 1,009 | 2d | -3% | 2 | 431 | · | ▆█▇▆▄▅▆▆▅▂▇▇ |
 | 7 | <a href="https://github.com/abdullaabdullazade"><img src="https://avatars.githubusercontent.com/u/89068450?s=48" width="24" height="24" alt=""></a> [abdullaabdullazade](https://github.com/abdullaabdullazade)<br><sub>Abdulla Abdullazade</sub> | **719** | 1,007 | 44d | +23% | 1 | 113 | · | ▁▂▁▁▂█▃▄▄▃▄▅ |
 | 8 | <a href="https://github.com/huseynovvusal"><img src="https://avatars.githubusercontent.com/u/87518350?s=48" width="24" height="24" alt=""></a> [huseynovvusal](https://github.com/huseynovvusal)<br><sub>Vusal Huseynov</sub> | **719** | 311 | 1d | -31% | 46 | 188 | · | ▂▂▃▃▂▃▂▃█▃▄▄ |

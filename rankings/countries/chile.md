@@ -2,7 +2,7 @@
 
 100 ranked out of 46,342 developers who list Chile on GitHub. Entry needs about 159 followers. Updated 2026-12-25.
 
-3 of the 3 people checked so far published commits co-authored with Claude in the past year.
+4 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -11,7 +11,7 @@
 | 1 | <a href="https://github.com/maria-rcks"><img src="https://avatars.githubusercontent.com/u/254055478?s=48" width="24" height="24" alt=""></a> [maria-rcks](https://github.com/maria-rcks)<br><sub>maria</sub> | **908** | 8,277 | 62d | +357% | 82 | 939 | unclear | ▁▁▁▁▂▁▁▁▃▂▄█ |
 | 2 | <a href="https://github.com/montoyamoraga"><img src="https://avatars.githubusercontent.com/u/3926350?s=48" width="24" height="24" alt=""></a> [montoyamoraga](https://github.com/montoyamoraga)<br><sub>aarón montoya-moraga</sub> | **886** | 9,984 | 0d | +2% | 414 | 570 | 45 <sub>0.5%</sub> | ▁▁▃█▄█▂▆▅▄▅▃ |
 | 3 | <a href="https://github.com/Axel-DaMage"><img src="https://avatars.githubusercontent.com/u/178504369?s=48" width="24" height="24" alt=""></a> [Axel-DaMage](https://github.com/Axel-DaMage)<br><sub>inop1a</sub> | **854** | 5,829 | 9d | +19% | 177 | 423 | 38 <sub>1.8%</sub> | ▂▂▂▂▂▂▄█▅█▇▄ |
-| 4 | <a href="https://github.com/Blandskron"><img src="https://avatars.githubusercontent.com/u/93203724?s=48" width="24" height="24" alt=""></a> [Blandskron](https://github.com/Blandskron)<br><sub>Bastian Landskron</sub> | **824** | 3,507 | 6d | +33% | 11 | 1,203 | · | ▂▂▁▁▁▁▁▁█▂▅▆ |
+| 4 | <a href="https://github.com/Blandskron"><img src="https://avatars.githubusercontent.com/u/93203724?s=48" width="24" height="24" alt=""></a> [Blandskron](https://github.com/Blandskron)<br><sub>Bastian Landskron</sub> | **824** | 3,507 | 6d | +33% | 11 | 1,203 | 404 <sub>19.9%</sub> | ▂▂▁▁▁▁▁▁█▂▅▆ |
 | 5 | <a href="https://github.com/rodyherrera"><img src="https://avatars.githubusercontent.com/u/69746956?s=48" width="24" height="24" alt=""></a> [rodyherrera](https://github.com/rodyherrera)<br><sub>Rodolfo Herrera Hernandez</sub> | **814** | 5,910 | 2d | +153% | 0 | 235 | · | ▁▂▂▂▁▂▂▃▃▃█▇ |
 | 6 | <a href="https://github.com/jbkunst"><img src="https://avatars.githubusercontent.com/u/56481?s=48" width="24" height="24" alt=""></a> [jbkunst](https://github.com/jbkunst)<br><sub>Joshua Kunst</sub> | **810** | 3,048 | 65d | -62% | 0 | 519 | · | ▁▁▁▁▁▂▅█▅▁▄▃ |
 | 7 | <a href="https://github.com/cmartinezs"><img src="https://avatars.githubusercontent.com/u/8823837?s=48" width="24" height="24" alt=""></a> [cmartinezs](https://github.com/cmartinezs)<br><sub>Carlos F. Martínez Sánchez</sub> | **805** | 6,736 | 2d | -87% | 2 | 205 | · | ▁▁▁▁▁▁▁▃█▁▁▁ |
@@ -149,8 +149,9 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/montoyamoraga"><img src="https://avatars.githubusercontent.com/u/3926350?s=48" width="24" height="24" alt=""></a> [montoyamoraga](https://github.com/montoyamoraga)<br><sub>aarón montoya-moraga</sub> | **45 <sub>0.5%</sub>** | ▁▁▃█▄█▂▆▅▄▅▃ |
-| 2 | <a href="https://github.com/Axel-DaMage"><img src="https://avatars.githubusercontent.com/u/178504369?s=48" width="24" height="24" alt=""></a> [Axel-DaMage](https://github.com/Axel-DaMage)<br><sub>inop1a</sub> | **38 <sub>1.8%</sub>** | ▂▂▂▂▂▂▄█▅█▇▄ |
+| 1 | <a href="https://github.com/Blandskron"><img src="https://avatars.githubusercontent.com/u/93203724?s=48" width="24" height="24" alt=""></a> [Blandskron](https://github.com/Blandskron)<br><sub>Bastian Landskron</sub> | **404 <sub>19.9%</sub>** | ▂▂▁▁▁▁▁▁█▂▅▆ |
+| 2 | <a href="https://github.com/montoyamoraga"><img src="https://avatars.githubusercontent.com/u/3926350?s=48" width="24" height="24" alt=""></a> [montoyamoraga](https://github.com/montoyamoraga)<br><sub>aarón montoya-moraga</sub> | **45 <sub>0.5%</sub>** | ▁▁▃█▄█▂▆▅▄▅▃ |
+| 3 | <a href="https://github.com/Axel-DaMage"><img src="https://avatars.githubusercontent.com/u/178504369?s=48" width="24" height="24" alt=""></a> [Axel-DaMage](https://github.com/Axel-DaMage)<br><sub>inop1a</sub> | **38 <sub>1.8%</sub>** | ▂▂▂▂▂▂▄█▅█▇▄ |
 
 </details>
 
