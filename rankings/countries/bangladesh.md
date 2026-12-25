@@ -11,7 +11,7 @@
 | 1 | <a href="https://github.com/NazmusSayad"><img src="https://avatars.githubusercontent.com/u/87106526?s=48" width="24" height="24" alt=""></a> [NazmusSayad](https://github.com/NazmusSayad)<br><sub>Nazmus Sayad</sub> | **908** | 9,541 | 13d | +53% | 1 | 8,952 | 0 | ▃▄▄▄▄▆▄▃▆█▇▃ |
 | 2 | <a href="https://github.com/NHTanvir"><img src="https://avatars.githubusercontent.com/u/36070006?s=48" width="24" height="24" alt=""></a> [NHTanvir](https://github.com/NHTanvir)<br><sub>Naymul Hasan Tanvir</sub> | **877** | 4,929 | 7d | +161% | 68 | 1,039 | 743 <sub>18.8%</sub> | ▁▂▂▃▂▄▃▂▃▃▇█ |
 | 3 | <a href="https://github.com/auvipy"><img src="https://avatars.githubusercontent.com/u/6212603?s=48" width="24" height="24" alt=""></a> [auvipy](https://github.com/auvipy)<br><sub>Asif Saif Uddin {"Auvi"&#58;"অভি"}</sub> | **868** | 2,900 | 0d | +10% | 1,592 | 983 | 0 | ▁▃▄▄▂▂▂▂█▅▅▃ |
-| 4 | <a href="https://github.com/Mahmud0808"><img src="https://avatars.githubusercontent.com/u/29881338?s=48" width="24" height="24" alt=""></a> [Mahmud0808](https://github.com/Mahmud0808)<br><sub>DrDisagree</sub> | **849** | 3,072 | 8d | -3% | 0 | 773 | 1 <sub>0%</sub> | ▁▂▂▃▂▄▄▅▇█▄▄ |
+| 4 | <a href="https://github.com/Mahmud0808"><img src="https://avatars.githubusercontent.com/u/29881338?s=48" width="24" height="24" alt=""></a> [Mahmud0808](https://github.com/Mahmud0808)<br><sub>DrDisagree</sub> | **849** | 3,072 | 8d | -3% | 0 | 773 | 1 | ▁▂▂▃▂▄▄▅▇█▄▄ |
 | 5 | <a href="https://github.com/md-abu-kayser"><img src="https://avatars.githubusercontent.com/u/67516307?s=48" width="24" height="24" alt=""></a> [md-abu-kayser](https://github.com/md-abu-kayser)<br><sub>Md Abu Kayser</sub> | **820** | 1,526 | 370d | +87% | 39 | 8,454 | 0 | ▁▂▃▂▂▃▄▃▃▃▆█ |
 | 6 | <a href="https://github.com/me-shaon"><img src="https://avatars.githubusercontent.com/u/831997?s=48" width="24" height="24" alt=""></a> [me-shaon](https://github.com/me-shaon)<br><sub>Ahmed shamim</sub> | **788** | 1,155 | 2d | +161% | 1 | 1,760 | 165 <sub>15.7%</sub> | ▁▁▁▂▂▃▃▂▄▃██ |
 | 7 | <a href="https://github.com/mhhridoy7907"><img src="https://avatars.githubusercontent.com/u/230638080?s=48" width="24" height="24" alt=""></a> [mhhridoy7907](https://github.com/mhhridoy7907)<br><sub>MH2 HRIDOY</sub> | **778** | 1,710 | 3d | +51% | 5 | 3,336 | 0 | ▁▄███▄█▁▂▆▇▃ |
@@ -111,7 +111,7 @@
 | 101 | <a href="https://github.com/habibfcn"><img src="https://avatars.githubusercontent.com/u/95172011?s=48" width="24" height="24" alt=""></a> [habibfcn](https://github.com/habibfcn)<br><sub>Habibur Rahman</sub> | **115** | 0 | 0d | 0% | 0 | 734 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 102 | <a href="https://github.com/sakib-hossain-29"><img src="https://avatars.githubusercontent.com/u/107796469?s=48" width="24" height="24" alt=""></a> [sakib-hossain-29](https://github.com/sakib-hossain-29)<br><sub>Sakib Hossain</sub> | **109** | 0 | 0d | 0% | 0 | 789 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet.
+"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
 ## Other boards
 
@@ -157,9 +157,8 @@
 | 4 | <a href="https://github.com/entrptaher"><img src="https://avatars.githubusercontent.com/u/8284972?s=48" width="24" height="24" alt=""></a> [entrptaher](https://github.com/entrptaher)<br><sub>Md. Abu Taher</sub> | **129 <sub>12.2%</sub>** | ▂▁▁▁▁▁▁▂▂▄▄█ |
 | 5 | <a href="https://github.com/ssoad"><img src="https://avatars.githubusercontent.com/u/44132311?s=48" width="24" height="24" alt=""></a> [ssoad](https://github.com/ssoad)<br><sub>Sohanuzzaman Soad</sub> | **21 <sub>2.8%</sub>** | ▇█▃▆▆▇▇▃▅▇▇█ |
 | 6 | <a href="https://github.com/M-F-Tushar"><img src="https://avatars.githubusercontent.com/u/171763969?s=48" width="24" height="24" alt=""></a> [M-F-Tushar](https://github.com/M-F-Tushar)<br><sub>Mahir Faysal Tusher</sub> | **15 <sub>0.5%</sub>** | ▃▃▄▃▂▅▁▂▂█▂▁ |
-| 7 | <a href="https://github.com/Mahmud0808"><img src="https://avatars.githubusercontent.com/u/29881338?s=48" width="24" height="24" alt=""></a> [Mahmud0808](https://github.com/Mahmud0808)<br><sub>DrDisagree</sub> | **1 <sub>0%</sub>** | ▁▂▂▃▂▄▄▅▇█▄▄ |
-| 8 | <a href="https://github.com/nayeem-miah"><img src="https://avatars.githubusercontent.com/u/155298917?s=48" width="24" height="24" alt=""></a> [nayeem-miah](https://github.com/nayeem-miah)<br><sub>MD Nayeem Miah</sub> | **1 <sub>0.1%</sub>** | ▂▃▃▄▄▇▅▄▆▆█▁ |
-| 9 | <a href="https://github.com/hasinhayder"><img src="https://avatars.githubusercontent.com/u/490779?s=48" width="24" height="24" alt=""></a> [hasinhayder](https://github.com/hasinhayder)<br><sub>Hasin Hayder</sub> | **1 <sub>0.1%</sub>** | ▃▄▄█▇▆▁▂▆▅▄▂ |
+| 7 | <a href="https://github.com/nayeem-miah"><img src="https://avatars.githubusercontent.com/u/155298917?s=48" width="24" height="24" alt=""></a> [nayeem-miah](https://github.com/nayeem-miah)<br><sub>MD Nayeem Miah</sub> | **1 <sub>0.1%</sub>** | ▂▃▃▄▄▇▅▄▆▆█▁ |
+| 8 | <a href="https://github.com/hasinhayder"><img src="https://avatars.githubusercontent.com/u/490779?s=48" width="24" height="24" alt=""></a> [hasinhayder](https://github.com/hasinhayder)<br><sub>Hasin Hayder</sub> | **1 <sub>0.1%</sub>** | ▃▄▄█▇▆▁▂▆▅▄▂ |
 
 </details>
 

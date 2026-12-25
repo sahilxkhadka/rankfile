@@ -13,14 +13,14 @@
 | 3 | <a href="https://github.com/luizomf"><img src="https://avatars.githubusercontent.com/u/553862?s=48" width="24" height="24" alt=""></a> [luizomf](https://github.com/luizomf)<br><sub>Otávio Miranda</sub> | **945** | 7,233 | 303d | +117% | 12 | 9,362 | 849 <sub>16.1%</sub> | ▂▁▂▂▂▂▃▂▃▂▄█ |
 | 4 | <a href="https://github.com/caarlos0"><img src="https://avatars.githubusercontent.com/u/245435?s=48" width="24" height="24" alt=""></a> [caarlos0](https://github.com/caarlos0)<br><sub>Carlos Alexandro Becker</sub> | **938** | 5,517 | 370d | +72% | 646 | 4,737 | 10 <sub>0.1%</sub> | ▂▃▂▄▂▃▃▃▆▃█▆ |
 | 5 | <a href="https://github.com/pedronauck"><img src="https://avatars.githubusercontent.com/u/2029172?s=48" width="24" height="24" alt=""></a> [pedronauck](https://github.com/pedronauck)<br><sub>Pedro Nauck</sub> | **936** | 5,252 | 72d | +550% | 132 | 2,588 | 800 <sub>30.8%</sub> | ▁▂▂▂▂▂▂▂▂▃▇█ |
-| 6 | <a href="https://github.com/diegosouzapw"><img src="https://avatars.githubusercontent.com/u/8016841?s=48" width="24" height="24" alt=""></a> [diegosouzapw](https://github.com/diegosouzapw)<br><sub>Diego Rodrigues de Sa e Souza</sub> | **924** | 29,513 | 326d | +123% | 47 | 3,331 | 26,416 <sub>2%</sub> | ▁▁▂▂▂▃▃▃▃▃█▆ |
+| 6 | <a href="https://github.com/diegosouzapw"><img src="https://avatars.githubusercontent.com/u/8016841?s=48" width="24" height="24" alt=""></a> [diegosouzapw](https://github.com/diegosouzapw)<br><sub>Diego Rodrigues de Sa e Souza</sub> | **924** | 29,513 | 326d | +123% | 47 | 3,331 | unclear | ▁▁▂▂▂▃▃▃▃▃█▆ |
 | 7 | <a href="https://github.com/jeffersongoncalves"><img src="https://avatars.githubusercontent.com/u/411493?s=48" width="24" height="24" alt=""></a> [jeffersongoncalves](https://github.com/jeffersongoncalves)<br><sub>Jefferson Gonçalves</sub> | **921** | 35,193 | 0d | +59% | 22 | 6,303 | 12,349 <sub>46.3%</sub> | ▂▂▃▃▂▂▂▂█▄▆▇ |
-| 8 | <a href="https://github.com/tomast1337"><img src="https://avatars.githubusercontent.com/u/15125899?s=48" width="24" height="24" alt=""></a> [tomast1337](https://github.com/tomast1337)<br><sub>Nicolas Vyčas Nery </sub> | **893** | 8,441 | 110d | +434% | 7 | 2,268 | 2 <sub>0%</sub> | ▁▁▂▁▁▂▂▂▂▆█▃ |
+| 8 | <a href="https://github.com/tomast1337"><img src="https://avatars.githubusercontent.com/u/15125899?s=48" width="24" height="24" alt=""></a> [tomast1337](https://github.com/tomast1337)<br><sub>Nicolas Vyčas Nery </sub> | **893** | 8,441 | 110d | +434% | 7 | 2,268 | 2 | ▁▁▂▁▁▂▂▂▂▆█▃ |
 | 9 | <a href="https://github.com/suissa"><img src="https://avatars.githubusercontent.com/u/75607?s=48" width="24" height="24" alt=""></a> [suissa](https://github.com/suissa)<br><sub>suissAI</sub> | **833** | 7,341 | 3d | +100% | 2 | 2,559 | 4 <sub>0.1%</sub> | ▂▂▂▁▂▂▁▁█▆▄█ |
-| 10 | <a href="https://github.com/argentinaluiz"><img src="https://avatars.githubusercontent.com/u/4926329?s=48" width="24" height="24" alt=""></a> [argentinaluiz](https://github.com/argentinaluiz)<br><sub>Luiz Carlos</sub> | **820** | 1,922 | 370d | +211% | 5 | 2,617 | 2,135 <sub>55.6%</sub> | ▁▂▂▂▂▂▂▃▃▇█▃ |
+| 10 | <a href="https://github.com/argentinaluiz"><img src="https://avatars.githubusercontent.com/u/4926329?s=48" width="24" height="24" alt=""></a> [argentinaluiz](https://github.com/argentinaluiz)<br><sub>Luiz Carlos</sub> | **820** | 1,922 | 370d | +211% | 5 | 2,617 | 1,743 <sub>55.6%</sub> | ▁▂▂▂▂▂▂▃▃▇█▃ |
 | 11 | <a href="https://github.com/birobirobiro"><img src="https://avatars.githubusercontent.com/u/22185823?s=48" width="24" height="24" alt=""></a> [birobirobiro](https://github.com/birobirobiro)<br><sub>João Inácio Neto</sub> | **812** | 457 | 5d | -26% | 15 | 2,623 | 62 <sub>13.5%</sub> | ▂▃▃▄▅▆▃▃█▃▅▃ |
 | 12 | <a href="https://github.com/ErickWendel"><img src="https://avatars.githubusercontent.com/u/8060102?s=48" width="24" height="24" alt=""></a> [ErickWendel](https://github.com/ErickWendel)<br><sub>Erick Wendel</sub> | **811** | 1,207 | 4d | +123% | 46 | 11,426 | 250 <sub>21.9%</sub> | ▂▄▂▂▂▄▅▂▂▄▅█ |
-| 13 | <a href="https://github.com/JoasASantos"><img src="https://avatars.githubusercontent.com/u/34966120?s=48" width="24" height="24" alt=""></a> [JoasASantos](https://github.com/JoasASantos)<br><sub>Joas A Santos</sub> | **810** | 1,772 | 10d | +93% | 7 | 5,883 | 782 <sub>9.7%</sub> | ▂▂▂▁▁▂▂▂▄▃▃█ |
+| 13 | <a href="https://github.com/JoasASantos"><img src="https://avatars.githubusercontent.com/u/34966120?s=48" width="24" height="24" alt=""></a> [JoasASantos](https://github.com/JoasASantos)<br><sub>Joas A Santos</sub> | **810** | 1,772 | 10d | +93% | 7 | 5,883 | unclear | ▂▂▂▁▁▂▂▂▄▃▃█ |
 | 14 | <a href="https://github.com/insidegui"><img src="https://avatars.githubusercontent.com/u/67184?s=48" width="24" height="24" alt=""></a> [insidegui](https://github.com/insidegui)<br><sub>Guilherme Rambo</sub> | **807** | 467 | 0d | -16% | 4 | 5,006 | 1 <sub>0.2%</sub> | ▃▄▃▆▅▆▆▆▆▅█▃ |
 | 15 | <a href="https://github.com/giggio"><img src="https://avatars.githubusercontent.com/u/334958?s=48" width="24" height="24" alt=""></a> [giggio](https://github.com/giggio)<br><sub>Giovanni Bassi</sub> | **806** | 1,487 | 0d | -18% | 73 | 1,993 | 1 <sub>0.1%</sub> | █▆▂▂▂▂▂▂▃▂▂▂ |
 | 16 | <a href="https://github.com/arthurspk"><img src="https://avatars.githubusercontent.com/u/70382532?s=48" width="24" height="24" alt=""></a> [arthurspk](https://github.com/arthurspk)<br><sub>Arthur Coutinho</sub> | **802** | 564 | 0d | 0% | 1 | 10,077 | · | ▂▂▂▃▂▂▂▆▅▄█▁ |
@@ -113,7 +113,7 @@
 | 103 | <a href="https://github.com/desecsecurity"><img src="https://avatars.githubusercontent.com/u/34352889?s=48" width="24" height="24" alt=""></a> [desecsecurity](https://github.com/desecsecurity)<br><sub>Desec Security</sub> | **148** | 0 | 0d | 0% | 0 | 2,073 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 104 | <a href="https://github.com/aclaraamorim"><img src="https://avatars.githubusercontent.com/u/90643927?s=48" width="24" height="24" alt=""></a> [aclaraamorim](https://github.com/aclaraamorim)<br><sub>clara amorim</sub> | **108** | 0 | 0d | 0% | 0 | 2,448 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet.
+"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
 ## Other boards
 
@@ -153,21 +153,18 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/diegosouzapw"><img src="https://avatars.githubusercontent.com/u/8016841?s=48" width="24" height="24" alt=""></a> [diegosouzapw](https://github.com/diegosouzapw)<br><sub>Diego Rodrigues de Sa e Souza</sub> | **26,416 <sub>2%</sub>** | ▁▁▂▂▂▃▃▃▃▃█▆ |
-| 2 | <a href="https://github.com/jeffersongoncalves"><img src="https://avatars.githubusercontent.com/u/411493?s=48" width="24" height="24" alt=""></a> [jeffersongoncalves](https://github.com/jeffersongoncalves)<br><sub>Jefferson Gonçalves</sub> | **12,349 <sub>46.3%</sub>** | ▂▂▃▃▂▂▂▂█▄▆▇ |
-| 3 | <a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=48" width="24" height="24" alt=""></a> [akitaonrails](https://github.com/akitaonrails)<br><sub>Fabio Akita</sub> | **12,188 <sub>37.2%</sub>** | ▁▂▂▂▂▂▃▃▅▇█▃ |
-| 4 | <a href="https://github.com/argentinaluiz"><img src="https://avatars.githubusercontent.com/u/4926329?s=48" width="24" height="24" alt=""></a> [argentinaluiz](https://github.com/argentinaluiz)<br><sub>Luiz Carlos</sub> | **2,135 <sub>55.6%</sub>** | ▁▂▂▂▂▂▂▃▃▇█▃ |
-| 5 | <a href="https://github.com/luizomf"><img src="https://avatars.githubusercontent.com/u/553862?s=48" width="24" height="24" alt=""></a> [luizomf](https://github.com/luizomf)<br><sub>Otávio Miranda</sub> | **849 <sub>16.1%</sub>** | ▂▁▂▂▂▂▃▂▃▂▄█ |
-| 6 | <a href="https://github.com/pedronauck"><img src="https://avatars.githubusercontent.com/u/2029172?s=48" width="24" height="24" alt=""></a> [pedronauck](https://github.com/pedronauck)<br><sub>Pedro Nauck</sub> | **800 <sub>30.8%</sub>** | ▁▂▂▂▂▂▂▂▂▃▇█ |
-| 7 | <a href="https://github.com/JoasASantos"><img src="https://avatars.githubusercontent.com/u/34966120?s=48" width="24" height="24" alt=""></a> [JoasASantos](https://github.com/JoasASantos)<br><sub>Joas A Santos</sub> | **782 <sub>9.7%</sub>** | ▂▂▂▁▁▂▂▂▄▃▃█ |
-| 8 | <a href="https://github.com/ErickWendel"><img src="https://avatars.githubusercontent.com/u/8060102?s=48" width="24" height="24" alt=""></a> [ErickWendel](https://github.com/ErickWendel)<br><sub>Erick Wendel</sub> | **250 <sub>21.9%</sub>** | ▂▄▂▂▂▄▅▂▂▄▅█ |
-| 9 | <a href="https://github.com/birobirobiro"><img src="https://avatars.githubusercontent.com/u/22185823?s=48" width="24" height="24" alt=""></a> [birobirobiro](https://github.com/birobirobiro)<br><sub>João Inácio Neto</sub> | **62 <sub>13.5%</sub>** | ▂▃▃▄▅▆▃▃█▃▅▃ |
-| 10 | <a href="https://github.com/avelino"><img src="https://avatars.githubusercontent.com/u/31996?s=48" width="24" height="24" alt=""></a> [avelino](https://github.com/avelino)<br><sub>Avelino</sub> | **24 <sub>1.2%</sub>** | ▂▃▃▃▂▄▃▄▃▅██ |
-| 11 | <a href="https://github.com/caarlos0"><img src="https://avatars.githubusercontent.com/u/245435?s=48" width="24" height="24" alt=""></a> [caarlos0](https://github.com/caarlos0)<br><sub>Carlos Alexandro Becker</sub> | **10 <sub>0.1%</sub>** | ▂▃▂▄▂▃▃▃▆▃█▆ |
-| 12 | <a href="https://github.com/suissa"><img src="https://avatars.githubusercontent.com/u/75607?s=48" width="24" height="24" alt=""></a> [suissa](https://github.com/suissa)<br><sub>suissAI</sub> | **4 <sub>0.1%</sub>** | ▂▂▂▁▂▂▁▁█▆▄█ |
-| 13 | <a href="https://github.com/tomast1337"><img src="https://avatars.githubusercontent.com/u/15125899?s=48" width="24" height="24" alt=""></a> [tomast1337](https://github.com/tomast1337)<br><sub>Nicolas Vyčas Nery </sub> | **2 <sub>0%</sub>** | ▁▁▂▁▁▂▂▂▂▆█▃ |
-| 14 | <a href="https://github.com/insidegui"><img src="https://avatars.githubusercontent.com/u/67184?s=48" width="24" height="24" alt=""></a> [insidegui](https://github.com/insidegui)<br><sub>Guilherme Rambo</sub> | **1 <sub>0.2%</sub>** | ▃▄▃▆▅▆▆▆▆▅█▃ |
-| 15 | <a href="https://github.com/giggio"><img src="https://avatars.githubusercontent.com/u/334958?s=48" width="24" height="24" alt=""></a> [giggio](https://github.com/giggio)<br><sub>Giovanni Bassi</sub> | **1 <sub>0.1%</sub>** | █▆▂▂▂▂▂▂▃▂▂▂ |
+| 1 | <a href="https://github.com/jeffersongoncalves"><img src="https://avatars.githubusercontent.com/u/411493?s=48" width="24" height="24" alt=""></a> [jeffersongoncalves](https://github.com/jeffersongoncalves)<br><sub>Jefferson Gonçalves</sub> | **12,349 <sub>46.3%</sub>** | ▂▂▃▃▂▂▂▂█▄▆▇ |
+| 2 | <a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=48" width="24" height="24" alt=""></a> [akitaonrails](https://github.com/akitaonrails)<br><sub>Fabio Akita</sub> | **12,188 <sub>37.2%</sub>** | ▁▂▂▂▂▂▃▃▅▇█▃ |
+| 3 | <a href="https://github.com/argentinaluiz"><img src="https://avatars.githubusercontent.com/u/4926329?s=48" width="24" height="24" alt=""></a> [argentinaluiz](https://github.com/argentinaluiz)<br><sub>Luiz Carlos</sub> | **1,743 <sub>55.6%</sub>** | ▁▂▂▂▂▂▂▃▃▇█▃ |
+| 4 | <a href="https://github.com/luizomf"><img src="https://avatars.githubusercontent.com/u/553862?s=48" width="24" height="24" alt=""></a> [luizomf](https://github.com/luizomf)<br><sub>Otávio Miranda</sub> | **849 <sub>16.1%</sub>** | ▂▁▂▂▂▂▃▂▃▂▄█ |
+| 5 | <a href="https://github.com/pedronauck"><img src="https://avatars.githubusercontent.com/u/2029172?s=48" width="24" height="24" alt=""></a> [pedronauck](https://github.com/pedronauck)<br><sub>Pedro Nauck</sub> | **800 <sub>30.8%</sub>** | ▁▂▂▂▂▂▂▂▂▃▇█ |
+| 6 | <a href="https://github.com/ErickWendel"><img src="https://avatars.githubusercontent.com/u/8060102?s=48" width="24" height="24" alt=""></a> [ErickWendel](https://github.com/ErickWendel)<br><sub>Erick Wendel</sub> | **250 <sub>21.9%</sub>** | ▂▄▂▂▂▄▅▂▂▄▅█ |
+| 7 | <a href="https://github.com/birobirobiro"><img src="https://avatars.githubusercontent.com/u/22185823?s=48" width="24" height="24" alt=""></a> [birobirobiro](https://github.com/birobirobiro)<br><sub>João Inácio Neto</sub> | **62 <sub>13.5%</sub>** | ▂▃▃▄▅▆▃▃█▃▅▃ |
+| 8 | <a href="https://github.com/avelino"><img src="https://avatars.githubusercontent.com/u/31996?s=48" width="24" height="24" alt=""></a> [avelino](https://github.com/avelino)<br><sub>Avelino</sub> | **24 <sub>1.2%</sub>** | ▂▃▃▃▂▄▃▄▃▅██ |
+| 9 | <a href="https://github.com/caarlos0"><img src="https://avatars.githubusercontent.com/u/245435?s=48" width="24" height="24" alt=""></a> [caarlos0](https://github.com/caarlos0)<br><sub>Carlos Alexandro Becker</sub> | **10 <sub>0.1%</sub>** | ▂▃▂▄▂▃▃▃▆▃█▆ |
+| 10 | <a href="https://github.com/suissa"><img src="https://avatars.githubusercontent.com/u/75607?s=48" width="24" height="24" alt=""></a> [suissa](https://github.com/suissa)<br><sub>suissAI</sub> | **4 <sub>0.1%</sub>** | ▂▂▂▁▂▂▁▁█▆▄█ |
+| 11 | <a href="https://github.com/insidegui"><img src="https://avatars.githubusercontent.com/u/67184?s=48" width="24" height="24" alt=""></a> [insidegui](https://github.com/insidegui)<br><sub>Guilherme Rambo</sub> | **1 <sub>0.2%</sub>** | ▃▄▃▆▅▆▆▆▆▅█▃ |
+| 12 | <a href="https://github.com/giggio"><img src="https://avatars.githubusercontent.com/u/334958?s=48" width="24" height="24" alt=""></a> [giggio](https://github.com/giggio)<br><sub>Giovanni Bassi</sub> | **1 <sub>0.1%</sub>** | █▆▂▂▂▂▂▂▃▂▂▂ |
 
 </details>
 
@@ -333,7 +330,7 @@
 
 </details>
 
-<details><summary>Rio De Janeiro (9)</summary>
+<details><summary>Rio de Janeiro (9)</summary>
 
 | # | Developer | Wander Score | Year |
 |--:|:--|--:|:--|

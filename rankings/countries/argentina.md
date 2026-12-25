@@ -109,7 +109,7 @@
 | 99 | <a href="https://github.com/alanrios21"><img src="https://avatars.githubusercontent.com/u/58795417?s=48" width="24" height="24" alt=""></a> [alanrios21](https://github.com/alanrios21)<br><sub>Alan Rios</sub> | **116** | 0 | 0d | 0% | 0 | 442 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/carolinabentresca"><img src="https://avatars.githubusercontent.com/u/88462536?s=48" width="24" height="24" alt=""></a> [carolinabentresca](https://github.com/carolinabentresca)<br><sub>Carolina Bentresca</sub> | **98** | 0 | 0d | 0% | 0 | 1,154 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet.
+"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
 ## Other boards
 

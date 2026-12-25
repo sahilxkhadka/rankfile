@@ -2,24 +2,24 @@
 
 108 ranked out of 243,727 developers who list France on GitHub. Entry needs about 1,337 followers. Updated 2026-12-25.
 
-1 of the 2 people checked so far published commits co-authored with Claude in the past year.
+10 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/crazy-max"><img src="https://avatars.githubusercontent.com/u/1951866?s=48" width="24" height="24" alt=""></a> [crazy-max](https://github.com/crazy-max)<br><sub>CrazyMax</sub> | **950** | 16,487 | 46d | +24% | 3,291 | 2,825 | 0 | ▃▃▅█▄▆▅▄▅▄▇▆ |
-| 2 | <a href="https://github.com/benoitc"><img src="https://avatars.githubusercontent.com/u/14498?s=48" width="24" height="24" alt=""></a> [benoitc](https://github.com/benoitc)<br><sub>Benoit Chesneau</sub> | **947** | 12,565 | 5d | +188% | 15 | 2,413 | 1 <sub>0%</sub> | ▂▃▂▃▃▃▂▂▃▂█▄ |
-| 3 | <a href="https://github.com/samber"><img src="https://avatars.githubusercontent.com/u/2951285?s=48" width="24" height="24" alt=""></a> [samber](https://github.com/samber)<br><sub>Samuel Berthe</sub> | **945** | 8,544 | 13d | -5% | 110 | 2,423 | · | ▃▄▅▆▂▂▂▂█▃▄▄ |
-| 4 | <a href="https://github.com/fasterthanlime"><img src="https://avatars.githubusercontent.com/u/7998310?s=48" width="24" height="24" alt=""></a> [fasterthanlime](https://github.com/fasterthanlime)<br><sub>Amos Wenger</sub> | **939** | 17,362 | 1d | -50% | 42 | 4,762 | · | ▄▅▅▅▄██▃▃▂▅▁ |
-| 5 | <a href="https://github.com/enjoy-digital"><img src="https://avatars.githubusercontent.com/u/1450143?s=48" width="24" height="24" alt=""></a> [enjoy-digital](https://github.com/enjoy-digital) | **936** | 10,464 | 12d | +101% | 2 | 1,784 | · | ▁▂▂▂▃▃▃▂▄▅█▃ |
-| 6 | <a href="https://github.com/maziyarpanahi"><img src="https://avatars.githubusercontent.com/u/5762953?s=48" width="24" height="24" alt=""></a> [maziyarpanahi](https://github.com/maziyarpanahi)<br><sub>Maziyar Panahi</sub> | **936** | 12,559 | 46d | +18% | 107 | 1,943 | · | ▁▁▂▂▂▃▃▄▇▄█▄ |
-| 7 | <a href="https://github.com/gregberge"><img src="https://avatars.githubusercontent.com/u/266302?s=48" width="24" height="24" alt=""></a> [gregberge](https://github.com/gregberge)<br><sub>Greg Bergé</sub> | **932** | 5,413 | 5d | +49% | 406 | 2,062 | · | ▃▄▂▃▄▄▅▅▄▄▇█ |
-| 8 | <a href="https://github.com/moul"><img src="https://avatars.githubusercontent.com/u/94029?s=48" width="24" height="24" alt=""></a> [moul](https://github.com/moul) | **928** | 6,544 | 124d | +130% | 243 | 1,654 | · | ▁▃▂▂▁▂▂▂▅█▄▄ |
-| 9 | <a href="https://github.com/fabpot"><img src="https://avatars.githubusercontent.com/u/47313?s=48" width="24" height="24" alt=""></a> [fabpot](https://github.com/fabpot)<br><sub>Fabien Potencier</sub> | **926** | 6,535 | 337d | +45% | 242 | 14,130 | · | ▃▃▅▂▂▄▃▄▆▃█▇ |
-| 10 | <a href="https://github.com/p0dalirius"><img src="https://avatars.githubusercontent.com/u/79218792?s=48" width="24" height="24" alt=""></a> [p0dalirius](https://github.com/p0dalirius)<br><sub>Rémi GASCOU &#40;Podalirius&#41;</sub> | **923** | 8,944 | 11d | +231% | 28 | 2,348 | · | ▁▁▂▂▁▄▂▁▃▂█▆ |
-| 11 | <a href="https://github.com/StanGirard"><img src="https://avatars.githubusercontent.com/u/19614572?s=48" width="24" height="24" alt=""></a> [StanGirard](https://github.com/StanGirard)<br><sub>Stan Girard</sub> | **923** | 16,588 | 90d | +698% | 261 | 2,380 | · | ▂▂▁▂▁▁▁▁▂▃██ |
-| 12 | <a href="https://github.com/jedisct1"><img src="https://avatars.githubusercontent.com/u/124872?s=48" width="24" height="24" alt=""></a> [jedisct1](https://github.com/jedisct1)<br><sub>Frank Denis</sub> | **917** | 8,702 | 60d | +61% | 95 | 4,487 | · | ▅▄▆▇▆▅▃▃▆▄▆█ |
+| 2 | <a href="https://github.com/benoitc"><img src="https://avatars.githubusercontent.com/u/14498?s=48" width="24" height="24" alt=""></a> [benoitc](https://github.com/benoitc)<br><sub>Benoit Chesneau</sub> | **947** | 12,565 | 5d | +188% | 15 | 2,413 | 1 | ▂▃▂▃▃▃▂▂▃▂█▄ |
+| 3 | <a href="https://github.com/samber"><img src="https://avatars.githubusercontent.com/u/2951285?s=48" width="24" height="24" alt=""></a> [samber](https://github.com/samber)<br><sub>Samuel Berthe</sub> | **945** | 8,544 | 13d | -5% | 110 | 2,423 | 71 <sub>1%</sub> | ▃▄▅▆▂▂▂▂█▃▄▄ |
+| 4 | <a href="https://github.com/fasterthanlime"><img src="https://avatars.githubusercontent.com/u/7998310?s=48" width="24" height="24" alt=""></a> [fasterthanlime](https://github.com/fasterthanlime)<br><sub>Amos Wenger</sub> | **939** | 17,362 | 1d | -50% | 42 | 4,762 | 10 <sub>0.1%</sub> | ▄▅▅▅▄██▃▃▂▅▁ |
+| 5 | <a href="https://github.com/enjoy-digital"><img src="https://avatars.githubusercontent.com/u/1450143?s=48" width="24" height="24" alt=""></a> [enjoy-digital](https://github.com/enjoy-digital) | **936** | 10,464 | 12d | +101% | 2 | 1,784 | 3,603 <sub>40%</sub> | ▁▂▂▂▃▃▃▂▄▅█▃ |
+| 6 | <a href="https://github.com/maziyarpanahi"><img src="https://avatars.githubusercontent.com/u/5762953?s=48" width="24" height="24" alt=""></a> [maziyarpanahi](https://github.com/maziyarpanahi)<br><sub>Maziyar Panahi</sub> | **936** | 12,559 | 46d | +18% | 107 | 1,943 | 14 <sub>0.1%</sub> | ▁▁▂▂▂▃▃▄▇▄█▄ |
+| 7 | <a href="https://github.com/gregberge"><img src="https://avatars.githubusercontent.com/u/266302?s=48" width="24" height="24" alt=""></a> [gregberge](https://github.com/gregberge)<br><sub>Greg Bergé</sub> | **932** | 5,413 | 5d | +49% | 406 | 2,062 | 1,958 <sub>52.5%</sub> | ▃▄▂▃▄▄▅▅▄▄▇█ |
+| 8 | <a href="https://github.com/moul"><img src="https://avatars.githubusercontent.com/u/94029?s=48" width="24" height="24" alt=""></a> [moul](https://github.com/moul) | **928** | 6,544 | 124d | +130% | 243 | 1,654 | 214 <sub>5.4%</sub> | ▁▃▂▂▁▂▂▂▅█▄▄ |
+| 9 | <a href="https://github.com/fabpot"><img src="https://avatars.githubusercontent.com/u/47313?s=48" width="24" height="24" alt=""></a> [fabpot](https://github.com/fabpot)<br><sub>Fabien Potencier</sub> | **926** | 6,535 | 337d | +45% | 242 | 14,130 | 2 | ▃▃▅▂▂▄▃▄▆▃█▇ |
+| 10 | <a href="https://github.com/p0dalirius"><img src="https://avatars.githubusercontent.com/u/79218792?s=48" width="24" height="24" alt=""></a> [p0dalirius](https://github.com/p0dalirius)<br><sub>Rémi GASCOU &#40;Podalirius&#41;</sub> | **923** | 8,944 | 11d | +231% | 28 | 2,348 | 70 <sub>1.5%</sub> | ▁▁▂▂▁▄▂▁▃▂█▆ |
+| 11 | <a href="https://github.com/StanGirard"><img src="https://avatars.githubusercontent.com/u/19614572?s=48" width="24" height="24" alt=""></a> [StanGirard](https://github.com/StanGirard)<br><sub>Stan Girard</sub> | **923** | 16,588 | 90d | +698% | 261 | 2,380 | 3,380 <sub>29.6%</sub> | ▂▂▁▂▁▁▁▁▂▃██ |
+| 12 | <a href="https://github.com/jedisct1"><img src="https://avatars.githubusercontent.com/u/124872?s=48" width="24" height="24" alt=""></a> [jedisct1](https://github.com/jedisct1)<br><sub>Frank Denis</sub> | **917** | 8,702 | 60d | +61% | 95 | 4,487 | 0 | ▅▄▆▇▆▅▃▃▆▄▆█ |
 | 13 | <a href="https://github.com/jeromeetienne"><img src="https://avatars.githubusercontent.com/u/252962?s=48" width="24" height="24" alt=""></a> [jeromeetienne](https://github.com/jeromeetienne)<br><sub>Jerome Etienne</sub> | **911** | 6,825 | 0d | +95% | 2 | 2,823 | · | ▁▁▂▂▂▄▃▅▂█▅▂ |
 | 14 | <a href="https://github.com/dunglas"><img src="https://avatars.githubusercontent.com/u/57224?s=48" width="24" height="24" alt=""></a> [dunglas](https://github.com/dunglas)<br><sub>Kévin Dunglas</sub> | **907** | 2,102 | 11d | +59% | 230 | 4,671 | · | ▂▃▃▄▅▂▃▃▇▆█▆ |
 | 15 | <a href="https://github.com/Calinou"><img src="https://avatars.githubusercontent.com/u/180032?s=48" width="24" height="24" alt=""></a> [Calinou](https://github.com/Calinou)<br><sub>Hugo Locurcio</sub> | **905** | 2,589 | 3d | -21% | 1,171 | 1,676 | · | ▄█▅▆▅▆▅▅▆▄▄▄ |
@@ -117,7 +117,7 @@
 | 107 | <a href="https://github.com/castorflex"><img src="https://avatars.githubusercontent.com/u/1364129?s=48" width="24" height="24" alt=""></a> [castorflex](https://github.com/castorflex)<br><sub>Antoine Merle</sub> | **182** | 0 | 0d | 0% | 0 | 1,486 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 108 | <a href="https://github.com/AEFaour"><img src="https://avatars.githubusercontent.com/u/44943887?s=48" width="24" height="24" alt=""></a> [AEFaour](https://github.com/AEFaour)<br><sub>Anas Emmanuel FAOUR</sub> | **173** | 4 | 0d | 0% | 0 | 1,518 | · | ▁▁▁▁▁▁█▁▁▁▁█ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet.
+"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
 ## Other boards
 
@@ -157,7 +157,14 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/benoitc"><img src="https://avatars.githubusercontent.com/u/14498?s=48" width="24" height="24" alt=""></a> [benoitc](https://github.com/benoitc)<br><sub>Benoit Chesneau</sub> | **1 <sub>0%</sub>** | ▂▃▂▃▃▃▂▂▃▂█▄ |
+| 1 | <a href="https://github.com/enjoy-digital"><img src="https://avatars.githubusercontent.com/u/1450143?s=48" width="24" height="24" alt=""></a> [enjoy-digital](https://github.com/enjoy-digital) | **3,603 <sub>40%</sub>** | ▁▂▂▂▃▃▃▂▄▅█▃ |
+| 2 | <a href="https://github.com/StanGirard"><img src="https://avatars.githubusercontent.com/u/19614572?s=48" width="24" height="24" alt=""></a> [StanGirard](https://github.com/StanGirard)<br><sub>Stan Girard</sub> | **3,380 <sub>29.6%</sub>** | ▂▂▁▂▁▁▁▁▂▃██ |
+| 3 | <a href="https://github.com/gregberge"><img src="https://avatars.githubusercontent.com/u/266302?s=48" width="24" height="24" alt=""></a> [gregberge](https://github.com/gregberge)<br><sub>Greg Bergé</sub> | **1,958 <sub>52.5%</sub>** | ▃▄▂▃▄▄▅▅▄▄▇█ |
+| 4 | <a href="https://github.com/moul"><img src="https://avatars.githubusercontent.com/u/94029?s=48" width="24" height="24" alt=""></a> [moul](https://github.com/moul) | **214 <sub>5.4%</sub>** | ▁▃▂▂▁▂▂▂▅█▄▄ |
+| 5 | <a href="https://github.com/samber"><img src="https://avatars.githubusercontent.com/u/2951285?s=48" width="24" height="24" alt=""></a> [samber](https://github.com/samber)<br><sub>Samuel Berthe</sub> | **71 <sub>1%</sub>** | ▃▄▅▆▂▂▂▂█▃▄▄ |
+| 6 | <a href="https://github.com/p0dalirius"><img src="https://avatars.githubusercontent.com/u/79218792?s=48" width="24" height="24" alt=""></a> [p0dalirius](https://github.com/p0dalirius)<br><sub>Rémi GASCOU &#40;Podalirius&#41;</sub> | **70 <sub>1.5%</sub>** | ▁▁▂▂▁▄▂▁▃▂█▆ |
+| 7 | <a href="https://github.com/maziyarpanahi"><img src="https://avatars.githubusercontent.com/u/5762953?s=48" width="24" height="24" alt=""></a> [maziyarpanahi](https://github.com/maziyarpanahi)<br><sub>Maziyar Panahi</sub> | **14 <sub>0.1%</sub>** | ▁▁▂▂▂▃▃▄▇▄█▄ |
+| 8 | <a href="https://github.com/fasterthanlime"><img src="https://avatars.githubusercontent.com/u/7998310?s=48" width="24" height="24" alt=""></a> [fasterthanlime](https://github.com/fasterthanlime)<br><sub>Amos Wenger</sub> | **10 <sub>0.1%</sub>** | ▄▅▅▅▄██▃▃▂▅▁ |
 
 </details>
 

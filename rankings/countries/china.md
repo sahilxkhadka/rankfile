@@ -2,7 +2,7 @@
 
 101 ranked out of 441,186 developers who list China on GitHub. Entry needs about 5,184 followers. Updated 2026-12-25.
 
-2 of the 2 people checked so far published commits co-authored with Claude in the past year.
+12 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -10,16 +10,16 @@
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=48" width="24" height="24" alt=""></a> [xiaolai](https://github.com/xiaolai) | **987** | 39,357 | 370d | +24% | 31 | 24,414 | 1,724 <sub>5.1%</sub> | ▃▄▄▇▅▄▃▅▆█▄▅ |
 | 2 | <a href="https://github.com/phodal"><img src="https://avatars.githubusercontent.com/u/472311?s=48" width="24" height="24" alt=""></a> [phodal](https://github.com/phodal)<br><sub>Fengda Huang</sub> | **982** | 14,152 | 370d | +185% | 18 | 20,870 | 342 <sub>1.7%</sub> | ▁▂▃▄▂▂▃▃▃▄█▇ |
-| 3 | <a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=48" width="24" height="24" alt=""></a> [egoist](https://github.com/egoist)<br><sub>EGOIST</sub> | **981** | 9,835 | 164d | +438% | 318 | 14,229 | · | ▁▁▂▁▁▁▁▂▂▃▇█ |
-| 4 | <a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=48" width="24" height="24" alt=""></a> [yetone](https://github.com/yetone) | **981** | 33,124 | 153d | +472% | 626 | 12,332 | · | ▂▂▁▁▁▁▁▂▂▃▆█ |
-| 5 | <a href="https://github.com/onevcat"><img src="https://avatars.githubusercontent.com/u/1019875?s=48" width="24" height="24" alt=""></a> [onevcat](https://github.com/onevcat)<br><sub>Wei Wang</sub> | **979** | 8,659 | 370d | +32% | 18 | 15,899 | · | ▃▆▅▇▄▅▅▄▆▅▆█ |
-| 6 | <a href="https://github.com/overtrue"><img src="https://avatars.githubusercontent.com/u/1472352?s=48" width="24" height="24" alt=""></a> [overtrue](https://github.com/overtrue)<br><sub>Chris An</sub> | **965** | 14,880 | 287d | +8% | 2,497 | 7,258 | · | ▁▁▂▂▂▄▆▄▆▄█▅ |
-| 7 | <a href="https://github.com/hiyouga"><img src="https://avatars.githubusercontent.com/u/16256802?s=48" width="24" height="24" alt=""></a> [hiyouga](https://github.com/hiyouga)<br><sub>Yaowei Zheng</sub> | **957** | 5,650 | 5d | +93% | 1,073 | 7,041 | · | ▁▁▁▁▁▁▂▄▄▅█▃ |
-| 8 | <a href="https://github.com/sorrycc"><img src="https://avatars.githubusercontent.com/u/35128?s=48" width="24" height="24" alt=""></a> [sorrycc](https://github.com/sorrycc)<br><sub>chencheng &#40;云谦&#41;</sub> | **956** | 4,090 | 83d | +595% | 442 | 14,934 | · | ▂▃▃▂▃▃▂▁▂▆█▅ |
-| 9 | <a href="https://github.com/yegor256"><img src="https://avatars.githubusercontent.com/u/526301?s=48" width="24" height="24" alt=""></a> [yegor256](https://github.com/yegor256)<br><sub>Yegor Bugayenko</sub> | **949** | 56,826 | 335d | +78% | 9,594 | 5,349 | · | ▃▄▃▃▃▃▃▄▄▄█▅ |
-| 10 | <a href="https://github.com/justjavac"><img src="https://avatars.githubusercontent.com/u/359395?s=48" width="24" height="24" alt=""></a> [justjavac](https://github.com/justjavac)<br><sub>迷渡</sub> | **943** | 4,535 | 54d | -9% | 27 | 17,296 | · | ▁▁▂▄▁▄█▆▄▃▆█ |
-| 11 | <a href="https://github.com/Huxpro"><img src="https://avatars.githubusercontent.com/u/5563315?s=48" width="24" height="24" alt=""></a> [Huxpro](https://github.com/Huxpro)<br><sub>Xuan Huang &#40;黄玄&#41;</sub> | **935** | 4,242 | 168d | +184% | 334 | 7,907 | · | ▁▁▂▁▁▁▁▄▄▅▆█ |
-| 12 | <a href="https://github.com/madeye"><img src="https://avatars.githubusercontent.com/u/627917?s=48" width="24" height="24" alt=""></a> [madeye](https://github.com/madeye)<br><sub>Max Lv</sub> | **931** | 5,342 | 22d | -81% | 33 | 5,241 | · | ▁▁▃▆▆█▅▅▄▂▁▁ |
+| 3 | <a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=48" width="24" height="24" alt=""></a> [egoist](https://github.com/egoist)<br><sub>EGOIST</sub> | **981** | 9,835 | 164d | +438% | 318 | 14,229 | 7,525 <sub>57.7%</sub> | ▁▁▂▁▁▁▁▂▂▃▇█ |
+| 4 | <a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=48" width="24" height="24" alt=""></a> [yetone](https://github.com/yetone) | **981** | 33,124 | 153d | +472% | 626 | 12,332 | unclear | ▂▂▁▁▁▁▁▂▂▃▆█ |
+| 5 | <a href="https://github.com/onevcat"><img src="https://avatars.githubusercontent.com/u/1019875?s=48" width="24" height="24" alt=""></a> [onevcat](https://github.com/onevcat)<br><sub>Wei Wang</sub> | **979** | 8,659 | 370d | +32% | 18 | 15,899 | 288 <sub>3.3%</sub> | ▃▆▅▇▄▅▅▄▆▅▆█ |
+| 6 | <a href="https://github.com/overtrue"><img src="https://avatars.githubusercontent.com/u/1472352?s=48" width="24" height="24" alt=""></a> [overtrue](https://github.com/overtrue)<br><sub>Chris An</sub> | **965** | 14,880 | 287d | +8% | 2,497 | 7,258 | 125 <sub>0.6%</sub> | ▁▁▂▂▂▄▆▄▆▄█▅ |
+| 7 | <a href="https://github.com/hiyouga"><img src="https://avatars.githubusercontent.com/u/16256802?s=48" width="24" height="24" alt=""></a> [hiyouga](https://github.com/hiyouga)<br><sub>Yaowei Zheng</sub> | **957** | 5,650 | 5d | +93% | 1,073 | 7,041 | 2,373 <sub>63%</sub> | ▁▁▁▁▁▁▂▄▄▅█▃ |
+| 8 | <a href="https://github.com/sorrycc"><img src="https://avatars.githubusercontent.com/u/35128?s=48" width="24" height="24" alt=""></a> [sorrycc](https://github.com/sorrycc)<br><sub>chencheng &#40;云谦&#41;</sub> | **956** | 4,090 | 83d | +595% | 442 | 14,934 | 55 <sub>1.3%</sub> | ▂▃▃▂▃▃▂▁▂▆█▅ |
+| 9 | <a href="https://github.com/yegor256"><img src="https://avatars.githubusercontent.com/u/526301?s=48" width="24" height="24" alt=""></a> [yegor256](https://github.com/yegor256)<br><sub>Yegor Bugayenko</sub> | **949** | 56,826 | 335d | +78% | 9,594 | 5,349 | 1,710 <sub>8.1%</sub> | ▃▄▃▃▃▃▃▄▄▄█▅ |
+| 10 | <a href="https://github.com/justjavac"><img src="https://avatars.githubusercontent.com/u/359395?s=48" width="24" height="24" alt=""></a> [justjavac](https://github.com/justjavac)<br><sub>迷渡</sub> | **943** | 4,535 | 54d | -9% | 27 | 17,296 | 10 <sub>0.1%</sub> | ▁▁▂▄▁▄█▆▄▃▆█ |
+| 11 | <a href="https://github.com/Huxpro"><img src="https://avatars.githubusercontent.com/u/5563315?s=48" width="24" height="24" alt=""></a> [Huxpro](https://github.com/Huxpro)<br><sub>Xuan Huang &#40;黄玄&#41;</sub> | **935** | 4,242 | 168d | +184% | 334 | 7,907 | 248 <sub>16.6%</sub> | ▁▁▂▁▁▁▁▄▄▅▆█ |
+| 12 | <a href="https://github.com/madeye"><img src="https://avatars.githubusercontent.com/u/627917?s=48" width="24" height="24" alt=""></a> [madeye](https://github.com/madeye)<br><sub>Max Lv</sub> | **931** | 5,342 | 22d | -81% | 33 | 5,241 | 3,356 <sub>63.5%</sub> | ▁▁▃▆▆█▅▅▄▂▁▁ |
 | 13 | <a href="https://github.com/mercyblitz"><img src="https://avatars.githubusercontent.com/u/533114?s=48" width="24" height="24" alt=""></a> [mercyblitz](https://github.com/mercyblitz)<br><sub>Mercy Ma</sub> | **928** | 5,269 | 1d | -16% | 7 | 8,076 | · | ▄▄▇▇▆█▇▄▃▃▆▂ |
 | 14 | <a href="https://github.com/jaywcjlove"><img src="https://avatars.githubusercontent.com/u/1680273?s=48" width="24" height="24" alt=""></a> [jaywcjlove](https://github.com/jaywcjlove)<br><sub>小弟调调</sub> | **915** | 8,887 | 345d | +21% | 12 | 9,602 | · | ▃▃██▃▄▅▅▆▆▆▆ |
 | 15 | <a href="https://github.com/dyc87112"><img src="https://avatars.githubusercontent.com/u/3391170?s=48" width="24" height="24" alt=""></a> [dyc87112](https://github.com/dyc87112)<br><sub>程序猿DD</sub> | **882** | 1,743 | 83d | +4% | 2 | 9,070 | · | ▅▆▆▅█▇▇▆█▆██ |
@@ -110,7 +110,7 @@
 | 100 | <a href="https://github.com/zdaxie"><img src="https://avatars.githubusercontent.com/u/33708987?s=48" width="24" height="24" alt=""></a> [zdaxie](https://github.com/zdaxie)<br><sub>Zhenda Xie</sub> | **178** | 0 | 0d | -2% | 0 | 5,984 | · | ▁▁▁▁▁▁▁▁█▁▁▁ |
 | 101 | <a href="https://github.com/lifesinger"><img src="https://avatars.githubusercontent.com/u/97227?s=48" width="24" height="24" alt=""></a> [lifesinger](https://github.com/lifesinger) | **157** | 0 | 0d | 0% | 0 | 15,851 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet.
+"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
 ## Other boards
 
@@ -150,8 +150,17 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=48" width="24" height="24" alt=""></a> [xiaolai](https://github.com/xiaolai) | **1,724 <sub>5.1%</sub>** | ▃▄▄▇▅▄▃▅▆█▄▅ |
-| 2 | <a href="https://github.com/phodal"><img src="https://avatars.githubusercontent.com/u/472311?s=48" width="24" height="24" alt=""></a> [phodal](https://github.com/phodal)<br><sub>Fengda Huang</sub> | **342 <sub>1.7%</sub>** | ▁▂▃▄▂▂▃▃▃▄█▇ |
+| 1 | <a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=48" width="24" height="24" alt=""></a> [egoist](https://github.com/egoist)<br><sub>EGOIST</sub> | **7,525 <sub>57.7%</sub>** | ▁▁▂▁▁▁▁▂▂▃▇█ |
+| 2 | <a href="https://github.com/madeye"><img src="https://avatars.githubusercontent.com/u/627917?s=48" width="24" height="24" alt=""></a> [madeye](https://github.com/madeye)<br><sub>Max Lv</sub> | **3,356 <sub>63.5%</sub>** | ▁▁▃▆▆█▅▅▄▂▁▁ |
+| 3 | <a href="https://github.com/hiyouga"><img src="https://avatars.githubusercontent.com/u/16256802?s=48" width="24" height="24" alt=""></a> [hiyouga](https://github.com/hiyouga)<br><sub>Yaowei Zheng</sub> | **2,373 <sub>63%</sub>** | ▁▁▁▁▁▁▂▄▄▅█▃ |
+| 4 | <a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=48" width="24" height="24" alt=""></a> [xiaolai](https://github.com/xiaolai) | **1,724 <sub>5.1%</sub>** | ▃▄▄▇▅▄▃▅▆█▄▅ |
+| 5 | <a href="https://github.com/yegor256"><img src="https://avatars.githubusercontent.com/u/526301?s=48" width="24" height="24" alt=""></a> [yegor256](https://github.com/yegor256)<br><sub>Yegor Bugayenko</sub> | **1,710 <sub>8.1%</sub>** | ▃▄▃▃▃▃▃▄▄▄█▅ |
+| 6 | <a href="https://github.com/phodal"><img src="https://avatars.githubusercontent.com/u/472311?s=48" width="24" height="24" alt=""></a> [phodal](https://github.com/phodal)<br><sub>Fengda Huang</sub> | **342 <sub>1.7%</sub>** | ▁▂▃▄▂▂▃▃▃▄█▇ |
+| 7 | <a href="https://github.com/onevcat"><img src="https://avatars.githubusercontent.com/u/1019875?s=48" width="24" height="24" alt=""></a> [onevcat](https://github.com/onevcat)<br><sub>Wei Wang</sub> | **288 <sub>3.3%</sub>** | ▃▆▅▇▄▅▅▄▆▅▆█ |
+| 8 | <a href="https://github.com/Huxpro"><img src="https://avatars.githubusercontent.com/u/5563315?s=48" width="24" height="24" alt=""></a> [Huxpro](https://github.com/Huxpro)<br><sub>Xuan Huang &#40;黄玄&#41;</sub> | **248 <sub>16.6%</sub>** | ▁▁▂▁▁▁▁▄▄▅▆█ |
+| 9 | <a href="https://github.com/overtrue"><img src="https://avatars.githubusercontent.com/u/1472352?s=48" width="24" height="24" alt=""></a> [overtrue](https://github.com/overtrue)<br><sub>Chris An</sub> | **125 <sub>0.6%</sub>** | ▁▁▂▂▂▄▆▄▆▄█▅ |
+| 10 | <a href="https://github.com/sorrycc"><img src="https://avatars.githubusercontent.com/u/35128?s=48" width="24" height="24" alt=""></a> [sorrycc](https://github.com/sorrycc)<br><sub>chencheng &#40;云谦&#41;</sub> | **55 <sub>1.3%</sub>** | ▂▃▃▂▃▃▂▁▂▆█▅ |
+| 11 | <a href="https://github.com/justjavac"><img src="https://avatars.githubusercontent.com/u/359395?s=48" width="24" height="24" alt=""></a> [justjavac](https://github.com/justjavac)<br><sub>迷渡</sub> | **10 <sub>0.1%</sub>** | ▁▁▂▄▁▄█▆▄▃▆█ |
 
 </details>
 
