@@ -2,7 +2,7 @@
 
 100 ranked out of 8,205 developers who list Latvia on GitHub. Entry needs about 55 followers. Updated 2026-12-25.
 
-7 of the 8 people checked so far published commits co-authored with Claude in the past year.
+8 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/Marcisbee"><img src="https://avatars.githubusercontent.com/u/16621507?s=48" width="24" height="24" alt=""></a> [Marcisbee](https://github.com/Marcisbee)<br><sub>Marcis Bergmanis</sub> | **756** | 758 | 19d | -32% | 0 | 103 | 0 | ▁▂▂▁▁▂▄█▅▄▄▄ |
 | 7 | <a href="https://github.com/nezvers"><img src="https://avatars.githubusercontent.com/u/26794315?s=48" width="24" height="24" alt=""></a> [nezvers](https://github.com/nezvers)<br><sub>Agnis Aldiņš "NeZvērs"</sub> | **752** | 3,639 | 31d | +1,982% | 0 | 167 | 11 <sub>0.4%</sub> | ▁▁▁▁▁▁▁▁▁▁▄█ |
 | 8 | <a href="https://github.com/Vilsol"><img src="https://avatars.githubusercontent.com/u/1759390?s=48" width="24" height="24" alt=""></a> [Vilsol](https://github.com/Vilsol) | **748** | 2,017 | 10d | -24% | 18 | 96 | 210 <sub>5.5%</sub> | ▁▁▂▃▂▂▃▇█▄▅▅ |
-| 9 | <a href="https://github.com/mbrock"><img src="https://avatars.githubusercontent.com/u/8154?s=48" width="24" height="24" alt=""></a> [mbrock](https://github.com/mbrock)<br><sub>Mikael Brockman</sub> | **744** | 8,964 | 27d | +56% | 0 | 202 | · | ▁▁▁▂▃▄▅▆▃▆▆█ |
+| 9 | <a href="https://github.com/mbrock"><img src="https://avatars.githubusercontent.com/u/8154?s=48" width="24" height="24" alt=""></a> [mbrock](https://github.com/mbrock)<br><sub>Mikael Brockman</sub> | **744** | 8,964 | 27d | +56% | 0 | 202 | 899 <sub>13.8%</sub> | ▁▁▁▂▃▄▅▆▃▆▆█ |
 | 10 | <a href="https://github.com/bodrovis"><img src="https://avatars.githubusercontent.com/u/646942?s=48" width="24" height="24" alt=""></a> [bodrovis](https://github.com/bodrovis)<br><sub>Elijah S. Krukowski</sub> | **737** | 1,266 | 4d | -3% | 2 | 532 | · | ▃█▆█▆█▇▅█▆▆▇ |
 | 11 | <a href="https://github.com/victory-sokolov"><img src="https://avatars.githubusercontent.com/u/11943459?s=48" width="24" height="24" alt=""></a> [victory-sokolov](https://github.com/victory-sokolov)<br><sub>Viktor Sokolov</sub> | **717** | 1,246 | 37d | +233% | 1 | 65 | · | ▄▅▅█▃▃▂▂▁▂▃█ |
 | 12 | <a href="https://github.com/kagg-design"><img src="https://avatars.githubusercontent.com/u/28291450?s=48" width="24" height="24" alt=""></a> [kagg-design](https://github.com/kagg-design)<br><sub>Igor at KAGG Design</sub> | **697** | 736 | 19d | +249% | 3 | 82 | · | ▁▁▁▂▂▂▂▂▃▂▇█ |
@@ -150,12 +150,13 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/puikinsh"><img src="https://avatars.githubusercontent.com/u/3451398?s=48" width="24" height="24" alt=""></a> [puikinsh](https://github.com/puikinsh)<br><sub>Aigars Silkalns</sub> | **3,598 <sub>76.2%</sub>** | ▁▁▁▁▁▁▁▁▂▄█▂ |
-| 2 | <a href="https://github.com/ar2rsawseen"><img src="https://avatars.githubusercontent.com/u/399992?s=48" width="24" height="24" alt=""></a> [ar2rsawseen](https://github.com/ar2rsawseen)<br><sub>Arturs Sosins</sub> | **819 <sub>43.2%</sub>** | ▂▂▂▄▄▅▃▄███▄ |
-| 3 | <a href="https://github.com/rabestro"><img src="https://avatars.githubusercontent.com/u/52966251?s=48" width="24" height="24" alt=""></a> [rabestro](https://github.com/rabestro)<br><sub>Jegors Čemisovs</sub> | **808 <sub>21.2%</sub>** | ▁▁▁▂▃▂▂▃█▄▄▄ |
-| 4 | <a href="https://github.com/kasparsd"><img src="https://avatars.githubusercontent.com/u/169055?s=48" width="24" height="24" alt=""></a> [kasparsd](https://github.com/kasparsd)<br><sub>Kaspars Dambis</sub> | **592 <sub>28.6%</sub>** | ▂▂▁▂▂▃▂▃▅██▇ |
-| 5 | <a href="https://github.com/Vilsol"><img src="https://avatars.githubusercontent.com/u/1759390?s=48" width="24" height="24" alt=""></a> [Vilsol](https://github.com/Vilsol) | **210 <sub>5.5%</sub>** | ▁▁▂▃▂▂▃▇█▄▅▅ |
-| 6 | <a href="https://github.com/nezvers"><img src="https://avatars.githubusercontent.com/u/26794315?s=48" width="24" height="24" alt=""></a> [nezvers](https://github.com/nezvers)<br><sub>Agnis Aldiņš "NeZvērs"</sub> | **11 <sub>0.4%</sub>** | ▁▁▁▁▁▁▁▁▁▁▄█ |
-| 7 | <a href="https://github.com/yarlson"><img src="https://avatars.githubusercontent.com/u/751584?s=48" width="24" height="24" alt=""></a> [yarlson](https://github.com/yarlson)<br><sub>Yar Kravtsov</sub> | **9 <sub>0.6%</sub>** | ▁▂▂█▅▅▄▃▃▅▄▂ |
+| 2 | <a href="https://github.com/mbrock"><img src="https://avatars.githubusercontent.com/u/8154?s=48" width="24" height="24" alt=""></a> [mbrock](https://github.com/mbrock)<br><sub>Mikael Brockman</sub> | **899 <sub>13.8%</sub>** | ▁▁▁▂▃▄▅▆▃▆▆█ |
+| 3 | <a href="https://github.com/ar2rsawseen"><img src="https://avatars.githubusercontent.com/u/399992?s=48" width="24" height="24" alt=""></a> [ar2rsawseen](https://github.com/ar2rsawseen)<br><sub>Arturs Sosins</sub> | **819 <sub>43.2%</sub>** | ▂▂▂▄▄▅▃▄███▄ |
+| 4 | <a href="https://github.com/rabestro"><img src="https://avatars.githubusercontent.com/u/52966251?s=48" width="24" height="24" alt=""></a> [rabestro](https://github.com/rabestro)<br><sub>Jegors Čemisovs</sub> | **808 <sub>21.2%</sub>** | ▁▁▁▂▃▂▂▃█▄▄▄ |
+| 5 | <a href="https://github.com/kasparsd"><img src="https://avatars.githubusercontent.com/u/169055?s=48" width="24" height="24" alt=""></a> [kasparsd](https://github.com/kasparsd)<br><sub>Kaspars Dambis</sub> | **592 <sub>28.6%</sub>** | ▂▂▁▂▂▃▂▃▅██▇ |
+| 6 | <a href="https://github.com/Vilsol"><img src="https://avatars.githubusercontent.com/u/1759390?s=48" width="24" height="24" alt=""></a> [Vilsol](https://github.com/Vilsol) | **210 <sub>5.5%</sub>** | ▁▁▂▃▂▂▃▇█▄▅▅ |
+| 7 | <a href="https://github.com/nezvers"><img src="https://avatars.githubusercontent.com/u/26794315?s=48" width="24" height="24" alt=""></a> [nezvers](https://github.com/nezvers)<br><sub>Agnis Aldiņš "NeZvērs"</sub> | **11 <sub>0.4%</sub>** | ▁▁▁▁▁▁▁▁▁▁▄█ |
+| 8 | <a href="https://github.com/yarlson"><img src="https://avatars.githubusercontent.com/u/751584?s=48" width="24" height="24" alt=""></a> [yarlson](https://github.com/yarlson)<br><sub>Yar Kravtsov</sub> | **9 <sub>0.6%</sub>** | ▁▂▂█▅▅▄▃▃▅▄▂ |
 
 </details>
 

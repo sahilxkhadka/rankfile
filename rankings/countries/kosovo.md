@@ -2,7 +2,7 @@
 
 100 ranked out of 2,010 developers who list Kosovo on GitHub. Entry needs about 18 followers. Updated 2026-12-25.
 
-4 of the 8 people checked so far published commits co-authored with Claude in the past year.
+4 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/gashiartim"><img src="https://avatars.githubusercontent.com/u/73635267?s=48" width="24" height="24" alt=""></a> [gashiartim](https://github.com/gashiartim)<br><sub>Artim Gashi</sub> | **625** | 233 | 15d | +154% | 0 | 24 | 0 | ▂▁▁▂▂▂▃▃▂▁█▇ |
 | 7 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | 4 <sub>0.7%</sub> | ▂▂▂▁▂▂▂█▇▅▃▁ |
 | 8 | <a href="https://github.com/armendu"><img src="https://avatars.githubusercontent.com/u/23643036?s=48" width="24" height="24" alt=""></a> [armendu](https://github.com/armendu)<br><sub>Armend Ukëhaxhaj</sub> | **614** | 407 | 2d | +326% | 0 | 54 | 0 | ▁▂▁▁▂▂▂▁▂▅█▁ |
-| 9 | <a href="https://github.com/Fillonit"><img src="https://avatars.githubusercontent.com/u/34984304?s=48" width="24" height="24" alt=""></a> [Fillonit](https://github.com/Fillonit)<br><sub>Fillonit Ibishi</sub> | **573** | 233 | 1d | -61% | 0 | 26 | · | ▂▂▂█▇▇▅▃▂▂▃▁ |
+| 9 | <a href="https://github.com/Fillonit"><img src="https://avatars.githubusercontent.com/u/34984304?s=48" width="24" height="24" alt=""></a> [Fillonit](https://github.com/Fillonit)<br><sub>Fillonit Ibishi</sub> | **573** | 233 | 1d | -61% | 0 | 26 | 0 | ▂▂▂█▇▇▅▃▂▂▃▁ |
 | 10 | <a href="https://github.com/egzonpllana"><img src="https://avatars.githubusercontent.com/u/27929436?s=48" width="24" height="24" alt=""></a> [egzonpllana](https://github.com/egzonpllana)<br><sub>Egzon Pllana</sub> | **569** | 235 | 16d | +42% | 0 | 43 | · | ▂▃▄▃▂▄▄▅▄▃▄█ |
 | 11 | <a href="https://github.com/arddluma"><img src="https://avatars.githubusercontent.com/u/34317628?s=48" width="24" height="24" alt=""></a> [arddluma](https://github.com/arddluma)<br><sub>AArdian</sub> | **563** | 50 | 1d | -32% | 0 | 151 | · | ▄▅▃██▅▅▄▃▂▄▃ |
 | 12 | <a href="https://github.com/amiranagram"><img src="https://avatars.githubusercontent.com/u/38536188?s=48" width="24" height="24" alt=""></a> [amiranagram](https://github.com/amiranagram)<br><sub>Amir Rami</sub> | **562** | 180 | 2d | +14% | 0 | 27 | · | ▂▆▂▂▂▄▄▇▇█▆▇ |

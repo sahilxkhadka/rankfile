@@ -2,7 +2,7 @@
 
 100 ranked out of 7,480 developers who list Lebanon on GitHub. Entry needs about 39 followers. Updated 2026-12-25.
 
-5 of the 8 people checked so far published commits co-authored with Claude in the past year.
+5 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/Ghamza-Jd"><img src="https://avatars.githubusercontent.com/u/26389705?s=48" width="24" height="24" alt=""></a> [Ghamza-Jd](https://github.com/Ghamza-Jd)<br><sub>Hamza Jadid</sub> | **639** | 378 | 0d | +12% | 8 | 64 | 0 | ▂▅▃▂▁▄▄▄▄▃█▂ |
 | 7 | <a href="https://github.com/moehamade"><img src="https://avatars.githubusercontent.com/u/69801237?s=48" width="24" height="24" alt=""></a> [moehamade](https://github.com/moehamade)<br><sub>Moe Hamade</sub> | **625** | 125 | 6d | +485% | 6 | 43 | unclear | ▁▂▁▁▁▂▁▂▂▂▇█ |
 | 8 | <a href="https://github.com/ramyatrouny"><img src="https://avatars.githubusercontent.com/u/15694506?s=48" width="24" height="24" alt=""></a> [ramyatrouny](https://github.com/ramyatrouny)<br><sub>Rami Atrouni</sub> | **620** | 170 | 2d | -36% | 9 | 54 | 45 <sub>31.3%</sub> | ▁▂▂▂▁▃█▄▆▆▃▃ |
-| 9 | <a href="https://github.com/jihadkhawaja"><img src="https://avatars.githubusercontent.com/u/47315122?s=48" width="24" height="24" alt=""></a> [jihadkhawaja](https://github.com/jihadkhawaja)<br><sub>Jay Khawaja</sub> | **616** | 430 | 2d | +47% | 0 | 58 | · | ▅▃█▅▂▂▂▄▄▃▇▄ |
+| 9 | <a href="https://github.com/jihadkhawaja"><img src="https://avatars.githubusercontent.com/u/47315122?s=48" width="24" height="24" alt=""></a> [jihadkhawaja](https://github.com/jihadkhawaja)<br><sub>Jay Khawaja</sub> | **616** | 430 | 2d | +47% | 0 | 58 | 0 | ▅▃█▅▂▂▂▄▄▃▇▄ |
 | 10 | <a href="https://github.com/kamicut"><img src="https://avatars.githubusercontent.com/u/719357?s=48" width="24" height="24" alt=""></a> [kamicut](https://github.com/kamicut)<br><sub>Marc Farra</sub> | **610** | 376 | 2d | +18% | 62 | 139 | · | ▃▃▂▃▂▄▄▄▄█▄▂ |
 | 11 | <a href="https://github.com/FadiZahhar"><img src="https://avatars.githubusercontent.com/u/8089881?s=48" width="24" height="24" alt=""></a> [FadiZahhar](https://github.com/FadiZahhar)<br><sub>Fadi Nicolas Zahhar</sub> | **606** | 160 | 42d | +248% | 0 | 47 | · | ▂▂▂▂▂▂▂▂▃▇▄█ |
 | 12 | <a href="https://github.com/samish-dev"><img src="https://avatars.githubusercontent.com/u/47642506?s=48" width="24" height="24" alt=""></a> [samish-dev](https://github.com/samish-dev)<br><sub>Sami Shames El Deen</sub> | **602** | 54 | 1d | +53% | 25 | 75 | · | ▃▃▃▅▃▃▅▃▆█▄█ |

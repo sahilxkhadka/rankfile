@@ -2,7 +2,7 @@
 
 100 ranked out of 1,050 developers who list Sierra Leone on GitHub. Entry needs about 5 followers. Updated 2026-12-25.
 
-5 of the 8 people checked so far published commits co-authored with Claude in the past year.
+5 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/dominicOT"><img src="https://avatars.githubusercontent.com/u/110516773?s=48" width="24" height="24" alt=""></a> [dominicOT](https://github.com/dominicOT)<br><sub>Dominic Oladapo-Tonade</sub> | **609** | 170 | 0d | -34% | 0 | 65 | 0 | ▄▇▃▃▂██▅▇▆▅▃ |
 | 7 | <a href="https://github.com/BarrieLAJ"><img src="https://avatars.githubusercontent.com/u/41100890?s=48" width="24" height="24" alt=""></a> [BarrieLAJ](https://github.com/BarrieLAJ)<br><sub>Alhaji Abubakarr Barrie</sub> | **534** | 123 | 3d | +263% | 0 | 20 | 5 <sub>4.8%</sub> | ▂▂▂▂▁▁▂▂▂█▃▃ |
 | 8 | <a href="https://github.com/Barrie20"><img src="https://avatars.githubusercontent.com/u/65796868?s=48" width="24" height="24" alt=""></a> [Barrie20](https://github.com/Barrie20)<br><sub>Alpha Yerroh Barrie</sub> | **526** | 528 | 23d | -8% | 1 | 5 | 0 | ▁▁▁▁█▆▅▆▇▅▆▅ |
-| 9 | <a href="https://github.com/samuelmoiwa"><img src="https://avatars.githubusercontent.com/u/38554511?s=48" width="24" height="24" alt=""></a> [samuelmoiwa](https://github.com/samuelmoiwa)<br><sub>Moiwa</sub> | **526** | 121 | 5d | -28% | 0 | 47 | · | ▄▆▄▅▃▅█▃▅▃▅▃ |
+| 9 | <a href="https://github.com/samuelmoiwa"><img src="https://avatars.githubusercontent.com/u/38554511?s=48" width="24" height="24" alt=""></a> [samuelmoiwa](https://github.com/samuelmoiwa)<br><sub>Moiwa</sub> | **526** | 121 | 5d | -28% | 0 | 47 | 0 | ▄▆▄▅▃▅█▃▅▃▅▃ |
 | 10 | <a href="https://github.com/stElmitchay"><img src="https://avatars.githubusercontent.com/u/106969604?s=48" width="24" height="24" alt=""></a> [stElmitchay](https://github.com/stElmitchay)<br><sub>Mitch</sub> | **525** | 952 | 4d | +63% | 0 | 42 | · | ▃▆▄▃▃▂▂▃▂▃▁█ |
 | 11 | <a href="https://github.com/HawaKallon"><img src="https://avatars.githubusercontent.com/u/97176661?s=48" width="24" height="24" alt=""></a> [HawaKallon](https://github.com/HawaKallon)<br><sub>Hawa Kallon</sub> | **511** | 2,105 | 2d | -61% | 0 | 8 | · | ▁▁▁▁▁▂█▃▃▃▂▂ |
 | 12 | <a href="https://github.com/Mmah-Zombo"><img src="https://avatars.githubusercontent.com/u/110876378?s=48" width="24" height="24" alt=""></a> [Mmah-Zombo](https://github.com/Mmah-Zombo)<br><sub>M'mah Zombo</sub> | **505** | 124 | 0d | -13% | 0 | 54 | · | ▃▆▆▆▄█▆▄▅▄▇▂ |

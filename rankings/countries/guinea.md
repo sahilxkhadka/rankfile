@@ -2,7 +2,7 @@
 
 100 ranked out of 360 developers who list Guinea on GitHub. Entry needs about 2 followers. Updated 2026-12-25.
 
-4 of the 8 people checked so far published commits co-authored with Claude in the past year.
+4 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/koulibalyamadou10"><img src="https://avatars.githubusercontent.com/u/175713981?s=48" width="24" height="24" alt=""></a> [koulibalyamadou10](https://github.com/koulibalyamadou10)<br><sub>Koulibaly</sub> | **537** | 259 | 5d | -21% | 0 | 13 | 1 <sub>0.5%</sub> | ▅█▅▇▅▅▄▃▄▃▃▃ |
 | 7 | <a href="https://github.com/korbonya"><img src="https://avatars.githubusercontent.com/u/61054482?s=48" width="24" height="24" alt=""></a> [korbonya](https://github.com/korbonya)<br><sub>Mamadou Alpha Baldé</sub> | **493** | 28 | 12d | -30% | 0 | 32 | 9 <sub>40.9%</sub> | ▂▂▂▄▂▅██▆▇▆▃ |
 | 8 | <a href="https://github.com/TheRealBerete"><img src="https://avatars.githubusercontent.com/u/68072447?s=48" width="24" height="24" alt=""></a> [TheRealBerete](https://github.com/TheRealBerete)<br><sub>BERETE 🇬🇳❤️</sub> | **480** | 93 | 3d | +42% | 0 | 6 | 54 <sub>68.4%</sub> | ▁▂▄▄▃█▇▂▃▅▆▄ |
-| 9 | <a href="https://github.com/Morymirco"><img src="https://avatars.githubusercontent.com/u/141506529?s=48" width="24" height="24" alt=""></a> [Morymirco](https://github.com/Morymirco)<br><sub>Mory Mirco Koulibaly</sub> | **399** | 9 | 6d | +108% | 0 | 8 | · | ▂▄▂▅▄▄▃▃▄▄▅█ |
+| 9 | <a href="https://github.com/Morymirco"><img src="https://avatars.githubusercontent.com/u/141506529?s=48" width="24" height="24" alt=""></a> [Morymirco](https://github.com/Morymirco)<br><sub>Mory Mirco Koulibaly</sub> | **399** | 9 | 6d | +108% | 0 | 8 | 0 | ▂▄▂▅▄▄▃▃▄▄▅█ |
 | 10 | <a href="https://github.com/mohdiarra"><img src="https://avatars.githubusercontent.com/u/2895123?s=48" width="24" height="24" alt=""></a> [mohdiarra](https://github.com/mohdiarra)<br><sub>Mohamed Diarra</sub> | **398** | 10 | 4d | +15% | 0 | 10 | · | ▃▅▅█▅▅▃▃█▇▅▄ |
 | 11 | <a href="https://github.com/Cecedjibrilpricemou"><img src="https://avatars.githubusercontent.com/u/133204841?s=48" width="24" height="24" alt=""></a> [Cecedjibrilpricemou](https://github.com/Cecedjibrilpricemou)<br><sub>Pricemou Cece Djibril</sub> | **381** | 536 | 1d | +448% | 0 | 2 | · | ▁▁▁▁▁▁▁▁▁▁▁█ |
 | 12 | <a href="https://github.com/Aristide-Dev"><img src="https://avatars.githubusercontent.com/u/75383139?s=48" width="24" height="24" alt=""></a> [Aristide-Dev](https://github.com/Aristide-Dev)<br><sub>Aristide Gnimassou</sub> | **369** | 165 | 0d | -28% | 0 | 3 | · | █▅▄▄▁▅▇▄▄▇▂▁ |

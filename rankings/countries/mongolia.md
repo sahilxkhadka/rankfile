@@ -2,7 +2,7 @@
 
 100 ranked out of 2,585 developers who list Mongolia on GitHub. Entry needs about 20 followers. Updated 2026-12-25.
 
-7 of the 8 people checked so far published commits co-authored with Claude in the past year.
+7 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/ByamB4"><img src="https://avatars.githubusercontent.com/u/43212232?s=48" width="24" height="24" alt=""></a> [ByamB4](https://github.com/ByamB4)<br><sub>Byambadalai Sumiya</sub> | **671** | 125 | 370d | +33% | 1 | 230 | 4 <sub>6.3%</sub> | ▇█▇▁▁▁▁▁▁▁▂▁ |
 | 7 | <a href="https://github.com/orshih6"><img src="https://avatars.githubusercontent.com/u/34618353?s=48" width="24" height="24" alt=""></a> [orshih6](https://github.com/orshih6)<br><sub>Бат-Орших</sub> | **662** | 1,221 | 75d | +11% | 0 | 38 | 228 <sub>27.3%</sub> | ▁▁▁▁▁▂▂▅█▄▇▆ |
 | 8 | <a href="https://github.com/zolbooo"><img src="https://avatars.githubusercontent.com/u/33338165?s=48" width="24" height="24" alt=""></a> [zolbooo](https://github.com/zolbooo)<br><sub>Oleg</sub> | **656** | 1,808 | 33d | +339% | 0 | 111 | 1,621 <sub>82.4%</sub> | ▁▂▁▁▁▁▁▂▂▂▃█ |
-| 9 | <a href="https://github.com/turbold24"><img src="https://avatars.githubusercontent.com/u/15340859?s=48" width="24" height="24" alt=""></a> [turbold24](https://github.com/turbold24)<br><sub>Turbold</sub> | **652** | 399 | 3d | +110% | 0 | 29 | · | ▁▂▃▄▅▅▃▃▄█▇▂ |
+| 9 | <a href="https://github.com/turbold24"><img src="https://avatars.githubusercontent.com/u/15340859?s=48" width="24" height="24" alt=""></a> [turbold24](https://github.com/turbold24)<br><sub>Turbold</sub> | **652** | 399 | 3d | +110% | 0 | 29 | 0 | ▁▂▃▄▅▅▃▃▄█▇▂ |
 | 10 | <a href="https://github.com/shinebayar-g"><img src="https://avatars.githubusercontent.com/u/3091558?s=48" width="24" height="24" alt=""></a> [shinebayar-g](https://github.com/shinebayar-g)<br><sub>Shinebayar G</sub> | **646** | 202 | 3d | +481% | 50 | 53 | · | ▁▂▂▁▁▁▁▁▂▃█▄ |
 | 11 | <a href="https://github.com/kyuna0312"><img src="https://avatars.githubusercontent.com/u/31735410?s=48" width="24" height="24" alt=""></a> [kyuna0312](https://github.com/kyuna0312) | **637** | 972 | 28d | -4% | 1 | 69 | · | ▁▁▁▂▃▆▄▄▄▂▂█ |
 | 12 | <a href="https://github.com/dolgoonnn"><img src="https://avatars.githubusercontent.com/u/83904398?s=48" width="24" height="24" alt=""></a> [dolgoonnn](https://github.com/dolgoonnn)<br><sub>Dolgoon</sub> | **624** | 517 | 4d | +3% | 1 | 20 | · | ▁▂▂▂▃▇▅▅█▇▇▃ |

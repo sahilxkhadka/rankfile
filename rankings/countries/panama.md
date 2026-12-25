@@ -2,7 +2,7 @@
 
 102 ranked out of 5,103 developers who list Panama on GitHub. Entry needs about 25 followers. Updated 2026-12-25.
 
-6 of the 8 people checked so far published commits co-authored with Claude in the past year.
+6 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/azapg"><img src="https://avatars.githubusercontent.com/u/61366528?s=48" width="24" height="24" alt=""></a> [azapg](https://github.com/azapg)<br><sub>Allan Zapata</sub> | **668** | 606 | 4d | +164% | 18 | 27 | 13 <sub>3.7%</sub> | ▂▃▂▂▁▂▂▂▄▅▄█ |
 | 7 | <a href="https://github.com/alvarosamudio"><img src="https://avatars.githubusercontent.com/u/25090546?s=48" width="24" height="24" alt=""></a> [alvarosamudio](https://github.com/alvarosamudio)<br><sub>Alvaro Samudio</sub> | **663** | 958 | 3d | +51% | 0 | 68 | 0 | ▃▃▂▂▃▄█▃▁▃█▇ |
 | 8 | <a href="https://github.com/ErickAgrazal"><img src="https://avatars.githubusercontent.com/u/2469331?s=48" width="24" height="24" alt=""></a> [ErickAgrazal](https://github.com/ErickAgrazal)<br><sub>Erick Agrazal</sub> | **655** | 131 | 104d | +3% | 4 | 204 | 31 <sub>49.2%</sub> | ▂▃▄█▇▃▄▆▆▆▅▅ |
-| 9 | <a href="https://github.com/ArkoSammy12"><img src="https://avatars.githubusercontent.com/u/121594394?s=48" width="24" height="24" alt=""></a> [ArkoSammy12](https://github.com/ArkoSammy12)<br><sub>James Villarreal</sub> | **654** | 1,494 | 0d | +11% | 0 | 32 | · | ▄▃▅▅██▄▃▅▅▆▃ |
+| 9 | <a href="https://github.com/ArkoSammy12"><img src="https://avatars.githubusercontent.com/u/121594394?s=48" width="24" height="24" alt=""></a> [ArkoSammy12](https://github.com/ArkoSammy12)<br><sub>James Villarreal</sub> | **654** | 1,494 | 0d | +11% | 0 | 32 | 0 | ▄▃▅▅██▄▃▅▅▆▃ |
 | 10 | <a href="https://github.com/ahmedrangel"><img src="https://avatars.githubusercontent.com/u/50090595?s=48" width="24" height="24" alt=""></a> [ahmedrangel](https://github.com/ahmedrangel)<br><sub>Ahmed Rangel</sub> | **641** | 1,270 | 1d | -21% | 2 | 42 | · | ▄▅▃▂▁▂▁█▅▂▄▅ |
 | 11 | <a href="https://github.com/berryhill"><img src="https://avatars.githubusercontent.com/u/2887364?s=48" width="24" height="24" alt=""></a> [berryhill](https://github.com/berryhill)<br><sub>Matt Berryhill</sub> | **640** | 549 | 9d | +227% | 0 | 33 | · | █▅▁▄▂▂▂▂▁▁▄▅ |
 | 12 | <a href="https://github.com/Commandtechno"><img src="https://avatars.githubusercontent.com/u/68407783?s=48" width="24" height="24" alt=""></a> [Commandtechno](https://github.com/Commandtechno)<br><sub>Techno</sub> | **636** | 409 | 6d | +126% | 0 | 49 | · | ▁▂▂▂▂▂▂▂▂▂▂█ |

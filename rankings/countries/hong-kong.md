@@ -2,7 +2,7 @@
 
 100 ranked out of 25,330 developers who list Hong Kong on GitHub. Entry needs about 323 followers. Updated 2026-12-25.
 
-7 of the 8 people checked so far published commits co-authored with Claude in the past year.
+8 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/wingkwong"><img src="https://avatars.githubusercontent.com/u/35857179?s=48" width="24" height="24" alt=""></a> [wingkwong](https://github.com/wingkwong)<br><sub>wkw</sub> | **840** | 1,541 | 102d | +74% | 95 | 872 | 11 <sub>0.7%</sub> | ▂▂▂▄▃▃▃▃▄▄█▃ |
 | 7 | <a href="https://github.com/mr-kelly"><img src="https://avatars.githubusercontent.com/u/520852?s=48" width="24" height="24" alt=""></a> [mr-kelly](https://github.com/mr-kelly)<br><sub>Kelly Peilin Chan</sub> | **835** | 2,038 | 222d | -38% | 8 | 453 | 316 <sub>22.5%</sub> | ▁▁█▂▁▂▂▂▂▁▂▁ |
 | 8 | <a href="https://github.com/warren618"><img src="https://avatars.githubusercontent.com/u/127300695?s=48" width="24" height="24" alt=""></a> [warren618](https://github.com/warren618)<br><sub>Haozhe Wu</sub> | **835** | 4,303 | 286d | +29% | 250 | 531 | unclear | ▁▁▁▃▄▅▅▅▆██▄ |
-| 9 | <a href="https://github.com/aofei"><img src="https://avatars.githubusercontent.com/u/5037285?s=48" width="24" height="24" alt=""></a> [aofei](https://github.com/aofei)<br><sub>Aofei Sheng</sub> | **818** | 1,049 | 20d | +34% | 144 | 592 | · | ▄▅▄▅▃▅▃▄▆▅█▅ |
+| 9 | <a href="https://github.com/aofei"><img src="https://avatars.githubusercontent.com/u/5037285?s=48" width="24" height="24" alt=""></a> [aofei](https://github.com/aofei)<br><sub>Aofei Sheng</sub> | **818** | 1,049 | 20d | +34% | 144 | 592 | 1 <sub>0.2%</sub> | ▄▅▄▅▃▅▃▄▆▅█▅ |
 | 10 | <a href="https://github.com/DarkLight1337"><img src="https://avatars.githubusercontent.com/u/44970335?s=48" width="24" height="24" alt=""></a> [DarkLight1337](https://github.com/DarkLight1337)<br><sub>Cyrus Leung</sub> | **814** | 2,860 | 83d | +43% | 2,195 | 574 | · | ▅█▆▄▃▃▂▃▄▅▅▃ |
 | 11 | <a href="https://github.com/louislam"><img src="https://avatars.githubusercontent.com/u/1336778?s=48" width="24" height="24" alt=""></a> [louislam](https://github.com/louislam)<br><sub>Louis Lam</sub> | **803** | 927 | 0d | +76% | 54 | 3,749 | · | ▃▆▄▂▃▃▂▃▃▄█▂ |
 | 12 | <a href="https://github.com/Akagi201"><img src="https://avatars.githubusercontent.com/u/1207959?s=48" width="24" height="24" alt=""></a> [Akagi201](https://github.com/Akagi201)<br><sub>Bob Liu</sub> | **799** | 2,876 | 0d | +66% | 2 | 886 | · | ▃▄▃▄▃▄▅▄▃█▇▂ |
@@ -154,6 +154,7 @@
 | 3 | <a href="https://github.com/mr-kelly"><img src="https://avatars.githubusercontent.com/u/520852?s=48" width="24" height="24" alt=""></a> [mr-kelly](https://github.com/mr-kelly)<br><sub>Kelly Peilin Chan</sub> | **316 <sub>22.5%</sub>** | ▁▁█▂▁▂▂▂▂▁▂▁ |
 | 4 | <a href="https://github.com/wingkwong"><img src="https://avatars.githubusercontent.com/u/35857179?s=48" width="24" height="24" alt=""></a> [wingkwong](https://github.com/wingkwong)<br><sub>wkw</sub> | **11 <sub>0.7%</sub>** | ▂▂▂▄▃▃▃▃▄▄█▃ |
 | 5 | <a href="https://github.com/ArgoZhang"><img src="https://avatars.githubusercontent.com/u/22001478?s=48" width="24" height="24" alt=""></a> [ArgoZhang](https://github.com/ArgoZhang)<br><sub>Argo Zhang</sub> | **8 <sub>0.6%</sub>** | ▇▇▆▇▅█▆▅▇▆█▇ |
+| 6 | <a href="https://github.com/aofei"><img src="https://avatars.githubusercontent.com/u/5037285?s=48" width="24" height="24" alt=""></a> [aofei](https://github.com/aofei)<br><sub>Aofei Sheng</sub> | **1 <sub>0.2%</sub>** | ▄▅▄▅▃▅▃▄▆▅█▅ |
 
 </details>
 

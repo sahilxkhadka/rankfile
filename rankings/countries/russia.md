@@ -2,7 +2,7 @@
 
 100 ranked out of 159,864 developers who list Russia on GitHub. Entry needs about 397 followers. Updated 2026-12-25.
 
-5 of the 8 people checked so far published commits co-authored with Claude in the past year.
+5 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/AlariCode"><img src="https://avatars.githubusercontent.com/u/2528600?s=48" width="24" height="24" alt=""></a> [AlariCode](https://github.com/AlariCode)<br><sub>Anton Larichev</sub> | **775** | 1,103 | 27d | +206% | 2 | 884 | 426 <sub>37%</sub> | ▃▃▁▂▃▃▃▃▃▅▆█ |
 | 7 | <a href="https://github.com/mahenzon"><img src="https://avatars.githubusercontent.com/u/20804158?s=48" width="24" height="24" alt=""></a> [mahenzon](https://github.com/mahenzon)<br><sub>Suren Khorenyan</sub> | **757** | 1,969 | 47d | +103% | 0 | 535 | 30 <sub>2%</sub> | ▄█▅▅▅▃▄▃▃▄▆▇ |
 | 8 | <a href="https://github.com/dstogov"><img src="https://avatars.githubusercontent.com/u/2510034?s=48" width="24" height="24" alt=""></a> [dstogov](https://github.com/dstogov)<br><sub>Dmitry Stogov</sub> | **755** | 1,095 | 5d | +74% | 193 | 1,545 | 0 | ▂▃▂▃▃▅▂▃▆▄▅█ |
-| 9 | <a href="https://github.com/mrDIMAS"><img src="https://avatars.githubusercontent.com/u/2785135?s=48" width="24" height="24" alt=""></a> [mrDIMAS](https://github.com/mrDIMAS)<br><sub>Dmitry Stepanov</sub> | **745** | 1,137 | 0d | +51% | 16 | 530 | · | ▃▇█▃▃▂▂▂▃▃▄▃ |
+| 9 | <a href="https://github.com/mrDIMAS"><img src="https://avatars.githubusercontent.com/u/2785135?s=48" width="24" height="24" alt=""></a> [mrDIMAS](https://github.com/mrDIMAS)<br><sub>Dmitry Stepanov</sub> | **745** | 1,137 | 0d | +51% | 16 | 530 | 0 | ▃▇█▃▃▂▂▂▃▃▄▃ |
 | 10 | <a href="https://github.com/Sega757"><img src="https://avatars.githubusercontent.com/u/110115549?s=48" width="24" height="24" alt=""></a> [Sega757](https://github.com/Sega757)<br><sub>Sega</sub> | **721** | 1,468 | 3d | +81% | 4 | 1,213 | · | ▁▁▁▁▁▁▁▃▅█▅▂ |
 | 11 | <a href="https://github.com/the1Riddle"><img src="https://avatars.githubusercontent.com/u/125451537?s=48" width="24" height="24" alt=""></a> [the1Riddle](https://github.com/the1Riddle)<br><sub>Elvis M.</sub> | **718** | 430 | 2d | +31% | 15 | 1,164 | · | ▁█▄▁▁▂▁▁▁▁▂▁ |
 | 12 | <a href="https://github.com/klen"><img src="https://avatars.githubusercontent.com/u/90699?s=48" width="24" height="24" alt=""></a> [klen](https://github.com/klen)<br><sub>Kirill Klenov</sub> | **711** | 1,543 | 5d | +236% | 2 | 803 | · | ▁▃▄▃▂▃▂▂▂▃█▄ |

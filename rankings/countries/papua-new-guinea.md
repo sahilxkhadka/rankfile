@@ -2,7 +2,7 @@
 
 100 ranked out of 758 developers who list Papua New Guinea on GitHub. Entry needs about 2 followers. Updated 2026-12-25.
 
-3 of the 8 people checked so far published commits co-authored with Claude in the past year.
+3 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/chrisaugu"><img src="https://avatars.githubusercontent.com/u/30349879?s=48" width="24" height="24" alt=""></a> [chrisaugu](https://github.com/chrisaugu)<br><sub>Christian Augustyn</sub> | **450** | 149 | 0d | -2% | 1 | 28 | 0 | ▂▂▄▄█▆▄▃▃▃▄▃ |
 | 7 | <a href="https://github.com/glenhayoge"><img src="https://avatars.githubusercontent.com/u/10877530?s=48" width="24" height="24" alt=""></a> [glenhayoge](https://github.com/glenhayoge)<br><sub>Glen G Hayoge</sub> | **404** | 76 | 4d | +220% | 0 | 9 | 0 | ▂▁▂█▃▅▂▁▁▂▃▄ |
 | 8 | <a href="https://github.com/Amesi"><img src="https://avatars.githubusercontent.com/u/51464486?s=48" width="24" height="24" alt=""></a> [Amesi](https://github.com/Amesi)<br><sub>Victor Temokang</sub> | **388** | 117 | 0d | +266% | 0 | 3 | 1 <sub>6.7%</sub> | ▁▁▁▁▁▂▃▃▁██▄ |
-| 9 | <a href="https://github.com/alefsolutions"><img src="https://avatars.githubusercontent.com/u/161412696?s=48" width="24" height="24" alt=""></a> [alefsolutions](https://github.com/alefsolutions)<br><sub>Louis Ronald</sub> | **387** | 280 | 0d | -33% | 0 | 6 | · | ▁▁▃▃▁▁▅█▄▇▄▁ |
+| 9 | <a href="https://github.com/alefsolutions"><img src="https://avatars.githubusercontent.com/u/161412696?s=48" width="24" height="24" alt=""></a> [alefsolutions](https://github.com/alefsolutions)<br><sub>Louis Ronald</sub> | **387** | 280 | 0d | -33% | 0 | 6 | 0 | ▁▁▃▃▁▁▅█▄▇▄▁ |
 | 10 | <a href="https://github.com/kirioh"><img src="https://avatars.githubusercontent.com/u/46925403?s=48" width="24" height="24" alt=""></a> [kirioh](https://github.com/kirioh)<br><sub>Cieran Kelly</sub> | **365** | 1 | 18d | +325% | 0 | 27 | · | ▁▂▁▂▂▁▂▂▃█▅▅ |
 | 11 | <a href="https://github.com/eugene-pande"><img src="https://avatars.githubusercontent.com/u/217696629?s=48" width="24" height="24" alt=""></a> [eugene-pande](https://github.com/eugene-pande)<br><sub>Eugene Pande</sub> | **357** | 69 | 0d | -11% | 0 | 2 | · | ▁▂▆█▃▆▄▆▃▄▃▄ |
 | 12 | <a href="https://github.com/NiuPay-Jason"><img src="https://avatars.githubusercontent.com/u/61810842?s=48" width="24" height="24" alt=""></a> [NiuPay-Jason](https://github.com/NiuPay-Jason)<br><sub>Jaye</sub> | **330** | 0 | 106d | +761% | 0 | 8 | · | ▁▁▁▁▁▁▁▂▂▅▇█ |

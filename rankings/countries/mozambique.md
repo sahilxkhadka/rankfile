@@ -2,7 +2,7 @@
 
 100 ranked out of 2,977 developers who list Mozambique on GitHub. Entry needs about 30 followers. Updated 2026-12-25.
 
-2 of the 8 people checked so far published commits co-authored with Claude in the past year.
+2 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/CelsoDeCarvalho"><img src="https://avatars.githubusercontent.com/u/64174170?s=48" width="24" height="24" alt=""></a> [CelsoDeCarvalho](https://github.com/CelsoDeCarvalho)<br><sub>Celso Octaviano  De Carvalho</sub> | **593** | 220 | 0d | -18% | 41 | 76 | 0 | ▂▃▃▂▅▄▃▅▅█▂▁ |
 | 7 | <a href="https://github.com/americo"><img src="https://avatars.githubusercontent.com/u/62674418?s=48" width="24" height="24" alt=""></a> [americo](https://github.com/americo)<br><sub>Américo Júnior</sub> | **564** | 39 | 23d | +91% | 0 | 153 | 0 | ▂▃▂▄▃▆▃▂▄▄█▄ |
 | 8 | <a href="https://github.com/joseseie"><img src="https://avatars.githubusercontent.com/u/18400142?s=48" width="24" height="24" alt=""></a> [joseseie](https://github.com/joseseie)<br><sub>Jose Seie</sub> | **563** | 274 | 112d | +42% | 0 | 283 | 0 | ▃▅▅▇█▇▃▃▄▃▄▇ |
-| 9 | <a href="https://github.com/KevenGoncalves"><img src="https://avatars.githubusercontent.com/u/80492657?s=48" width="24" height="24" alt=""></a> [KevenGoncalves](https://github.com/KevenGoncalves)<br><sub>Keven Gonçalves</sub> | **558** | 426 | 0d | +124% | 2 | 31 | · | ▂▃▃▂▁▃▃▂▄▆█▅ |
+| 9 | <a href="https://github.com/KevenGoncalves"><img src="https://avatars.githubusercontent.com/u/80492657?s=48" width="24" height="24" alt=""></a> [KevenGoncalves](https://github.com/KevenGoncalves)<br><sub>Keven Gonçalves</sub> | **558** | 426 | 0d | +124% | 2 | 31 | 0 | ▂▃▃▂▁▃▃▂▄▆█▅ |
 | 10 | <a href="https://github.com/vybraan"><img src="https://avatars.githubusercontent.com/u/74556942?s=48" width="24" height="24" alt=""></a> [vybraan](https://github.com/vybraan)<br><sub>Ailton Baúque</sub> | **553** | 195 | 0d | +69% | 16 | 68 | · | ▂▄▅▅▄▄▄▂▃▅█▄ |
 | 11 | <a href="https://github.com/JoneBulande"><img src="https://avatars.githubusercontent.com/u/40224762?s=48" width="24" height="24" alt=""></a> [JoneBulande](https://github.com/JoneBulande)<br><sub>Jone </sub> | **518** | 42 | 232d | +3% | 0 | 448 | · | ▁▁▁▁▂▇▆▆▇▅█▅ |
 | 12 | <a href="https://github.com/Antonio-Sitoe"><img src="https://avatars.githubusercontent.com/u/72309855?s=48" width="24" height="24" alt=""></a> [Antonio-Sitoe](https://github.com/Antonio-Sitoe)<br><sub>Antonio Sitoe</sub> | **511** | 459 | 0d | +111% | 0 | 92 | · | ▄▅██▅█▃▂▃▄▇▄ |

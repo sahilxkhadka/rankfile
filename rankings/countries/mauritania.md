@@ -2,7 +2,7 @@
 
 100 ranked out of 492 developers who list Mauritania on GitHub. Entry needs about 5 followers. Updated 2026-12-25.
 
-6 of the 8 people checked so far published commits co-authored with Claude in the past year.
+6 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/mohameden19961"><img src="https://avatars.githubusercontent.com/u/205305118?s=48" width="24" height="24" alt=""></a> [mohameden19961](https://github.com/mohameden19961)<br><sub>abdy mohameden</sub> | **521** | 4,191 | 2d | -19% | 0 | 10 | 1 <sub>0.1%</sub> | ▁▁▁▁▂█▁▁▁▁▁▁ |
 | 7 | <a href="https://github.com/Th3-attacker"><img src="https://avatars.githubusercontent.com/u/47328817?s=48" width="24" height="24" alt=""></a> [Th3-attacker](https://github.com/Th3-attacker)<br><sub>Elhadj Malick Ndiaye</sub> | **518** | 1,744 | 0d | +142% | 1 | 8 | 348 <sub>30.7%</sub> | ▁▁▁▁▁▁▁▄▁▄█▁ |
 | 8 | <a href="https://github.com/Hashimi01"><img src="https://avatars.githubusercontent.com/u/175608995?s=48" width="24" height="24" alt=""></a> [Hashimi01](https://github.com/Hashimi01)<br><sub>Hashimi El Hashimi</sub> | **516** | 344 | 5d | +30% | 0 | 6 | 179 <sub>55.2%</sub> | ▃█▅▅▃▆▅▃▂▃▅▂ |
-| 9 | <a href="https://github.com/medsabbar"><img src="https://avatars.githubusercontent.com/u/69307808?s=48" width="24" height="24" alt=""></a> [medsabbar](https://github.com/medsabbar)<br><sub>Mohamed Sabbar</sub> | **516** | 44 | 118d | +276% | 0 | 13 | · | ▁▁▁▂▁▂▂▂▂▄█▇ |
+| 9 | <a href="https://github.com/medsabbar"><img src="https://avatars.githubusercontent.com/u/69307808?s=48" width="24" height="24" alt=""></a> [medsabbar](https://github.com/medsabbar)<br><sub>Mohamed Sabbar</sub> | **516** | 44 | 118d | +276% | 0 | 13 | 0 | ▁▁▁▂▁▂▂▂▂▄█▇ |
 | 10 | <a href="https://github.com/babasahi"><img src="https://avatars.githubusercontent.com/u/77709362?s=48" width="24" height="24" alt=""></a> [babasahi](https://github.com/babasahi)<br><sub>Babe Saleh Dahi</sub> | **507** | 100 | 15d | +30% | 0 | 35 | · | ▃▇▆█▆▅▃▃▆▅▅▅ |
 | 11 | <a href="https://github.com/iyehah"><img src="https://avatars.githubusercontent.com/u/117352746?s=48" width="24" height="24" alt=""></a> [iyehah](https://github.com/iyehah)<br><sub>Iyehah Hacen</sub> | **486** | 116 | 0d | -34% | 1 | 37 | · | ▃▅▂▄█▇▅▁▇▃▄▂ |
 | 12 | <a href="https://github.com/hkairi"><img src="https://avatars.githubusercontent.com/u/28127?s=48" width="24" height="24" alt=""></a> [hkairi](https://github.com/hkairi)<br><sub>Hassane Moustapha</sub> | **481** | 19 | 0d | -41% | 0 | 111 | · | ▄▅█▄▃▄▅▄▆▄▅▁ |

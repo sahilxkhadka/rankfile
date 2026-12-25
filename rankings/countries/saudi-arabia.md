@@ -2,7 +2,7 @@
 
 102 ranked out of 27,428 developers who list Saudi Arabia on GitHub. Entry needs about 125 followers. Updated 2026-12-25.
 
-5 of the 8 people checked so far published commits co-authored with Claude in the past year.
+5 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/dalcinl"><img src="https://avatars.githubusercontent.com/u/294981?s=48" width="24" height="24" alt=""></a> [dalcinl](https://github.com/dalcinl)<br><sub>Lisandro Dalcin</sub> | **693** | 824 | 0d | -12% | 33 | 182 | 0 | ▂▄▃▅▇▄█▇▆▅▆▇ |
 | 7 | <a href="https://github.com/FarisHijazi"><img src="https://avatars.githubusercontent.com/u/47270244?s=48" width="24" height="24" alt=""></a> [FarisHijazi](https://github.com/FarisHijazi)<br><sub>Faris Hijazi</sub> | **691** | 1,286 | 6d | +509% | 0 | 163 | 14 <sub>1.6%</sub> | ▁▁▁▁▂▁▁▂▃▄██ |
 | 8 | <a href="https://github.com/anqorithm"><img src="https://avatars.githubusercontent.com/u/61029571?s=48" width="24" height="24" alt=""></a> [anqorithm](https://github.com/anqorithm)<br><sub>Abdullah Alqahtani </sub> | **678** | 332 | 77d | +2,302% | 0 | 180 | 1 <sub>0.2%</sub> | ▁▁▁▁▁▁▁▁▁▂█▆ |
-| 9 | <a href="https://github.com/xlmnxp"><img src="https://avatars.githubusercontent.com/u/20779154?s=48" width="24" height="24" alt=""></a> [xlmnxp](https://github.com/xlmnxp)<br><sub>Salem Yaslem</sub> | **668** | 586 | 13d | +45% | 0 | 166 | · | ▁▂▂▂▂▂▂▇▆▆██ |
+| 9 | <a href="https://github.com/xlmnxp"><img src="https://avatars.githubusercontent.com/u/20779154?s=48" width="24" height="24" alt=""></a> [xlmnxp](https://github.com/xlmnxp)<br><sub>Salem Yaslem</sub> | **668** | 586 | 13d | +45% | 0 | 166 | 0 | ▁▂▂▂▂▂▂▇▆▆██ |
 | 10 | <a href="https://github.com/NawafSwe"><img src="https://avatars.githubusercontent.com/u/35840833?s=48" width="24" height="24" alt=""></a> [NawafSwe](https://github.com/NawafSwe)<br><sub>Nawaf Alsharqi</sub> | **661** | 204 | 5d | +33% | 0 | 195 | · | ▇▇█▄▇▃▅▄▆▄█▅ |
 | 11 | <a href="https://github.com/devmsh"><img src="https://avatars.githubusercontent.com/u/9499808?s=48" width="24" height="24" alt=""></a> [devmsh](https://github.com/devmsh)<br><sub>Mohammed S Shurrab</sub> | **660** | 780 | 7d | +302% | 0 | 230 | · | ▁▁▁▂▂▄▂▁▄█▆▃ |
 | 12 | <a href="https://github.com/SEAbdulbasit"><img src="https://avatars.githubusercontent.com/u/33172684?s=48" width="24" height="24" alt=""></a> [SEAbdulbasit](https://github.com/SEAbdulbasit)<br><sub>Abdul Basit</sub> | **653** | 96 | 40d | -30% | 4 | 751 | · | ▄▄▄▄▂▃▄█▇▄▄▅ |

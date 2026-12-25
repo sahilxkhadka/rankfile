@@ -2,7 +2,7 @@
 
 102 ranked out of 64,127 developers who list Philippines on GitHub. Entry needs about 237 followers. Updated 2026-12-25.
 
-8 of the 8 people checked so far published commits co-authored with Claude in the past year.
+8 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/smmariquit"><img src="https://avatars.githubusercontent.com/u/137183321?s=48" width="24" height="24" alt=""></a> [smmariquit](https://github.com/smmariquit)<br><sub>Stimmie</sub> | **858** | 11,440 | 9d | -36% | 64 | 246 | 521 <sub>5.7%</sub> | ▃▃▂▃▃▄█▂▂▂▅▂ |
 | 7 | <a href="https://github.com/bradpotts"><img src="https://avatars.githubusercontent.com/u/4887598?s=48" width="24" height="24" alt=""></a> [bradpotts](https://github.com/bradpotts)<br><sub>Bradley J Potts</sub> | **845** | 9,512 | 37d | -78% | 0 | 245 | 8 <sub>0.2%</sub> | ▂▂▂█▆▇▄▆▂▂▂▂ |
 | 8 | <a href="https://github.com/macalinao"><img src="https://avatars.githubusercontent.com/u/401263?s=48" width="24" height="24" alt=""></a> [macalinao](https://github.com/macalinao)<br><sub>Ian Macalinao</sub> | **845** | 2,650 | 8d | +657% | 0 | 789 | 113 <sub>5.4%</sub> | ▁▁▂▁▁▁▂▂▂▄█▄ |
-| 9 | <a href="https://github.com/lucifron28"><img src="https://avatars.githubusercontent.com/u/151751739?s=48" width="24" height="24" alt=""></a> [lucifron28](https://github.com/lucifron28)<br><sub>Ron Vincent Cada</sub> | **835** | 5,537 | 369d | +20% | 20 | 378 | · | ▁▁▁▃▃▅▆▇▂▆█▄ |
+| 9 | <a href="https://github.com/lucifron28"><img src="https://avatars.githubusercontent.com/u/151751739?s=48" width="24" height="24" alt=""></a> [lucifron28](https://github.com/lucifron28)<br><sub>Ron Vincent Cada</sub> | **835** | 5,537 | 369d | +20% | 20 | 378 | 0 | ▁▁▁▃▃▅▆▇▂▆█▄ |
 | 10 | <a href="https://github.com/Hazy019"><img src="https://avatars.githubusercontent.com/u/171913359?s=48" width="24" height="24" alt=""></a> [Hazy019](https://github.com/Hazy019)<br><sub>Kyrell Santillan</sub> | **832** | 4,408 | 6d | -13% | 0 | 2,526 | · | ▃▄▃▇▇▇▃▅█▆▅▄ |
 | 11 | <a href="https://github.com/nedpals"><img src="https://avatars.githubusercontent.com/u/7358345?s=48" width="24" height="24" alt=""></a> [nedpals](https://github.com/nedpals)<br><sub>Ned</sub> | **821** | 1,504 | 7d | +89% | 16 | 343 | · | ▆▃▅▆▃▄▄▅▃█▅▇ |
 | 12 | <a href="https://github.com/audreyfeldroy"><img src="https://avatars.githubusercontent.com/u/74739?s=48" width="24" height="24" alt=""></a> [audreyfeldroy](https://github.com/audreyfeldroy)<br><sub>Audrey M. Roy Greenfeld</sub> | **818** | 1,075 | 0d | -46% | 11 | 2,180 | · | ▁▃▃▂▁▁▁▃█▄▂▂ |

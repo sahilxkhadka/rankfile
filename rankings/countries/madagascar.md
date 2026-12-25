@@ -2,7 +2,7 @@
 
 100 ranked out of 4,625 developers who list Madagascar on GitHub. Entry needs about 46 followers. Updated 2026-12-25.
 
-3 of the 8 people checked so far published commits co-authored with Claude in the past year.
+4 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/tonymushah"><img src="https://avatars.githubusercontent.com/u/95529016?s=48" width="24" height="24" alt=""></a> [tonymushah](https://github.com/tonymushah)<br><sub>Dirk Tony</sub> | **748** | 5,771 | 0d | -55% | 8 | 62 | 0 | ▄▇▆█▆▂▂▂▂▂▂▁ |
 | 7 | <a href="https://github.com/GhosTHaise"><img src="https://avatars.githubusercontent.com/u/68249758?s=48" width="24" height="24" alt=""></a> [GhosTHaise](https://github.com/GhosTHaise)<br><sub>Fitiavana Sambatra</sub> | **711** | 564 | 370d | +231% | 1 | 210 | 1 <sub>0.2%</sub> | ▁▁▁▁▁▁▂▂▄▃▆█ |
 | 8 | <a href="https://github.com/gigasandwich"><img src="https://avatars.githubusercontent.com/u/155570344?s=48" width="24" height="24" alt=""></a> [gigasandwich](https://github.com/gigasandwich)<br><sub>Yvan Noah</sub> | **706** | 1,084 | 2d | +18% | 10 | 65 | 0 | ▂█▃▇▆▅▃▂█▅▆▄ |
-| 9 | <a href="https://github.com/GasyCoder"><img src="https://avatars.githubusercontent.com/u/34341565?s=48" width="24" height="24" alt=""></a> [GasyCoder](https://github.com/GasyCoder)<br><sub>BEZARA Florent</sub> | **703** | 1,935 | 18d | +321% | 0 | 67 | · | ▂▂▂▁▁▁▂▂▁█▃▃ |
+| 9 | <a href="https://github.com/GasyCoder"><img src="https://avatars.githubusercontent.com/u/34341565?s=48" width="24" height="24" alt=""></a> [GasyCoder](https://github.com/GasyCoder)<br><sub>BEZARA Florent</sub> | **703** | 1,935 | 18d | +321% | 0 | 67 | 109 <sub>6%</sub> | ▂▂▂▁▁▁▂▂▁█▃▃ |
 | 10 | <a href="https://github.com/lubain"><img src="https://avatars.githubusercontent.com/u/156168338?s=48" width="24" height="24" alt=""></a> [lubain](https://github.com/lubain)<br><sub>fadhel</sub> | **682** | 778 | 0d | -47% | 0 | 109 | · | ▃▅▄▅▅▇▆▆█▇▄▁ |
 | 11 | <a href="https://github.com/tsanta22Kyle"><img src="https://avatars.githubusercontent.com/u/152197350?s=48" width="24" height="24" alt=""></a> [tsanta22Kyle](https://github.com/tsanta22Kyle) | **680** | 768 | 11d | +173% | 0 | 48 | · | ▂▁▂▃▂▃▂▂▃▄▅█ |
 | 12 | <a href="https://github.com/hatixntsoa"><img src="https://avatars.githubusercontent.com/u/76181981?s=48" width="24" height="24" alt=""></a> [hatixntsoa](https://github.com/hatixntsoa)<br><sub>Hatix Ntsoa</sub> | **673** | 1,088 | 0d | -4% | 0 | 407 | · | ▃█▇█▇▅▄█▆▅█▄ |
@@ -149,9 +149,10 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/tsirysndr"><img src="https://avatars.githubusercontent.com/u/15877106?s=48" width="24" height="24" alt=""></a> [tsirysndr](https://github.com/tsirysndr)<br><sub>Tsiry Sandratraina</sub> | **87 <sub>1%</sub>** | ▂▂▃▄▂▃▄▇▅▆█▂ |
-| 2 | <a href="https://github.com/Mathieu-bot"><img src="https://avatars.githubusercontent.com/u/199898191?s=48" width="24" height="24" alt=""></a> [Mathieu-bot](https://github.com/Mathieu-bot)<br><sub>Tafita Mathieu</sub> | **7 <sub>0.4%</sub>** | ▂▃▂▄▃▃▃▂▃▂▇█ |
-| 3 | <a href="https://github.com/GhosTHaise"><img src="https://avatars.githubusercontent.com/u/68249758?s=48" width="24" height="24" alt=""></a> [GhosTHaise](https://github.com/GhosTHaise)<br><sub>Fitiavana Sambatra</sub> | **1 <sub>0.2%</sub>** | ▁▁▁▁▁▁▂▂▄▃▆█ |
+| 1 | <a href="https://github.com/GasyCoder"><img src="https://avatars.githubusercontent.com/u/34341565?s=48" width="24" height="24" alt=""></a> [GasyCoder](https://github.com/GasyCoder)<br><sub>BEZARA Florent</sub> | **109 <sub>6%</sub>** | ▂▂▂▁▁▁▂▂▁█▃▃ |
+| 2 | <a href="https://github.com/tsirysndr"><img src="https://avatars.githubusercontent.com/u/15877106?s=48" width="24" height="24" alt=""></a> [tsirysndr](https://github.com/tsirysndr)<br><sub>Tsiry Sandratraina</sub> | **87 <sub>1%</sub>** | ▂▂▃▄▂▃▄▇▅▆█▂ |
+| 3 | <a href="https://github.com/Mathieu-bot"><img src="https://avatars.githubusercontent.com/u/199898191?s=48" width="24" height="24" alt=""></a> [Mathieu-bot](https://github.com/Mathieu-bot)<br><sub>Tafita Mathieu</sub> | **7 <sub>0.4%</sub>** | ▂▃▂▄▃▃▃▂▃▂▇█ |
+| 4 | <a href="https://github.com/GhosTHaise"><img src="https://avatars.githubusercontent.com/u/68249758?s=48" width="24" height="24" alt=""></a> [GhosTHaise](https://github.com/GhosTHaise)<br><sub>Fitiavana Sambatra</sub> | **1 <sub>0.2%</sub>** | ▁▁▁▁▁▁▂▂▄▃▆█ |
 
 </details>
 

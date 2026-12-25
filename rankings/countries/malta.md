@@ -2,7 +2,7 @@
 
 100 ranked out of 3,174 developers who list Malta on GitHub. Entry needs about 31 followers. Updated 2026-12-25.
 
-3 of the 8 people checked so far published commits co-authored with Claude in the past year.
+4 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/terranc"><img src="https://avatars.githubusercontent.com/u/224353?s=48" width="24" height="24" alt=""></a> [terranc](https://github.com/terranc)<br><sub>Terran</sub> | **737** | 2,835 | 85d | -17% | 0 | 59 | 0 | ▁▁▁▂▆█▃▄▃▃▄▂ |
 | 7 | <a href="https://github.com/TimidRobot"><img src="https://avatars.githubusercontent.com/u/691322?s=48" width="24" height="24" alt=""></a> [TimidRobot](https://github.com/TimidRobot)<br><sub>Timid Robot Zehta</sub> | **732** | 1,373 | 0d | +105% | 139 | 235 | 0 | ▃▄▄▃▃▅▃▅▃██▃ |
 | 8 | <a href="https://github.com/zcourts"><img src="https://avatars.githubusercontent.com/u/692396?s=48" width="24" height="24" alt=""></a> [zcourts](https://github.com/zcourts)<br><sub>Courtney Robinson</sub> | **712** | 3,259 | 0d | -26% | 6 | 87 | 0 | ▂▁▅▅▅▄▅▃█▄▅▃ |
-| 9 | <a href="https://github.com/stephenlautier"><img src="https://avatars.githubusercontent.com/u/3908723?s=48" width="24" height="24" alt=""></a> [stephenlautier](https://github.com/stephenlautier)<br><sub>Stephen Lautier</sub> | **706** | 521 | 39d | +52% | 42 | 46 | · | ▁▂▃▃▃▃▃▄▅▂▇█ |
+| 9 | <a href="https://github.com/stephenlautier"><img src="https://avatars.githubusercontent.com/u/3908723?s=48" width="24" height="24" alt=""></a> [stephenlautier](https://github.com/stephenlautier)<br><sub>Stephen Lautier</sub> | **706** | 521 | 39d | +52% | 42 | 46 | 29 <sub>11.1%</sub> | ▁▂▃▃▃▃▃▄▅▂▇█ |
 | 10 | <a href="https://github.com/nathan-abela"><img src="https://avatars.githubusercontent.com/u/50643013?s=48" width="24" height="24" alt=""></a> [nathan-abela](https://github.com/nathan-abela)<br><sub>Nathan Abela</sub> | **689** | 791 | 3d | +79% | 0 | 139 | · | ▃▅▄▅▄▆▄▄▄▇█▆ |
 | 11 | <a href="https://github.com/mattbeedle"><img src="https://avatars.githubusercontent.com/u/2170?s=48" width="24" height="24" alt=""></a> [mattbeedle](https://github.com/mattbeedle)<br><sub>Matt Beedle</sub> | **667** | 444 | 327d | +77% | 0 | 36 | · | ▂▃▂▂▄▆▄▃▄▄▄█ |
 | 12 | <a href="https://github.com/JuxhinDB"><img src="https://avatars.githubusercontent.com/u/8005101?s=48" width="24" height="24" alt=""></a> [JuxhinDB](https://github.com/JuxhinDB)<br><sub>Juxhin</sub> | **665** | 112 | 81d | +189% | 15 | 141 | · | ▄▂▁▂▂▂▂▂▃█▅▃ |
@@ -149,9 +149,10 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/novatechflow"><img src="https://avatars.githubusercontent.com/u/1323575?s=48" width="24" height="24" alt=""></a> [novatechflow](https://github.com/novatechflow)<br><sub>Alexander Alten</sub> | **18 <sub>0.7%</sub>** | ▂▃▆▂▂▂▃▂▄█▅▄ |
-| 2 | <a href="https://github.com/camilamacedo86"><img src="https://avatars.githubusercontent.com/u/7708031?s=48" width="24" height="24" alt=""></a> [camilamacedo86](https://github.com/camilamacedo86)<br><sub>Camila Macedo</sub> | **14 <sub>1%</sub>** | ▄▇▄█▂▂▂▂▂▂▂▃ |
-| 3 | <a href="https://github.com/mbj"><img src="https://avatars.githubusercontent.com/u/117966?s=48" width="24" height="24" alt=""></a> [mbj](https://github.com/mbj)<br><sub>Markus Schirp</sub> | **1 <sub>0.1%</sub>** | ▃▅▅▃▃▄▃▃▄▅█▅ |
+| 1 | <a href="https://github.com/stephenlautier"><img src="https://avatars.githubusercontent.com/u/3908723?s=48" width="24" height="24" alt=""></a> [stephenlautier](https://github.com/stephenlautier)<br><sub>Stephen Lautier</sub> | **29 <sub>11.1%</sub>** | ▁▂▃▃▃▃▃▄▅▂▇█ |
+| 2 | <a href="https://github.com/novatechflow"><img src="https://avatars.githubusercontent.com/u/1323575?s=48" width="24" height="24" alt=""></a> [novatechflow](https://github.com/novatechflow)<br><sub>Alexander Alten</sub> | **18 <sub>0.7%</sub>** | ▂▃▆▂▂▂▃▂▄█▅▄ |
+| 3 | <a href="https://github.com/camilamacedo86"><img src="https://avatars.githubusercontent.com/u/7708031?s=48" width="24" height="24" alt=""></a> [camilamacedo86](https://github.com/camilamacedo86)<br><sub>Camila Macedo</sub> | **14 <sub>1%</sub>** | ▄▇▄█▂▂▂▂▂▂▂▃ |
+| 4 | <a href="https://github.com/mbj"><img src="https://avatars.githubusercontent.com/u/117966?s=48" width="24" height="24" alt=""></a> [mbj](https://github.com/mbj)<br><sub>Markus Schirp</sub> | **1 <sub>0.1%</sub>** | ▃▅▅▃▃▄▃▃▄▅█▅ |
 
 </details>
 

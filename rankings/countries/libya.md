@@ -2,7 +2,7 @@
 
 100 ranked out of 1,847 developers who list Libya on GitHub. Entry needs about 24 followers. Updated 2026-12-25.
 
-6 of the 8 people checked so far published commits co-authored with Claude in the past year.
+6 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/Monther-bug"><img src="https://avatars.githubusercontent.com/u/159758834?s=48" width="24" height="24" alt=""></a> [Monther-bug](https://github.com/Monther-bug)<br><sub>Monther</sub> | **644** | 353 | 4d | +18% | 7 | 65 | 124 <sub>45.6%</sub> | ▆▄▆▇▇▄▅█▂▇▆▄ |
 | 7 | <a href="https://github.com/mosabsomaer"><img src="https://avatars.githubusercontent.com/u/50563652?s=48" width="24" height="24" alt=""></a> [mosabsomaer](https://github.com/mosabsomaer) | **637** | 334 | 7d | +124% | 2 | 31 | 35 <sub>12.1%</sub> | ▂▂▄▃▂▂▂▂▆▇█▆ |
 | 8 | <a href="https://github.com/alti3"><img src="https://avatars.githubusercontent.com/u/2446317?s=48" width="24" height="24" alt=""></a> [alti3](https://github.com/alti3)<br><sub>Altaher Emhemed</sub> | **625** | 192 | 28d | +67% | 0 | 26 | 0 | ▃▂▃▃▃▄▃▃▃▂▄█ |
-| 9 | <a href="https://github.com/ayagaidi"><img src="https://avatars.githubusercontent.com/u/42711252?s=48" width="24" height="24" alt=""></a> [ayagaidi](https://github.com/ayagaidi)<br><sub>Yaya</sub> | **620** | 155 | 50d | +226% | 0 | 39 | · | ▁▂▁▁▁▁▁▁▆▆█▆ |
+| 9 | <a href="https://github.com/ayagaidi"><img src="https://avatars.githubusercontent.com/u/42711252?s=48" width="24" height="24" alt=""></a> [ayagaidi](https://github.com/ayagaidi)<br><sub>Yaya</sub> | **620** | 155 | 50d | +226% | 0 | 39 | 0 | ▁▂▁▁▁▁▁▁▆▆█▆ |
 | 10 | <a href="https://github.com/khengari77"><img src="https://avatars.githubusercontent.com/u/56775117?s=48" width="24" height="24" alt=""></a> [khengari77](https://github.com/khengari77)<br><sub>Abdulrahman Khengari</sub> | **610** | 2,275 | 7d | +2,020% | 17 | 38 | · | ▁▁▁▁▁▁▁▁▁▁█▅ |
 | 11 | <a href="https://github.com/AliAgela-dev"><img src="https://avatars.githubusercontent.com/u/184314778?s=48" width="24" height="24" alt=""></a> [AliAgela-dev](https://github.com/AliAgela-dev)<br><sub>Ali Agela</sub> | **599** | 156 | 6d | +18% | 0 | 45 | · | ▂▂▃▃▂▄▃▃▇▃▄█ |
 | 12 | <a href="https://github.com/torgodly"><img src="https://avatars.githubusercontent.com/u/57685643?s=48" width="24" height="24" alt=""></a> [torgodly](https://github.com/torgodly)<br><sub>Abdullah al-hajj</sub> | **588** | 489 | 1d | +22% | 0 | 34 | · | ▃▄▃▃▃▃▂███▇▆ |

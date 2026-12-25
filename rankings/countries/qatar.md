@@ -2,7 +2,7 @@
 
 100 ranked out of 3,904 developers who list Qatar on GitHub. Entry needs about 24 followers. Updated 2026-12-25.
 
-8 of the 9 people checked so far published commits co-authored with Claude in the past year.
+8 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/atick-faisal"><img src="https://avatars.githubusercontent.com/u/38709932?s=48" width="24" height="24" alt=""></a> [atick-faisal](https://github.com/atick-faisal)<br><sub>Atick Faisal</sub> | **728** | 687 | 5d | +172% | 205 | 85 | 277 <sub>67.7%</sub> | ▂▂▂▂▂▁▁▃▅██▄ |
 | 7 | <a href="https://github.com/A7med7x7"><img src="https://avatars.githubusercontent.com/u/95593096?s=48" width="24" height="24" alt=""></a> [A7med7x7](https://github.com/A7med7x7)<br><sub>Ahmed Alghali</sub> | **692** | 1,382 | 3d | +1,203% | 0 | 48 | 50 <sub>4.2%</sub> | ▁▁▁▁▁▁▁▁▂▃█▇ |
 | 8 | <a href="https://github.com/rafatahmed"><img src="https://avatars.githubusercontent.com/u/11280478?s=48" width="24" height="24" alt=""></a> [rafatahmed](https://github.com/rafatahmed)<br><sub>Rafat A. Al Khashan</sub> | **636** | 2,259 | 0d | +304% | 0 | 43 | 0 | ▁▁▁▁▁▁▂▂▂█▅▅ |
-| 9 | <a href="https://github.com/Gubbu77"><img src="https://avatars.githubusercontent.com/u/91895505?s=48" width="24" height="24" alt=""></a> [Gubbu77](https://github.com/Gubbu77)<br><sub>Indrajith vs</sub> | **624** | 168 | 5d | -22% | 1 | 33 | · | ▆█▆▅▅▄▅▅▅▄▅▃ |
+| 9 | <a href="https://github.com/Gubbu77"><img src="https://avatars.githubusercontent.com/u/91895505?s=48" width="24" height="24" alt=""></a> [Gubbu77](https://github.com/Gubbu77)<br><sub>Indrajith vs</sub> | **624** | 168 | 5d | -22% | 1 | 33 | 0 | ▆█▆▅▅▄▅▅▅▄▅▃ |
 | 10 | <a href="https://github.com/muhammadqazi"><img src="https://avatars.githubusercontent.com/u/86423826?s=48" width="24" height="24" alt=""></a> [muhammadqazi](https://github.com/muhammadqazi)<br><sub>Muhammad Qazi</sub> | **621** | 760 | 5d | +53% | 0 | 60 | · | ▁▁▁▁▁▃▂▂█▆▅▆ |
 | 11 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | 4 <sub>0.7%</sub> | ▂▂▂▁▂▂▂█▇▅▃▁ |
 | 12 | <a href="https://github.com/andrewheiss"><img src="https://avatars.githubusercontent.com/u/73663?s=48" width="24" height="24" alt=""></a> [andrewheiss](https://github.com/andrewheiss)<br><sub>Andrew Heiss</sub> | **612** | 742 | 0d | +55% | 0 | 1,233 | · | ▄█▃▃▄▄▂▁▂▁▂▄ |

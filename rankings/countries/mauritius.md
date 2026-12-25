@@ -2,7 +2,7 @@
 
 100 ranked out of 2,022 developers who list Mauritius on GitHub. Entry needs about 20 followers. Updated 2026-12-25.
 
-3 of the 8 people checked so far published commits co-authored with Claude in the past year.
+4 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/Abdur-rahmaanJ"><img src="https://avatars.githubusercontent.com/u/22630684?s=48" width="24" height="24" alt=""></a> [Abdur-rahmaanJ](https://github.com/Abdur-rahmaanJ)<br><sub>Abdur-Rahmaan Janhangeer</sub> | **695** | 1,763 | 5d | +626% | 9 | 728 | 0 | ▅▃▆▆▃▇▂▁▁█▄▄ |
 | 7 | <a href="https://github.com/w1am"><img src="https://avatars.githubusercontent.com/u/33353798?s=48" width="24" height="24" alt=""></a> [w1am](https://github.com/w1am)<br><sub>William Chong</sub> | **691** | 660 | 1d | -74% | 29 | 20 | 0 | ▁▁▃█▄▄▂▃▆▂▂▁ |
 | 8 | <a href="https://github.com/k3ii"><img src="https://avatars.githubusercontent.com/u/48174999?s=48" width="24" height="24" alt=""></a> [k3ii](https://github.com/k3ii)<br><sub>Jain Ramchurn</sub> | **673** | 379 | 4d | -49% | 1 | 40 | 208 <sub>81.3%</sub> | ▁▃▃▃▅▃▃▅█▄▃▃ |
-| 9 | <a href="https://github.com/cedpoilly"><img src="https://avatars.githubusercontent.com/u/11003819?s=48" width="24" height="24" alt=""></a> [cedpoilly](https://github.com/cedpoilly)<br><sub>Cedric</sub> | **644** | 190 | 8d | -69% | 0 | 94 | · | ▂█▆▄▄▆▄▂▂▂▁▂ |
+| 9 | <a href="https://github.com/cedpoilly"><img src="https://avatars.githubusercontent.com/u/11003819?s=48" width="24" height="24" alt=""></a> [cedpoilly](https://github.com/cedpoilly)<br><sub>Cedric</sub> | **644** | 190 | 8d | -69% | 0 | 94 | 38 <sub>29.9%</sub> | ▂█▆▄▄▆▄▂▂▂▁▂ |
 | 10 | <a href="https://github.com/512banque"><img src="https://avatars.githubusercontent.com/u/3962578?s=48" width="24" height="24" alt=""></a> [512banque](https://github.com/512banque)<br><sub>Kevin Richard</sub> | **623** | 450 | 0d | -80% | 0 | 28 | · | ▁▁▃▂▄▂▃▅█▃▁▂ |
 | 11 | <a href="https://github.com/alcaeus"><img src="https://avatars.githubusercontent.com/u/383198?s=48" width="24" height="24" alt=""></a> [alcaeus](https://github.com/alcaeus)<br><sub>Andreas Braun</sub> | **614** | 432 | 0d | +33% | 163 | 312 | · | ▂▆▅▅▄▃▁▂█▂█▄ |
 | 12 | <a href="https://github.com/wkhayrattee"><img src="https://avatars.githubusercontent.com/u/7369626?s=48" width="24" height="24" alt=""></a> [wkhayrattee](https://github.com/wkhayrattee)<br><sub>Wasseem Khayrattee</sub> | **588** | 64 | 10d | +160% | 0 | 111 | · | ▁▂▂▃▄▃▃▅▂▆██ |
@@ -151,7 +151,8 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/k3ii"><img src="https://avatars.githubusercontent.com/u/48174999?s=48" width="24" height="24" alt=""></a> [k3ii](https://github.com/k3ii)<br><sub>Jain Ramchurn</sub> | **208 <sub>81.3%</sub>** | ▁▃▃▃▅▃▃▅█▄▃▃ |
 | 2 | <a href="https://github.com/asvinb"><img src="https://avatars.githubusercontent.com/u/31818?s=48" width="24" height="24" alt=""></a> [asvinb](https://github.com/asvinb)<br><sub>Asvin Balloo</sub> | **48 <sub>3.1%</sub>** | ▄▄▃▆▇▇▅▃▇█▇▄ |
-| 3 | <a href="https://github.com/MrSunshyne"><img src="https://avatars.githubusercontent.com/u/1721611?s=48" width="24" height="24" alt=""></a> [MrSunshyne](https://github.com/MrSunshyne)<br><sub>Sandeep Ramgolam</sub> | **20 <sub>1.5%</sub>** | ▂▄▄▄▃▃▃▄▄▂▆█ |
+| 3 | <a href="https://github.com/cedpoilly"><img src="https://avatars.githubusercontent.com/u/11003819?s=48" width="24" height="24" alt=""></a> [cedpoilly](https://github.com/cedpoilly)<br><sub>Cedric</sub> | **38 <sub>29.9%</sub>** | ▂█▆▄▄▆▄▂▂▂▁▂ |
+| 4 | <a href="https://github.com/MrSunshyne"><img src="https://avatars.githubusercontent.com/u/1721611?s=48" width="24" height="24" alt=""></a> [MrSunshyne](https://github.com/MrSunshyne)<br><sub>Sandeep Ramgolam</sub> | **20 <sub>1.5%</sub>** | ▂▄▄▄▃▃▃▄▄▂▆█ |
 
 </details>
 

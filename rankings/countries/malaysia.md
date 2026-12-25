@@ -2,7 +2,7 @@
 
 100 ranked out of 37,990 developers who list Malaysia on GitHub. Entry needs about 152 followers. Updated 2026-12-25.
 
-5 of the 8 people checked so far published commits co-authored with Claude in the past year.
+6 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/dnth"><img src="https://avatars.githubusercontent.com/u/6821286?s=48" width="24" height="24" alt=""></a> [dnth](https://github.com/dnth)<br><sub>Dickson Neoh</sub> | **764** | 547 | 167d | +103% | 2 | 292 | unclear | ▂▃▂▂▂▂▄▃▄▆▆█ |
 | 7 | <a href="https://github.com/Kiyoraka"><img src="https://avatars.githubusercontent.com/u/94098971?s=48" width="24" height="24" alt=""></a> [Kiyoraka](https://github.com/Kiyoraka)<br><sub>Afif Maahi</sub> | **760** | 2,761 | 8d | +56% | 30 | 228 | 1 | ▃▄▄▃▄▅▄▅▄▄█▅ |
 | 8 | <a href="https://github.com/iqfareez"><img src="https://avatars.githubusercontent.com/u/60868965?s=48" width="24" height="24" alt=""></a> [iqfareez](https://github.com/iqfareez)<br><sub>Fareez Iqmal</sub> | **756** | 1,065 | 1d | +15% | 34 | 154 | 0 | ▂▅▅▅▃▇▆▄▄▅█▃ |
-| 9 | <a href="https://github.com/shuvonsec"><img src="https://avatars.githubusercontent.com/u/83355567?s=48" width="24" height="24" alt=""></a> [shuvonsec](https://github.com/shuvonsec)<br><sub>Md Shariar Shanaz Shuvon</sub> | **754** | 712 | 2d | -99% | 13 | 2,411 | · | ▂▂▂▂▂▂▂▂█▁▁▁ |
+| 9 | <a href="https://github.com/shuvonsec"><img src="https://avatars.githubusercontent.com/u/83355567?s=48" width="24" height="24" alt=""></a> [shuvonsec](https://github.com/shuvonsec)<br><sub>Md Shariar Shanaz Shuvon</sub> | **754** | 712 | 2d | -99% | 13 | 2,411 | 307 <sub>18%</sub> | ▂▂▂▂▂▂▂▂█▁▁▁ |
 | 10 | <a href="https://github.com/Y-T-G"><img src="https://avatars.githubusercontent.com/u/32206511?s=48" width="24" height="24" alt=""></a> [Y-T-G](https://github.com/Y-T-G)<br><sub>Mohammed Yasin</sub> | **752** | 644 | 3d | -67% | 106 | 199 | · | ▂▂▁▂▁▁▂▂█▃▁▁ |
 | 11 | <a href="https://github.com/alextanhongpin"><img src="https://avatars.githubusercontent.com/u/6033638?s=48" width="24" height="24" alt=""></a> [alextanhongpin](https://github.com/alextanhongpin)<br><sub>Alex Tan Hong Pin</sub> | **738** | 771 | 4d | +80% | 0 | 224 | · | ▃▄▄▅▂▃▃▄▅▆█▅ |
 | 12 | <a href="https://github.com/rob0pup"><img src="https://avatars.githubusercontent.com/u/38285616?s=48" width="24" height="24" alt=""></a> [rob0pup](https://github.com/rob0pup)<br><sub>Robin</sub> | **736** | 546 | 0d | -23% | 0 | 2,571 | · | ▄█▇▇▆▄▄▂▂▄▂▁ |
@@ -150,8 +150,9 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/zernonia"><img src="https://avatars.githubusercontent.com/u/59365435?s=48" width="24" height="24" alt=""></a> [zernonia](https://github.com/zernonia) | **497 <sub>59.5%</sub>** | ▁▁▂▃▂▂▂▂▂██▇ |
-| 2 | <a href="https://github.com/crynobone"><img src="https://avatars.githubusercontent.com/u/172966?s=48" width="24" height="24" alt=""></a> [crynobone](https://github.com/crynobone)<br><sub>Mior Muhammad Zaki</sub> | **237 <sub>6%</sub>** | ▂▃▃▃▂▂▂▂▂▂▂█ |
-| 3 | <a href="https://github.com/mkhairi"><img src="https://avatars.githubusercontent.com/u/7901659?s=48" width="24" height="24" alt=""></a> [mkhairi](https://github.com/mkhairi)<br><sub>Khairi Adnan</sub> | **70 <sub>8.7%</sub>** | ▁▁▁▂▂▃▄▃▄▇█▇ |
+| 2 | <a href="https://github.com/shuvonsec"><img src="https://avatars.githubusercontent.com/u/83355567?s=48" width="24" height="24" alt=""></a> [shuvonsec](https://github.com/shuvonsec)<br><sub>Md Shariar Shanaz Shuvon</sub> | **307 <sub>18%</sub>** | ▂▂▂▂▂▂▂▂█▁▁▁ |
+| 3 | <a href="https://github.com/crynobone"><img src="https://avatars.githubusercontent.com/u/172966?s=48" width="24" height="24" alt=""></a> [crynobone](https://github.com/crynobone)<br><sub>Mior Muhammad Zaki</sub> | **237 <sub>6%</sub>** | ▂▃▃▃▂▂▂▂▂▂▂█ |
+| 4 | <a href="https://github.com/mkhairi"><img src="https://avatars.githubusercontent.com/u/7901659?s=48" width="24" height="24" alt=""></a> [mkhairi](https://github.com/mkhairi)<br><sub>Khairi Adnan</sub> | **70 <sub>8.7%</sub>** | ▁▁▁▂▂▃▄▃▄▇█▇ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 100 ranked out of 518 developers who list Republic of the Congo on GitHub. Entry needs about 3 followers. Updated 2026-12-25.
 
-4 of the 8 people checked so far published commits co-authored with Claude in the past year.
+4 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/Shadow8021"><img src="https://avatars.githubusercontent.com/u/116173539?s=48" width="24" height="24" alt=""></a> [Shadow8021](https://github.com/Shadow8021)<br><sub>Red&#95;Sh&#64;dow</sub> | **629** | 1,032 | 1d | -58% | 0 | 204 | 0 | ▂▄▂▂▂▃▅█▄▃▃▂ |
 | 7 | <a href="https://github.com/lepresk"><img src="https://avatars.githubusercontent.com/u/10780686?s=48" width="24" height="24" alt=""></a> [lepresk](https://github.com/lepresk)<br><sub>Logan CodeMaker</sub> | **626** | 283 | 0d | +240% | 0 | 9 | 11 <sub>5.1%</sub> | ▂▄▅▃▃▂▃▂▂█▇▄ |
 | 8 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | 4 <sub>0.7%</sub> | ▂▂▂▁▂▂▂█▇▅▃▁ |
-| 9 | <a href="https://github.com/RICKOLLAS12"><img src="https://avatars.githubusercontent.com/u/192689209?s=48" width="24" height="24" alt=""></a> [RICKOLLAS12](https://github.com/RICKOLLAS12)<br><sub>rick ollas</sub> | **577** | 368 | 2d | +129% | 4 | 9 | · | ▂▂▂▃▄▅▂▃▃▃█▅ |
+| 9 | <a href="https://github.com/RICKOLLAS12"><img src="https://avatars.githubusercontent.com/u/192689209?s=48" width="24" height="24" alt=""></a> [RICKOLLAS12](https://github.com/RICKOLLAS12)<br><sub>rick ollas</sub> | **577** | 368 | 2d | +129% | 4 | 9 | 0 | ▂▂▂▃▄▅▂▃▃▃█▅ |
 | 10 | <a href="https://github.com/Flammeduciel"><img src="https://avatars.githubusercontent.com/u/187904627?s=48" width="24" height="24" alt=""></a> [Flammeduciel](https://github.com/Flammeduciel)<br><sub>Flamme Du Ciel WASS</sub> | **575** | 540 | 46d | +85% | 16 | 15 | · | ▁▁▁▁▁▁▁▂█▆█▆ |
 | 11 | <a href="https://github.com/Osiris-Balonga"><img src="https://avatars.githubusercontent.com/u/160490248?s=48" width="24" height="24" alt=""></a> [Osiris-Balonga](https://github.com/Osiris-Balonga)<br><sub>Emmanuel Osiris Balonga</sub> | **575** | 2,208 | 0d | -54% | 31 | 18 | · | ▁▁▁▁▁▁▂▃█▃▂▂ |
 | 12 | <a href="https://github.com/babacleven"><img src="https://avatars.githubusercontent.com/u/162316044?s=48" width="24" height="24" alt=""></a> [babacleven](https://github.com/babacleven)<br><sub>BABA Aristote Cleven </sub> | **526** | 306 | 1d | -23% | 5 | 9 | · | ▂▁▁▂▃▂▅█▄▇▃▂ |

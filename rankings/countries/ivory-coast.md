@@ -2,7 +2,7 @@
 
 102 ranked out of 2,666 developers who list Ivory Coast on GitHub. Entry needs about 20 followers. Updated 2026-12-25.
 
-5 of the 8 people checked so far published commits co-authored with Claude in the past year.
+5 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/houssenedao"><img src="https://avatars.githubusercontent.com/u/16049399?s=48" width="24" height="24" alt=""></a> [houssenedao](https://github.com/houssenedao)<br><sub>Houssene Dao</sub> | **649** | 1,309 | 27d | +1,324% | 141 | 244 | 0 | ▁▁▁▁▁▁▁▁▂▃▂█ |
 | 7 | <a href="https://github.com/karimalik"><img src="https://avatars.githubusercontent.com/u/40320510?s=48" width="24" height="24" alt=""></a> [karimalik](https://github.com/karimalik)<br><sub>Karim Kompissi</sub> | **644** | 201 | 6d | +37% | 0 | 68 | 3 <sub>2.5%</sub> | ▄▄▄▅▃▅▅▃▅█▆▃ |
 | 8 | <a href="https://github.com/marcaureln"><img src="https://avatars.githubusercontent.com/u/12394791?s=48" width="24" height="24" alt=""></a> [marcaureln](https://github.com/marcaureln)<br><sub>Alex N'Guessan</sub> | **639** | 506 | 3d | +183% | 0 | 24 | 0 | ▂▂▂▂▂▃▂▂▄█▇▃ |
-| 9 | <a href="https://github.com/Tz-dev0"><img src="https://avatars.githubusercontent.com/u/112016586?s=48" width="24" height="24" alt=""></a> [Tz-dev0](https://github.com/Tz-dev0)<br><sub>Abdoul Aziz</sub> | **632** | 204 | 12d | +105% | 13 | 48 | · | ▂▃▂▄▃▃▃▃▄▂██ |
+| 9 | <a href="https://github.com/Tz-dev0"><img src="https://avatars.githubusercontent.com/u/112016586?s=48" width="24" height="24" alt=""></a> [Tz-dev0](https://github.com/Tz-dev0)<br><sub>Abdoul Aziz</sub> | **632** | 204 | 12d | +105% | 13 | 48 | 0 | ▂▃▂▄▃▃▃▃▄▂██ |
 | 10 | <a href="https://github.com/JeanPhilippeKernel"><img src="https://avatars.githubusercontent.com/u/11836730?s=48" width="24" height="24" alt=""></a> [JeanPhilippeKernel](https://github.com/JeanPhilippeKernel)<br><sub>Jean Philippe</sub> | **622** | 782 | 5d | -73% | 41 | 72 | · | ▁▁▁▁▁▁▂██▂▂▂ |
 | 11 | <a href="https://github.com/KamadoSama"><img src="https://avatars.githubusercontent.com/u/89314388?s=48" width="24" height="24" alt=""></a> [KamadoSama](https://github.com/KamadoSama)<br><sub>TAHO Gnomblehi Ben Arthur</sub> | **622** | 217 | 4d | -13% | 0 | 60 | · | ▂▃▃▄▄█▅▄▄▄▅▃ |
 | 12 | <a href="https://github.com/Yaya12085"><img src="https://avatars.githubusercontent.com/u/63175231?s=48" width="24" height="24" alt=""></a> [Yaya12085](https://github.com/Yaya12085)<br><sub>Yaya Mohamed</sub> | **620** | 283 | 12d | +8% | 5 | 90 | · | ▃▅▄▅▅▅▅▅▆▆█▃ |

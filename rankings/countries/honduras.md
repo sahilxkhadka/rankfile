@@ -2,7 +2,7 @@
 
 100 ranked out of 3,416 developers who list Honduras on GitHub. Entry needs about 19 followers. Updated 2026-12-25.
 
-7 of the 8 people checked so far published commits co-authored with Claude in the past year.
+7 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/JoseGaldamez"><img src="https://avatars.githubusercontent.com/u/32886832?s=48" width="24" height="24" alt=""></a> [JoseGaldamez](https://github.com/JoseGaldamez)<br><sub>José Galdámez</sub> | **665** | 493 | 0d | +59% | 0 | 40 | 0 | ▃▂▃▃▄▂▂▃▄▃█▂ |
 | 7 | <a href="https://github.com/Turupawn"><img src="https://avatars.githubusercontent.com/u/707484?s=48" width="24" height="24" alt=""></a> [Turupawn](https://github.com/Turupawn)<br><sub>Ahmed Castro</sub> | **665** | 256 | 2d | +65% | 0 | 321 | 3 <sub>2%</sub> | ▂▂▂▁▂▂▅▄▃▅▅█ |
 | 8 | <a href="https://github.com/ajomuch92"><img src="https://avatars.githubusercontent.com/u/32050436?s=48" width="24" height="24" alt=""></a> [ajomuch92](https://github.com/ajomuch92)<br><sub>Aarón J. Montes</sub> | **643** | 933 | 12d | +31% | 0 | 45 | 20 <sub>2.2%</sub> | ▃▂▃▄▃▃▄▅▇▅█▆ |
-| 9 | <a href="https://github.com/williamstevencole"><img src="https://avatars.githubusercontent.com/u/141452595?s=48" width="24" height="24" alt=""></a> [williamstevencole](https://github.com/williamstevencole)<br><sub>William Steven Cole Paz</sub> | **643** | 480 | 8d | -35% | 2 | 21 | · | ▁▂▁▃▃██▅▄▄▃▅ |
+| 9 | <a href="https://github.com/williamstevencole"><img src="https://avatars.githubusercontent.com/u/141452595?s=48" width="24" height="24" alt=""></a> [williamstevencole](https://github.com/williamstevencole)<br><sub>William Steven Cole Paz</sub> | **643** | 480 | 8d | -35% | 2 | 21 | 0 | ▁▂▁▃▃██▅▄▄▃▅ |
 | 10 | <a href="https://github.com/robertraf"><img src="https://avatars.githubusercontent.com/u/33938510?s=48" width="24" height="24" alt=""></a> [robertraf](https://github.com/robertraf)<br><sub>Roberto Ramírez</sub> | **630** | 159 | 2d | +23% | 0 | 35 | · | ▂▂▃▄▃█▄▅▄▄▆▇ |
 | 11 | <a href="https://github.com/Asterki"><img src="https://avatars.githubusercontent.com/u/69395859?s=48" width="24" height="24" alt=""></a> [Asterki](https://github.com/Asterki)<br><sub>Fernando Rivera</sub> | **623** | 519 | 3d | +240% | 0 | 56 | · | ▂▃▂▃▃▂▂▂▂▃█▃ |
 | 12 | <a href="https://github.com/GDriem"><img src="https://avatars.githubusercontent.com/u/34953083?s=48" width="24" height="24" alt=""></a> [GDriem](https://github.com/GDriem)<br><sub>Gadi Orellana</sub> | **609** | 323 | 2d | +53% | 18 | 21 | · | ▃▄▅▄▂▂▃▄▃█▅▁ |

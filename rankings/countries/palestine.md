@@ -2,7 +2,7 @@
 
 99 ranked out of 8,079 developers who list Palestine on GitHub. Entry needs about 65 followers. Updated 2026-12-25.
 
-7 of the 8 people checked so far published commits co-authored with Claude in the past year.
+7 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/izadoesdev"><img src="https://avatars.githubusercontent.com/u/59828082?s=48" width="24" height="24" alt=""></a> [izadoesdev](https://github.com/izadoesdev)<br><sub>iza</sub> | **756** | 2,999 | 38d | +535% | 2 | 275 | 112 <sub>2.6%</sub> | ▁▁▁▂▂▁▁▁▂▃▄█ |
 | 7 | <a href="https://github.com/Bamieh"><img src="https://avatars.githubusercontent.com/u/6191849?s=48" width="24" height="24" alt=""></a> [Bamieh](https://github.com/Bamieh)<br><sub>Ahmad Bamieh</sub> | **723** | 282 | 3d | +173% | 166 | 152 | 0 | ▂▂▃▃▂▂▂▂▃▅█▅ |
 | 8 | <a href="https://github.com/slashben"><img src="https://avatars.githubusercontent.com/u/59160382?s=48" width="24" height="24" alt=""></a> [slashben](https://github.com/slashben)<br><sub>Ben Hirschberg</sub> | **707** | 1,193 | 5d | +174% | 76 | 85 | 42 <sub>4.7%</sub> | ▃▃▂▃▆▃▅▂▂▃██ |
-| 9 | <a href="https://github.com/mhmdio"><img src="https://avatars.githubusercontent.com/u/11231023?s=48" width="24" height="24" alt=""></a> [mhmdio](https://github.com/mhmdio)<br><sub>Mohammed Almusaddar</sub> | **706** | 401 | 0d | +44% | 31 | 123 | · | ▄▇▄▄▄▇▄▆▅█▇▅ |
+| 9 | <a href="https://github.com/mhmdio"><img src="https://avatars.githubusercontent.com/u/11231023?s=48" width="24" height="24" alt=""></a> [mhmdio](https://github.com/mhmdio)<br><sub>Mohammed Almusaddar</sub> | **706** | 401 | 0d | +44% | 31 | 123 | 0 | ▄▇▄▄▄▇▄▆▅█▇▅ |
 | 10 | <a href="https://github.com/zvizvi"><img src="https://avatars.githubusercontent.com/u/4354421?s=48" width="24" height="24" alt=""></a> [zvizvi](https://github.com/zvizvi) | **703** | 466 | 6d | -64% | 0 | 84 | · | ▃▅▄▄▂▄▇█▄▂▂▅ |
 | 11 | <a href="https://github.com/eyalroz"><img src="https://avatars.githubusercontent.com/u/8672255?s=48" width="24" height="24" alt=""></a> [eyalroz](https://github.com/eyalroz)<br><sub>Eyal Rozenberg</sub> | **660** | 910 | 1d | +103% | 13 | 180 | · | ▂▂▁▂▂▂▁▁▄█▂▁ |
 | 12 | <a href="https://github.com/zot"><img src="https://avatars.githubusercontent.com/u/26665?s=48" width="24" height="24" alt=""></a> [zot](https://github.com/zot)<br><sub>Bill Burdick</sub> | **646** | 1,585 | 0d | +101% | 0 | 90 | · | ▄▄▄▄▃▃▂▃▄▃█▅ |

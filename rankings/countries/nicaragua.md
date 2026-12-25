@@ -2,7 +2,7 @@
 
 100 ranked out of 3,199 developers who list Nicaragua on GitHub. Entry needs about 26 followers. Updated 2026-12-25.
 
-7 of the 8 people checked so far published commits co-authored with Claude in the past year.
+7 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/Xch4rt"><img src="https://avatars.githubusercontent.com/u/35347784?s=48" width="24" height="24" alt=""></a> [Xch4rt](https://github.com/Xch4rt)<br><sub>Pablo Gutiérrez</sub> | **667** | 2,199 | 1d | -14% | 1 | 27 | 11 <sub>0.5%</sub> | ▂▂▂▁▁▂▂▂█▆▃▁ |
 | 7 | <a href="https://github.com/franccesco"><img src="https://avatars.githubusercontent.com/u/6962824?s=48" width="24" height="24" alt=""></a> [franccesco](https://github.com/franccesco)<br><sub>Franccesco Orozco</sub> | **633** | 136 | 4d | -50% | 0 | 51 | 63 <sub>63.6%</sub> | ▂▂▁▃▃▃▄█▇▄▂▅ |
 | 8 | <a href="https://github.com/Crdzbird"><img src="https://avatars.githubusercontent.com/u/7727498?s=48" width="24" height="24" alt=""></a> [Crdzbird](https://github.com/Crdzbird)<br><sub>Luis Cardoza Bird</sub> | **617** | 2,156 | 6d | +407% | 0 | 50 | 104 <sub>6.7%</sub> | ▁▁▁▁▁▁▂▂▁▂█▅ |
-| 9 | <a href="https://github.com/felixicaza"><img src="https://avatars.githubusercontent.com/u/38303370?s=48" width="24" height="24" alt=""></a> [felixicaza](https://github.com/felixicaza)<br><sub>Felix Icaza</sub> | **608** | 587 | 0d | +10% | 27 | 75 | · | ▄▅▄███▃▅▅▆▃▄ |
+| 9 | <a href="https://github.com/felixicaza"><img src="https://avatars.githubusercontent.com/u/38303370?s=48" width="24" height="24" alt=""></a> [felixicaza](https://github.com/felixicaza)<br><sub>Felix Icaza</sub> | **608** | 587 | 0d | +10% | 27 | 75 | 0 | ▄▅▄███▃▅▅▆▃▄ |
 | 10 | <a href="https://github.com/FreeAoi"><img src="https://avatars.githubusercontent.com/u/45021001?s=48" width="24" height="24" alt=""></a> [FreeAoi](https://github.com/FreeAoi)<br><sub>Free 公園</sub> | **605** | 260 | 3d | +31% | 6 | 31 | · | ▂▃▄▆▇█▂▆█▇▇▇ |
 | 11 | <a href="https://github.com/JezerM"><img src="https://avatars.githubusercontent.com/u/59768785?s=48" width="24" height="24" alt=""></a> [JezerM](https://github.com/JezerM)<br><sub>Jezer Mejía</sub> | **554** | 46 | 33d | +429% | 0 | 76 | · | ▂▃▂▃▂▂▂▂▂▄█▄ |
 | 12 | <a href="https://github.com/slzno"><img src="https://avatars.githubusercontent.com/u/44006503?s=48" width="24" height="24" alt=""></a> [slzno](https://github.com/slzno)<br><sub>Luis Solorzano</sub> | **551** | 176 | 5d | -35% | 0 | 35 | · | ▃▄▅▄▂▅██▆▅▇▃ |

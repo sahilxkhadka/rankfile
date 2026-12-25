@@ -2,7 +2,7 @@
 
 100 ranked out of 26,763 developers who list Morocco on GitHub. Entry needs about 242 followers. Updated 2026-12-25.
 
-2 of the 8 people checked so far published commits co-authored with Claude in the past year.
+3 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/Abdellahsyani"><img src="https://avatars.githubusercontent.com/u/133210126?s=48" width="24" height="24" alt=""></a> [Abdellahsyani](https://github.com/Abdellahsyani)<br><sub>Abdellah </sub> | **748** | 928 | 5d | +35% | 25 | 1,345 | 0 | ▇▆▄▅█▅▅▄▅▅▆█ |
 | 7 | <a href="https://github.com/aminelebrini"><img src="https://avatars.githubusercontent.com/u/113290995?s=48" width="24" height="24" alt=""></a> [aminelebrini](https://github.com/aminelebrini)<br><sub>AMINE LEBRINI</sub> | **737** | 1,702 | 2d | -23% | 0 | 387 | 0 | ▄▆▆█▃▂▂▂▂▂▁▂ |
 | 8 | <a href="https://github.com/medyo"><img src="https://avatars.githubusercontent.com/u/2389584?s=48" width="24" height="24" alt=""></a> [medyo](https://github.com/medyo)<br><sub>Mehdi Sakout</sub> | **721** | 265 | 3d | +107% | 7 | 522 | 0 | ▃▂▄▄▃█▂▂▆█▆▇ |
-| 9 | <a href="https://github.com/tantaouibahaa"><img src="https://avatars.githubusercontent.com/u/89860338?s=48" width="24" height="24" alt=""></a> [tantaouibahaa](https://github.com/tantaouibahaa)<br><sub>ryver</sub> | **719** | 630 | 1d | +193% | 69 | 368 | · | ▇▇▇▅▅▃▂▂▂▂▄█ |
+| 9 | <a href="https://github.com/tantaouibahaa"><img src="https://avatars.githubusercontent.com/u/89860338?s=48" width="24" height="24" alt=""></a> [tantaouibahaa](https://github.com/tantaouibahaa)<br><sub>ryver</sub> | **719** | 630 | 1d | +193% | 69 | 368 | 1 <sub>0.2%</sub> | ▇▇▇▅▅▃▂▂▂▂▄█ |
 | 10 | <a href="https://github.com/yelouafi"><img src="https://avatars.githubusercontent.com/u/5453835?s=48" width="24" height="24" alt=""></a> [yelouafi](https://github.com/yelouafi)<br><sub>Yassine Elouafi</sub> | **709** | 2,518 | 0d | +38% | 19 | 1,049 | · | ▁▂▂▃█▁▁▄▂▃▄▂ |
 | 11 | <a href="https://github.com/Akramz"><img src="https://avatars.githubusercontent.com/u/11509740?s=48" width="24" height="24" alt=""></a> [Akramz](https://github.com/Akramz)<br><sub>Akram Zaytar</sub> | **691** | 276 | 12d | -18% | 5 | 290 | · | ▁▂▁▂▅▅▃▇█▄▇▄ |
 | 12 | <a href="https://github.com/Mohammedcha"><img src="https://avatars.githubusercontent.com/u/40530012?s=48" width="24" height="24" alt=""></a> [Mohammedcha](https://github.com/Mohammedcha)<br><sub>Mohammed cha</sub> | **684** | 7,000 | 370d | -72% | 0 | 438 | · | █▇▅▅▃▃▃▄▃▂▂▁ |
@@ -150,6 +150,7 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/yassnemo"><img src="https://avatars.githubusercontent.com/u/97001899?s=48" width="24" height="24" alt=""></a> [yassnemo](https://github.com/yassnemo)<br><sub>Yassine Erradouani</sub> | **28 <sub>5.6%</sub>** | ▄▄▅▇▅█▆▅▅▃▆▁ |
+| 2 | <a href="https://github.com/tantaouibahaa"><img src="https://avatars.githubusercontent.com/u/89860338?s=48" width="24" height="24" alt=""></a> [tantaouibahaa](https://github.com/tantaouibahaa)<br><sub>ryver</sub> | **1 <sub>0.2%</sub>** | ▇▇▇▅▅▃▂▂▂▂▄█ |
 
 </details>
 

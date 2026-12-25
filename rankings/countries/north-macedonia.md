@@ -2,7 +2,7 @@
 
 100 ranked out of 4,749 developers who list North Macedonia on GitHub. Entry needs about 33 followers. Updated 2026-12-25.
 
-7 of the 8 people checked so far published commits co-authored with Claude in the past year.
+8 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/davorminchorov"><img src="https://avatars.githubusercontent.com/u/6518995?s=48" width="24" height="24" alt=""></a> [davorminchorov](https://github.com/davorminchorov)<br><sub>Davor Minchorov</sub> | **783** | 1,616 | 19d | +167% | 0 | 186 | 713 <sub>76.1%</sub> | ▁▁▂▂▁▂▂▂▃▃█▃ |
 | 7 | <a href="https://github.com/ivasilov"><img src="https://avatars.githubusercontent.com/u/568291?s=48" width="24" height="24" alt=""></a> [ivasilov](https://github.com/ivasilov)<br><sub>Ivan Vasilov</sub> | **775** | 1,159 | 7d | +28% | 513 | 81 | 195 <sub>11%</sub> | ▄▅▅▆▃▆▆▅▆█▇▇ |
 | 8 | <a href="https://github.com/oliverlaz"><img src="https://avatars.githubusercontent.com/u/843172?s=48" width="24" height="24" alt=""></a> [oliverlaz](https://github.com/oliverlaz)<br><sub>Oliver Lazoroski</sub> | **774** | 2,415 | 5d | +204% | 933 | 114 | 32 <sub>4.2%</sub> | ▂▂▂▃▂▃▃▃▃▃█▇ |
-| 9 | <a href="https://github.com/andrejsshell"><img src="https://avatars.githubusercontent.com/u/44305048?s=48" width="24" height="24" alt=""></a> [andrejsshell](https://github.com/andrejsshell)<br><sub>Andrej</sub> | **753** | 1,253 | 5d | +53% | 55 | 182 | · | ▃▃▄▄▃▅▃▆▅▆█▄ |
+| 9 | <a href="https://github.com/andrejsshell"><img src="https://avatars.githubusercontent.com/u/44305048?s=48" width="24" height="24" alt=""></a> [andrejsshell](https://github.com/andrejsshell)<br><sub>Andrej</sub> | **753** | 1,253 | 5d | +53% | 55 | 182 | unclear | ▃▃▄▄▃▅▃▆▅▆█▄ |
 | 10 | <a href="https://github.com/gdarko"><img src="https://avatars.githubusercontent.com/u/5760249?s=48" width="24" height="24" alt=""></a> [gdarko](https://github.com/gdarko)<br><sub>Darko Gjorgjijoski</sub> | **727** | 2,328 | 0d | -50% | 21 | 121 | · | ▂▃▂▆▂▃▄▅█▅▃▂ |
 | 11 | <a href="https://github.com/Nuri1977"><img src="https://avatars.githubusercontent.com/u/58023246?s=48" width="24" height="24" alt=""></a> [Nuri1977](https://github.com/Nuri1977)<br><sub>Nuri Lacka</sub> | **726** | 868 | 5d | +91% | 76 | 73 | · | ▄▃▃▂▃▄▃▃▃▄█▅ |
 | 12 | <a href="https://github.com/sradevski"><img src="https://avatars.githubusercontent.com/u/4820812?s=48" width="24" height="24" alt=""></a> [sradevski](https://github.com/sradevski)<br><sub>Stevche Radevski</sub> | **725** | 520 | 10d | +132% | 111 | 96 | · | ▂▃▂▂▂▃▂▃▄▂█▇ |

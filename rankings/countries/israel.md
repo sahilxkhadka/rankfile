@@ -2,7 +2,7 @@
 
 108 ranked out of 32,962 developers who list Israel on GitHub. Entry needs about 208 followers. Updated 2026-12-25.
 
-8 of the 8 people checked so far published commits co-authored with Claude in the past year.
+8 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/tontinton"><img src="https://avatars.githubusercontent.com/u/19514176?s=48" width="24" height="24" alt=""></a> [tontinton](https://github.com/tontinton)<br><sub>Tony Solomonik</sub> | **876** | 3,839 | 2d | -22% | 542 | 332 | 2 | ▃▅▇█▃▄▅▃▅▄▄▃ |
 | 7 | <a href="https://github.com/bennypowers"><img src="https://avatars.githubusercontent.com/u/1466420?s=48" width="24" height="24" alt=""></a> [bennypowers](https://github.com/bennypowers)<br><sub>Benny Powers</sub> | **872** | 4,326 | 14d | +194% | 193 | 333 | 1,021 <sub>37.8%</sub> | ▅▃▅█▄▅▃▁▃▄▇▄ |
 | 8 | <a href="https://github.com/alexander-akait"><img src="https://avatars.githubusercontent.com/u/4567934?s=48" width="24" height="24" alt=""></a> [alexander-akait](https://github.com/alexander-akait)<br><sub>Alexander Akait</sub> | **868** | 7,744 | 125d | +95% | 1,328 | 1,060 | 683 <sub>6.7%</sub> | ▁▃▄▃▃▃▃▃▇▆▇█ |
-| 9 | <a href="https://github.com/szabgab"><img src="https://avatars.githubusercontent.com/u/48833?s=48" width="24" height="24" alt=""></a> [szabgab](https://github.com/szabgab)<br><sub>Gábor Szabó</sub> | **865** | 5,333 | 139d | -1% | 12 | 740 | · | ▆█▅▆▇█▅▅▄▃▇▅ |
+| 9 | <a href="https://github.com/szabgab"><img src="https://avatars.githubusercontent.com/u/48833?s=48" width="24" height="24" alt=""></a> [szabgab](https://github.com/szabgab)<br><sub>Gábor Szabó</sub> | **865** | 5,333 | 139d | -1% | 12 | 740 | 0 | ▆█▅▆▇█▅▅▄▃▇▅ |
 | 10 | <a href="https://github.com/romange"><img src="https://avatars.githubusercontent.com/u/3674760?s=48" width="24" height="24" alt=""></a> [romange](https://github.com/romange)<br><sub>Roman Gershman</sub> | **862** | 1,886 | 24d | +126% | 745 | 1,080 | · | ▄▄▄▄▃▅▃▂▄▄█▅ |
 | 11 | <a href="https://github.com/ealush"><img src="https://avatars.githubusercontent.com/u/11255103?s=48" width="24" height="24" alt=""></a> [ealush](https://github.com/ealush)<br><sub>Evyatar Alush</sub> | **861** | 3,785 | 15d | +1,359% | 17 | 319 | · | ▁▁▁▁▁▁▁▁▂▂█▇ |
 | 12 | <a href="https://github.com/Michaelliv"><img src="https://avatars.githubusercontent.com/u/13676242?s=48" width="24" height="24" alt=""></a> [Michaelliv](https://github.com/Michaelliv)<br><sub>Michael</sub> | **842** | 3,481 | 74d | +42% | 9 | 313 | · | ▂▃▇█▄▅▄▅▅█▇▅ |
