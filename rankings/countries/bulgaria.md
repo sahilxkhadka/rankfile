@@ -2,7 +2,7 @@
 
 100 ranked out of 27,474 developers who list Bulgaria on GitHub. Entry needs about 187 followers. Updated 2026-12-25.
 
-5 of the 7 people checked so far published commits co-authored with Claude in the past year.
+5 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/ikawrakow"><img src="https://avatars.githubusercontent.com/u/48489457?s=48" width="24" height="24" alt=""></a> [ikawrakow](https://github.com/ikawrakow)<br><sub>Kawrakow</sub> | **866** | 2,026 | 26d | +66% | 833 | 419 | 0 | ▄▅▆▅▅▆▄▅▅▆█▇ |
 | 6 | <a href="https://github.com/zah"><img src="https://avatars.githubusercontent.com/u/175462?s=48" width="24" height="24" alt=""></a> [zah](https://github.com/zah) | **857** | 32,320 | 139d | +129% | 6 | 224 | 9,328 <sub>42.9%</sub> | ▁▂▁▃▃▄▃▃▅▆█▇ |
 | 7 | <a href="https://github.com/atodorov"><img src="https://avatars.githubusercontent.com/u/1002300?s=48" width="24" height="24" alt=""></a> [atodorov](https://github.com/atodorov)<br><sub>Alexander Todorov</sub> | **837** | 2,172 | 0d | +64% | 502 | 187 | 0 | ▃▄▄▄▃▅▄▂▄▂█▄ |
-| 8 | <a href="https://github.com/NikolaRHristov"><img src="https://avatars.githubusercontent.com/u/90222871?s=48" width="24" height="24" alt=""></a> [NikolaRHristov](https://github.com/NikolaRHristov)<br><sub>Nikola Hristov</sub> | **836** | 30,605 | 33d | +366% | 3 | 357 | · | ▁▂▁▂▂▃▁▂▂▂▂█ |
+| 8 | <a href="https://github.com/NikolaRHristov"><img src="https://avatars.githubusercontent.com/u/90222871?s=48" width="24" height="24" alt=""></a> [NikolaRHristov](https://github.com/NikolaRHristov)<br><sub>Nikola Hristov</sub> | **836** | 30,605 | 33d | +366% | 3 | 357 | 0 | ▁▂▁▂▂▃▁▂▂▂▂█ |
 | 9 | <a href="https://github.com/martin-g"><img src="https://avatars.githubusercontent.com/u/232002?s=48" width="24" height="24" alt=""></a> [martin-g](https://github.com/martin-g)<br><sub>Martin Grigorov</sub> | **833** | 1,396 | 0d | +18% | 767 | 313 | · | ▆█▇▇▇▇▃▂▆▅▅▃ |
 | 10 | <a href="https://github.com/petyosi"><img src="https://avatars.githubusercontent.com/u/13347?s=48" width="24" height="24" alt=""></a> [petyosi](https://github.com/petyosi)<br><sub>Petyo Ivanov</sub> | **816** | 1,159 | 60d | +129% | 50 | 419 | · | ▂▁▂▂▁▂▂▂▄▃█▄ |
 | 11 | <a href="https://github.com/braboj"><img src="https://avatars.githubusercontent.com/u/66906831?s=48" width="24" height="24" alt=""></a> [braboj](https://github.com/braboj)<br><sub>Branimir Georgiev</sub> | **812** | 10,000 | 0d | -63% | 6 | 443 | · | ▁▁▂▄▆▇▅▃█▃▃▁ |

@@ -2,7 +2,7 @@
 
 100 ranked out of 1,410 developers who list Botswana on GitHub. Entry needs about 9 followers. Updated 2026-12-25.
 
-3 of the 7 people checked so far published commits co-authored with Claude in the past year.
+4 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/the-dezeray"><img src="https://avatars.githubusercontent.com/u/146452474?s=48" width="24" height="24" alt=""></a> [the-dezeray](https://github.com/the-dezeray)<br><sub>Desiree Chingwaru</sub> | **537** | 313 | 5d | +26% | 0 | 33 | 1 <sub>0.4%</sub> | ▇▄▂▆▄▇▆▄▅▆▄█ |
 | 6 | <a href="https://github.com/WyvernPirate"><img src="https://avatars.githubusercontent.com/u/164012202?s=48" width="24" height="24" alt=""></a> [WyvernPirate](https://github.com/WyvernPirate)<br><sub>Phemelo Moloi</sub> | **525** | 360 | 0d | +18% | 5 | 35 | 1 <sub>0.3%</sub> | ▁▂▄▅▂▃▂▆▅▃█▂ |
 | 7 | <a href="https://github.com/kalungia"><img src="https://avatars.githubusercontent.com/u/85731451?s=48" width="24" height="24" alt=""></a> [kalungia](https://github.com/kalungia)<br><sub>Abraham Kalungi</sub> | **522** | 55 | 36d | +52% | 0 | 17 | 0 | ▂▂▄▄▄▃▃▃▅▃▄█ |
-| 8 | <a href="https://github.com/Batoli19"><img src="https://avatars.githubusercontent.com/u/166249151?s=48" width="24" height="24" alt=""></a> [Batoli19](https://github.com/Batoli19)<br><sub>future</sub> | **500** | 638 | 1d | +412% | 0 | 12 | · | ▁▁▁▁▂▂▂▁▂▂▄█ |
+| 8 | <a href="https://github.com/Batoli19"><img src="https://avatars.githubusercontent.com/u/166249151?s=48" width="24" height="24" alt=""></a> [Batoli19](https://github.com/Batoli19)<br><sub>future</sub> | **500** | 638 | 1d | +412% | 0 | 12 | 103 <sub>17.4%</sub> | ▁▁▁▁▂▂▂▁▂▂▄█ |
 | 9 | <a href="https://github.com/mrdiin"><img src="https://avatars.githubusercontent.com/u/57068426?s=48" width="24" height="24" alt=""></a> [mrdiin](https://github.com/mrdiin)<br><sub>Botshelo Brandon Tidimalo</sub> | **491** | 99 | 0d | -63% | 0 | 24 | · | ▂▂▂▂▁▄▄▆█▂▅▁ |
 | 10 | <a href="https://github.com/oarabilekoore"><img src="https://avatars.githubusercontent.com/u/153186345?s=48" width="24" height="24" alt=""></a> [oarabilekoore](https://github.com/oarabilekoore)<br><sub>Oarabile Koore</sub> | **451** | 851 | 1d | +865% | 1 | 25 | · | ▁▁▁▁▁▁▁▁▁▁█▂ |
 | 11 | <a href="https://github.com/TheZimbabweanKarabo"><img src="https://avatars.githubusercontent.com/u/227762879?s=48" width="24" height="24" alt=""></a> [TheZimbabweanKarabo](https://github.com/TheZimbabweanKarabo)<br><sub>Karabo Machanja</sub> | **434** | 494 | 0d | -3% | 0 | 18 | · | ▁▁▁▂█▅▃▂█▇▄▂ |
@@ -149,9 +149,10 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/mwmiller"><img src="https://avatars.githubusercontent.com/u/6280000?s=48" width="24" height="24" alt=""></a> [mwmiller](https://github.com/mwmiller)<br><sub>Matt Miller</sub> | **2 <sub>0.1%</sub>** | ██▃▁▁▁▄▆▅▆▅▄ |
-| 2 | <a href="https://github.com/the-dezeray"><img src="https://avatars.githubusercontent.com/u/146452474?s=48" width="24" height="24" alt=""></a> [the-dezeray](https://github.com/the-dezeray)<br><sub>Desiree Chingwaru</sub> | **1 <sub>0.4%</sub>** | ▇▄▂▆▄▇▆▄▅▆▄█ |
-| 3 | <a href="https://github.com/WyvernPirate"><img src="https://avatars.githubusercontent.com/u/164012202?s=48" width="24" height="24" alt=""></a> [WyvernPirate](https://github.com/WyvernPirate)<br><sub>Phemelo Moloi</sub> | **1 <sub>0.3%</sub>** | ▁▂▄▅▂▃▂▆▅▃█▂ |
+| 1 | <a href="https://github.com/Batoli19"><img src="https://avatars.githubusercontent.com/u/166249151?s=48" width="24" height="24" alt=""></a> [Batoli19](https://github.com/Batoli19)<br><sub>future</sub> | **103 <sub>17.4%</sub>** | ▁▁▁▁▂▂▂▁▂▂▄█ |
+| 2 | <a href="https://github.com/mwmiller"><img src="https://avatars.githubusercontent.com/u/6280000?s=48" width="24" height="24" alt=""></a> [mwmiller](https://github.com/mwmiller)<br><sub>Matt Miller</sub> | **2 <sub>0.1%</sub>** | ██▃▁▁▁▄▆▅▆▅▄ |
+| 3 | <a href="https://github.com/the-dezeray"><img src="https://avatars.githubusercontent.com/u/146452474?s=48" width="24" height="24" alt=""></a> [the-dezeray](https://github.com/the-dezeray)<br><sub>Desiree Chingwaru</sub> | **1 <sub>0.4%</sub>** | ▇▄▂▆▄▇▆▄▅▆▄█ |
+| 4 | <a href="https://github.com/WyvernPirate"><img src="https://avatars.githubusercontent.com/u/164012202?s=48" width="24" height="24" alt=""></a> [WyvernPirate](https://github.com/WyvernPirate)<br><sub>Phemelo Moloi</sub> | **1 <sub>0.3%</sub>** | ▁▂▄▅▂▃▂▆▅▃█▂ |
 
 </details>
 

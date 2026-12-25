@@ -2,7 +2,7 @@
 
 100 ranked out of 6,348 developers who list Cyprus on GitHub. Entry needs about 78 followers. Updated 2026-12-25.
 
-7 of the 7 people checked so far published commits co-authored with Claude in the past year.
+8 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/chromealex"><img src="https://avatars.githubusercontent.com/u/5654506?s=48" width="24" height="24" alt=""></a> [chromealex](https://github.com/chromealex)<br><sub>Alex Silaev</sub> | **776** | 18,547 | 19d | +22,781% | 0 | 214 | 2,925 <sub>14.6%</sub> | ▁▁▁▁▁▁▁▁▁▁█▄ |
 | 6 | <a href="https://github.com/sakno"><img src="https://avatars.githubusercontent.com/u/1043452?s=48" width="24" height="24" alt=""></a> [sakno](https://github.com/sakno)<br><sub>Roman Sakno</sub> | **762** | 3,255 | 0d | +64% | 125 | 109 | 9 <sub>0.4%</sub> | ▅▅▃▂▄▂▄▄▄▄█▆ |
 | 7 | <a href="https://github.com/lisachenko"><img src="https://avatars.githubusercontent.com/u/640114?s=48" width="24" height="24" alt=""></a> [lisachenko](https://github.com/lisachenko)<br><sub>Alexander Lisachenko</sub> | **759** | 2,505 | 1d | -40% | 112 | 359 | 220 <sub>15.2%</sub> | ▂▁▁▃▂▂▁█▅▃▅▁ |
-| 8 | <a href="https://github.com/MakisChristou"><img src="https://avatars.githubusercontent.com/u/39631552?s=48" width="24" height="24" alt=""></a> [MakisChristou](https://github.com/MakisChristou)<br><sub>Makis Christou</sub> | **748** | 743 | 66d | +299% | 133 | 83 | · | ▁▁▁▂▃▅▂▂▂▂▅█ |
+| 8 | <a href="https://github.com/MakisChristou"><img src="https://avatars.githubusercontent.com/u/39631552?s=48" width="24" height="24" alt=""></a> [MakisChristou](https://github.com/MakisChristou)<br><sub>Makis Christou</sub> | **748** | 743 | 66d | +299% | 133 | 83 | 1 <sub>0.2%</sub> | ▁▁▁▂▃▅▂▂▂▂▅█ |
 | 9 | <a href="https://github.com/gosom"><img src="https://avatars.githubusercontent.com/u/454718?s=48" width="24" height="24" alt=""></a> [gosom](https://github.com/gosom)<br><sub>Georgios Komninos</sub> | **743** | 331 | 1d | +22% | 10 | 296 | · | ▄▇▄▄▆▇▄▆█▆█▇ |
 | 10 | <a href="https://github.com/ei-grad"><img src="https://avatars.githubusercontent.com/u/78607?s=48" width="24" height="24" alt=""></a> [ei-grad](https://github.com/ei-grad)<br><sub>Andrew Grigorev</sub> | **739** | 1,258 | 12d | -22% | 1 | 126 | · | ▁▁▂▃█▄▄▆▂▂▂▅ |
 | 11 | <a href="https://github.com/VISTALL"><img src="https://avatars.githubusercontent.com/u/542934?s=48" width="24" height="24" alt=""></a> [VISTALL](https://github.com/VISTALL)<br><sub>Valery Semenchuk</sub> | **738** | 4,710 | 28d | +151% | 1 | 125 | · | ▂▃▃▄▂▃▃▃▃▅█▆ |
@@ -156,6 +156,7 @@
 | 5 | <a href="https://github.com/FZambia"><img src="https://avatars.githubusercontent.com/u/1196565?s=48" width="24" height="24" alt=""></a> [FZambia](https://github.com/FZambia)<br><sub>Alexander Emelin</sub> | **25 <sub>1%</sub>** | ▂▁▂▁▂▃▃▃█▇█▄ |
 | 6 | <a href="https://github.com/sakno"><img src="https://avatars.githubusercontent.com/u/1043452?s=48" width="24" height="24" alt=""></a> [sakno](https://github.com/sakno)<br><sub>Roman Sakno</sub> | **9 <sub>0.4%</sub>** | ▅▅▃▂▄▂▄▄▄▄█▆ |
 | 7 | <a href="https://github.com/zloirock"><img src="https://avatars.githubusercontent.com/u/2213682?s=48" width="24" height="24" alt=""></a> [zloirock](https://github.com/zloirock)<br><sub>Denis Pushkarev</sub> | **2 <sub>0.1%</sub>** | ▂▄▃▂▁▁▂▂▁▂▇█ |
+| 8 | <a href="https://github.com/MakisChristou"><img src="https://avatars.githubusercontent.com/u/39631552?s=48" width="24" height="24" alt=""></a> [MakisChristou](https://github.com/MakisChristou)<br><sub>Makis Christou</sub> | **1 <sub>0.2%</sub>** | ▁▁▁▂▃▅▂▂▂▂▅█ |
 
 </details>
 

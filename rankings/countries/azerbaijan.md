@@ -2,7 +2,7 @@
 
 100 ranked out of 9,649 developers who list Azerbaijan on GitHub. Entry needs about 85 followers. Updated 2026-12-25.
 
-3 of the 7 people checked so far published commits co-authored with Claude in the past year.
+4 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/serkanalgur"><img src="https://avatars.githubusercontent.com/u/353690?s=48" width="24" height="24" alt=""></a> [serkanalgur](https://github.com/serkanalgur)<br><sub>Serkan Algur</sub> | **744** | 962 | 5d | -51% | 0 | 102 | 0 | ▁▂▂▂▂▂▂▇█▃▄▃ |
 | 6 | <a href="https://github.com/kamranbekirovyz"><img src="https://avatars.githubusercontent.com/u/59581562?s=48" width="24" height="24" alt=""></a> [kamranbekirovyz](https://github.com/kamranbekirovyz)<br><sub>Kamran Bekirov</sub> | **731** | 1,009 | 2d | -3% | 2 | 431 | 0 | ▆█▇▆▄▅▆▆▅▂▇▇ |
 | 7 | <a href="https://github.com/abdullaabdullazade"><img src="https://avatars.githubusercontent.com/u/89068450?s=48" width="24" height="24" alt=""></a> [abdullaabdullazade](https://github.com/abdullaabdullazade)<br><sub>Abdulla Abdullazade</sub> | **719** | 1,007 | 44d | +23% | 1 | 113 | 1 <sub>0.1%</sub> | ▁▂▁▁▂█▃▄▄▃▄▅ |
-| 8 | <a href="https://github.com/huseynovvusal"><img src="https://avatars.githubusercontent.com/u/87518350?s=48" width="24" height="24" alt=""></a> [huseynovvusal](https://github.com/huseynovvusal)<br><sub>Vusal Huseynov</sub> | **719** | 311 | 1d | -31% | 46 | 188 | · | ▂▂▃▃▂▃▂▃█▃▄▄ |
+| 8 | <a href="https://github.com/huseynovvusal"><img src="https://avatars.githubusercontent.com/u/87518350?s=48" width="24" height="24" alt=""></a> [huseynovvusal](https://github.com/huseynovvusal)<br><sub>Vusal Huseynov</sub> | **719** | 311 | 1d | -31% | 46 | 188 | 23 <sub>11.5%</sub> | ▂▂▃▃▂▃▂▃█▃▄▄ |
 | 9 | <a href="https://github.com/mearashadowfax"><img src="https://avatars.githubusercontent.com/u/125820963?s=48" width="24" height="24" alt=""></a> [mearashadowfax](https://github.com/mearashadowfax)<br><sub>Emil Gulamov</sub> | **719** | 989 | 0d | +54% | 0 | 119 | · | ▃▃▃▃▃▃▄▃▇▅▇█ |
 | 10 | <a href="https://github.com/anaraydinli55"><img src="https://avatars.githubusercontent.com/u/109851305?s=48" width="24" height="24" alt=""></a> [anaraydinli55](https://github.com/anaraydinli55)<br><sub>Anar Aydinli</sub> | **679** | 4,005 | 0d | -52% | 0 | 87 | · | █▄▃▇▃▄▃▃▃▂▂▂ |
 | 11 | <a href="https://github.com/MuradIsazade777"><img src="https://avatars.githubusercontent.com/u/202436042?s=48" width="24" height="24" alt=""></a> [MuradIsazade777](https://github.com/MuradIsazade777)<br><sub>Murad </sub> | **669** | 579 | 1d | -8% | 0 | 535 | · | ▄█▄▄▄▃▃▂▃▂▃▂ |
@@ -151,7 +151,8 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=48" width="24" height="24" alt=""></a> [martian56](https://github.com/martian56)<br><sub>Martian</sub> | **1,172 <sub>11.4%</sub>** | ▁▁▁▄▃█▅▃▇▄▅▆ |
 | 2 | <a href="https://github.com/nazarli-shabnam"><img src="https://avatars.githubusercontent.com/u/193402395?s=48" width="24" height="24" alt=""></a> [nazarli-shabnam](https://github.com/nazarli-shabnam)<br><sub>Shabnam</sub> | **51 <sub>0.9%</sub>** | ▁▂▁▃▃▄▅▄▄▄█▇ |
-| 3 | <a href="https://github.com/abdullaabdullazade"><img src="https://avatars.githubusercontent.com/u/89068450?s=48" width="24" height="24" alt=""></a> [abdullaabdullazade](https://github.com/abdullaabdullazade)<br><sub>Abdulla Abdullazade</sub> | **1 <sub>0.1%</sub>** | ▁▂▁▁▂█▃▄▄▃▄▅ |
+| 3 | <a href="https://github.com/huseynovvusal"><img src="https://avatars.githubusercontent.com/u/87518350?s=48" width="24" height="24" alt=""></a> [huseynovvusal](https://github.com/huseynovvusal)<br><sub>Vusal Huseynov</sub> | **23 <sub>11.5%</sub>** | ▂▂▃▃▂▃▂▃█▃▄▄ |
+| 4 | <a href="https://github.com/abdullaabdullazade"><img src="https://avatars.githubusercontent.com/u/89068450?s=48" width="24" height="24" alt=""></a> [abdullaabdullazade](https://github.com/abdullaabdullazade)<br><sub>Abdulla Abdullazade</sub> | **1 <sub>0.1%</sub>** | ▁▂▁▁▂█▃▄▄▃▄▅ |
 
 </details>
 

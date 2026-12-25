@@ -2,7 +2,7 @@
 
 100 ranked out of 7,656 developers who list Bolivia on GitHub. Entry needs about 33 followers. Updated 2026-12-25.
 
-3 of the 7 people checked so far published commits co-authored with Claude in the past year.
+4 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/samuelloza"><img src="https://avatars.githubusercontent.com/u/4775012?s=48" width="24" height="24" alt=""></a> [samuelloza](https://github.com/samuelloza)<br><sub>Samuel Loza Ramirez</sub> | **708** | 1,502 | 5d | +67% | 0 | 53 | 0 | ▂▁▂▂▃▄▃▆▆█▇▇ |
 | 6 | <a href="https://github.com/ospfranco"><img src="https://avatars.githubusercontent.com/u/1634213?s=48" width="24" height="24" alt=""></a> [ospfranco](https://github.com/ospfranco)<br><sub>Oscar Franco</sub> | **695** | 725 | 3d | -52% | 5 | 582 | 16 <sub>2.7%</sub> | ▃▅▄█▆▅▄▅▃▂▂▂ |
 | 7 | <a href="https://github.com/AndyIbanez"><img src="https://avatars.githubusercontent.com/u/892112?s=48" width="24" height="24" alt=""></a> [AndyIbanez](https://github.com/AndyIbanez)<br><sub>Andy Ibanez</sub> | **660** | 25,437 | 370d | -3% | 0 | 140 | 0 | ▆█▆█▇█▇▆▇▆▇▇ |
-| 8 | <a href="https://github.com/stanlee321"><img src="https://avatars.githubusercontent.com/u/7696948?s=48" width="24" height="24" alt=""></a> [stanlee321](https://github.com/stanlee321)<br><sub>Stanley Salvatierra</sub> | **633** | 228 | 0d | +135% | 3 | 54 | · | ▁▂▂▃▃▃▂▃▅█▇▄ |
+| 8 | <a href="https://github.com/stanlee321"><img src="https://avatars.githubusercontent.com/u/7696948?s=48" width="24" height="24" alt=""></a> [stanlee321](https://github.com/stanlee321)<br><sub>Stanley Salvatierra</sub> | **633** | 228 | 0d | +135% | 3 | 54 | 130 <sub>65.7%</sub> | ▁▂▂▃▃▃▂▃▅█▇▄ |
 | 9 | <a href="https://github.com/carlos-olivera"><img src="https://avatars.githubusercontent.com/u/1182541?s=48" width="24" height="24" alt=""></a> [carlos-olivera](https://github.com/carlos-olivera)<br><sub>Carlos Olivera Terrazas</sub> | **627** | 312 | 5d | +33% | 37 | 46 | · | ▂▄▂▂▃▂▃▆▅▄█▅ |
 | 10 | <a href="https://github.com/FernandoVCG33"><img src="https://avatars.githubusercontent.com/u/197964541?s=48" width="24" height="24" alt=""></a> [FernandoVCG33](https://github.com/FernandoVCG33)<br><sub>Fernando Vidal Catacora Gonzales</sub> | **627** | 667 | 0d | -29% | 0 | 66 | · | █▇▃▂▂▂▂▂▂▂▂▁ |
 | 11 | <a href="https://github.com/mauforonda"><img src="https://avatars.githubusercontent.com/u/4010711?s=48" width="24" height="24" alt=""></a> [mauforonda](https://github.com/mauforonda)<br><sub>Mau Foronda</sub> | **620** | 546 | 22d | -2% | 0 | 120 | · | ▆▇▂▆▆▇▄▆█▅█▅ |
@@ -151,7 +151,8 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ggonzalez94"><img src="https://avatars.githubusercontent.com/u/17907743?s=48" width="24" height="24" alt=""></a> [ggonzalez94](https://github.com/ggonzalez94)<br><sub>Gustavo Gonzalez</sub> | **427 <sub>52.2%</sub>** | ▂▂▄▄▄▄▃▂▃▃▇█ |
 | 2 | <a href="https://github.com/nicobytes"><img src="https://avatars.githubusercontent.com/u/7611944?s=48" width="24" height="24" alt=""></a> [nicobytes](https://github.com/nicobytes)<br><sub>Nicolas Molina Monroy</sub> | **238 <sub>27.1%</sub>** | ▂▃▃▃▃▄▄▃█▅▅▆ |
-| 3 | <a href="https://github.com/ospfranco"><img src="https://avatars.githubusercontent.com/u/1634213?s=48" width="24" height="24" alt=""></a> [ospfranco](https://github.com/ospfranco)<br><sub>Oscar Franco</sub> | **16 <sub>2.7%</sub>** | ▃▅▄█▆▅▄▅▃▂▂▂ |
+| 3 | <a href="https://github.com/stanlee321"><img src="https://avatars.githubusercontent.com/u/7696948?s=48" width="24" height="24" alt=""></a> [stanlee321](https://github.com/stanlee321)<br><sub>Stanley Salvatierra</sub> | **130 <sub>65.7%</sub>** | ▁▂▂▃▃▃▂▃▅█▇▄ |
+| 4 | <a href="https://github.com/ospfranco"><img src="https://avatars.githubusercontent.com/u/1634213?s=48" width="24" height="24" alt=""></a> [ospfranco](https://github.com/ospfranco)<br><sub>Oscar Franco</sub> | **16 <sub>2.7%</sub>** | ▃▅▄█▆▅▄▅▃▂▂▂ |
 
 </details>
 

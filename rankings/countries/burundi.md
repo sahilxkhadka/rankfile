@@ -2,7 +2,7 @@
 
 100 ranked out of 721 developers who list Burundi on GitHub. Entry needs about 8 followers. Updated 2026-12-25.
 
-2 of the 7 people checked so far published commits co-authored with Claude in the past year.
+2 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/allyelvis"><img src="https://avatars.githubusercontent.com/u/155692151?s=48" width="24" height="24" alt=""></a> [allyelvis](https://github.com/allyelvis)<br><sub>Ally Elvis Nzeyimana</sub> | **517** | 509 | 0d | -32% | 0 | 16 | 0 | ▆█▂▂▁▁▁▁▁▁▁▁ |
 | 6 | <a href="https://github.com/Advaxe"><img src="https://avatars.githubusercontent.com/u/105533385?s=48" width="24" height="24" alt=""></a> [Advaxe](https://github.com/Advaxe)<br><sub>Advaxe Ndayisenga</sub> | **473** | 3,178 | 0d | -48% | 0 | 18 | 0 | ▁▁▂▅▂█▂▂▇▃▃▁ |
 | 7 | <a href="https://github.com/AlexandervonWu"><img src="https://avatars.githubusercontent.com/u/44125342?s=48" width="24" height="24" alt=""></a> [AlexandervonWu](https://github.com/AlexandervonWu)<br><sub>Guanxuan Wu</sub> | **452** | 464 | 0d | +99% | 0 | 15 | 2 <sub>0.4%</sub> | ▁▃▃▃▂▃▂▄▃█▅▄ |
-| 8 | <a href="https://github.com/blasius"><img src="https://avatars.githubusercontent.com/u/14139534?s=48" width="24" height="24" alt=""></a> [blasius](https://github.com/blasius)<br><sub>Blaise NDUWIMANA</sub> | **449** | 623 | 1d | -8% | 0 | 99 | · | ▂▃▂▁▂█▂▄▂▃▂▂ |
+| 8 | <a href="https://github.com/blasius"><img src="https://avatars.githubusercontent.com/u/14139534?s=48" width="24" height="24" alt=""></a> [blasius](https://github.com/blasius)<br><sub>Blaise NDUWIMANA</sub> | **449** | 623 | 1d | -8% | 0 | 99 | 0 | ▂▃▂▁▂█▂▄▂▃▂▂ |
 | 9 | <a href="https://github.com/sagintel"><img src="https://avatars.githubusercontent.com/u/70371441?s=48" width="24" height="24" alt=""></a> [sagintel](https://github.com/sagintel) | **449** | 85 | 0d | +43% | 0 | 11 | · | ▃█▄▂▂▂▁▁▁▂▁▁ |
 | 10 | <a href="https://github.com/sgenlecroyant"><img src="https://avatars.githubusercontent.com/u/77142775?s=48" width="24" height="24" alt=""></a> [sgenlecroyant](https://github.com/sgenlecroyant)<br><sub>Franck Nsabimana</sub> | **413** | 74 | 0d | +278% | 0 | 9 | · | ▁▂▁▂▃▂▁▂▃▅▆█ |
 | 11 | <a href="https://github.com/Dylan-io"><img src="https://avatars.githubusercontent.com/u/270315390?s=48" width="24" height="24" alt=""></a> [Dylan-io](https://github.com/Dylan-io)<br><sub>Ardy Dylan</sub> | **411** | 1,043 | 0d | +315% | 0 | 10 | · | ▁▁▁▁▁▁▁▁▃▅█▃ |

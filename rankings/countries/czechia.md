@@ -2,7 +2,7 @@
 
 100 ranked out of 37,740 developers who list Czechia on GitHub. Entry needs about 298 followers. Updated 2026-12-25.
 
-5 of the 7 people checked so far published commits co-authored with Claude in the past year.
+5 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/kvaps"><img src="https://avatars.githubusercontent.com/u/7556217?s=48" width="24" height="24" alt=""></a> [kvaps](https://github.com/kvaps)<br><sub>Andrei Kvapil</sub> | **907** | 8,208 | 12d | +1% | 596 | 658 | 3,026 <sub>37.2%</sub> | ▅▇▄▄▇▆█▅▆▄█▇ |
 | 6 | <a href="https://github.com/Stranger6667"><img src="https://avatars.githubusercontent.com/u/1236561?s=48" width="24" height="24" alt=""></a> [Stranger6667](https://github.com/Stranger6667)<br><sub>Dmitry Dygalo</sub> | **898** | 11,177 | 132d | +200% | 53 | 332 | 1 | ▂▂▂▂▃▂▂▃▄▇▇█ |
 | 7 | <a href="https://github.com/ducha-aiki"><img src="https://avatars.githubusercontent.com/u/4803565?s=48" width="24" height="24" alt=""></a> [ducha-aiki](https://github.com/ducha-aiki)<br><sub>Dmytro Mishkin</sub> | **897** | 5,104 | 4d | +92% | 1,536 | 906 | 523 <sub>48.8%</sub> | ▁▁▁▂▂▁▂▃▆█▆▃ |
-| 8 | <a href="https://github.com/nijel"><img src="https://avatars.githubusercontent.com/u/212189?s=48" width="24" height="24" alt=""></a> [nijel](https://github.com/nijel)<br><sub>Michal Čihař</sub> | **878** | 11,246 | 0d | +64% | 220 | 478 | · | ▃▅▄▆▄▅▄▅▅▆█▇ |
+| 8 | <a href="https://github.com/nijel"><img src="https://avatars.githubusercontent.com/u/212189?s=48" width="24" height="24" alt=""></a> [nijel](https://github.com/nijel)<br><sub>Michal Čihař</sub> | **878** | 11,246 | 0d | +64% | 220 | 478 | 0 | ▃▅▄▆▄▅▄▅▅▆█▇ |
 | 9 | <a href="https://github.com/Crauzer"><img src="https://avatars.githubusercontent.com/u/18646077?s=48" width="24" height="24" alt=""></a> [Crauzer](https://github.com/Crauzer) | **871** | 4,756 | 10d | +8% | 87 | 299 | · | ▂▂▂▂▁▁▂▂█▅▆▂ |
 | 10 | <a href="https://github.com/ondrejmirtes"><img src="https://avatars.githubusercontent.com/u/104888?s=48" width="24" height="24" alt=""></a> [ondrejmirtes](https://github.com/ondrejmirtes)<br><sub>Ondřej Mirtes</sub> | **868** | 6,577 | 0d | +90% | 201 | 849 | · | ▁▃▂▂▂▂▂▂▅▂█▄ |
 | 11 | <a href="https://github.com/vonovak"><img src="https://avatars.githubusercontent.com/u/1566403?s=48" width="24" height="24" alt=""></a> [vonovak](https://github.com/vonovak)<br><sub>Vojtech Novak</sub> | **865** | 2,052 | 2d | +153% | 367 | 831 | · | ▂▃▄▄▃▂▁▃▄▄█▅ |

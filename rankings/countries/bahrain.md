@@ -2,7 +2,7 @@
 
 100 ranked out of 1,980 developers who list Bahrain on GitHub. Entry needs about 11 followers. Updated 2026-12-25.
 
-6 of the 7 people checked so far published commits co-authored with Claude in the past year.
+6 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/nasoooor29"><img src="https://avatars.githubusercontent.com/u/62251201?s=48" width="24" height="24" alt=""></a> [nasoooor29](https://github.com/nasoooor29)<br><sub>Naser Hussain</sub> | **659** | 765 | 2d | +14% | 5 | 21 | 0 | ▃▃▂▃▄▅▄▄▃▂▂█ |
 | 6 | <a href="https://github.com/xCuzSkillz"><img src="https://avatars.githubusercontent.com/u/56883100?s=48" width="24" height="24" alt=""></a> [xCuzSkillz](https://github.com/xCuzSkillz)<br><sub>Ali M.</sub> | **657** | 293 | 64d | +25% | 11 | 61 | 23 <sub>11%</sub> | ▂▂▂▁▁▂▃▅█▅▆█ |
 | 7 | <a href="https://github.com/ExTBH"><img src="https://avatars.githubusercontent.com/u/84900328?s=48" width="24" height="24" alt=""></a> [ExTBH](https://github.com/ExTBH)<br><sub>Natheer Radhi</sub> | **653** | 169 | 13d | +265% | 0 | 108 | 57 <sub>42.5%</sub> | ▃▂▂▃▂▃▂▂▂▄█▄ |
-| 8 | <a href="https://github.com/fatema-maitham"><img src="https://avatars.githubusercontent.com/u/214379854?s=48" width="24" height="24" alt=""></a> [fatema-maitham](https://github.com/fatema-maitham)<br><sub>Fatema Maitham</sub> | **647** | 2,668 | 0d | -13% | 0 | 32 | · | ▁▁▂▄██▂▃▆█▁▁ |
+| 8 | <a href="https://github.com/fatema-maitham"><img src="https://avatars.githubusercontent.com/u/214379854?s=48" width="24" height="24" alt=""></a> [fatema-maitham](https://github.com/fatema-maitham)<br><sub>Fatema Maitham</sub> | **647** | 2,668 | 0d | -13% | 0 | 32 | 0 | ▁▁▂▄██▂▃▆█▁▁ |
 | 9 | <a href="https://github.com/Kwaddo"><img src="https://avatars.githubusercontent.com/u/139044444?s=48" width="24" height="24" alt=""></a> [Kwaddo](https://github.com/Kwaddo)<br><sub>Quad</sub> | **633** | 961 | 0d | +71% | 1 | 13 | · | ▁▁▂▁▁▃▃▂▆▆█▃ |
 | 10 | <a href="https://github.com/eslam-allam"><img src="https://avatars.githubusercontent.com/u/86079760?s=48" width="24" height="24" alt=""></a> [eslam-allam](https://github.com/eslam-allam)<br><sub>Eslam Allam</sub> | **598** | 783 | 0d | +404% | 0 | 12 | · | ▂▂▂▅▄▃▂▂▁▃█▁ |
 | 11 | <a href="https://github.com/halalgami"><img src="https://avatars.githubusercontent.com/u/136950?s=48" width="24" height="24" alt=""></a> [halalgami](https://github.com/halalgami)<br><sub>Algam</sub> | **579** | 330 | 1d | +114% | 0 | 15 | · | ▁▁▁▂▂▂▃▂▅▆█▄ |

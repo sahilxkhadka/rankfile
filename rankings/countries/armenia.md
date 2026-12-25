@@ -2,7 +2,7 @@
 
 100 ranked out of 8,886 developers who list Armenia on GitHub. Entry needs about 72 followers. Updated 2026-12-25.
 
-4 of the 7 people checked so far published commits co-authored with Claude in the past year.
+5 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/0xF6"><img src="https://avatars.githubusercontent.com/u/13326808?s=48" width="24" height="24" alt=""></a> [0xF6](https://github.com/0xF6)<br><sub>Yuuki Wesp</sub> | **821** | 4,887 | 96d | +297% | 16 | 170 | 186 <sub>4.7%</sub> | ▂▂▁▂▂▃▂▂▃▂██ |
 | 6 | <a href="https://github.com/wKich"><img src="https://avatars.githubusercontent.com/u/6397708?s=48" width="24" height="24" alt=""></a> [wKich](https://github.com/wKich)<br><sub>Dmitriy Lazarev</sub> | **799** | 9,739 | 2d | -91% | 6 | 86 | 631 <sub>6.9%</sub> | ▁▁▂▄▃▆▄▅█▂▂▁ |
 | 7 | <a href="https://github.com/igrishaev"><img src="https://avatars.githubusercontent.com/u/1059232?s=48" width="24" height="24" alt=""></a> [igrishaev](https://github.com/igrishaev)<br><sub>Ivan Grishaev</sub> | **752** | 1,280 | 12d | +82% | 1 | 254 | 0 | ▄█▅▂▃▂▃▃▃▅▅▃ |
-| 8 | <a href="https://github.com/ArtyomVancyan"><img src="https://avatars.githubusercontent.com/u/44609997?s=48" width="24" height="24" alt=""></a> [ArtyomVancyan](https://github.com/ArtyomVancyan)<br><sub>Artyom Vancyan</sub> | **751** | 2,290 | 192d | +477% | 0 | 78 | · | ▁▂▃▂▂▂▂▂▂█▅▂ |
+| 8 | <a href="https://github.com/ArtyomVancyan"><img src="https://avatars.githubusercontent.com/u/44609997?s=48" width="24" height="24" alt=""></a> [ArtyomVancyan](https://github.com/ArtyomVancyan)<br><sub>Artyom Vancyan</sub> | **751** | 2,290 | 192d | +477% | 0 | 78 | 732 <sub>51.5%</sub> | ▁▂▃▂▂▂▂▂▂█▅▂ |
 | 9 | <a href="https://github.com/Kaaveh"><img src="https://avatars.githubusercontent.com/u/39463024?s=48" width="24" height="24" alt=""></a> [Kaaveh](https://github.com/Kaaveh)<br><sub>Kaaveh Mohamedi</sub> | **749** | 728 | 37d | +168% | 9 | 247 | · | ▁▁▁▁▁▂▃▂▃▂█▇ |
 | 10 | <a href="https://github.com/karpetrosyan"><img src="https://avatars.githubusercontent.com/u/92274156?s=48" width="24" height="24" alt=""></a> [karpetrosyan](https://github.com/karpetrosyan)<br><sub>Kar Petrosyan</sub> | **740** | 793 | 21d | +77% | 45 | 97 | · | ▅▃▂▄▃▅▃▆▅███ |
 | 11 | <a href="https://github.com/olsh"><img src="https://avatars.githubusercontent.com/u/3613592?s=48" width="24" height="24" alt=""></a> [olsh](https://github.com/olsh)<br><sub>Oleg Shevchenko</sub> | **738** | 571 | 171d | +83% | 4 | 87 | · | ▂▂▂▅▃▃▄▄▆▆██ |
@@ -150,8 +150,9 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ivbeg"><img src="https://avatars.githubusercontent.com/u/203209?s=48" width="24" height="24" alt=""></a> [ivbeg](https://github.com/ivbeg)<br><sub>Ivan Begtin</sub> | **2,095 <sub>50%</sub>** | ▁▁▁▁▁▁▁▁▁▃█▅ |
-| 2 | <a href="https://github.com/wKich"><img src="https://avatars.githubusercontent.com/u/6397708?s=48" width="24" height="24" alt=""></a> [wKich](https://github.com/wKich)<br><sub>Dmitriy Lazarev</sub> | **631 <sub>6.9%</sub>** | ▁▁▂▄▃▆▄▅█▂▂▁ |
-| 3 | <a href="https://github.com/0xF6"><img src="https://avatars.githubusercontent.com/u/13326808?s=48" width="24" height="24" alt=""></a> [0xF6](https://github.com/0xF6)<br><sub>Yuuki Wesp</sub> | **186 <sub>4.7%</sub>** | ▂▂▁▂▂▃▂▂▃▂██ |
+| 2 | <a href="https://github.com/ArtyomVancyan"><img src="https://avatars.githubusercontent.com/u/44609997?s=48" width="24" height="24" alt=""></a> [ArtyomVancyan](https://github.com/ArtyomVancyan)<br><sub>Artyom Vancyan</sub> | **732 <sub>51.5%</sub>** | ▁▂▃▂▂▂▂▂▂█▅▂ |
+| 3 | <a href="https://github.com/wKich"><img src="https://avatars.githubusercontent.com/u/6397708?s=48" width="24" height="24" alt=""></a> [wKich](https://github.com/wKich)<br><sub>Dmitriy Lazarev</sub> | **631 <sub>6.9%</sub>** | ▁▁▂▄▃▆▄▅█▂▂▁ |
+| 4 | <a href="https://github.com/0xF6"><img src="https://avatars.githubusercontent.com/u/13326808?s=48" width="24" height="24" alt=""></a> [0xF6](https://github.com/0xF6)<br><sub>Yuuki Wesp</sub> | **186 <sub>4.7%</sub>** | ▂▂▁▂▂▃▂▂▃▂██ |
 
 </details>
 

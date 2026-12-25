@@ -2,7 +2,7 @@
 
 100 ranked out of 6,346 developers who list Angola on GitHub. Entry needs about 52 followers. Updated 2026-12-25.
 
-2 of the 7 people checked so far published commits co-authored with Claude in the past year.
+3 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/jedin01"><img src="https://avatars.githubusercontent.com/u/147453866?s=48" width="24" height="24" alt=""></a> [jedin01](https://github.com/jedin01)<br><sub>Abner Lourenço</sub> | **608** | 417 | 0d | +1,329% | 1 | 55 | 2 <sub>0.8%</sub> | ▂▂▁▁▁▂▁▂▁█▇█ |
 | 6 | <a href="https://github.com/Keybachira"><img src="https://avatars.githubusercontent.com/u/189608125?s=48" width="24" height="24" alt=""></a> [Keybachira](https://github.com/Keybachira)<br><sub>Aquiles&#95;Bachira</sub> | **601** | 5,662 | 11d | +1,885% | 1 | 55 | 0 | ▁▁▁▁▁▁▁▁▁▁█▅ |
 | 7 | <a href="https://github.com/CesaltinoFelix"><img src="https://avatars.githubusercontent.com/u/65049617?s=48" width="24" height="24" alt=""></a> [CesaltinoFelix](https://github.com/CesaltinoFelix)<br><sub>Cesaltino Félix</sub> | **573** | 154 | 11d | +47% | 0 | 97 | 0 | ▃▃▂▂▁▂▃▄▄▂▄█ |
-| 8 | <a href="https://github.com/ithustle"><img src="https://avatars.githubusercontent.com/u/5114680?s=48" width="24" height="24" alt=""></a> [ithustle](https://github.com/ithustle)<br><sub>Célio Garcia</sub> | **570** | 116 | 12d | +157% | 0 | 63 | · | ▁▂▂▃▂▄▃▃▁▃█▅ |
+| 8 | <a href="https://github.com/ithustle"><img src="https://avatars.githubusercontent.com/u/5114680?s=48" width="24" height="24" alt=""></a> [ithustle](https://github.com/ithustle)<br><sub>Célio Garcia</sub> | **570** | 116 | 12d | +157% | 0 | 63 | 29 <sub>37.2%</sub> | ▁▂▂▃▂▄▃▃▁▃█▅ |
 | 9 | <a href="https://github.com/efeeseao"><img src="https://avatars.githubusercontent.com/u/39916301?s=48" width="24" height="24" alt=""></a> [efeeseao](https://github.com/efeeseao)<br><sub>Fernando dos Santos</sub> | **550** | 368 | 4d | +215% | 0 | 78 | · | ▁▁▂▃▂▂▁▁▃▃▂█ |
 | 10 | <a href="https://github.com/antonio-nicolau"><img src="https://avatars.githubusercontent.com/u/67912928?s=48" width="24" height="24" alt=""></a> [antonio-nicolau](https://github.com/antonio-nicolau)<br><sub>António Nicolau</sub> | **533** | 105 | 9d | +234% | 0 | 57 | · | ▂▂▂▂▂▂▃▂▂▂▇█ |
 | 11 | <a href="https://github.com/ortizdavid"><img src="https://avatars.githubusercontent.com/u/70776057?s=48" width="24" height="24" alt=""></a> [ortizdavid](https://github.com/ortizdavid)<br><sub>Ortiz David</sub> | **527** | 502 | 0d | +35% | 0 | 66 | · | ▂▄▅▆▂▃▂▃▆█▃▃ |
@@ -149,8 +149,9 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/jedin01"><img src="https://avatars.githubusercontent.com/u/147453866?s=48" width="24" height="24" alt=""></a> [jedin01](https://github.com/jedin01)<br><sub>Abner Lourenço</sub> | **2 <sub>0.8%</sub>** | ▂▂▁▁▁▂▁▂▁█▇█ |
-| 2 | <a href="https://github.com/noejunior299"><img src="https://avatars.githubusercontent.com/u/153394025?s=48" width="24" height="24" alt=""></a> [noejunior299](https://github.com/noejunior299)<br><sub>Noé Idagi</sub> | **1 <sub>0.3%</sub>** | ▁▁▁▁▁▁▁▁▁▁▂█ |
+| 1 | <a href="https://github.com/ithustle"><img src="https://avatars.githubusercontent.com/u/5114680?s=48" width="24" height="24" alt=""></a> [ithustle](https://github.com/ithustle)<br><sub>Célio Garcia</sub> | **29 <sub>37.2%</sub>** | ▁▂▂▃▂▄▃▃▁▃█▅ |
+| 2 | <a href="https://github.com/jedin01"><img src="https://avatars.githubusercontent.com/u/147453866?s=48" width="24" height="24" alt=""></a> [jedin01](https://github.com/jedin01)<br><sub>Abner Lourenço</sub> | **2 <sub>0.8%</sub>** | ▂▂▁▁▁▂▁▂▁█▇█ |
+| 3 | <a href="https://github.com/noejunior299"><img src="https://avatars.githubusercontent.com/u/153394025?s=48" width="24" height="24" alt=""></a> [noejunior299](https://github.com/noejunior299)<br><sub>Noé Idagi</sub> | **1 <sub>0.3%</sub>** | ▁▁▁▁▁▁▁▁▁▁▂█ |
 
 </details>
 

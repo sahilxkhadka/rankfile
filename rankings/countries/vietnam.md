@@ -2,7 +2,7 @@
 
 104 ranked out of 96,210 developers who list Vietnam on GitHub. Entry needs about 308 followers. Updated 2026-12-25.
 
-6 of the 6 people checked so far published commits co-authored with Claude in the past year.
+7 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/hoangsvit"><img src="https://avatars.githubusercontent.com/u/11882322?s=48" width="24" height="24" alt=""></a> [hoangsvit](https://github.com/hoangsvit)<br><sub>David Nguyen</sub> | **902** | 87,788 | 370d | +52% | 37 | 431 | 60 <sub>0.1%</sub> | ██▆▇▃▄▃▄▃▄▇▃ |
 | 5 | <a href="https://github.com/hoangvu12"><img src="https://avatars.githubusercontent.com/u/68330291?s=48" width="24" height="24" alt=""></a> [hoangvu12](https://github.com/hoangvu12)<br><sub>Vu Nguyen</sub> | **894** | 9,971 | 55d | +715% | 0 | 385 | 120 <sub>1.6%</sub> | ▁▁▂▁▁▁▂▁▂▅▅█ |
 | 6 | <a href="https://github.com/ncdai"><img src="https://avatars.githubusercontent.com/u/10192821?s=48" width="24" height="24" alt=""></a> [ncdai](https://github.com/ncdai)<br><sub>Chánh Đại</sub> | **892** | 4,467 | 3d | -26% | 6 | 834 | unclear | ▄▆██▆█▄▅▇▂▆▃ |
-| 7 | <a href="https://github.com/datlechin"><img src="https://avatars.githubusercontent.com/u/56961917?s=48" width="24" height="24" alt=""></a> [datlechin](https://github.com/datlechin)<br><sub>Ngô Quốc Đạt</sub> | **885** | 38,752 | 158d | +241% | 90 | 333 | · | ▂▂▃▃▂▂▁▂▃▃▄█ |
+| 7 | <a href="https://github.com/datlechin"><img src="https://avatars.githubusercontent.com/u/56961917?s=48" width="24" height="24" alt=""></a> [datlechin](https://github.com/datlechin)<br><sub>Ngô Quốc Đạt</sub> | **885** | 38,752 | 158d | +241% | 90 | 333 | 31 <sub>0.1%</sub> | ▂▂▃▃▂▂▁▂▃▃▄█ |
 | 8 | <a href="https://github.com/AskAlexSharov"><img src="https://avatars.githubusercontent.com/u/46885206?s=48" width="24" height="24" alt=""></a> [AskAlexSharov](https://github.com/AskAlexSharov)<br><sub>Alex Sharov</sub> | **863** | 8,121 | 205d | +63% | 3,484 | 453 | · | ▂▃▃▄▃▂▄▄▅▄█▇ |
 | 9 | <a href="https://github.com/tuanductran"><img src="https://avatars.githubusercontent.com/u/69758022?s=48" width="24" height="24" alt=""></a> [tuanductran](https://github.com/tuanductran)<br><sub>Tuan Duc Tran</sub> | **856** | 3,693 | 79d | +4% | 43 | 608 | · | ▂▄▂▃▂▃▅▆█▆▇▆ |
 | 10 | <a href="https://github.com/tanbaycu"><img src="https://avatars.githubusercontent.com/u/166855109?s=48" width="24" height="24" alt=""></a> [tanbaycu](https://github.com/tanbaycu)<br><sub>Tran Minh Tan</sub> | **841** | 8,858 | 171d | +12% | 0 | 484 | · | ▁▁▁▁▁▁▂▆█▇▆▅ |
@@ -158,6 +158,7 @@
 | 3 | <a href="https://github.com/tamnd"><img src="https://avatars.githubusercontent.com/u/1218621?s=48" width="24" height="24" alt=""></a> [tamnd](https://github.com/tamnd)<br><sub>Tam Nguyen Duc</sub> | **158 <sub>0.2%</sub>** | ▁▁▁▃▃█▆▃▆▄▆█ |
 | 4 | <a href="https://github.com/hoangvu12"><img src="https://avatars.githubusercontent.com/u/68330291?s=48" width="24" height="24" alt=""></a> [hoangvu12](https://github.com/hoangvu12)<br><sub>Vu Nguyen</sub> | **120 <sub>1.6%</sub>** | ▁▁▂▁▁▁▂▁▂▅▅█ |
 | 5 | <a href="https://github.com/hoangsvit"><img src="https://avatars.githubusercontent.com/u/11882322?s=48" width="24" height="24" alt=""></a> [hoangsvit](https://github.com/hoangsvit)<br><sub>David Nguyen</sub> | **60 <sub>0.1%</sub>** | ██▆▇▃▄▃▄▃▄▇▃ |
+| 6 | <a href="https://github.com/datlechin"><img src="https://avatars.githubusercontent.com/u/56961917?s=48" width="24" height="24" alt=""></a> [datlechin](https://github.com/datlechin)<br><sub>Ngô Quốc Đạt</sub> | **31 <sub>0.1%</sub>** | ▂▂▃▃▂▂▁▂▃▃▄█ |
 
 </details>
 
