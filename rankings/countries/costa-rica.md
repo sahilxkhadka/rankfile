@@ -2,7 +2,7 @@
 
 90 ranked out of 15,792 developers who list Costa Rica on GitHub. Entry needs about 51 followers. Updated 2026-12-25.
 
-8 of the 8 people checked so far published commits co-authored with Claude in the past year.
+10 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,8 +16,8 @@
 | 6 | <a href="https://github.com/Klerith"><img src="https://avatars.githubusercontent.com/u/3438503?s=48" width="24" height="24" alt=""></a> [Klerith](https://github.com/Klerith)<br><sub>Fernando Herrera</sub> | **807** | 750 | 0d | -29% | 2 | 15,671 | unclear | ▃▂▄▃▇▃▄▅█▄▄▃ |
 | 7 | <a href="https://github.com/fmontes"><img src="https://avatars.githubusercontent.com/u/751424?s=48" width="24" height="24" alt=""></a> [fmontes](https://github.com/fmontes)<br><sub>Freddy Montes</sub> | **792** | 1,685 | 0d | +22% | 108 | 261 | 1,049 <sub>82.9%</sub> | ▁▂▂▃▂▄▂▃▇▃█▃ |
 | 8 | <a href="https://github.com/rbadillap"><img src="https://avatars.githubusercontent.com/u/3170758?s=48" width="24" height="24" alt=""></a> [rbadillap](https://github.com/rbadillap)<br><sub>Ronny Badilla</sub> | **730** | 1,685 | 1d | +115% | 168 | 53 | 299 <sub>26.6%</sub> | ▁▄▄▁▁▁▁▇▃██▆ |
-| 9 | <a href="https://github.com/edsiper"><img src="https://avatars.githubusercontent.com/u/369718?s=48" width="24" height="24" alt=""></a> [edsiper](https://github.com/edsiper)<br><sub>Eduardo Silva Pereira</sub> | **728** | 2,689 | 0d | +102% | 7 | 281 | · | ▂▃▄▄▃▂▄▂▅▄▇█ |
-| 10 | <a href="https://github.com/JoelVR17"><img src="https://avatars.githubusercontent.com/u/93002899?s=48" width="24" height="24" alt=""></a> [JoelVR17](https://github.com/JoelVR17)<br><sub>Joel Vargas</sub> | **717** | 1,175 | 5d | -49% | 33 | 60 | · | ▄▆▄▆▅▇▇▂▃▁▃█ |
+| 9 | <a href="https://github.com/edsiper"><img src="https://avatars.githubusercontent.com/u/369718?s=48" width="24" height="24" alt=""></a> [edsiper](https://github.com/edsiper)<br><sub>Eduardo Silva Pereira</sub> | **728** | 2,689 | 0d | +102% | 7 | 281 | 68 <sub>1.6%</sub> | ▂▃▄▄▃▂▄▂▅▄▇█ |
+| 10 | <a href="https://github.com/JoelVR17"><img src="https://avatars.githubusercontent.com/u/93002899?s=48" width="24" height="24" alt=""></a> [JoelVR17](https://github.com/JoelVR17)<br><sub>Joel Vargas</sub> | **717** | 1,175 | 5d | -49% | 33 | 60 | 11 <sub>1%</sub> | ▄▆▄▆▅▇▇▂▃▁▃█ |
 | 11 | <a href="https://github.com/thoughtpunch"><img src="https://avatars.githubusercontent.com/u/140802?s=48" width="24" height="24" alt=""></a> [thoughtpunch](https://github.com/thoughtpunch)<br><sub>Dan Barrett</sub> | **717** | 1,461 | 0d | +26% | 0 | 153 | · | ▁▄▁▄▄▄█▂▁▁▇▄ |
 | 12 | <a href="https://github.com/dbejarano820"><img src="https://avatars.githubusercontent.com/u/58019353?s=48" width="24" height="24" alt=""></a> [dbejarano820](https://github.com/dbejarano820)<br><sub>Daniel Bejarano</sub> | **713** | 678 | 0d | +23% | 35 | 88 | · | ▂▂▂▂▁▂▂▂▂▄█▄ |
 | 13 | <a href="https://github.com/elpuas"><img src="https://avatars.githubusercontent.com/u/3707088?s=48" width="24" height="24" alt=""></a> [elpuas](https://github.com/elpuas)<br><sub>Alfredo Navas Fernandini</sub> | **712** | 756 | 4d | -24% | 1 | 67 | · | ▂▄▅▆█▆▂▃▄▃▂▂ |
@@ -143,6 +143,8 @@
 | 2 | <a href="https://github.com/rbadillap"><img src="https://avatars.githubusercontent.com/u/3170758?s=48" width="24" height="24" alt=""></a> [rbadillap](https://github.com/rbadillap)<br><sub>Ronny Badilla</sub> | **299 <sub>26.6%</sub>** | ▁▄▄▁▁▁▁▇▃██▆ |
 | 3 | <a href="https://github.com/skylartaylor"><img src="https://avatars.githubusercontent.com/u/26588250?s=48" width="24" height="24" alt=""></a> [skylartaylor](https://github.com/skylartaylor)<br><sub>skylar taylor</sub> | **187 <sub>0.4%</sub>** | ▁▁▂█▂▁▁▂▂▂▂▃ |
 | 4 | <a href="https://github.com/xe-nvdk"><img src="https://avatars.githubusercontent.com/u/64545348?s=48" width="24" height="24" alt=""></a> [xe-nvdk](https://github.com/xe-nvdk)<br><sub>Ignacio Van Droogenbroeck</sub> | **81 <sub>3.3%</sub>** | ▁▂▂▂▁▂▂▂▄▄▇█ |
+| 5 | <a href="https://github.com/edsiper"><img src="https://avatars.githubusercontent.com/u/369718?s=48" width="24" height="24" alt=""></a> [edsiper](https://github.com/edsiper)<br><sub>Eduardo Silva Pereira</sub> | **68 <sub>1.6%</sub>** | ▂▃▄▄▃▂▄▂▅▄▇█ |
+| 6 | <a href="https://github.com/JoelVR17"><img src="https://avatars.githubusercontent.com/u/93002899?s=48" width="24" height="24" alt=""></a> [JoelVR17](https://github.com/JoelVR17)<br><sub>Joel Vargas</sub> | **11 <sub>1%</sub>** | ▄▆▄▆▅▇▇▂▃▁▃█ |
 
 </details>
 

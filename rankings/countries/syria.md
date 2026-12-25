@@ -2,7 +2,7 @@
 
 98 ranked out of 4,975 developers who list Syria on GitHub. Entry needs about 24 followers. Updated 2026-12-25.
 
-2 of the 8 people checked so far published commits co-authored with Claude in the past year.
+2 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/Makihataima-Ken"><img src="https://avatars.githubusercontent.com/u/153117787?s=48" width="24" height="24" alt=""></a> [Makihataima-Ken](https://github.com/Makihataima-Ken)<br><sub>Ahmad Soud</sub> | **603** | 590 | 6d | +35% | 0 | 113 | 0 | ▂▂▁▁▂▄▂▄█▅▄▇ |
 | 7 | <a href="https://github.com/zaher"><img src="https://avatars.githubusercontent.com/u/287490?s=48" width="24" height="24" alt=""></a> [zaher](https://github.com/zaher)<br><sub>Zaher Dirkey</sub> | **603** | 1,356 | 0d | +121% | 0 | 96 | 0 | ▁▂▁▃▄▄▃▃▆▆█▆ |
 | 8 | <a href="https://github.com/ahmed-alnassif"><img src="https://avatars.githubusercontent.com/u/106261231?s=48" width="24" height="24" alt=""></a> [ahmed-alnassif](https://github.com/ahmed-alnassif)<br><sub>Ahmed Al-Nassif</sub> | **594** | 956 | 0d | -72% | 0 | 142 | 0 | ▁▂▄▂▂▂▁▃█▂▁▁ |
-| 9 | <a href="https://github.com/Eng-Hasan-Hajjar"><img src="https://avatars.githubusercontent.com/u/110938732?s=48" width="24" height="24" alt=""></a> [Eng-Hasan-Hajjar](https://github.com/Eng-Hasan-Hajjar)<br><sub>Eng Hasan Hajjar</sub> | **593** | 692 | 4d | +17% | 1 | 123 | · | ▁▃▂▅▄▆▅▅▇█▅▅ |
+| 9 | <a href="https://github.com/Eng-Hasan-Hajjar"><img src="https://avatars.githubusercontent.com/u/110938732?s=48" width="24" height="24" alt=""></a> [Eng-Hasan-Hajjar](https://github.com/Eng-Hasan-Hajjar)<br><sub>Eng Hasan Hajjar</sub> | **593** | 692 | 4d | +17% | 1 | 123 | 0 | ▁▃▂▅▄▆▅▅▇█▅▅ |
 | 10 | <a href="https://github.com/moh-bash"><img src="https://avatars.githubusercontent.com/u/218136962?s=48" width="24" height="24" alt=""></a> [moh-bash](https://github.com/moh-bash)<br><sub>Mohamad Bashir</sub> | **559** | 548 | 5d | +69% | 3 | 64 | · | ▁▃▃▃▂▂▃▃▄▇▃█ |
 | 11 | <a href="https://github.com/muhammedelsami"><img src="https://avatars.githubusercontent.com/u/69201829?s=48" width="24" height="24" alt=""></a> [muhammedelsami](https://github.com/muhammedelsami)<br><sub>Muhammed Elşami</sub> | **535** | 134 | 1d | +34% | 0 | 102 | · | ▂▅▅█▆▅▃▄▇▆▇▂ |
 | 12 | <a href="https://github.com/z44d"><img src="https://avatars.githubusercontent.com/u/162994967?s=48" width="24" height="24" alt=""></a> [z44d](https://github.com/z44d)<br><sub>Za¡d</sub> | **506** | 468 | 0d | +225% | 0 | 53 | · | ▆▃▄▄▁▃▁▁▃█▄▃ |

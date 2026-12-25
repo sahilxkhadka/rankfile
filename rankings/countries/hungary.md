@@ -2,7 +2,7 @@
 
 102 ranked out of 27,005 developers who list Hungary on GitHub. Entry needs about 127 followers. Updated 2026-12-25.
 
-6 of the 9 people checked so far published commits co-authored with Claude in the past year.
+7 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/bugadani"><img src="https://avatars.githubusercontent.com/u/977627?s=48" width="24" height="24" alt=""></a> [bugadani](https://github.com/bugadani)<br><sub>Dániel Buga</sub> | **844** | 4,606 | 11d | +2% | 1,057 | 149 | 258 <sub>6.8%</sub> | ▃▄▄▅▃▅▄▅▄▄█▅ |
 | 8 | <a href="https://github.com/pqoqubbw"><img src="https://avatars.githubusercontent.com/u/71014515?s=48" width="24" height="24" alt=""></a> [pqoqubbw](https://github.com/pqoqubbw)<br><sub>dmytro</sub> | **828** | 1,427 | 12d | +2% | 129 | 383 | 0 | ▂▄▃▃▃▃▄▃▄▄█▆ |
 | 9 | <a href="https://github.com/szepeviktor"><img src="https://avatars.githubusercontent.com/u/952007?s=48" width="24" height="24" alt=""></a> [szepeviktor](https://github.com/szepeviktor)<br><sub>Viktor Szépe</sub> | **825** | 1,460 | 3d | -25% | 57 | 794 | 2 <sub>0.2%</sub> | ▄▄▄▆▆▄▆██▄▆▄ |
-| 10 | <a href="https://github.com/cstamas"><img src="https://avatars.githubusercontent.com/u/45165?s=48" width="24" height="24" alt=""></a> [cstamas](https://github.com/cstamas)<br><sub>Tamas Cservenak</sub> | **824** | 2,761 | 1d | +12% | 508 | 162 | · | ▃▇▅▅▇▇▅▆▆▆█▄ |
+| 10 | <a href="https://github.com/cstamas"><img src="https://avatars.githubusercontent.com/u/45165?s=48" width="24" height="24" alt=""></a> [cstamas](https://github.com/cstamas)<br><sub>Tamas Cservenak</sub> | **824** | 2,761 | 1d | +12% | 508 | 162 | 16 <sub>1%</sub> | ▃▇▅▅▇▇▅▆▆▆█▄ |
 | 11 | <a href="https://github.com/tevelee"><img src="https://avatars.githubusercontent.com/u/443078?s=48" width="24" height="24" alt=""></a> [tevelee](https://github.com/tevelee)<br><sub>Laszlo Teveli</sub> | **806** | 4,999 | 18d | +13% | 1 | 156 | · | ▁▁▁▁▁▂▂▃▂▃▂█ |
 | 12 | <a href="https://github.com/mogery"><img src="https://avatars.githubusercontent.com/u/66118807?s=48" width="24" height="24" alt=""></a> [mogery](https://github.com/mogery)<br><sub>Gergő Móricz</sub> | **805** | 1,373 | 2d | +52% | 119 | 416 | · | ▃▃▁▂▂▅▄▁▃▇▅█ |
 | 13 | <a href="https://github.com/vmiklos"><img src="https://avatars.githubusercontent.com/u/13838?s=48" width="24" height="24" alt=""></a> [vmiklos](https://github.com/vmiklos)<br><sub>Miklos Vajna</sub> | **803** | 1,369 | 8d | +5% | 223 | 136 | · | ▅▇█▇▃▄▄▄▅▄▆▄ |
@@ -154,8 +154,9 @@
 | 1 | <a href="https://github.com/zkochan"><img src="https://avatars.githubusercontent.com/u/1927579?s=48" width="24" height="24" alt=""></a> [zkochan](https://github.com/zkochan)<br><sub>Zoltan Kochan</sub> | **1,080 <sub>17.9%</sub>** | ▂▂▄▅█▅▂▃▅▄▅▃ |
 | 2 | <a href="https://github.com/sagikazarmark"><img src="https://avatars.githubusercontent.com/u/1226384?s=48" width="24" height="24" alt=""></a> [sagikazarmark](https://github.com/sagikazarmark)<br><sub>Márk Sági-Kazár</sub> | **393 <sub>4.3%</sub>** | ▃▂▃▄▆▃▆▅█▇▆▅ |
 | 3 | <a href="https://github.com/bugadani"><img src="https://avatars.githubusercontent.com/u/977627?s=48" width="24" height="24" alt=""></a> [bugadani](https://github.com/bugadani)<br><sub>Dániel Buga</sub> | **258 <sub>6.8%</sub>** | ▃▄▄▅▃▅▄▅▄▄█▅ |
-| 4 | <a href="https://github.com/asciimoo"><img src="https://avatars.githubusercontent.com/u/20240?s=48" width="24" height="24" alt=""></a> [asciimoo](https://github.com/asciimoo)<br><sub>Adam Tauber</sub> | **14 <sub>0.2%</sub>** | ▂▅█▇▄▅▄▄▅▄▆▄ |
-| 5 | <a href="https://github.com/szepeviktor"><img src="https://avatars.githubusercontent.com/u/952007?s=48" width="24" height="24" alt=""></a> [szepeviktor](https://github.com/szepeviktor)<br><sub>Viktor Szépe</sub> | **2 <sub>0.2%</sub>** | ▄▄▄▆▆▄▆██▄▆▄ |
+| 4 | <a href="https://github.com/cstamas"><img src="https://avatars.githubusercontent.com/u/45165?s=48" width="24" height="24" alt=""></a> [cstamas](https://github.com/cstamas)<br><sub>Tamas Cservenak</sub> | **16 <sub>1%</sub>** | ▃▇▅▅▇▇▅▆▆▆█▄ |
+| 5 | <a href="https://github.com/asciimoo"><img src="https://avatars.githubusercontent.com/u/20240?s=48" width="24" height="24" alt=""></a> [asciimoo](https://github.com/asciimoo)<br><sub>Adam Tauber</sub> | **14 <sub>0.2%</sub>** | ▂▅█▇▄▅▄▄▅▄▆▄ |
+| 6 | <a href="https://github.com/szepeviktor"><img src="https://avatars.githubusercontent.com/u/952007?s=48" width="24" height="24" alt=""></a> [szepeviktor](https://github.com/szepeviktor)<br><sub>Viktor Szépe</sub> | **2 <sub>0.2%</sub>** | ▄▄▄▆▆▄▆██▄▆▄ |
 
 </details>
 

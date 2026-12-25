@@ -2,7 +2,7 @@
 
 98 ranked out of 544 developers who list Gabon on GitHub. Entry needs about 3 followers. Updated 2026-12-25.
 
-4 of the 7 people checked so far published commits co-authored with Claude in the past year.
+5 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,9 +15,9 @@
 | 5 | <a href="https://github.com/DoX-Develop"><img src="https://avatars.githubusercontent.com/u/268625932?s=48" width="24" height="24" alt=""></a> [DoX-Develop](https://github.com/DoX-Develop)<br><sub>DoX</sub> | **463** | 248 | 14d | +126% | 0 | 15 | 0 | ▁▁▁▁▃▅▂▄▂▆█▄ |
 | 6 | <a href="https://github.com/mendoc"><img src="https://avatars.githubusercontent.com/u/19912551?s=48" width="24" height="24" alt=""></a> [mendoc](https://github.com/mendoc)<br><sub>Dimitri ONGOUA</sub> | **445** | 203 | 0d | +51% | 3 | 65 | 0 | ▁█▃▁▁▂▆▂▅▇▅▁ |
 | 7 | <a href="https://github.com/Marseven"><img src="https://avatars.githubusercontent.com/u/18088746?s=48" width="24" height="24" alt=""></a> [Marseven](https://github.com/Marseven)<br><sub>Aristide Mebodo</sub> | **432** | 1,029 | 0d | -31% | 0 | 20 | 108 <sub>10.9%</sub> | ▂▇█▂▁▆▇▁▁▁█▂ |
-| 8 | <a href="https://github.com/stoneC0der"><img src="https://avatars.githubusercontent.com/u/11365636?s=48" width="24" height="24" alt=""></a> [stoneC0der](https://github.com/stoneC0der)<br><sub>Cedric Megnie N.</sub> | **414** | 49 | 4d | +155% | 0 | 32 | · | ▂▂▁▂▂▅▂▂▁▁█▆ |
-| 9 | <a href="https://github.com/glennNTM"><img src="https://avatars.githubusercontent.com/u/183907649?s=48" width="24" height="24" alt=""></a> [glennNTM](https://github.com/glennNTM)<br><sub>Glenn Ntoutoume</sub> | **409** | 362 | 0d | -16% | 0 | 8 | · | ▄▃▅▂▁██▄▁▅▄▂ |
-| 10 | <a href="https://github.com/MelSardes"><img src="https://avatars.githubusercontent.com/u/100629918?s=48" width="24" height="24" alt=""></a> [MelSardes](https://github.com/MelSardes)<br><sub>Mel Sardes</sub> | **376** | 98 | 0d | +2% | 0 | 50 | · | ▂▃▃▁▃█▂▁▁▅▂▂ |
+| 8 | <a href="https://github.com/stoneC0der"><img src="https://avatars.githubusercontent.com/u/11365636?s=48" width="24" height="24" alt=""></a> [stoneC0der](https://github.com/stoneC0der)<br><sub>Cedric Megnie N.</sub> | **414** | 49 | 4d | +155% | 0 | 32 | 0 | ▂▂▁▂▂▅▂▂▁▁█▆ |
+| 9 | <a href="https://github.com/glennNTM"><img src="https://avatars.githubusercontent.com/u/183907649?s=48" width="24" height="24" alt=""></a> [glennNTM](https://github.com/glennNTM)<br><sub>Glenn Ntoutoume</sub> | **409** | 362 | 0d | -16% | 0 | 8 | 13 <sub>4.4%</sub> | ▄▃▅▂▁██▄▁▅▄▂ |
+| 10 | <a href="https://github.com/MelSardes"><img src="https://avatars.githubusercontent.com/u/100629918?s=48" width="24" height="24" alt=""></a> [MelSardes](https://github.com/MelSardes)<br><sub>Mel Sardes</sub> | **376** | 98 | 0d | +2% | 0 | 50 | 0 | ▂▃▃▁▃█▂▁▁▅▂▂ |
 | 11 | <a href="https://github.com/Crazynotdev"><img src="https://avatars.githubusercontent.com/u/186198574?s=48" width="24" height="24" alt=""></a> [Crazynotdev](https://github.com/Crazynotdev)<br><sub>ZynXx</sub> | **357** | 697 | 0d | +25% | 0 | 16 | · | ▂▃█▃▃▄▂▁▁▁▂▁ |
 | 12 | <a href="https://github.com/Darys21"><img src="https://avatars.githubusercontent.com/u/128557939?s=48" width="24" height="24" alt=""></a> [Darys21](https://github.com/Darys21)<br><sub>Joan-Yves Darys ANGUILET</sub> | **341** | 343 | 0d | +318% | 2 | 24 | · | ▁▁▁▁▁▁▁▁▁▂▄█ |
 | 13 | <a href="https://github.com/MeylandMan"><img src="https://avatars.githubusercontent.com/u/125752061?s=48" width="24" height="24" alt=""></a> [MeylandMan](https://github.com/MeylandMan)<br><sub>M.Meyland</sub> | **329** | 274 | 0d | +300% | 0 | 7 | · | ▂▃▂▁▁▃▂▁▁▅█▁ |
@@ -149,8 +149,9 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/EbenEzer-MOMBO"><img src="https://avatars.githubusercontent.com/u/120035192?s=48" width="24" height="24" alt=""></a> [EbenEzer-MOMBO](https://github.com/EbenEzer-MOMBO)<br><sub>MOMBO Eben</sub> | **202 <sub>40.2%</sub>** | ▁▂▂▁▁▂▁▂▃█▃▂ |
 | 2 | <a href="https://github.com/Marseven"><img src="https://avatars.githubusercontent.com/u/18088746?s=48" width="24" height="24" alt=""></a> [Marseven](https://github.com/Marseven)<br><sub>Aristide Mebodo</sub> | **108 <sub>10.9%</sub>** | ▂▇█▂▁▆▇▁▁▁█▂ |
-| 3 | <a href="https://github.com/Yusufibin"><img src="https://avatars.githubusercontent.com/u/71589435?s=48" width="24" height="24" alt=""></a> [Yusufibin](https://github.com/Yusufibin)<br><sub>Youssouf ⚜️</sub> | **3 <sub>1.2%</sub>** | ▂▂▄▅▂▅▂▃▄█▇▃ |
-| 4 | <a href="https://github.com/Ggboykxz"><img src="https://avatars.githubusercontent.com/u/178436499?s=48" width="24" height="24" alt=""></a> [Ggboykxz](https://github.com/Ggboykxz)<br><sub>Mr. ROBOT</sub> | **2 <sub>0.1%</sub>** | ▁▂▂▁▂▁▁▁▁▂█▁ |
+| 3 | <a href="https://github.com/glennNTM"><img src="https://avatars.githubusercontent.com/u/183907649?s=48" width="24" height="24" alt=""></a> [glennNTM](https://github.com/glennNTM)<br><sub>Glenn Ntoutoume</sub> | **13 <sub>4.4%</sub>** | ▄▃▅▂▁██▄▁▅▄▂ |
+| 4 | <a href="https://github.com/Yusufibin"><img src="https://avatars.githubusercontent.com/u/71589435?s=48" width="24" height="24" alt=""></a> [Yusufibin](https://github.com/Yusufibin)<br><sub>Youssouf ⚜️</sub> | **3 <sub>1.2%</sub>** | ▂▂▄▅▂▅▂▃▄█▇▃ |
+| 5 | <a href="https://github.com/Ggboykxz"><img src="https://avatars.githubusercontent.com/u/178436499?s=48" width="24" height="24" alt=""></a> [Ggboykxz](https://github.com/Ggboykxz)<br><sub>Mr. ROBOT</sub> | **2 <sub>0.1%</sub>** | ▁▂▂▁▂▁▁▁▁▂█▁ |
 
 </details>
 

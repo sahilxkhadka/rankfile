@@ -2,7 +2,7 @@
 
 74 ranked out of 2,722 developers who list Benin on GitHub. Entry needs about 33 followers. Updated 2026-12-25.
 
-7 of the 9 people checked so far published commits co-authored with Claude in the past year.
+7 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/Marcellin752"><img src="https://avatars.githubusercontent.com/u/234269276?s=48" width="24" height="24" alt=""></a> [Marcellin752](https://github.com/Marcellin752)<br><sub>Ipamma Marcellin SAMBIENI</sub> | **637** | 309 | 2d | -52% | 0 | 55 | 0 | ▂▂▄▃▃▂▄█▅▂▃▂ |
 | 8 | <a href="https://github.com/tcisse"><img src="https://avatars.githubusercontent.com/u/97899569?s=48" width="24" height="24" alt=""></a> [tcisse](https://github.com/tcisse)<br><sub>AMIDOU Cissé</sub> | **624** | 171 | 118d | +5% | 0 | 33 | 4 <sub>3.1%</sub> | ▁▂▁▂▂▃▂▄▅█▆▇ |
 | 9 | <a href="https://github.com/Khaliq12345"><img src="https://avatars.githubusercontent.com/u/74500514?s=48" width="24" height="24" alt=""></a> [Khaliq12345](https://github.com/Khaliq12345)<br><sub>Khaliq Salawou</sub> | **616** | 506 | 0d | -56% | 1 | 41 | 0 | ▅▆█▄█▆▅▂▆▃▂▂ |
-| 10 | <a href="https://github.com/ChafikHadjAbdouRazack"><img src="https://avatars.githubusercontent.com/u/24951221?s=48" width="24" height="24" alt=""></a> [ChafikHadjAbdouRazack](https://github.com/ChafikHadjAbdouRazack)<br><sub>Chafik HADJ ABDOU RAZACK</sub> | **610** | 255 | 14d | +207% | 0 | 113 | · | ▃▆▅▅▁▂▂▁▂▂▃█ |
+| 10 | <a href="https://github.com/ChafikHadjAbdouRazack"><img src="https://avatars.githubusercontent.com/u/24951221?s=48" width="24" height="24" alt=""></a> [ChafikHadjAbdouRazack](https://github.com/ChafikHadjAbdouRazack)<br><sub>Chafik HADJ ABDOU RAZACK</sub> | **610** | 255 | 14d | +207% | 0 | 113 | 0 | ▃▆▅▅▁▂▂▁▂▂▃█ |
 | 11 | <a href="https://github.com/JideGuru"><img src="https://avatars.githubusercontent.com/u/24323581?s=48" width="24" height="24" alt=""></a> [JideGuru](https://github.com/JideGuru)<br><sub>Festus Olusegun</sub> | **606** | 41 | 12d | +411% | 0 | 2,195 | · | ▁▂▂▂▁▂▁▁▁▆█▄ |
 | 12 | <a href="https://github.com/jackjosias"><img src="https://avatars.githubusercontent.com/u/85123055?s=48" width="24" height="24" alt=""></a> [jackjosias](https://github.com/jackjosias)<br><sub>Jack-Josias</sub> | **587** | 565 | 0d | +57% | 1 | 74 | · | ▁▁▁▁▁▃▅▂▂▃█▂ |
 | 13 | <a href="https://github.com/tigamadou"><img src="https://avatars.githubusercontent.com/u/9143650?s=48" width="24" height="24" alt=""></a> [tigamadou](https://github.com/tigamadou)<br><sub>Amadou IBRAHIM</sub> | **577** | 1,530 | 3d | +80% | 148 | 48 | · | ▁▁▁▁▁▂▂▁▁▂▅█ |

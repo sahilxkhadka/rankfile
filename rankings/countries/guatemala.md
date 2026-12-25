@@ -2,7 +2,7 @@
 
 100 ranked out of 8,284 developers who list Guatemala on GitHub. Entry needs about 41 followers. Updated 2026-12-25.
 
-4 of the 9 people checked so far published commits co-authored with Claude in the past year.
+4 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/acwilan"><img src="https://avatars.githubusercontent.com/u/317590?s=48" width="24" height="24" alt=""></a> [acwilan](https://github.com/acwilan)<br><sub>Andres Rovira</sub> | **660** | 1,278 | 1d | +9% | 0 | 92 | 0 | ▅▆▂▄▇▆▃▂▃▂▂█ |
 | 8 | <a href="https://github.com/fcpauldiaz"><img src="https://avatars.githubusercontent.com/u/4523284?s=48" width="24" height="24" alt=""></a> [fcpauldiaz](https://github.com/fcpauldiaz)<br><sub>Pablo Díaz</sub> | **643** | 408 | 1d | -11% | 0 | 45 | 0 | ▃▃▃▃▄▄▄▄█▄▃▄ |
 | 9 | <a href="https://github.com/ykro"><img src="https://avatars.githubusercontent.com/u/398169?s=48" width="24" height="24" alt=""></a> [ykro](https://github.com/ykro)<br><sub>Adrián Catalán</sub> | **641** | 1,715 | 8d | +665% | 0 | 438 | 109 <sub>7.3%</sub> | ▂▂▂▂▂▁▁▁▂▇█▃ |
-| 10 | <a href="https://github.com/dougbutner"><img src="https://avatars.githubusercontent.com/u/1251232?s=48" width="24" height="24" alt=""></a> [dougbutner](https://github.com/dougbutner)<br><sub>Douglas Butner 🜛 Gudasol </sub> | **623** | 613 | 4d | -9% | 0 | 75 | · | ▂▂▂▃▄▅▃▄█▅▄▇ |
+| 10 | <a href="https://github.com/dougbutner"><img src="https://avatars.githubusercontent.com/u/1251232?s=48" width="24" height="24" alt=""></a> [dougbutner](https://github.com/dougbutner)<br><sub>Douglas Butner 🜛 Gudasol </sub> | **623** | 613 | 4d | -9% | 0 | 75 | 0 | ▂▂▂▃▄▅▃▄█▅▄▇ |
 | 11 | <a href="https://github.com/Guerra24"><img src="https://avatars.githubusercontent.com/u/9023392?s=48" width="24" height="24" alt=""></a> [Guerra24](https://github.com/Guerra24)<br><sub>Lili</sub> | **619** | 404 | 0d | +9% | 22 | 75 | · | ▂▁▃▅█▆▄▅▇▇▆▃ |
 | 12 | <a href="https://github.com/EdwinKestler"><img src="https://avatars.githubusercontent.com/u/4536353?s=48" width="24" height="24" alt=""></a> [EdwinKestler](https://github.com/EdwinKestler)<br><sub>Edwin Kestler</sub> | **615** | 742 | 1d | -26% | 2 | 46 | · | ▁▁▃▃▂▂▃▄█▅▂▂ |
 | 13 | <a href="https://github.com/fjbatresv"><img src="https://avatars.githubusercontent.com/u/7740766?s=48" width="24" height="24" alt=""></a> [fjbatresv](https://github.com/fjbatresv)<br><sub>Javier Batres</sub> | **605** | 373 | 4d | +277% | 9 | 54 | · | ▃▂▂▂▂▂▂▁▂▃█▂ |

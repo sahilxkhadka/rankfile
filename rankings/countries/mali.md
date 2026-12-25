@@ -2,7 +2,7 @@
 
 96 ranked out of 823 developers who list Mali on GitHub. Entry needs about 6 followers. Updated 2026-12-25.
 
-3 of the 8 people checked so far published commits co-authored with Claude in the past year.
+3 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -16,7 +16,7 @@
 | 6 | <a href="https://github.com/koneke55"><img src="https://avatars.githubusercontent.com/u/139575233?s=48" width="24" height="24" alt=""></a> [koneke55](https://github.com/koneke55)<br><sub>कोनेके</sub> | **542** | 5,947 | 0d | -77% | 2 | 21 | 0 | ▁▁▁▁▃█▇▂▂▁▁▁ |
 | 7 | <a href="https://github.com/yacouba01"><img src="https://avatars.githubusercontent.com/u/77977689?s=48" width="24" height="24" alt=""></a> [yacouba01](https://github.com/yacouba01)<br><sub>Yacouba Doumbia</sub> | **535** | 50 | 5d | +10% | 0 | 23 | 0 | ▃▄▃▃▃▃▆▅▅▅█▄ |
 | 8 | <a href="https://github.com/Ifiboys"><img src="https://avatars.githubusercontent.com/u/148552025?s=48" width="24" height="24" alt=""></a> [Ifiboys](https://github.com/Ifiboys)<br><sub>Ephraim D Oladokun</sub> | **527** | 64 | 1d | +55% | 0 | 20 | 2 <sub>3.6%</sub> | ▁▃▃▃▂▅▃▃▃▃▆█ |
-| 9 | <a href="https://github.com/AbduRahmanS"><img src="https://avatars.githubusercontent.com/u/45968972?s=48" width="24" height="24" alt=""></a> [AbduRahmanS](https://github.com/AbduRahmanS)<br><sub>Abdrahamane Sarambounou</sub> | **506** | 29 | 1d | -19% | 0 | 8 | · | ▄█▅█▄▅▄▄▇▅▅▂ |
+| 9 | <a href="https://github.com/AbduRahmanS"><img src="https://avatars.githubusercontent.com/u/45968972?s=48" width="24" height="24" alt=""></a> [AbduRahmanS](https://github.com/AbduRahmanS)<br><sub>Abdrahamane Sarambounou</sub> | **506** | 29 | 1d | -19% | 0 | 8 | 0 | ▄█▅█▄▅▄▄▇▅▅▂ |
 | 10 | <a href="https://github.com/ibrahimasamake"><img src="https://avatars.githubusercontent.com/u/115491419?s=48" width="24" height="24" alt=""></a> [ibrahimasamake](https://github.com/ibrahimasamake)<br><sub>Ibrahima Samake</sub> | **503** | 233 | 7d | +224% | 0 | 8 | · | ▁▁▃▂▂▁▂▂▁█▅▅ |
 | 11 | <a href="https://github.com/mandjou-dama"><img src="https://avatars.githubusercontent.com/u/79732869?s=48" width="24" height="24" alt=""></a> [mandjou-dama](https://github.com/mandjou-dama)<br><sub>Mandjou Dama</sub> | **501** | 175 | 3d | +270% | 0 | 9 | · | ▂▁▂▂▂▂▁▂▃▅█▄ |
 | 12 | <a href="https://github.com/kdiawara96"><img src="https://avatars.githubusercontent.com/u/101529749?s=48" width="24" height="24" alt=""></a> [kdiawara96](https://github.com/kdiawara96)<br><sub>Karim Diawara</sub> | **497** | 86 | 2d | -56% | 0 | 33 | · | ▃▃▂▇▇▃█▇█▂▄▃ |

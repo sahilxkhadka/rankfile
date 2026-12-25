@@ -2,7 +2,7 @@
 
 86 ranked out of 2,522 developers who list Sudan on GitHub. Entry needs about 18 followers. Updated 2026-12-25.
 
-4 of the 7 people checked so far published commits co-authored with Claude in the past year.
+5 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,8 +15,8 @@
 | 5 | <a href="https://github.com/MohdMuslim92"><img src="https://avatars.githubusercontent.com/u/122816330?s=48" width="24" height="24" alt=""></a> [MohdMuslim92](https://github.com/MohdMuslim92)<br><sub>Mohammed Saeed</sub> | **598** | 90 | 4d | -21% | 0 | 104 | 0 | ▂▂▂▄▄▅▇█▇▅▇▃ |
 | 6 | <a href="https://github.com/hacktolove"><img src="https://avatars.githubusercontent.com/u/87209980?s=48" width="24" height="24" alt=""></a> [hacktolove](https://github.com/hacktolove)<br><sub>Ashraf Alhaj</sub> | **580** | 107 | 2d | +52% | 0 | 24 | 14 <sub>22.6%</sub> | ▅▅▃▄▆▄▂▅▆▆█▇ |
 | 7 | <a href="https://github.com/hamoda-dev"><img src="https://avatars.githubusercontent.com/u/45687193?s=48" width="24" height="24" alt=""></a> [hamoda-dev](https://github.com/hamoda-dev)<br><sub>Mohammed Hamid Hamoda</sub> | **577** | 128 | 5d | +9% | 1 | 27 | 69 <sub>60.5%</sub> | ▇▄▂▄▃█▆▃█▅▇▇ |
-| 8 | <a href="https://github.com/amolood"><img src="https://avatars.githubusercontent.com/u/8304924?s=48" width="24" height="24" alt=""></a> [amolood](https://github.com/amolood)<br><sub>ABDALRAHMAN MOLOOD</sub> | **566** | 192 | 5d | +228% | 0 | 151 | · | ▁▁▁▁▂▃▁▁▁▃█▇ |
-| 9 | <a href="https://github.com/harranali"><img src="https://avatars.githubusercontent.com/u/28562302?s=48" width="24" height="24" alt=""></a> [harranali](https://github.com/harranali) | **551** | 44 | 1d | -25% | 0 | 22 | · | ▆▆▃▃▄▄▄▆▅▃█▂ |
+| 8 | <a href="https://github.com/amolood"><img src="https://avatars.githubusercontent.com/u/8304924?s=48" width="24" height="24" alt=""></a> [amolood](https://github.com/amolood)<br><sub>ABDALRAHMAN MOLOOD</sub> | **566** | 192 | 5d | +228% | 0 | 151 | 12 <sub>7.4%</sub> | ▁▁▁▁▂▃▁▁▁▃█▇ |
+| 9 | <a href="https://github.com/harranali"><img src="https://avatars.githubusercontent.com/u/28562302?s=48" width="24" height="24" alt=""></a> [harranali](https://github.com/harranali) | **551** | 44 | 1d | -25% | 0 | 22 | 0 | ▆▆▃▃▄▄▄▆▅▃█▂ |
 | 10 | <a href="https://github.com/Wadamzmail"><img src="https://avatars.githubusercontent.com/u/144057106?s=48" width="24" height="24" alt=""></a> [Wadamzmail](https://github.com/Wadamzmail)<br><sub>MutwakilX</sub> | **537** | 456 | 2d | -15% | 6 | 25 | · | ▁▁▁▂▂█▁▄▄▃▂▂ |
 | 11 | <a href="https://github.com/kabaros"><img src="https://avatars.githubusercontent.com/u/1014725?s=48" width="24" height="24" alt=""></a> [kabaros](https://github.com/kabaros)<br><sub>Mozafar</sub> | **535** | 465 | 1d | +105% | 103 | 51 | · | ▅▄▅▅▁█▄▁▄▅▃▅ |
 | 12 | <a href="https://github.com/alilibx"><img src="https://avatars.githubusercontent.com/u/6030333?s=48" width="24" height="24" alt=""></a> [alilibx](https://github.com/alilibx)<br><sub>Ali Alhashimi</sub> | **512** | 1,404 | 1d | +26% | 5 | 23 | · | ▁▁▂▁▁▁▄▂█▂█▄ |
@@ -138,7 +138,8 @@
 | 1 | <a href="https://github.com/altyebv"><img src="https://avatars.githubusercontent.com/u/193164502?s=48" width="24" height="24" alt=""></a> [altyebv](https://github.com/altyebv)<br><sub>Altayeb Abdeljalil </sub> | **1,464 <sub>49%</sub>** | ▁▂▂▂▂▂▁▁▄▅▄█ |
 | 2 | <a href="https://github.com/hamoda-dev"><img src="https://avatars.githubusercontent.com/u/45687193?s=48" width="24" height="24" alt=""></a> [hamoda-dev](https://github.com/hamoda-dev)<br><sub>Mohammed Hamid Hamoda</sub> | **69 <sub>60.5%</sub>** | ▇▄▂▄▃█▆▃█▅▇▇ |
 | 3 | <a href="https://github.com/hacktolove"><img src="https://avatars.githubusercontent.com/u/87209980?s=48" width="24" height="24" alt=""></a> [hacktolove](https://github.com/hacktolove)<br><sub>Ashraf Alhaj</sub> | **14 <sub>22.6%</sub>** | ▅▅▃▄▆▄▂▅▆▆█▇ |
-| 4 | <a href="https://github.com/star4droid"><img src="https://avatars.githubusercontent.com/u/81539602?s=48" width="24" height="24" alt=""></a> [star4droid](https://github.com/star4droid)<br><sub>Star4Droid </sub> | **6 <sub>1.5%</sub>** | ▂█▅█▄█▆▃▄▆▇▄ |
+| 4 | <a href="https://github.com/amolood"><img src="https://avatars.githubusercontent.com/u/8304924?s=48" width="24" height="24" alt=""></a> [amolood](https://github.com/amolood)<br><sub>ABDALRAHMAN MOLOOD</sub> | **12 <sub>7.4%</sub>** | ▁▁▁▁▂▃▁▁▁▃█▇ |
+| 5 | <a href="https://github.com/star4droid"><img src="https://avatars.githubusercontent.com/u/81539602?s=48" width="24" height="24" alt=""></a> [star4droid](https://github.com/star4droid)<br><sub>Star4Droid </sub> | **6 <sub>1.5%</sub>** | ▂█▅█▄█▆▃▄▆▇▄ |
 
 </details>
 

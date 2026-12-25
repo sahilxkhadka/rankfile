@@ -2,7 +2,7 @@
 
 100 ranked out of 3,416 developers who list Honduras on GitHub. Entry needs about 19 followers. Updated 2026-12-25.
 
-7 of the 9 people checked so far published commits co-authored with Claude in the past year.
+8 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/Turupawn"><img src="https://avatars.githubusercontent.com/u/707484?s=48" width="24" height="24" alt=""></a> [Turupawn](https://github.com/Turupawn)<br><sub>Ahmed Castro</sub> | **665** | 256 | 2d | +49% | 0 | 321 | 3 <sub>2%</sub> | ▂▂▂▁▂▂▅▄▃▅▅█ |
 | 8 | <a href="https://github.com/ajomuch92"><img src="https://avatars.githubusercontent.com/u/32050436?s=48" width="24" height="24" alt=""></a> [ajomuch92](https://github.com/ajomuch92)<br><sub>Aarón J. Montes</sub> | **643** | 933 | 12d | 0% | 0 | 45 | 20 <sub>2.2%</sub> | ▃▂▃▄▃▃▄▅▇▅█▆ |
 | 9 | <a href="https://github.com/williamstevencole"><img src="https://avatars.githubusercontent.com/u/141452595?s=48" width="24" height="24" alt=""></a> [williamstevencole](https://github.com/williamstevencole)<br><sub>William Steven Cole Paz</sub> | **643** | 480 | 8d | -21% | 2 | 21 | 0 | ▁▂▁▃▃██▅▄▄▃▅ |
-| 10 | <a href="https://github.com/robertraf"><img src="https://avatars.githubusercontent.com/u/33938510?s=48" width="24" height="24" alt=""></a> [robertraf](https://github.com/robertraf)<br><sub>Roberto Ramírez</sub> | **630** | 159 | 2d | -13% | 0 | 35 | · | ▂▂▃▄▃█▄▅▄▄▆▇ |
+| 10 | <a href="https://github.com/robertraf"><img src="https://avatars.githubusercontent.com/u/33938510?s=48" width="24" height="24" alt=""></a> [robertraf](https://github.com/robertraf)<br><sub>Roberto Ramírez</sub> | **630** | 159 | 2d | -13% | 0 | 35 | 59 <sub>62.8%</sub> | ▂▂▃▄▃█▄▅▄▄▆▇ |
 | 11 | <a href="https://github.com/Asterki"><img src="https://avatars.githubusercontent.com/u/69395859?s=48" width="24" height="24" alt=""></a> [Asterki](https://github.com/Asterki)<br><sub>Fernando Rivera</sub> | **623** | 519 | 3d | +164% | 0 | 56 | · | ▂▃▂▃▃▂▂▂▂▃█▃ |
 | 12 | <a href="https://github.com/GDriem"><img src="https://avatars.githubusercontent.com/u/34953083?s=48" width="24" height="24" alt=""></a> [GDriem](https://github.com/GDriem)<br><sub>Gadi Orellana</sub> | **609** | 323 | 2d | +34% | 18 | 21 | · | ▃▄▅▄▂▂▃▄▃█▅▁ |
 | 13 | <a href="https://github.com/jehielmartinez"><img src="https://avatars.githubusercontent.com/u/38274012?s=48" width="24" height="24" alt=""></a> [jehielmartinez](https://github.com/jehielmartinez)<br><sub>Jehiel Martinez</sub> | **608** | 108 | 0d | -32% | 0 | 20 | · | ▁▅▂▃▅▅▅█▇▄▃▄ |
@@ -150,11 +150,12 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/MGeovany"><img src="https://avatars.githubusercontent.com/u/37640685?s=48" width="24" height="24" alt=""></a> [MGeovany](https://github.com/MGeovany)<br><sub>Marlon Geovany Castro</sub> | **342 <sub>20.2%</sub>** | ▁▂▂▁▃▃▂▄█▇▃▁ |
-| 2 | <a href="https://github.com/dansiegel"><img src="https://avatars.githubusercontent.com/u/3860573?s=48" width="24" height="24" alt=""></a> [dansiegel](https://github.com/dansiegel)<br><sub>Dan Siegel</sub> | **57 <sub>9.2%</sub>** | ▁▁▁▁▂▄▅▅▄██▇ |
-| 3 | <a href="https://github.com/cafadev"><img src="https://avatars.githubusercontent.com/u/20230228?s=48" width="24" height="24" alt=""></a> [cafadev](https://github.com/cafadev)<br><sub>Christopher A. Flores</sub> | **37 <sub>12.8%</sub>** | ▃▃▂▁▂▃▃▄▅▂▅█ |
-| 4 | <a href="https://github.com/ajomuch92"><img src="https://avatars.githubusercontent.com/u/32050436?s=48" width="24" height="24" alt=""></a> [ajomuch92](https://github.com/ajomuch92)<br><sub>Aarón J. Montes</sub> | **20 <sub>2.2%</sub>** | ▃▂▃▄▃▃▄▅▇▅█▆ |
-| 5 | <a href="https://github.com/f1lander"><img src="https://avatars.githubusercontent.com/u/5679878?s=48" width="24" height="24" alt=""></a> [f1lander](https://github.com/f1lander)<br><sub>ethdax</sub> | **5 <sub>3.6%</sub>** | ▁▁▁▁▁▂▁▁▁▂▄█ |
-| 6 | <a href="https://github.com/Turupawn"><img src="https://avatars.githubusercontent.com/u/707484?s=48" width="24" height="24" alt=""></a> [Turupawn](https://github.com/Turupawn)<br><sub>Ahmed Castro</sub> | **3 <sub>2%</sub>** | ▂▂▂▁▂▂▅▄▃▅▅█ |
+| 2 | <a href="https://github.com/robertraf"><img src="https://avatars.githubusercontent.com/u/33938510?s=48" width="24" height="24" alt=""></a> [robertraf](https://github.com/robertraf)<br><sub>Roberto Ramírez</sub> | **59 <sub>62.8%</sub>** | ▂▂▃▄▃█▄▅▄▄▆▇ |
+| 3 | <a href="https://github.com/dansiegel"><img src="https://avatars.githubusercontent.com/u/3860573?s=48" width="24" height="24" alt=""></a> [dansiegel](https://github.com/dansiegel)<br><sub>Dan Siegel</sub> | **57 <sub>9.2%</sub>** | ▁▁▁▁▂▄▅▅▄██▇ |
+| 4 | <a href="https://github.com/cafadev"><img src="https://avatars.githubusercontent.com/u/20230228?s=48" width="24" height="24" alt=""></a> [cafadev](https://github.com/cafadev)<br><sub>Christopher A. Flores</sub> | **37 <sub>12.8%</sub>** | ▃▃▂▁▂▃▃▄▅▂▅█ |
+| 5 | <a href="https://github.com/ajomuch92"><img src="https://avatars.githubusercontent.com/u/32050436?s=48" width="24" height="24" alt=""></a> [ajomuch92](https://github.com/ajomuch92)<br><sub>Aarón J. Montes</sub> | **20 <sub>2.2%</sub>** | ▃▂▃▄▃▃▄▅▇▅█▆ |
+| 6 | <a href="https://github.com/f1lander"><img src="https://avatars.githubusercontent.com/u/5679878?s=48" width="24" height="24" alt=""></a> [f1lander](https://github.com/f1lander)<br><sub>ethdax</sub> | **5 <sub>3.6%</sub>** | ▁▁▁▁▁▂▁▁▁▂▄█ |
+| 7 | <a href="https://github.com/Turupawn"><img src="https://avatars.githubusercontent.com/u/707484?s=48" width="24" height="24" alt=""></a> [Turupawn](https://github.com/Turupawn)<br><sub>Ahmed Castro</sub> | **3 <sub>2%</sub>** | ▂▂▂▁▂▂▅▄▃▅▅█ |
 
 </details>
 

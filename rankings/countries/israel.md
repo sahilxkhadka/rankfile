@@ -2,7 +2,7 @@
 
 108 ranked out of 32,962 developers who list Israel on GitHub. Entry needs about 208 followers. Updated 2026-12-25.
 
-8 of the 9 people checked so far published commits co-authored with Claude in the past year.
+9 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/bennypowers"><img src="https://avatars.githubusercontent.com/u/1466420?s=48" width="24" height="24" alt=""></a> [bennypowers](https://github.com/bennypowers)<br><sub>Benny Powers</sub> | **872** | 4,326 | 14d | +100% | 193 | 333 | 1,021 <sub>37.8%</sub> | ▅▃▅█▄▅▃▁▃▄▇▄ |
 | 8 | <a href="https://github.com/alexander-akait"><img src="https://avatars.githubusercontent.com/u/4567934?s=48" width="24" height="24" alt=""></a> [alexander-akait](https://github.com/alexander-akait)<br><sub>Alexander Akait</sub> | **868** | 7,744 | 125d | +14% | 1,328 | 1,060 | 683 <sub>6.7%</sub> | ▁▃▄▃▃▃▃▃▇▆▇█ |
 | 9 | <a href="https://github.com/szabgab"><img src="https://avatars.githubusercontent.com/u/48833?s=48" width="24" height="24" alt=""></a> [szabgab](https://github.com/szabgab)<br><sub>Gábor Szabó</sub> | **865** | 5,333 | 139d | -14% | 12 | 740 | 0 | ▆█▅▆▇█▅▅▄▃▇▅ |
-| 10 | <a href="https://github.com/romange"><img src="https://avatars.githubusercontent.com/u/3674760?s=48" width="24" height="24" alt=""></a> [romange](https://github.com/romange)<br><sub>Roman Gershman</sub> | **862** | 1,886 | 24d | +93% | 745 | 1,080 | · | ▄▄▄▄▃▅▃▂▄▄█▅ |
+| 10 | <a href="https://github.com/romange"><img src="https://avatars.githubusercontent.com/u/3674760?s=48" width="24" height="24" alt=""></a> [romange](https://github.com/romange)<br><sub>Roman Gershman</sub> | **862** | 1,886 | 24d | +93% | 745 | 1,080 | 226 <sub>24.7%</sub> | ▄▄▄▄▃▅▃▂▄▄█▅ |
 | 11 | <a href="https://github.com/ealush"><img src="https://avatars.githubusercontent.com/u/11255103?s=48" width="24" height="24" alt=""></a> [ealush](https://github.com/ealush)<br><sub>Evyatar Alush</sub> | **861** | 3,785 | 15d | +315% | 17 | 319 | · | ▁▁▁▁▁▁▁▁▂▂█▇ |
 | 12 | <a href="https://github.com/Michaelliv"><img src="https://avatars.githubusercontent.com/u/13676242?s=48" width="24" height="24" alt=""></a> [Michaelliv](https://github.com/Michaelliv)<br><sub>Michael</sub> | **842** | 3,481 | 74d | -2% | 9 | 313 | · | ▂▃▇█▄▅▄▅▅█▇▅ |
 | 13 | <a href="https://github.com/avikivity"><img src="https://avatars.githubusercontent.com/u/1017210?s=48" width="24" height="24" alt=""></a> [avikivity](https://github.com/avikivity)<br><sub>Avi Kivity</sub> | **838** | 1,960 | 7d | -5% | 590 | 621 | · | ▃▅▄▄▃▃▄▃█▃▃▄ |
@@ -160,8 +160,9 @@
 | 1 | <a href="https://github.com/shaypal5"><img src="https://avatars.githubusercontent.com/u/917954?s=48" width="24" height="24" alt=""></a> [shaypal5](https://github.com/shaypal5)<br><sub>Shay Palachy-Affek</sub> | **1,773 <sub>51.2%</sub>** | ▁▁▁▁▃▂▁▂▂▂█▆ |
 | 2 | <a href="https://github.com/bennypowers"><img src="https://avatars.githubusercontent.com/u/1466420?s=48" width="24" height="24" alt=""></a> [bennypowers](https://github.com/bennypowers)<br><sub>Benny Powers</sub> | **1,021 <sub>37.8%</sub>** | ▅▃▅█▄▅▃▁▃▄▇▄ |
 | 3 | <a href="https://github.com/alexander-akait"><img src="https://avatars.githubusercontent.com/u/4567934?s=48" width="24" height="24" alt=""></a> [alexander-akait](https://github.com/alexander-akait)<br><sub>Alexander Akait</sub> | **683 <sub>6.7%</sub>** | ▁▃▄▃▃▃▃▃▇▆▇█ |
-| 4 | <a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=48" width="24" height="24" alt=""></a> [lirantal](https://github.com/lirantal)<br><sub>Liran Tal</sub> | **113 <sub>1.5%</sub>** | ▂▂▂▂█▆▃▃▂▂▅▃ |
-| 5 | <a href="https://github.com/alexei-led"><img src="https://avatars.githubusercontent.com/u/1898375?s=48" width="24" height="24" alt=""></a> [alexei-led](https://github.com/alexei-led)<br><sub>Alexei Ledenev</sub> | **49 <sub>0.7%</sub>** | ▂▂▂▃▃▄▃▃▄▆█▃ |
+| 4 | <a href="https://github.com/romange"><img src="https://avatars.githubusercontent.com/u/3674760?s=48" width="24" height="24" alt=""></a> [romange](https://github.com/romange)<br><sub>Roman Gershman</sub> | **226 <sub>24.7%</sub>** | ▄▄▄▄▃▅▃▂▄▄█▅ |
+| 5 | <a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=48" width="24" height="24" alt=""></a> [lirantal](https://github.com/lirantal)<br><sub>Liran Tal</sub> | **113 <sub>1.5%</sub>** | ▂▂▂▂█▆▃▃▂▂▅▃ |
+| 6 | <a href="https://github.com/alexei-led"><img src="https://avatars.githubusercontent.com/u/1898375?s=48" width="24" height="24" alt=""></a> [alexei-led](https://github.com/alexei-led)<br><sub>Alexei Ledenev</sub> | **49 <sub>0.7%</sub>** | ▂▂▂▃▃▄▃▃▄▆█▃ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 99 ranked out of 7,775 developers who list Iraq on GitHub. Entry needs about 57 followers. Updated 2026-12-25.
 
-4 of the 9 people checked so far published commits co-authored with Claude in the past year.
+4 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/TARQkop"><img src="https://avatars.githubusercontent.com/u/210092720?s=48" width="24" height="24" alt=""></a> [TARQkop](https://github.com/TARQkop)<br><sub>TARIQ</sub> | **590** | 265 | 24d | -47% | 0 | 217 | 0 | ▁▂▃▃▆▅▇▇█▄▅▃ |
 | 8 | <a href="https://github.com/ZainabAlnajjar"><img src="https://avatars.githubusercontent.com/u/157504076?s=48" width="24" height="24" alt=""></a> [ZainabAlnajjar](https://github.com/ZainabAlnajjar)<br><sub>Zainab Alnajjar</sub> | **590** | 171 | 0d | +6% | 44 | 58 | 0 | ▇█▅▅▄▃▃▂▄▄▃▃ |
 | 9 | <a href="https://github.com/munafio"><img src="https://avatars.githubusercontent.com/u/20261627?s=48" width="24" height="24" alt=""></a> [munafio](https://github.com/munafio)<br><sub>Munaf A. Mahdi</sub> | **572** | 67 | 18d | -2% | 0 | 411 | 0 | ▆▇▇▇▅█▇▆▇▇█▆ |
-| 10 | <a href="https://github.com/devmuaz"><img src="https://avatars.githubusercontent.com/u/17835497?s=48" width="24" height="24" alt=""></a> [devmuaz](https://github.com/devmuaz)<br><sub>AbdulMuaz Aqeel</sub> | **536** | 514 | 0d | +153% | 0 | 322 | · | ▂▂▁█▆▁▁▂▄▄▄▂ |
+| 10 | <a href="https://github.com/devmuaz"><img src="https://avatars.githubusercontent.com/u/17835497?s=48" width="24" height="24" alt=""></a> [devmuaz](https://github.com/devmuaz)<br><sub>AbdulMuaz Aqeel</sub> | **536** | 514 | 0d | +153% | 0 | 322 | 0 | ▂▂▁█▆▁▁▂▄▄▄▂ |
 | 11 | <a href="https://github.com/broosk1993"><img src="https://avatars.githubusercontent.com/u/5348148?s=48" width="24" height="24" alt=""></a> [broosk1993](https://github.com/broosk1993)<br><sub>Brusk Awat</sub> | **526** | 27 | 6d | +82% | 6 | 148 | · | ▁▂▁▂▃▂▂▂▂█▅▇ |
 | 12 | <a href="https://github.com/dashty94"><img src="https://avatars.githubusercontent.com/u/25871642?s=48" width="24" height="24" alt=""></a> [dashty94](https://github.com/dashty94)<br><sub>Dashty Frya</sub> | **525** | 46 | 7d | +13% | 0 | 89 | · | ▄▅▄▅▅▆▅▆▄▇█▆ |
 | 13 | <a href="https://github.com/kosratdev"><img src="https://avatars.githubusercontent.com/u/10336475?s=48" width="24" height="24" alt=""></a> [kosratdev](https://github.com/kosratdev)<br><sub>Kosrat Ahmed</sub> | **520** | 17 | 14d | -5% | 0 | 170 | · | ▂▅▃▄▄▆▄▃▃▃▄█ |
