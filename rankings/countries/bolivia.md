@@ -2,7 +2,7 @@
 
 100 ranked out of 7,656 developers who list Bolivia on GitHub. Entry needs about 33 followers. Updated 2026-12-25.
 
-3 of the 6 people checked so far published commits co-authored with Claude in the past year.
+3 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/Frosmin"><img src="https://avatars.githubusercontent.com/u/97764798?s=48" width="24" height="24" alt=""></a> [Frosmin](https://github.com/Frosmin)<br><sub>Simon Abasto Martinis</sub> | **736** | 612 | 21d | -3% | 9 | 2,498 | 0 | ▃▅▅█▇▄▄▃▃▃▄▃ |
 | 5 | <a href="https://github.com/samuelloza"><img src="https://avatars.githubusercontent.com/u/4775012?s=48" width="24" height="24" alt=""></a> [samuelloza](https://github.com/samuelloza)<br><sub>Samuel Loza Ramirez</sub> | **708** | 1,502 | 5d | +67% | 0 | 53 | 0 | ▂▁▂▂▃▄▃▆▆█▇▇ |
 | 6 | <a href="https://github.com/ospfranco"><img src="https://avatars.githubusercontent.com/u/1634213?s=48" width="24" height="24" alt=""></a> [ospfranco](https://github.com/ospfranco)<br><sub>Oscar Franco</sub> | **695** | 725 | 3d | -52% | 5 | 582 | 16 <sub>2.7%</sub> | ▃▅▄█▆▅▄▅▃▂▂▂ |
-| 7 | <a href="https://github.com/AndyIbanez"><img src="https://avatars.githubusercontent.com/u/892112?s=48" width="24" height="24" alt=""></a> [AndyIbanez](https://github.com/AndyIbanez)<br><sub>Andy Ibanez</sub> | **660** | 25,437 | 370d | -3% | 0 | 140 | · | ▆█▆█▇█▇▆▇▆▇▇ |
+| 7 | <a href="https://github.com/AndyIbanez"><img src="https://avatars.githubusercontent.com/u/892112?s=48" width="24" height="24" alt=""></a> [AndyIbanez](https://github.com/AndyIbanez)<br><sub>Andy Ibanez</sub> | **660** | 25,437 | 370d | -3% | 0 | 140 | 0 | ▆█▆█▇█▇▆▇▆▇▇ |
 | 8 | <a href="https://github.com/stanlee321"><img src="https://avatars.githubusercontent.com/u/7696948?s=48" width="24" height="24" alt=""></a> [stanlee321](https://github.com/stanlee321)<br><sub>Stanley Salvatierra</sub> | **633** | 228 | 0d | +135% | 3 | 54 | · | ▁▂▂▃▃▃▂▃▅█▇▄ |
 | 9 | <a href="https://github.com/carlos-olivera"><img src="https://avatars.githubusercontent.com/u/1182541?s=48" width="24" height="24" alt=""></a> [carlos-olivera](https://github.com/carlos-olivera)<br><sub>Carlos Olivera Terrazas</sub> | **627** | 312 | 5d | +33% | 37 | 46 | · | ▂▄▂▂▃▂▃▆▅▄█▅ |
 | 10 | <a href="https://github.com/FernandoVCG33"><img src="https://avatars.githubusercontent.com/u/197964541?s=48" width="24" height="24" alt=""></a> [FernandoVCG33](https://github.com/FernandoVCG33)<br><sub>Fernando Vidal Catacora Gonzales</sub> | **627** | 667 | 0d | -29% | 0 | 66 | · | █▇▃▂▂▂▂▂▂▂▂▁ |

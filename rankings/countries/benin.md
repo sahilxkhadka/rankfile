@@ -2,7 +2,7 @@
 
 100 ranked out of 2,722 developers who list Benin on GitHub. Entry needs about 33 followers. Updated 2026-12-25.
 
-6 of the 6 people checked so far published commits co-authored with Claude in the past year.
+6 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/Tednoob17"><img src="https://avatars.githubusercontent.com/u/93818186?s=48" width="24" height="24" alt=""></a> [Tednoob17](https://github.com/Tednoob17)<br><sub>Tedsig42</sub> | **717** | 2,579 | 2d | -49% | 0 | 136 | 9 <sub>0.5%</sub> | ▁▂▂▂▂▂▇█▅▃▇▁ |
 | 5 | <a href="https://github.com/devalade"><img src="https://avatars.githubusercontent.com/u/74435372?s=48" width="24" height="24" alt=""></a> [devalade](https://github.com/devalade)<br><sub>Alade YESSOUFOU</sub> | **712** | 1,238 | 11d | -22% | 2 | 98 | 1 <sub>0.1%</sub> | ▃▅▄█▅▄█▆▇▆▄▇ |
 | 6 | <a href="https://github.com/wilfriedago"><img src="https://avatars.githubusercontent.com/u/68906789?s=48" width="24" height="24" alt=""></a> [wilfriedago](https://github.com/wilfriedago)<br><sub>Wilfried AGO</sub> | **680** | 813 | 3d | -4% | 5 | 39 | 265 <sub>38.1%</sub> | ▁▃▂▂▁▄▆▄▄▂█▃ |
-| 7 | <a href="https://github.com/tonyedgal"><img src="https://avatars.githubusercontent.com/u/78075405?s=48" width="24" height="24" alt=""></a> [tonyedgal](https://github.com/tonyedgal)<br><sub>Tony Edgal</sub> | **641** | 1,250 | 55d | +195% | 11 | 33 | · | ▁▂▂▁▁▁▂▃▃▄█▅ |
+| 7 | <a href="https://github.com/tonyedgal"><img src="https://avatars.githubusercontent.com/u/78075405?s=48" width="24" height="24" alt=""></a> [tonyedgal](https://github.com/tonyedgal)<br><sub>Tony Edgal</sub> | **641** | 1,250 | 55d | +195% | 11 | 33 | 0 | ▁▂▂▁▁▁▂▃▃▄█▅ |
 | 8 | <a href="https://github.com/Marcellin752"><img src="https://avatars.githubusercontent.com/u/234269276?s=48" width="24" height="24" alt=""></a> [Marcellin752](https://github.com/Marcellin752)<br><sub>Ipamma Marcellin SAMBIENI</sub> | **637** | 309 | 2d | -69% | 0 | 55 | · | ▂▂▄▃▃▂▄█▅▂▃▂ |
 | 9 | <a href="https://github.com/tcisse"><img src="https://avatars.githubusercontent.com/u/97899569?s=48" width="24" height="24" alt=""></a> [tcisse](https://github.com/tcisse)<br><sub>AMIDOU Cissé</sub> | **624** | 171 | 118d | +133% | 0 | 33 | · | ▁▂▁▂▂▃▂▄▅█▆▇ |
 | 10 | <a href="https://github.com/Khaliq12345"><img src="https://avatars.githubusercontent.com/u/74500514?s=48" width="24" height="24" alt=""></a> [Khaliq12345](https://github.com/Khaliq12345)<br><sub>Khaliq Salawou</sub> | **616** | 506 | 0d | -56% | 1 | 41 | · | ▅▆█▄█▆▅▂▆▃▂▂ |

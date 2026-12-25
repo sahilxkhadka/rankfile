@@ -2,7 +2,7 @@
 
 102 ranked out of 46,602 developers who list Ireland on GitHub. Entry needs about 314 followers. Updated 2026-12-25.
 
-5 of the 6 people checked so far published commits co-authored with Claude in the past year.
+6 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/stack72"><img src="https://avatars.githubusercontent.com/u/227823?s=48" width="24" height="24" alt=""></a> [stack72](https://github.com/stack72)<br><sub>Paul Stack</sub> | **892** | 6,979 | 222d | +28% | 84 | 497 | 2,257 <sub>56%</sub> | ▃▄▆▇▅▆▆▆▇▇▇█ |
 | 5 | <a href="https://github.com/ematipico"><img src="https://avatars.githubusercontent.com/u/602478?s=48" width="24" height="24" alt=""></a> [ematipico](https://github.com/ematipico)<br><sub>Emanuele Stoppa</sub> | **867** | 5,086 | 19d | -12% | 2,384 | 932 | 7 <sub>0.2%</sub> | ▃▆▇█▇▆▅▅▇▆▆▃ |
 | 6 | <a href="https://github.com/azjezz"><img src="https://avatars.githubusercontent.com/u/29315886?s=48" width="24" height="24" alt=""></a> [azjezz](https://github.com/azjezz)<br><sub>Seifeddine Gmati</sub> | **865** | 7,138 | 81d | +266% | 255 | 466 | 0 | ▁▂▅▄▃▂▂▂▄▅▄█ |
-| 7 | <a href="https://github.com/urschrei"><img src="https://avatars.githubusercontent.com/u/131862?s=48" width="24" height="24" alt=""></a> [urschrei](https://github.com/urschrei)<br><sub>Stephan Hügel</sub> | **860** | 3,287 | 1d | +12% | 75 | 373 | · | ▂▄▁▃▆▅█▅▅█▇▅ |
+| 7 | <a href="https://github.com/urschrei"><img src="https://avatars.githubusercontent.com/u/131862?s=48" width="24" height="24" alt=""></a> [urschrei](https://github.com/urschrei)<br><sub>Stephan Hügel</sub> | **860** | 3,287 | 1d | +12% | 75 | 373 | 6 <sub>0.2%</sub> | ▂▄▁▃▆▅█▅▅█▇▅ |
 | 8 | <a href="https://github.com/miguelgrinberg"><img src="https://avatars.githubusercontent.com/u/2715854?s=48" width="24" height="24" alt=""></a> [miguelgrinberg](https://github.com/miguelgrinberg)<br><sub>Miguel Grinberg</sub> | **855** | 882 | 2d | +27% | 226 | 12,966 | · | ▅█▄▄▆▃▂▁▃▂▂▃ |
 | 9 | <a href="https://github.com/SergioChan"><img src="https://avatars.githubusercontent.com/u/10103766?s=48" width="24" height="24" alt=""></a> [SergioChan](https://github.com/SergioChan)<br><sub>Sergio</sub> | **837** | 2,051 | 5d | -92% | 5 | 1,099 | · | ▁▂▄▂▂█▅▅▃▁▁▁ |
 | 10 | <a href="https://github.com/orta"><img src="https://avatars.githubusercontent.com/u/49038?s=48" width="24" height="24" alt=""></a> [orta](https://github.com/orta)<br><sub>Orta Therox</sub> | **831** | 960 | 49d | +56% | 34 | 6,303 | · | ▄▅▅▅▅▇▅▄▆▇▇█ |
@@ -155,6 +155,7 @@
 | 2 | <a href="https://github.com/stack72"><img src="https://avatars.githubusercontent.com/u/227823?s=48" width="24" height="24" alt=""></a> [stack72](https://github.com/stack72)<br><sub>Paul Stack</sub> | **2,257 <sub>56%</sub>** | ▃▄▆▇▅▆▆▆▇▇▇█ |
 | 3 | <a href="https://github.com/guibranco"><img src="https://avatars.githubusercontent.com/u/3362854?s=48" width="24" height="24" alt=""></a> [guibranco](https://github.com/guibranco)<br><sub>Guilherme Branco Stracini</sub> | **503 <sub>17.4%</sub>** | ▂▃▄▆▅▅▆▄▄▄█▃ |
 | 4 | <a href="https://github.com/ematipico"><img src="https://avatars.githubusercontent.com/u/602478?s=48" width="24" height="24" alt=""></a> [ematipico](https://github.com/ematipico)<br><sub>Emanuele Stoppa</sub> | **7 <sub>0.2%</sub>** | ▃▆▇█▇▆▅▅▇▆▆▃ |
+| 5 | <a href="https://github.com/urschrei"><img src="https://avatars.githubusercontent.com/u/131862?s=48" width="24" height="24" alt=""></a> [urschrei](https://github.com/urschrei)<br><sub>Stephan Hügel</sub> | **6 <sub>0.2%</sub>** | ▂▄▁▃▆▅█▅▅█▇▅ |
 
 </details>
 

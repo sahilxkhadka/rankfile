@@ -2,7 +2,7 @@
 
 100 ranked out of 833 developers who list Haiti on GitHub. Entry needs about 7 followers. Updated 2026-12-25.
 
-2 of the 6 people checked so far published commits co-authored with Claude in the past year.
+3 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,13 +14,13 @@
 | 4 | <a href="https://github.com/odilson-dev"><img src="https://avatars.githubusercontent.com/u/109919684?s=48" width="24" height="24" alt=""></a> [odilson-dev](https://github.com/odilson-dev)<br><sub>Odilson W. Italis</sub> | **638** | 296 | 0d | +1% | 0 | 57 | 0 | ▅█▆▇▆▄▅▂▅▄▅▃ |
 | 5 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | 4 <sub>0.7%</sub> | ▂▂▂▁▂▂▂█▇▅▃▁ |
 | 6 | <a href="https://github.com/didierganthier"><img src="https://avatars.githubusercontent.com/u/45739963?s=48" width="24" height="24" alt=""></a> [didierganthier](https://github.com/didierganthier)<br><sub>Didier Peran Ganthier</sub> | **611** | 131 | 18d | +18% | 0 | 263 | 0 | ▃▄▃▃▂▃▅▄▄▃▃█ |
-| 7 | <a href="https://github.com/AD0791"><img src="https://avatars.githubusercontent.com/u/32604741?s=48" width="24" height="24" alt=""></a> [AD0791](https://github.com/AD0791)<br><sub>Alexandro Disla</sub> | **564** | 281 | 8d | +8% | 0 | 37 | · | ▂▅▃▅▇▂█▃▃▅▄▇ |
+| 7 | <a href="https://github.com/AD0791"><img src="https://avatars.githubusercontent.com/u/32604741?s=48" width="24" height="24" alt=""></a> [AD0791](https://github.com/AD0791)<br><sub>Alexandro Disla</sub> | **564** | 281 | 8d | +8% | 0 | 37 | 6 <sub>3%</sub> | ▂▅▃▅▇▂█▃▃▅▄▇ |
 | 8 | <a href="https://github.com/jsbeaudry"><img src="https://avatars.githubusercontent.com/u/44278705?s=48" width="24" height="24" alt=""></a> [jsbeaudry](https://github.com/jsbeaudry)<br><sub>Beaudry Jean Sauvenel</sub> | **547** | 155 | 1d | -34% | 0 | 25 | · | ▂▅▄▇▄█▆▄▄▃▃▄ |
 | 9 | <a href="https://github.com/thecassion"><img src="https://avatars.githubusercontent.com/u/12730875?s=48" width="24" height="24" alt=""></a> [thecassion](https://github.com/thecassion)<br><sub>Pierre Robentz CASSION</sub> | **518** | 291 | 0d | +54% | 0 | 31 | · | ▁▂▁▂▁▂▂▄▆▇█▂ |
 | 10 | <a href="https://github.com/jkenley"><img src="https://avatars.githubusercontent.com/u/8725648?s=48" width="24" height="24" alt=""></a> [jkenley](https://github.com/jkenley)<br><sub>Kenley Jean</sub> | **516** | 135 | 57d | +25% | 0 | 84 | · | ▂▁▂▅▅█▆▂▄▃▇▄ |
 | 11 | <a href="https://github.com/jbob9"><img src="https://avatars.githubusercontent.com/u/66387067?s=48" width="24" height="24" alt=""></a> [jbob9](https://github.com/jbob9)<br><sub>Jean Baptiste Berlensky O.</sub> | **482** | 129 | 9d | +103% | 0 | 14 | · | ▄█▃▄▃▄▃▃▄▄▇▆ |
 | 12 | <a href="https://github.com/bendy2509"><img src="https://avatars.githubusercontent.com/u/135654002?s=48" width="24" height="24" alt=""></a> [bendy2509](https://github.com/bendy2509)<br><sub>Bendy SERVILUS</sub> | **471** | 265 | 0d | +92% | 0 | 7 | · | ▄▂▂▄▂▁▄▄▃▆█▅ |
-| 13 | <a href="https://github.com/wajahat-ali-mir-dev"><img src="https://avatars.githubusercontent.com/u/156110102?s=48" width="24" height="24" alt=""></a> [wajahat-ali-mir-dev](https://github.com/wajahat-ali-mir-dev)<br><sub>Wajahat Ali Mir</sub> | **460** | 5,555 | 0d | +132% | 0 | 211 | · | ▁▁█▁▁▁▁▁▁▁▁▁ |
+| 13 | <a href="https://github.com/wajahat-ali-mir-dev"><img src="https://avatars.githubusercontent.com/u/156110102?s=48" width="24" height="24" alt=""></a> [wajahat-ali-mir-dev](https://github.com/wajahat-ali-mir-dev)<br><sub>Wajahat Ali Mir</sub> | **460** | 5,555 | 0d | +132% | 0 | 211 | 0 | ▁▁█▁▁▁▁▁▁▁▁▁ |
 | 14 | <a href="https://github.com/EdManDev"><img src="https://avatars.githubusercontent.com/u/29899463?s=48" width="24" height="24" alt=""></a> [EdManDev](https://github.com/EdManDev) | **454** | 118 | 0d | -29% | 0 | 44 | · | ▄█▅█▅▃▆▆▃▅▅▂ |
 | 15 | <a href="https://github.com/FalandyJEAN"><img src="https://avatars.githubusercontent.com/u/128002258?s=48" width="24" height="24" alt=""></a> [FalandyJEAN](https://github.com/FalandyJEAN)<br><sub>Falandy Jean</sub> | **444** | 181 | 0d | +61% | 0 | 7 | · | ▁▁▂▁▂█▅▃▂▆▂▆ |
 | 16 | <a href="https://github.com/KeitelDOG"><img src="https://avatars.githubusercontent.com/u/14042152?s=48" width="24" height="24" alt=""></a> [KeitelDOG](https://github.com/KeitelDOG)<br><sub>Keitel Jovin</sub> | **436** | 37 | 0d | +98% | 1 | 32 | · | ▁▂▂▃▄▂▃▄▃▇█▃ |
@@ -150,7 +150,8 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/midsonlajeanty"><img src="https://avatars.githubusercontent.com/u/63215721?s=48" width="24" height="24" alt=""></a> [midsonlajeanty](https://github.com/midsonlajeanty)<br><sub>Louis Midson Lajeanty</sub> | **19 <sub>1%</sub>** | ▁▁▁▁▁▂▂▂▅▆█▄ |
-| 2 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **4 <sub>0.7%</sub>** | ▂▂▂▁▂▂▂█▇▅▃▁ |
+| 2 | <a href="https://github.com/AD0791"><img src="https://avatars.githubusercontent.com/u/32604741?s=48" width="24" height="24" alt=""></a> [AD0791](https://github.com/AD0791)<br><sub>Alexandro Disla</sub> | **6 <sub>3%</sub>** | ▂▅▃▅▇▂█▃▃▅▄▇ |
+| 3 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **4 <sub>0.7%</sub>** | ▂▂▂▁▂▂▂█▇▅▃▁ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 100 ranked out of 4,675 developers who list Bosnia and Herzegovina on GitHub. Entry needs about 30 followers. Updated 2026-12-25.
 
-4 of the 6 people checked so far published commits co-authored with Claude in the past year.
+5 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/goran1010"><img src="https://avatars.githubusercontent.com/u/25707370?s=48" width="24" height="24" alt=""></a> [goran1010](https://github.com/goran1010)<br><sub>Goran Jović</sub> | **724** | 2,876 | 8d | +101% | 85 | 36 | 0 | ▂▃▄▄▃▃▂▂▅▂▅█ |
 | 5 | <a href="https://github.com/xiprox"><img src="https://avatars.githubusercontent.com/u/2550945?s=48" width="24" height="24" alt=""></a> [xiprox](https://github.com/xiprox)<br><sub>İhsan Işık</sub> | **723** | 2,242 | 90d | +358% | 2 | 122 | 2,013 <sub>98.5%</sub> | ▁▂▃▂▂▂▁▂▃▆██ |
 | 6 | <a href="https://github.com/miroslavpopovic"><img src="https://avatars.githubusercontent.com/u/1155797?s=48" width="24" height="24" alt=""></a> [miroslavpopovic](https://github.com/miroslavpopovic)<br><sub>Miroslav Popovic</sub> | **703** | 288 | 52d | +135% | 0 | 126 | 0 | ▁▁▂▂▂▂▂▃▃▄█▄ |
-| 7 | <a href="https://github.com/mstijak"><img src="https://avatars.githubusercontent.com/u/433394?s=48" width="24" height="24" alt=""></a> [mstijak](https://github.com/mstijak)<br><sub>Marko Stijak</sub> | **695** | 547 | 154d | +18% | 2 | 39 | · | ▁▂▁▂▂▂▁▄█▅▆▅ |
+| 7 | <a href="https://github.com/mstijak"><img src="https://avatars.githubusercontent.com/u/433394?s=48" width="24" height="24" alt=""></a> [mstijak](https://github.com/mstijak)<br><sub>Marko Stijak</sub> | **695** | 547 | 154d | +18% | 2 | 39 | 8 <sub>1.7%</sub> | ▁▂▁▂▂▂▁▄█▅▆▅ |
 | 8 | <a href="https://github.com/Arqu"><img src="https://avatars.githubusercontent.com/u/1760977?s=48" width="24" height="24" alt=""></a> [Arqu](https://github.com/Arqu)<br><sub>Asmir Avdicevic</sub> | **681** | 440 | 0d | -18% | 105 | 42 | · | ▂█▆▇▃▄▃▄▂▃▃▂ |
 | 9 | <a href="https://github.com/kemo"><img src="https://avatars.githubusercontent.com/u/100160?s=48" width="24" height="24" alt=""></a> [kemo](https://github.com/kemo) | **675** | 757 | 6d | +193% | 1 | 66 | · | ▁▂▃▅▃▂▄▂▅██▇ |
 | 10 | <a href="https://github.com/muhamed-didovic"><img src="https://avatars.githubusercontent.com/u/3872717?s=48" width="24" height="24" alt=""></a> [muhamed-didovic](https://github.com/muhamed-didovic)<br><sub>Muhamed</sub> | **665** | 1,647 | 141d | +177% | 0 | 53 | · | ▁▁▁▁▁▁▁▁▆▇█▂ |
@@ -151,8 +151,9 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/xiprox"><img src="https://avatars.githubusercontent.com/u/2550945?s=48" width="24" height="24" alt=""></a> [xiprox](https://github.com/xiprox)<br><sub>İhsan Işık</sub> | **2,013 <sub>98.5%</sub>** | ▁▂▃▂▂▂▁▂▃▆██ |
 | 2 | <a href="https://github.com/sake92"><img src="https://avatars.githubusercontent.com/u/12010694?s=48" width="24" height="24" alt=""></a> [sake92](https://github.com/sake92)<br><sub>Sakib Hadžiavdić</sub> | **635 <sub>17.6%</sub>** | ▂▂▃▄▅▆▃▄▆▄▇█ |
-| 3 | <a href="https://github.com/AleksaMCode"><img src="https://avatars.githubusercontent.com/u/23129943?s=48" width="24" height="24" alt=""></a> [AleksaMCode](https://github.com/AleksaMCode)<br><sub>Aleksa Majkić</sub> | **2 <sub>0.1%</sub>** | ▄▃▃▃▃▃▃▂▁▂█▇ |
-| 4 | <a href="https://github.com/enisdenjo"><img src="https://avatars.githubusercontent.com/u/11807600?s=48" width="24" height="24" alt=""></a> [enisdenjo](https://github.com/enisdenjo)<br><sub>Denis Badurina</sub> | **1 <sub>0.1%</sub>** | ▂▃▃▅▂▄▃▃▄▄▇█ |
+| 3 | <a href="https://github.com/mstijak"><img src="https://avatars.githubusercontent.com/u/433394?s=48" width="24" height="24" alt=""></a> [mstijak](https://github.com/mstijak)<br><sub>Marko Stijak</sub> | **8 <sub>1.7%</sub>** | ▁▂▁▂▂▂▁▄█▅▆▅ |
+| 4 | <a href="https://github.com/AleksaMCode"><img src="https://avatars.githubusercontent.com/u/23129943?s=48" width="24" height="24" alt=""></a> [AleksaMCode](https://github.com/AleksaMCode)<br><sub>Aleksa Majkić</sub> | **2 <sub>0.1%</sub>** | ▄▃▃▃▃▃▃▂▁▂█▇ |
+| 5 | <a href="https://github.com/enisdenjo"><img src="https://avatars.githubusercontent.com/u/11807600?s=48" width="24" height="24" alt=""></a> [enisdenjo](https://github.com/enisdenjo)<br><sub>Denis Badurina</sub> | **1 <sub>0.1%</sub>** | ▂▃▃▅▂▄▃▃▄▄▇█ |
 
 </details>
 

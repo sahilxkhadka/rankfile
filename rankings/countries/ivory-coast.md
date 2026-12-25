@@ -2,7 +2,7 @@
 
 102 ranked out of 2,666 developers who list Ivory Coast on GitHub. Entry needs about 20 followers. Updated 2026-12-25.
 
-4 of the 6 people checked so far published commits co-authored with Claude in the past year.
+5 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/devakone"><img src="https://avatars.githubusercontent.com/u/582061?s=48" width="24" height="24" alt=""></a> [devakone](https://github.com/devakone)<br><sub>Abou Koné</sub> | **698** | 413 | 1d | -94% | 25 | 156 | 89 <sub>26.5%</sub> | ▄▅▆█▄▆▆▄▃▁▁▁ |
 | 5 | <a href="https://github.com/sidikfaha"><img src="https://avatars.githubusercontent.com/u/36268779?s=48" width="24" height="24" alt=""></a> [sidikfaha](https://github.com/sidikfaha)<br><sub>Aboubakar Sidik Faha</sub> | **678** | 366 | 22d | +48% | 29 | 76 | 22 <sub>7.7%</sub> | ▂▄▁▂▂▂▃▄▆█▃█ |
 | 6 | <a href="https://github.com/houssenedao"><img src="https://avatars.githubusercontent.com/u/16049399?s=48" width="24" height="24" alt=""></a> [houssenedao](https://github.com/houssenedao)<br><sub>Houssene Dao</sub> | **649** | 1,309 | 27d | +1,324% | 141 | 244 | 0 | ▁▁▁▁▁▁▁▁▂▃▂█ |
-| 7 | <a href="https://github.com/karimalik"><img src="https://avatars.githubusercontent.com/u/40320510?s=48" width="24" height="24" alt=""></a> [karimalik](https://github.com/karimalik)<br><sub>Karim Kompissi</sub> | **644** | 201 | 6d | +37% | 0 | 68 | · | ▄▄▄▅▃▅▅▃▅█▆▃ |
+| 7 | <a href="https://github.com/karimalik"><img src="https://avatars.githubusercontent.com/u/40320510?s=48" width="24" height="24" alt=""></a> [karimalik](https://github.com/karimalik)<br><sub>Karim Kompissi</sub> | **644** | 201 | 6d | +37% | 0 | 68 | 3 <sub>2.5%</sub> | ▄▄▄▅▃▅▅▃▅█▆▃ |
 | 8 | <a href="https://github.com/marcaureln"><img src="https://avatars.githubusercontent.com/u/12394791?s=48" width="24" height="24" alt=""></a> [marcaureln](https://github.com/marcaureln)<br><sub>Alex N'Guessan</sub> | **639** | 506 | 3d | +183% | 0 | 24 | · | ▂▂▂▂▂▃▂▂▄█▇▃ |
 | 9 | <a href="https://github.com/Tz-dev0"><img src="https://avatars.githubusercontent.com/u/112016586?s=48" width="24" height="24" alt=""></a> [Tz-dev0](https://github.com/Tz-dev0)<br><sub>Abdoul Aziz</sub> | **632** | 204 | 12d | +105% | 13 | 48 | · | ▂▃▂▄▃▃▃▃▄▂██ |
 | 10 | <a href="https://github.com/JeanPhilippeKernel"><img src="https://avatars.githubusercontent.com/u/11836730?s=48" width="24" height="24" alt=""></a> [JeanPhilippeKernel](https://github.com/JeanPhilippeKernel)<br><sub>Jean Philippe</sub> | **622** | 782 | 5d | -73% | 41 | 72 | · | ▁▁▁▁▁▁▂██▂▂▂ |
@@ -155,6 +155,7 @@
 | 2 | <a href="https://github.com/devakone"><img src="https://avatars.githubusercontent.com/u/582061?s=48" width="24" height="24" alt=""></a> [devakone](https://github.com/devakone)<br><sub>Abou Koné</sub> | **89 <sub>26.5%</sub>** | ▄▅▆█▄▆▆▄▃▁▁▁ |
 | 3 | <a href="https://github.com/papac"><img src="https://avatars.githubusercontent.com/u/9353811?s=48" width="24" height="24" alt=""></a> [papac](https://github.com/papac)<br><sub>Franck DAKIA</sub> | **42 <sub>6.1%</sub>** | ▂▂▃▃▄█▃▄▃█▃▅ |
 | 4 | <a href="https://github.com/sidikfaha"><img src="https://avatars.githubusercontent.com/u/36268779?s=48" width="24" height="24" alt=""></a> [sidikfaha](https://github.com/sidikfaha)<br><sub>Aboubakar Sidik Faha</sub> | **22 <sub>7.7%</sub>** | ▂▄▁▂▂▂▃▄▆█▃█ |
+| 5 | <a href="https://github.com/karimalik"><img src="https://avatars.githubusercontent.com/u/40320510?s=48" width="24" height="24" alt=""></a> [karimalik](https://github.com/karimalik)<br><sub>Karim Kompissi</sub> | **3 <sub>2.5%</sub>** | ▄▄▄▅▃▅▅▃▅█▆▃ |
 
 </details>
 

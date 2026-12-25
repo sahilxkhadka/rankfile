@@ -2,7 +2,7 @@
 
 100 ranked out of 3,799 developers who list Zambia on GitHub. Entry needs about 42 followers. Updated 2026-12-25.
 
-4 of the 5 people checked so far published commits co-authored with Claude in the past year.
+4 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/Isaac-Zimba-J"><img src="https://avatars.githubusercontent.com/u/74758329?s=48" width="24" height="24" alt=""></a> [Isaac-Zimba-J](https://github.com/Isaac-Zimba-J)<br><sub>Isaac J Zimba</sub> | **674** | 794 | 1d | +120% | 0 | 62 | 407 <sub>62.1%</sub> | ▂▁▂▃▃▆▅▂▄▄█▇ |
 | 4 | <a href="https://github.com/boniface"><img src="https://avatars.githubusercontent.com/u/550236?s=48" width="24" height="24" alt=""></a> [boniface](https://github.com/boniface)<br><sub>Boniface Kabaso</sub> | **667** | 293 | 6d | -41% | 5 | 191 | 1 <sub>0.2%</sub> | ▂▄▂▂▂▃▂▄█▅▁▃ |
 | 5 | <a href="https://github.com/marksikaundi"><img src="https://avatars.githubusercontent.com/u/58531374?s=48" width="24" height="24" alt=""></a> [marksikaundi](https://github.com/marksikaundi)<br><sub>Mark Sikaundi</sub> | **655** | 795 | 41d | +56% | 0 | 219 | 0 | ▅▇▆█▄▅▆▃▄▆▇▄ |
-| 6 | <a href="https://github.com/Doreen2002"><img src="https://avatars.githubusercontent.com/u/50717922?s=48" width="24" height="24" alt=""></a> [Doreen2002](https://github.com/Doreen2002)<br><sub>MwapeDoreen</sub> | **651** | 195 | 0d | -39% | 0 | 94 | · | ▄▇▆▄▃██▅▆▅▃▃ |
+| 6 | <a href="https://github.com/Doreen2002"><img src="https://avatars.githubusercontent.com/u/50717922?s=48" width="24" height="24" alt=""></a> [Doreen2002](https://github.com/Doreen2002)<br><sub>MwapeDoreen</sub> | **651** | 195 | 0d | -39% | 0 | 94 | 0 | ▄▇▆▄▃██▅▆▅▃▃ |
 | 7 | <a href="https://github.com/blessedjasonmwanza"><img src="https://avatars.githubusercontent.com/u/35315311?s=48" width="24" height="24" alt=""></a> [blessedjasonmwanza](https://github.com/blessedjasonmwanza)<br><sub>Blessed Jason Mwanza</sub> | **607** | 279 | 4d | +108% | 0 | 105 | · | ▂▂▃▃▁▃▂▃▃▃▅█ |
 | 8 | <a href="https://github.com/ElijahMwambazi"><img src="https://avatars.githubusercontent.com/u/62639996?s=48" width="24" height="24" alt=""></a> [ElijahMwambazi](https://github.com/ElijahMwambazi)<br><sub>Elijahhhh</sub> | **573** | 864 | 2d | +146% | 0 | 127 | · | ▁▁▁▅▃▁▃▁▃▃█▅ |
 | 9 | <a href="https://github.com/Mwapsam"><img src="https://avatars.githubusercontent.com/u/43408618?s=48" width="24" height="24" alt=""></a> [Mwapsam](https://github.com/Mwapsam)<br><sub>Samuel Chimfwembe</sub> | **556** | 219 | 3d | -5% | 0 | 52 | · | ▁▁▁▁▁▃▆▃█▆▆▄ |

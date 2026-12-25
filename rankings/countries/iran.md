@@ -2,7 +2,7 @@
 
 100 ranked out of 60,740 developers who list Iran on GitHub. Entry needs about 591 followers. Updated 2026-12-25.
 
-1 of the 6 people checked so far published commits co-authored with Claude in the past year.
+1 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/ALIILAPRO"><img src="https://avatars.githubusercontent.com/u/27723504?s=48" width="24" height="24" alt=""></a> [ALIILAPRO](https://github.com/ALIILAPRO)<br><sub>Ali. B</sub> | **711** | 70,282 | 260d | +29% | 0 | 951 | 0 | ▅▆▂▂▃▆▅▆▇▆█▇ |
 | 5 | <a href="https://github.com/EhsanShahbazii"><img src="https://avatars.githubusercontent.com/u/93768870?s=48" width="24" height="24" alt=""></a> [EhsanShahbazii](https://github.com/EhsanShahbazii)<br><sub>Ehsan Shahbazi</sub> | **710** | 2,756 | 370d | -32% | 0 | 825 | 1 <sub>0.1%</sub> | ▂▂▂▂▃▄▃▃█▄▄▃ |
 | 6 | <a href="https://github.com/Arbabpouri"><img src="https://avatars.githubusercontent.com/u/88272644?s=48" width="24" height="24" alt=""></a> [Arbabpouri](https://github.com/Arbabpouri)<br><sub>MohammadMahdi Arbabpouri</sub> | **706** | 1,415 | 23d | +197% | 0 | 661 | 0 | ▁▂▁▁▁▂▂▂▃█▂▄ |
-| 7 | <a href="https://github.com/HamiParsa"><img src="https://avatars.githubusercontent.com/u/227557537?s=48" width="24" height="24" alt=""></a> [HamiParsa](https://github.com/HamiParsa)<br><sub>Hami</sub> | **694** | 11,400 | 15d | -98% | 0 | 1,144 | · | ▁▁▁▁▁▁▂█▂▁▁▁ |
+| 7 | <a href="https://github.com/HamiParsa"><img src="https://avatars.githubusercontent.com/u/227557537?s=48" width="24" height="24" alt=""></a> [HamiParsa](https://github.com/HamiParsa)<br><sub>Hami</sub> | **694** | 11,400 | 15d | -98% | 0 | 1,144 | 0 | ▁▁▁▁▁▁▂█▂▁▁▁ |
 | 8 | <a href="https://github.com/YALDAKHOSHPEY"><img src="https://avatars.githubusercontent.com/u/165719263?s=48" width="24" height="24" alt=""></a> [YALDAKHOSHPEY](https://github.com/YALDAKHOSHPEY)<br><sub>YALDA KHOSHPEY</sub> | **676** | 945 | 172d | -18% | 0 | 1,103 | · | ▄▅▂▂▃▆▆██▇▇▄ |
 | 9 | <a href="https://github.com/ShekibHaidari"><img src="https://avatars.githubusercontent.com/u/152655078?s=48" width="24" height="24" alt=""></a> [ShekibHaidari](https://github.com/ShekibHaidari)<br><sub>Ahmad Shekib Haidari</sub> | **673** | 1,085 | 2d | -71% | 0 | 816 | · | ▅▆▆▇▅▇█▅▂▁▂▂ |
 | 10 | <a href="https://github.com/amir1376"><img src="https://avatars.githubusercontent.com/u/38394888?s=48" width="24" height="24" alt=""></a> [amir1376](https://github.com/amir1376)<br><sub>AmirHossein Abdolmotallebi</sub> | **645** | 543 | 0d | -33% | 24 | 1,126 | · | ▃▄▁▂▂█▄▄▃▃▂▂ |

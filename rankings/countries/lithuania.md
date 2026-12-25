@@ -2,7 +2,7 @@
 
 102 ranked out of 12,879 developers who list Lithuania on GitHub. Entry needs about 72 followers. Updated 2026-12-25.
 
-5 of the 6 people checked so far published commits co-authored with Claude in the past year.
+5 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/savonarola"><img src="https://avatars.githubusercontent.com/u/4236?s=48" width="24" height="24" alt=""></a> [savonarola](https://github.com/savonarola)<br><sub>Ilia Averianov</sub> | **808** | 2,177 | 19d | +5% | 324 | 118 | 0 | ▅█▂▃▄▇▃▃▃▂▄▄ |
 | 5 | <a href="https://github.com/keith-hall"><img src="https://avatars.githubusercontent.com/u/11882719?s=48" width="24" height="24" alt=""></a> [keith-hall](https://github.com/keith-hall)<br><sub>Keith Hall</sub> | **792** | 1,902 | 31d | +105% | 413 | 124 | 4 <sub>0.1%</sub> | ▄▅▅█▅▃▃▃▄▃█▇ |
 | 6 | <a href="https://github.com/simison"><img src="https://avatars.githubusercontent.com/u/87168?s=48" width="24" height="24" alt=""></a> [simison](https://github.com/simison)<br><sub>Mikael Korpela</sub> | **787** | 2,793 | 5d | +34% | 563 | 222 | 13 <sub>0.7%</sub> | ▃▆▆█▅▄▇▂▅▅▇▆ |
-| 7 | <a href="https://github.com/ton31337"><img src="https://avatars.githubusercontent.com/u/3352707?s=48" width="24" height="24" alt=""></a> [ton31337](https://github.com/ton31337)<br><sub>Donatas Abraitis</sub> | **778** | 1,610 | 0d | +51% | 433 | 144 | · | ▆▆▆█▆▅▃▄▄▆▇▄ |
+| 7 | <a href="https://github.com/ton31337"><img src="https://avatars.githubusercontent.com/u/3352707?s=48" width="24" height="24" alt=""></a> [ton31337](https://github.com/ton31337)<br><sub>Donatas Abraitis</sub> | **778** | 1,610 | 0d | +51% | 433 | 144 | 0 | ▆▆▆█▆▅▃▄▄▆▇▄ |
 | 8 | <a href="https://github.com/bring-shrubbery"><img src="https://avatars.githubusercontent.com/u/29360707?s=48" width="24" height="24" alt=""></a> [bring-shrubbery](https://github.com/bring-shrubbery)<br><sub>Antoni Silvestrovič</sub> | **773** | 1,690 | 1d | +61% | 3 | 118 | · | ▁▃▄▄▃▅▄▅▅▇█▆ |
 | 9 | <a href="https://github.com/belomaxorka"><img src="https://avatars.githubusercontent.com/u/54049465?s=48" width="24" height="24" alt=""></a> [belomaxorka](https://github.com/belomaxorka)<br><sub>Roman Kelesidis</sub> | **772** | 1,711 | 11d | +207% | 2 | 236 | · | ▄▄▅▄▂▂▃▂▄█▇▆ |
 | 10 | <a href="https://github.com/laurynas-biveinis"><img src="https://avatars.githubusercontent.com/u/58894?s=48" width="24" height="24" alt=""></a> [laurynas-biveinis](https://github.com/laurynas-biveinis)<br><sub>Laurynas Biveinis</sub> | **761** | 1,613 | 12d | +20% | 10 | 77 | · | ▂▂▂▂▃▅▄▃▇▂▅█ |

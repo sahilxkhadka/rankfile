@@ -2,7 +2,7 @@
 
 102 ranked out of 32,414 developers who list Greece on GitHub. Entry needs about 220 followers. Updated 2026-12-25.
 
-3 of the 6 people checked so far published commits co-authored with Claude in the past year.
+4 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/sdroege"><img src="https://avatars.githubusercontent.com/u/301846?s=48" width="24" height="24" alt=""></a> [sdroege](https://github.com/sdroege)<br><sub>Sebastian Dröge</sub> | **863** | 3,719 | 72d | +20% | 311 | 478 | 0 | ▅▆▃▄▄▅▄▄▅▃█▅ |
 | 5 | <a href="https://github.com/geoand"><img src="https://avatars.githubusercontent.com/u/4374975?s=48" width="24" height="24" alt=""></a> [geoand](https://github.com/geoand)<br><sub>Georgios Andrianakis</sub> | **850** | 4,465 | 12d | +65% | 1,826 | 381 | 17 <sub>0.5%</sub> | ▃▅▃▅▅▅▄▃▅▅█▄ |
 | 6 | <a href="https://github.com/kostis-codefresh"><img src="https://avatars.githubusercontent.com/u/39800303?s=48" width="24" height="24" alt=""></a> [kostis-codefresh](https://github.com/kostis-codefresh)<br><sub>Kostis &#40;Octopus Deploy&#41;</sub> | **849** | 5,198 | 55d | -42% | 291 | 276 | 0 | █▃▃▃▃▃▅▄▄▃▃▂ |
-| 7 | <a href="https://github.com/skorokithakis"><img src="https://avatars.githubusercontent.com/u/23648?s=48" width="24" height="24" alt=""></a> [skorokithakis](https://github.com/skorokithakis)<br><sub>Stavros Korokithakis</sub> | **841** | 2,890 | 42d | +112% | 22 | 950 | · | ▂▃▄▄▄▂▂▃▅▄▆█ |
+| 7 | <a href="https://github.com/skorokithakis"><img src="https://avatars.githubusercontent.com/u/23648?s=48" width="24" height="24" alt=""></a> [skorokithakis](https://github.com/skorokithakis)<br><sub>Stavros Korokithakis</sub> | **841** | 2,890 | 42d | +112% | 22 | 950 | 3 <sub>0.1%</sub> | ▂▃▄▄▄▂▂▃▅▄▆█ |
 | 8 | <a href="https://github.com/ktsaou"><img src="https://avatars.githubusercontent.com/u/2662304?s=48" width="24" height="24" alt=""></a> [ktsaou](https://github.com/ktsaou)<br><sub>Costa Tsaousis</sub> | **839** | 6,134 | 10d | -43% | 138 | 711 | · | ▁▂▂▃▂█▄▅▆▄▃▂ |
 | 9 | <a href="https://github.com/aristath"><img src="https://avatars.githubusercontent.com/u/588688?s=48" width="24" height="24" alt=""></a> [aristath](https://github.com/aristath)<br><sub>Ari Stathopoulos</sub> | **816** | 6,621 | 0d | -48% | 16 | 579 | · | ▁▄▅▄▇▅█▇█▄▆▃ |
 | 10 | <a href="https://github.com/chatziko"><img src="https://avatars.githubusercontent.com/u/362089?s=48" width="24" height="24" alt=""></a> [chatziko](https://github.com/chatziko)<br><sub>Kostas Chatzikokolakis</sub> | **787** | 2,977 | 131d | -13% | 0 | 299 | · | ▁▂▂▁▁▂▄▅█▅▇▄ |
@@ -154,6 +154,7 @@
 | 1 | <a href="https://github.com/pablof7z"><img src="https://avatars.githubusercontent.com/u/779813?s=48" width="24" height="24" alt=""></a> [pablof7z](https://github.com/pablof7z)<br><sub>Pablo Fernandez</sub> | **6,616 <sub>36.3%</sub>** | ▂▂▂▃▄█▇▄▃▂▂▃ |
 | 2 | <a href="https://github.com/gakonst"><img src="https://avatars.githubusercontent.com/u/17802178?s=48" width="24" height="24" alt=""></a> [gakonst](https://github.com/gakonst)<br><sub>Georgios Konstantopoulos</sub> | **82 <sub>0.3%</sub>** | ▁▃▂▁▁▁▁▁▂▃█▄ |
 | 3 | <a href="https://github.com/geoand"><img src="https://avatars.githubusercontent.com/u/4374975?s=48" width="24" height="24" alt=""></a> [geoand](https://github.com/geoand)<br><sub>Georgios Andrianakis</sub> | **17 <sub>0.5%</sub>** | ▃▅▃▅▅▅▄▃▅▅█▄ |
+| 4 | <a href="https://github.com/skorokithakis"><img src="https://avatars.githubusercontent.com/u/23648?s=48" width="24" height="24" alt=""></a> [skorokithakis](https://github.com/skorokithakis)<br><sub>Stavros Korokithakis</sub> | **3 <sub>0.1%</sub>** | ▂▃▄▄▄▂▂▃▅▄▆█ |
 
 </details>
 

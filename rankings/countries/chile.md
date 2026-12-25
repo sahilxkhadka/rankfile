@@ -2,7 +2,7 @@
 
 100 ranked out of 46,342 developers who list Chile on GitHub. Entry needs about 159 followers. Updated 2026-12-25.
 
-5 of the 6 people checked so far published commits co-authored with Claude in the past year.
+6 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/Blandskron"><img src="https://avatars.githubusercontent.com/u/93203724?s=48" width="24" height="24" alt=""></a> [Blandskron](https://github.com/Blandskron)<br><sub>Bastian Landskron</sub> | **824** | 3,507 | 6d | +33% | 11 | 1,203 | 404 <sub>19.9%</sub> | ▂▂▁▁▁▁▁▁█▂▅▆ |
 | 5 | <a href="https://github.com/rodyherrera"><img src="https://avatars.githubusercontent.com/u/69746956?s=48" width="24" height="24" alt=""></a> [rodyherrera](https://github.com/rodyherrera)<br><sub>Rodolfo Herrera Hernandez</sub> | **814** | 5,910 | 2d | +153% | 0 | 235 | 27 <sub>0.6%</sub> | ▁▂▂▂▁▂▂▃▃▃█▇ |
 | 6 | <a href="https://github.com/jbkunst"><img src="https://avatars.githubusercontent.com/u/56481?s=48" width="24" height="24" alt=""></a> [jbkunst](https://github.com/jbkunst)<br><sub>Joshua Kunst</sub> | **810** | 3,048 | 65d | -62% | 0 | 519 | 0 | ▁▁▁▁▁▂▅█▅▁▄▃ |
-| 7 | <a href="https://github.com/cmartinezs"><img src="https://avatars.githubusercontent.com/u/8823837?s=48" width="24" height="24" alt=""></a> [cmartinezs](https://github.com/cmartinezs)<br><sub>Carlos F. Martínez Sánchez</sub> | **805** | 6,736 | 2d | -87% | 2 | 205 | · | ▁▁▁▁▁▁▁▃█▁▁▁ |
+| 7 | <a href="https://github.com/cmartinezs"><img src="https://avatars.githubusercontent.com/u/8823837?s=48" width="24" height="24" alt=""></a> [cmartinezs](https://github.com/cmartinezs)<br><sub>Carlos F. Martínez Sánchez</sub> | **805** | 6,736 | 2d | -87% | 2 | 205 | 388 <sub>7.8%</sub> | ▁▁▁▁▁▁▁▃█▁▁▁ |
 | 8 | <a href="https://github.com/NachoOFC"><img src="https://avatars.githubusercontent.com/u/105531940?s=48" width="24" height="24" alt=""></a> [NachoOFC](https://github.com/NachoOFC)<br><sub>Nacho</sub> | **802** | 4,169 | 370d | -62% | 3 | 2,265 | · | ▅▇▇█▆█▆▅▅▃▃▂ |
 | 9 | <a href="https://github.com/aledbf"><img src="https://avatars.githubusercontent.com/u/161571?s=48" width="24" height="24" alt=""></a> [aledbf](https://github.com/aledbf)<br><sub>Manuel Alejandro de Brito Fontes</sub> | **790** | 7,898 | 40d | +640% | 0 | 521 | · | ▂▁▁▁▁▁▁▁▃▄▇█ |
 | 10 | <a href="https://github.com/gnapse"><img src="https://avatars.githubusercontent.com/u/15199?s=48" width="24" height="24" alt=""></a> [gnapse](https://github.com/gnapse)<br><sub>Ernesto García</sub> | **787** | 1,236 | 27d | +89% | 101 | 171 | · | ▂▄▃▃▂▃▁▃██▆▆ |
@@ -150,9 +150,10 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Blandskron"><img src="https://avatars.githubusercontent.com/u/93203724?s=48" width="24" height="24" alt=""></a> [Blandskron](https://github.com/Blandskron)<br><sub>Bastian Landskron</sub> | **404 <sub>19.9%</sub>** | ▂▂▁▁▁▁▁▁█▂▅▆ |
-| 2 | <a href="https://github.com/montoyamoraga"><img src="https://avatars.githubusercontent.com/u/3926350?s=48" width="24" height="24" alt=""></a> [montoyamoraga](https://github.com/montoyamoraga)<br><sub>aarón montoya-moraga</sub> | **45 <sub>0.5%</sub>** | ▁▁▃█▄█▂▆▅▄▅▃ |
-| 3 | <a href="https://github.com/Axel-DaMage"><img src="https://avatars.githubusercontent.com/u/178504369?s=48" width="24" height="24" alt=""></a> [Axel-DaMage](https://github.com/Axel-DaMage)<br><sub>inop1a</sub> | **38 <sub>1.8%</sub>** | ▂▂▂▂▂▂▄█▅█▇▄ |
-| 4 | <a href="https://github.com/rodyherrera"><img src="https://avatars.githubusercontent.com/u/69746956?s=48" width="24" height="24" alt=""></a> [rodyherrera](https://github.com/rodyherrera)<br><sub>Rodolfo Herrera Hernandez</sub> | **27 <sub>0.6%</sub>** | ▁▂▂▂▁▂▂▃▃▃█▇ |
+| 2 | <a href="https://github.com/cmartinezs"><img src="https://avatars.githubusercontent.com/u/8823837?s=48" width="24" height="24" alt=""></a> [cmartinezs](https://github.com/cmartinezs)<br><sub>Carlos F. Martínez Sánchez</sub> | **388 <sub>7.8%</sub>** | ▁▁▁▁▁▁▁▃█▁▁▁ |
+| 3 | <a href="https://github.com/montoyamoraga"><img src="https://avatars.githubusercontent.com/u/3926350?s=48" width="24" height="24" alt=""></a> [montoyamoraga](https://github.com/montoyamoraga)<br><sub>aarón montoya-moraga</sub> | **45 <sub>0.5%</sub>** | ▁▁▃█▄█▂▆▅▄▅▃ |
+| 4 | <a href="https://github.com/Axel-DaMage"><img src="https://avatars.githubusercontent.com/u/178504369?s=48" width="24" height="24" alt=""></a> [Axel-DaMage](https://github.com/Axel-DaMage)<br><sub>inop1a</sub> | **38 <sub>1.8%</sub>** | ▂▂▂▂▂▂▄█▅█▇▄ |
+| 5 | <a href="https://github.com/rodyherrera"><img src="https://avatars.githubusercontent.com/u/69746956?s=48" width="24" height="24" alt=""></a> [rodyherrera](https://github.com/rodyherrera)<br><sub>Rodolfo Herrera Hernandez</sub> | **27 <sub>0.6%</sub>** | ▁▂▂▂▁▂▂▃▃▃█▇ |
 
 </details>
 

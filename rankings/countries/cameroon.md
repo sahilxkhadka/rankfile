@@ -2,7 +2,7 @@
 
 100 ranked out of 6,546 developers who list Cameroon on GitHub. Entry needs about 52 followers. Updated 2026-12-25.
 
-3 of the 6 people checked so far published commits co-authored with Claude in the past year.
+4 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/ln-dev7"><img src="https://avatars.githubusercontent.com/u/62269693?s=48" width="24" height="24" alt=""></a> [ln-dev7](https://github.com/ln-dev7)<br><sub>LN</sub> | **778** | 2,270 | 76d | +195% | 0 | 1,274 | 457 <sub>9.9%</sub> | ▁▂▂▃▃▄▂▂▄▆▆█ |
 | 5 | <a href="https://github.com/Awambeng"><img src="https://avatars.githubusercontent.com/u/114798938?s=48" width="24" height="24" alt=""></a> [Awambeng](https://github.com/Awambeng) | **757** | 1,329 | 0d | +113% | 219 | 120 | 0 | ▂▂▂▄▃▄▂▃▄▅█▅ |
 | 6 | <a href="https://github.com/Blair2004"><img src="https://avatars.githubusercontent.com/u/5265663?s=48" width="24" height="24" alt=""></a> [Blair2004](https://github.com/Blair2004)<br><sub>Blair Jersyer</sub> | **753** | 537 | 1d | +93% | 76 | 178 | 0 | ▂▃▂▃▃▃▂▂▃█▃▁ |
-| 7 | <a href="https://github.com/Arielpetit"><img src="https://avatars.githubusercontent.com/u/111531313?s=48" width="24" height="24" alt=""></a> [Arielpetit](https://github.com/Arielpetit)<br><sub>arielpetit</sub> | **747** | 1,662 | 5d | +31% | 97 | 535 | · | ▂▇▄▃▁▃▃▄█▅█▇ |
+| 7 | <a href="https://github.com/Arielpetit"><img src="https://avatars.githubusercontent.com/u/111531313?s=48" width="24" height="24" alt=""></a> [Arielpetit](https://github.com/Arielpetit)<br><sub>arielpetit</sub> | **747** | 1,662 | 5d | +31% | 97 | 535 | 22 <sub>1.9%</sub> | ▂▇▄▃▁▃▃▄█▅█▇ |
 | 8 | <a href="https://github.com/BorisGautier"><img src="https://avatars.githubusercontent.com/u/26621264?s=48" width="24" height="24" alt=""></a> [BorisGautier](https://github.com/BorisGautier)<br><sub>Boris Gautier </sub> | **736** | 796 | 0d | +2% | 116 | 132 | · | ▄▄▃█▆▇▄▄▄▄▇▂ |
 | 9 | <a href="https://github.com/elroykanye"><img src="https://avatars.githubusercontent.com/u/68631069?s=48" width="24" height="24" alt=""></a> [elroykanye](https://github.com/elroykanye)<br><sub>Elroy Kimbi</sub> | **731** | 1,431 | 6d | -34% | 0 | 86 | · | ▂▂▁▁▁▆█▃▇▄▄▅ |
 | 10 | <a href="https://github.com/bansikah22"><img src="https://avatars.githubusercontent.com/u/180421787?s=48" width="24" height="24" alt=""></a> [bansikah22](https://github.com/bansikah22)<br><sub>Noel Bansikah </sub> | **727** | 1,145 | 11d | +5% | 10 | 101 | · | ▄▇▆▇▆▅▃▆█▆▆▆ |
@@ -151,7 +151,8 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ln-dev7"><img src="https://avatars.githubusercontent.com/u/62269693?s=48" width="24" height="24" alt=""></a> [ln-dev7](https://github.com/ln-dev7)<br><sub>LN</sub> | **457 <sub>9.9%</sub>** | ▁▂▂▃▃▄▂▂▄▆▆█ |
 | 2 | <a href="https://github.com/iws3"><img src="https://avatars.githubusercontent.com/u/193780176?s=48" width="24" height="24" alt=""></a> [iws3](https://github.com/iws3)<br><sub>Fonyuy Gita</sub> | **38 <sub>0.5%</sub>** | ▁▂▄█▄▂▁▁▂▂▁▁ |
-| 3 | <a href="https://github.com/AssahBismarkabah"><img src="https://avatars.githubusercontent.com/u/134822946?s=48" width="24" height="24" alt=""></a> [AssahBismarkabah](https://github.com/AssahBismarkabah)<br><sub>Assah Bismark</sub> | **1 <sub>0.1%</sub>** | ▂▃▃▅▅▆▆▆▃██▇ |
+| 3 | <a href="https://github.com/Arielpetit"><img src="https://avatars.githubusercontent.com/u/111531313?s=48" width="24" height="24" alt=""></a> [Arielpetit](https://github.com/Arielpetit)<br><sub>arielpetit</sub> | **22 <sub>1.9%</sub>** | ▂▇▄▃▁▃▃▄█▅█▇ |
+| 4 | <a href="https://github.com/AssahBismarkabah"><img src="https://avatars.githubusercontent.com/u/134822946?s=48" width="24" height="24" alt=""></a> [AssahBismarkabah](https://github.com/AssahBismarkabah)<br><sub>Assah Bismark</sub> | **1 <sub>0.1%</sub>** | ▂▃▃▅▅▆▆▆▃██▇ |
 
 </details>
 

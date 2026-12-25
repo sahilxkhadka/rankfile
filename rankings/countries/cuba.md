@@ -2,7 +2,7 @@
 
 100 ranked out of 2,711 developers who list Cuba on GitHub. Entry needs about 24 followers. Updated 2026-12-25.
 
-2 of the 6 people checked so far published commits co-authored with Claude in the past year.
+2 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/kaelthasmanu"><img src="https://avatars.githubusercontent.com/u/39976595?s=48" width="24" height="24" alt=""></a> [kaelthasmanu](https://github.com/kaelthasmanu)<br><sub>Manuel Gorrin</sub> | **719** | 2,135 | 14d | -30% | 2 | 28 | 0 | ▃▃▄█▆▄▄▆▄▄▃▄ |
 | 5 | <a href="https://github.com/rodnye"><img src="https://avatars.githubusercontent.com/u/89946391?s=48" width="24" height="24" alt=""></a> [rodnye](https://github.com/rodnye)<br><sub>Rodny Estrada León</sub> | **662** | 1,709 | 3d | +186% | 0 | 126 | 0 | ▃▄▆▄▆▅▄▂▁▂▇█ |
 | 6 | <a href="https://github.com/danro-dev"><img src="https://avatars.githubusercontent.com/u/105675604?s=48" width="24" height="24" alt=""></a> [danro-dev](https://github.com/danro-dev)<br><sub>Daniel Rojas Grass</sub> | **650** | 456 | 18d | +307% | 0 | 29 | 0 | ▂▂▁▁▁▂▂▂▂▂▄█ |
-| 7 | <a href="https://github.com/EduardoProfe666"><img src="https://avatars.githubusercontent.com/u/119138695?s=48" width="24" height="24" alt=""></a> [EduardoProfe666](https://github.com/EduardoProfe666)<br><sub>Eduardo Alejandro González Martell</sub> | **650** | 4,709 | 370d | +188% | 0 | 70 | · | ▃▄▃▄▃▃▃▃▃▅██ |
+| 7 | <a href="https://github.com/EduardoProfe666"><img src="https://avatars.githubusercontent.com/u/119138695?s=48" width="24" height="24" alt=""></a> [EduardoProfe666](https://github.com/EduardoProfe666)<br><sub>Eduardo Alejandro González Martell</sub> | **650** | 4,709 | 370d | +188% | 0 | 70 | 0 | ▃▄▃▄▃▃▃▃▃▅██ |
 | 8 | <a href="https://github.com/markospy"><img src="https://avatars.githubusercontent.com/u/106089823?s=48" width="24" height="24" alt=""></a> [markospy](https://github.com/markospy)<br><sub>Marcos Avila</sub> | **638** | 125 | 11d | +23% | 29 | 65 | · | ▂▃▂▃▃▇▅▂▆▄▄█ |
 | 9 | <a href="https://github.com/saulin18"><img src="https://avatars.githubusercontent.com/u/148368921?s=48" width="24" height="24" alt=""></a> [saulin18](https://github.com/saulin18)<br><sub>Saúl Sondón</sub> | **629** | 187 | 3d | -54% | 0 | 101 | · | ▄▅▅▄▅▇▃▇█▃▃▃ |
 | 10 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | · | ▂▂▂▁▂▂▂█▇▅▃▁ |

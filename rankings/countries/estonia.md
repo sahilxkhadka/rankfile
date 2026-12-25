@@ -2,7 +2,7 @@
 
 99 ranked out of 11,203 developers who list Estonia on GitHub. Entry needs about 102 followers. Updated 2026-12-25.
 
-5 of the 6 people checked so far published commits co-authored with Claude in the past year.
+6 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/bxcodec"><img src="https://avatars.githubusercontent.com/u/11002383?s=48" width="24" height="24" alt=""></a> [bxcodec](https://github.com/bxcodec)<br><sub>Iman Tumorang</sub> | **906** | 6,131 | 370d | +2,842% | 19 | 997 | 0 | ▁▁▁▁▁▂▁▁▁▁█▆ |
 | 5 | <a href="https://github.com/kpavlov"><img src="https://avatars.githubusercontent.com/u/1517853?s=48" width="24" height="24" alt=""></a> [kpavlov](https://github.com/kpavlov)<br><sub>Konstantin Pavlov</sub> | **845** | 3,074 | 68d | +41% | 584 | 130 | 351 <sub>21.3%</sub> | ▃▄▄▄▃▄▅▄▅▄█▅ |
 | 6 | <a href="https://github.com/thomasklemm"><img src="https://avatars.githubusercontent.com/u/1100176?s=48" width="24" height="24" alt=""></a> [thomasklemm](https://github.com/thomasklemm)<br><sub>Thomas Klemm</sub> | **844** | 6,225 | 12d | +115% | 32 | 218 | 490 <sub>3.7%</sub> | ▁▁▂▄▂▃▃▃▃▅█▃ |
-| 7 | <a href="https://github.com/egonelbre"><img src="https://avatars.githubusercontent.com/u/192964?s=48" width="24" height="24" alt=""></a> [egonelbre](https://github.com/egonelbre)<br><sub>Egon Elbre</sub> | **842** | 8,055 | 31d | +37% | 22 | 606 | · | ▁▂▂▃▁▁▁█▃▆▄▆ |
+| 7 | <a href="https://github.com/egonelbre"><img src="https://avatars.githubusercontent.com/u/192964?s=48" width="24" height="24" alt=""></a> [egonelbre](https://github.com/egonelbre)<br><sub>Egon Elbre</sub> | **842** | 8,055 | 31d | +37% | 22 | 606 | 574 <sub>5.6%</sub> | ▁▂▂▃▁▁▁█▃▆▄▆ |
 | 8 | <a href="https://github.com/asolntsev"><img src="https://avatars.githubusercontent.com/u/279773?s=48" width="24" height="24" alt=""></a> [asolntsev](https://github.com/asolntsev)<br><sub>Andrei Solntsev</sub> | **821** | 2,419 | 13d | +54% | 248 | 458 | · | ▆▆▄█▃▄▅▅▄▆▇▇ |
 | 9 | <a href="https://github.com/azdanov"><img src="https://avatars.githubusercontent.com/u/6123841?s=48" width="24" height="24" alt=""></a> [azdanov](https://github.com/azdanov)<br><sub>Anton Ždanov</sub> | **821** | 3,175 | 170d | +66% | 83 | 125 | · | ▁▂▃▂▄▄▃▄▆▆██ |
 | 10 | <a href="https://github.com/Param-Harrison"><img src="https://avatars.githubusercontent.com/u/2607519?s=48" width="24" height="24" alt=""></a> [Param-Harrison](https://github.com/Param-Harrison)<br><sub>Paramanantham Harrison</sub> | **820** | 5,379 | 0d | +272% | 6 | 102 | · | ▁▁▁▁▁▁▁▂▄▄█▄ |
@@ -150,9 +150,10 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=48" width="24" height="24" alt=""></a> [ersinkoc](https://github.com/ersinkoc)<br><sub>Ersin KOÇ</sub> | **12,916 <sub>15.4%</sub>** | ▁▂▂▄▃▄▃▂▃▃█▇ |
 | 2 | <a href="https://github.com/andris9"><img src="https://avatars.githubusercontent.com/u/132242?s=48" width="24" height="24" alt=""></a> [andris9](https://github.com/andris9)<br><sub>Andris Reinman</sub> | **2,911 <sub>37.7%</sub>** | ▂▂▂▁▁▂▂▂▃▆█▆ |
-| 3 | <a href="https://github.com/thomasklemm"><img src="https://avatars.githubusercontent.com/u/1100176?s=48" width="24" height="24" alt=""></a> [thomasklemm](https://github.com/thomasklemm)<br><sub>Thomas Klemm</sub> | **490 <sub>3.7%</sub>** | ▁▁▂▄▂▃▃▃▃▅█▃ |
-| 4 | <a href="https://github.com/kpavlov"><img src="https://avatars.githubusercontent.com/u/1517853?s=48" width="24" height="24" alt=""></a> [kpavlov](https://github.com/kpavlov)<br><sub>Konstantin Pavlov</sub> | **351 <sub>21.3%</sub>** | ▃▄▄▄▃▄▅▄▅▄█▅ |
-| 5 | <a href="https://github.com/Wirasm"><img src="https://avatars.githubusercontent.com/u/152263317?s=48" width="24" height="24" alt=""></a> [Wirasm](https://github.com/Wirasm)<br><sub>Rasmus Widing</sub> | **318 <sub>2.1%</sub>** | ▂▃▂▃▂▂▁▄▅▅▆█ |
+| 3 | <a href="https://github.com/egonelbre"><img src="https://avatars.githubusercontent.com/u/192964?s=48" width="24" height="24" alt=""></a> [egonelbre](https://github.com/egonelbre)<br><sub>Egon Elbre</sub> | **574 <sub>5.6%</sub>** | ▁▂▂▃▁▁▁█▃▆▄▆ |
+| 4 | <a href="https://github.com/thomasklemm"><img src="https://avatars.githubusercontent.com/u/1100176?s=48" width="24" height="24" alt=""></a> [thomasklemm](https://github.com/thomasklemm)<br><sub>Thomas Klemm</sub> | **490 <sub>3.7%</sub>** | ▁▁▂▄▂▃▃▃▃▅█▃ |
+| 5 | <a href="https://github.com/kpavlov"><img src="https://avatars.githubusercontent.com/u/1517853?s=48" width="24" height="24" alt=""></a> [kpavlov](https://github.com/kpavlov)<br><sub>Konstantin Pavlov</sub> | **351 <sub>21.3%</sub>** | ▃▄▄▄▃▄▅▄▅▄█▅ |
+| 6 | <a href="https://github.com/Wirasm"><img src="https://avatars.githubusercontent.com/u/152263317?s=48" width="24" height="24" alt=""></a> [Wirasm](https://github.com/Wirasm)<br><sub>Rasmus Widing</sub> | **318 <sub>2.1%</sub>** | ▂▃▂▃▂▂▁▄▅▅▆█ |
 
 </details>
 

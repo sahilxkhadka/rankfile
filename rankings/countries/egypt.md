@@ -2,7 +2,7 @@
 
 100 ranked out of 83,164 developers who list Egypt on GitHub. Entry needs about 383 followers. Updated 2026-12-25.
 
-4 of the 6 people checked so far published commits co-authored with Claude in the past year.
+4 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/D4Vinci"><img src="https://avatars.githubusercontent.com/u/20604835?s=48" width="24" height="24" alt=""></a> [D4Vinci](https://github.com/D4Vinci)<br><sub>Karim shoair</sub> | **817** | 962 | 5d | +25% | 14 | 4,287 | 0 | ▆██▇▄▅▄▄▅▅▆▅ |
 | 5 | <a href="https://github.com/MahmoudMabrok"><img src="https://avatars.githubusercontent.com/u/13488900?s=48" width="24" height="24" alt=""></a> [MahmoudMabrok](https://github.com/MahmoudMabrok)<br><sub>Mahmoud Mabrok Fouad</sub> | **816** | 2,066 | 31d | +99% | 4 | 438 | 443 <sub>29.1%</sub> | ▂▂▂▄▅▄▄▄▁▂▇█ |
 | 6 | <a href="https://github.com/amElnagdy"><img src="https://avatars.githubusercontent.com/u/7650147?s=48" width="24" height="24" alt=""></a> [amElnagdy](https://github.com/amElnagdy)<br><sub>Ahmed Nagdy</sub> | **804** | 835 | 154d | +90% | 24 | 1,399 | 230 <sub>33.7%</sub> | ▁▁▁▁▁▁▁▃█▇▇▇ |
-| 7 | <a href="https://github.com/john0isaac"><img src="https://avatars.githubusercontent.com/u/64026625?s=48" width="24" height="24" alt=""></a> [john0isaac](https://github.com/john0isaac)<br><sub>John Aziz</sub> | **765** | 843 | 5d | +24% | 78 | 480 | · | ▅▆▄▇▆▅▅▅▆▆█▅ |
+| 7 | <a href="https://github.com/john0isaac"><img src="https://avatars.githubusercontent.com/u/64026625?s=48" width="24" height="24" alt=""></a> [john0isaac](https://github.com/john0isaac)<br><sub>John Aziz</sub> | **765** | 843 | 5d | +24% | 78 | 480 | 0 | ▅▆▄▇▆▅▅▅▆▆█▅ |
 | 8 | <a href="https://github.com/yshalsager"><img src="https://avatars.githubusercontent.com/u/17043808?s=48" width="24" height="24" alt=""></a> [yshalsager](https://github.com/yshalsager)<br><sub>Youssif Shaaban Alsager</sub> | **764** | 1,755 | 38d | +192% | 3 | 538 | · | ▂▂▂█▃▂▂▃▂▁▅█ |
 | 9 | <a href="https://github.com/hatemhosny"><img src="https://avatars.githubusercontent.com/u/10176547?s=48" width="24" height="24" alt=""></a> [hatemhosny](https://github.com/hatemhosny)<br><sub>Hatem Hosny</sub> | **748** | 1,788 | 0d | +33% | 5 | 512 | · | ▁▂▃▇▃▃▃▂▅█▃▂ |
 | 10 | <a href="https://github.com/moelzanaty3"><img src="https://avatars.githubusercontent.com/u/16934778?s=48" width="24" height="24" alt=""></a> [moelzanaty3](https://github.com/moelzanaty3)<br><sub>Mohammed Elzanaty</sub> | **735** | 520 | 24d | +87% | 1 | 449 | · | ▄▃▃▅▄▅▃▄▅▄██ |

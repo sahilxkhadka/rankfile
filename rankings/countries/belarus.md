@@ -2,7 +2,7 @@
 
 100 ranked out of 25,915 developers who list Belarus on GitHub. Entry needs about 58 followers. Updated 2026-12-25.
 
-3 of the 6 people checked so far published commits co-authored with Claude in the past year.
+3 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/AndreiDrang"><img src="https://avatars.githubusercontent.com/u/16991365?s=48" width="24" height="24" alt=""></a> [AndreiDrang](https://github.com/AndreiDrang)<br><sub>Andrei</sub> | **766** | 2,018 | 68d | -42% | 5 | 61 | 100 <sub>6.8%</sub> | ▆▇▅▅▅▅██▄▃▅▅ |
 | 5 | <a href="https://github.com/vng"><img src="https://avatars.githubusercontent.com/u/175612?s=48" width="24" height="24" alt=""></a> [vng](https://github.com/vng)<br><sub>Viktor Havaka</sub> | **763** | 1,534 | 13d | +160% | 802 | 102 | 19 <sub>1.3%</sub> | ▂▃▄▅▃▅▃▂▂▃█▅ |
 | 6 | <a href="https://github.com/kirich1409"><img src="https://avatars.githubusercontent.com/u/2403657?s=48" width="24" height="24" alt=""></a> [kirich1409](https://github.com/kirich1409)<br><sub>Kirill Rozov</sub> | **747** | 3,515 | 4d | -39% | 11 | 479 | 785 <sub>67.8%</sub> | ▁▃▃▅▂█▄▂▁▂▂▂ |
-| 7 | <a href="https://github.com/Bayselonarrend"><img src="https://avatars.githubusercontent.com/u/105596284?s=48" width="24" height="24" alt=""></a> [Bayselonarrend](https://github.com/Bayselonarrend)<br><sub>Anton Titovets</sub> | **738** | 3,773 | 20d | +80% | 1 | 150 | · | ▂▅▇█▇▇▂▁▁▁▂▃ |
+| 7 | <a href="https://github.com/Bayselonarrend"><img src="https://avatars.githubusercontent.com/u/105596284?s=48" width="24" height="24" alt=""></a> [Bayselonarrend](https://github.com/Bayselonarrend)<br><sub>Anton Titovets</sub> | **738** | 3,773 | 20d | +80% | 1 | 150 | 0 | ▂▅▇█▇▇▂▁▁▁▂▃ |
 | 8 | <a href="https://github.com/fxpw"><img src="https://avatars.githubusercontent.com/u/84588274?s=48" width="24" height="24" alt=""></a> [fxpw](https://github.com/fxpw) | **713** | 491 | 91d | +103% | 110 | 81 | · | ▂▃▃▄▄▅▄▄▃▇█▅ |
 | 9 | <a href="https://github.com/michail-nikolaev"><img src="https://avatars.githubusercontent.com/u/2277142?s=48" width="24" height="24" alt=""></a> [michail-nikolaev](https://github.com/michail-nikolaev)<br><sub>Mikhail Nikalayeu</sub> | **708** | 3,595 | 0d | -45% | 109 | 71 | · | ▄▆█▃▂▁▁▁▁▁▁▁ |
 | 10 | <a href="https://github.com/nbulaj"><img src="https://avatars.githubusercontent.com/u/1443426?s=48" width="24" height="24" alt=""></a> [nbulaj](https://github.com/nbulaj)<br><sub>Nikita Bulai</sub> | **690** | 780 | 5d | -55% | 340 | 82 | · | ▁▂▃▄▅▄██▆▃▄▃ |

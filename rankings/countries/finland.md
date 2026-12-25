@@ -2,7 +2,7 @@
 
 100 ranked out of 43,852 developers who list Finland on GitHub. Entry needs about 321 followers. Updated 2026-12-25.
 
-3 of the 6 people checked so far published commits co-authored with Claude in the past year.
+4 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/dalathegreat"><img src="https://avatars.githubusercontent.com/u/26695010?s=48" width="24" height="24" alt=""></a> [dalathegreat](https://github.com/dalathegreat)<br><sub>Daniel Öster</sub> | **894** | 2,558 | 0d | -27% | 547 | 2,108 | 0 | ▅▆▅▄▅▇███▇▆▅ |
 | 5 | <a href="https://github.com/kijai"><img src="https://avatars.githubusercontent.com/u/40791699?s=48" width="24" height="24" alt=""></a> [kijai](https://github.com/kijai)<br><sub>Jukka Seppänen</sub> | **871** | 1,295 | 1d | +14% | 62 | 6,839 | 0 | ▅▅▅▄▇█▂▅▃▄▄▃ |
 | 6 | <a href="https://github.com/aloctavodia"><img src="https://avatars.githubusercontent.com/u/1338958?s=48" width="24" height="24" alt=""></a> [aloctavodia](https://github.com/aloctavodia)<br><sub>Osvaldo A Martin</sub> | **861** | 1,744 | 0d | +21% | 380 | 685 | 0 | ▃▆▄▅▄▆▄▄█▅▇█ |
-| 7 | <a href="https://github.com/lahma"><img src="https://avatars.githubusercontent.com/u/171892?s=48" width="24" height="24" alt=""></a> [lahma](https://github.com/lahma)<br><sub>Marko Lahma</sub> | **861** | 10,387 | 7d | +7% | 267 | 385 | · | ▁▁▂▂▁▁▂▅█▃▅▇ |
+| 7 | <a href="https://github.com/lahma"><img src="https://avatars.githubusercontent.com/u/171892?s=48" width="24" height="24" alt=""></a> [lahma](https://github.com/lahma)<br><sub>Marko Lahma</sub> | **861** | 10,387 | 7d | +7% | 267 | 385 | 5,572 <sub>93.7%</sub> | ▁▁▂▂▁▁▂▅█▃▅▇ |
 | 8 | <a href="https://github.com/skx"><img src="https://avatars.githubusercontent.com/u/735291?s=48" width="24" height="24" alt=""></a> [skx](https://github.com/skx)<br><sub>Steve Kemp</sub> | **856** | 2,789 | 0d | -68% | 0 | 507 | · | ▁▁▄▂▄██▂▂▂▂▂ |
 | 9 | <a href="https://github.com/nikohoffren"><img src="https://avatars.githubusercontent.com/u/82566656?s=48" width="24" height="24" alt=""></a> [nikohoffren](https://github.com/nikohoffren)<br><sub>Niko Hoffrén</sub> | **854** | 3,691 | 6d | +10% | 736 | 647 | · | ▆▆▇▇█▆▆▆▅▆▅▇ |
 | 10 | <a href="https://github.com/akheron"><img src="https://avatars.githubusercontent.com/u/70927?s=48" width="24" height="24" alt=""></a> [akheron](https://github.com/akheron)<br><sub>Petri Lehtinen</sub> | **848** | 2,386 | 0d | +79% | 239 | 523 | · | ▃█▇▆▆▅▂▃▅▆▅▅ |
@@ -149,8 +149,9 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/hugovk"><img src="https://avatars.githubusercontent.com/u/1324225?s=48" width="24" height="24" alt=""></a> [hugovk](https://github.com/hugovk)<br><sub>Hugo van Kemenade</sub> | **17 <sub>0.3%</sub>** | ▄▄▃█▅▃▄▄▄▂▂▁ |
-| 2 | <a href="https://github.com/penberg"><img src="https://avatars.githubusercontent.com/u/81939?s=48" width="24" height="24" alt=""></a> [penberg](https://github.com/penberg)<br><sub>Pekka Enberg</sub> | **15 <sub>0.1%</sub>** | ▄▄▃▅▃▃▃▃▅▃█▄ |
+| 1 | <a href="https://github.com/lahma"><img src="https://avatars.githubusercontent.com/u/171892?s=48" width="24" height="24" alt=""></a> [lahma](https://github.com/lahma)<br><sub>Marko Lahma</sub> | **5,572 <sub>93.7%</sub>** | ▁▁▂▂▁▁▂▅█▃▅▇ |
+| 2 | <a href="https://github.com/hugovk"><img src="https://avatars.githubusercontent.com/u/1324225?s=48" width="24" height="24" alt=""></a> [hugovk](https://github.com/hugovk)<br><sub>Hugo van Kemenade</sub> | **17 <sub>0.3%</sub>** | ▄▄▃█▅▃▄▄▄▂▂▁ |
+| 3 | <a href="https://github.com/penberg"><img src="https://avatars.githubusercontent.com/u/81939?s=48" width="24" height="24" alt=""></a> [penberg](https://github.com/penberg)<br><sub>Pekka Enberg</sub> | **15 <sub>0.1%</sub>** | ▄▄▃▅▃▃▃▃▅▃█▄ |
 
 </details>
 

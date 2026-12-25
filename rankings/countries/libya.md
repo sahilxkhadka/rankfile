@@ -2,7 +2,7 @@
 
 100 ranked out of 1,847 developers who list Libya on GitHub. Entry needs about 24 followers. Updated 2026-12-25.
 
-5 of the 6 people checked so far published commits co-authored with Claude in the past year.
+6 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/almontasser"><img src="https://avatars.githubusercontent.com/u/19656179?s=48" width="24" height="24" alt=""></a> [almontasser](https://github.com/almontasser)<br><sub>Mahmoud Almontasser</sub> | **657** | 795 | 158d | +90% | 3 | 29 | 0 | ▂▂▂▃▂▄▂▅▄▆▄█ |
 | 5 | <a href="https://github.com/Nick-800"><img src="https://avatars.githubusercontent.com/u/114080498?s=48" width="24" height="24" alt=""></a> [Nick-800](https://github.com/Nick-800)<br><sub>Sohaib Kamash</sub> | **656** | 948 | 82d | +285% | 0 | 24 | 469 <sub>50.9%</sub> | ▁▂▂▂▃▃▂▂▂▅█▇ |
 | 6 | <a href="https://github.com/Monther-bug"><img src="https://avatars.githubusercontent.com/u/159758834?s=48" width="24" height="24" alt=""></a> [Monther-bug](https://github.com/Monther-bug)<br><sub>Monther</sub> | **644** | 353 | 4d | +18% | 7 | 65 | 124 <sub>45.6%</sub> | ▆▄▆▇▇▄▅█▂▇▆▄ |
-| 7 | <a href="https://github.com/mosabsomaer"><img src="https://avatars.githubusercontent.com/u/50563652?s=48" width="24" height="24" alt=""></a> [mosabsomaer](https://github.com/mosabsomaer) | **637** | 334 | 7d | +124% | 2 | 31 | · | ▂▂▄▃▂▂▂▂▆▇█▆ |
+| 7 | <a href="https://github.com/mosabsomaer"><img src="https://avatars.githubusercontent.com/u/50563652?s=48" width="24" height="24" alt=""></a> [mosabsomaer](https://github.com/mosabsomaer) | **637** | 334 | 7d | +124% | 2 | 31 | 35 <sub>12.1%</sub> | ▂▂▄▃▂▂▂▂▆▇█▆ |
 | 8 | <a href="https://github.com/alti3"><img src="https://avatars.githubusercontent.com/u/2446317?s=48" width="24" height="24" alt=""></a> [alti3](https://github.com/alti3)<br><sub>Altaher Emhemed</sub> | **625** | 192 | 28d | +67% | 0 | 26 | · | ▃▂▃▃▃▄▃▃▃▂▄█ |
 | 9 | <a href="https://github.com/ayagaidi"><img src="https://avatars.githubusercontent.com/u/42711252?s=48" width="24" height="24" alt=""></a> [ayagaidi](https://github.com/ayagaidi)<br><sub>Yaya</sub> | **620** | 155 | 50d | +226% | 0 | 39 | · | ▁▂▁▁▁▁▁▁▆▆█▆ |
 | 10 | <a href="https://github.com/khengari77"><img src="https://avatars.githubusercontent.com/u/56775117?s=48" width="24" height="24" alt=""></a> [khengari77](https://github.com/khengari77)<br><sub>Abdulrahman Khengari</sub> | **610** | 2,275 | 7d | +2,020% | 17 | 38 | · | ▁▁▁▁▁▁▁▁▁▁█▅ |
@@ -153,7 +153,8 @@
 | 2 | <a href="https://github.com/Nick-800"><img src="https://avatars.githubusercontent.com/u/114080498?s=48" width="24" height="24" alt=""></a> [Nick-800](https://github.com/Nick-800)<br><sub>Sohaib Kamash</sub> | **469 <sub>50.9%</sub>** | ▁▂▂▂▃▃▂▂▂▅█▇ |
 | 3 | <a href="https://github.com/Monther-bug"><img src="https://avatars.githubusercontent.com/u/159758834?s=48" width="24" height="24" alt=""></a> [Monther-bug](https://github.com/Monther-bug)<br><sub>Monther</sub> | **124 <sub>45.6%</sub>** | ▆▄▆▇▇▄▅█▂▇▆▄ |
 | 4 | <a href="https://github.com/mohn93"><img src="https://avatars.githubusercontent.com/u/11969733?s=48" width="24" height="24" alt=""></a> [mohn93](https://github.com/mohn93)<br><sub>Mohaned Benmesken</sub> | **60 <sub>2.4%</sub>** | ▁▃▂▃▄▅▂▃▅▇█▆ |
-| 5 | <a href="https://github.com/sulimanbenhalim"><img src="https://avatars.githubusercontent.com/u/44615499?s=48" width="24" height="24" alt=""></a> [sulimanbenhalim](https://github.com/sulimanbenhalim)<br><sub>Suliman Benhalim</sub> | **12 <sub>0.5%</sub>** | ▂▃▄▃▃▂▂▇▇██▄ |
+| 5 | <a href="https://github.com/mosabsomaer"><img src="https://avatars.githubusercontent.com/u/50563652?s=48" width="24" height="24" alt=""></a> [mosabsomaer](https://github.com/mosabsomaer) | **35 <sub>12.1%</sub>** | ▂▂▄▃▂▂▂▂▆▇█▆ |
+| 6 | <a href="https://github.com/sulimanbenhalim"><img src="https://avatars.githubusercontent.com/u/44615499?s=48" width="24" height="24" alt=""></a> [sulimanbenhalim](https://github.com/sulimanbenhalim)<br><sub>Suliman Benhalim</sub> | **12 <sub>0.5%</sub>** | ▂▃▄▃▃▂▂▇▇██▄ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 100 ranked out of 83,396 developers who list Colombia on GitHub. Entry needs about 194 followers. Updated 2026-12-25.
 
-3 of the 6 people checked so far published commits co-authored with Claude in the past year.
+4 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/ccordoba12"><img src="https://avatars.githubusercontent.com/u/365293?s=48" width="24" height="24" alt=""></a> [ccordoba12](https://github.com/ccordoba12)<br><sub>Carlos Cordoba</sub> | **795** | 1,180 | 0d | -12% | 351 | 726 | 0 | ▄▇▆█▃▅▆▅█▅▇▄ |
 | 5 | <a href="https://github.com/germanescobar"><img src="https://avatars.githubusercontent.com/u/166389?s=48" width="24" height="24" alt=""></a> [germanescobar](https://github.com/germanescobar)<br><sub>German Escobar</sub> | **793** | 1,270 | 27d | -38% | 3 | 340 | 106 <sub>20.6%</sub> | ▂▂▂▃▃█▅▅▆▄▃▄ |
 | 6 | <a href="https://github.com/vtamara"><img src="https://avatars.githubusercontent.com/u/701221?s=48" width="24" height="24" alt=""></a> [vtamara](https://github.com/vtamara)<br><sub>Vladimir Támara Patiño</sub> | **782** | 3,231 | 75d | +13% | 0 | 290 | 0 | ▆▄▃█▇█▇▆▇▆▇█ |
-| 7 | <a href="https://github.com/andresmontoyat"><img src="https://avatars.githubusercontent.com/u/779399?s=48" width="24" height="24" alt=""></a> [andresmontoyat](https://github.com/andresmontoyat)<br><sub>Carlos Andrés Montoya Tobón</sub> | **763** | 2,172 | 1d | -51% | 1 | 269 | · | ▁▂▂▃▄█▇▇▆▆▄▂ |
+| 7 | <a href="https://github.com/andresmontoyat"><img src="https://avatars.githubusercontent.com/u/779399?s=48" width="24" height="24" alt=""></a> [andresmontoyat](https://github.com/andresmontoyat)<br><sub>Carlos Andrés Montoya Tobón</sub> | **763** | 2,172 | 1d | -51% | 1 | 269 | 834 <sub>46.7%</sub> | ▁▂▂▃▄█▇▇▆▆▄▂ |
 | 8 | <a href="https://github.com/jahirfiquitiva"><img src="https://avatars.githubusercontent.com/u/10360816?s=48" width="24" height="24" alt=""></a> [jahirfiquitiva](https://github.com/jahirfiquitiva)<br><sub>Jahir Fiquitiva ☻</sub> | **755** | 532 | 11d | +123% | 1 | 930 | · | ▂▃▄▃▃▆▂▃▅▆▆█ |
 | 9 | <a href="https://github.com/lucas-barake"><img src="https://avatars.githubusercontent.com/u/86905052?s=48" width="24" height="24" alt=""></a> [lucas-barake](https://github.com/lucas-barake)<br><sub>Lucas Patron</sub> | **744** | 1,152 | 1d | -49% | 0 | 251 | · | ▄▆▄▁▂▆██▆▄▂▆ |
 | 10 | <a href="https://github.com/danyel117"><img src="https://avatars.githubusercontent.com/u/11917658?s=48" width="24" height="24" alt=""></a> [danyel117](https://github.com/danyel117)<br><sub>Daniel Saldarriaga López</sub> | **716** | 303 | 12d | +131% | 60 | 396 | · | ▃▇▅▃▄▃▂▄▃█▇▃ |
@@ -149,8 +149,9 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/germanescobar"><img src="https://avatars.githubusercontent.com/u/166389?s=48" width="24" height="24" alt=""></a> [germanescobar](https://github.com/germanescobar)<br><sub>German Escobar</sub> | **106 <sub>20.6%</sub>** | ▂▂▂▃▃█▅▅▆▄▃▄ |
-| 2 | <a href="https://github.com/goanpeca"><img src="https://avatars.githubusercontent.com/u/3627835?s=48" width="24" height="24" alt=""></a> [goanpeca](https://github.com/goanpeca)<br><sub>Gonzalo Peña-Castellanos</sub> | **3 <sub>0.1%</sub>** | ▁▂▂▁▅▇▃▅▆▃█▅ |
+| 1 | <a href="https://github.com/andresmontoyat"><img src="https://avatars.githubusercontent.com/u/779399?s=48" width="24" height="24" alt=""></a> [andresmontoyat](https://github.com/andresmontoyat)<br><sub>Carlos Andrés Montoya Tobón</sub> | **834 <sub>46.7%</sub>** | ▁▂▂▃▄█▇▇▆▆▄▂ |
+| 2 | <a href="https://github.com/germanescobar"><img src="https://avatars.githubusercontent.com/u/166389?s=48" width="24" height="24" alt=""></a> [germanescobar](https://github.com/germanescobar)<br><sub>German Escobar</sub> | **106 <sub>20.6%</sub>** | ▂▂▂▃▃█▅▅▆▄▃▄ |
+| 3 | <a href="https://github.com/goanpeca"><img src="https://avatars.githubusercontent.com/u/3627835?s=48" width="24" height="24" alt=""></a> [goanpeca](https://github.com/goanpeca)<br><sub>Gonzalo Peña-Castellanos</sub> | **3 <sub>0.1%</sub>** | ▁▂▂▁▅▇▃▅▆▃█▅ |
 
 </details>
 

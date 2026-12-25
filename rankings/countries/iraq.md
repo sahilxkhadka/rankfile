@@ -2,7 +2,7 @@
 
 100 ranked out of 7,775 developers who list Iraq on GitHub. Entry needs about 57 followers. Updated 2026-12-25.
 
-4 of the 6 people checked so far published commits co-authored with Claude in the past year.
+4 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/ultradevx"><img src="https://avatars.githubusercontent.com/u/77267002?s=48" width="24" height="24" alt=""></a> [ultradevx](https://github.com/ultradevx)<br><sub>Mohammed Khalid</sub> | **646** | 757 | 4d | +2,870% | 105 | 73 | 17 <sub>14.3%</sub> | ▁▁▁▁▁▁▁▁▁▁▁█ |
 | 5 | <a href="https://github.com/itsmbaqer"><img src="https://avatars.githubusercontent.com/u/29139715?s=48" width="24" height="24" alt=""></a> [itsmbaqer](https://github.com/itsmbaqer)<br><sub>Muhammed Baqer Ahmed </sub> | **630** | 138 | 49d | +429% | 0 | 71 | 75 <sub>37.3%</sub> | ▂▁▁▁▁▂▂▂▂▄▄█ |
 | 6 | <a href="https://github.com/Aziz-AXG"><img src="https://avatars.githubusercontent.com/u/74980212?s=48" width="24" height="24" alt=""></a> [Aziz-AXG](https://github.com/Aziz-AXG)<br><sub>Aziz falah</sub> | **604** | 46 | 19d | +52% | 0 | 3,586 | 6 <sub>16.7%</sub> | ▂▃▃▃▃▄▄▃▄▂▅█ |
-| 7 | <a href="https://github.com/TARQkop"><img src="https://avatars.githubusercontent.com/u/210092720?s=48" width="24" height="24" alt=""></a> [TARQkop](https://github.com/TARQkop)<br><sub>TARIQ</sub> | **590** | 265 | 24d | -47% | 0 | 217 | · | ▁▂▃▃▆▅▇▇█▄▅▃ |
+| 7 | <a href="https://github.com/TARQkop"><img src="https://avatars.githubusercontent.com/u/210092720?s=48" width="24" height="24" alt=""></a> [TARQkop](https://github.com/TARQkop)<br><sub>TARIQ</sub> | **590** | 265 | 24d | -47% | 0 | 217 | 0 | ▁▂▃▃▆▅▇▇█▄▅▃ |
 | 8 | <a href="https://github.com/ZainabAlnajjar"><img src="https://avatars.githubusercontent.com/u/157504076?s=48" width="24" height="24" alt=""></a> [ZainabAlnajjar](https://github.com/ZainabAlnajjar)<br><sub>Zainab Alnajjar</sub> | **590** | 171 | 0d | +14% | 44 | 58 | · | ▇█▅▅▄▃▃▂▄▄▃▃ |
 | 9 | <a href="https://github.com/munafio"><img src="https://avatars.githubusercontent.com/u/20261627?s=48" width="24" height="24" alt=""></a> [munafio](https://github.com/munafio)<br><sub>Munaf A. Mahdi</sub> | **572** | 67 | 18d | +1% | 0 | 411 | · | ▆▇▇▇▅█▇▆▇▇█▆ |
 | 10 | <a href="https://github.com/devmuaz"><img src="https://avatars.githubusercontent.com/u/17835497?s=48" width="24" height="24" alt=""></a> [devmuaz](https://github.com/devmuaz)<br><sub>AbdulMuaz Aqeel</sub> | **536** | 514 | 0d | +55% | 0 | 322 | · | ▂▂▁█▆▁▁▂▄▄▄▂ |
@@ -32,7 +32,7 @@
 | 22 | <a href="https://github.com/Al-Taie"><img src="https://avatars.githubusercontent.com/u/68463985?s=48" width="24" height="24" alt=""></a> [Al-Taie](https://github.com/Al-Taie)<br><sub>Ahmed Mones</sub> | **465** | 412 | 5d | -40% | 0 | 103 | · | ▁▁▂▂▅▃█▁▁▁▄▂ |
 | 23 | <a href="https://github.com/khaledDiZ"><img src="https://avatars.githubusercontent.com/u/37052052?s=48" width="24" height="24" alt=""></a> [khaledDiZ](https://github.com/khaledDiZ)<br><sub>Khaled Breaker</sub> | **465** | 5 | 5d | +493% | 0 | 103 | · | ▁▁▂▁▂▁▁▁▂█▃▂ |
 | 24 | <a href="https://github.com/Asiasama710"><img src="https://avatars.githubusercontent.com/u/105972942?s=48" width="24" height="24" alt=""></a> [Asiasama710](https://github.com/Asiasama710)<br><sub>Asia sama</sub> | **463** | 42 | 3d | -71% | 5 | 153 | · | █▅▂▃▄▄▅▅▇▁▁▃ |
-| 25 | <a href="https://github.com/wajahat-ali-mir-dev"><img src="https://avatars.githubusercontent.com/u/156110102?s=48" width="24" height="24" alt=""></a> [wajahat-ali-mir-dev](https://github.com/wajahat-ali-mir-dev)<br><sub>Wajahat Ali Mir</sub> | **460** | 5,555 | 0d | +132% | 0 | 211 | · | ▁▁█▁▁▁▁▁▁▁▁▁ |
+| 25 | <a href="https://github.com/wajahat-ali-mir-dev"><img src="https://avatars.githubusercontent.com/u/156110102?s=48" width="24" height="24" alt=""></a> [wajahat-ali-mir-dev](https://github.com/wajahat-ali-mir-dev)<br><sub>Wajahat Ali Mir</sub> | **460** | 5,555 | 0d | +132% | 0 | 211 | 0 | ▁▁█▁▁▁▁▁▁▁▁▁ |
 | 26 | <a href="https://github.com/khalidsheet"><img src="https://avatars.githubusercontent.com/u/22039209?s=48" width="24" height="24" alt=""></a> [khalidsheet](https://github.com/khalidsheet)<br><sub>Khalid M. Sheet</sub> | **446** | 342 | 0d | -34% | 0 | 61 | · | ▃▂▁▂█▃▇▂▃▃▄▁ |
 | 27 | <a href="https://github.com/1saifj"><img src="https://avatars.githubusercontent.com/u/31359390?s=48" width="24" height="24" alt=""></a> [1saifj](https://github.com/1saifj)<br><sub>Saif Aljanahi</sub> | **439** | 424 | 2d | +238% | 0 | 66 | · | ▁▂▁▁▂▁▁▁▄██▄ |
 | 28 | <a href="https://github.com/makwanbarzan"><img src="https://avatars.githubusercontent.com/u/42608332?s=48" width="24" height="24" alt=""></a> [makwanbarzan](https://github.com/makwanbarzan)<br><sub>Makwan Barzan</sub> | **431** | 5 | 5d | +17% | 0 | 104 | · | ▄█▄▇▇▅▆▅▇▆█▇ |

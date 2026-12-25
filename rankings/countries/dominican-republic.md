@@ -2,7 +2,7 @@
 
 100 ranked out of 7,528 developers who list Dominican Republic on GitHub. Entry needs about 53 followers. Updated 2026-12-25.
 
-4 of the 6 people checked so far published commits co-authored with Claude in the past year.
+5 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/peopleworks"><img src="https://avatars.githubusercontent.com/u/13633911?s=48" width="24" height="24" alt=""></a> [peopleworks](https://github.com/peopleworks)<br><sub>Pedro Hernández</sub> | **773** | 1,950 | 12d | +75% | 4 | 60 | 967 <sub>64.6%</sub> | ▁▁▂▂▂▃▂▄▆▅▇█ |
 | 5 | <a href="https://github.com/Jadhielv"><img src="https://avatars.githubusercontent.com/u/24376900?s=48" width="24" height="24" alt=""></a> [Jadhielv](https://github.com/Jadhielv)<br><sub>Jadhiel Vélez</sub> | **771** | 1,048 | 27d | +50% | 282 | 216 | 0 | ▄█▅▇▆▇▃▄▅▇▅▄ |
 | 6 | <a href="https://github.com/Victor1890"><img src="https://avatars.githubusercontent.com/u/46900196?s=48" width="24" height="24" alt=""></a> [Victor1890](https://github.com/Victor1890)<br><sub>Victor Rosario</sub> | **758** | 1,328 | 9d | +85% | 25 | 64 | 111 <sub>15.9%</sub> | ▄▄▃▄▃▃▃▃▃▂█▆ |
-| 7 | <a href="https://github.com/xeno097"><img src="https://avatars.githubusercontent.com/u/42520800?s=48" width="24" height="24" alt=""></a> [xeno097](https://github.com/xeno097) | **734** | 979 | 0d | -24% | 573 | 101 | · | ▃▅▅▆▃▃▃▄█▃▄▄ |
+| 7 | <a href="https://github.com/xeno097"><img src="https://avatars.githubusercontent.com/u/42520800?s=48" width="24" height="24" alt=""></a> [xeno097](https://github.com/xeno097) | **734** | 979 | 0d | -24% | 573 | 101 | 64 <sub>15.5%</sub> | ▃▅▅▆▃▃▃▄█▃▄▄ |
 | 8 | <a href="https://github.com/KevRojo"><img src="https://avatars.githubusercontent.com/u/9065636?s=48" width="24" height="24" alt=""></a> [KevRojo](https://github.com/KevRojo)<br><sub>Kevin Rojo</sub> | **704** | 1,355 | 5d | +61% | 0 | 226 | · | ▁▁▁▂▇▃▂▂▆▄█▄ |
 | 9 | <a href="https://github.com/fraineralex"><img src="https://avatars.githubusercontent.com/u/89224196?s=48" width="24" height="24" alt=""></a> [fraineralex](https://github.com/fraineralex)<br><sub>Frainer Encarnación</sub> | **691** | 600 | 15d | +43% | 1 | 92 | · | ▆█▄▂▂█▆▃▄▆█▄ |
 | 10 | <a href="https://github.com/sgermosen"><img src="https://avatars.githubusercontent.com/u/23745678?s=48" width="24" height="24" alt=""></a> [sgermosen](https://github.com/sgermosen)<br><sub>Starling Germosen</sub> | **659** | 242 | 9d | +335% | 0 | 729 | · | ▁▂▂▂▁▂▂▂▂▂█▆ |
@@ -153,6 +153,7 @@
 | 2 | <a href="https://github.com/kaioken"><img src="https://avatars.githubusercontent.com/u/118385?s=48" width="24" height="24" alt=""></a> [kaioken](https://github.com/kaioken)<br><sub>Max Castro</sub> | **438 <sub>5.6%</sub>** | ▅▆▅▆▅▆▄▅▅▅▆█ |
 | 3 | <a href="https://github.com/jesusantguerrero"><img src="https://avatars.githubusercontent.com/u/17421742?s=48" width="24" height="24" alt=""></a> [jesusantguerrero](https://github.com/jesusantguerrero)<br><sub>Jesus Guerrero Álvarez </sub> | **394 <sub>23.6%</sub>** | ▁▂▂▃▂▂▂▂▂▄▄█ |
 | 4 | <a href="https://github.com/Victor1890"><img src="https://avatars.githubusercontent.com/u/46900196?s=48" width="24" height="24" alt=""></a> [Victor1890](https://github.com/Victor1890)<br><sub>Victor Rosario</sub> | **111 <sub>15.9%</sub>** | ▄▄▃▄▃▃▃▃▃▂█▆ |
+| 5 | <a href="https://github.com/xeno097"><img src="https://avatars.githubusercontent.com/u/42520800?s=48" width="24" height="24" alt=""></a> [xeno097](https://github.com/xeno097) | **64 <sub>15.5%</sub>** | ▃▅▅▆▃▃▃▄█▃▄▄ |
 
 </details>
 

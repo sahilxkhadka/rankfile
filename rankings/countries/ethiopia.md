@@ -2,7 +2,7 @@
 
 100 ranked out of 16,467 developers who list Ethiopia on GitHub. Entry needs about 137 followers. Updated 2026-12-25.
 
-2 of the 6 people checked so far published commits co-authored with Claude in the past year.
+3 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/TadesseAsrie"><img src="https://avatars.githubusercontent.com/u/223765537?s=48" width="24" height="24" alt=""></a> [TadesseAsrie](https://github.com/TadesseAsrie)<br><sub>Tadesse Asrie</sub> | **794** | 1,533 | 3d | -15% | 15 | 694 | 0 | ▁▂▁▁▂█▃▄▃▄▃▁ |
 | 5 | <a href="https://github.com/frectonz"><img src="https://avatars.githubusercontent.com/u/53809656?s=48" width="24" height="24" alt=""></a> [frectonz](https://github.com/frectonz)<br><sub>Fraol Lemecha</sub> | **778** | 1,587 | 19d | +1% | 11 | 685 | 75 <sub>4.8%</sub> | ▄█▅▆▅▆▅▇▇▆█▅ |
 | 6 | <a href="https://github.com/yonana-sahile"><img src="https://avatars.githubusercontent.com/u/196822720?s=48" width="24" height="24" alt=""></a> [yonana-sahile](https://github.com/yonana-sahile)<br><sub>Yonas Sahile Weldetsadik</sub> | **731** | 1,432 | 1d | -30% | 1 | 3,456 | 0 | ▂▃▂▃▂▄█▇▆▆▇▂ |
-| 7 | <a href="https://github.com/mikilezen"><img src="https://avatars.githubusercontent.com/u/87323234?s=48" width="24" height="24" alt=""></a> [mikilezen](https://github.com/mikilezen)<br><sub>Mikiyas Zenebe</sub> | **718** | 1,220 | 0d | +235% | 2 | 150 | · | ▃▄▃▇▄▃▂▄▂█▆█ |
+| 7 | <a href="https://github.com/mikilezen"><img src="https://avatars.githubusercontent.com/u/87323234?s=48" width="24" height="24" alt=""></a> [mikilezen](https://github.com/mikilezen)<br><sub>Mikiyas Zenebe</sub> | **718** | 1,220 | 0d | +235% | 2 | 150 | 3 <sub>0.4%</sub> | ▃▄▃▇▄▃▂▄▂█▆█ |
 | 8 | <a href="https://github.com/Maxd646"><img src="https://avatars.githubusercontent.com/u/184818393?s=48" width="24" height="24" alt=""></a> [Maxd646](https://github.com/Maxd646)<br><sub>Daniel Kebede</sub> | **717** | 1,829 | 0d | -78% | 29 | 166 | · | ▂▄▄█▄▃▂▄▃▂▁▁ |
 | 9 | <a href="https://github.com/MohammedIbrahim8887"><img src="https://avatars.githubusercontent.com/u/95257247?s=48" width="24" height="24" alt=""></a> [MohammedIbrahim8887](https://github.com/MohammedIbrahim8887)<br><sub>Mohammed Ibrahim</sub> | **702** | 630 | 47d | +108% | 6 | 160 | · | ▂▄▃▄▂▂▃▄▃▄█▆ |
 | 10 | <a href="https://github.com/yofabr"><img src="https://avatars.githubusercontent.com/u/169093816?s=48" width="24" height="24" alt=""></a> [yofabr](https://github.com/yofabr)<br><sub>Yoftahe Abraham</sub> | **671** | 953 | 0d | +14% | 37 | 257 | · | ▄▃█▇▅▆▅▂▄█▃▂ |
@@ -151,6 +151,7 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/vernu"><img src="https://avatars.githubusercontent.com/u/7479824?s=48" width="24" height="24" alt=""></a> [vernu](https://github.com/vernu) | **2,170 <sub>58.7%</sub>** | ▁▁▂▁▁▁▂▂▃▃██ |
 | 2 | <a href="https://github.com/frectonz"><img src="https://avatars.githubusercontent.com/u/53809656?s=48" width="24" height="24" alt=""></a> [frectonz](https://github.com/frectonz)<br><sub>Fraol Lemecha</sub> | **75 <sub>4.8%</sub>** | ▄█▅▆▅▆▅▇▇▆█▅ |
+| 3 | <a href="https://github.com/mikilezen"><img src="https://avatars.githubusercontent.com/u/87323234?s=48" width="24" height="24" alt=""></a> [mikilezen](https://github.com/mikilezen)<br><sub>Mikiyas Zenebe</sub> | **3 <sub>0.4%</sub>** | ▃▄▃▇▄▃▂▄▂█▆█ |
 
 </details>
 

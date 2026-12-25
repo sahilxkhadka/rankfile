@@ -2,7 +2,7 @@
 
 100 ranked out of 42,368 developers who list Austria on GitHub. Entry needs about 379 followers. Updated 2026-12-25.
 
-5 of the 6 people checked so far published commits co-authored with Claude in the past year.
+6 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -14,7 +14,7 @@
 | 4 | <a href="https://github.com/mikepenz"><img src="https://avatars.githubusercontent.com/u/1476232?s=48" width="24" height="24" alt=""></a> [mikepenz](https://github.com/mikepenz)<br><sub>Mike Penz</sub> | **903** | 3,013 | 6d | +37% | 29 | 5,833 | 435 <sub>15.9%</sub> | ▁▂▂▄▃▃▃▄▅█▅▃ |
 | 5 | <a href="https://github.com/martinus"><img src="https://avatars.githubusercontent.com/u/14386?s=48" width="24" height="24" alt=""></a> [martinus](https://github.com/martinus)<br><sub>Martin Leitner-Ankerl</sub> | **899** | 6,472 | 7d | +34% | 8 | 420 | 1,159 <sub>30.2%</sub> | ▁▁▂▁▁▁▄▅▆█▇▄ |
 | 6 | <a href="https://github.com/TkDodo"><img src="https://avatars.githubusercontent.com/u/1021430?s=48" width="24" height="24" alt=""></a> [TkDodo](https://github.com/TkDodo)<br><sub>Dominik Dorfmeister 🔮</sub> | **892** | 3,198 | 1d | +22% | 1,179 | 3,585 | 255 <sub>7.3%</sub> | ▄▆▇█▅▄▄▆▇▇█▆ |
-| 7 | <a href="https://github.com/odrobnik"><img src="https://avatars.githubusercontent.com/u/333270?s=48" width="24" height="24" alt=""></a> [odrobnik](https://github.com/odrobnik)<br><sub>Oliver Drobnik</sub> | **889** | 6,751 | 29d | +210% | 631 | 1,076 | · | ▂▄▄▃▅▅▂▂▄▄█▇ |
+| 7 | <a href="https://github.com/odrobnik"><img src="https://avatars.githubusercontent.com/u/333270?s=48" width="24" height="24" alt=""></a> [odrobnik](https://github.com/odrobnik)<br><sub>Oliver Drobnik</sub> | **889** | 6,751 | 29d | +210% | 631 | 1,076 | 1,898 <sub>51.9%</sub> | ▂▄▄▃▅▅▂▂▄▄█▇ |
 | 8 | <a href="https://github.com/michaelbromley"><img src="https://avatars.githubusercontent.com/u/6275952?s=48" width="24" height="24" alt=""></a> [michaelbromley](https://github.com/michaelbromley)<br><sub>Michael Bromley</sub> | **879** | 1,935 | 47d | +36% | 343 | 969 | · | ▂▄▄▄▃▅▄▄█▅██ |
 | 9 | <a href="https://github.com/phax"><img src="https://avatars.githubusercontent.com/u/196219?s=48" width="24" height="24" alt=""></a> [phax](https://github.com/phax)<br><sub>Philip Helger</sub> | **872** | 13,035 | 1d | +81% | 30 | 453 | · | ▂▃▄▃▃▃▃▃▅▄█▆ |
 | 10 | <a href="https://github.com/HazAT"><img src="https://avatars.githubusercontent.com/u/363802?s=48" width="24" height="24" alt=""></a> [HazAT](https://github.com/HazAT)<br><sub>Daniel Griesser</sub> | **866** | 7,614 | 118d | +846% | 83 | 491 | · | ▁▃▂▂▁▁▁▁▂▃█▇ |
@@ -149,10 +149,11 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/martinus"><img src="https://avatars.githubusercontent.com/u/14386?s=48" width="24" height="24" alt=""></a> [martinus](https://github.com/martinus)<br><sub>Martin Leitner-Ankerl</sub> | **1,159 <sub>30.2%</sub>** | ▁▁▂▁▁▁▄▅▆█▇▄ |
-| 2 | <a href="https://github.com/mikepenz"><img src="https://avatars.githubusercontent.com/u/1476232?s=48" width="24" height="24" alt=""></a> [mikepenz](https://github.com/mikepenz)<br><sub>Mike Penz</sub> | **435 <sub>15.9%</sub>** | ▁▂▂▄▃▃▃▄▅█▅▃ |
-| 3 | <a href="https://github.com/TkDodo"><img src="https://avatars.githubusercontent.com/u/1021430?s=48" width="24" height="24" alt=""></a> [TkDodo](https://github.com/TkDodo)<br><sub>Dominik Dorfmeister 🔮</sub> | **255 <sub>7.3%</sub>** | ▄▆▇█▅▄▄▆▇▇█▆ |
-| 4 | <a href="https://github.com/mrousavy"><img src="https://avatars.githubusercontent.com/u/15199031?s=48" width="24" height="24" alt=""></a> [mrousavy](https://github.com/mrousavy)<br><sub>Marc Rousavy</sub> | **2 <sub>0.1%</sub>** | ▁▂▂▂▁▂▁▂▃▃▇█ |
+| 1 | <a href="https://github.com/odrobnik"><img src="https://avatars.githubusercontent.com/u/333270?s=48" width="24" height="24" alt=""></a> [odrobnik](https://github.com/odrobnik)<br><sub>Oliver Drobnik</sub> | **1,898 <sub>51.9%</sub>** | ▂▄▄▃▅▅▂▂▄▄█▇ |
+| 2 | <a href="https://github.com/martinus"><img src="https://avatars.githubusercontent.com/u/14386?s=48" width="24" height="24" alt=""></a> [martinus](https://github.com/martinus)<br><sub>Martin Leitner-Ankerl</sub> | **1,159 <sub>30.2%</sub>** | ▁▁▂▁▁▁▄▅▆█▇▄ |
+| 3 | <a href="https://github.com/mikepenz"><img src="https://avatars.githubusercontent.com/u/1476232?s=48" width="24" height="24" alt=""></a> [mikepenz](https://github.com/mikepenz)<br><sub>Mike Penz</sub> | **435 <sub>15.9%</sub>** | ▁▂▂▄▃▃▃▄▅█▅▃ |
+| 4 | <a href="https://github.com/TkDodo"><img src="https://avatars.githubusercontent.com/u/1021430?s=48" width="24" height="24" alt=""></a> [TkDodo](https://github.com/TkDodo)<br><sub>Dominik Dorfmeister 🔮</sub> | **255 <sub>7.3%</sub>** | ▄▆▇█▅▄▄▆▇▇█▆ |
+| 5 | <a href="https://github.com/mrousavy"><img src="https://avatars.githubusercontent.com/u/15199031?s=48" width="24" height="24" alt=""></a> [mrousavy](https://github.com/mrousavy)<br><sub>Marc Rousavy</sub> | **2 <sub>0.1%</sub>** | ▁▂▂▂▁▂▁▂▃▃▇█ |
 
 </details>
 
