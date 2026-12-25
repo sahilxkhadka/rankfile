@@ -2,7 +2,7 @@
 
 99 ranked out of 8,079 developers who list Palestine on GitHub. Entry needs about 65 followers. Updated 2026-12-25.
 
-2 of the 2 people checked so far published commits co-authored with Claude in the past year.
+3 of the 3 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -10,7 +10,7 @@
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/kdroidFilter"><img src="https://avatars.githubusercontent.com/u/144903939?s=48" width="24" height="24" alt=""></a> [kdroidFilter](https://github.com/kdroidFilter)<br><sub>Elie Gambache</sub> | **887** | 11,426 | 30d | +248% | 11 | 162 | 257 <sub>2.6%</sub> | ▃▄▄▄▂▃▂▂▂█▃▃ |
 | 2 | <a href="https://github.com/bennypowers"><img src="https://avatars.githubusercontent.com/u/1466420?s=48" width="24" height="24" alt=""></a> [bennypowers](https://github.com/bennypowers)<br><sub>Benny Powers</sub> | **872** | 4,326 | 14d | +194% | 193 | 333 | 1,021 <sub>37.8%</sub> | ▅▃▅█▄▅▃▁▃▄▇▄ |
-| 3 | <a href="https://github.com/doronbehar"><img src="https://avatars.githubusercontent.com/u/10998835?s=48" width="24" height="24" alt=""></a> [doronbehar](https://github.com/doronbehar)<br><sub>Doron Behar</sub> | **832** | 3,249 | 13d | +11% | 363 | 83 | · | ▄█▄▄▄▆▄▄▃▄▅▄ |
+| 3 | <a href="https://github.com/doronbehar"><img src="https://avatars.githubusercontent.com/u/10998835?s=48" width="24" height="24" alt=""></a> [doronbehar](https://github.com/doronbehar)<br><sub>Doron Behar</sub> | **832** | 3,249 | 13d | +11% | 363 | 83 | unclear | ▄█▄▄▄▆▄▄▃▄▅▄ |
 | 4 | <a href="https://github.com/danielrosehill"><img src="https://avatars.githubusercontent.com/u/40233203?s=48" width="24" height="24" alt=""></a> [danielrosehill](https://github.com/danielrosehill)<br><sub>Daniel Rosehill</sub> | **807** | 7,236 | 80d | +266% | 0 | 373 | · | ▂▂▂▃▂▁▂▃▂▃█▃ |
 | 5 | <a href="https://github.com/kapelner"><img src="https://avatars.githubusercontent.com/u/658168?s=48" width="24" height="24" alt=""></a> [kapelner](https://github.com/kapelner)<br><sub>Prof. Adam Kapelner</sub> | **774** | 2,605 | 20d | +76% | 86 | 126 | · | ▂▁▂▃▂▂▂▃▅▃█▅ |
 | 6 | <a href="https://github.com/izadoesdev"><img src="https://avatars.githubusercontent.com/u/59828082?s=48" width="24" height="24" alt=""></a> [izadoesdev](https://github.com/izadoesdev)<br><sub>iza</sub> | **756** | 2,999 | 38d | +535% | 2 | 275 | · | ▁▁▁▂▂▁▁▁▂▃▄█ |

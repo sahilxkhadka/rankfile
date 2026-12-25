@@ -2,7 +2,7 @@
 
 100 ranked out of 1,847 developers who list Libya on GitHub. Entry needs about 24 followers. Updated 2026-12-25.
 
-3 of the 3 people checked so far published commits co-authored with Claude in the past year.
+3 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -11,7 +11,7 @@
 | 1 | <a href="https://github.com/mohn93"><img src="https://avatars.githubusercontent.com/u/11969733?s=48" width="24" height="24" alt=""></a> [mohn93](https://github.com/mohn93)<br><sub>Mohaned Benmesken</sub> | **789** | 2,835 | 125d | +147% | 4 | 60 | 60 <sub>2.4%</sub> | ▁▃▂▃▄▅▂▃▅▇█▆ |
 | 2 | <a href="https://github.com/sulimanbenhalim"><img src="https://avatars.githubusercontent.com/u/44615499?s=48" width="24" height="24" alt=""></a> [sulimanbenhalim](https://github.com/sulimanbenhalim)<br><sub>Suliman Benhalim</sub> | **760** | 3,063 | 8d | +34% | 0 | 24 | 12 <sub>0.5%</sub> | ▂▃▄▃▃▂▂▇▇██▄ |
 | 3 | <a href="https://github.com/OthmanHaba"><img src="https://avatars.githubusercontent.com/u/124089971?s=48" width="24" height="24" alt=""></a> [OthmanHaba](https://github.com/OthmanHaba)<br><sub> Othman Haba  &#40;ง'̀-'́&#41;ง    </sub> | **695** | 1,345 | 0d | +23% | 0 | 30 | 597 <sub>48.8%</sub> | ▂▃▄▅▃▃▂▃▅█▂▁ |
-| 4 | <a href="https://github.com/almontasser"><img src="https://avatars.githubusercontent.com/u/19656179?s=48" width="24" height="24" alt=""></a> [almontasser](https://github.com/almontasser)<br><sub>Mahmoud Almontasser</sub> | **657** | 795 | 158d | +90% | 3 | 29 | · | ▂▂▂▃▂▄▂▅▄▆▄█ |
+| 4 | <a href="https://github.com/almontasser"><img src="https://avatars.githubusercontent.com/u/19656179?s=48" width="24" height="24" alt=""></a> [almontasser](https://github.com/almontasser)<br><sub>Mahmoud Almontasser</sub> | **657** | 795 | 158d | +90% | 3 | 29 | 0 | ▂▂▂▃▂▄▂▅▄▆▄█ |
 | 5 | <a href="https://github.com/Nick-800"><img src="https://avatars.githubusercontent.com/u/114080498?s=48" width="24" height="24" alt=""></a> [Nick-800](https://github.com/Nick-800)<br><sub>Sohaib Kamash</sub> | **656** | 948 | 82d | +285% | 0 | 24 | · | ▁▂▂▂▃▃▂▂▂▅█▇ |
 | 6 | <a href="https://github.com/Monther-bug"><img src="https://avatars.githubusercontent.com/u/159758834?s=48" width="24" height="24" alt=""></a> [Monther-bug](https://github.com/Monther-bug)<br><sub>Monther</sub> | **644** | 353 | 4d | +18% | 7 | 65 | · | ▆▄▆▇▇▄▅█▂▇▆▄ |
 | 7 | <a href="https://github.com/mosabsomaer"><img src="https://avatars.githubusercontent.com/u/50563652?s=48" width="24" height="24" alt=""></a> [mosabsomaer](https://github.com/mosabsomaer) | **637** | 334 | 7d | +124% | 2 | 31 | · | ▂▂▄▃▂▂▂▂▆▇█▆ |

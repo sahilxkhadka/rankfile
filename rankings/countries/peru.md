@@ -2,13 +2,15 @@
 
 100 ranked out of 31,025 developers who list Peru on GitHub. Entry needs about 119 followers. Updated 2026-12-25.
 
+3 of the 3 people checked so far published commits co-authored with Claude in the past year.
+
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-| 1 | <a href="https://github.com/Railly"><img src="https://avatars.githubusercontent.com/u/51397083?s=48" width="24" height="24" alt=""></a> [Railly](https://github.com/Railly)<br><sub>Railly Hugo</sub> | **908** | 9,938 | 64d | +68% | 488 | 506 | · | ▂▃▃▅▄▂▄▆▃▇█▅ |
-| 2 | <a href="https://github.com/sergiodxa"><img src="https://avatars.githubusercontent.com/u/1312018?s=48" width="24" height="24" alt=""></a> [sergiodxa](https://github.com/sergiodxa)<br><sub>Sergio Xalambrí</sub> | **866** | 8,855 | 6d | +186% | 28 | 2,198 | · | ▁▂▂▁▁▁▂▃▄▆▇█ |
-| 3 | <a href="https://github.com/camilocbarrera"><img src="https://avatars.githubusercontent.com/u/85809276?s=48" width="24" height="24" alt=""></a> [camilocbarrera](https://github.com/camilocbarrera)<br><sub>Cris</sub> | **853** | 5,904 | 54d | +71% | 23 | 177 | · | ▇▆▄▅▃▄▃▅▅▅██ |
+| 1 | <a href="https://github.com/Railly"><img src="https://avatars.githubusercontent.com/u/51397083?s=48" width="24" height="24" alt=""></a> [Railly](https://github.com/Railly)<br><sub>Railly Hugo</sub> | **908** | 9,938 | 64d | +68% | 488 | 506 | 162 <sub>1.6%</sub> | ▂▃▃▅▄▂▄▆▃▇█▅ |
+| 2 | <a href="https://github.com/sergiodxa"><img src="https://avatars.githubusercontent.com/u/1312018?s=48" width="24" height="24" alt=""></a> [sergiodxa](https://github.com/sergiodxa)<br><sub>Sergio Xalambrí</sub> | **866** | 8,855 | 6d | +186% | 28 | 2,198 | 322 <sub>3.7%</sub> | ▁▂▂▁▁▁▂▃▄▆▇█ |
+| 3 | <a href="https://github.com/camilocbarrera"><img src="https://avatars.githubusercontent.com/u/85809276?s=48" width="24" height="24" alt=""></a> [camilocbarrera](https://github.com/camilocbarrera)<br><sub>Cris</sub> | **853** | 5,904 | 54d | +71% | 23 | 177 | 4 <sub>0.1%</sub> | ▇▆▄▅▃▄▃▅▅▅██ |
 | 4 | <a href="https://github.com/UltiRequiem"><img src="https://avatars.githubusercontent.com/u/71897736?s=48" width="24" height="24" alt=""></a> [UltiRequiem](https://github.com/UltiRequiem)<br><sub>Eliaz Bobadilla</sub> | **842** | 5,248 | 1d | +36% | 171 | 263 | · | ▄▆▇▆▃▄▄▅▃█▆▁ |
 | 5 | <a href="https://github.com/cuevaio"><img src="https://avatars.githubusercontent.com/u/83598208?s=48" width="24" height="24" alt=""></a> [cuevaio](https://github.com/cuevaio)<br><sub>anthony</sub> | **834** | 5,425 | 18d | -13% | 48 | 131 | · | ▃▂▂▃▃█▆▅▅▄▄▆ |
 | 6 | <a href="https://github.com/leotrs"><img src="https://avatars.githubusercontent.com/u/1096704?s=48" width="24" height="24" alt=""></a> [leotrs](https://github.com/leotrs)<br><sub>Leo Torres</sub> | **833** | 7,194 | 4d | +1,205% | 21 | 173 | · | ▂▂▃▂▁▂▁▁▁▁█▅ |
@@ -145,7 +147,11 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/sergiodxa"><img src="https://avatars.githubusercontent.com/u/1312018?s=48" width="24" height="24" alt=""></a> [sergiodxa](https://github.com/sergiodxa)<br><sub>Sergio Xalambrí</sub> | **322 <sub>3.7%</sub>** | ▁▂▂▁▁▁▂▃▄▆▇█ |
+| 2 | <a href="https://github.com/Railly"><img src="https://avatars.githubusercontent.com/u/51397083?s=48" width="24" height="24" alt=""></a> [Railly](https://github.com/Railly)<br><sub>Railly Hugo</sub> | **162 <sub>1.6%</sub>** | ▂▃▃▅▄▂▄▆▃▇█▅ |
+| 3 | <a href="https://github.com/camilocbarrera"><img src="https://avatars.githubusercontent.com/u/85809276?s=48" width="24" height="24" alt=""></a> [camilocbarrera](https://github.com/camilocbarrera)<br><sub>Cris</sub> | **4 <sub>0.1%</sub>** | ▇▆▄▅▃▄▃▅▅▅██ |
 
 </details>
 

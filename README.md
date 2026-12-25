@@ -20,7 +20,7 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 
 <!-- rankings:start -->
 
-**11,529 developers** ranked across **115 countries**. Last refresh: 2026-12-25.
+**12,828 developers** ranked across **128 countries**. Last refresh: 2026-12-25.
 
 ### World boards
 
@@ -58,7 +58,7 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 
 ### Countries
 
-<details><summary><b>Africa</b> (27)</summary>
+<details><summary><b>Africa</b> (31)</summary>
 
 | Country | Developers | Number one | Score | Using Claude |
 |:--|--:|:--|--:|--:|
@@ -78,21 +78,25 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 | 🇬🇳 [Guinea](rankings/countries/guinea.md) | 360 | [sudomarc](https://github.com/sudomarc) | 673 | 1 of 4 |
 | 🇨🇮 [Ivory Coast](rankings/countries/ivory-coast.md) | 2,666 | [jhouedanou](https://github.com/jhouedanou) | 763 | 3 of 4 |
 | 🇰🇪 [Kenya](rankings/countries/kenya.md) | 52,105 | [StanleyMasinde](https://github.com/StanleyMasinde) | 807 | 5 of 15 |
-| 🇱🇾 [Libya](rankings/countries/libya.md) | 1,847 | [mohn93](https://github.com/mohn93) | 789 | 3 of 3 |
+| 🇱🇾 [Libya](rankings/countries/libya.md) | 1,847 | [mohn93](https://github.com/mohn93) | 789 | 3 of 4 |
 | 🇲🇬 [Madagascar](rankings/countries/madagascar.md) | 4,625 | [tsirysndr](https://github.com/tsirysndr) | 846 | 1 of 3 |
 | 🇲🇼 [Malawi](rankings/countries/malawi.md) | 2,644 | [zikani03](https://github.com/zikani03) | 834 | 2 of 3 |
 | 🇲🇱 [Mali](rankings/countries/mali.md) | 823 | [Dioman-Keita](https://github.com/Dioman-Keita) | 714 | 1 of 3 |
-| 🇲🇷 [Mauritania](rankings/countries/mauritania.md) | 492 | [OussamaTeyib](https://github.com/OussamaTeyib) | 736 | 1 of 2 |
-| 🇲🇺 [Mauritius](rankings/countries/mauritius.md) | 2,022 | [eznix86](https://github.com/eznix86) | 778 | 1 of 2 |
-| 🇲🇦 [Morocco](rankings/countries/morocco.md) | 26,763 | [seuros](https://github.com/seuros) | 893 | 1 of 2 |
-| 🇲🇿 [Mozambique](rankings/countries/mozambique.md) | 2,977 | [Uanela](https://github.com/Uanela) | 782 | 0 of 2 |
-| 🇳🇪 [Niger](rankings/countries/niger.md) | 1,418 | [mayouni](https://github.com/mayouni) | 688 | 1 of 2 |
+| 🇲🇷 [Mauritania](rankings/countries/mauritania.md) | 492 | [OussamaTeyib](https://github.com/OussamaTeyib) | 736 | 1 of 3 |
+| 🇲🇺 [Mauritius](rankings/countries/mauritius.md) | 2,022 | [eznix86](https://github.com/eznix86) | 778 | 1 of 3 |
+| 🇲🇦 [Morocco](rankings/countries/morocco.md) | 26,763 | [seuros](https://github.com/seuros) | 893 | 1 of 3 |
+| 🇲🇿 [Mozambique](rankings/countries/mozambique.md) | 2,977 | [Uanela](https://github.com/Uanela) | 782 | 1 of 3 |
+| 🇳🇪 [Niger](rankings/countries/niger.md) | 1,418 | [mayouni](https://github.com/mayouni) | 688 | 1 of 3 |
 | 🇳🇬 [Nigeria](rankings/countries/nigeria.md) | 97,969 | [appcypher](https://github.com/appcypher) | 884 | 7 of 15 |
+| 🇨🇬 [Republic of the Congo](rankings/countries/republic-of-the-congo.md) | 518 | [bruxx-6243](https://github.com/bruxx-6243) | 813 | 1 of 3 |
+| 🇷🇼 [Rwanda](rankings/countries/rwanda.md) | 8,406 | [NdekoCode](https://github.com/NdekoCode) | 853 | 2 of 2 |
+| 🇸🇳 [Senegal](rankings/countries/senegal.md) | 3,432 | [iib0011](https://github.com/iib0011) | 787 | 0 of 2 |
+| 🇸🇱 [Sierra Leone](rankings/countries/sierra-leone.md) | 1,050 | [mkk2026](https://github.com/mkk2026) | 716 | 2 of 2 |
 | 🇿🇦 [South Africa](rankings/countries/south-africa.md) | 58,789 | [mattleibow](https://github.com/mattleibow) | 886 | 4 of 4 |
 
 </details>
 
-<details><summary><b>Americas</b> (20)</summary>
+<details><summary><b>Americas</b> (21)</summary>
 
 | Country | Developers | Number one | Score | Using Claude |
 |:--|--:|:--|--:|--:|
@@ -112,14 +116,15 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 | 🇭🇹 [Haiti](rankings/countries/haiti.md) | 833 | [midsonlajeanty](https://github.com/midsonlajeanty) | 715 | 1 of 4 |
 | 🇭🇳 [Honduras](rankings/countries/honduras.md) | 3,416 | [Siumauricio](https://github.com/Siumauricio) | 858 | 4 of 4 |
 | 🇲🇽 [Mexico](rankings/countries/mexico.md) | 71,073 | [DouweM](https://github.com/DouweM) | 892 | 12 of 15 |
-| 🇳🇮 [Nicaragua](rankings/countries/nicaragua.md) | 3,199 | [donmanueldev](https://github.com/donmanueldev) | 741 | 2 of 2 |
-| 🇵🇦 [Panama](rankings/countries/panama.md) | 5,103 | [jeremymcs](https://github.com/jeremymcs) | 857 | 2 of 2 |
-| 🇵🇪 [Peru](rankings/countries/peru.md) | 31,025 | [Railly](https://github.com/Railly) | 908 | · |
+| 🇳🇮 [Nicaragua](rankings/countries/nicaragua.md) | 3,199 | [donmanueldev](https://github.com/donmanueldev) | 741 | 3 of 3 |
+| 🇵🇦 [Panama](rankings/countries/panama.md) | 5,103 | [jeremymcs](https://github.com/jeremymcs) | 857 | 2 of 3 |
+| 🇵🇾 [Paraguay](rankings/countries/paraguay.md) | 4,784 | [matiasinsaurralde](https://github.com/matiasinsaurralde) | 844 | 3 of 3 |
+| 🇵🇪 [Peru](rankings/countries/peru.md) | 31,025 | [Railly](https://github.com/Railly) | 908 | 3 of 3 |
 | 🇺🇸 [United States](rankings/countries/united-states.md) | 1,991,158 | [steipete](https://github.com/steipete) | 1000 | 12 of 15 |
 
 </details>
 
-<details open><summary><b>Asia</b> (32)</summary>
+<details open><summary><b>Asia</b> (35)</summary>
 
 | Country | Developers | Number one | Score | Using Claude |
 |:--|--:|:--|--:|--:|
@@ -138,19 +143,22 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 | 🇮🇶 [Iraq](rankings/countries/iraq.md) | 7,775 | [tatsumoto-ren](https://github.com/tatsumoto-ren) | 753 | 2 of 4 |
 | 🇮🇱 [Israel](rankings/countries/israel.md) | 32,962 | [elie222](https://github.com/elie222) | 957 | 4 of 4 |
 | 🇯🇵 [Japan](rankings/countries/japan.md) | 148,331 | [onevcat](https://github.com/onevcat) | 979 | 16 of 16 |
-| 🇯🇴 [Jordan](rankings/countries/jordan.md) | 11,416 | [Natshah](https://github.com/Natshah) | 879 | 2 of 3 |
-| 🇰🇿 [Kazakhstan](rankings/countries/kazakhstan.md) | 15,736 | [a1batross](https://github.com/a1batross) | 816 | 3 of 3 |
-| 🇰🇬 [Kyrgyzstan](rankings/countries/kyrgyzstan.md) | 4,757 | [toksaitov](https://github.com/toksaitov) | 845 | 2 of 3 |
-| 🇱🇦 [Laos](rankings/countries/laos.md) | 720 | [hippietrail](https://github.com/hippietrail) | 804 | 1 of 3 |
-| 🇱🇧 [Lebanon](rankings/countries/lebanon.md) | 7,480 | [shahednasser](https://github.com/shahednasser) | 906 | 2 of 3 |
+| 🇯🇴 [Jordan](rankings/countries/jordan.md) | 11,416 | [Natshah](https://github.com/Natshah) | 879 | 3 of 4 |
+| 🇰🇿 [Kazakhstan](rankings/countries/kazakhstan.md) | 15,736 | [a1batross](https://github.com/a1batross) | 816 | 4 of 4 |
+| 🇰🇬 [Kyrgyzstan](rankings/countries/kyrgyzstan.md) | 4,757 | [toksaitov](https://github.com/toksaitov) | 845 | 3 of 4 |
+| 🇱🇦 [Laos](rankings/countries/laos.md) | 720 | [hippietrail](https://github.com/hippietrail) | 804 | 2 of 4 |
+| 🇱🇧 [Lebanon](rankings/countries/lebanon.md) | 7,480 | [shahednasser](https://github.com/shahednasser) | 906 | 3 of 4 |
 | 🇲🇴 [Macau](rankings/countries/macau.md) | 1,454 | [RyanKung](https://github.com/RyanKung) | 802 | 1 of 3 |
 | 🇲🇾 [Malaysia](rankings/countries/malaysia.md) | 37,990 | [bluwy](https://github.com/bluwy) | 845 | 2 of 3 |
-| 🇲🇳 [Mongolia](rankings/countries/mongolia.md) | 2,585 | [tortuvshin](https://github.com/tortuvshin) | 863 | 1 of 2 |
-| 🇲🇲 [Myanmar](rankings/countries/myanmar.md) | 7,864 | [mixin27](https://github.com/mixin27) | 781 | 1 of 2 |
+| 🇲🇳 [Mongolia](rankings/countries/mongolia.md) | 2,585 | [tortuvshin](https://github.com/tortuvshin) | 863 | 2 of 3 |
+| 🇲🇲 [Myanmar](rankings/countries/myanmar.md) | 7,864 | [mixin27](https://github.com/mixin27) | 781 | 2 of 3 |
 | 🇳🇵 [Nepal](rankings/countries/nepal.md) | 30,688 | [lohanidamodar](https://github.com/lohanidamodar) | 905 | 8 of 16 |
-| 🇴🇲 [Oman](rankings/countries/oman.md) | 2,948 | [shm379](https://github.com/shm379) | 762 | 2 of 2 |
+| 🇴🇲 [Oman](rankings/countries/oman.md) | 2,948 | [shm379](https://github.com/shm379) | 762 | 3 of 3 |
 | 🇵🇰 [Pakistan](rankings/countries/pakistan.md) | 176,351 | [AhmadHassan-BTed](https://github.com/AhmadHassan-BTed) | 878 | 7 of 15 |
-| 🇵🇸 [Palestine](rankings/countries/palestine.md) | 8,079 | [kdroidFilter](https://github.com/kdroidFilter) | 887 | 2 of 2 |
+| 🇵🇸 [Palestine](rankings/countries/palestine.md) | 8,079 | [kdroidFilter](https://github.com/kdroidFilter) | 887 | 3 of 3 |
+| 🇵🇭 [Philippines](rankings/countries/philippines.md) | 64,127 | [Qard](https://github.com/Qard) | 900 | 3 of 3 |
+| 🇶🇦 [Qatar](rankings/countries/qatar.md) | 3,904 | [nirzaf](https://github.com/nirzaf) | 862 | 3 of 3 |
+| 🇸🇦 [Saudi Arabia](rankings/countries/saudi-arabia.md) | 27,428 | [Vette1123](https://github.com/Vette1123) | 832 | 2 of 2 |
 | 🇸🇬 [Singapore](rankings/countries/singapore.md) | 56,591 | [Vonng](https://github.com/Vonng) | 942 | 4 of 4 |
 | 🇰🇷 [South Korea](rankings/countries/south-korea.md) | 118,919 | [Yeachan-Heo](https://github.com/Yeachan-Heo) | 968 | 14 of 15 |
 | 🇹🇷 [Türkiye](rankings/countries/turkiye.md) | 138,639 | [buger](https://github.com/buger) | 919 | 3 of 4 |
@@ -158,7 +166,7 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 
 </details>
 
-<details><summary><b>Europe</b> (33)</summary>
+<details><summary><b>Europe</b> (38)</summary>
 
 | Country | Developers | Number one | Score | Using Claude |
 |:--|--:|:--|--:|--:|
@@ -180,16 +188,21 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 | 🇭🇺 [Hungary](rankings/countries/hungary.md) | 27,005 | [sagikazarmark](https://github.com/sagikazarmark) | 922 | 4 of 4 |
 | 🇮🇪 [Ireland](rankings/countries/ireland.md) | 46,602 | [tashfeenahmed](https://github.com/tashfeenahmed) | 933 | 4 of 4 |
 | 🇮🇹 [Italy](rankings/countries/italy.md) | 109,596 | [mcollina](https://github.com/mcollina) | 962 | 13 of 16 |
-| 🇽🇰 [Kosovo](rankings/countries/kosovo.md) | 2,010 | [gezibash](https://github.com/gezibash) | 713 | 4 of 4 |
-| 🇱🇻 [Latvia](rankings/countries/latvia.md) | 8,205 | [puikinsh](https://github.com/puikinsh) | 870 | 3 of 3 |
-| 🇱🇹 [Lithuania](rankings/countries/lithuania.md) | 12,879 | [kibertoad](https://github.com/kibertoad) | 895 | 3 of 3 |
+| 🇽🇰 [Kosovo](rankings/countries/kosovo.md) | 2,010 | [gezibash](https://github.com/gezibash) | 713 | 4 of 5 |
+| 🇱🇻 [Latvia](rankings/countries/latvia.md) | 8,205 | [puikinsh](https://github.com/puikinsh) | 870 | 4 of 4 |
+| 🇱🇹 [Lithuania](rankings/countries/lithuania.md) | 12,879 | [kibertoad](https://github.com/kibertoad) | 895 | 3 of 4 |
 | 🇱🇺 [Luxembourg](rankings/countries/luxembourg.md) | 4,667 | [b-rodrigues](https://github.com/b-rodrigues) | 860 | 2 of 3 |
 | 🇲🇹 [Malta](rankings/countries/malta.md) | 3,174 | [ripienaar](https://github.com/ripienaar) | 940 | 2 of 3 |
-| 🇲🇩 [Moldova](rankings/countries/moldova.md) | 4,500 | [texpert](https://github.com/texpert) | 795 | 1 of 2 |
+| 🇲🇩 [Moldova](rankings/countries/moldova.md) | 4,500 | [texpert](https://github.com/texpert) | 795 | 2 of 3 |
 | 🇳🇱 [Netherlands](rankings/countries/netherlands.md) | 109,134 | [frenck](https://github.com/frenck) | 958 | 13 of 15 |
-| 🇲🇰 [North Macedonia](rankings/countries/north-macedonia.md) | 4,749 | [ZoranPandovski](https://github.com/ZoranPandovski) | 848 | 1 of 2 |
-| 🇳🇴 [Norway](rankings/countries/norway.md) | 45,161 | [antonbabenko](https://github.com/antonbabenko) | 914 | 2 of 2 |
+| 🇲🇰 [North Macedonia](rankings/countries/north-macedonia.md) | 4,749 | [ZoranPandovski](https://github.com/ZoranPandovski) | 848 | 2 of 3 |
+| 🇳🇴 [Norway](rankings/countries/norway.md) | 45,161 | [antonbabenko](https://github.com/antonbabenko) | 914 | 3 of 3 |
 | 🇵🇱 [Poland](rankings/countries/poland.md) | 119,092 | [josevalim](https://github.com/josevalim) | 937 | 11 of 15 |
+| 🇵🇹 [Portugal](rankings/countries/portugal.md) | 79,199 | [adamchainz](https://github.com/adamchainz) | 927 | 3 of 3 |
+| 🇷🇴 [Romania](rankings/countries/romania.md) | 42,856 | [cleanunicorn](https://github.com/cleanunicorn) | 885 | 3 of 3 |
+| 🇷🇺 [Russia](rankings/countries/russia.md) | 159,864 | [T8RIN](https://github.com/T8RIN) | 927 | 1 of 2 |
+| 🇷🇸 [Serbia](rankings/countries/serbia.md) | 26,110 | [valentinajemuovic](https://github.com/valentinajemuovic) | 894 | 2 of 2 |
+| 🇸🇰 [Slovakia](rankings/countries/slovakia.md) | 10,793 | [lalinsky](https://github.com/lalinsky) | 877 | · |
 | 🇪🇸 [Spain](rankings/countries/spain.md) | 181,858 | [Kikobeats](https://github.com/Kikobeats) | 934 | 12 of 15 |
 | 🇸🇪 [Sweden](rankings/countries/sweden.md) | 85,113 | [hrydgard](https://github.com/hrydgard) | 961 | 10 of 15 |
 | 🇨🇭 [Switzerland](rankings/countries/switzerland.md) | 63,952 | [JonnyBurger](https://github.com/JonnyBurger) | 925 | 10 of 15 |
@@ -203,8 +216,8 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 | Country | Developers | Number one | Score | Using Claude |
 |:--|--:|:--|--:|--:|
 | 🇦🇺 [Australia](rankings/countries/australia.md) | 163,468 | [jph00](https://github.com/jph00) | 936 | 14 of 16 |
-| 🇳🇿 [New Zealand](rankings/countries/new-zealand.md) | 37,692 | [tim-smart](https://github.com/tim-smart) | 912 | 2 of 2 |
-| 🇵🇬 [Papua New Guinea](rankings/countries/papua-new-guinea.md) | 758 | [n30dyn4m1c](https://github.com/n30dyn4m1c) | 756 | 1 of 2 |
+| 🇳🇿 [New Zealand](rankings/countries/new-zealand.md) | 37,692 | [tim-smart](https://github.com/tim-smart) | 912 | 3 of 3 |
+| 🇵🇬 [Papua New Guinea](rankings/countries/papua-new-guinea.md) | 758 | [n30dyn4m1c](https://github.com/n30dyn4m1c) | 756 | 1 of 3 |
 
 </details>
 

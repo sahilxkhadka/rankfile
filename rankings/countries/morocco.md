@@ -2,7 +2,7 @@
 
 100 ranked out of 26,763 developers who list Morocco on GitHub. Entry needs about 242 followers. Updated 2026-12-25.
 
-1 of the 2 people checked so far published commits co-authored with Claude in the past year.
+1 of the 3 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -10,7 +10,7 @@
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/seuros"><img src="https://avatars.githubusercontent.com/u/2394703?s=48" width="24" height="24" alt=""></a> [seuros](https://github.com/seuros)<br><sub>Abdelkader Boudih</sub> | **893** | 7,548 | 122d | +260% | 76 | 653 | 1 | ▂▂▂▂▂▂▁▂▃▅█▃ |
 | 2 | <a href="https://github.com/yezz123"><img src="https://avatars.githubusercontent.com/u/52716203?s=48" width="24" height="24" alt=""></a> [yezz123](https://github.com/yezz123)<br><sub>Yasser Tahiri</sub> | **839** | 2,426 | 69d | +446% | 87 | 919 | 0 | ▃▂▁▂▁▂▁▁▃▃█▇ |
-| 3 | <a href="https://github.com/zakarialaoui10"><img src="https://avatars.githubusercontent.com/u/63521765?s=48" width="24" height="24" alt=""></a> [zakarialaoui10](https://github.com/zakarialaoui10)<br><sub>ZAKARIA ELALAOUI</sub> | **812** | 2,004 | 56d | +52% | 46 | 1,391 | · | ▂▅▄▃▂▂▂▄▇▅▅█ |
+| 3 | <a href="https://github.com/zakarialaoui10"><img src="https://avatars.githubusercontent.com/u/63521765?s=48" width="24" height="24" alt=""></a> [zakarialaoui10](https://github.com/zakarialaoui10)<br><sub>ZAKARIA ELALAOUI</sub> | **812** | 2,004 | 56d | +52% | 46 | 1,391 | 0 | ▂▅▄▃▂▂▂▄▇▅▅█ |
 | 4 | <a href="https://github.com/ImadSaddik"><img src="https://avatars.githubusercontent.com/u/79410781?s=48" width="24" height="24" alt=""></a> [ImadSaddik](https://github.com/ImadSaddik)<br><sub>Imad Saddik</sub> | **806** | 2,175 | 108d | +60% | 3 | 320 | · | ▆▆▅█▅▆▄▄▆▆█▇ |
 | 5 | <a href="https://github.com/yassnemo"><img src="https://avatars.githubusercontent.com/u/97001899?s=48" width="24" height="24" alt=""></a> [yassnemo](https://github.com/yassnemo)<br><sub>Yassine Erradouani</sub> | **782** | 804 | 0d | -39% | 0 | 741 | · | ▄▄▅▇▅█▆▅▅▃▆▁ |
 | 6 | <a href="https://github.com/Abdellahsyani"><img src="https://avatars.githubusercontent.com/u/133210126?s=48" width="24" height="24" alt=""></a> [Abdellahsyani](https://github.com/Abdellahsyani)<br><sub>Abdellah </sub> | **748** | 928 | 5d | +35% | 25 | 1,345 | · | ▇▆▄▅█▅▅▄▅▅▆█ |

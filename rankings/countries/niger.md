@@ -2,7 +2,7 @@
 
 100 ranked out of 1,418 developers who list Niger on GitHub. Entry needs about 10 followers. Updated 2026-12-25.
 
-1 of the 2 people checked so far published commits co-authored with Claude in the past year.
+1 of the 3 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -10,7 +10,7 @@
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/mayouni"><img src="https://avatars.githubusercontent.com/u/66162229?s=48" width="24" height="24" alt=""></a> [mayouni](https://github.com/mayouni)<br><sub>Mansour Ayouni</sub> | **688** | 8,935 | 11d | -11% | 0 | 13 | 6,971 <sub>89.5%</sub> | ▁▁▁▃▄▅▄█▇▆▇▄ |
 | 2 | <a href="https://github.com/masterpranay1"><img src="https://avatars.githubusercontent.com/u/58875281?s=48" width="24" height="24" alt=""></a> [masterpranay1](https://github.com/masterpranay1)<br><sub>Pranay Raj</sub> | **640** | 202 | 0d | +28% | 0 | 40 | 0 | ▂▂▂▄▄▄▄▃▄▃█▁ |
-| 3 | <a href="https://github.com/akaletekoffilevis"><img src="https://avatars.githubusercontent.com/u/194287490?s=48" width="24" height="24" alt=""></a> [akaletekoffilevis](https://github.com/akaletekoffilevis) | **623** | 2,356 | 8d | -19% | 4 | 61 | · | ▂▄▂▁▃█▆▅▅▅▃▅ |
+| 3 | <a href="https://github.com/akaletekoffilevis"><img src="https://avatars.githubusercontent.com/u/194287490?s=48" width="24" height="24" alt=""></a> [akaletekoffilevis](https://github.com/akaletekoffilevis) | **623** | 2,356 | 8d | -19% | 4 | 61 | 0 | ▂▄▂▁▃█▆▅▅▅▃▅ |
 | 4 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | · | ▂▂▂▁▂▂▂█▇▅▃▁ |
 | 5 | <a href="https://github.com/Hrk84ya"><img src="https://avatars.githubusercontent.com/u/93064845?s=48" width="24" height="24" alt=""></a> [Hrk84ya](https://github.com/Hrk84ya)<br><sub>Harsh Kumar</sub> | **577** | 307 | 12d | -54% | 0 | 11 | · | ▂▃▄▅▃▇█▄▆▃▃▃ |
 | 6 | <a href="https://github.com/feyroozecode"><img src="https://avatars.githubusercontent.com/u/43380715?s=48" width="24" height="24" alt=""></a> [feyroozecode](https://github.com/feyroozecode)<br><sub>Ibrahim Ahmad &#40;feyroozecode&#41;</sub> | **563** | 127 | 23d | +27% | 0 | 113 | · | ▃█▆▅▃▃▃▂▆▄▆▃ |

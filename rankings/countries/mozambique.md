@@ -2,7 +2,7 @@
 
 100 ranked out of 2,977 developers who list Mozambique on GitHub. Entry needs about 30 followers. Updated 2026-12-25.
 
-0 of the 2 people checked so far published commits co-authored with Claude in the past year.
+1 of the 3 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -10,7 +10,7 @@
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/Uanela"><img src="https://avatars.githubusercontent.com/u/104281989?s=48" width="24" height="24" alt=""></a> [Uanela](https://github.com/Uanela)<br><sub>Uanela Como</sub> | **782** | 3,685 | 2d | -12% | 13 | 84 | 0 | ▄▆▆██▄▃▂▃▂▁▄ |
 | 2 | <a href="https://github.com/AghastyGD"><img src="https://avatars.githubusercontent.com/u/95558305?s=48" width="24" height="24" alt=""></a> [AghastyGD](https://github.com/AghastyGD)<br><sub>Augusto Domingos</sub> | **688** | 453 | 3d | -43% | 2 | 52 | 0 | ▄▅▄▅▃▄▂▆█▅▃▂ |
-| 3 | <a href="https://github.com/rnrnshn"><img src="https://avatars.githubusercontent.com/u/26844915?s=48" width="24" height="24" alt=""></a> [rnrnshn](https://github.com/rnrnshn)<br><sub>rurushu</sub> | **637** | 734 | 0d | -42% | 0 | 59 | · | ▄▆▃▃▅█▅▂▂▂▂▂ |
+| 3 | <a href="https://github.com/rnrnshn"><img src="https://avatars.githubusercontent.com/u/26844915?s=48" width="24" height="24" alt=""></a> [rnrnshn](https://github.com/rnrnshn)<br><sub>rurushu</sub> | **637** | 734 | 0d | -42% | 0 | 59 | 74 <sub>12.2%</sub> | ▄▆▃▃▅█▅▂▂▂▂▂ |
 | 4 | <a href="https://github.com/gmahota"><img src="https://avatars.githubusercontent.com/u/5019560?s=48" width="24" height="24" alt=""></a> [gmahota](https://github.com/gmahota)<br><sub>Guimaraes Mahota Jr.</sub> | **625** | 279 | 0d | +56% | 9 | 314 | · | ▂▁▂▃▂▅▃▃▄▁█▄ |
 | 5 | <a href="https://github.com/PauloPhagula"><img src="https://avatars.githubusercontent.com/u/6130991?s=48" width="24" height="24" alt=""></a> [PauloPhagula](https://github.com/PauloPhagula)<br><sub>Paulo Phagula</sub> | **596** | 49 | 5d | -10% | 4 | 79 | · | ▃▄▃▄▄▅▄▇█▅▇▅ |
 | 6 | <a href="https://github.com/CelsoDeCarvalho"><img src="https://avatars.githubusercontent.com/u/64174170?s=48" width="24" height="24" alt=""></a> [CelsoDeCarvalho](https://github.com/CelsoDeCarvalho)<br><sub>Celso Octaviano  De Carvalho</sub> | **593** | 220 | 0d | -18% | 41 | 76 | · | ▂▃▃▂▅▄▃▅▅█▂▁ |
@@ -147,7 +147,9 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/rnrnshn"><img src="https://avatars.githubusercontent.com/u/26844915?s=48" width="24" height="24" alt=""></a> [rnrnshn](https://github.com/rnrnshn)<br><sub>rurushu</sub> | **74 <sub>12.2%</sub>** | ▄▆▃▃▅█▅▂▂▂▂▂ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 100 ranked out of 2,585 developers who list Mongolia on GitHub. Entry needs about 20 followers. Updated 2026-12-25.
 
-1 of the 2 people checked so far published commits co-authored with Claude in the past year.
+2 of the 3 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -10,7 +10,7 @@
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/tortuvshin"><img src="https://avatars.githubusercontent.com/u/9257227?s=48" width="24" height="24" alt=""></a> [tortuvshin](https://github.com/tortuvshin)<br><sub>Turtuvshin Byambaa</sub> | **863** | 3,353 | 46d | +33% | 40 | 1,660 | 0 | ▁██▅▂▃▂▂▆▅▄▃ |
 | 2 | <a href="https://github.com/sadespresso"><img src="https://avatars.githubusercontent.com/u/51638223?s=48" width="24" height="24" alt=""></a> [sadespresso](https://github.com/sadespresso)<br><sub>Батмэнд Ганбаатар</sub> | **701** | 1,192 | 14d | +202% | 7 | 26 | 23 <sub>1.9%</sub> | ▁▂▂▃▃▄▂▂▅▇█▆ |
-| 3 | <a href="https://github.com/khangaikhuu"><img src="https://avatars.githubusercontent.com/u/1220899?s=48" width="24" height="24" alt=""></a> [khangaikhuu](https://github.com/khangaikhuu) | **689** | 378 | 5d | -37% | 6 | 143 | · | ▂▂▂▁▂▅█▃▃▄▄▂ |
+| 3 | <a href="https://github.com/khangaikhuu"><img src="https://avatars.githubusercontent.com/u/1220899?s=48" width="24" height="24" alt=""></a> [khangaikhuu](https://github.com/khangaikhuu) | **689** | 378 | 5d | -37% | 6 | 143 | 2 <sub>0.8%</sub> | ▂▂▂▁▂▅█▃▃▄▄▂ |
 | 4 | <a href="https://github.com/craftzbay"><img src="https://avatars.githubusercontent.com/u/37258996?s=48" width="24" height="24" alt=""></a> [craftzbay](https://github.com/craftzbay)<br><sub>Bayarsaikhan Otgonbayar</sub> | **680** | 2,311 | 19d | +451% | 1 | 67 | · | ▁▁▁▁▂▂▁▁▃▅█▇ |
 | 5 | <a href="https://github.com/themuuln"><img src="https://avatars.githubusercontent.com/u/75017829?s=48" width="24" height="24" alt=""></a> [themuuln](https://github.com/themuuln) | **672** | 1,620 | 370d | +16% | 0 | 41 | · | ▇█▇█▆▆▄▃▆▅▆▄ |
 | 6 | <a href="https://github.com/ByamB4"><img src="https://avatars.githubusercontent.com/u/43212232?s=48" width="24" height="24" alt=""></a> [ByamB4](https://github.com/ByamB4)<br><sub>Byambadalai Sumiya</sub> | **671** | 125 | 370d | +33% | 1 | 230 | · | ▇█▇▁▁▁▁▁▁▁▂▁ |
@@ -150,6 +150,7 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/sadespresso"><img src="https://avatars.githubusercontent.com/u/51638223?s=48" width="24" height="24" alt=""></a> [sadespresso](https://github.com/sadespresso)<br><sub>Батмэнд Ганбаатар</sub> | **23 <sub>1.9%</sub>** | ▁▂▂▃▃▄▂▂▅▇█▆ |
+| 2 | <a href="https://github.com/khangaikhuu"><img src="https://avatars.githubusercontent.com/u/1220899?s=48" width="24" height="24" alt=""></a> [khangaikhuu](https://github.com/khangaikhuu) | **2 <sub>0.8%</sub>** | ▂▂▂▁▂▅█▃▃▄▄▂ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 100 ranked out of 3,199 developers who list Nicaragua on GitHub. Entry needs about 26 followers. Updated 2026-12-25.
 
-2 of the 2 people checked so far published commits co-authored with Claude in the past year.
+3 of the 3 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -10,7 +10,7 @@
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/donmanueldev"><img src="https://avatars.githubusercontent.com/u/46093689?s=48" width="24" height="24" alt=""></a> [donmanueldev](https://github.com/donmanueldev)<br><sub>Manuel Duarte 🌋</sub> | **741** | 1,281 | 27d | +93% | 0 | 94 | 8 <sub>0.8%</sub> | ▁▂▂▂▂▂▃▄▄▅▇█ |
 | 2 | <a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=48" width="24" height="24" alt=""></a> [CrisLottz](https://github.com/CrisLottz)<br><sub>Cris Lottz</sub> | **717** | 1,460 | 68d | +302% | 0 | 2,046 | 22 <sub>2.7%</sub> | ▁▁▁▁▁▂▂▂▂▂▅█ |
-| 3 | <a href="https://github.com/Steven-Mendez"><img src="https://avatars.githubusercontent.com/u/59342976?s=48" width="24" height="24" alt=""></a> [Steven-Mendez](https://github.com/Steven-Mendez)<br><sub>Steven Mendez</sub> | **704** | 2,050 | 0d | +93% | 0 | 29 | · | ▂▂▂▂▃▂▃▃▃▄█▂ |
+| 3 | <a href="https://github.com/Steven-Mendez"><img src="https://avatars.githubusercontent.com/u/59342976?s=48" width="24" height="24" alt=""></a> [Steven-Mendez](https://github.com/Steven-Mendez)<br><sub>Steven Mendez</sub> | **704** | 2,050 | 0d | +93% | 0 | 29 | 297 <sub>16%</sub> | ▂▂▂▂▃▂▃▃▃▄█▂ |
 | 4 | <a href="https://github.com/paulomcnally"><img src="https://avatars.githubusercontent.com/u/181533?s=48" width="24" height="24" alt=""></a> [paulomcnally](https://github.com/paulomcnally)<br><sub>Paulo McNally</sub> | **702** | 2,787 | 4d | +97% | 0 | 211 | · | ▂▅▄▂▁▁▂▃▅▃▅█ |
 | 5 | <a href="https://github.com/staFF6773"><img src="https://avatars.githubusercontent.com/u/108166164?s=48" width="24" height="24" alt=""></a> [staFF6773](https://github.com/staFF6773)<br><sub>Not&#95;staff</sub> | **669** | 1,372 | 0d | -16% | 5 | 27 | · | ▃▂▃▃▂▄▅▅█▅▅▅ |
 | 6 | <a href="https://github.com/Xch4rt"><img src="https://avatars.githubusercontent.com/u/35347784?s=48" width="24" height="24" alt=""></a> [Xch4rt](https://github.com/Xch4rt)<br><sub>Pablo Gutiérrez</sub> | **667** | 2,199 | 1d | -14% | 1 | 27 | · | ▂▂▂▁▁▂▂▂█▆▃▁ |
@@ -149,8 +149,9 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=48" width="24" height="24" alt=""></a> [CrisLottz](https://github.com/CrisLottz)<br><sub>Cris Lottz</sub> | **22 <sub>2.7%</sub>** | ▁▁▁▁▁▂▂▂▂▂▅█ |
-| 2 | <a href="https://github.com/donmanueldev"><img src="https://avatars.githubusercontent.com/u/46093689?s=48" width="24" height="24" alt=""></a> [donmanueldev](https://github.com/donmanueldev)<br><sub>Manuel Duarte 🌋</sub> | **8 <sub>0.8%</sub>** | ▁▂▂▂▂▂▃▄▄▅▇█ |
+| 1 | <a href="https://github.com/Steven-Mendez"><img src="https://avatars.githubusercontent.com/u/59342976?s=48" width="24" height="24" alt=""></a> [Steven-Mendez](https://github.com/Steven-Mendez)<br><sub>Steven Mendez</sub> | **297 <sub>16%</sub>** | ▂▂▂▂▃▂▃▃▃▄█▂ |
+| 2 | <a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=48" width="24" height="24" alt=""></a> [CrisLottz](https://github.com/CrisLottz)<br><sub>Cris Lottz</sub> | **22 <sub>2.7%</sub>** | ▁▁▁▁▁▂▂▂▂▂▅█ |
+| 3 | <a href="https://github.com/donmanueldev"><img src="https://avatars.githubusercontent.com/u/46093689?s=48" width="24" height="24" alt=""></a> [donmanueldev](https://github.com/donmanueldev)<br><sub>Manuel Duarte 🌋</sub> | **8 <sub>0.8%</sub>** | ▁▂▂▂▂▂▃▄▄▅▇█ |
 
 </details>
 

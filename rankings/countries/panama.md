@@ -2,7 +2,7 @@
 
 102 ranked out of 5,103 developers who list Panama on GitHub. Entry needs about 25 followers. Updated 2026-12-25.
 
-2 of the 2 people checked so far published commits co-authored with Claude in the past year.
+2 of the 3 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -10,7 +10,7 @@
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/jeremymcs"><img src="https://avatars.githubusercontent.com/u/211150?s=48" width="24" height="24" alt=""></a> [jeremymcs](https://github.com/jeremymcs)<br><sub>Jeremy McSpadden</sub> | **857** | 21,148 | 2d | -17% | 29 | 124 | 1,924 <sub>8.8%</sub> | ▁▂▂▆█▄▃▂▃▃▂▁ |
 | 2 | <a href="https://github.com/dsfaccini"><img src="https://avatars.githubusercontent.com/u/64162682?s=48" width="24" height="24" alt=""></a> [dsfaccini](https://github.com/dsfaccini)<br><sub>David SF</sub> | **832** | 7,634 | 12d | +326% | 345 | 74 | 577 <sub>6.7%</sub> | ▁▁▁▁▁▂▂▃▂▃██ |
-| 3 | <a href="https://github.com/Yizack"><img src="https://avatars.githubusercontent.com/u/16264115?s=48" width="24" height="24" alt=""></a> [Yizack](https://github.com/Yizack)<br><sub>Yizack Rangel</sub> | **793** | 2,463 | 5d | -34% | 241 | 59 | · | ▃▅▆▂▄▅▃█▇▃▅▄ |
+| 3 | <a href="https://github.com/Yizack"><img src="https://avatars.githubusercontent.com/u/16264115?s=48" width="24" height="24" alt=""></a> [Yizack](https://github.com/Yizack)<br><sub>Yizack Rangel</sub> | **793** | 2,463 | 5d | -34% | 241 | 59 | 0 | ▃▅▆▂▄▅▃█▇▃▅▄ |
 | 4 | <a href="https://github.com/neithanmo"><img src="https://avatars.githubusercontent.com/u/7524579?s=48" width="24" height="24" alt=""></a> [neithanmo](https://github.com/neithanmo)<br><sub>Natanael Mojica</sub> | **745** | 2,125 | 0d | +126% | 91 | 29 | · | ▃▅▅▇▅▄▄▂▂▂█▃ |
 | 5 | <a href="https://github.com/demogar"><img src="https://avatars.githubusercontent.com/u/94550?s=48" width="24" height="24" alt=""></a> [demogar](https://github.com/demogar)<br><sub>Demostenes Garcia G.</sub> | **741** | 877 | 67d | +29% | 2 | 66 | · | ▁▁▂▃▃▄▄▄▆▆█▅ |
 | 6 | <a href="https://github.com/azapg"><img src="https://avatars.githubusercontent.com/u/61366528?s=48" width="24" height="24" alt=""></a> [azapg](https://github.com/azapg)<br><sub>Allan Zapata</sub> | **668** | 606 | 4d | +164% | 18 | 27 | · | ▂▃▂▂▁▂▂▂▄▅▄█ |

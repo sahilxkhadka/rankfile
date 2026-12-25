@@ -2,7 +2,7 @@
 
 100 ranked out of 2,948 developers who list Oman on GitHub. Entry needs about 23 followers. Updated 2026-12-25.
 
-2 of the 2 people checked so far published commits co-authored with Claude in the past year.
+3 of the 3 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -10,7 +10,7 @@
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/shm379"><img src="https://avatars.githubusercontent.com/u/17412223?s=48" width="24" height="24" alt=""></a> [shm379](https://github.com/shm379)<br><sub>Hussein</sub> | **762** | 2,039 | 160d | +55% | 0 | 97 | 287 <sub>18.5%</sub> | ▁▁▁▂▁▃▃▄▆▄█▆ |
 | 2 | <a href="https://github.com/sanjeed5"><img src="https://avatars.githubusercontent.com/u/40694326?s=48" width="24" height="24" alt=""></a> [sanjeed5](https://github.com/sanjeed5)<br><sub>Sanjeed</sub> | **744** | 496 | 61d | +32% | 14 | 133 | 13 <sub>3.6%</sub> | ▂▂▂▂▂▂▄▅▄▃█▇ |
-| 3 | <a href="https://github.com/CodelineAtyab"><img src="https://avatars.githubusercontent.com/u/119934383?s=48" width="24" height="24" alt=""></a> [CodelineAtyab](https://github.com/CodelineAtyab)<br><sub>Syed Atyab Hussain</sub> | **703** | 1,350 | 0d | +340% | 603 | 45 | · | ▂▂▂▃▃▄▂▂▂▇█▅ |
+| 3 | <a href="https://github.com/CodelineAtyab"><img src="https://avatars.githubusercontent.com/u/119934383?s=48" width="24" height="24" alt=""></a> [CodelineAtyab](https://github.com/CodelineAtyab)<br><sub>Syed Atyab Hussain</sub> | **703** | 1,350 | 0d | +340% | 603 | 45 | 2 <sub>0.6%</sub> | ▂▂▂▃▃▄▂▂▂▇█▅ |
 | 4 | <a href="https://github.com/geek0609"><img src="https://avatars.githubusercontent.com/u/66074607?s=48" width="24" height="24" alt=""></a> [geek0609](https://github.com/geek0609)<br><sub>Ashwin Devi Srinivasan</sub> | **693** | 1,692 | 26d | +258% | 15 | 77 | · | ▂▂▂▂▁▁▂▂▄█▅█ |
 | 5 | <a href="https://github.com/ashrafjr-n"><img src="https://avatars.githubusercontent.com/u/250116877?s=48" width="24" height="24" alt=""></a> [ashrafjr-n](https://github.com/ashrafjr-n)<br><sub>ASHRAF AL-JARABEAH</sub> | **692** | 3,767 | 188d | +104% | 0 | 94 | · | ▁▁▁▁▁▁▂▂███▅ |
 | 6 | <a href="https://github.com/truthofmatthew"><img src="https://avatars.githubusercontent.com/u/3770570?s=48" width="24" height="24" alt=""></a> [truthofmatthew](https://github.com/truthofmatthew)<br><sub>Matthew Truth</sub> | **676** | 352 | 95d | -88% | 0 | 148 | · | ▁▁▁▁▃▅█▇▁▂▂▁ |
@@ -151,6 +151,7 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/shm379"><img src="https://avatars.githubusercontent.com/u/17412223?s=48" width="24" height="24" alt=""></a> [shm379](https://github.com/shm379)<br><sub>Hussein</sub> | **287 <sub>18.5%</sub>** | ▁▁▁▂▁▃▃▄▆▄█▆ |
 | 2 | <a href="https://github.com/sanjeed5"><img src="https://avatars.githubusercontent.com/u/40694326?s=48" width="24" height="24" alt=""></a> [sanjeed5](https://github.com/sanjeed5)<br><sub>Sanjeed</sub> | **13 <sub>3.6%</sub>** | ▂▂▂▂▂▂▄▅▄▃█▇ |
+| 3 | <a href="https://github.com/CodelineAtyab"><img src="https://avatars.githubusercontent.com/u/119934383?s=48" width="24" height="24" alt=""></a> [CodelineAtyab](https://github.com/CodelineAtyab)<br><sub>Syed Atyab Hussain</sub> | **2 <sub>0.6%</sub>** | ▂▂▂▃▃▄▂▂▂▇█▅ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 100 ranked out of 15,736 developers who list Kazakhstan on GitHub. Entry needs about 72 followers. Updated 2026-12-25.
 
-3 of the 3 people checked so far published commits co-authored with Claude in the past year.
+4 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -11,7 +11,7 @@
 | 1 | <a href="https://github.com/a1batross"><img src="https://avatars.githubusercontent.com/u/3213697?s=48" width="24" height="24" alt=""></a> [a1batross](https://github.com/a1batross)<br><sub>Alibek Omarov</sub> | **816** | 3,299 | 4d | +285% | 230 | 429 | unclear | ▁▁▁▂▂▂▁▂▂█▂▂ |
 | 2 | <a href="https://github.com/skulmakov-oss"><img src="https://avatars.githubusercontent.com/u/261052971?s=48" width="24" height="24" alt=""></a> [skulmakov-oss](https://github.com/skulmakov-oss)<br><sub>Said</sub> | **789** | 4,159 | 1d | -20% | 8 | 93 | 230 <sub>12.7%</sub> | ▁▁▂▃▆█▆▄▃▃▄▃ |
 | 3 | <a href="https://github.com/PhysShell"><img src="https://avatars.githubusercontent.com/u/45852143?s=48" width="24" height="24" alt=""></a> [PhysShell](https://github.com/PhysShell) | **787** | 3,526 | 10d | -6% | 18 | 347 | 1,049 <sub>45.4%</sub> | ▁▁▁▁▁▆▇▅▅█▅▄ |
-| 4 | <a href="https://github.com/emil14"><img src="https://avatars.githubusercontent.com/u/6453537?s=48" width="24" height="24" alt=""></a> [emil14](https://github.com/emil14)<br><sub>Emil Valeev</sub> | **770** | 1,883 | 26d | +81% | 93 | 88 | · | ▂▂▂▅▂▂▂▄▆█▇▆ |
+| 4 | <a href="https://github.com/emil14"><img src="https://avatars.githubusercontent.com/u/6453537?s=48" width="24" height="24" alt=""></a> [emil14](https://github.com/emil14)<br><sub>Emil Valeev</sub> | **770** | 1,883 | 26d | +81% | 93 | 88 | 207 <sub>15.6%</sub> | ▂▂▂▅▂▂▂▄▆█▇▆ |
 | 5 | <a href="https://github.com/fnc12"><img src="https://avatars.githubusercontent.com/u/6009640?s=48" width="24" height="24" alt=""></a> [fnc12](https://github.com/fnc12)<br><sub>Yevgeniy Zakharov</sub> | **762** | 2,631 | 16d | +54% | 113 | 114 | · | ▁▁▁▁▁▁▂▁▇▃▂█ |
 | 6 | <a href="https://github.com/shinovon"><img src="https://avatars.githubusercontent.com/u/43963888?s=48" width="24" height="24" alt=""></a> [shinovon](https://github.com/shinovon)<br><sub>Arman Jussupgaliyev</sub> | **760** | 2,296 | 17d | +87% | 2 | 116 | · | ▅▅▅▄▂▅▃▃▃▄█▃ |
 | 7 | <a href="https://github.com/anuveyatsu"><img src="https://avatars.githubusercontent.com/u/17809581?s=48" width="24" height="24" alt=""></a> [anuveyatsu](https://github.com/anuveyatsu)<br><sub>Anuar Ustayev &#40;aka Anu&#41;</sub> | **754** | 1,661 | 5d | +61% | 32 | 97 | · | ▂▃▃▂▃▅▃▃█▇▆▇ |
@@ -151,6 +151,7 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/PhysShell"><img src="https://avatars.githubusercontent.com/u/45852143?s=48" width="24" height="24" alt=""></a> [PhysShell](https://github.com/PhysShell) | **1,049 <sub>45.4%</sub>** | ▁▁▁▁▁▆▇▅▅█▅▄ |
 | 2 | <a href="https://github.com/skulmakov-oss"><img src="https://avatars.githubusercontent.com/u/261052971?s=48" width="24" height="24" alt=""></a> [skulmakov-oss](https://github.com/skulmakov-oss)<br><sub>Said</sub> | **230 <sub>12.7%</sub>** | ▁▁▂▃▆█▆▄▃▃▄▃ |
+| 3 | <a href="https://github.com/emil14"><img src="https://avatars.githubusercontent.com/u/6453537?s=48" width="24" height="24" alt=""></a> [emil14](https://github.com/emil14)<br><sub>Emil Valeev</sub> | **207 <sub>15.6%</sub>** | ▂▂▂▅▂▂▂▄▆█▇▆ |
 
 </details>
 

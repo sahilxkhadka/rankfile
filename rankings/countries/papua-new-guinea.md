@@ -2,7 +2,7 @@
 
 100 ranked out of 758 developers who list Papua New Guinea on GitHub. Entry needs about 2 followers. Updated 2026-12-25.
 
-1 of the 2 people checked so far published commits co-authored with Claude in the past year.
+1 of the 3 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -10,7 +10,7 @@
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/n30dyn4m1c"><img src="https://avatars.githubusercontent.com/u/29080183?s=48" width="24" height="24" alt=""></a> [n30dyn4m1c](https://github.com/n30dyn4m1c)<br><sub>Neo Malesa</sub> | **756** | 2,435 | 227d | -35% | 0 | 25 | 426 <sub>20.9%</sub> | ▁▂▂▂▂▂▂█▅▃▃▅ |
 | 2 | <a href="https://github.com/myitsolutionspg"><img src="https://avatars.githubusercontent.com/u/228201899?s=48" width="24" height="24" alt=""></a> [myitsolutionspg](https://github.com/myitsolutionspg)<br><sub>Melky Warinak</sub> | **668** | 3,299 | 244d | -72% | 19 | 2 | 0 | ▁▁▄▁█▆▅▇▄▂▂▂ |
-| 3 | <a href="https://github.com/BruinGrowly"><img src="https://avatars.githubusercontent.com/u/217932072?s=48" width="24" height="24" alt=""></a> [BruinGrowly](https://github.com/BruinGrowly)<br><sub>Wellington Taureka</sub> | **617** | 115 | 13d | +58% | 0 | 258 | · | █▇▆▆▃▄▂▂▂▄▁▂ |
+| 3 | <a href="https://github.com/BruinGrowly"><img src="https://avatars.githubusercontent.com/u/217932072?s=48" width="24" height="24" alt=""></a> [BruinGrowly](https://github.com/BruinGrowly)<br><sub>Wellington Taureka</sub> | **617** | 115 | 13d | +58% | 0 | 258 | 0 | █▇▆▆▃▄▂▂▂▄▁▂ |
 | 4 | <a href="https://github.com/Emmanue707"><img src="https://avatars.githubusercontent.com/u/71161820?s=48" width="24" height="24" alt=""></a> [Emmanue707](https://github.com/Emmanue707)<br><sub>Emmanuel Kokele</sub> | **608** | 5,576 | 15d | +218% | 0 | 13 | · | ▁█▃▁▁▁▁▁▂▂▂▄ |
 | 5 | <a href="https://github.com/jm0535"><img src="https://avatars.githubusercontent.com/u/11036831?s=48" width="24" height="24" alt=""></a> [jm0535](https://github.com/jm0535)<br><sub>Jimmy Moses</sub> | **472** | 1,148 | 0d | -79% | 0 | 6 | · | ▅▃▁▁▂▆▆▂█▂▂▂ |
 | 6 | <a href="https://github.com/chrisaugu"><img src="https://avatars.githubusercontent.com/u/30349879?s=48" width="24" height="24" alt=""></a> [chrisaugu](https://github.com/chrisaugu)<br><sub>Christian Augustyn</sub> | **450** | 149 | 0d | -2% | 1 | 28 | · | ▂▂▄▄█▆▄▃▃▃▄▃ |
