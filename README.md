@@ -20,7 +20,7 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 
 <!-- rankings:start -->
 
-**3,055 developers** ranked across **30 countries**. Last refresh: 2026-12-25.
+**4,655 developers** ranked across **46 countries**. Last refresh: 2026-12-25.
 
 ### World boards
 
@@ -58,21 +58,28 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 
 ### Countries
 
-<details><summary><b>Africa</b> (3)</summary>
+<details><summary><b>Africa</b> (8)</summary>
 
 | Country | Developers | Number one | Score | Using Claude |
 |:--|--:|:--|--:|--:|
-| 🇪🇬 [Egypt](rankings/countries/egypt.md) | 83,164 | [A-Hemeda](https://github.com/A-Hemeda) | 889 | · |
+| 🇩🇿 [Algeria](rankings/countries/algeria.md) | 13,457 | [youknowriad](https://github.com/youknowriad) | 871 | 4 of 5 |
+| 🇦🇴 [Angola](rankings/countries/angola.md) | 6,346 | [alberto-rj](https://github.com/alberto-rj) | 761 | 1 of 3 |
+| 🇧🇯 [Benin](rankings/countries/benin.md) | 2,722 | [koladev32](https://github.com/koladev32) | 755 | · |
+| 🇧🇼 [Botswana](rankings/countries/botswana.md) | 1,410 | [darula-hpp](https://github.com/darula-hpp) | 762 | · |
+| 🇪🇬 [Egypt](rankings/countries/egypt.md) | 83,164 | [A-Hemeda](https://github.com/A-Hemeda) | 889 | 3 of 5 |
 | 🇰🇪 [Kenya](rankings/countries/kenya.md) | 52,105 | [StanleyMasinde](https://github.com/StanleyMasinde) | 807 | 5 of 15 |
 | 🇳🇬 [Nigeria](rankings/countries/nigeria.md) | 97,969 | [appcypher](https://github.com/appcypher) | 884 | 7 of 15 |
+| 🇿🇦 [South Africa](rankings/countries/south-africa.md) | 58,789 | [mattleibow](https://github.com/mattleibow) | 886 | 4 of 4 |
 
 </details>
 
-<details><summary><b>Americas</b> (5)</summary>
+<details><summary><b>Americas</b> (7)</summary>
 
 | Country | Developers | Number one | Score | Using Claude |
 |:--|--:|:--|--:|--:|
 | 🇦🇷 [Argentina](rankings/countries/argentina.md) | 116,727 | [Railly](https://github.com/Railly) | 908 | 15 of 20 |
+| 🇧🇸 [Bahamas](rankings/countries/bahamas.md) | 408 | [KINGH242](https://github.com/KINGH242) | 583 | 2 of 3 |
+| 🇧🇴 [Bolivia](rankings/countries/bolivia.md) | 7,656 | [nicobytes](https://github.com/nicobytes) | 819 | · |
 | 🇧🇷 [Brazil](rankings/countries/brazil.md) | 586,037 | [akitaonrails](https://github.com/akitaonrails) | 968 | 16 of 16 |
 | 🇨🇦 [Canada](rankings/countries/canada.md) | 276,043 | [airyland](https://github.com/airyland) | 946 | 13 of 16 |
 | 🇲🇽 [Mexico](rankings/countries/mexico.md) | 71,073 | [DouweM](https://github.com/DouweM) | 892 | 12 of 15 |
@@ -80,10 +87,14 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 
 </details>
 
-<details open><summary><b>Asia</b> (11)</summary>
+<details open><summary><b>Asia</b> (15)</summary>
 
 | Country | Developers | Number one | Score | Using Claude |
 |:--|--:|:--|--:|--:|
+| 🇦🇫 [Afghanistan](rankings/countries/afghanistan.md) | 4,796 | [Nasratullah-Shafiq](https://github.com/Nasratullah-Shafiq) | 856 | 2 of 5 |
+| 🇦🇲 [Armenia](rankings/countries/armenia.md) | 8,886 | [dannote](https://github.com/dannote) | 901 | 1 of 3 |
+| 🇦🇿 [Azerbaijan](rankings/countries/azerbaijan.md) | 9,649 | [martian56](https://github.com/martian56) | 921 | 2 of 3 |
+| 🇧🇭 [Bahrain](rankings/countries/bahrain.md) | 1,980 | [fairbird](https://github.com/fairbird) | 760 | 3 of 3 |
 | 🇧🇩 [Bangladesh](rankings/countries/bangladesh.md) | 156,455 | [NazmusSayad](https://github.com/NazmusSayad) | 908 | 10 of 16 |
 | 🇨🇳 [China](rankings/countries/china.md) | 441,186 | [xiaolai](https://github.com/xiaolai) | 987 | 13 of 16 |
 | 🇮🇳 [India](rankings/countries/india.md) | 1,265,587 | [debpalash](https://github.com/debpalash) | 940 | 11 of 16 |
@@ -91,17 +102,22 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 | 🇯🇵 [Japan](rankings/countries/japan.md) | 148,331 | [onevcat](https://github.com/onevcat) | 979 | 16 of 16 |
 | 🇳🇵 [Nepal](rankings/countries/nepal.md) | 30,688 | [lohanidamodar](https://github.com/lohanidamodar) | 905 | 8 of 16 |
 | 🇵🇰 [Pakistan](rankings/countries/pakistan.md) | 176,351 | [AhmadHassan-BTed](https://github.com/AhmadHassan-BTed) | 878 | 7 of 15 |
-| 🇸🇬 [Singapore](rankings/countries/singapore.md) | 56,591 | [Vonng](https://github.com/Vonng) | 942 | · |
+| 🇸🇬 [Singapore](rankings/countries/singapore.md) | 56,591 | [Vonng](https://github.com/Vonng) | 942 | 4 of 4 |
 | 🇰🇷 [South Korea](rankings/countries/south-korea.md) | 118,919 | [Yeachan-Heo](https://github.com/Yeachan-Heo) | 968 | 14 of 15 |
-| 🇹🇷 [Türkiye](rankings/countries/turkiye.md) | 138,639 | [buger](https://github.com/buger) | 919 | · |
-| 🇻🇳 [Vietnam](rankings/countries/vietnam.md) | 96,210 | [hathach](https://github.com/hathach) | 927 | · |
+| 🇹🇷 [Türkiye](rankings/countries/turkiye.md) | 138,639 | [buger](https://github.com/buger) | 919 | 3 of 4 |
+| 🇻🇳 [Vietnam](rankings/countries/vietnam.md) | 96,210 | [hathach](https://github.com/hathach) | 927 | 4 of 4 |
 
 </details>
 
-<details><summary><b>Europe</b> (10)</summary>
+<details><summary><b>Europe</b> (15)</summary>
 
 | Country | Developers | Number one | Score | Using Claude |
 |:--|--:|:--|--:|--:|
+| 🇦🇱 [Albania](rankings/countries/albania.md) | 2,892 | [selimaj-dev](https://github.com/selimaj-dev) | 746 | 5 of 5 |
+| 🇦🇹 [Austria](rankings/countries/austria.md) | 42,368 | [mitsuhiko](https://github.com/mitsuhiko) | 941 | 2 of 3 |
+| 🇧🇾 [Belarus](rankings/countries/belarus.md) | 25,915 | [Nice3point](https://github.com/Nice3point) | 852 | 0 of 2 |
+| 🇧🇪 [Belgium](rankings/countries/belgium.md) | 40,267 | [NielsRogge](https://github.com/NielsRogge) | 955 | · |
+| 🇧🇦 [Bosnia and Herzegovina](rankings/countries/bosnia-and-herzegovina.md) | 4,675 | [AleksaMCode](https://github.com/AleksaMCode) | 824 | · |
 | 🇫🇷 [France](rankings/countries/france.md) | 243,727 | [crazy-max](https://github.com/crazy-max) | 950 | 12 of 16 |
 | 🇩🇪 [Germany](rankings/countries/germany.md) | 352,478 | [Leonxlnx](https://github.com/Leonxlnx) | 966 | 13 of 16 |
 | 🇮🇹 [Italy](rankings/countries/italy.md) | 109,596 | [mcollina](https://github.com/mcollina) | 962 | 13 of 16 |
@@ -110,7 +126,7 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 | 🇪🇸 [Spain](rankings/countries/spain.md) | 181,858 | [Kikobeats](https://github.com/Kikobeats) | 934 | 12 of 15 |
 | 🇸🇪 [Sweden](rankings/countries/sweden.md) | 85,113 | [hrydgard](https://github.com/hrydgard) | 961 | 10 of 15 |
 | 🇨🇭 [Switzerland](rankings/countries/switzerland.md) | 63,952 | [JonnyBurger](https://github.com/JonnyBurger) | 925 | 10 of 15 |
-| 🇺🇦 [Ukraine](rankings/countries/ukraine.md) | 102,226 | [web-padawan](https://github.com/web-padawan) | 904 | · |
+| 🇺🇦 [Ukraine](rankings/countries/ukraine.md) | 102,226 | [web-padawan](https://github.com/web-padawan) | 904 | 2 of 4 |
 | 🇬🇧 [United Kingdom](rankings/countries/united-kingdom.md) | 320,688 | [steipete](https://github.com/steipete) | 1000 | 13 of 15 |
 
 </details>

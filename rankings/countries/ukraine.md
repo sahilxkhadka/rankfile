@@ -2,14 +2,16 @@
 
 100 ranked out of 102,226 developers who list Ukraine on GitHub. Entry needs about 395 followers. Updated 2026-12-25.
 
+2 of the 4 people checked so far published commits co-authored with Claude in the past year.
+
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-| 1 | <a href="https://github.com/web-padawan"><img src="https://avatars.githubusercontent.com/u/10589913?s=48" width="24" height="24" alt=""></a> [web-padawan](https://github.com/web-padawan)<br><sub>Serhii Kulykov</sub> | **904** | 6,174 | 1d | +37% | 2,197 | 495 | · | ▃▃▄▃▄▄▄▄▆▆█▅ |
-| 2 | <a href="https://github.com/Latand"><img src="https://avatars.githubusercontent.com/u/36363097?s=48" width="24" height="24" alt=""></a> [Latand](https://github.com/Latand)<br><sub>Kostiantyn Kriuchkov</sub> | **897** | 8,951 | 341d | -5% | 9 | 735 | · | ▂▃▂▃▃▃█▄█▆▅▆ |
-| 3 | <a href="https://github.com/mourner"><img src="https://avatars.githubusercontent.com/u/25395?s=48" width="24" height="24" alt=""></a> [mourner](https://github.com/mourner)<br><sub>Volodymyr Agafonkin</sub> | **891** | 1,603 | 1d | +116% | 284 | 6,317 | · | ▁▁▁▄▃▆▄▂▃▅█▄ |
-| 4 | <a href="https://github.com/tshemsedinov"><img src="https://avatars.githubusercontent.com/u/4405297?s=48" width="24" height="24" alt=""></a> [tshemsedinov](https://github.com/tshemsedinov)<br><sub>Timur Shemsedinov</sub> | **870** | 2,490 | 2d | +13% | 34 | 5,400 | · | ▃▃▄▄▂▂▃▇▆▆█▄ |
+| 1 | <a href="https://github.com/web-padawan"><img src="https://avatars.githubusercontent.com/u/10589913?s=48" width="24" height="24" alt=""></a> [web-padawan](https://github.com/web-padawan)<br><sub>Serhii Kulykov</sub> | **904** | 6,174 | 1d | +37% | 2,197 | 495 | 339 <sub>17.5%</sub> | ▃▃▄▃▄▄▄▄▆▆█▅ |
+| 2 | <a href="https://github.com/Latand"><img src="https://avatars.githubusercontent.com/u/36363097?s=48" width="24" height="24" alt=""></a> [Latand](https://github.com/Latand)<br><sub>Kostiantyn Kriuchkov</sub> | **897** | 8,951 | 341d | -5% | 9 | 735 | 3,065 <sub>33.6%</sub> | ▂▃▂▃▃▃█▄█▆▅▆ |
+| 3 | <a href="https://github.com/mourner"><img src="https://avatars.githubusercontent.com/u/25395?s=48" width="24" height="24" alt=""></a> [mourner](https://github.com/mourner)<br><sub>Volodymyr Agafonkin</sub> | **891** | 1,603 | 1d | +116% | 284 | 6,317 | 0 | ▁▁▁▄▃▆▄▂▃▅█▄ |
+| 4 | <a href="https://github.com/tshemsedinov"><img src="https://avatars.githubusercontent.com/u/4405297?s=48" width="24" height="24" alt=""></a> [tshemsedinov](https://github.com/tshemsedinov)<br><sub>Timur Shemsedinov</sub> | **870** | 2,490 | 2d | +13% | 34 | 5,400 | 0 | ▃▃▄▄▂▂▃▇▆▆█▄ |
 | 5 | <a href="https://github.com/LyoSU"><img src="https://avatars.githubusercontent.com/u/37080625?s=48" width="24" height="24" alt=""></a> [LyoSU](https://github.com/LyoSU)<br><sub>Yuri Ly</sub> | **858** | 5,773 | 65d | +69% | 0 | 418 | · | ▂▄▃▃▃▄▃▃▅█▄▃ |
 | 6 | <a href="https://github.com/webknjaz"><img src="https://avatars.githubusercontent.com/u/578543?s=48" width="24" height="24" alt=""></a> [webknjaz](https://github.com/webknjaz)<br><sub>🇺🇦 Sviatoslav Sydorenko &#40;Святослав Сидоренко&#41;</sub> | **854** | 2,734 | 1d | +107% | 788 | 1,095 | · | ▁▃▃▂▂▃▂▄▃▄█▂ |
 | 7 | <a href="https://github.com/Tyrrrz"><img src="https://avatars.githubusercontent.com/u/1935960?s=48" width="24" height="24" alt=""></a> [Tyrrrz](https://github.com/Tyrrrz)<br><sub>Oleksii Holub</sub> | **845** | 2,246 | 1d | +203% | 309 | 2,979 | · | ▁▁▄█▂▃▂▂▂▃▆▃ |
@@ -145,7 +147,10 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/Latand"><img src="https://avatars.githubusercontent.com/u/36363097?s=48" width="24" height="24" alt=""></a> [Latand](https://github.com/Latand)<br><sub>Kostiantyn Kriuchkov</sub> | **3,065 <sub>33.6%</sub>** | ▂▃▂▃▃▃█▄█▆▅▆ |
+| 2 | <a href="https://github.com/web-padawan"><img src="https://avatars.githubusercontent.com/u/10589913?s=48" width="24" height="24" alt=""></a> [web-padawan](https://github.com/web-padawan)<br><sub>Serhii Kulykov</sub> | **339 <sub>17.5%</sub>** | ▃▃▄▃▄▄▄▄▆▆█▅ |
 
 </details>
 

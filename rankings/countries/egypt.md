@@ -2,15 +2,17 @@
 
 100 ranked out of 83,164 developers who list Egypt on GitHub. Entry needs about 383 followers. Updated 2026-12-25.
 
+3 of the 5 people checked so far published commits co-authored with Claude in the past year.
+
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-| 1 | <a href="https://github.com/A-Hemeda"><img src="https://avatars.githubusercontent.com/u/101954795?s=48" width="24" height="24" alt=""></a> [A-Hemeda](https://github.com/A-Hemeda)<br><sub>Ahmed Hemeda</sub> | **889** | 4,250 | 1d | -12% | 0 | 1,978 | · | ▁▇█▇▃▄▃▂▃▂▂▂ |
-| 2 | <a href="https://github.com/khaledhosny"><img src="https://avatars.githubusercontent.com/u/93914?s=48" width="24" height="24" alt=""></a> [khaledhosny](https://github.com/khaledhosny)<br><sub>Khaled Hosny</sub> | **859** | 7,051 | 133d | +486% | 88 | 753 | · | ▁▂▂▂▃▂▁▂▂▅█▃ |
-| 3 | <a href="https://github.com/amrbashir"><img src="https://avatars.githubusercontent.com/u/48618675?s=48" width="24" height="24" alt=""></a> [amrbashir](https://github.com/amrbashir)<br><sub>Amr Bashir</sub> | **831** | 1,551 | 1d | +24% | 324 | 538 | · | ▄▆▆▇▃▄▇▂▆▅█▅ |
-| 4 | <a href="https://github.com/D4Vinci"><img src="https://avatars.githubusercontent.com/u/20604835?s=48" width="24" height="24" alt=""></a> [D4Vinci](https://github.com/D4Vinci)<br><sub>Karim shoair</sub> | **817** | 962 | 5d | +25% | 14 | 4,287 | · | ▆██▇▄▅▄▄▅▅▆▅ |
-| 5 | <a href="https://github.com/MahmoudMabrok"><img src="https://avatars.githubusercontent.com/u/13488900?s=48" width="24" height="24" alt=""></a> [MahmoudMabrok](https://github.com/MahmoudMabrok)<br><sub>Mahmoud Mabrok Fouad</sub> | **816** | 2,066 | 31d | +99% | 4 | 438 | · | ▂▂▂▄▅▄▄▄▁▂▇█ |
+| 1 | <a href="https://github.com/A-Hemeda"><img src="https://avatars.githubusercontent.com/u/101954795?s=48" width="24" height="24" alt=""></a> [A-Hemeda](https://github.com/A-Hemeda)<br><sub>Ahmed Hemeda</sub> | **889** | 4,250 | 1d | -12% | 0 | 1,978 | 0 | ▁▇█▇▃▄▃▂▃▂▂▂ |
+| 2 | <a href="https://github.com/khaledhosny"><img src="https://avatars.githubusercontent.com/u/93914?s=48" width="24" height="24" alt=""></a> [khaledhosny](https://github.com/khaledhosny)<br><sub>Khaled Hosny</sub> | **859** | 7,051 | 133d | +486% | 88 | 753 | 8 <sub>0.3%</sub> | ▁▂▂▂▃▂▁▂▂▅█▃ |
+| 3 | <a href="https://github.com/amrbashir"><img src="https://avatars.githubusercontent.com/u/48618675?s=48" width="24" height="24" alt=""></a> [amrbashir](https://github.com/amrbashir)<br><sub>Amr Bashir</sub> | **831** | 1,551 | 1d | +24% | 324 | 538 | 1 <sub>0.1%</sub> | ▄▆▆▇▃▄▇▂▆▅█▅ |
+| 4 | <a href="https://github.com/D4Vinci"><img src="https://avatars.githubusercontent.com/u/20604835?s=48" width="24" height="24" alt=""></a> [D4Vinci](https://github.com/D4Vinci)<br><sub>Karim shoair</sub> | **817** | 962 | 5d | +25% | 14 | 4,287 | 0 | ▆██▇▄▅▄▄▅▅▆▅ |
+| 5 | <a href="https://github.com/MahmoudMabrok"><img src="https://avatars.githubusercontent.com/u/13488900?s=48" width="24" height="24" alt=""></a> [MahmoudMabrok](https://github.com/MahmoudMabrok)<br><sub>Mahmoud Mabrok Fouad</sub> | **816** | 2,066 | 31d | +99% | 4 | 438 | 443 <sub>29.1%</sub> | ▂▂▂▄▅▄▄▄▁▂▇█ |
 | 6 | <a href="https://github.com/amElnagdy"><img src="https://avatars.githubusercontent.com/u/7650147?s=48" width="24" height="24" alt=""></a> [amElnagdy](https://github.com/amElnagdy)<br><sub>Ahmed Nagdy</sub> | **804** | 835 | 154d | +90% | 24 | 1,399 | · | ▁▁▁▁▁▁▁▃█▇▇▇ |
 | 7 | <a href="https://github.com/john0isaac"><img src="https://avatars.githubusercontent.com/u/64026625?s=48" width="24" height="24" alt=""></a> [john0isaac](https://github.com/john0isaac)<br><sub>John Aziz</sub> | **765** | 843 | 5d | +24% | 78 | 480 | · | ▅▆▄▇▆▅▅▅▆▆█▅ |
 | 8 | <a href="https://github.com/yshalsager"><img src="https://avatars.githubusercontent.com/u/17043808?s=48" width="24" height="24" alt=""></a> [yshalsager](https://github.com/yshalsager)<br><sub>Youssif Shaaban Alsager</sub> | **764** | 1,755 | 38d | +192% | 3 | 538 | · | ▂▂▂█▃▂▂▃▂▁▅█ |
@@ -145,7 +147,11 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/MahmoudMabrok"><img src="https://avatars.githubusercontent.com/u/13488900?s=48" width="24" height="24" alt=""></a> [MahmoudMabrok](https://github.com/MahmoudMabrok)<br><sub>Mahmoud Mabrok Fouad</sub> | **443 <sub>29.1%</sub>** | ▂▂▂▄▅▄▄▄▁▂▇█ |
+| 2 | <a href="https://github.com/khaledhosny"><img src="https://avatars.githubusercontent.com/u/93914?s=48" width="24" height="24" alt=""></a> [khaledhosny](https://github.com/khaledhosny)<br><sub>Khaled Hosny</sub> | **8 <sub>0.3%</sub>** | ▁▂▂▂▃▂▁▂▂▅█▃ |
+| 3 | <a href="https://github.com/amrbashir"><img src="https://avatars.githubusercontent.com/u/48618675?s=48" width="24" height="24" alt=""></a> [amrbashir](https://github.com/amrbashir)<br><sub>Amr Bashir</sub> | **1 <sub>0.1%</sub>** | ▄▆▆▇▃▄▇▂▆▅█▅ |
 
 </details>
 

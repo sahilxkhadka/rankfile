@@ -2,14 +2,16 @@
 
 100 ranked out of 138,639 developers who list Türkiye on GitHub. Entry needs about 771 followers. Updated 2026-12-25.
 
+3 of the 4 people checked so far published commits co-authored with Claude in the past year.
+
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-| 1 | <a href="https://github.com/buger"><img src="https://avatars.githubusercontent.com/u/14009?s=48" width="24" height="24" alt=""></a> [buger](https://github.com/buger)<br><sub>Leonid Bugaev</sub> | **919** | 3,800 | 216d | +58% | 26 | 3,608 | · | ▁▂▂▃▂▃▄▂▆██▂ |
-| 2 | <a href="https://github.com/f"><img src="https://avatars.githubusercontent.com/u/196477?s=48" width="24" height="24" alt=""></a> [f](https://github.com/f)<br><sub>Fatih Kadir Akın</sub> | **909** | 3,685 | 12d | +327% | 33 | 12,050 | · | ▃▂▃▂▂▂▂▂▂▃█▂ |
-| 3 | <a href="https://github.com/sdogruyol"><img src="https://avatars.githubusercontent.com/u/990485?s=48" width="24" height="24" alt=""></a> [sdogruyol](https://github.com/sdogruyol)<br><sub>Serdar Dogruyol - Sedo セド</sub> | **902** | 13,156 | 370d | +152% | 131 | 1,281 | · | ▁▂▁▂▁▁▂▃▄▅▄█ |
-| 4 | <a href="https://github.com/ardatan"><img src="https://avatars.githubusercontent.com/u/20847995?s=48" width="24" height="24" alt=""></a> [ardatan](https://github.com/ardatan)<br><sub>Arda TANRIKULU</sub> | **890** | 2,461 | 49d | +137% | 392 | 790 | · | ▃▅█▅▅▂▂▄▃▄▆█ |
+| 1 | <a href="https://github.com/buger"><img src="https://avatars.githubusercontent.com/u/14009?s=48" width="24" height="24" alt=""></a> [buger](https://github.com/buger)<br><sub>Leonid Bugaev</sub> | **919** | 3,800 | 216d | +58% | 26 | 3,608 | 720 <sub>33.9%</sub> | ▁▂▂▃▂▃▄▂▆██▂ |
+| 2 | <a href="https://github.com/f"><img src="https://avatars.githubusercontent.com/u/196477?s=48" width="24" height="24" alt=""></a> [f](https://github.com/f)<br><sub>Fatih Kadir Akın</sub> | **909** | 3,685 | 12d | +327% | 33 | 12,050 | unclear | ▃▂▃▂▂▂▂▂▂▃█▂ |
+| 3 | <a href="https://github.com/sdogruyol"><img src="https://avatars.githubusercontent.com/u/990485?s=48" width="24" height="24" alt=""></a> [sdogruyol](https://github.com/sdogruyol)<br><sub>Serdar Dogruyol - Sedo セド</sub> | **902** | 13,156 | 370d | +152% | 131 | 1,281 | 9 <sub>0.1%</sub> | ▁▂▁▂▁▁▂▃▄▅▄█ |
+| 4 | <a href="https://github.com/ardatan"><img src="https://avatars.githubusercontent.com/u/20847995?s=48" width="24" height="24" alt=""></a> [ardatan](https://github.com/ardatan)<br><sub>Arda TANRIKULU</sub> | **890** | 2,461 | 49d | +137% | 392 | 790 | 0 | ▃▅█▅▅▂▂▄▃▄▆█ |
 | 5 | <a href="https://github.com/cobanov"><img src="https://avatars.githubusercontent.com/u/29142615?s=48" width="24" height="24" alt=""></a> [cobanov](https://github.com/cobanov)<br><sub>Mert Cobanov</sub> | **890** | 3,457 | 103d | +114% | 84 | 3,173 | · | ▁▁▁▂▃▃▂▃▅▄▇█ |
 | 6 | <a href="https://github.com/onuralpszr"><img src="https://avatars.githubusercontent.com/u/1688848?s=48" width="24" height="24" alt=""></a> [onuralpszr](https://github.com/onuralpszr)<br><sub>Onuralp SEZER</sub> | **876** | 4,795 | 370d | +204% | 541 | 847 | · | ▁▂▂▂▂▂▂▂▅▇█▇ |
 | 7 | <a href="https://github.com/fcakyon"><img src="https://avatars.githubusercontent.com/u/34196005?s=48" width="24" height="24" alt=""></a> [fcakyon](https://github.com/fcakyon)<br><sub>fatih akyon</sub> | **861** | 1,893 | 124d | +147% | 50 | 836 | · | ▁▂▂▂▂▂▂▃▄▃█▇ |
@@ -145,7 +147,10 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/buger"><img src="https://avatars.githubusercontent.com/u/14009?s=48" width="24" height="24" alt=""></a> [buger](https://github.com/buger)<br><sub>Leonid Bugaev</sub> | **720 <sub>33.9%</sub>** | ▁▂▂▃▂▃▄▂▆██▂ |
+| 2 | <a href="https://github.com/sdogruyol"><img src="https://avatars.githubusercontent.com/u/990485?s=48" width="24" height="24" alt=""></a> [sdogruyol](https://github.com/sdogruyol)<br><sub>Serdar Dogruyol - Sedo セド</sub> | **9 <sub>0.1%</sub>** | ▁▂▁▂▁▁▂▃▄▅▄█ |
 
 </details>
 
