@@ -1,0 +1,47 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import { LENSES, SCORE_PARTS, claudeShare, momentum, parseCalendar, rankBy, sparkline, streaks, wanderScore } from '../scripts/lib/metrics.mjs';
+
+test('an empty today does not break a streak, an empty yesterday does', () => {
+  assert.deepEqual(streaks([1, 1, 0, 1, 1, 1, 0]), { current: 3, longest: 3 });
+  assert.deepEqual(streaks([1, 1, 1, 0, 0]), { current: 0, longest: 3 });
+  assert.deepEqual(streaks([]), { current: 0, longest: 0 });
+});
+
+test('momentum compares 90-day windows and survives a zero start', () => {
+  const days = [...Array(90).fill(0), ...Array(90).fill(1)];
+  assert.equal(momentum(days), 180);
+  assert.equal(momentum(Array(180).fill(2)), 0);
+});
+
+test('calendar: weekday totals start on Sunday', () => {
+  const parsed = parseCalendar({ weeks: [{ contributionDays: [{ date: '2026-12-20', contributionCount: 4 }, { date: '2026-12-21', contributionCount: 0 }] }] });
+  assert.deepEqual(parsed.weekdays, [4, 0, 0, 0, 0, 0, 0]);
+  assert.equal(parsed.activeDays, 1);
+  assert.deepEqual(parsed.weeks, [4]);
+});
+
+test('the score tops out at 1000 and volume alone cannot win', () => {
+  assert.equal(SCORE_PARTS.reduce((s, p) => s + p.weight, 0), 1000);
+  const blank = { activeDays: 0, contributions: 0, prs: 0, reviews: 0, issues: 0, followers: 0, stars: 0 };
+  assert.equal(wanderScore(blank), 0);
+  assert.equal(wanderScore({ ...blank, contributions: 1e9 }), 250);
+  assert.equal(wanderScore({ activeDays: 366, contributions: 1e6, prs: 1e5, reviews: 1e5, issues: 0, followers: 1e6, stars: 1e6 }), 1000);
+});
+
+test('claude share is a capped percentage', () => {
+  assert.equal(claudeShare(undefined), 0);
+  assert.equal(claudeShare({ commits: 0, total: 0 }), 0);
+  assert.equal(claudeShare({ commits: 1, total: 3 }), 33.3);
+});
+
+test('ranking drops people without a value and breaks ties by score', () => {
+  const lens = LENSES.find((l) => l.key === 'claude');
+  const ranked = rankBy([{ login: 'a', score: 1, claude: { commits: 2 } }, { login: 'b', score: 9, claude: { commits: 2 } }, { login: 'c', score: 99 }], lens);
+  assert.deepEqual(ranked.map((u) => u.login), ['b', 'a']);
+});
+
+test('sparkline always has twelve bars', () => {
+  assert.equal([...sparkline(Array(53).fill(0))].length, 12);
+  assert.equal([...sparkline([...Array(52).fill(0), 9])].at(-1), '█');
+});

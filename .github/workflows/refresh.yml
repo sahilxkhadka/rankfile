@@ -1,0 +1,46 @@
+name: Refresh rankings
+on:
+  workflow_dispatch:
+    inputs:
+      rounds:
+        description: How many 20-minute rounds to run
+        default: '3'
+      only:
+        description: Limit to these countries (comma-separated slugs)
+        default: ''
+  schedule:
+    # Weekly, to stay within a private repository's free Actions minutes.
+    # Once the repository is public, minutes are free: change this to daily.
+    - cron: '17 2 * * 1'
+permissions:
+  contents: write
+concurrency:
+  group: refresh
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Collect, render and commit in rounds
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          ROUNDS: ${{ inputs.rounds || '3' }}
+          ONLY: ${{ inputs.only }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for round in $(seq 1 "$ROUNDS"); do
+            echo "::group::Round $round of $ROUNDS"
+            node scripts/collect.mjs --minutes 20 ${ONLY:+--only "$ONLY"}
+            node scripts/render.mjs
+            git add data rankings README.md
+            if ! git diff --cached --quiet; then
+              git commit -qm "data: refresh rankings $(date -u +%F)"
+              git pull --rebase -q && git push -q
+            fi
+            echo "::endgroup::"
+          done

@@ -1,0 +1,76 @@
+const API = 'https://api.github.com';
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+export class GitHub {
+  constructor(token, deadline) {
+    if (!token) throw new Error('Set GITHUB_TOKEN. A token without any scopes is enough.');
+    this.headers = { authorization: `Bearer ${token}`, 'user-agent': 'wander-gitrank', accept: 'application/vnd.github+json' };
+    this.deadline = deadline;
+  }
+
+  get timeLeft() {
+    return this.deadline - Date.now();
+  }
+
+  /** Waits, unless that would run past the time budget. */
+  async pause(ms) {
+    if (ms > this.timeLeft) throw new OutOfTime();
+    await sleep(ms);
+  }
+
+  async waitForLimit(response) {
+    const retryAfter = Number(response.headers.get('retry-after'));
+    const reset = Number(response.headers.get('x-ratelimit-reset')) * 1000 - Date.now();
+    const empty = response.headers.get('x-ratelimit-remaining') === '0';
+    const wait = retryAfter ? retryAfter * 1000 : empty ? Math.max(reset, 0) + 2000 : 60_000;
+    console.log(`  rate limited, waiting ${Math.round(wait / 1000)}s`);
+    await this.pause(wait);
+  }
+
+  async graphql(query, variables) {
+    for (let attempt = 1; ; attempt++) {
+      let response;
+      try {
+        response = await fetch(`${API}/graphql`, {
+          method: 'POST',
+          headers: this.headers,
+          body: JSON.stringify({ query, variables }),
+          signal: AbortSignal.timeout(30_000),
+        });
+      } catch (error) {
+        if (attempt >= 3) throw error;
+        await this.pause(3000 * attempt);
+        continue;
+      }
+      if (response.status === 401) throw new Error('GitHub rejected the token (401).');
+      const body = await response.json().catch(() => null);
+      const limited = response.status === 429 || response.status === 403 || body?.errors?.some((e) => e.type === 'RATE_LIMITED');
+      if (limited) {
+        await this.waitForLimit(response);
+        continue;
+      }
+      if (body?.data?.search && !body.errors) return body.data;
+      if (attempt >= 2) throw new Error(`GraphQL ${response.status}: ${JSON.stringify(body?.errors ?? body)?.slice(0, 200)}`);
+      await this.pause(3000);
+    }
+  }
+
+  async countCommits(q) {
+    for (let attempt = 1; ; attempt++) {
+      const response = await fetch(`${API}/search/commits?per_page=1&q=${encodeURIComponent(q)}`, {
+        headers: this.headers,
+        signal: AbortSignal.timeout(30_000),
+      }).catch(() => null);
+      if (response?.ok) return (await response.json()).total_count;
+      if (response?.status === 422) return null; // GitHub can't search this account's commits
+      if (response?.status === 403 || response?.status === 429) {
+        await this.waitForLimit(response);
+        continue;
+      }
+      if (attempt >= 3) return null;
+      await this.pause(3000 * attempt);
+    }
+  }
+}
+
+export class OutOfTime extends Error {}

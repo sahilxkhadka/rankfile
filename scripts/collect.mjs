@@ -1,0 +1,166 @@
+#!/usr/bin/env node
+// Refreshes data/countries, stalest country first, until the time budget is spent.
+//   GITHUB_TOKEN=... node scripts/collect.mjs --minutes 20 [--only nepal,india]
+import { GitHub, OutOfTime } from './lib/github.mjs';
+import { toRow } from './lib/metrics.mjs';
+import { countries, isOptedOut, loadCountry, saveCountry, settings } from './lib/store.mjs';
+
+const args = Object.fromEntries(process.argv.slice(2).join(' ').split('--').filter(Boolean).map((a) => a.trim().split(/[ =]/)));
+const minutes = Number(args.minutes ?? 20);
+const only = args.only?.split(',');
+const github = new GitHub(process.env.GITHUB_TOKEN, Date.now() + minutes * 60_000);
+const freshFor = Number(args.fresh ?? 20) * 3600_000;
+
+const QUERY = `query($q: String!, $first: Int!, $after: String) {
+  search(type: USER, query: $q, first: $first, after: $after) {
+    userCount
+    pageInfo { hasNextPage endCursor }
+    nodes { ... on User {
+      login databaseId name location company createdAt
+      followers { totalCount }
+      repositories(first: 10, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, orderBy: { field: STARGAZERS, direction: DESC }) {
+        nodes { name stargazerCount primaryLanguage { name } }
+      }
+      contributionsCollection {
+        totalCommitContributions totalPullRequestContributions totalPullRequestReviewContributions
+        totalIssueContributions restrictedContributionsCount
+        contributionCalendar { totalContributions weeks { contributionDays { contributionCount date } } }
+      }
+    } }
+  }
+}`;
+const SKIP = `query($q: String!, $first: Int!, $after: String) {
+  search(type: USER, query: $q, first: $first, after: $after) { userCount pageInfo { hasNextPage endCursor } }
+}`;
+
+const quote = (term) => `"${term}"`;
+const searchFor = (country) =>
+  ['type:user', ...country.terms.map((t) => `location:${quote(t)}`), ...(country.exclude ?? []).map((t) => `-location:${quote(t)}`), 'sort:followers-desc'].join(' ');
+
+async function collectCountry(country) {
+  const q = searchFor(country);
+  const before = loadCountry(country.slug);
+  const known = new Map(before?.users.map((user, i) => [user.login, { claude: user.claude, rank: i + 1 }]));
+  const rows = [];
+  let after = null;
+  let seen = 0;
+  let developers = 0;
+  let size = settings.pageSize;
+  let skipped = 0;
+  while (seen < settings.candidatesPerCountry) {
+    if (github.timeLeft < 5000) throw new OutOfTime();
+    let page;
+    try {
+      page = (await github.graphql(QUERY, { q, first: size, after })).search;
+    } catch (error) {
+      if (error instanceof OutOfTime || /401/.test(error.message)) throw error;
+      if (size > 1) {
+        size = size > 3 ? 3 : 1; // one very busy account can time out a whole page
+        continue;
+      }
+      if (++skipped > 5) throw error;
+      page = (await github.graphql(SKIP, { q, first: 1, after })).search;
+    }
+    developers = page.userCount;
+    seen += size;
+    for (const node of page.nodes ?? []) {
+      if (node?.login && !isOptedOut(node.login)) rows.push(toRow(node));
+    }
+    if (!page.pageInfo.hasNextPage) break;
+    after = page.pageInfo.endCursor;
+    if (size < settings.pageSize && seen % settings.pageSize === 0) size = settings.pageSize;
+  }
+  if (rows.length === 0) throw new Error('no one found');
+  rows.sort((a, b) => b.score - a.score || a.login.localeCompare(b.login));
+  for (const row of rows) {
+    const old = known.get(row.login);
+    if (old?.claude) row.claude = old.claude;
+    if (before) row.before = old?.rank ?? null; // null: new on this board
+  }
+  saveCountry(country.slug, {
+    slug: country.slug,
+    updatedAt: new Date().toISOString(),
+    developers,
+    entryFollowers: Math.min(...rows.map((r) => r.followers)),
+    users: rows,
+  });
+  console.log(`${country.name}: ${rows.length} ranked of ${developers}${skipped ? `, ${skipped} skipped` : ''}`);
+}
+
+/** Counts commits that carry Claude's co-author trailer, for the least recently checked people first. */
+async function collectClaude() {
+  const since = new Date(Date.now() - 365 * 86400_000).toISOString().slice(0, 10);
+  const done = new Set();
+  let count = 0;
+  while (github.timeLeft > 15_000) {
+    const queue = countries
+      .filter((c) => !only || only.includes(c.slug))
+      .flatMap((c) => (loadCountry(c.slug)?.users ?? []).map((user, i) => ({ slug: c.slug, login: user.login, rank: i, at: user.claude?.at ?? '' })))
+      .filter((entry) => !done.has(entry.login))
+      // Everyone gets a first check, top ranks first. After that, the oldest check goes first.
+      .sort((a, b) => a.at.localeCompare(b.at) || a.rank - b.rank);
+    const batch = queue.slice(0, 20);
+    if (batch.length === 0) {
+      if (collecting) {
+        await github.pause(5000);
+        continue;
+      }
+      break;
+    }
+    const results = new Map();
+    try {
+      for (const { login } of batch) {
+        done.add(login);
+        const base = `author:${login} author-date:>${since}`;
+        const commits = await github.countCommits(`${base} ${settings.claudeQuery}`);
+        await github.pause(settings.searchIntervalMs);
+        if (commits === null) continue;
+        let total = 0;
+        if (commits > 0) {
+          total = (await github.countCommits(base)) ?? 0;
+          await github.pause(settings.searchIntervalMs);
+        }
+        results.set(login, { commits, total: Math.max(total, commits), at: new Date().toISOString().slice(0, 10) });
+      }
+    } finally {
+      // Read again just before writing: the ranking loop may have refreshed the file.
+      for (const slug of new Set(batch.map((entry) => entry.slug))) {
+        const data = loadCountry(slug);
+        for (const user of data.users) if (results.has(user.login)) user.claude = results.get(user.login);
+        saveCountry(slug, data);
+      }
+      count += results.size;
+    }
+  }
+  console.log(`Claude check: ${count} people`);
+}
+
+let collecting = true;
+async function collectRankings() {
+  const age = (c) => Date.parse(loadCountry(c.slug)?.updatedAt ?? 0);
+  const queue = countries
+    .filter((c) => (only ? only.includes(c.slug) : Date.now() - age(c) > freshFor))
+    .sort((a, b) => age(a) - age(b));
+  console.log(`${queue.length} countries to refresh, ${minutes} minutes`);
+  let failures = 0;
+  try {
+    for (const country of queue) {
+      try {
+        await collectCountry(country);
+        failures = 0;
+      } catch (error) {
+        if (error instanceof OutOfTime || /401/.test(error.message)) throw error;
+        console.log(`${country.name}: failed, keeping the last version (${error.message})`);
+        if (++failures >= 5) throw new Error('Five countries failed in a row, stopping.');
+      }
+    }
+  } finally {
+    collecting = false;
+  }
+}
+
+const ignoreTimeout = (error) => {
+  if (!(error instanceof OutOfTime)) throw error;
+  console.log('Time budget spent. The next run continues from here.');
+};
+await Promise.all([collectRankings().catch(ignoreTimeout), collectClaude().catch(ignoreTimeout)]);

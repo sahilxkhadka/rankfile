@@ -1,0 +1,107 @@
+#!/usr/bin/env node
+// Writes the rankings as Markdown: README.md's generated part and rankings/.
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { LENSES, claudeShare, rankBy, sparkline } from './lib/metrics.mjs';
+import { ROOT, countries, loadAll, uniqueUsers, write } from './lib/store.mjs';
+
+const all = loadAll();
+const people = uniqueUsers(all);
+const byName = new Map(countries.map((c) => [c.slug, c]));
+const n = (value) => value.toLocaleString('en-US');
+const flag = (iso) => String.fromCodePoint(...[...iso].map((ch) => 0x1f1a5 + ch.charCodeAt(0)));
+// Names are free text: neutralise anything that Markdown, HTML or a mention would act on.
+const safe = (text) =>
+  String(text).replace(/[\r\n]+/g, ' ').replace(/[&<>|[\]`*_~\\@:/#!$()]/g, (ch) => `&#${ch.charCodeAt(0)};`).slice(0, 400);
+const person = (u) =>
+  `<a href="https://github.com/${u.login}"><img src="https://avatars.githubusercontent.com/u/${u.id}?s=48" width="24" height="24" alt=""></a> [${u.login}](https://github.com/${u.login})${u.name !== u.login ? `<br><sub>${safe(u.name)}</sub>` : ''}`;
+const claudeCell = (u) => (!u.claude ? '·' : u.claude.commits ? `${n(u.claude.commits)} <sub>${claudeShare(u.claude)}%</sub>` : '0');
+const moveCell = (u, rank) => {
+  if (u.before === undefined) return '';
+  if (u.before === null) return ' <sub>new</sub>';
+  const move = u.before - rank;
+  return move > 0 ? ` <sub>▲${move}</sub>` : move < 0 ? ` <sub>▼${-move}</sub>` : '';
+};
+const signed = (value) => `${value > 0 ? '+' : ''}${n(value)}%`;
+const show = (lens, u) => (lens.key === 'claude' ? claudeCell(u) : lens.key === 'momentum' ? signed(u.momentum) : `${n(lens.value(u))}${lens.unit}`);
+const day = (iso) => iso.slice(0, 10);
+
+function lensTable(users, lens, limit, withCountry) {
+  const rows = rankBy([...users], lens).slice(0, limit);
+  if (!rows.length) return '_Nobody on this board yet._\n';
+  return [
+    `| # | Developer |${withCountry ? ' Country |' : ''} ${lens.title} | Year |`,
+    `|--:|:--|${withCountry ? ':--|' : ''}--:|:--|`,
+    ...rows.map((u, i) => {
+      const c = byName.get(u.country);
+      return `| ${i + 1} | ${person(u)} |${withCountry ? ` ${flag(c.iso)} [${c.name}](${withCountry}${c.slug}.md) |` : ''} **${show(lens, u)}** | ${sparkline(u.weeks)} |`;
+    }),
+  ].join('\n') + '\n';
+}
+
+for (const c of all) {
+  const scanned = c.users.filter((u) => u.claude);
+  const flying = scanned.filter((u) => u.claude.commits > 0).length;
+  const rest = LENSES.filter((lens) => lens.key !== 'score');
+  write(`rankings/countries/${c.slug}.md`, `# ${flag(c.iso)} GitHub rankings: ${c.name}
+
+${n(c.users.length)} ranked out of ${n(c.developers)} developers who list ${c.name} on GitHub. Entry needs about ${n(c.entryFollowers)} followers. Updated ${day(c.updatedAt)}.
+${scanned.length ? `\n${flying} of the ${scanned.length} people checked so far published commits co-authored with Claude in the past year.\n` : ''}
+[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+
+| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+|--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
+${c.users.map((u, i) => `| ${i + 1}${moveCell(u, i + 1)} | ${person(u)} | **${u.score}** | ${n(u.contributions)} | ${u.streak}d | ${signed(u.momentum)} | ${n(u.reviews)} | ${n(u.followers)} | ${claudeCell(u)} | ${sparkline(u.weeks)} |`).join('\n')}
+
+"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet.
+
+## Other boards
+
+${rest.map((lens) => `<details><summary>${lens.title}</summary>\n\n${lensTable(c.users, lens, 25)}\n</details>`).join('\n\n')}
+`);
+}
+
+for (const lens of LENSES) {
+  write(`rankings/world/${lens.key}.md`, `# 🌍 World: ${lens.title}
+
+${LENSES.map((l) => (l === lens ? `**${l.title}**` : `[${l.title}](${l.key}.md)`)).join(' · ')}
+
+Top 100 of ${n(people.length)} ranked developers in ${all.length} countries.
+
+${lensTable(people, lens, 100, '../countries/')}`);
+}
+
+const score = LENSES[0];
+const claude = LENSES.find((l) => l.key === 'claude');
+const regions = Object.groupBy(all, (c) => c.region);
+const block = `
+**${n(people.length)} developers** ranked across **${all.length} countries**. Last refresh: ${all.length ? day(all.map((c) => c.updatedAt).sort().at(-1)) : 'not yet'}.
+
+### World boards
+
+${LENSES.map((l) => `[${l.title}](rankings/world/${l.key}.md)`).join(' · ')}
+
+### Top 10 by Wander Score
+
+${lensTable(people, score, 10, 'rankings/countries/')}
+### Top 10 flying with Claude
+
+${lensTable(people, claude, 10, 'rankings/countries/')}
+### Countries
+
+${Object.keys(regions).sort().map((region) => `<details${region === 'Asia' ? ' open' : ''}><summary><b>${region}</b> (${regions[region].length})</summary>
+
+| Country | Developers | Number one | Score | Using Claude |
+|:--|--:|:--|--:|--:|
+${regions[region].map((c) => {
+  const top = c.users[0];
+  const scanned = c.users.filter((u) => u.claude);
+  const using = scanned.filter((u) => u.claude.commits > 0).length;
+  return `| ${flag(c.iso)} [${c.name}](rankings/countries/${c.slug}.md) | ${n(c.developers)} | [${top.login}](https://github.com/${top.login}) | ${top.score} | ${scanned.length ? `${using} of ${scanned.length}` : '·'} |`;
+}).join('\n')}
+
+</details>`).join('\n\n')}
+`;
+const readme = readFileSync(join(ROOT, 'README.md'), 'utf8');
+write('README.md', readme.replace(/(<!-- rankings:start -->)[\s\S]*(<!-- rankings:end -->)/, (_, a, b) => `${a}\n${block}\n${b}`));
+console.log(`Rendered ${all.length} countries, ${people.length} people`);

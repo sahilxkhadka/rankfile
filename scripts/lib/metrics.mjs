@@ -1,0 +1,129 @@
+// Pure functions that turn GitHub's raw answers into ranking metrics.
+// Everything here is deterministic, so it is all covered by tests/.
+
+const clamp01 = (n) => Math.max(0, Math.min(1, n));
+/** Log scale: the 10th commit matters far more than the 10,010th. */
+const logScale = (value, ceiling) => clamp01(Math.log10(1 + Math.max(0, value)) / Math.log10(1 + ceiling));
+
+/** Weights and ceilings of the Wander Score. Shown on the site, so keep it readable. */
+export const SCORE_PARTS = [
+  { key: 'consistency', weight: 300, ceiling: 260, label: 'Consistency', of: (u) => clamp01(u.activeDays / 260) },
+  { key: 'volume', weight: 250, ceiling: 10000, label: 'Volume', of: (u) => logScale(u.contributions, 10000) },
+  { key: 'collaboration', weight: 200, ceiling: 1500, label: 'Collaboration', of: (u) => logScale(u.prs + 2 * u.reviews + u.issues, 1500) },
+  { key: 'reach', weight: 150, ceiling: 50000, label: 'Reach', of: (u) => logScale(u.followers, 50000) },
+  { key: 'craft', weight: 100, ceiling: 50000, label: 'Craft', of: (u) => logScale(u.stars, 50000) },
+];
+
+export function wanderScore(user) {
+  return Math.round(SCORE_PARTS.reduce((sum, part) => sum + part.weight * part.of(user), 0));
+}
+
+/** @param {number[]} days contributions per day, oldest first; the last entry is today */
+export function streaks(days) {
+  let longest = 0;
+  let run = 0;
+  for (const count of days) {
+    run = count > 0 ? run + 1 : 0;
+    longest = Math.max(longest, run);
+  }
+  // Today isn't over yet, so an empty today doesn't break a streak.
+  let i = days.length - 1;
+  if (i >= 0 && days[i] === 0) i--;
+  let current = 0;
+  while (i >= 0 && days[i] > 0) {
+    current++;
+    i--;
+  }
+  return { current, longest };
+}
+
+const sum = (list) => list.reduce((a, b) => a + b, 0);
+
+/** Last 90 days against the 90 before, in percent. The +50 keeps tiny counts from exploding. */
+export function momentum(days) {
+  const recent = sum(days.slice(-90));
+  const before = sum(days.slice(-180, -90));
+  return Math.round(((recent - before) / (before + 50)) * 100);
+}
+
+export function parseCalendar(calendar) {
+  const flat = calendar.weeks.flatMap((week) => week.contributionDays);
+  const days = flat.map((day) => day.contributionCount);
+  const weekdays = [0, 0, 0, 0, 0, 0, 0];
+  for (const day of flat) weekdays[new Date(`${day.date}T00:00:00Z`).getUTCDay()] += day.contributionCount;
+  const { current, longest } = streaks(days);
+  return {
+    weeks: calendar.weeks.map((week) => sum(week.contributionDays.map((day) => day.contributionCount))),
+    weekdays,
+    activeDays: days.filter((count) => count > 0).length,
+    streak: current,
+    longestStreak: longest,
+    momentum: momentum(days),
+  };
+}
+
+/** Turns one GraphQL user node into the row stored in data/countries. */
+export function toRow(node) {
+  const c = node.contributionsCollection;
+  const repos = node.repositories?.nodes ?? [];
+  const best = repos[0];
+  const languages = {};
+  for (const repo of repos) {
+    if (repo.primaryLanguage) languages[repo.primaryLanguage.name] = (languages[repo.primaryLanguage.name] ?? 0) + 1;
+  }
+  const language = Object.entries(languages).sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
+  const total = c.contributionCalendar.totalContributions;
+  const row = {
+    login: node.login,
+    id: node.databaseId,
+    name: node.name || node.login,
+    location: node.location ?? '',
+    company: node.company ?? '',
+    since: Number(node.createdAt.slice(0, 4)),
+    followers: node.followers.totalCount,
+    contributions: Math.max(0, total - c.restrictedContributionsCount),
+    private: c.restrictedContributionsCount,
+    commits: c.totalCommitContributions,
+    prs: c.totalPullRequestContributions,
+    reviews: c.totalPullRequestReviewContributions,
+    issues: c.totalIssueContributions,
+    stars: sum(repos.map((repo) => repo.stargazerCount)),
+    topRepo: best && best.stargazerCount > 0 ? { name: best.name, stars: best.stargazerCount } : null,
+    language,
+    ...parseCalendar(c.contributionCalendar),
+  };
+  row.score = wanderScore(row);
+  return row;
+}
+
+/** Share of a person's public commits, in percent, that name Claude as co-author. */
+export function claudeShare(claude) {
+  if (!claude || !claude.total) return 0;
+  return Math.min(100, Math.round((claude.commits / claude.total) * 1000) / 10);
+}
+
+/** The boards. `keep` drops people the board says nothing about. */
+export const LENSES = [
+  { key: 'score', title: 'Wander Score', unit: '', value: (u) => u.score },
+  { key: 'contributions', title: 'Contributions', unit: '', value: (u) => u.contributions },
+  { key: 'claude', title: 'Claude co-pilots', unit: '', value: (u) => u.claude?.commits ?? 0, keep: (u) => (u.claude?.commits ?? 0) > 0 },
+  { key: 'streak', title: 'Current streak', unit: 'd', value: (u) => u.streak, keep: (u) => u.streak > 0 },
+  { key: 'momentum', title: 'Momentum', unit: '%', value: (u) => u.momentum, keep: (u) => u.momentum > 0 && u.contributions >= 100 },
+  { key: 'reviews', title: 'Code reviews', unit: '', value: (u) => u.reviews, keep: (u) => u.reviews > 0 },
+  { key: 'followers', title: 'Followers', unit: '', value: (u) => u.followers },
+];
+
+export function rankBy(users, lens) {
+  return users
+    .filter(lens.keep ?? (() => true))
+    .sort((a, b) => lens.value(b) - lens.value(a) || b.score - a.score || a.login.localeCompare(b.login));
+}
+
+const BLOCKS = '▁▂▃▄▅▆▇█';
+/** Twelve-bar text sparkline of the year, for the Markdown pages. */
+export function sparkline(weeks, bars = 12) {
+  const size = weeks.length / bars;
+  const buckets = Array.from({ length: bars }, (_, i) => sum(weeks.slice(Math.round(i * size), Math.round((i + 1) * size))));
+  const max = Math.max(...buckets, 1);
+  return buckets.map((n) => BLOCKS[Math.round((n / max) * (BLOCKS.length - 1))]).join('');
+}
