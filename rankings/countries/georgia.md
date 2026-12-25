@@ -2,14 +2,16 @@
 
 100 ranked out of 8,221 developers who list Georgia on GitHub. Entry needs about 79 followers. Updated 2026-12-25.
 
+4 of the 4 people checked so far published commits co-authored with Claude in the past year.
+
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-| 1 | <a href="https://github.com/jkomyno"><img src="https://avatars.githubusercontent.com/u/12381818?s=48" width="24" height="24" alt=""></a> [jkomyno](https://github.com/jkomyno)<br><sub>Alberto Schiabel</sub> | **882** | 7,516 | 68d | +35% | 627 | 409 | · | ▂▃▃▁▁▃▄▅▄▃█▆ |
-| 2 | <a href="https://github.com/roxblnfk"><img src="https://avatars.githubusercontent.com/u/4152481?s=48" width="24" height="24" alt=""></a> [roxblnfk](https://github.com/roxblnfk)<br><sub>Aleksei Gagarin</sub> | **862** | 7,787 | 125d | +266% | 442 | 161 | · | ▂▁▂▁▂▂▃▂▃▇██ |
-| 3 | <a href="https://github.com/thedavidmeister"><img src="https://avatars.githubusercontent.com/u/629710?s=48" width="24" height="24" alt=""></a> [thedavidmeister](https://github.com/thedavidmeister)<br><sub>David Meister</sub> | **859** | 24,602 | 7d | +29% | 31 | 136 | · | ▁▂▂▂▃▄▄▅▄▄█▄ |
-| 4 | <a href="https://github.com/Komzpa"><img src="https://avatars.githubusercontent.com/u/810638?s=48" width="24" height="24" alt=""></a> [Komzpa](https://github.com/Komzpa)<br><sub>Darafei Praliaskouski</sub> | **857** | 8,099 | 30d | +36% | 18 | 187 | · | ▁▁▁▂▄▇▇▄▃▄▄█ |
+| 1 | <a href="https://github.com/jkomyno"><img src="https://avatars.githubusercontent.com/u/12381818?s=48" width="24" height="24" alt=""></a> [jkomyno](https://github.com/jkomyno)<br><sub>Alberto Schiabel</sub> | **882** | 7,516 | 68d | +35% | 627 | 409 | 22 <sub>0.3%</sub> | ▂▃▃▁▁▃▄▅▄▃█▆ |
+| 2 | <a href="https://github.com/roxblnfk"><img src="https://avatars.githubusercontent.com/u/4152481?s=48" width="24" height="24" alt=""></a> [roxblnfk](https://github.com/roxblnfk)<br><sub>Aleksei Gagarin</sub> | **862** | 7,787 | 125d | +266% | 442 | 161 | 2,813 <sub>61.9%</sub> | ▂▁▂▁▂▂▃▂▃▇██ |
+| 3 | <a href="https://github.com/thedavidmeister"><img src="https://avatars.githubusercontent.com/u/629710?s=48" width="24" height="24" alt=""></a> [thedavidmeister](https://github.com/thedavidmeister)<br><sub>David Meister</sub> | **859** | 24,602 | 7d | +29% | 31 | 136 | 11,471 <sub>63.2%</sub> | ▁▂▂▂▃▄▄▅▄▄█▄ |
+| 4 | <a href="https://github.com/Komzpa"><img src="https://avatars.githubusercontent.com/u/810638?s=48" width="24" height="24" alt=""></a> [Komzpa](https://github.com/Komzpa)<br><sub>Darafei Praliaskouski</sub> | **857** | 8,099 | 30d | +36% | 18 | 187 | 132 <sub>1.4%</sub> | ▁▁▁▂▄▇▇▄▃▄▄█ |
 | 5 | <a href="https://github.com/tornikegomareli"><img src="https://avatars.githubusercontent.com/u/24585160?s=48" width="24" height="24" alt=""></a> [tornikegomareli](https://github.com/tornikegomareli)<br><sub>Tornike Gomareli</sub> | **854** | 5,000 | 118d | +323% | 23 | 344 | · | ▁▁▁▂▂▁▂▂▃█▆▆ |
 | 6 | <a href="https://github.com/Mamaduka"><img src="https://avatars.githubusercontent.com/u/240569?s=48" width="24" height="24" alt=""></a> [Mamaduka](https://github.com/Mamaduka)<br><sub>George Mamadashvili</sub> | **839** | 3,409 | 5d | -33% | 1,026 | 380 | · | ▃█▆▆▅▇▇▆▅▃▆▃ |
 | 7 | <a href="https://github.com/DZakh"><img src="https://avatars.githubusercontent.com/u/49292466?s=48" width="24" height="24" alt=""></a> [DZakh](https://github.com/DZakh)<br><sub>Dmitry Zakharov</sub> | **837** | 2,374 | 5d | -29% | 132 | 120 | · | ▂▄▄▆▅█▇▇█▄▆▆ |
@@ -145,7 +147,12 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/thedavidmeister"><img src="https://avatars.githubusercontent.com/u/629710?s=48" width="24" height="24" alt=""></a> [thedavidmeister](https://github.com/thedavidmeister)<br><sub>David Meister</sub> | **11,471 <sub>63.2%</sub>** | ▁▂▂▂▃▄▄▅▄▄█▄ |
+| 2 | <a href="https://github.com/roxblnfk"><img src="https://avatars.githubusercontent.com/u/4152481?s=48" width="24" height="24" alt=""></a> [roxblnfk](https://github.com/roxblnfk)<br><sub>Aleksei Gagarin</sub> | **2,813 <sub>61.9%</sub>** | ▂▁▂▁▂▂▃▂▃▇██ |
+| 3 | <a href="https://github.com/Komzpa"><img src="https://avatars.githubusercontent.com/u/810638?s=48" width="24" height="24" alt=""></a> [Komzpa](https://github.com/Komzpa)<br><sub>Darafei Praliaskouski</sub> | **132 <sub>1.4%</sub>** | ▁▁▁▂▄▇▇▄▃▄▄█ |
+| 4 | <a href="https://github.com/jkomyno"><img src="https://avatars.githubusercontent.com/u/12381818?s=48" width="24" height="24" alt=""></a> [jkomyno](https://github.com/jkomyno)<br><sub>Alberto Schiabel</sub> | **22 <sub>0.3%</sub>** | ▂▃▃▁▁▃▄▅▄▃█▆ |
 
 </details>
 

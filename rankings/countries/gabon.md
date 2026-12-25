@@ -2,14 +2,16 @@
 
 100 ranked out of 544 developers who list Gabon on GitHub. Entry needs about 3 followers. Updated 2026-12-25.
 
+3 of the 4 people checked so far published commits co-authored with Claude in the past year.
+
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-| 1 | <a href="https://github.com/Ggboykxz"><img src="https://avatars.githubusercontent.com/u/178436499?s=48" width="24" height="24" alt=""></a> [Ggboykxz](https://github.com/Ggboykxz)<br><sub>Mr. ROBOT</sub> | **646** | 4,643 | 0d | +3,832% | 23 | 31 | · | ▁▂▂▁▂▁▁▁▁▂█▁ |
-| 2 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | · | ▂▂▂▁▂▂▂█▇▅▃▁ |
-| 3 | <a href="https://github.com/Dylan245-droid"><img src="https://avatars.githubusercontent.com/u/67437542?s=48" width="24" height="24" alt=""></a> [Dylan245-droid](https://github.com/Dylan245-droid)<br><sub>Dylan ONDO</sub> | **520** | 236 | 5d | +53% | 3 | 20 | · | ▂▂▃▂▂▂▂▄▅▄█▅ |
-| 4 | <a href="https://github.com/Yusufibin"><img src="https://avatars.githubusercontent.com/u/71589435?s=48" width="24" height="24" alt=""></a> [Yusufibin](https://github.com/Yusufibin)<br><sub>Youssouf ⚜️</sub> | **519** | 241 | 0d | +127% | 0 | 19 | · | ▂▂▄▅▂▅▂▃▄█▇▃ |
+| 1 | <a href="https://github.com/Ggboykxz"><img src="https://avatars.githubusercontent.com/u/178436499?s=48" width="24" height="24" alt=""></a> [Ggboykxz](https://github.com/Ggboykxz)<br><sub>Mr. ROBOT</sub> | **646** | 4,643 | 0d | +3,832% | 23 | 31 | 2 <sub>0.1%</sub> | ▁▂▂▁▂▁▁▁▁▂█▁ |
+| 2 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | 4 <sub>0.7%</sub> | ▂▂▂▁▂▂▂█▇▅▃▁ |
+| 3 | <a href="https://github.com/Dylan245-droid"><img src="https://avatars.githubusercontent.com/u/67437542?s=48" width="24" height="24" alt=""></a> [Dylan245-droid](https://github.com/Dylan245-droid)<br><sub>Dylan ONDO</sub> | **520** | 236 | 5d | +53% | 3 | 20 | 0 | ▂▂▃▂▂▂▂▄▅▄█▅ |
+| 4 | <a href="https://github.com/Yusufibin"><img src="https://avatars.githubusercontent.com/u/71589435?s=48" width="24" height="24" alt=""></a> [Yusufibin](https://github.com/Yusufibin)<br><sub>Youssouf ⚜️</sub> | **519** | 241 | 0d | +127% | 0 | 19 | 3 <sub>1.2%</sub> | ▂▂▄▅▂▅▂▃▄█▇▃ |
 | 5 | <a href="https://github.com/EbenEzer-MOMBO"><img src="https://avatars.githubusercontent.com/u/120035192?s=48" width="24" height="24" alt=""></a> [EbenEzer-MOMBO](https://github.com/EbenEzer-MOMBO)<br><sub>MOMBO Eben</sub> | **492** | 625 | 0d | +104% | 2 | 11 | · | ▁▂▂▁▁▂▁▂▃█▃▂ |
 | 6 | <a href="https://github.com/DoX-Develop"><img src="https://avatars.githubusercontent.com/u/268625932?s=48" width="24" height="24" alt=""></a> [DoX-Develop](https://github.com/DoX-Develop)<br><sub>DoX</sub> | **463** | 248 | 14d | +154% | 0 | 15 | · | ▁▁▁▁▃▅▂▄▂▆█▄ |
 | 7 | <a href="https://github.com/wajahat-ali-mir-dev"><img src="https://avatars.githubusercontent.com/u/156110102?s=48" width="24" height="24" alt=""></a> [wajahat-ali-mir-dev](https://github.com/wajahat-ali-mir-dev)<br><sub>Wajahat Ali Mir</sub> | **460** | 5,555 | 0d | +132% | 0 | 211 | · | ▁▁█▁▁▁▁▁▁▁▁▁ |
@@ -145,7 +147,11 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **4 <sub>0.7%</sub>** | ▂▂▂▁▂▂▂█▇▅▃▁ |
+| 2 | <a href="https://github.com/Yusufibin"><img src="https://avatars.githubusercontent.com/u/71589435?s=48" width="24" height="24" alt=""></a> [Yusufibin](https://github.com/Yusufibin)<br><sub>Youssouf ⚜️</sub> | **3 <sub>1.2%</sub>** | ▂▂▄▅▂▅▂▃▄█▇▃ |
+| 3 | <a href="https://github.com/Ggboykxz"><img src="https://avatars.githubusercontent.com/u/178436499?s=48" width="24" height="24" alt=""></a> [Ggboykxz](https://github.com/Ggboykxz)<br><sub>Mr. ROBOT</sub> | **2 <sub>0.1%</sub>** | ▁▂▂▁▂▁▁▁▁▂█▁ |
 
 </details>
 

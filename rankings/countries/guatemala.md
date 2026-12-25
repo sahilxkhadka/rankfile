@@ -2,14 +2,16 @@
 
 100 ranked out of 8,284 developers who list Guatemala on GitHub. Entry needs about 41 followers. Updated 2026-12-25.
 
+2 of the 4 people checked so far published commits co-authored with Claude in the past year.
+
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-| 1 | <a href="https://github.com/albizures"><img src="https://avatars.githubusercontent.com/u/6843073?s=48" width="24" height="24" alt=""></a> [albizures](https://github.com/albizures)<br><sub>Jose Albizures</sub> | **752** | 1,143 | 26d | +127% | 0 | 55 | · | ▂▂▂▂▂▂▃▃▄▅██ |
-| 2 | <a href="https://github.com/oschrenk"><img src="https://avatars.githubusercontent.com/u/52898?s=48" width="24" height="24" alt=""></a> [oschrenk](https://github.com/oschrenk)<br><sub>Oliver Schrenk</sub> | **739** | 2,432 | 0d | -55% | 4 | 60 | · | ▁▂▁▂▂▂▂▃█▃▂▂ |
-| 3 | <a href="https://github.com/yoelfme"><img src="https://avatars.githubusercontent.com/u/4493680?s=48" width="24" height="24" alt=""></a> [yoelfme](https://github.com/yoelfme)<br><sub>Yoel</sub> | **739** | 1,579 | 227d | +458% | 1 | 52 | · | ▁▁▁▁▁▁▁▂▂▅█▂ |
-| 4 | <a href="https://github.com/eylles"><img src="https://avatars.githubusercontent.com/u/33670677?s=48" width="24" height="24" alt=""></a> [eylles](https://github.com/eylles) | **709** | 1,272 | 0d | +63% | 0 | 71 | · | ▂▅▅▅▄▅▄▃▄▄▅█ |
+| 1 | <a href="https://github.com/albizures"><img src="https://avatars.githubusercontent.com/u/6843073?s=48" width="24" height="24" alt=""></a> [albizures](https://github.com/albizures)<br><sub>Jose Albizures</sub> | **752** | 1,143 | 26d | +127% | 0 | 55 | 223 <sub>32.5%</sub> | ▂▂▂▂▂▂▃▃▄▅██ |
+| 2 | <a href="https://github.com/oschrenk"><img src="https://avatars.githubusercontent.com/u/52898?s=48" width="24" height="24" alt=""></a> [oschrenk](https://github.com/oschrenk)<br><sub>Oliver Schrenk</sub> | **739** | 2,432 | 0d | -55% | 4 | 60 | 0 | ▁▂▁▂▂▂▂▃█▃▂▂ |
+| 3 | <a href="https://github.com/yoelfme"><img src="https://avatars.githubusercontent.com/u/4493680?s=48" width="24" height="24" alt=""></a> [yoelfme](https://github.com/yoelfme)<br><sub>Yoel</sub> | **739** | 1,579 | 227d | +458% | 1 | 52 | 59 <sub>4.5%</sub> | ▁▁▁▁▁▁▁▂▂▅█▂ |
+| 4 | <a href="https://github.com/eylles"><img src="https://avatars.githubusercontent.com/u/33670677?s=48" width="24" height="24" alt=""></a> [eylles](https://github.com/eylles) | **709** | 1,272 | 0d | +63% | 0 | 71 | 0 | ▂▅▅▅▄▅▄▃▄▄▅█ |
 | 5 | <a href="https://github.com/GlendyT"><img src="https://avatars.githubusercontent.com/u/130596452?s=48" width="24" height="24" alt=""></a> [GlendyT](https://github.com/GlendyT)<br><sub>Glendy Tuyuc</sub> | **709** | 833 | 0d | +21% | 8 | 76 | · | ▃▄▄▄▃▄▆▄▆▆█▅ |
 | 6 | <a href="https://github.com/josejuanqm"><img src="https://avatars.githubusercontent.com/u/7193708?s=48" width="24" height="24" alt=""></a> [josejuanqm](https://github.com/josejuanqm)<br><sub>Jose Quintero</sub> | **675** | 483 | 1d | +456% | 1 | 83 | · | ▁▁▆▂▄▂▁▁▂█▃▃ |
 | 7 | <a href="https://github.com/acwilan"><img src="https://avatars.githubusercontent.com/u/317590?s=48" width="24" height="24" alt=""></a> [acwilan](https://github.com/acwilan)<br><sub>Andres Rovira</sub> | **660** | 1,278 | 1d | +58% | 0 | 92 | · | ▅▆▂▄▇▆▃▂▃▂▂█ |
@@ -145,7 +147,10 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/albizures"><img src="https://avatars.githubusercontent.com/u/6843073?s=48" width="24" height="24" alt=""></a> [albizures](https://github.com/albizures)<br><sub>Jose Albizures</sub> | **223 <sub>32.5%</sub>** | ▂▂▂▂▂▂▃▃▄▅██ |
+| 2 | <a href="https://github.com/yoelfme"><img src="https://avatars.githubusercontent.com/u/4493680?s=48" width="24" height="24" alt=""></a> [yoelfme](https://github.com/yoelfme)<br><sub>Yoel</sub> | **59 <sub>4.5%</sub>** | ▁▁▁▁▁▁▁▂▂▅█▂ |
 
 </details>
 
