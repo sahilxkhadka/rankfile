@@ -2,7 +2,7 @@
 
 100 ranked out of 1,418 developers who list Niger on GitHub. Entry needs about 10 followers. Updated 2026-12-25.
 
-3 of the 7 people checked so far published commits co-authored with Claude in the past year.
+3 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/Hrk84ya"><img src="https://avatars.githubusercontent.com/u/93064845?s=48" width="24" height="24" alt=""></a> [Hrk84ya](https://github.com/Hrk84ya)<br><sub>Harsh Kumar</sub> | **577** | 307 | 12d | -54% | 0 | 11 | 0 | ▂▃▄▅▃▇█▄▆▃▃▃ |
 | 6 | <a href="https://github.com/feyroozecode"><img src="https://avatars.githubusercontent.com/u/43380715?s=48" width="24" height="24" alt=""></a> [feyroozecode](https://github.com/feyroozecode)<br><sub>Ibrahim Ahmad &#40;feyroozecode&#41;</sub> | **563** | 127 | 23d | +27% | 0 | 113 | 0 | ▃█▆▅▃▃▃▂▆▄▆▃ |
 | 7 | <a href="https://github.com/bishwa-bandhu-parmar-06"><img src="https://avatars.githubusercontent.com/u/134504923?s=48" width="24" height="24" alt=""></a> [bishwa-bandhu-parmar-06](https://github.com/bishwa-bandhu-parmar-06)<br><sub>BISHWA BANDHU PARMAR</sub> | **550** | 825 | 96d | +39% | 0 | 14 | 30 <sub>3.7%</sub> | ▂▂▂▂▂▃▃▃▄▃█▂ |
-| 8 | <a href="https://github.com/KhalidMujahid"><img src="https://avatars.githubusercontent.com/u/66231619?s=48" width="24" height="24" alt=""></a> [KhalidMujahid](https://github.com/KhalidMujahid) | **550** | 212 | 0d | -5% | 1 | 85 | · | ▃▄▇█▆▂▄▆▇▅▄▆ |
+| 8 | <a href="https://github.com/KhalidMujahid"><img src="https://avatars.githubusercontent.com/u/66231619?s=48" width="24" height="24" alt=""></a> [KhalidMujahid](https://github.com/KhalidMujahid) | **550** | 212 | 0d | -5% | 1 | 85 | 0 | ▃▄▇█▆▂▄▆▇▅▄▆ |
 | 9 | <a href="https://github.com/Transega"><img src="https://avatars.githubusercontent.com/u/66330859?s=48" width="24" height="24" alt=""></a> [Transega](https://github.com/Transega)<br><sub>Collins Asega Amadala </sub> | **505** | 395 | 0d | -30% | 26 | 15 | · | ▁▃▃█▄▅▂▅█▃▅▃ |
 | 10 | <a href="https://github.com/FadelMamar"><img src="https://avatars.githubusercontent.com/u/52602628?s=48" width="24" height="24" alt=""></a> [FadelMamar](https://github.com/FadelMamar)<br><sub>Fadel</sub> | **489** | 939 | 0d | +77% | 0 | 12 | · | ▄▃▂▅▄▁▁▂▄▄█▁ |
 | 11 | <a href="https://github.com/petrozavodsky"><img src="https://avatars.githubusercontent.com/u/2689829?s=48" width="24" height="24" alt=""></a> [petrozavodsky](https://github.com/petrozavodsky)<br><sub>Vladimir Petrozavodsky</sub> | **488** | 5 | 370d | +6% | 0 | 1,169 | · | ▃▅▃▄▂▃▃▄▇▄█▂ |

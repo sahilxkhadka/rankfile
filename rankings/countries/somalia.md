@@ -2,7 +2,7 @@
 
 100 ranked out of 3,218 developers who list Somalia on GitHub. Entry needs about 29 followers. Updated 2026-12-25.
 
-3 of the 7 people checked so far published commits co-authored with Claude in the past year.
+3 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/abdullahi4444"><img src="https://avatars.githubusercontent.com/u/173564581?s=48" width="24" height="24" alt=""></a> [abdullahi4444](https://github.com/abdullahi4444)<br><sub>Abdullahi Abdiweli Adam</sub> | **592** | 285 | 0d | +321% | 0 | 49 | 0 | ▁▂▂▂▂▂▃▂▁██▁ |
 | 6 | <a href="https://github.com/sadaqhassan"><img src="https://avatars.githubusercontent.com/u/190603625?s=48" width="24" height="24" alt=""></a> [sadaqhassan](https://github.com/sadaqhassan)<br><sub>Sadak Hassan Ahmed</sub> | **587** | 362 | 1d | -70% | 0 | 225 | 0 | ▅▆▇▆▅█▆▇█▅▁▁ |
 | 7 | <a href="https://github.com/mohaaosman"><img src="https://avatars.githubusercontent.com/u/21177710?s=48" width="24" height="24" alt=""></a> [mohaaosman](https://github.com/mohaaosman)<br><sub>Mohamed Osman</sub> | **577** | 92 | 29d | +44% | 0 | 36 | 11 <sub>15.9%</sub> | ▃▃▅▇▇▆▅▃▅█▆▄ |
-| 8 | <a href="https://github.com/hayle01"><img src="https://avatars.githubusercontent.com/u/136359097?s=48" width="24" height="24" alt=""></a> [hayle01](https://github.com/hayle01)<br><sub> Mohamed Abdirahim Mohamed</sub> | **537** | 519 | 0d | -42% | 0 | 34 | · | ▁▂▂▃▂▃▄█▄▃▄▄ |
+| 8 | <a href="https://github.com/hayle01"><img src="https://avatars.githubusercontent.com/u/136359097?s=48" width="24" height="24" alt=""></a> [hayle01](https://github.com/hayle01)<br><sub> Mohamed Abdirahim Mohamed</sub> | **537** | 519 | 0d | -42% | 0 | 34 | 0 | ▁▂▂▃▂▃▄█▄▃▄▄ |
 | 9 | <a href="https://github.com/alidiamond1"><img src="https://avatars.githubusercontent.com/u/107695618?s=48" width="24" height="24" alt=""></a> [alidiamond1](https://github.com/alidiamond1)<br><sub>Ali Nor Abdulle</sub> | **531** | 82 | 3d | +46% | 0 | 85 | · | ▃▄▃▅▅▅▂▂█▃▇▆ |
 | 10 | <a href="https://github.com/ahmedibra28"><img src="https://avatars.githubusercontent.com/u/54572773?s=48" width="24" height="24" alt=""></a> [ahmedibra28](https://github.com/ahmedibra28)<br><sub>Ahmed Ibrahim</sub> | **519** | 57 | 2d | +9% | 0 | 78 | · | ▂▃▂▄▃▄▄▆▆▅█▃ |
 | 11 | <a href="https://github.com/mhbaando"><img src="https://avatars.githubusercontent.com/u/85341288?s=48" width="24" height="24" alt=""></a> [mhbaando](https://github.com/mhbaando)<br><sub>kamaal Abshir</sub> | **518** | 149 | 0d | -27% | 0 | 39 | · | ▁▂▂▂▃▂▄▅█▆▄▄ |

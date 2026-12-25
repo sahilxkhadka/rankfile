@@ -2,7 +2,7 @@
 
 102 ranked out of 56,591 developers who list Singapore on GitHub. Entry needs about 748 followers. Updated 2026-12-25.
 
-6 of the 7 people checked so far published commits co-authored with Claude in the past year.
+7 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/NanmiCoder"><img src="https://avatars.githubusercontent.com/u/47178017?s=48" width="24" height="24" alt=""></a> [NanmiCoder](https://github.com/NanmiCoder)<br><sub>程序员阿江-Relakkes</sub> | **924** | 5,387 | 187d | +56% | 49 | 3,361 | unclear | ▂▂▂▅▅▃▅▄▄▅█▄ |
 | 6 | <a href="https://github.com/DIYgod"><img src="https://avatars.githubusercontent.com/u/8266075?s=48" width="24" height="24" alt=""></a> [DIYgod](https://github.com/DIYgod) | **923** | 5,314 | 54d | +1,161% | 30 | 16,168 | 5,033 <sub>57.4%</sub> | ▂▃▂▂▂▁▁▁▂█▆▇ |
 | 7 | <a href="https://github.com/JamesNK"><img src="https://avatars.githubusercontent.com/u/303201?s=48" width="24" height="24" alt=""></a> [JamesNK](https://github.com/JamesNK)<br><sub>James Newton-King</sub> | **922** | 3,104 | 12d | +33% | 1,229 | 4,737 | 0 | ▅▅▇█▇█▃▅▆▅▇▆ |
-| 8 | <a href="https://github.com/Boshen"><img src="https://avatars.githubusercontent.com/u/1430279?s=48" width="24" height="24" alt=""></a> [Boshen](https://github.com/Boshen) | **917** | 9,188 | 9d | -23% | 102 | 2,311 | · | ▃▅▆▆▄▆█▄▂▄▄▃ |
+| 8 | <a href="https://github.com/Boshen"><img src="https://avatars.githubusercontent.com/u/1430279?s=48" width="24" height="24" alt=""></a> [Boshen](https://github.com/Boshen) | **917** | 9,188 | 9d | -23% | 102 | 2,311 | 720 <sub>11.2%</sub> | ▃▅▆▆▄▆█▄▂▄▄▃ |
 | 9 | <a href="https://github.com/CMGS"><img src="https://avatars.githubusercontent.com/u/506216?s=48" width="24" height="24" alt=""></a> [CMGS](https://github.com/CMGS) | **896** | 11,244 | 20d | +93% | 68 | 1,074 | · | ▁▂▂▃▁▁▄▂▅█▇▃ |
 | 10 | <a href="https://github.com/hyfdev"><img src="https://avatars.githubusercontent.com/u/49502170?s=48" width="24" height="24" alt=""></a> [hyfdev](https://github.com/hyfdev)<br><sub>Yunfei He</sub> | **881** | 4,833 | 61d | -3% | 1,133 | 1,181 | · | ▃▃▃▂▁█▇▄▂▂▅▆ |
 | 11 | <a href="https://github.com/BugenZhao"><img src="https://avatars.githubusercontent.com/u/25862682?s=48" width="24" height="24" alt=""></a> [BugenZhao](https://github.com/BugenZhao)<br><sub>Bugen Zhao</sub> | **872** | 3,565 | 26d | +52% | 800 | 756 | · | ▁▁▁▂▂▅▄▃▅▆█▄ |
@@ -154,7 +154,8 @@
 | 1 | <a href="https://github.com/DIYgod"><img src="https://avatars.githubusercontent.com/u/8266075?s=48" width="24" height="24" alt=""></a> [DIYgod](https://github.com/DIYgod) | **5,033 <sub>57.4%</sub>** | ▂▃▂▂▂▁▁▁▂█▆▇ |
 | 2 | <a href="https://github.com/Brooooooklyn"><img src="https://avatars.githubusercontent.com/u/3468483?s=48" width="24" height="24" alt=""></a> [Brooooooklyn](https://github.com/Brooooooklyn)<br><sub>LongYinan</sub> | **2,166 <sub>56.3%</sub>** | ▂▃▄▅▅▄▄▃▄█▆▆ |
 | 3 | <a href="https://github.com/Vonng"><img src="https://avatars.githubusercontent.com/u/8587410?s=48" width="24" height="24" alt=""></a> [Vonng](https://github.com/Vonng)<br><sub>Feng Ruohang</sub> | **2,145 <sub>11.7%</sub>** | ▂▂▁▂▁▁▂▄█▃▆▄ |
-| 4 | <a href="https://github.com/fengmk2"><img src="https://avatars.githubusercontent.com/u/156269?s=48" width="24" height="24" alt=""></a> [fengmk2](https://github.com/fengmk2)<br><sub>MK &#40;fengmk2&#41;</sub> | **196 <sub>6.9%</sub>** | ▃▂▄▃▃▄▃▃▅▅▅█ |
+| 4 | <a href="https://github.com/Boshen"><img src="https://avatars.githubusercontent.com/u/1430279?s=48" width="24" height="24" alt=""></a> [Boshen](https://github.com/Boshen) | **720 <sub>11.2%</sub>** | ▃▅▆▆▄▆█▄▂▄▄▃ |
+| 5 | <a href="https://github.com/fengmk2"><img src="https://avatars.githubusercontent.com/u/156269?s=48" width="24" height="24" alt=""></a> [fengmk2](https://github.com/fengmk2)<br><sub>MK &#40;fengmk2&#41;</sub> | **196 <sub>6.9%</sub>** | ▃▂▄▃▃▄▃▃▅▅▅█ |
 
 </details>
 

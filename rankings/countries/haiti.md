@@ -2,7 +2,7 @@
 
 100 ranked out of 833 developers who list Haiti on GitHub. Entry needs about 7 followers. Updated 2026-12-25.
 
-3 of the 8 people checked so far published commits co-authored with Claude in the past year.
+4 of the 9 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | 4 <sub>0.7%</sub> | ▂▂▂▁▂▂▂█▇▅▃▁ |
 | 6 | <a href="https://github.com/didierganthier"><img src="https://avatars.githubusercontent.com/u/45739963?s=48" width="24" height="24" alt=""></a> [didierganthier](https://github.com/didierganthier)<br><sub>Didier Peran Ganthier</sub> | **611** | 131 | 18d | +18% | 0 | 263 | 0 | ▃▄▃▃▂▃▅▄▄▃▃█ |
 | 7 | <a href="https://github.com/AD0791"><img src="https://avatars.githubusercontent.com/u/32604741?s=48" width="24" height="24" alt=""></a> [AD0791](https://github.com/AD0791)<br><sub>Alexandro Disla</sub> | **564** | 281 | 8d | +8% | 0 | 37 | 6 <sub>3%</sub> | ▂▅▃▅▇▂█▃▃▅▄▇ |
-| 8 | <a href="https://github.com/jsbeaudry"><img src="https://avatars.githubusercontent.com/u/44278705?s=48" width="24" height="24" alt=""></a> [jsbeaudry](https://github.com/jsbeaudry)<br><sub>Beaudry Jean Sauvenel</sub> | **547** | 155 | 1d | -34% | 0 | 25 | · | ▂▅▄▇▄█▆▄▄▃▃▄ |
+| 8 | <a href="https://github.com/jsbeaudry"><img src="https://avatars.githubusercontent.com/u/44278705?s=48" width="24" height="24" alt=""></a> [jsbeaudry](https://github.com/jsbeaudry)<br><sub>Beaudry Jean Sauvenel</sub> | **547** | 155 | 1d | -34% | 0 | 25 | 60 <sub>50.4%</sub> | ▂▅▄▇▄█▆▄▄▃▃▄ |
 | 9 | <a href="https://github.com/thecassion"><img src="https://avatars.githubusercontent.com/u/12730875?s=48" width="24" height="24" alt=""></a> [thecassion](https://github.com/thecassion)<br><sub>Pierre Robentz CASSION</sub> | **518** | 291 | 0d | +54% | 0 | 31 | · | ▁▂▁▂▁▂▂▄▆▇█▂ |
 | 10 | <a href="https://github.com/jkenley"><img src="https://avatars.githubusercontent.com/u/8725648?s=48" width="24" height="24" alt=""></a> [jkenley](https://github.com/jkenley)<br><sub>Kenley Jean</sub> | **516** | 135 | 57d | +25% | 0 | 84 | · | ▂▁▂▅▅█▆▂▄▃▇▄ |
 | 11 | <a href="https://github.com/jbob9"><img src="https://avatars.githubusercontent.com/u/66387067?s=48" width="24" height="24" alt=""></a> [jbob9](https://github.com/jbob9)<br><sub>Jean Baptiste Berlensky O.</sub> | **482** | 129 | 9d | +103% | 0 | 14 | · | ▄█▃▄▃▄▃▃▄▄▇▆ |
@@ -149,9 +149,10 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/midsonlajeanty"><img src="https://avatars.githubusercontent.com/u/63215721?s=48" width="24" height="24" alt=""></a> [midsonlajeanty](https://github.com/midsonlajeanty)<br><sub>Louis Midson Lajeanty</sub> | **19 <sub>1%</sub>** | ▁▁▁▁▁▂▂▂▅▆█▄ |
-| 2 | <a href="https://github.com/AD0791"><img src="https://avatars.githubusercontent.com/u/32604741?s=48" width="24" height="24" alt=""></a> [AD0791](https://github.com/AD0791)<br><sub>Alexandro Disla</sub> | **6 <sub>3%</sub>** | ▂▅▃▅▇▂█▃▃▅▄▇ |
-| 3 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **4 <sub>0.7%</sub>** | ▂▂▂▁▂▂▂█▇▅▃▁ |
+| 1 | <a href="https://github.com/jsbeaudry"><img src="https://avatars.githubusercontent.com/u/44278705?s=48" width="24" height="24" alt=""></a> [jsbeaudry](https://github.com/jsbeaudry)<br><sub>Beaudry Jean Sauvenel</sub> | **60 <sub>50.4%</sub>** | ▂▅▄▇▄█▆▄▄▃▃▄ |
+| 2 | <a href="https://github.com/midsonlajeanty"><img src="https://avatars.githubusercontent.com/u/63215721?s=48" width="24" height="24" alt=""></a> [midsonlajeanty](https://github.com/midsonlajeanty)<br><sub>Louis Midson Lajeanty</sub> | **19 <sub>1%</sub>** | ▁▁▁▁▁▂▂▂▅▆█▄ |
+| 3 | <a href="https://github.com/AD0791"><img src="https://avatars.githubusercontent.com/u/32604741?s=48" width="24" height="24" alt=""></a> [AD0791](https://github.com/AD0791)<br><sub>Alexandro Disla</sub> | **6 <sub>3%</sub>** | ▂▅▃▅▇▂█▃▃▅▄▇ |
+| 4 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **4 <sub>0.7%</sub>** | ▂▂▂▁▂▂▂█▇▅▃▁ |
 
 </details>
 

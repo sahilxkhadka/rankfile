@@ -2,7 +2,7 @@
 
 104 ranked out of 7,069 developers who list Slovenia on GitHub. Entry needs about 66 followers. Updated 2026-12-25.
 
-7 of the 7 people checked so far published commits co-authored with Claude in the past year.
+8 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/Legoless"><img src="https://avatars.githubusercontent.com/u/1434530?s=48" width="24" height="24" alt=""></a> [Legoless](https://github.com/Legoless)<br><sub>Dal Rupnik</sub> | **811** | 2,628 | 13d | +54% | 1 | 139 | 5 <sub>0.3%</sub> | ▂▂▁▁▂▃▂▅▅█▆▃ |
 | 6 | <a href="https://github.com/titpetric"><img src="https://avatars.githubusercontent.com/u/233360?s=48" width="24" height="24" alt=""></a> [titpetric](https://github.com/titpetric)<br><sub>Tit Petric</sub> | **806** | 5,546 | 23d | +74% | 13 | 260 | 776 <sub>16.2%</sub> | ▃▃▂▂▁▂▁▄███▅ |
 | 7 | <a href="https://github.com/OBattler"><img src="https://avatars.githubusercontent.com/u/10365853?s=48" width="24" height="24" alt=""></a> [OBattler](https://github.com/OBattler)<br><sub>Miran Grča</sub> | **798** | 9,705 | 208d | +150% | 1 | 147 | unclear | ▂▂▃▃▂▃▃▃▄▅██ |
-| 8 | <a href="https://github.com/SkBlaz"><img src="https://avatars.githubusercontent.com/u/10035780?s=48" width="24" height="24" alt=""></a> [SkBlaz](https://github.com/SkBlaz) | **788** | 1,390 | 5d | +133% | 6 | 74 | · | ▂▂▂▂▂▂▂▃▃▄█▃ |
+| 8 | <a href="https://github.com/SkBlaz"><img src="https://avatars.githubusercontent.com/u/10035780?s=48" width="24" height="24" alt=""></a> [SkBlaz](https://github.com/SkBlaz) | **788** | 1,390 | 5d | +133% | 6 | 74 | 5 <sub>1%</sub> | ▂▂▂▂▂▂▂▃▃▄█▃ |
 | 9 | <a href="https://github.com/itechdom"><img src="https://avatars.githubusercontent.com/u/12499719?s=48" width="24" height="24" alt=""></a> [itechdom](https://github.com/itechdom)<br><sub>Osama Alghanmi</sub> | **771** | 9,881 | 29d | +150% | 6 | 189 | · | ▃█▃▃▂▄▃▁▂▂▄▅ |
 | 10 | <a href="https://github.com/KlemenDEV"><img src="https://avatars.githubusercontent.com/u/16374228?s=48" width="24" height="24" alt=""></a> [KlemenDEV](https://github.com/KlemenDEV)<br><sub>Klemen</sub> | **759** | 1,673 | 2d | -23% | 310 | 69 | · | ▃▄▃▅▄▆▄▄█▅▄▄ |
 | 11 | <a href="https://github.com/matejdro"><img src="https://avatars.githubusercontent.com/u/507922?s=48" width="24" height="24" alt=""></a> [matejdro](https://github.com/matejdro)<br><sub>Matej Drobnič</sub> | **749** | 2,881 | 2d | -20% | 26 | 87 | · | ▄██▅▅▅▄▃▅▂▄▃ |
@@ -159,6 +159,7 @@
 | 4 | <a href="https://github.com/stefanb"><img src="https://avatars.githubusercontent.com/u/319826?s=48" width="24" height="24" alt=""></a> [stefanb](https://github.com/stefanb)<br><sub>Štefan Baebler</sub> | **12 <sub>0.4%</sub>** | ▅▃▃▅▄▃▃▃█▆▄▄ |
 | 5 | <a href="https://github.com/igorpecovnik"><img src="https://avatars.githubusercontent.com/u/6281704?s=48" width="24" height="24" alt=""></a> [igorpecovnik](https://github.com/igorpecovnik)<br><sub>Igor</sub> | **8 <sub>0.1%</sub>** | ▃▃▂▄▂▃▃▄▇▅█▆ |
 | 6 | <a href="https://github.com/Legoless"><img src="https://avatars.githubusercontent.com/u/1434530?s=48" width="24" height="24" alt=""></a> [Legoless](https://github.com/Legoless)<br><sub>Dal Rupnik</sub> | **5 <sub>0.3%</sub>** | ▂▂▁▁▂▃▂▅▅█▆▃ |
+| 7 | <a href="https://github.com/SkBlaz"><img src="https://avatars.githubusercontent.com/u/10035780?s=48" width="24" height="24" alt=""></a> [SkBlaz](https://github.com/SkBlaz) | **5 <sub>1%</sub>** | ▂▂▂▂▂▂▂▃▃▄█▃ |
 
 </details>
 

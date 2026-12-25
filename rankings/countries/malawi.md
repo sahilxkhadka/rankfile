@@ -2,7 +2,7 @@
 
 100 ranked out of 2,644 developers who list Malawi on GitHub. Entry needs about 33 followers. Updated 2026-12-25.
 
-2 of the 7 people checked so far published commits co-authored with Claude in the past year.
+2 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/darlingson"><img src="https://avatars.githubusercontent.com/u/62630338?s=48" width="24" height="24" alt=""></a> [darlingson](https://github.com/darlingson)<br><sub>Darlingson Makuwila</sub> | **641** | 763 | 0d | +27% | 0 | 104 | 0 | ▅▅▅▁▂▆▅▅██▆▇ |
 | 6 | <a href="https://github.com/Cod3ddy"><img src="https://avatars.githubusercontent.com/u/97362835?s=48" width="24" height="24" alt=""></a> [Cod3ddy](https://github.com/Cod3ddy)<br><sub>Edward Chirwa</sub> | **625** | 134 | 4d | +210% | 1 | 99 | 0 | ▁▂▂▂▂▂▂▂▃▄█▅ |
 | 7 | <a href="https://github.com/andie23"><img src="https://avatars.githubusercontent.com/u/18445154?s=48" width="24" height="24" alt=""></a> [andie23](https://github.com/andie23)<br><sub>Andre Mfune</sub> | **624** | 77 | 2d | -25% | 22 | 49 | 0 | ▂▃▂▃▄▆▄▅█▅▅▃ |
-| 8 | <a href="https://github.com/ACT91"><img src="https://avatars.githubusercontent.com/u/123127143?s=48" width="24" height="24" alt=""></a> [ACT91](https://github.com/ACT91)<br><sub>Stanley Gersom</sub> | **602** | 259 | 25d | +76% | 1 | 749 | · | ▃▂▁▂▂▃▃▂▂▂▁█ |
+| 8 | <a href="https://github.com/ACT91"><img src="https://avatars.githubusercontent.com/u/123127143?s=48" width="24" height="24" alt=""></a> [ACT91](https://github.com/ACT91)<br><sub>Stanley Gersom</sub> | **602** | 259 | 25d | +76% | 1 | 749 | 0 | ▃▂▁▂▂▃▃▂▂▂▁█ |
 | 9 | <a href="https://github.com/Valent-p"><img src="https://avatars.githubusercontent.com/u/206994758?s=48" width="24" height="24" alt=""></a> [Valent-p](https://github.com/Valent-p)<br><sub>Valentino Phiri - Programmer</sub> | **586** | 244 | 292d | -17% | 1 | 40 | · | ▃▃▄▇▇▅▆▇▇▄█▄ |
 | 10 | <a href="https://github.com/IsaacKalambo22"><img src="https://avatars.githubusercontent.com/u/95420213?s=48" width="24" height="24" alt=""></a> [IsaacKalambo22](https://github.com/IsaacKalambo22)<br><sub>Isaac Kalambo</sub> | **569** | 694 | 370d | +20% | 0 | 243 | · | ▂▄▃▅▅▆▃▄█▇▅▆ |
 | 11 | <a href="https://github.com/Marhardal"><img src="https://avatars.githubusercontent.com/u/114500768?s=48" width="24" height="24" alt=""></a> [Marhardal](https://github.com/Marhardal)<br><sub>Martin Harawa</sub> | **569** | 174 | 0d | +18% | 0 | 576 | · | ▄▄▄▅▃▄▃▄▄▂▃█ |

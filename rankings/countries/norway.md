@@ -2,7 +2,7 @@
 
 102 ranked out of 45,161 developers who list Norway on GitHub. Entry needs about 344 followers. Updated 2026-12-25.
 
-6 of the 7 people checked so far published commits co-authored with Claude in the past year.
+7 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/mifi"><img src="https://avatars.githubusercontent.com/u/402547?s=48" width="24" height="24" alt=""></a> [mifi](https://github.com/mifi)<br><sub>Mikael Finstad</sub> | **891** | 1,728 | 113d | +384% | 208 | 2,122 | 178 <sub>9.8%</sub> | ▁▂▂▁▁▂▁▂▃▆█▆ |
 | 6 | <a href="https://github.com/Starefossen"><img src="https://avatars.githubusercontent.com/u/968267?s=48" width="24" height="24" alt=""></a> [Starefossen](https://github.com/Starefossen)<br><sub>Hans Kristian Flaatten</sub> | **888** | 16,356 | 6d | +254% | 114 | 399 | 74 <sub>0.8%</sub> | ▁▁▁▂▂▂▂▂▃▄██ |
 | 7 | <a href="https://github.com/bep"><img src="https://avatars.githubusercontent.com/u/394382?s=48" width="24" height="24" alt=""></a> [bep](https://github.com/bep)<br><sub>Bjørn Erik Pedersen</sub> | **883** | 2,948 | 26d | +11% | 43 | 2,536 | 227 <sub>10.5%</sub> | ▅█▅▅▄▅▂▄▄▄▄▄ |
-| 8 | <a href="https://github.com/AndyMik90"><img src="https://avatars.githubusercontent.com/u/119136210?s=48" width="24" height="24" alt=""></a> [AndyMik90](https://github.com/AndyMik90)<br><sub>André Mikalsen</sub> | **878** | 1,690 | 145d | +71% | 600 | 563 | · | ▂▂▁▅▃▂▃▄▅▆█▅ |
+| 8 | <a href="https://github.com/AndyMik90"><img src="https://avatars.githubusercontent.com/u/119136210?s=48" width="24" height="24" alt=""></a> [AndyMik90](https://github.com/AndyMik90)<br><sub>André Mikalsen</sub> | **878** | 1,690 | 145d | +71% | 600 | 563 | unclear | ▂▂▁▅▃▂▃▄▅▆█▅ |
 | 9 | <a href="https://github.com/ludeeus"><img src="https://avatars.githubusercontent.com/u/15093472?s=48" width="24" height="24" alt=""></a> [ludeeus](https://github.com/ludeeus)<br><sub>Joakim Sørensen</sub> | **869** | 2,502 | 1d | +11% | 1,202 | 741 | · | ▄█▆▄▃▃▅▃▃▄▄▃ |
 | 10 | <a href="https://github.com/oleavr"><img src="https://avatars.githubusercontent.com/u/735197?s=48" width="24" height="24" alt=""></a> [oleavr](https://github.com/oleavr)<br><sub>Ole André Vadla Ravnås</sub> | **863** | 10,822 | 4d | +100% | 36 | 2,003 | · | ▂▂▂▅▄▄▃▄▅▇█▆ |
 | 11 | <a href="https://github.com/raphw"><img src="https://avatars.githubusercontent.com/u/4489328?s=48" width="24" height="24" alt=""></a> [raphw](https://github.com/raphw)<br><sub>Rafael Winterhalter</sub> | **863** | 10,130 | 2d | -56% | 7 | 1,564 | · | ▁▁▁▁▁▂▄▄█▆▂▁ |

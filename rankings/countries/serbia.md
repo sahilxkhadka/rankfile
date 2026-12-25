@@ -2,7 +2,7 @@
 
 100 ranked out of 26,110 developers who list Serbia on GitHub. Entry needs about 139 followers. Updated 2026-12-25.
 
-4 of the 7 people checked so far published commits co-authored with Claude in the past year.
+4 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/SemyonSinchenko"><img src="https://avatars.githubusercontent.com/u/29755009?s=48" width="24" height="24" alt=""></a> [SemyonSinchenko](https://github.com/SemyonSinchenko)<br><sub>Sem</sub> | **789** | 983 | 13d | +107% | 172 | 216 | 0 | ▂▄▅▅▄▄▃▃▄▄▇█ |
 | 6 | <a href="https://github.com/kristijanhusak"><img src="https://avatars.githubusercontent.com/u/1782860?s=48" width="24" height="24" alt=""></a> [kristijanhusak](https://github.com/kristijanhusak)<br><sub>Kristijan Husak</sub> | **788** | 1,585 | 0d | +497% | 68 | 355 | 427 <sub>44.4%</sub> | ▁▁▂▁▂▂▁▂▁█▃▁ |
 | 7 | <a href="https://github.com/s3rius"><img src="https://avatars.githubusercontent.com/u/18153319?s=48" width="24" height="24" alt=""></a> [s3rius](https://github.com/s3rius)<br><sub>Pavel Kirilin</sub> | **787** | 727 | 5d | +45% | 94 | 310 | 0 | ▂▂▂▃▂▄▃▄▅▃▃█ |
-| 8 | <a href="https://github.com/mmicko"><img src="https://avatars.githubusercontent.com/u/3623496?s=48" width="24" height="24" alt=""></a> [mmicko](https://github.com/mmicko)<br><sub>Miodrag Milanović</sub> | **779** | 1,854 | 5d | +22% | 107 | 227 | · | ▃▅▆▃▄█▅▄▄▄▅▅ |
+| 8 | <a href="https://github.com/mmicko"><img src="https://avatars.githubusercontent.com/u/3623496?s=48" width="24" height="24" alt=""></a> [mmicko](https://github.com/mmicko)<br><sub>Miodrag Milanović</sub> | **779** | 1,854 | 5d | +22% | 107 | 227 | 0 | ▃▅▆▃▄█▅▄▄▄▅▅ |
 | 9 | <a href="https://github.com/mekanix"><img src="https://avatars.githubusercontent.com/u/610855?s=48" width="24" height="24" alt=""></a> [mekanix](https://github.com/mekanix)<br><sub>Goran Mekić</sub> | **772** | 2,024 | 25d | +6% | 1 | 140 | · | ▁▁▂▃▂▃▆▇▇▇█▆ |
 | 10 | <a href="https://github.com/fiftin"><img src="https://avatars.githubusercontent.com/u/914224?s=48" width="24" height="24" alt=""></a> [fiftin](https://github.com/fiftin)<br><sub>Denis Gukov</sub> | **767** | 2,105 | 2d | +30% | 15 | 185 | · | ▂▄▃▅▃▇▅▂▇▆█▄ |
 | 11 | <a href="https://github.com/zlatnaspirala"><img src="https://avatars.githubusercontent.com/u/3426783?s=48" width="24" height="24" alt=""></a> [zlatnaspirala](https://github.com/zlatnaspirala)<br><sub>Nikola</sub> | **764** | 3,338 | 53d | +511% | 0 | 171 | · | ▂▂▂▂▂▂▁▁▂▂▄█ |

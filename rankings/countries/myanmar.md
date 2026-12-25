@@ -2,7 +2,7 @@
 
 100 ranked out of 7,864 developers who list Myanmar on GitHub. Entry needs about 59 followers. Updated 2026-12-25.
 
-5 of the 7 people checked so far published commits co-authored with Claude in the past year.
+5 of the 8 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -15,7 +15,7 @@
 | 5 | <a href="https://github.com/minlaxz"><img src="https://avatars.githubusercontent.com/u/17030412?s=48" width="24" height="24" alt=""></a> [minlaxz](https://github.com/minlaxz)<br><sub>Min Min Latt</sub> | **726** | 1,159 | 2d | -6% | 0 | 92 | 291 <sub>36.6%</sub> | ▂▃▃▂▂▂▂▇█▆▆▄ |
 | 6 | <a href="https://github.com/eimg"><img src="https://avatars.githubusercontent.com/u/339304?s=48" width="24" height="24" alt=""></a> [eimg](https://github.com/eimg)<br><sub>Ei Maung</sub> | **722** | 1,453 | 31d | +135% | 1 | 4,432 | 0 | ▁▂▂▁▁▂▃▄▂▄▆█ |
 | 7 | <a href="https://github.com/arkarmin-gg"><img src="https://avatars.githubusercontent.com/u/134714087?s=48" width="24" height="24" alt=""></a> [arkarmin-gg](https://github.com/arkarmin-gg)<br><sub>Arkar Min</sub> | **659** | 271 | 8d | +117% | 0 | 296 | 1 <sub>0.4%</sub> | ▃▃▂▂▁▂▂▃▄▅█▃ |
-| 8 | <a href="https://github.com/MinKhantNaung"><img src="https://avatars.githubusercontent.com/u/117900000?s=48" width="24" height="24" alt=""></a> [MinKhantNaung](https://github.com/MinKhantNaung)<br><sub>Min Khant Naung</sub> | **643** | 263 | 3d | -31% | 0 | 390 | · | ▃▅▃▄▃▄▆▅█▃▅▆ |
+| 8 | <a href="https://github.com/MinKhantNaung"><img src="https://avatars.githubusercontent.com/u/117900000?s=48" width="24" height="24" alt=""></a> [MinKhantNaung](https://github.com/MinKhantNaung)<br><sub>Min Khant Naung</sub> | **643** | 263 | 3d | -31% | 0 | 390 | 0 | ▃▅▃▄▃▄▆▅█▃▅▆ |
 | 9 | <a href="https://github.com/ROM-robotics"><img src="https://avatars.githubusercontent.com/u/26279204?s=48" width="24" height="24" alt=""></a> [ROM-robotics](https://github.com/ROM-robotics)<br><sub>ROM Robotics</sub> | **634** | 675 | 21d | +437% | 2 | 154 | · | ▅▄▃▆▂▅▂▁▂▄█▄ |
 | 10 | <a href="https://github.com/PyaeSoneAungRgn"><img src="https://avatars.githubusercontent.com/u/44226349?s=48" width="24" height="24" alt=""></a> [PyaeSoneAungRgn](https://github.com/PyaeSoneAungRgn)<br><sub>Pyae Sone Aung</sub> | **633** | 157 | 9d | -12% | 6 | 89 | · | ▄▅▆▄▄█▆▅▄▃▆▅ |
 | 11 | <a href="https://github.com/Hein-HtetSan"><img src="https://avatars.githubusercontent.com/u/99192842?s=48" width="24" height="24" alt=""></a> [Hein-HtetSan](https://github.com/Hein-HtetSan)<br><sub>dev&#64;hnhts</sub> | **604** | 130 | 1d | +3% | 0 | 200 | · | ▃█▄▇▄▆▄▃▃▄▅▂ |
