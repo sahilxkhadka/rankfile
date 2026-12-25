@@ -51,7 +51,7 @@ function Open({ user: u, rank, country }: { user: User; rank: number; country: C
           </dl>
           <p>{[u.location, u.company, `on GitHub since ${u.since}`].filter(Boolean).join(', ')}</p>
         </div>
-        <YearRing weeks={u.weeks}><b>{num(u.contributions)}</b><span>contributions <br />this year</span></YearRing>
+        <YearRing weeks={u.weeks}><b>{num(u.contributions)}</b><span>{u.private > 0 ? <>public this year <br />{num(u.private)} private</> : <>contributions <br />this year</>}</span></YearRing>
         <ul className="stamps" aria-label="Stamps">
           {marks.map((s, i) => (
             <motion.li key={s.key} className={s.key === 'claude' ? 'clay' : ''} initial={{ scale: 2.6, opacity: 0, rotate: 0 }} animate={{ scale: 1, opacity: 1, rotate: ((i * 47) % 17) - 8 }} transition={{ delay: 0.7 + i * 0.16, type: 'spring', stiffness: 420, damping: 22 }}><b>{s.title}</b><span>{s.note}</span></motion.li>

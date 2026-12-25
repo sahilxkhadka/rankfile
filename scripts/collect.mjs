@@ -120,9 +120,9 @@ async function collectClaude() {
   while (github.timeLeft > 15_000) {
     const queue = countries
       .filter((c) => !only || only.includes(c.slug))
-      .flatMap((c) => (loadCountry(c.slug)?.users ?? []).map((user, i) => ({ slug: c.slug, login: user.login, rank: i, at: user.claude?.at ?? '' })))
+      .flatMap((c) => (loadCountry(c.slug)?.users ?? []).map((user, i) => ({ slug: c.slug, login: user.login, rank: user.guest ? -1 : i, at: user.claude?.at ?? '' })))
       .filter((entry) => !done.has(entry.login))
-      // Everyone gets a first check, top ranks first. After that, the oldest check goes first.
+      // Everyone gets a first check: guests, then top ranks. After that, the oldest check goes first.
       .sort((a, b) => a.at.localeCompare(b.at) || a.rank - b.rank);
     const batch = queue.slice(0, 20);
     if (batch.length === 0) {
