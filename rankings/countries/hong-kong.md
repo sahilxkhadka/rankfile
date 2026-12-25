@@ -2,7 +2,7 @@
 
 100 ranked out of 25,330 developers who list Hong Kong on GitHub. Entry needs about 323 followers. Updated 2026-12-25.
 
-4 of the 5 people checked so far published commits co-authored with Claude in the past year.
+5 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/johnsoncodehk"><img src="https://avatars.githubusercontent.com/u/16279759?s=48" width="24" height="24" alt=""></a> [johnsoncodehk](https://github.com/johnsoncodehk)<br><sub>Johnson Chu</sub> | **879** | 3,926 | 11d | +36% | 6 | 1,738 | 434 <sub>14.9%</sub> | ▂▄▃▅▄▅▄▄██▆█ |
 | 4 | <a href="https://github.com/edmundhung"><img src="https://avatars.githubusercontent.com/u/8258047?s=48" width="24" height="24" alt=""></a> [edmundhung](https://github.com/edmundhung)<br><sub>Edmund Hung</sub> | **859** | 1,482 | 5d | +65% | 552 | 446 | 0 | ▁▅▃▄▄▃▄▅▄▅█▆ |
 | 5 | <a href="https://github.com/tiann"><img src="https://avatars.githubusercontent.com/u/4233744?s=48" width="24" height="24" alt=""></a> [tiann](https://github.com/tiann)<br><sub>weishu</sub> | **855** | 1,709 | 62d | +599% | 27 | 10,826 | unclear | ▂▁▁▁▁▁▁▂▁▁▆█ |
-| 6 | <a href="https://github.com/wingkwong"><img src="https://avatars.githubusercontent.com/u/35857179?s=48" width="24" height="24" alt=""></a> [wingkwong](https://github.com/wingkwong)<br><sub>wkw</sub> | **840** | 1,541 | 102d | +74% | 95 | 872 | · | ▂▂▂▄▃▃▃▃▄▄█▃ |
+| 6 | <a href="https://github.com/wingkwong"><img src="https://avatars.githubusercontent.com/u/35857179?s=48" width="24" height="24" alt=""></a> [wingkwong](https://github.com/wingkwong)<br><sub>wkw</sub> | **840** | 1,541 | 102d | +74% | 95 | 872 | 11 <sub>0.7%</sub> | ▂▂▂▄▃▃▃▃▄▄█▃ |
 | 7 | <a href="https://github.com/mr-kelly"><img src="https://avatars.githubusercontent.com/u/520852?s=48" width="24" height="24" alt=""></a> [mr-kelly](https://github.com/mr-kelly)<br><sub>Kelly Peilin Chan</sub> | **835** | 2,038 | 222d | -38% | 8 | 453 | · | ▁▁█▂▁▂▂▂▂▁▂▁ |
 | 8 | <a href="https://github.com/warren618"><img src="https://avatars.githubusercontent.com/u/127300695?s=48" width="24" height="24" alt=""></a> [warren618](https://github.com/warren618)<br><sub>Haozhe Wu</sub> | **835** | 4,303 | 286d | +29% | 250 | 531 | · | ▁▁▁▃▄▅▅▅▆██▄ |
 | 9 | <a href="https://github.com/aofei"><img src="https://avatars.githubusercontent.com/u/5037285?s=48" width="24" height="24" alt=""></a> [aofei](https://github.com/aofei)<br><sub>Aofei Sheng</sub> | **818** | 1,049 | 20d | +34% | 144 | 592 | · | ▄▅▄▅▃▅▃▄▆▅█▅ |
@@ -151,7 +151,8 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Anduin2017"><img src="https://avatars.githubusercontent.com/u/19531547?s=48" width="24" height="24" alt=""></a> [Anduin2017](https://github.com/Anduin2017)<br><sub>Anduin Xue</sub> | **995 <sub>4.4%</sub>** | ▃▄▃▃▃▄▄▄▃▅█▅ |
 | 2 | <a href="https://github.com/johnsoncodehk"><img src="https://avatars.githubusercontent.com/u/16279759?s=48" width="24" height="24" alt=""></a> [johnsoncodehk](https://github.com/johnsoncodehk)<br><sub>Johnson Chu</sub> | **434 <sub>14.9%</sub>** | ▂▄▃▅▄▅▄▄██▆█ |
-| 3 | <a href="https://github.com/ArgoZhang"><img src="https://avatars.githubusercontent.com/u/22001478?s=48" width="24" height="24" alt=""></a> [ArgoZhang](https://github.com/ArgoZhang)<br><sub>Argo Zhang</sub> | **8 <sub>0.6%</sub>** | ▇▇▆▇▅█▆▅▇▆█▇ |
+| 3 | <a href="https://github.com/wingkwong"><img src="https://avatars.githubusercontent.com/u/35857179?s=48" width="24" height="24" alt=""></a> [wingkwong](https://github.com/wingkwong)<br><sub>wkw</sub> | **11 <sub>0.7%</sub>** | ▂▂▂▄▃▃▃▃▄▄█▃ |
+| 4 | <a href="https://github.com/ArgoZhang"><img src="https://avatars.githubusercontent.com/u/22001478?s=48" width="24" height="24" alt=""></a> [ArgoZhang](https://github.com/ArgoZhang)<br><sub>Argo Zhang</sub> | **8 <sub>0.6%</sub>** | ▇▇▆▇▅█▆▅▇▆█▇ |
 
 </details>
 

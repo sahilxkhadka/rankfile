@@ -2,7 +2,7 @@
 
 100 ranked out of 4,757 developers who list Kyrgyzstan on GitHub. Entry needs about 38 followers. Updated 2026-12-25.
 
-3 of the 5 people checked so far published commits co-authored with Claude in the past year.
+4 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/alxnko"><img src="https://avatars.githubusercontent.com/u/89140687?s=48" width="24" height="24" alt=""></a> [alxnko](https://github.com/alxnko)<br><sub>Alex Neko</sub> | **751** | 2,883 | 54d | +133% | 4 | 57 | 1,213 <sub>50.6%</sub> | ▁▂▄▄▂▃▃▃▄▃█▆ |
 | 4 | <a href="https://github.com/teimurjan"><img src="https://avatars.githubusercontent.com/u/17337276?s=48" width="24" height="24" alt=""></a> [teimurjan](https://github.com/teimurjan)<br><sub>Teimur Gasanov</sub> | **746** | 986 | 1d | +96% | 24 | 56 | 230 <sub>32.3%</sub> | ▂▃▂▃▃▃▂▃▄▃█▃ |
 | 5 | <a href="https://github.com/SergeyBiryukov"><img src="https://avatars.githubusercontent.com/u/144512?s=48" width="24" height="24" alt=""></a> [SergeyBiryukov](https://github.com/SergeyBiryukov)<br><sub>Sergey Biryukov</sub> | **725** | 852 | 369d | +4% | 58 | 688 | 0 | ▅█▆▇▆▆▆▆▇▆▇▆ |
-| 6 | <a href="https://github.com/ilkhom19"><img src="https://avatars.githubusercontent.com/u/70379907?s=48" width="24" height="24" alt=""></a> [ilkhom19](https://github.com/ilkhom19)<br><sub>Ilkhom Sidikov</sub> | **710** | 915 | 20d | +121% | 6 | 58 | · | ▁▂▂▄▂▃▂▂▇█▆▆ |
+| 6 | <a href="https://github.com/ilkhom19"><img src="https://avatars.githubusercontent.com/u/70379907?s=48" width="24" height="24" alt=""></a> [ilkhom19](https://github.com/ilkhom19)<br><sub>Ilkhom Sidikov</sub> | **710** | 915 | 20d | +121% | 6 | 58 | 24 <sub>3.5%</sub> | ▁▂▂▄▂▃▂▂▇█▆▆ |
 | 7 | <a href="https://github.com/bashu"><img src="https://avatars.githubusercontent.com/u/144783?s=48" width="24" height="24" alt=""></a> [bashu](https://github.com/bashu)<br><sub>Basil Sh.</sub> | **698** | 999 | 4d | +25% | 1 | 104 | · | ▄▄▂▂▂▂▂▅▇▃█▆ |
 | 8 | <a href="https://github.com/ramilsalihar"><img src="https://avatars.githubusercontent.com/u/68570136?s=48" width="24" height="24" alt=""></a> [ramilsalihar](https://github.com/ramilsalihar)<br><sub>Rambo</sub> | **669** | 913 | 0d | +83% | 54 | 42 | · | ▁▃▂▆▇█▄▄▃▅█▆ |
 | 9 | <a href="https://github.com/dontsovcmc"><img src="https://avatars.githubusercontent.com/u/6192152?s=48" width="24" height="24" alt=""></a> [dontsovcmc](https://github.com/dontsovcmc)<br><sub>Evgeny Dontsov</sub> | **662** | 1,884 | 0d | +18% | 0 | 72 | · | ▁▁▁▃▃▁▁▂█▂▅▅ |
@@ -151,6 +151,7 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/alxnko"><img src="https://avatars.githubusercontent.com/u/89140687?s=48" width="24" height="24" alt=""></a> [alxnko](https://github.com/alxnko)<br><sub>Alex Neko</sub> | **1,213 <sub>50.6%</sub>** | ▁▂▄▄▂▃▃▃▄▃█▆ |
 | 2 | <a href="https://github.com/teimurjan"><img src="https://avatars.githubusercontent.com/u/17337276?s=48" width="24" height="24" alt=""></a> [teimurjan](https://github.com/teimurjan)<br><sub>Teimur Gasanov</sub> | **230 <sub>32.3%</sub>** | ▂▃▂▃▃▃▂▃▄▃█▃ |
+| 3 | <a href="https://github.com/ilkhom19"><img src="https://avatars.githubusercontent.com/u/70379907?s=48" width="24" height="24" alt=""></a> [ilkhom19](https://github.com/ilkhom19)<br><sub>Ilkhom Sidikov</sub> | **24 <sub>3.5%</sub>** | ▁▂▂▄▂▃▂▂▇█▆▆ |
 
 </details>
 

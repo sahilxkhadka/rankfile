@@ -2,7 +2,7 @@
 
 100 ranked out of 18,162 developers who list Ghana on GitHub. Entry needs about 132 followers. Updated 2026-12-25.
 
-3 of the 5 people checked so far published commits co-authored with Claude in the past year.
+4 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/sedegah"><img src="https://avatars.githubusercontent.com/u/171694895?s=48" width="24" height="24" alt=""></a> [sedegah](https://github.com/sedegah)<br><sub>Kimathi  Sedegah</sub> | **779** | 19,938 | 37d | -14% | 6 | 320 | 0 | █▆▃▄▃▄▃▂▃▂▃▂ |
 | 4 | <a href="https://github.com/Mmabiaa"><img src="https://avatars.githubusercontent.com/u/163312213?s=48" width="24" height="24" alt=""></a> [Mmabiaa](https://github.com/Mmabiaa)<br><sub>Boateng Prince Agyenim</sub> | **778** | 1,559 | 3d | -64% | 4 | 326 | 0 | ▄▇▆█▆▇▄▅▄▂▂▂ |
 | 5 | <a href="https://github.com/1mrnewton"><img src="https://avatars.githubusercontent.com/u/87974207?s=48" width="24" height="24" alt=""></a> [1mrnewton](https://github.com/1mrnewton)<br><sub>Emmanuel Aidoo</sub> | **761** | 5,958 | 7d | +466% | 2 | 174 | 4,034 <sub>78.2%</sub> | ▁▁▁▁▁▁▂▂▁▂█▄ |
-| 6 | <a href="https://github.com/thedumbtechguy"><img src="https://avatars.githubusercontent.com/u/923493?s=48" width="24" height="24" alt=""></a> [thedumbtechguy](https://github.com/thedumbtechguy)<br><sub>TheDumbTechGuy</sub> | **758** | 1,339 | 10d | -5% | 5 | 178 | · | ▂▂▂▂▂▃▆▇▅▄▄█ |
+| 6 | <a href="https://github.com/thedumbtechguy"><img src="https://avatars.githubusercontent.com/u/923493?s=48" width="24" height="24" alt=""></a> [thedumbtechguy](https://github.com/thedumbtechguy)<br><sub>TheDumbTechGuy</sub> | **758** | 1,339 | 10d | -5% | 5 | 178 | 39 <sub>3.6%</sub> | ▂▂▂▂▂▃▆▇▅▄▄█ |
 | 7 | <a href="https://github.com/mychidarko"><img src="https://avatars.githubusercontent.com/u/26604242?s=48" width="24" height="24" alt=""></a> [mychidarko](https://github.com/mychidarko)<br><sub>Michael Darko</sub> | **736** | 1,227 | 18d | +76% | 22 | 163 | · | ▂▂▂▂▂▃▃▅▄▄▆█ |
 | 8 | <a href="https://github.com/JohananOppongAmoateng"><img src="https://avatars.githubusercontent.com/u/88411614?s=48" width="24" height="24" alt=""></a> [JohananOppongAmoateng](https://github.com/JohananOppongAmoateng)<br><sub>Johanan Oppong Amoateng</sub> | **735** | 716 | 0d | -11% | 61 | 164 | · | ▃▄▄█▅█▇▃▄▅▅▂ |
 | 9 | <a href="https://github.com/arkhurst"><img src="https://avatars.githubusercontent.com/u/42737537?s=48" width="24" height="24" alt=""></a> [arkhurst](https://github.com/arkhurst)<br><sub>Fiifi Foh Arkhurst Jr.</sub> | **729** | 317 | 4d | +35% | 314 | 181 | · | ▃▄▅▇▅█▇▂▆▆█▅ |
@@ -150,7 +150,8 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/1mrnewton"><img src="https://avatars.githubusercontent.com/u/87974207?s=48" width="24" height="24" alt=""></a> [1mrnewton](https://github.com/1mrnewton)<br><sub>Emmanuel Aidoo</sub> | **4,034 <sub>78.2%</sub>** | ▁▁▁▁▁▁▂▂▁▂█▄ |
-| 2 | <a href="https://github.com/bograh"><img src="https://avatars.githubusercontent.com/u/69661398?s=48" width="24" height="24" alt=""></a> [bograh](https://github.com/bograh)<br><sub>Bernard Ograh</sub> | **5 <sub>0.1%</sub>** | ▁▁▁▂▂▂▁▂▂█▃▄ |
+| 2 | <a href="https://github.com/thedumbtechguy"><img src="https://avatars.githubusercontent.com/u/923493?s=48" width="24" height="24" alt=""></a> [thedumbtechguy](https://github.com/thedumbtechguy)<br><sub>TheDumbTechGuy</sub> | **39 <sub>3.6%</sub>** | ▂▂▂▂▂▃▆▇▅▄▄█ |
+| 3 | <a href="https://github.com/bograh"><img src="https://avatars.githubusercontent.com/u/69661398?s=48" width="24" height="24" alt=""></a> [bograh](https://github.com/bograh)<br><sub>Bernard Ograh</sub> | **5 <sub>0.1%</sub>** | ▁▁▁▂▂▂▁▂▂█▃▄ |
 
 </details>
 

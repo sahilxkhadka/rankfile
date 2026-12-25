@@ -2,7 +2,7 @@
 
 100 ranked out of 4,667 developers who list Luxembourg on GitHub. Entry needs about 58 followers. Updated 2026-12-25.
 
-4 of the 5 people checked so far published commits co-authored with Claude in the past year.
+5 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/mvo5"><img src="https://avatars.githubusercontent.com/u/914418?s=48" width="24" height="24" alt=""></a> [mvo5](https://github.com/mvo5)<br><sub>Michael Vogt</sub> | **808** | 1,231 | 2d | +25% | 212 | 185 | 3 <sub>0.2%</sub> | ▂▃▄▆▄▄▅▄▆▄█▆ |
 | 4 | <a href="https://github.com/dbarzin"><img src="https://avatars.githubusercontent.com/u/43208232?s=48" width="24" height="24" alt=""></a> [dbarzin](https://github.com/dbarzin)<br><sub>Didier Barzin</sub> | **797** | 3,916 | 1d | +21% | 1 | 149 | 50 <sub>1.6%</sub> | ▄▆▆▇▄█▄▅▅▇▇▃ |
 | 5 | <a href="https://github.com/righel"><img src="https://avatars.githubusercontent.com/u/1659902?s=48" width="24" height="24" alt=""></a> [righel](https://github.com/righel)<br><sub>Luciano Righetti</sub> | **785** | 2,105 | 4d | +99% | 5 | 82 | 269 <sub>14.8%</sub> | ▂▆▇█▅▃▂▂▄█▃▄ |
-| 6 | <a href="https://github.com/barnumbirr"><img src="https://avatars.githubusercontent.com/u/2029239?s=48" width="24" height="24" alt=""></a> [barnumbirr](https://github.com/barnumbirr)<br><sub>Martin Simon</sub> | **776** | 2,119 | 4d | +25% | 4 | 144 | · | ▁▂▃▅▁▂▂▆█▆▆▇ |
+| 6 | <a href="https://github.com/barnumbirr"><img src="https://avatars.githubusercontent.com/u/2029239?s=48" width="24" height="24" alt=""></a> [barnumbirr](https://github.com/barnumbirr)<br><sub>Martin Simon</sub> | **776** | 2,119 | 4d | +25% | 4 | 144 | 296 <sub>14.9%</sub> | ▁▂▃▅▁▂▂▆█▆▆▇ |
 | 7 | <a href="https://github.com/joewdavies"><img src="https://avatars.githubusercontent.com/u/25485293?s=48" width="24" height="24" alt=""></a> [joewdavies](https://github.com/joewdavies)<br><sub>Joe Davies</sub> | **775** | 2,661 | 6d | +135% | 1 | 293 | · | ▁▂▂▁▂▂▃▄▂▃▆█ |
 | 8 | <a href="https://github.com/exhuma"><img src="https://avatars.githubusercontent.com/u/65717?s=48" width="24" height="24" alt=""></a> [exhuma](https://github.com/exhuma)<br><sub>Michel Albert</sub> | **774** | 1,851 | 7d | +62% | 3 | 64 | · | ▃▂▃▄▂▃▅▄▅█▇▇ |
 | 9 | <a href="https://github.com/jhale"><img src="https://avatars.githubusercontent.com/u/2894451?s=48" width="24" height="24" alt=""></a> [jhale](https://github.com/jhale)<br><sub>Jack S. Hale</sub> | **747** | 1,764 | 4d | +132% | 122 | 86 | · | ▂▃▂▁▃▄▃▃▄▃██ |
@@ -149,10 +149,11 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/righel"><img src="https://avatars.githubusercontent.com/u/1659902?s=48" width="24" height="24" alt=""></a> [righel](https://github.com/righel)<br><sub>Luciano Righetti</sub> | **269 <sub>14.8%</sub>** | ▂▆▇█▅▃▂▂▄█▃▄ |
-| 2 | <a href="https://github.com/dbarzin"><img src="https://avatars.githubusercontent.com/u/43208232?s=48" width="24" height="24" alt=""></a> [dbarzin](https://github.com/dbarzin)<br><sub>Didier Barzin</sub> | **50 <sub>1.6%</sub>** | ▄▆▆▇▄█▄▅▅▇▇▃ |
-| 3 | <a href="https://github.com/fmind"><img src="https://avatars.githubusercontent.com/u/3929438?s=48" width="24" height="24" alt=""></a> [fmind](https://github.com/fmind)<br><sub>Médéric Hurier &#40;Fmind&#41;</sub> | **3 <sub>0.1%</sub>** | ▁▁▁▁▁▁▅▃▅█▄▃ |
-| 4 | <a href="https://github.com/mvo5"><img src="https://avatars.githubusercontent.com/u/914418?s=48" width="24" height="24" alt=""></a> [mvo5](https://github.com/mvo5)<br><sub>Michael Vogt</sub> | **3 <sub>0.2%</sub>** | ▂▃▄▆▄▄▅▄▆▄█▆ |
+| 1 | <a href="https://github.com/barnumbirr"><img src="https://avatars.githubusercontent.com/u/2029239?s=48" width="24" height="24" alt=""></a> [barnumbirr](https://github.com/barnumbirr)<br><sub>Martin Simon</sub> | **296 <sub>14.9%</sub>** | ▁▂▃▅▁▂▂▆█▆▆▇ |
+| 2 | <a href="https://github.com/righel"><img src="https://avatars.githubusercontent.com/u/1659902?s=48" width="24" height="24" alt=""></a> [righel](https://github.com/righel)<br><sub>Luciano Righetti</sub> | **269 <sub>14.8%</sub>** | ▂▆▇█▅▃▂▂▄█▃▄ |
+| 3 | <a href="https://github.com/dbarzin"><img src="https://avatars.githubusercontent.com/u/43208232?s=48" width="24" height="24" alt=""></a> [dbarzin](https://github.com/dbarzin)<br><sub>Didier Barzin</sub> | **50 <sub>1.6%</sub>** | ▄▆▆▇▄█▄▅▅▇▇▃ |
+| 4 | <a href="https://github.com/fmind"><img src="https://avatars.githubusercontent.com/u/3929438?s=48" width="24" height="24" alt=""></a> [fmind](https://github.com/fmind)<br><sub>Médéric Hurier &#40;Fmind&#41;</sub> | **3 <sub>0.1%</sub>** | ▁▁▁▁▁▁▅▃▅█▄▃ |
+| 5 | <a href="https://github.com/mvo5"><img src="https://avatars.githubusercontent.com/u/914418?s=48" width="24" height="24" alt=""></a> [mvo5](https://github.com/mvo5)<br><sub>Michael Vogt</sub> | **3 <sub>0.2%</sub>** | ▂▃▄▆▄▄▅▄▆▄█▆ |
 
 </details>
 

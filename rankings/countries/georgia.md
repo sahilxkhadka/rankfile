@@ -2,7 +2,7 @@
 
 100 ranked out of 8,221 developers who list Georgia on GitHub. Entry needs about 79 followers. Updated 2026-12-25.
 
-5 of the 5 people checked so far published commits co-authored with Claude in the past year.
+6 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/thedavidmeister"><img src="https://avatars.githubusercontent.com/u/629710?s=48" width="24" height="24" alt=""></a> [thedavidmeister](https://github.com/thedavidmeister)<br><sub>David Meister</sub> | **859** | 24,602 | 7d | +29% | 31 | 136 | 11,471 <sub>63.2%</sub> | ▁▂▂▂▃▄▄▅▄▄█▄ |
 | 4 | <a href="https://github.com/Komzpa"><img src="https://avatars.githubusercontent.com/u/810638?s=48" width="24" height="24" alt=""></a> [Komzpa](https://github.com/Komzpa)<br><sub>Darafei Praliaskouski</sub> | **857** | 8,099 | 30d | +36% | 18 | 187 | 132 <sub>1.4%</sub> | ▁▁▁▂▄▇▇▄▃▄▄█ |
 | 5 | <a href="https://github.com/tornikegomareli"><img src="https://avatars.githubusercontent.com/u/24585160?s=48" width="24" height="24" alt=""></a> [tornikegomareli](https://github.com/tornikegomareli)<br><sub>Tornike Gomareli</sub> | **854** | 5,000 | 118d | +323% | 23 | 344 | 1,307 <sub>32.7%</sub> | ▁▁▁▂▂▁▂▂▃█▆▆ |
-| 6 | <a href="https://github.com/Mamaduka"><img src="https://avatars.githubusercontent.com/u/240569?s=48" width="24" height="24" alt=""></a> [Mamaduka](https://github.com/Mamaduka)<br><sub>George Mamadashvili</sub> | **839** | 3,409 | 5d | -33% | 1,026 | 380 | · | ▃█▆▆▅▇▇▆▅▃▆▃ |
+| 6 | <a href="https://github.com/Mamaduka"><img src="https://avatars.githubusercontent.com/u/240569?s=48" width="24" height="24" alt=""></a> [Mamaduka](https://github.com/Mamaduka)<br><sub>George Mamadashvili</sub> | **839** | 3,409 | 5d | -33% | 1,026 | 380 | 6 <sub>0.6%</sub> | ▃█▆▆▅▇▇▆▅▃▆▃ |
 | 7 | <a href="https://github.com/DZakh"><img src="https://avatars.githubusercontent.com/u/49292466?s=48" width="24" height="24" alt=""></a> [DZakh](https://github.com/DZakh)<br><sub>Dmitry Zakharov</sub> | **837** | 2,374 | 5d | -29% | 132 | 120 | · | ▂▄▄▆▅█▇▇█▄▆▆ |
 | 8 | <a href="https://github.com/awarebayes"><img src="https://avatars.githubusercontent.com/u/42784580?s=48" width="24" height="24" alt=""></a> [awarebayes](https://github.com/awarebayes)<br><sub>Mikhail Scherbina</sub> | **808** | 4,442 | 20d | +289% | 4 | 109 | · | ▁▁▁▁▁▂▂▂▃▃█▇ |
 | 9 | <a href="https://github.com/ttodua"><img src="https://avatars.githubusercontent.com/u/7117978?s=48" width="24" height="24" alt=""></a> [ttodua](https://github.com/ttodua)<br><sub>T. Todua</sub> | **808** | 1,453 | 3d | -42% | 35 | 164 | · | ▂▅▅▆▆█▅▃▄▂▃▂ |
@@ -154,6 +154,7 @@
 | 3 | <a href="https://github.com/tornikegomareli"><img src="https://avatars.githubusercontent.com/u/24585160?s=48" width="24" height="24" alt=""></a> [tornikegomareli](https://github.com/tornikegomareli)<br><sub>Tornike Gomareli</sub> | **1,307 <sub>32.7%</sub>** | ▁▁▁▂▂▁▂▂▃█▆▆ |
 | 4 | <a href="https://github.com/Komzpa"><img src="https://avatars.githubusercontent.com/u/810638?s=48" width="24" height="24" alt=""></a> [Komzpa](https://github.com/Komzpa)<br><sub>Darafei Praliaskouski</sub> | **132 <sub>1.4%</sub>** | ▁▁▁▂▄▇▇▄▃▄▄█ |
 | 5 | <a href="https://github.com/jkomyno"><img src="https://avatars.githubusercontent.com/u/12381818?s=48" width="24" height="24" alt=""></a> [jkomyno](https://github.com/jkomyno)<br><sub>Alberto Schiabel</sub> | **22 <sub>0.3%</sub>** | ▂▃▃▁▁▃▄▅▄▃█▆ |
+| 6 | <a href="https://github.com/Mamaduka"><img src="https://avatars.githubusercontent.com/u/240569?s=48" width="24" height="24" alt=""></a> [Mamaduka](https://github.com/Mamaduka)<br><sub>George Mamadashvili</sub> | **6 <sub>0.6%</sub>** | ▃█▆▆▅▇▇▆▅▃▆▃ |
 
 </details>
 

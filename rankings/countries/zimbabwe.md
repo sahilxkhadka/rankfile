@@ -2,7 +2,7 @@
 
 100 ranked out of 5,023 developers who list Zimbabwe on GitHub. Entry needs about 35 followers. Updated 2026-12-25.
 
-4 of the 4 people checked so far published commits co-authored with Claude in the past year.
+5 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/PraiseTechzw"><img src="https://avatars.githubusercontent.com/u/156639155?s=48" width="24" height="24" alt=""></a> [PraiseTechzw](https://github.com/PraiseTechzw)<br><sub>Praise Masunga</sub> | **780** | 3,524 | 1d | +62% | 11 | 45 | 2 <sub>0.1%</sub> | ▃█▄▆▃▂▂▃▄▅▆▃ |
 | 3 | <a href="https://github.com/zinyando"><img src="https://avatars.githubusercontent.com/u/806774?s=48" width="24" height="24" alt=""></a> [zinyando](https://github.com/zinyando)<br><sub>Lennex Zinyando</sub> | **775** | 1,965 | 17d | +207% | 0 | 121 | 15 <sub>0.6%</sub> | ▂▆▇███▃▁▁▂▄▅ |
 | 4 | <a href="https://github.com/KumaloWilson"><img src="https://avatars.githubusercontent.com/u/121590986?s=48" width="24" height="24" alt=""></a> [KumaloWilson](https://github.com/KumaloWilson)<br><sub>Wilson Kumalo</sub> | **763** | 1,531 | 0d | +90% | 245 | 36 | 11 <sub>1.4%</sub> | ▆▅▄▄█▄▃▃▂▂▇▃ |
-| 5 | <a href="https://github.com/codewithkin"><img src="https://avatars.githubusercontent.com/u/125105023?s=48" width="24" height="24" alt=""></a> [codewithkin](https://github.com/codewithkin)<br><sub>Kin Leon Zinzombe</sub> | **760** | 9,728 | 0d | -59% | 0 | 61 | · | █▅▄▃▆▇▄▅█▆▂▁ |
+| 5 | <a href="https://github.com/codewithkin"><img src="https://avatars.githubusercontent.com/u/125105023?s=48" width="24" height="24" alt=""></a> [codewithkin](https://github.com/codewithkin)<br><sub>Kin Leon Zinzombe</sub> | **760** | 9,728 | 0d | -59% | 0 | 61 | 1,317 <sub>13.4%</sub> | █▅▄▃▆▇▄▅█▆▂▁ |
 | 6 | <a href="https://github.com/tate2301"><img src="https://avatars.githubusercontent.com/u/16937098?s=48" width="24" height="24" alt=""></a> [tate2301](https://github.com/tate2301)<br><sub>Atipamara</sub> | **739** | 3,010 | 1d | -17% | 1 | 45 | · | ▂▃▅▅▃▃▂▄█▇▂▃ |
 | 7 | <a href="https://github.com/fariraimasocha"><img src="https://avatars.githubusercontent.com/u/114150009?s=48" width="24" height="24" alt=""></a> [fariraimasocha](https://github.com/fariraimasocha)<br><sub>Farirai Masocha</sub> | **732** | 948 | 6d | +10% | 1 | 99 | · | ▇▆█▇▅▃▃▃▄▃▄▃ |
 | 8 | <a href="https://github.com/sehmaluva"><img src="https://avatars.githubusercontent.com/u/136622726?s=48" width="24" height="24" alt=""></a> [sehmaluva](https://github.com/sehmaluva)<br><sub>Malvin T. Machingura</sub> | **724** | 921 | 3d | +34% | 189 | 1,304 | · | ▃▅▅█▄▅▃▃▅▅▆▄ |
@@ -149,10 +149,11 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/iamngoni"><img src="https://avatars.githubusercontent.com/u/38191932?s=48" width="24" height="24" alt=""></a> [iamngoni](https://github.com/iamngoni)<br><sub>Ngonidzashe Mangudya</sub> | **227 <sub>5.6%</sub>** | ▄▃▃▃▂▃▃▃▅▆█▄ |
-| 2 | <a href="https://github.com/zinyando"><img src="https://avatars.githubusercontent.com/u/806774?s=48" width="24" height="24" alt=""></a> [zinyando](https://github.com/zinyando)<br><sub>Lennex Zinyando</sub> | **15 <sub>0.6%</sub>** | ▂▆▇███▃▁▁▂▄▅ |
-| 3 | <a href="https://github.com/KumaloWilson"><img src="https://avatars.githubusercontent.com/u/121590986?s=48" width="24" height="24" alt=""></a> [KumaloWilson](https://github.com/KumaloWilson)<br><sub>Wilson Kumalo</sub> | **11 <sub>1.4%</sub>** | ▆▅▄▄█▄▃▃▂▂▇▃ |
-| 4 | <a href="https://github.com/PraiseTechzw"><img src="https://avatars.githubusercontent.com/u/156639155?s=48" width="24" height="24" alt=""></a> [PraiseTechzw](https://github.com/PraiseTechzw)<br><sub>Praise Masunga</sub> | **2 <sub>0.1%</sub>** | ▃█▄▆▃▂▂▃▄▅▆▃ |
+| 1 | <a href="https://github.com/codewithkin"><img src="https://avatars.githubusercontent.com/u/125105023?s=48" width="24" height="24" alt=""></a> [codewithkin](https://github.com/codewithkin)<br><sub>Kin Leon Zinzombe</sub> | **1,317 <sub>13.4%</sub>** | █▅▄▃▆▇▄▅█▆▂▁ |
+| 2 | <a href="https://github.com/iamngoni"><img src="https://avatars.githubusercontent.com/u/38191932?s=48" width="24" height="24" alt=""></a> [iamngoni](https://github.com/iamngoni)<br><sub>Ngonidzashe Mangudya</sub> | **227 <sub>5.6%</sub>** | ▄▃▃▃▂▃▃▃▅▆█▄ |
+| 3 | <a href="https://github.com/zinyando"><img src="https://avatars.githubusercontent.com/u/806774?s=48" width="24" height="24" alt=""></a> [zinyando](https://github.com/zinyando)<br><sub>Lennex Zinyando</sub> | **15 <sub>0.6%</sub>** | ▂▆▇███▃▁▁▂▄▅ |
+| 4 | <a href="https://github.com/KumaloWilson"><img src="https://avatars.githubusercontent.com/u/121590986?s=48" width="24" height="24" alt=""></a> [KumaloWilson](https://github.com/KumaloWilson)<br><sub>Wilson Kumalo</sub> | **11 <sub>1.4%</sub>** | ▆▅▄▄█▄▃▃▂▂▇▃ |
+| 5 | <a href="https://github.com/PraiseTechzw"><img src="https://avatars.githubusercontent.com/u/156639155?s=48" width="24" height="24" alt=""></a> [PraiseTechzw](https://github.com/PraiseTechzw)<br><sub>Praise Masunga</sub> | **2 <sub>0.1%</sub>** | ▃█▄▆▃▂▂▃▄▅▆▃ |
 
 </details>
 

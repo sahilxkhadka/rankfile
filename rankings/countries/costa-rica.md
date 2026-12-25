@@ -2,7 +2,7 @@
 
 100 ranked out of 15,792 developers who list Costa Rica on GitHub. Entry needs about 51 followers. Updated 2026-12-25.
 
-5 of the 5 people checked so far published commits co-authored with Claude in the past year.
+6 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/jetm"><img src="https://avatars.githubusercontent.com/u/474838?s=48" width="24" height="24" alt=""></a> [jetm](https://github.com/jetm)<br><sub>Javier Tia</sub> | **849** | 5,823 | 33d | +116% | 434 | 74 | 1 | ▁▂▂▂▄▄▂▄▄▅▆█ |
 | 4 | <a href="https://github.com/salazarsebas"><img src="https://avatars.githubusercontent.com/u/112297389?s=48" width="24" height="24" alt=""></a> [salazarsebas](https://github.com/salazarsebas)<br><sub>Sebastián Salazar Solano</sub> | **837** | 5,344 | 18d | +232% | 577 | 84 | 2 | ▁▂▁▂▁▂▂▃▄▆█▆ |
 | 5 | <a href="https://github.com/xe-nvdk"><img src="https://avatars.githubusercontent.com/u/64545348?s=48" width="24" height="24" alt=""></a> [xe-nvdk](https://github.com/xe-nvdk)<br><sub>Ignacio Van Droogenbroeck</sub> | **830** | 4,492 | 55d | +216% | 135 | 88 | 81 <sub>3.3%</sub> | ▁▂▂▂▁▂▂▂▄▄▇█ |
-| 6 | <a href="https://github.com/Klerith"><img src="https://avatars.githubusercontent.com/u/3438503?s=48" width="24" height="24" alt=""></a> [Klerith](https://github.com/Klerith)<br><sub>Fernando Herrera</sub> | **807** | 750 | 0d | -41% | 2 | 15,671 | · | ▃▂▄▃▇▃▄▅█▄▄▃ |
+| 6 | <a href="https://github.com/Klerith"><img src="https://avatars.githubusercontent.com/u/3438503?s=48" width="24" height="24" alt=""></a> [Klerith](https://github.com/Klerith)<br><sub>Fernando Herrera</sub> | **807** | 750 | 0d | -41% | 2 | 15,671 | unclear | ▃▂▄▃▇▃▄▅█▄▄▃ |
 | 7 | <a href="https://github.com/fmontes"><img src="https://avatars.githubusercontent.com/u/751424?s=48" width="24" height="24" alt=""></a> [fmontes](https://github.com/fmontes)<br><sub>Freddy Montes</sub> | **792** | 1,685 | 0d | +14% | 108 | 261 | · | ▁▂▂▃▂▄▂▃▇▃█▃ |
 | 8 | <a href="https://github.com/morozov"><img src="https://avatars.githubusercontent.com/u/59683?s=48" width="24" height="24" alt=""></a> [morozov](https://github.com/morozov)<br><sub>Sergei Morozov</sub> | **792** | 4,919 | 151d | +16% | 95 | 106 | · | ▃▄▄▂▂▄▂█▃▆▆▃ |
 | 9 | <a href="https://github.com/1ec5"><img src="https://avatars.githubusercontent.com/u/1231218?s=48" width="24" height="24" alt=""></a> [1ec5](https://github.com/1ec5)<br><sub>Minh Nguyễn</sub> | **790** | 818 | 5d | +16% | 273 | 301 | · | ▄█▆▄▄▃▄▇▄▅█▅ |

@@ -2,7 +2,7 @@
 
 100 ranked out of 3,520 developers who list DR Congo on GitHub. Entry needs about 44 followers. Updated 2026-12-25.
 
-3 of the 5 people checked so far published commits co-authored with Claude in the past year.
+4 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/petercr"><img src="https://avatars.githubusercontent.com/u/26460352?s=48" width="24" height="24" alt=""></a> [petercr](https://github.com/petercr)<br><sub>Peter Cruckshank</sub> | **765** | 1,587 | 38d | +40% | 1 | 62 | 290 <sub>31.1%</sub> | ▁▁▂▂▂▂▃▆▇▇█▆ |
 | 4 | <a href="https://github.com/guillainbisimwa"><img src="https://avatars.githubusercontent.com/u/10418211?s=48" width="24" height="24" alt=""></a> [guillainbisimwa](https://github.com/guillainbisimwa)<br><sub>Guillain bisimwa</sub> | **689** | 1,286 | 0d | +121% | 3 | 229 | 0 | ▁▂▃▁▃▃▄▂▁▃▂█ |
 | 5 | <a href="https://github.com/oesukam"><img src="https://avatars.githubusercontent.com/u/17350127?s=48" width="24" height="24" alt=""></a> [oesukam](https://github.com/oesukam)<br><sub>Olivier M. Esuka</sub> | **686** | 316 | 1d | +175% | 0 | 105 | 0 | ▁▁▂▂▂▂▁▃▂▃█▂ |
-| 6 | <a href="https://github.com/atheon006"><img src="https://avatars.githubusercontent.com/u/271720845?s=48" width="24" height="24" alt=""></a> [atheon006](https://github.com/atheon006)<br><sub>𝕷</sub> | **682** | 1,046 | 5d | +166% | 30 | 74 | · | ▁▂▂▃▁▂▁▄▂▃▃█ |
+| 6 | <a href="https://github.com/atheon006"><img src="https://avatars.githubusercontent.com/u/271720845?s=48" width="24" height="24" alt=""></a> [atheon006](https://github.com/atheon006)<br><sub>𝕷</sub> | **682** | 1,046 | 5d | +166% | 30 | 74 | 172 <sub>17.6%</sub> | ▁▂▂▃▁▂▁▄▂▃▃█ |
 | 7 | <a href="https://github.com/Tresor-Kasenda"><img src="https://avatars.githubusercontent.com/u/34010260?s=48" width="24" height="24" alt=""></a> [Tresor-Kasenda](https://github.com/Tresor-Kasenda) | **669** | 422 | 19d | +39% | 1 | 47 | · | ▅▅▅▄▄▄▄▅███▆ |
 | 8 | <a href="https://github.com/yveskalume"><img src="https://avatars.githubusercontent.com/u/55670723?s=48" width="24" height="24" alt=""></a> [yveskalume](https://github.com/yveskalume)<br><sub>Yves Kalume</sub> | **664** | 216 | 5d | +7% | 3 | 250 | · | █▇▃▆▄▆▅▆▄▅▇▄ |
 | 9 | <a href="https://github.com/Johnkat-Mj"><img src="https://avatars.githubusercontent.com/u/59884686?s=48" width="24" height="24" alt=""></a> [Johnkat-Mj](https://github.com/Johnkat-Mj)<br><sub>Johnkat Mj</sub> | **652** | 248 | 4d | -28% | 0 | 69 | · | ▃▄▃▄▄█▅▄▅▄▄▃ |
@@ -150,8 +150,9 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/petercr"><img src="https://avatars.githubusercontent.com/u/26460352?s=48" width="24" height="24" alt=""></a> [petercr](https://github.com/petercr)<br><sub>Peter Cruckshank</sub> | **290 <sub>31.1%</sub>** | ▁▁▂▂▂▂▃▆▇▇█▆ |
-| 2 | <a href="https://github.com/NdekoCode"><img src="https://avatars.githubusercontent.com/u/85836702?s=48" width="24" height="24" alt=""></a> [NdekoCode](https://github.com/NdekoCode)<br><sub>Arick B</sub> | **129 <sub>1.9%</sub>** | ▁▁▁▁▁▁▂▁▁▂█▄ |
-| 3 | <a href="https://github.com/fordimalanda"><img src="https://avatars.githubusercontent.com/u/131183274?s=48" width="24" height="24" alt=""></a> [fordimalanda](https://github.com/fordimalanda)<br><sub>Fordi Malanda</sub> | **4 <sub>0.2%</sub>** | ▅▆▆▆▆▆▆▆▇▆█▇ |
+| 2 | <a href="https://github.com/atheon006"><img src="https://avatars.githubusercontent.com/u/271720845?s=48" width="24" height="24" alt=""></a> [atheon006](https://github.com/atheon006)<br><sub>𝕷</sub> | **172 <sub>17.6%</sub>** | ▁▂▂▃▁▂▁▄▂▃▃█ |
+| 3 | <a href="https://github.com/NdekoCode"><img src="https://avatars.githubusercontent.com/u/85836702?s=48" width="24" height="24" alt=""></a> [NdekoCode](https://github.com/NdekoCode)<br><sub>Arick B</sub> | **129 <sub>1.9%</sub>** | ▁▁▁▁▁▁▂▁▁▂█▄ |
+| 4 | <a href="https://github.com/fordimalanda"><img src="https://avatars.githubusercontent.com/u/131183274?s=48" width="24" height="24" alt=""></a> [fordimalanda](https://github.com/fordimalanda)<br><sub>Fordi Malanda</sub> | **4 <sub>0.2%</sub>** | ▅▆▆▆▆▆▆▆▇▆█▇ |
 
 </details>
 

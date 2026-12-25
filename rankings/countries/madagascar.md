@@ -2,7 +2,7 @@
 
 100 ranked out of 4,625 developers who list Madagascar on GitHub. Entry needs about 46 followers. Updated 2026-12-25.
 
-2 of the 5 people checked so far published commits co-authored with Claude in the past year.
+2 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/DavFilsDev"><img src="https://avatars.githubusercontent.com/u/167893149?s=48" width="24" height="24" alt=""></a> [DavFilsDev](https://github.com/DavFilsDev)<br><sub>F. Miharisoa David Fils RATIANDRAIBE</sub> | **807** | 3,305 | 0d | +20% | 8 | 626 | 0 | ▂▅▆█▄▇▅▃▄▄▆▂ |
 | 4 | <a href="https://github.com/Mathieu-bot"><img src="https://avatars.githubusercontent.com/u/199898191?s=48" width="24" height="24" alt=""></a> [Mathieu-bot](https://github.com/Mathieu-bot)<br><sub>Tafita Mathieu</sub> | **806** | 2,773 | 1d | +183% | 217 | 194 | 7 <sub>0.4%</sub> | ▂▃▂▄▃▃▃▂▃▂▇█ |
 | 5 | <a href="https://github.com/RivoLink"><img src="https://avatars.githubusercontent.com/u/18447177?s=48" width="24" height="24" alt=""></a> [RivoLink](https://github.com/RivoLink)<br><sub>Rivo Link</sub> | **779** | 1,019 | 4d | -63% | 36 | 66 | 0 | ▁▃▄██▇▅▅▃▂▂▂ |
-| 6 | <a href="https://github.com/tonymushah"><img src="https://avatars.githubusercontent.com/u/95529016?s=48" width="24" height="24" alt=""></a> [tonymushah](https://github.com/tonymushah)<br><sub>Dirk Tony</sub> | **748** | 5,771 | 0d | -55% | 8 | 62 | · | ▄▇▆█▆▂▂▂▂▂▂▁ |
+| 6 | <a href="https://github.com/tonymushah"><img src="https://avatars.githubusercontent.com/u/95529016?s=48" width="24" height="24" alt=""></a> [tonymushah](https://github.com/tonymushah)<br><sub>Dirk Tony</sub> | **748** | 5,771 | 0d | -55% | 8 | 62 | 0 | ▄▇▆█▆▂▂▂▂▂▂▁ |
 | 7 | <a href="https://github.com/GhosTHaise"><img src="https://avatars.githubusercontent.com/u/68249758?s=48" width="24" height="24" alt=""></a> [GhosTHaise](https://github.com/GhosTHaise)<br><sub>Fitiavana Sambatra</sub> | **711** | 564 | 370d | +231% | 1 | 210 | · | ▁▁▁▁▁▁▂▂▄▃▆█ |
 | 8 | <a href="https://github.com/gigasandwich"><img src="https://avatars.githubusercontent.com/u/155570344?s=48" width="24" height="24" alt=""></a> [gigasandwich](https://github.com/gigasandwich)<br><sub>Yvan Noah</sub> | **706** | 1,084 | 2d | +18% | 10 | 65 | · | ▂█▃▇▆▅▃▂█▅▆▄ |
 | 9 | <a href="https://github.com/GasyCoder"><img src="https://avatars.githubusercontent.com/u/34341565?s=48" width="24" height="24" alt=""></a> [GasyCoder](https://github.com/GasyCoder)<br><sub>BEZARA Florent</sub> | **703** | 1,935 | 18d | +321% | 0 | 67 | · | ▂▂▂▁▁▁▂▂▁█▃▃ |

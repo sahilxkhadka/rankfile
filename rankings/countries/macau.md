@@ -2,7 +2,7 @@
 
 100 ranked out of 1,454 developers who list Macau on GitHub. Entry needs about 18 followers. Updated 2026-12-25.
 
-2 of the 5 people checked so far published commits co-authored with Claude in the past year.
+3 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,12 +13,12 @@
 | 3 | <a href="https://github.com/sfcheung"><img src="https://avatars.githubusercontent.com/u/7019263?s=48" width="24" height="24" alt=""></a> [sfcheung](https://github.com/sfcheung)<br><sub>Shu Fai Cheung</sub> | **760** | 2,855 | 0d | -49% | 0 | 27 | 0 | ▂▅▅▄▅█▄▃▆▃▃▂ |
 | 4 | <a href="https://github.com/sou350121"><img src="https://avatars.githubusercontent.com/u/26254602?s=48" width="24" height="24" alt=""></a> [sou350121](https://github.com/sou350121)<br><sub>KenSou</sub> | **755** | 6,666 | 74d | +38% | 0 | 47 | 28 <sub>0.5%</sub> | ▅▄█▆▄▅▄▄▅▅▆▆ |
 | 5 | <a href="https://github.com/godbout"><img src="https://avatars.githubusercontent.com/u/121373?s=48" width="24" height="24" alt=""></a> [godbout](https://github.com/godbout)<br><sub>G.</sub> | **724** | 757 | 10d | +105% | 0 | 225 | 0 | ▃█▄▆▄▂▃▄▂▃▅▇ |
-| 6 | <a href="https://github.com/1595901624"><img src="https://avatars.githubusercontent.com/u/35366425?s=48" width="24" height="24" alt=""></a> [1595901624](https://github.com/1595901624)<br><sub>Cloris</sub> | **670** | 852 | 2d | -70% | 0 | 70 | · | ▄▃▃▅▅█▂▄▃▂▁▁ |
+| 6 | <a href="https://github.com/1595901624"><img src="https://avatars.githubusercontent.com/u/35366425?s=48" width="24" height="24" alt=""></a> [1595901624](https://github.com/1595901624)<br><sub>Cloris</sub> | **670** | 852 | 2d | -70% | 0 | 70 | 0 | ▄▃▃▅▅█▂▄▃▂▁▁ |
 | 7 | <a href="https://github.com/DoongLi"><img src="https://avatars.githubusercontent.com/u/86915071?s=48" width="24" height="24" alt=""></a> [DoongLi](https://github.com/DoongLi)<br><sub>Frankie Dong Li</sub> | **669** | 693 | 4d | +22% | 0 | 189 | · | ▄▆▄▆▄▅▄▃█▆▇▅ |
 | 8 | <a href="https://github.com/wahengchang"><img src="https://avatars.githubusercontent.com/u/5538753?s=48" width="24" height="24" alt=""></a> [wahengchang](https://github.com/wahengchang)<br><sub>peterchang</sub> | **640** | 1,106 | 11d | -6% | 3 | 96 | · | ▁▂▂█▂▃▁▁▅▁▃▄ |
 | 9 | <a href="https://github.com/mugpeng"><img src="https://avatars.githubusercontent.com/u/52995448?s=48" width="24" height="24" alt=""></a> [mugpeng](https://github.com/mugpeng)<br><sub>Peng</sub> | **630** | 3,040 | 0d | -23% | 0 | 68 | · | ▁▁▁▂▃▃▁▃█▃▆▂ |
 | 10 | <a href="https://github.com/yyyyyyounger"><img src="https://avatars.githubusercontent.com/u/55580370?s=48" width="24" height="24" alt=""></a> [yyyyyyounger](https://github.com/yyyyyyounger)<br><sub>Rookie, LIN</sub> | **627** | 1,789 | 32d | +42% | 0 | 20 | · | ▂▃▂▃▁▁▂█▃▃█▇ |
-| 11 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | · | ▂▂▂▁▂▂▂█▇▅▃▁ |
+| 11 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | 4 <sub>0.7%</sub> | ▂▂▂▁▂▂▂█▇▅▃▁ |
 | 12 | <a href="https://github.com/K4Lok"><img src="https://avatars.githubusercontent.com/u/82365010?s=48" width="24" height="24" alt=""></a> [K4Lok](https://github.com/K4Lok)<br><sub>KaLok Sam</sub> | **618** | 199 | 224d | +29% | 15 | 19 | · | ▁▂▂▂▃▄▄▅▇▅█▇ |
 | 13 | <a href="https://github.com/HaroldHuanrongLIU"><img src="https://avatars.githubusercontent.com/u/83053555?s=48" width="24" height="24" alt=""></a> [HaroldHuanrongLIU](https://github.com/HaroldHuanrongLIU) | **614** | 409 | 6d | +14% | 0 | 22 | · | ▁▄▇▃▄▃▆▇▄▆▅█ |
 | 14 | <a href="https://github.com/ygqygq2"><img src="https://avatars.githubusercontent.com/u/17672440?s=48" width="24" height="24" alt=""></a> [ygqygq2](https://github.com/ygqygq2)<br><sub>Chinge Yang</sub> | **595** | 582 | 0d | +522% | 0 | 29 | · | ▇▆▇▆▆▃▁▁▃▆██ |
@@ -151,6 +151,7 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/RyanKung"><img src="https://avatars.githubusercontent.com/u/662346?s=48" width="24" height="24" alt=""></a> [RyanKung](https://github.com/RyanKung)<br><sub>Elder Ryan</sub> | **1,734 <sub>28.1%</sub>** | ▁▁▁▁▁▁▁▁▂▇█▃ |
 | 2 | <a href="https://github.com/sou350121"><img src="https://avatars.githubusercontent.com/u/26254602?s=48" width="24" height="24" alt=""></a> [sou350121](https://github.com/sou350121)<br><sub>KenSou</sub> | **28 <sub>0.5%</sub>** | ▅▄█▆▄▅▄▄▅▅▆▆ |
+| 3 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **4 <sub>0.7%</sub>** | ▂▂▂▁▂▂▂█▇▅▃▁ |
 
 </details>
 

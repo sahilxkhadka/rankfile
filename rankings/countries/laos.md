@@ -2,7 +2,7 @@
 
 100 ranked out of 720 developers who list Laos on GitHub. Entry needs about 5 followers. Updated 2026-12-25.
 
-2 of the 5 people checked so far published commits co-authored with Claude in the past year.
+3 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | 4 <sub>0.7%</sub> | ▂▂▂▁▂▂▂█▇▅▃▁ |
 | 4 | <a href="https://github.com/huevangxp"><img src="https://avatars.githubusercontent.com/u/58817289?s=48" width="24" height="24" alt=""></a> [huevangxp](https://github.com/huevangxp)<br><sub>Hue Vang</sub> | **595** | 2,681 | 5d | +35% | 0 | 21 | 10 <sub>0.4%</sub> | ▄▅▄▅▆█▅▄▄▆█▂ |
 | 5 | <a href="https://github.com/Xaypanya"><img src="https://avatars.githubusercontent.com/u/67275080?s=48" width="24" height="24" alt=""></a> [Xaypanya](https://github.com/Xaypanya)<br><sub> Xaypanya Phongsa </sub> | **577** | 56 | 3d | -76% | 3 | 173 | 0 | ▂▂▂▂▃█▅▃▄▁▂▂ |
-| 6 | <a href="https://github.com/tyecode"><img src="https://avatars.githubusercontent.com/u/102734704?s=48" width="24" height="24" alt=""></a> [tyecode](https://github.com/tyecode)<br><sub>Sengphachanh CHANTHAVONG</sub> | **559** | 614 | 16d | -40% | 0 | 8 | · | ▆▆▆█▆▅▅▅▅▃▄▃ |
+| 6 | <a href="https://github.com/tyecode"><img src="https://avatars.githubusercontent.com/u/102734704?s=48" width="24" height="24" alt=""></a> [tyecode](https://github.com/tyecode)<br><sub>Sengphachanh CHANTHAVONG</sub> | **559** | 614 | 16d | -40% | 0 | 8 | 36 <sub>5.6%</sub> | ▆▆▆█▆▅▅▅▅▃▄▃ |
 | 7 | <a href="https://github.com/bobby-sills"><img src="https://avatars.githubusercontent.com/u/76852105?s=48" width="24" height="24" alt=""></a> [bobby-sills](https://github.com/bobby-sills)<br><sub>Bobby Sills</sub> | **522** | 966 | 0d | +14% | 0 | 21 | · | ▂▂▂▁█▅▂▃▂▂▃▂ |
 | 8 | <a href="https://github.com/khatthaphone"><img src="https://avatars.githubusercontent.com/u/8247636?s=48" width="24" height="24" alt=""></a> [khatthaphone](https://github.com/khatthaphone)<br><sub>Khatthaphone Sengvilai</sub> | **477** | 82 | 4d | -11% | 0 | 23 | · | ▂▂▂▃▄▅▆█▇▇█▅ |
 | 9 | <a href="https://github.com/tibeemts"><img src="https://avatars.githubusercontent.com/u/72777657?s=48" width="24" height="24" alt=""></a> [tibeemts](https://github.com/tibeemts)<br><sub>Tibee Bouasavanh</sub> | **462** | 157 | 0d | -4% | 0 | 5 | · | ▂▃▁▂▂▇▇▄▂▂█▁ |
@@ -149,8 +149,9 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/huevangxp"><img src="https://avatars.githubusercontent.com/u/58817289?s=48" width="24" height="24" alt=""></a> [huevangxp](https://github.com/huevangxp)<br><sub>Hue Vang</sub> | **10 <sub>0.4%</sub>** | ▄▅▄▅▆█▅▄▄▆█▂ |
-| 2 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **4 <sub>0.7%</sub>** | ▂▂▂▁▂▂▂█▇▅▃▁ |
+| 1 | <a href="https://github.com/tyecode"><img src="https://avatars.githubusercontent.com/u/102734704?s=48" width="24" height="24" alt=""></a> [tyecode](https://github.com/tyecode)<br><sub>Sengphachanh CHANTHAVONG</sub> | **36 <sub>5.6%</sub>** | ▆▆▆█▆▅▅▅▅▃▄▃ |
+| 2 | <a href="https://github.com/huevangxp"><img src="https://avatars.githubusercontent.com/u/58817289?s=48" width="24" height="24" alt=""></a> [huevangxp](https://github.com/huevangxp)<br><sub>Hue Vang</sub> | **10 <sub>0.4%</sub>** | ▄▅▄▅▆█▅▄▄▆█▂ |
+| 3 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **4 <sub>0.7%</sub>** | ▂▂▂▁▂▂▂█▇▅▃▁ |
 
 </details>
 

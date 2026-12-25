@@ -2,7 +2,7 @@
 
 100 ranked out of 21,464 developers who list Uzbekistan on GitHub. Entry needs about 122 followers. Updated 2026-12-25.
 
-4 of the 4 people checked so far published commits co-authored with Claude in the past year.
+4 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/smixs"><img src="https://avatars.githubusercontent.com/u/32239508?s=48" width="24" height="24" alt=""></a> [smixs](https://github.com/smixs)<br><sub>serge shima</sub> | **757** | 5,676 | 0d | -21% | 9 | 358 | 204 <sub>1.3%</sub> | ▁▁▁▁▁▃▃█▆▆▄▄ |
 | 3 | <a href="https://github.com/ismoilovdevml"><img src="https://avatars.githubusercontent.com/u/107093598?s=48" width="24" height="24" alt=""></a> [ismoilovdevml](https://github.com/ismoilovdevml)<br><sub>Otabek Ismoilov</sub> | **715** | 3,522 | 45d | +118% | 3 | 218 | 30 <sub>1%</sub> | ▁▂▁▁▁▁▂▃▄▂█▅ |
 | 4 | <a href="https://github.com/AHEKOT"><img src="https://avatars.githubusercontent.com/u/119136212?s=48" width="24" height="24" alt=""></a> [AHEKOT](https://github.com/AHEKOT)<br><sub>MiuProject</sub> | **646** | 757 | 0d | +156% | 2 | 123 | 1 <sub>0.1%</sub> | ▃▃▁▃▂█▂▂▂▅▄▃ |
-| 5 | <a href="https://github.com/abbosch1k"><img src="https://avatars.githubusercontent.com/u/205307435?s=48" width="24" height="24" alt=""></a> [abbosch1k](https://github.com/abbosch1k)<br><sub>tasher</sub> | **644** | 2,961 | 0d | -48% | 0 | 160 | · | ▄█▆▇▅▇▆▆▅▄▅▁ |
+| 5 | <a href="https://github.com/abbosch1k"><img src="https://avatars.githubusercontent.com/u/205307435?s=48" width="24" height="24" alt=""></a> [abbosch1k](https://github.com/abbosch1k)<br><sub>tasher</sub> | **644** | 2,961 | 0d | -48% | 0 | 160 | 0 | ▄█▆▇▅▇▆▆▅▄▅▁ |
 | 6 | <a href="https://github.com/aislam23"><img src="https://avatars.githubusercontent.com/u/20300261?s=48" width="24" height="24" alt=""></a> [aislam23](https://github.com/aislam23)<br><sub>Artem Islamov</sub> | **621** | 212 | 61d | +18% | 0 | 182 | · | ▁▂▂▂▂▃▃▄█▆▆▅ |
 | 7 | <a href="https://github.com/azamjonbro"><img src="https://avatars.githubusercontent.com/u/110798985?s=48" width="24" height="24" alt=""></a> [azamjonbro](https://github.com/azamjonbro)<br><sub>Azamjon Abdullayev</sub> | **614** | 1,677 | 0d | -93% | 7 | 127 | · | ▂▂▁▃▁▂▅▄█▁▁▁ |
 | 8 | <a href="https://github.com/Fayzimurod"><img src="https://avatars.githubusercontent.com/u/194051402?s=48" width="24" height="24" alt=""></a> [Fayzimurod](https://github.com/Fayzimurod)<br><sub>Dodgy</sub> | **612** | 6,361 | 2d | +29% | 0 | 191 | · | ▁█▁▁▁▁▁▁▁▁▁▁ |

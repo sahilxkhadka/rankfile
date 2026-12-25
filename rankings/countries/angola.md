@@ -2,7 +2,7 @@
 
 100 ranked out of 6,346 developers who list Angola on GitHub. Entry needs about 52 followers. Updated 2026-12-25.
 
-2 of the 5 people checked so far published commits co-authored with Claude in the past year.
+2 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/Adyllsxn"><img src="https://avatars.githubusercontent.com/u/193728652?s=48" width="24" height="24" alt=""></a> [Adyllsxn](https://github.com/Adyllsxn)<br><sub>Domingos Nascimento</sub> | **714** | 540 | 2d | -6% | 0 | 286 | 0 | ▂▁▁▃▅█▆█▅▆▇▅ |
 | 4 | <a href="https://github.com/manuelbento19"><img src="https://avatars.githubusercontent.com/u/65732773?s=48" width="24" height="24" alt=""></a> [manuelbento19](https://github.com/manuelbento19)<br><sub>Manuel Bento</sub> | **630** | 375 | 0d | -20% | 1 | 61 | 0 | ▃▄▅▄▃▃▂▄█▄▄▃ |
 | 5 | <a href="https://github.com/jedin01"><img src="https://avatars.githubusercontent.com/u/147453866?s=48" width="24" height="24" alt=""></a> [jedin01](https://github.com/jedin01)<br><sub>Abner Lourenço</sub> | **608** | 417 | 0d | +1,329% | 1 | 55 | 2 <sub>0.8%</sub> | ▂▂▁▁▁▂▁▂▁█▇█ |
-| 6 | <a href="https://github.com/Keybachira"><img src="https://avatars.githubusercontent.com/u/189608125?s=48" width="24" height="24" alt=""></a> [Keybachira](https://github.com/Keybachira)<br><sub>Aquiles&#95;Bachira</sub> | **601** | 5,662 | 11d | +1,885% | 1 | 55 | · | ▁▁▁▁▁▁▁▁▁▁█▅ |
+| 6 | <a href="https://github.com/Keybachira"><img src="https://avatars.githubusercontent.com/u/189608125?s=48" width="24" height="24" alt=""></a> [Keybachira](https://github.com/Keybachira)<br><sub>Aquiles&#95;Bachira</sub> | **601** | 5,662 | 11d | +1,885% | 1 | 55 | 0 | ▁▁▁▁▁▁▁▁▁▁█▅ |
 | 7 | <a href="https://github.com/CesaltinoFelix"><img src="https://avatars.githubusercontent.com/u/65049617?s=48" width="24" height="24" alt=""></a> [CesaltinoFelix](https://github.com/CesaltinoFelix)<br><sub>Cesaltino Félix</sub> | **573** | 154 | 11d | +47% | 0 | 97 | · | ▃▃▂▂▁▂▃▄▄▂▄█ |
 | 8 | <a href="https://github.com/ithustle"><img src="https://avatars.githubusercontent.com/u/5114680?s=48" width="24" height="24" alt=""></a> [ithustle](https://github.com/ithustle)<br><sub>Célio Garcia</sub> | **570** | 116 | 12d | +157% | 0 | 63 | · | ▁▂▂▃▂▄▃▃▁▃█▅ |
 | 9 | <a href="https://github.com/efeeseao"><img src="https://avatars.githubusercontent.com/u/39916301?s=48" width="24" height="24" alt=""></a> [efeeseao](https://github.com/efeeseao)<br><sub>Fernando dos Santos</sub> | **550** | 368 | 4d | +215% | 0 | 78 | · | ▁▁▂▃▂▂▁▁▃▃▂█ |

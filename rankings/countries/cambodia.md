@@ -2,7 +2,7 @@
 
 100 ranked out of 7,455 developers who list Cambodia on GitHub. Entry needs about 44 followers. Updated 2026-12-25.
 
-4 of the 5 people checked so far published commits co-authored with Claude in the past year.
+4 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/invisal"><img src="https://avatars.githubusercontent.com/u/4539653?s=48" width="24" height="24" alt=""></a> [invisal](https://github.com/invisal)<br><sub>Visal .In</sub> | **765** | 1,025 | 7d | +324% | 13 | 374 | 401 <sub>46.4%</sub> | ▁▂▂▁▂▁▂▂▂█▂▄ |
 | 4 | <a href="https://github.com/theachoem"><img src="https://avatars.githubusercontent.com/u/29684683?s=48" width="24" height="24" alt=""></a> [theachoem](https://github.com/theachoem)<br><sub>Thea Choem</sub> | **752** | 552 | 5d | +32% | 8 | 144 | 110 <sub>13.2%</sub> | ▄▅▄▅▃▆▅▅█▆█▇ |
 | 5 | <a href="https://github.com/cbrunnkvist"><img src="https://avatars.githubusercontent.com/u/34006?s=48" width="24" height="24" alt=""></a> [cbrunnkvist](https://github.com/cbrunnkvist)<br><sub>Conny Brunnkvist</sub> | **731** | 2,977 | 1d | 0% | 3 | 61 | 8 <sub>0.3%</sub> | ▂▄▇▅█▄▁▅▅▅▄▁ |
-| 6 | <a href="https://github.com/sublimator"><img src="https://avatars.githubusercontent.com/u/525211?s=48" width="24" height="24" alt=""></a> [sublimator](https://github.com/sublimator)<br><sub>Niq Dudfield</sub> | **725** | 2,537 | 0d | +84% | 25 | 166 | · | ▁▁▁▂▁▁▁▃▃▂█▂ |
+| 6 | <a href="https://github.com/sublimator"><img src="https://avatars.githubusercontent.com/u/525211?s=48" width="24" height="24" alt=""></a> [sublimator](https://github.com/sublimator)<br><sub>Niq Dudfield</sub> | **725** | 2,537 | 0d | +84% | 25 | 166 | 0 | ▁▁▁▂▁▁▁▃▃▂█▂ |
 | 7 | <a href="https://github.com/seanghay"><img src="https://avatars.githubusercontent.com/u/15277233?s=48" width="24" height="24" alt=""></a> [seanghay](https://github.com/seanghay)<br><sub>Seanghay Yath</sub> | **723** | 598 | 11d | -32% | 7 | 410 | · | ▄▃▃▆█▄▅▆▆▂▆▄ |
 | 8 | <a href="https://github.com/KimangKhenng"><img src="https://avatars.githubusercontent.com/u/27796486?s=48" width="24" height="24" alt=""></a> [KimangKhenng](https://github.com/KimangKhenng)<br><sub>Kheang Kimang</sub> | **701** | 487 | 15d | +132% | 11 | 271 | · | ▃▄▃▄▃▂▂▃▅█▆▄ |
 | 9 | <a href="https://github.com/rithythul"><img src="https://avatars.githubusercontent.com/u/5461492?s=48" width="24" height="24" alt=""></a> [rithythul](https://github.com/rithythul) | **687** | 3,277 | 6d | -30% | 7 | 69 | · | ▁▂▃▂▂▃▂▅█▆▂▄ |

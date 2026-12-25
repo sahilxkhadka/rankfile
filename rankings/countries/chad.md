@@ -2,7 +2,7 @@
 
 100 ranked out of 352 developers who list Chad on GitHub. Entry needs about 3 followers. Updated 2026-12-25.
 
-1 of the 5 people checked so far published commits co-authored with Claude in the past year.
+1 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/fardin33"><img src="https://avatars.githubusercontent.com/u/144698964?s=48" width="24" height="24" alt=""></a> [fardin33](https://github.com/fardin33)<br><sub>Fardin Hassan Jihad</sub> | **474** | 308 | 1d | +2% | 0 | 5 | 0 | ▃▅▆█▆▄▂▁▅▃▃▃ |
 | 4 | <a href="https://github.com/Helionux"><img src="https://avatars.githubusercontent.com/u/161780751?s=48" width="24" height="24" alt=""></a> [Helionux](https://github.com/Helionux)<br><sub>Deoule-Allah Madjitoloum Heliodore</sub> | **441** | 179 | 7d | +43% | 0 | 224 | 0 | ▃▇▄█▆█▇▁▁▁▆▅ |
 | 5 | <a href="https://github.com/cherifissa"><img src="https://avatars.githubusercontent.com/u/86322317?s=48" width="24" height="24" alt=""></a> [cherifissa](https://github.com/cherifissa)<br><sub>Mahamt cherif issa</sub> | **279** | 26 | 0d | +129% | 0 | 6 | 0 | ▁▃▁▄▁▁▁▂▅▆█▃ |
-| 6 | <a href="https://github.com/Abdelkerim516"><img src="https://avatars.githubusercontent.com/u/165716982?s=48" width="24" height="24" alt=""></a> [Abdelkerim516](https://github.com/Abdelkerim516)<br><sub>ABDEL&#95;ABBO</sub> | **277** | 42 | 0d | -8% | 0 | 124 | · | ▅█▃▃▆▂▁▅▅▁▆▂ |
+| 6 | <a href="https://github.com/Abdelkerim516"><img src="https://avatars.githubusercontent.com/u/165716982?s=48" width="24" height="24" alt=""></a> [Abdelkerim516](https://github.com/Abdelkerim516)<br><sub>ABDEL&#95;ABBO</sub> | **277** | 42 | 0d | -8% | 0 | 124 | 0 | ▅█▃▃▆▂▁▅▅▁▆▂ |
 | 7 | <a href="https://github.com/Wusa01"><img src="https://avatars.githubusercontent.com/u/252774550?s=48" width="24" height="24" alt=""></a> [Wusa01](https://github.com/Wusa01)<br><sub>MAHAMAT HAMID</sub> | **269** | 148 | 0d | -39% | 1 | 5 | · | ▁▁▁▁▁▁█▄▄▂▄▃ |
 | 8 | <a href="https://github.com/MAHAMAT-AHMAT"><img src="https://avatars.githubusercontent.com/u/132169638?s=48" width="24" height="24" alt=""></a> [MAHAMAT-AHMAT](https://github.com/MAHAMAT-AHMAT)<br><sub>Abou Zenab</sub> | **259** | 118 | 0d | +4% | 3 | 4 | · | ▆▁▇▁▁█▁▁▁▁▁▁ |
 | 9 | <a href="https://github.com/steveyandev"><img src="https://avatars.githubusercontent.com/u/142183898?s=48" width="24" height="24" alt=""></a> [steveyandev](https://github.com/steveyandev)<br><sub>Steve Yanyara</sub> | **259** | 45 | 0d | +15% | 0 | 4 | · | ▁▁▁▂▅▃▄▃▃█▁▂ |

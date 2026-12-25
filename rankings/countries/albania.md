@@ -2,7 +2,7 @@
 
 100 ranked out of 2,892 developers who list Albania on GitHub. Entry needs about 23 followers. Updated 2026-12-25.
 
-5 of the 5 people checked so far published commits co-authored with Claude in the past year.
+6 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/orgito1015"><img src="https://avatars.githubusercontent.com/u/86354243?s=48" width="24" height="24" alt=""></a> [orgito1015](https://github.com/orgito1015)<br><sub>PR0F3550R1</sub> | **741** | 953 | 2d | +10% | 77 | 88 | 13 <sub>2.4%</sub> | ▄█▅▆▃▂▁▁▂▁▂▁ |
 | 4 | <a href="https://github.com/AnXh3L0"><img src="https://avatars.githubusercontent.com/u/25004151?s=48" width="24" height="24" alt=""></a> [AnXh3L0](https://github.com/AnXh3L0)<br><sub>Anxhelo Lushka</sub> | **715** | 740 | 0d | +232% | 62 | 163 | 4 <sub>0.7%</sub> | ▁▁▁▁▁▃▂▂▄▄█▇ |
 | 5 | <a href="https://github.com/kostandinang"><img src="https://avatars.githubusercontent.com/u/3462436?s=48" width="24" height="24" alt=""></a> [kostandinang](https://github.com/kostandinang)<br><sub>Kostandin Angjellari</sub> | **710** | 860 | 0d | +41% | 135 | 38 | 127 <sub>36.8%</sub> | ▂▂▅█▂▂▂▁▂▂▂▂ |
-| 6 | <a href="https://github.com/flakerimi"><img src="https://avatars.githubusercontent.com/u/871482?s=48" width="24" height="24" alt=""></a> [flakerimi](https://github.com/flakerimi)<br><sub>Flakerim Ismani</sub> | **691** | 5,677 | 43d | +189% | 0 | 38 | · | ▁▂▂▂▂▂▁▃▅▆██ |
+| 6 | <a href="https://github.com/flakerimi"><img src="https://avatars.githubusercontent.com/u/871482?s=48" width="24" height="24" alt=""></a> [flakerimi](https://github.com/flakerimi)<br><sub>Flakerim Ismani</sub> | **691** | 5,677 | 43d | +189% | 0 | 38 | 60 <sub>2.8%</sub> | ▁▂▂▂▂▂▁▃▅▆██ |
 | 7 | <a href="https://github.com/hisuic"><img src="https://avatars.githubusercontent.com/u/130957043?s=48" width="24" height="24" alt=""></a> [hisuic](https://github.com/hisuic) | **672** | 1,446 | 232d | -26% | 0 | 24 | · | ▁▂▂▁▂▅▄▆█▅▅▄ |
 | 8 | <a href="https://github.com/ilirhushi"><img src="https://avatars.githubusercontent.com/u/10850562?s=48" width="24" height="24" alt=""></a> [ilirhushi](https://github.com/ilirhushi)<br><sub>Ilir  Hushi</sub> | **658** | 415 | 4d | +22% | 0 | 45 | · | ▂▃▃▅▄▃▅▄█▅▇█ |
 | 9 | <a href="https://github.com/fadion"><img src="https://avatars.githubusercontent.com/u/374519?s=48" width="24" height="24" alt=""></a> [fadion](https://github.com/fadion)<br><sub>Fadion Dashi</sub> | **653** | 9,496 | 8d | +132% | 0 | 66 | · | ▁▁▁▁▁▁▁▃▇▆█▇ |
@@ -150,10 +150,11 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/kostandinang"><img src="https://avatars.githubusercontent.com/u/3462436?s=48" width="24" height="24" alt=""></a> [kostandinang](https://github.com/kostandinang)<br><sub>Kostandin Angjellari</sub> | **127 <sub>36.8%</sub>** | ▂▂▅█▂▂▂▁▂▂▂▂ |
-| 2 | <a href="https://github.com/okanerturan"><img src="https://avatars.githubusercontent.com/u/59735073?s=48" width="24" height="24" alt=""></a> [okanerturan](https://github.com/okanerturan)<br><sub>Okan Erturan</sub> | **58 <sub>3.2%</sub>** | ▁▁▂▂▅▄▄▄▄▃▅█ |
-| 3 | <a href="https://github.com/selimaj-dev"><img src="https://avatars.githubusercontent.com/u/103524696?s=48" width="24" height="24" alt=""></a> [selimaj-dev](https://github.com/selimaj-dev)<br><sub>Klesti Selimaj</sub> | **28 <sub>0.9%</sub>** | ▃█▅▆▆▅▄▄▃▁▁▂ |
-| 4 | <a href="https://github.com/orgito1015"><img src="https://avatars.githubusercontent.com/u/86354243?s=48" width="24" height="24" alt=""></a> [orgito1015](https://github.com/orgito1015)<br><sub>PR0F3550R1</sub> | **13 <sub>2.4%</sub>** | ▄█▅▆▃▂▁▁▂▁▂▁ |
-| 5 | <a href="https://github.com/AnXh3L0"><img src="https://avatars.githubusercontent.com/u/25004151?s=48" width="24" height="24" alt=""></a> [AnXh3L0](https://github.com/AnXh3L0)<br><sub>Anxhelo Lushka</sub> | **4 <sub>0.7%</sub>** | ▁▁▁▁▁▃▂▂▄▄█▇ |
+| 2 | <a href="https://github.com/flakerimi"><img src="https://avatars.githubusercontent.com/u/871482?s=48" width="24" height="24" alt=""></a> [flakerimi](https://github.com/flakerimi)<br><sub>Flakerim Ismani</sub> | **60 <sub>2.8%</sub>** | ▁▂▂▂▂▂▁▃▅▆██ |
+| 3 | <a href="https://github.com/okanerturan"><img src="https://avatars.githubusercontent.com/u/59735073?s=48" width="24" height="24" alt=""></a> [okanerturan](https://github.com/okanerturan)<br><sub>Okan Erturan</sub> | **58 <sub>3.2%</sub>** | ▁▁▂▂▅▄▄▄▄▃▅█ |
+| 4 | <a href="https://github.com/selimaj-dev"><img src="https://avatars.githubusercontent.com/u/103524696?s=48" width="24" height="24" alt=""></a> [selimaj-dev](https://github.com/selimaj-dev)<br><sub>Klesti Selimaj</sub> | **28 <sub>0.9%</sub>** | ▃█▅▆▆▅▄▄▃▁▁▂ |
+| 5 | <a href="https://github.com/orgito1015"><img src="https://avatars.githubusercontent.com/u/86354243?s=48" width="24" height="24" alt=""></a> [orgito1015](https://github.com/orgito1015)<br><sub>PR0F3550R1</sub> | **13 <sub>2.4%</sub>** | ▄█▅▆▃▂▁▁▂▁▂▁ |
+| 6 | <a href="https://github.com/AnXh3L0"><img src="https://avatars.githubusercontent.com/u/25004151?s=48" width="24" height="24" alt=""></a> [AnXh3L0](https://github.com/AnXh3L0)<br><sub>Anxhelo Lushka</sub> | **4 <sub>0.7%</sub>** | ▁▁▁▁▁▃▂▂▄▄█▇ |
 
 </details>
 
