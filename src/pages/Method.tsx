@@ -26,7 +26,7 @@ export default function Method() {
       <p>GitHub's commit search also finds copies of a commit in other people's repositories. So the count never goes above the person's own commits, and we mark it unclear and leave it off the Claude board when copies outnumber them five to one.</p>
       <p>The count misses private work, commits where the line was removed, and code from Claude that was committed by hand.</p>
       <h2>Momentum and streaks</h2>
-      <p>Momentum compares the last 90 days with the 90 before. A current streak survives an empty today, because today isn't over yet.</p>
+      <p>Momentum compares the last 13 full weeks with the 13 before. Each week counts up to 100 contributions, so a script can't fake a surge. A current streak survives an empty today, because today isn't over yet.</p>
       <h2>What this can't see</h2>
       <p>Location is free text, so some people are missed and some land in the wrong country. GitHub can't list people by contributions, so someone with few followers is missing until they add themselves. Private contributions are shown but never ranked.</p>
       <h2 id="join">Not on the list?</h2>

@@ -2,8 +2,8 @@
 // Refreshes data/countries, stalest country first, until the time budget is spent.
 //   GITHUB_TOKEN=... node scripts/collect.mjs --minutes 20 [--only nepal,india]
 import { GitHub, OutOfTime } from './lib/github.mjs';
-import { homeOf, toRow } from './lib/metrics.mjs';
-import { countries, guests, isOptedOut, loadCountry, saveCountry, settings } from './lib/store.mjs';
+import { toRow } from './lib/metrics.mjs';
+import { byScore, countries, guests, isListed, isOptedOut, loadCountry, places, saveCountry, settings } from './lib/store.mjs';
 
 const args = Object.fromEntries(process.argv.slice(2).join(' ').split('--').filter(Boolean).map((a) => a.trim().split(/[ =]/)));
 const minutes = Number(args.minutes ?? 20);
@@ -45,7 +45,7 @@ async function loadGuests() {
   for (const login of guests.filter((g) => !isOptedOut(g))) {
     try {
       const { user } = await github.graphql(GUEST, { login });
-      const slug = homeOf(user.location ?? '', countries);
+      const slug = places.homeOf(user.location ?? '');
       if (slug) byCountry.set(slug, [...(byCountry.get(slug) ?? []), { ...toRow(user), guest: true }]);
       else console.log(`Guest ${login}: their location ("${user.location ?? ''}") doesn't name exactly one country`);
     } catch (error) {
@@ -67,7 +67,9 @@ async function collectCountry(country, visitors = []) {
   let size = settings.pageSize;
   let smallUntil = 0;
   let skipped = 0;
-  while (seen < settings.candidatesPerCountry) {
+  const wanted = settings.candidatesPerCountry;
+  // Some people get turned away because they live somewhere else, so look a little further.
+  while (rows.length < wanted && seen < wanted * 2) {
     if (github.timeLeft < 5000) throw new OutOfTime();
     let page;
     try {
@@ -87,7 +89,9 @@ async function collectCountry(country, visitors = []) {
     seen += size;
     for (const node of page.nodes ?? []) {
       // Followers change while we page through, so someone can turn up on two pages.
-      if (node?.login && !isOptedOut(node.login) && !rows.some((r) => r.login === node.login)) rows.push(toRow(node));
+      if (!node?.login || rows.length >= wanted || rows.some((r) => r.login === node.login)) continue;
+      const row = toRow(node);
+      if (isListed(row, country.slug)) rows.push(row);
     }
     if (!page.pageInfo.hasNextPage) break;
     after = page.pageInfo.endCursor;
@@ -96,7 +100,7 @@ async function collectCountry(country, visitors = []) {
   if (rows.length === 0) throw new Error('no one found');
   const entryFollowers = Math.min(...rows.map((r) => r.followers));
   rows.push(...visitors.filter((v) => !rows.some((r) => r.login === v.login)));
-  rows.sort((a, b) => b.score - a.score || a.login.localeCompare(b.login));
+  rows.sort(byScore);
   for (const row of rows) {
     const old = known.get(row.login);
     if (old?.claude) row.claude = old.claude;

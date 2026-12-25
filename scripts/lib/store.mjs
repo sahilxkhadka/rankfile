@@ -2,11 +2,14 @@ import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, renameSync, writeFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { derive } from './metrics.mjs';
+import { placeFinder } from './places.mjs';
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const read = (path, fallback) => (existsSync(join(ROOT, path)) ? JSON.parse(readFileSync(join(ROOT, path), 'utf8')) : fallback);
 
 export const countries = read('config/countries.json');
+export const places = placeFinder(countries);
 export const settings = read('config/settings.json');
 /** People who asked to be ranked although they aren't among their country's most-followed. */
 export const guests = read('config/guests.json', []);
@@ -16,7 +19,16 @@ const optedOut = new Set(read('config/opt-out.json', []));
 export const optOutHash = (login) => createHash('sha256').update(`wander-gitrank-${login.toLowerCase()}`).digest('hex');
 export const isOptedOut = (login) => optedOut.has(optOutHash(login));
 
-export const loadCountry = (slug) => read(`data/countries/${slug}.json`, null);
+/** Whether someone may appear in a country's ranking. */
+export const isListed = (user, slug) => !isOptedOut(user.login) && places.belongs(user.location, slug);
+
+export const byScore = (a, b) => b.score - a.score || a.login.localeCompare(b.login);
+
+/** The last good ranking, or null. Filtered here too, so a new rule or opt-out counts at once. */
+export function loadCountry(slug) {
+  const data = read(`data/countries/${slug}.json`, null);
+  return data && { ...data, users: data.users.filter((user) => isListed(user, slug)).map(derive).sort(byScore) };
+}
 
 /** Why a fresh result can't replace the published one, or null when it can. */
 export function problemWith(data, before) {
@@ -46,11 +58,11 @@ export function write(path, text) {
   renameSync(`${full}.tmp`, full);
 }
 
-/** Every loaded country, with opted-out people removed. */
+/** Every collected country. */
 export function loadAll() {
   return countries.flatMap((country) => {
     const data = loadCountry(country.slug);
-    return data ? [{ ...country, ...data, users: data.users.filter((u) => !isOptedOut(u.login)) }] : [];
+    return data ? [{ ...country, ...data }] : [];
   });
 }
 

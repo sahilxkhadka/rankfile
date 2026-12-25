@@ -2,7 +2,7 @@
 
 Everything comes from GitHub's public API and covers the past year.
 
-1. For each country, take the most-followed people whose profile location names the country or one of its cities (`config/countries.json`). `config/settings.json` sets how many.
+1. For each country, take the most-followed people whose profile location names the country or one of its cities (`config/countries.json`). `config/settings.json` sets how many. GitHub's search also returns "Guadalajara, Spain" for Mexico, so anyone whose location clearly names another country is left out (`scripts/lib/places.mjs`). Someone who names two countries is ranked in both.
 2. Read each person's contribution calendar, reviews, pull requests, followers and repositories.
 3. Rank them.
 
@@ -30,7 +30,7 @@ The search allows 30 requests a minute, so each refresh checks as many people as
 
 ## Momentum and streaks
 
-Momentum compares the last 90 days with the 90 before: `(recent - before) / (before + 50)`. The 50 keeps a jump from 1 to 10 from reading as 900%. A current streak survives an empty today, because today isn't over yet.
+Momentum compares the last 13 full weeks with the 13 before: `(recent - before) / (before + 50)`. The 50 keeps a jump from 1 to 10 from reading as 900%. Each week counts up to 100 contributions, so a script that commits in bulk can't fake a surge. The momentum board lists people with at least 100 in the earlier 13 weeks. A current streak survives an empty today, because today isn't over yet. GitHub shows one year, so the longest streak we can see is "365+".
 
 ## What this can't see
 

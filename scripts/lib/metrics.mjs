@@ -39,12 +39,34 @@ export function streaks(days) {
 
 const sum = (list) => list.reduce((a, b) => a + b, 0);
 
-/** Last 90 days against the 90 before, in percent. The +50 keeps tiny counts from exploding. */
-export function momentum(days) {
-  const recent = sum(days.slice(-90));
-  const before = sum(days.slice(-180, -90));
-  return Math.round(((recent - before) / (before + 50)) * 100);
+/**
+ * Contributions in 13 full weeks, `back` quarters ago; the last entry is this unfinished week.
+ * A week counts up to 100, so bulk commits by a script can't fake a surge.
+ */
+const quarter = (weeks, back) => sum(weeks.slice(0, -1).reverse().slice(13 * back, 13 * (back + 1)).map((n) => Math.min(n, 100)));
+
+/** The last 13 weeks against the 13 before, in percent. The +50 keeps tiny counts from exploding. */
+export function momentum(weeks) {
+  const before = quarter(weeks, 1);
+  return Math.round(((quarter(weeks, 0) - before) / (before + 50)) * 100);
 }
+
+/** Everything that follows from the stored numbers, so a better formula counts at once for everyone. */
+export function derive(row) {
+  const user = {
+    ...row,
+    // The calendar rounds up to whole weeks, so it can show a little over a year.
+    activeDays: Math.min(row.activeDays, 365),
+    streak: Math.min(row.streak, 365),
+    longestStreak: Math.min(row.longestStreak, 365),
+    momentum: momentum(row.weeks),
+  };
+  user.score = wanderScore(user);
+  return user;
+}
+
+/** GitHub's calendar ends after a year, and so does what we know about a streak. */
+export const streakDays = (days) => (days >= 365 ? '365+' : String(days));
 
 export function parseCalendar(calendar) {
   const flat = calendar.weeks.flatMap((week) => week.contributionDays);
@@ -59,7 +81,6 @@ export function parseCalendar(calendar) {
     activeDays: days.slice(-365).filter((count) => count > 0).length,
     streak: current,
     longestStreak: longest,
-    momentum: momentum(days),
   };
 }
 
@@ -74,7 +95,7 @@ export function toRow(node) {
   }
   const language = Object.entries(languages).sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
   const total = c.contributionCalendar.totalContributions;
-  const row = {
+  return derive({
     login: node.login,
     id: node.databaseId,
     name: node.name || node.login,
@@ -92,9 +113,7 @@ export function toRow(node) {
     topRepo: best && best.stargazerCount > 0 ? { name: best.name, stars: best.stargazerCount } : null,
     language,
     ...parseCalendar(c.contributionCalendar),
-  };
-  row.score = wanderScore(row);
-  return row;
+  });
 }
 
 /**
@@ -123,7 +142,7 @@ export const LENSES = [
   { key: 'contributions', title: 'Contributions', unit: '', value: (u) => u.contributions },
   { key: 'claude', title: 'Claude co-pilots', unit: '', value: claudeCommits, keep: (u) => (claudeShare(u) ?? 0) > 0 },
   { key: 'streak', title: 'Current streak', unit: 'd', value: (u) => u.streak, keep: (u) => u.streak > 0 },
-  { key: 'momentum', title: 'Momentum', unit: '%', value: (u) => u.momentum, keep: (u) => u.momentum > 0 && u.contributions >= 100 },
+  { key: 'momentum', title: 'Momentum', unit: '%', value: (u) => u.momentum, keep: (u) => u.momentum > 0 && u.contributions >= 100 && quarter(u.weeks, 1) >= 100 },
   { key: 'reviews', title: 'Code reviews', unit: '', value: (u) => u.reviews, keep: (u) => u.reviews > 0 },
   { key: 'followers', title: 'Followers', unit: '', value: (u) => u.followers },
 ];
@@ -156,10 +175,4 @@ export function cityBoards(users, cities, least = 3) {
     .map((name) => ({ name, count: users.filter((u) => livesIn(u.location, name)).length }))
     .filter((city) => city.count >= least)
     .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
-}
-
-/** The country a free-text location names, or null when none or several match. */
-export function homeOf(location, countries) {
-  const hits = countries.filter((c) => c.terms.some((term) => livesIn(location, term)) && !c.exclude?.some((term) => livesIn(location, term)));
-  return hits.length === 1 ? hits[0].slug : null;
 }

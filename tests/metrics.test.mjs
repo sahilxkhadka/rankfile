@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { LENSES, cityBoards, claudeCommits, homeOf, livesIn, SCORE_PARTS, claudeShare, momentum, parseCalendar, rankBy, sparkline, streaks, wanderScore } from '../scripts/lib/metrics.mjs';
+import { LENSES, cityBoards, claudeCommits, livesIn, SCORE_PARTS, claudeShare, momentum, parseCalendar, rankBy, sparkline, streaks, wanderScore } from '../scripts/lib/metrics.mjs';
 
 test('an empty today does not break a streak, an empty yesterday does', () => {
   assert.deepEqual(streaks([1, 1, 0, 1, 1, 1, 0]), { current: 3, longest: 3 });
@@ -8,10 +8,12 @@ test('an empty today does not break a streak, an empty yesterday does', () => {
   assert.deepEqual(streaks([]), { current: 0, longest: 0 });
 });
 
-test('momentum compares 90-day windows and survives a zero start', () => {
-  const days = [...Array(90).fill(0), ...Array(90).fill(1)];
-  assert.equal(momentum(days), 180);
-  assert.equal(momentum(Array(180).fill(2)), 0);
+test('momentum compares full quarters, survives a zero start and ignores bulk commits', () => {
+  const year = (before, recent, today = 0) => [...Array(26).fill(0), ...Array(13).fill(before), ...Array(13).fill(recent), today];
+  assert.equal(momentum(year(0, 10)), 260);
+  assert.equal(momentum(year(20, 20)), 0);
+  assert.equal(momentum(year(20, 20, 5000)), 0);
+  assert.equal(momentum(year(20, 90000)), momentum(year(20, 100)));
 });
 
 test('calendar: weekday totals start on Sunday', () => {
@@ -50,13 +52,6 @@ test('cities match whole words, whatever the accents', () => {
   assert.ok(!livesIn('Romeoville', 'Rome'));
   const users = [{ location: 'Pokhara' }, { location: 'Kathmandu' }, { location: 'Kathmandu, NP' }];
   assert.deepEqual(cityBoards(users, ['Pokhara', 'Kathmandu'], 2), [{ name: 'Kathmandu', count: 2 }]);
-});
-
-test('a home needs exactly one matching country', () => {
-  const list = [{ slug: 'nepal', terms: ['nepal', 'kathmandu'] }, { slug: 'india', terms: ['india', 'delhi'] }];
-  assert.equal(homeOf('Kathmandu', list), 'nepal');
-  assert.equal(homeOf('Delhi and Kathmandu', list), null);
-  assert.equal(homeOf('', list), null);
 });
 
 test('sparkline always has twelve bars', () => {

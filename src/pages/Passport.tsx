@@ -5,7 +5,7 @@ import { Face } from '../components/Face';
 import { Meter, Weekdays, YearRing } from '../components/Year';
 import { drawCard } from '../lib/card';
 import { flag, num, signed, useCountry, useData, type Country, type CountryFile, type User } from '../lib/data';
-import { SCORE_PARTS, claudeCommits, claudeShare, stamps } from '../lib/metrics';
+import { SCORE_PARTS, claudeCommits, claudeShare, stamps, streakDays } from '../lib/metrics';
 
 export default function Passport() {
   const { country: slug, login } = useParams();
@@ -81,7 +81,7 @@ function Open({ user: u, rank, country }: { user: User; rank: number; country: C
         </div>
       </section>
       <dl className="numbers">
-        {([['Current streak', `${u.streak} days`], ['Longest streak', `${u.longestStreak} days`], ['Active days', num(u.activeDays)], ['Momentum', signed(u.momentum)], ['Pull requests', num(u.prs)], ['Reviews', num(u.reviews)], ['Issues', num(u.issues)], ['Followers', num(u.followers)], ['Stars', num(u.stars)], ['Private contributions', num(u.private)]] as const).map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
+        {([['Current streak', `${streakDays(u.streak)} days`], ['Longest streak', `${streakDays(u.longestStreak)} days`], ['Active days', num(u.activeDays)], ['Momentum', signed(u.momentum)], ['Pull requests', num(u.prs)], ['Reviews', num(u.reviews)], ['Issues', num(u.issues)], ['Followers', num(u.followers)], ['Stars', num(u.stars)], ['Private contributions', num(u.private)]] as const).map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
         {u.topRepo && <div><dt>Most-starred repository</dt><dd><a href={`https://github.com/${u.login}/${u.topRepo.name}`}>{u.topRepo.name}</a></dd></div>}
         {u.language && <div><dt>Main language</dt><dd>{u.language}</dd></div>}
       </dl>

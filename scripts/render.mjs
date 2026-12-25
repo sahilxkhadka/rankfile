@@ -2,7 +2,7 @@
 // Writes the rankings as Markdown: README.md's generated part and rankings/.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { LENSES, cityBoards, claudeCommits, claudeShare, livesIn, rankBy, sparkline } from './lib/metrics.mjs';
+import { LENSES, cityBoards, claudeCommits, claudeShare, livesIn, rankBy, sparkline, streakDays } from './lib/metrics.mjs';
 import { ROOT, countries, loadAll, uniqueUsers, write } from './lib/store.mjs';
 
 const all = loadAll();
@@ -28,7 +28,7 @@ const moveCell = (u, rank) => {
   return move > 0 ? ` <sub>▲${move}</sub>` : move < 0 ? ` <sub>▼${-move}</sub>` : '';
 };
 const signed = (value) => `${value > 0 ? '+' : ''}${n(value)}%`;
-const show = (lens, u) => (lens.key === 'claude' ? claudeCell(u) : lens.key === 'momentum' ? signed(u.momentum) : `${n(lens.value(u))}${lens.unit}`);
+const show = (lens, u) => (lens.key === 'claude' ? claudeCell(u) : lens.key === 'momentum' ? signed(u.momentum) : lens.key === 'streak' ? `${streakDays(u.streak)}d` : `${n(lens.value(u))}${lens.unit}`);
 const day = (iso) => iso.slice(0, 10);
 
 function lensTable(users, lens, limit, withCountry) {
@@ -57,7 +57,7 @@ ${scanned.length ? `\n${flying} of the ${scanned.length} people checked so far p
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-${c.users.map((u, i) => `| ${i + 1}${moveCell(u, i + 1)} | ${person(u)} | **${u.score}** | ${n(u.contributions)} | ${u.streak}d | ${signed(u.momentum)} | ${n(u.reviews)} | ${n(u.followers)} | ${claudeCell(u)} | ${sparkline(u.weeks)} |`).join('\n')}
+${c.users.map((u, i) => `| ${i + 1}${moveCell(u, i + 1)} | ${person(u)} | **${u.score}** | ${n(u.contributions)} | ${streakDays(u.streak)}d | ${signed(u.momentum)} | ${n(u.reviews)} | ${n(u.followers)} | ${claudeCell(u)} | ${sparkline(u.weeks)} |`).join('\n')}
 
 "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 

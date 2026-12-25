@@ -1,11 +1,11 @@
 import { motion } from 'motion/react';
 import { Link } from 'react-router';
 import { num, signed, type User } from '../lib/data';
-import { claudeCommits, claudeShare } from '../lib/metrics';
+import { claudeCommits, claudeShare, streakDays } from '../lib/metrics';
 import { Face } from './Face';
 
 const ROUNDS: [string, (u: User) => number, ((n: number) => string)?][] = [
-  ['Wander Score', (u) => u.score], ['Contributions', (u) => u.contributions], ['Active days', (u) => u.activeDays], ['Current streak', (u) => u.streak],
+  ['Wander Score', (u) => u.score], ['Contributions', (u) => u.contributions], ['Active days', (u) => u.activeDays], ['Current streak', (u) => u.streak, streakDays],
   ['Momentum', (u) => u.momentum, signed], ['Code reviews', (u) => u.reviews], ['Stars', (u) => u.stars], ['Followers', (u) => u.followers],
 ];
 

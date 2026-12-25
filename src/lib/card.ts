@@ -1,5 +1,5 @@
 import { avatar, num, type Country, type User } from './data';
-import { claudeShare, type Stamp } from './metrics';
+import { claudeShare, streakDays, type Stamp } from './metrics';
 
 const INK = '#0f1c24';
 const YELLOW = '#ffc61a';
@@ -49,7 +49,7 @@ export async function drawCard(u: User, rank: number, country: Country, marks: S
   g.textAlign = 'center'; g.fillStyle = '#fff'; font(900, 42); g.fillText(num(u.contributions), 0, 8);
   g.fillStyle = '#dbe6ec'; font(500, 20); g.fillText(u.private > 0 ? 'public this year' : 'this year', 0, 34);
   if (u.private > 0) { font(500, 17); g.fillText(`${num(u.private)} private`, 0, 58); }
-  font(500, 24); g.fillText(`${u.activeDays} active days, ${u.streak}-day streak`, 0, 245);
+  font(500, 24); g.fillText(`${u.activeDays} active days, ${streakDays(u.streak)}-day streak`, 0, 245);
 
   const blob = await new Promise<Blob>((resolve, reject) => canvas.toBlob((b) => (b ? resolve(b) : reject(new Error('No image'))), 'image/png'));
   const link = document.createElement('a');
