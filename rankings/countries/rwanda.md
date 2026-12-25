@@ -2,7 +2,7 @@
 
 104 ranked out of 8,406 developers who list Rwanda on GitHub. Entry needs about 85 followers. Updated 2026-12-25.
 
-2 of the 5 people checked so far published commits co-authored with Claude in the past year.
+3 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/AlineHub-tech"><img src="https://avatars.githubusercontent.com/u/218368977?s=48" width="24" height="24" alt=""></a> [AlineHub-tech](https://github.com/AlineHub-tech)<br><sub>Umugwaneza Aline</sub> | **775** | 25,002 | 0d | -75% | 0 | 529 | 0 | ▂▄▇▇▄█▅▆▄▂▂▁ |
 | 4 | <a href="https://github.com/Goal651"><img src="https://avatars.githubusercontent.com/u/151470917?s=48" width="24" height="24" alt=""></a> [Goal651](https://github.com/Goal651)<br><sub> Wilson Goal BUGIRI</sub> | **757** | 2,215 | 11d | +243% | 1 | 384 | 0 | ▇█▇▇▄▇▂▂▁▂▅▅ |
 | 5 | <a href="https://github.com/Manzi-Elvis"><img src="https://avatars.githubusercontent.com/u/141098290?s=48" width="24" height="24" alt=""></a> [Manzi-Elvis](https://github.com/Manzi-Elvis)<br><sub>Elvis Manzi Rurangirwa</sub> | **750** | 5,621 | 0d | -37% | 2 | 297 | 0 | ▆█▃▁▃▃▂▃▂▂▂▁ |
-| 6 | <a href="https://github.com/Cedric921"><img src="https://avatars.githubusercontent.com/u/83704005?s=48" width="24" height="24" alt=""></a> [Cedric921](https://github.com/Cedric921)<br><sub>Cédric K. &#124; Lord VB</sub> | **749** | 1,194 | 2d | -10% | 1 | 125 | · | ▃▄▅▄▃▆▄█▄▇▆▁ |
+| 6 | <a href="https://github.com/Cedric921"><img src="https://avatars.githubusercontent.com/u/83704005?s=48" width="24" height="24" alt=""></a> [Cedric921](https://github.com/Cedric921)<br><sub>Cédric K. &#124; Lord VB</sub> | **749** | 1,194 | 2d | -10% | 1 | 125 | 55 <sub>5.1%</sub> | ▃▄▅▄▃▆▄█▄▇▆▁ |
 | 7 | <a href="https://github.com/Josephat-S"><img src="https://avatars.githubusercontent.com/u/194397238?s=48" width="24" height="24" alt=""></a> [Josephat-S](https://github.com/Josephat-S)<br><sub>Josephat Sangwa</sub> | **748** | 1,187 | 1d | +47% | 18 | 162 | · | ▂▂▅█▂▃▂▂▃▅▃▂ |
 | 8 | <a href="https://github.com/manziosee"><img src="https://avatars.githubusercontent.com/u/85952735?s=48" width="24" height="24" alt=""></a> [manziosee](https://github.com/manziosee)<br><sub>manzi osee</sub> | **748** | 1,557 | 5d | +15% | 5 | 87 | · | ▃▄▅▆█▆▅▄▄▄▅▅ |
 | 9 | <a href="https://github.com/kkipngenokoech"><img src="https://avatars.githubusercontent.com/u/84391547?s=48" width="24" height="24" alt=""></a> [kkipngenokoech](https://github.com/kkipngenokoech) | **734** | 1,807 | 1d | +76% | 1 | 129 | · | ▂▂▂█▂▁▂▁▂▂▃▁ |
@@ -155,6 +155,7 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/CREDO23"><img src="https://avatars.githubusercontent.com/u/103337221?s=48" width="24" height="24" alt=""></a> [CREDO23](https://github.com/CREDO23)<br><sub>Thierry CH.</sub> | **142 <sub>1.2%</sub>** | ▃▃▂▄▃▅▃▃▄▃█▅ |
 | 2 | <a href="https://github.com/NdekoCode"><img src="https://avatars.githubusercontent.com/u/85836702?s=48" width="24" height="24" alt=""></a> [NdekoCode](https://github.com/NdekoCode)<br><sub>Arick B</sub> | **129 <sub>1.9%</sub>** | ▁▁▁▁▁▁▂▁▁▂█▄ |
+| 3 | <a href="https://github.com/Cedric921"><img src="https://avatars.githubusercontent.com/u/83704005?s=48" width="24" height="24" alt=""></a> [Cedric921](https://github.com/Cedric921)<br><sub>Cédric K. &#124; Lord VB</sub> | **55 <sub>5.1%</sub>** | ▃▄▅▄▃▆▄█▄▇▆▁ |
 
 </details>
 

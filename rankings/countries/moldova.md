@@ -2,7 +2,7 @@
 
 102 ranked out of 4,500 developers who list Moldova on GitHub. Entry needs about 29 followers. Updated 2026-12-25.
 
-3 of the 5 people checked so far published commits co-authored with Claude in the past year.
+4 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/Aragas"><img src="https://avatars.githubusercontent.com/u/5411011?s=48" width="24" height="24" alt=""></a> [Aragas](https://github.com/Aragas)<br><sub>Vitalii Mikhailov</sub> | **762** | 2,305 | 0d | -44% | 579 | 65 | 37 <sub>1.4%</sub> | ▂█▇▆▅▆▆▆█▅▅▂ |
 | 4 | <a href="https://github.com/MihaiCulbida"><img src="https://avatars.githubusercontent.com/u/206561296?s=48" width="24" height="24" alt=""></a> [MihaiCulbida](https://github.com/MihaiCulbida)<br><sub>Michael</sub> | **754** | 1,411 | 336d | +20% | 23 | 222 | 0 | ▆▆▅▇▆▇▆▅▇▇█▆ |
 | 5 | <a href="https://github.com/CyberShadow"><img src="https://avatars.githubusercontent.com/u/160894?s=48" width="24" height="24" alt=""></a> [CyberShadow](https://github.com/CyberShadow)<br><sub>Vladimir Panteleev</sub> | **736** | 1,741 | 17d | +580% | 24 | 520 | 939 <sub>54.7%</sub> | ▄▂▄▄▂▁▁▂▁▁█▄ |
-| 6 | <a href="https://github.com/TimurCravtov"><img src="https://avatars.githubusercontent.com/u/138227305?s=48" width="24" height="24" alt=""></a> [TimurCravtov](https://github.com/TimurCravtov)<br><sub>Timur Сravtov</sub> | **719** | 3,286 | 25d | +295% | 29 | 36 | · | ▁▂▂▄▁▃▄▁▁▄▄█ |
+| 6 | <a href="https://github.com/TimurCravtov"><img src="https://avatars.githubusercontent.com/u/138227305?s=48" width="24" height="24" alt=""></a> [TimurCravtov](https://github.com/TimurCravtov)<br><sub>Timur Сravtov</sub> | **719** | 3,286 | 25d | +295% | 29 | 36 | 9 <sub>0.3%</sub> | ▁▂▂▄▁▃▄▁▁▄▄█ |
 | 7 | <a href="https://github.com/strdr4605"><img src="https://avatars.githubusercontent.com/u/16056918?s=48" width="24" height="24" alt=""></a> [strdr4605](https://github.com/strdr4605)<br><sub>Dragoș Străinu</sub> | **716** | 675 | 76d | +313% | 7 | 102 | · | ▂▅▃▆▃▂▂▂▂▄█▄ |
 | 8 | <a href="https://github.com/mitica"><img src="https://avatars.githubusercontent.com/u/1456557?s=48" width="24" height="24" alt=""></a> [mitica](https://github.com/mitica)<br><sub>Dumitru C.</sub> | **714** | 945 | 1d | -24% | 0 | 30 | · | ▁▃▂▃▃▇█▂▄▇▃▂ |
 | 9 | <a href="https://github.com/sighook"><img src="https://avatars.githubusercontent.com/u/1980640?s=48" width="24" height="24" alt=""></a> [sighook](https://github.com/sighook)<br><sub>Alex Savca</sub> | **700** | 4,084 | 0d | -71% | 0 | 209 | · | ▂▂▂▂▂▁▄█▄▃▂▁ |
@@ -154,6 +154,7 @@
 | 1 | <a href="https://github.com/texpert"><img src="https://avatars.githubusercontent.com/u/2990033?s=48" width="24" height="24" alt=""></a> [texpert](https://github.com/texpert)<br><sub>Aurel Branzeanu</sub> | **3,520 <sub>64.1%</sub>** | ▂▂▂▃▄▂▂▅█▆▇▆ |
 | 2 | <a href="https://github.com/CyberShadow"><img src="https://avatars.githubusercontent.com/u/160894?s=48" width="24" height="24" alt=""></a> [CyberShadow](https://github.com/CyberShadow)<br><sub>Vladimir Panteleev</sub> | **939 <sub>54.7%</sub>** | ▄▂▄▄▂▁▁▂▁▁█▄ |
 | 3 | <a href="https://github.com/Aragas"><img src="https://avatars.githubusercontent.com/u/5411011?s=48" width="24" height="24" alt=""></a> [Aragas](https://github.com/Aragas)<br><sub>Vitalii Mikhailov</sub> | **37 <sub>1.4%</sub>** | ▂█▇▆▅▆▆▆█▅▅▂ |
+| 4 | <a href="https://github.com/TimurCravtov"><img src="https://avatars.githubusercontent.com/u/138227305?s=48" width="24" height="24" alt=""></a> [TimurCravtov](https://github.com/TimurCravtov)<br><sub>Timur Сravtov</sub> | **9 <sub>0.3%</sub>** | ▁▂▂▄▁▃▄▁▁▄▄█ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 100 ranked out of 1,469 developers who list Togo on GitHub. Entry needs about 16 followers. Updated 2026-12-25.
 
-4 of the 6 people checked so far published commits co-authored with Claude in the past year.
+4 of the 7 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/gausoft"><img src="https://avatars.githubusercontent.com/u/26385667?s=48" width="24" height="24" alt=""></a> [gausoft](https://github.com/gausoft)<br><sub>Gauthier Eholoum</sub> | **725** | 697 | 47d | -41% | 0 | 75 | 8 <sub>2.1%</sub> | ▃▆▄▇▇█▆▇▅▃▃▅ |
 | 4 | <a href="https://github.com/henocn"><img src="https://avatars.githubusercontent.com/u/147044619?s=48" width="24" height="24" alt=""></a> [henocn](https://github.com/henocn)<br><sub>Henoc N'GASAMA</sub> | **675** | 1,526 | 0d | +205% | 1 | 19 | 58 <sub>4.5%</sub> | ▂▅▄▃▁▃▁▂▃▄█▄ |
 | 5 | <a href="https://github.com/Darrylwin"><img src="https://avatars.githubusercontent.com/u/152020049?s=48" width="24" height="24" alt=""></a> [Darrylwin](https://github.com/Darrylwin)<br><sub>Darryl-win LOGOSSOU</sub> | **666** | 869 | 9d | -39% | 4 | 56 | 0 | ▃▄▃▃▄█▅▃▂▂▃▂ |
-| 6 | <a href="https://github.com/JOJO165556"><img src="https://avatars.githubusercontent.com/u/190205817?s=48" width="24" height="24" alt=""></a> [JOJO165556](https://github.com/JOJO165556)<br><sub>Josué HOUNKPATI</sub> | **649** | 573 | 45d | +134% | 24 | 29 | · | ▁▂▃▅▇▇▄▂▃▆█▆ |
+| 6 | <a href="https://github.com/JOJO165556"><img src="https://avatars.githubusercontent.com/u/190205817?s=48" width="24" height="24" alt=""></a> [JOJO165556](https://github.com/JOJO165556)<br><sub>Josué HOUNKPATI</sub> | **649** | 573 | 45d | +134% | 24 | 29 | 0 | ▁▂▃▅▇▇▄▂▃▆█▆ |
 | 7 | <a href="https://github.com/toutpuissantged"><img src="https://avatars.githubusercontent.com/u/58160473?s=48" width="24" height="24" alt=""></a> [toutpuissantged](https://github.com/toutpuissantged)<br><sub>Gedeon AMOUSSOU</sub> | **631** | 322 | 1d | -23% | 0 | 79 | · | ▃▄▄▅▂▅▅▆██▃▄ |
 | 8 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | 4 <sub>0.7%</sub> | ▂▂▂▁▂▂▂█▇▅▃▁ |
 | 9 | <a href="https://github.com/MaximeKELI"><img src="https://avatars.githubusercontent.com/u/172617927?s=48" width="24" height="24" alt=""></a> [MaximeKELI](https://github.com/MaximeKELI)<br><sub>Maxime KELI</sub> | **618** | 7,247 | 1d | -85% | 0 | 19 | · | ▄▃▅▂▂▆█▂▁▁▂▁ |

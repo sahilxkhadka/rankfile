@@ -2,7 +2,7 @@
 
 100 ranked out of 138,639 developers who list Türkiye on GitHub. Entry needs about 771 followers. Updated 2026-12-25.
 
-4 of the 5 people checked so far published commits co-authored with Claude in the past year.
+5 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/sdogruyol"><img src="https://avatars.githubusercontent.com/u/990485?s=48" width="24" height="24" alt=""></a> [sdogruyol](https://github.com/sdogruyol)<br><sub>Serdar Dogruyol - Sedo セド</sub> | **902** | 13,156 | 370d | +152% | 131 | 1,281 | 9 <sub>0.1%</sub> | ▁▂▁▂▁▁▂▃▄▅▄█ |
 | 4 | <a href="https://github.com/ardatan"><img src="https://avatars.githubusercontent.com/u/20847995?s=48" width="24" height="24" alt=""></a> [ardatan](https://github.com/ardatan)<br><sub>Arda TANRIKULU</sub> | **890** | 2,461 | 49d | +137% | 392 | 790 | 0 | ▃▅█▅▅▂▂▄▃▄▆█ |
 | 5 | <a href="https://github.com/cobanov"><img src="https://avatars.githubusercontent.com/u/29142615?s=48" width="24" height="24" alt=""></a> [cobanov](https://github.com/cobanov)<br><sub>Mert Cobanov</sub> | **890** | 3,457 | 103d | +114% | 84 | 3,173 | 1,654 <sub>51.1%</sub> | ▁▁▁▂▃▃▂▃▅▄▇█ |
-| 6 | <a href="https://github.com/onuralpszr"><img src="https://avatars.githubusercontent.com/u/1688848?s=48" width="24" height="24" alt=""></a> [onuralpszr](https://github.com/onuralpszr)<br><sub>Onuralp SEZER</sub> | **876** | 4,795 | 370d | +204% | 541 | 847 | · | ▁▂▂▂▂▂▂▂▅▇█▇ |
+| 6 | <a href="https://github.com/onuralpszr"><img src="https://avatars.githubusercontent.com/u/1688848?s=48" width="24" height="24" alt=""></a> [onuralpszr](https://github.com/onuralpszr)<br><sub>Onuralp SEZER</sub> | **876** | 4,795 | 370d | +204% | 541 | 847 | 1 | ▁▂▂▂▂▂▂▂▅▇█▇ |
 | 7 | <a href="https://github.com/fcakyon"><img src="https://avatars.githubusercontent.com/u/34196005?s=48" width="24" height="24" alt=""></a> [fcakyon](https://github.com/fcakyon)<br><sub>fatih akyon</sub> | **861** | 1,893 | 124d | +147% | 50 | 836 | · | ▁▂▂▂▂▂▂▃▄▃█▇ |
 | 8 | <a href="https://github.com/buraksenyurt"><img src="https://avatars.githubusercontent.com/u/2705782?s=48" width="24" height="24" alt=""></a> [buraksenyurt](https://github.com/buraksenyurt)<br><sub>Burak Selim Senyurt</sub> | **826** | 1,937 | 1d | +133% | 210 | 2,464 | · | ▂▄▄▅▄▃▁▃▅▄█▅ |
 | 9 | <a href="https://github.com/saadeghi"><img src="https://avatars.githubusercontent.com/u/7342023?s=48" width="24" height="24" alt=""></a> [saadeghi](https://github.com/saadeghi)<br><sub>Pouya Saadeghi</sub> | **824** | 1,951 | 14d | -69% | 16 | 3,505 | · | ▃▃▃▄▃▅█▇▅▃▃▂ |

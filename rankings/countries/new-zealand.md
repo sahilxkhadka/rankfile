@@ -2,7 +2,7 @@
 
 102 ranked out of 37,692 developers who list New Zealand on GitHub. Entry needs about 299 followers. Updated 2026-12-25.
 
-4 of the 5 people checked so far published commits co-authored with Claude in the past year.
+5 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/ryanbr"><img src="https://avatars.githubusercontent.com/u/1659004?s=48" width="24" height="24" alt=""></a> [ryanbr](https://github.com/ryanbr)<br><sub>Fanboynz</sub> | **895** | 64,762 | 370d | +45% | 157 | 584 | 3,703 <sub>3%</sub> | ▄▆▅▆▄▅▅▄▆▅█▇ |
 | 4 | <a href="https://github.com/ioquatix"><img src="https://avatars.githubusercontent.com/u/30030?s=48" width="24" height="24" alt=""></a> [ioquatix](https://github.com/ioquatix)<br><sub>Samuel Williams</sub> | **894** | 4,723 | 22d | +593% | 232 | 1,419 | 0 | ▁▂▂▂▂▁▁▂▂▁█▆ |
 | 5 | <a href="https://github.com/passcod"><img src="https://avatars.githubusercontent.com/u/155787?s=48" width="24" height="24" alt=""></a> [passcod](https://github.com/passcod)<br><sub>Félix Saparelli</sub> | **875** | 11,039 | 2d | +61% | 66 | 318 | 1,644 <sub>16.4%</sub> | ▁▃▃▄▄▅▄▄▆▅██ |
-| 6 | <a href="https://github.com/jesserockz"><img src="https://avatars.githubusercontent.com/u/3060199?s=48" width="24" height="24" alt=""></a> [jesserockz](https://github.com/jesserockz)<br><sub>Jesse Hills</sub> | **870** | 5,106 | 0d | -10% | 1,292 | 441 | · | ▁▂▃▆▅▆▅▄▆▅█▂ |
+| 6 | <a href="https://github.com/jesserockz"><img src="https://avatars.githubusercontent.com/u/3060199?s=48" width="24" height="24" alt=""></a> [jesserockz](https://github.com/jesserockz)<br><sub>Jesse Hills</sub> | **870** | 5,106 | 0d | -10% | 1,292 | 441 | unclear | ▁▂▃▆▅▆▅▄▆▅█▂ |
 | 7 | <a href="https://github.com/wesbos"><img src="https://avatars.githubusercontent.com/u/176013?s=48" width="24" height="24" alt=""></a> [wesbos](https://github.com/wesbos)<br><sub>Wes Bos</sub> | **866** | 4,889 | 12d | +803% | 8 | 36,856 | · | ▁▂▁▁▁▁▁▁▂▂▁█ |
 | 8 | <a href="https://github.com/alanrsoares"><img src="https://avatars.githubusercontent.com/u/273334?s=48" width="24" height="24" alt=""></a> [alanrsoares](https://github.com/alanrsoares)<br><sub>Alan</sub> | **859** | 5,346 | 35d | +31% | 7 | 316 | · | ▂▃▂▂▃▇▅▃▅▄▄█ |
 | 9 | <a href="https://github.com/odow"><img src="https://avatars.githubusercontent.com/u/8177701?s=48" width="24" height="24" alt=""></a> [odow](https://github.com/odow)<br><sub>Oscar Dowson</sub> | **854** | 2,258 | 0d | -41% | 216 | 657 | · | ▄▆▆▇▅▄▆▅█▆▄▂ |

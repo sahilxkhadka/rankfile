@@ -2,7 +2,7 @@
 
 100 ranked out of 2,977 developers who list Mozambique on GitHub. Entry needs about 30 followers. Updated 2026-12-25.
 
-2 of the 5 people checked so far published commits co-authored with Claude in the past year.
+2 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/rnrnshn"><img src="https://avatars.githubusercontent.com/u/26844915?s=48" width="24" height="24" alt=""></a> [rnrnshn](https://github.com/rnrnshn)<br><sub>rurushu</sub> | **637** | 734 | 0d | -42% | 0 | 59 | 74 <sub>12.2%</sub> | ▄▆▃▃▅█▅▂▂▂▂▂ |
 | 4 | <a href="https://github.com/gmahota"><img src="https://avatars.githubusercontent.com/u/5019560?s=48" width="24" height="24" alt=""></a> [gmahota](https://github.com/gmahota)<br><sub>Guimaraes Mahota Jr.</sub> | **625** | 279 | 0d | +56% | 9 | 314 | 105 <sub>51.7%</sub> | ▂▁▂▃▂▅▃▃▄▁█▄ |
 | 5 | <a href="https://github.com/PauloPhagula"><img src="https://avatars.githubusercontent.com/u/6130991?s=48" width="24" height="24" alt=""></a> [PauloPhagula](https://github.com/PauloPhagula)<br><sub>Paulo Phagula</sub> | **596** | 49 | 5d | -10% | 4 | 79 | 0 | ▃▄▃▄▄▅▄▇█▅▇▅ |
-| 6 | <a href="https://github.com/CelsoDeCarvalho"><img src="https://avatars.githubusercontent.com/u/64174170?s=48" width="24" height="24" alt=""></a> [CelsoDeCarvalho](https://github.com/CelsoDeCarvalho)<br><sub>Celso Octaviano  De Carvalho</sub> | **593** | 220 | 0d | -18% | 41 | 76 | · | ▂▃▃▂▅▄▃▅▅█▂▁ |
+| 6 | <a href="https://github.com/CelsoDeCarvalho"><img src="https://avatars.githubusercontent.com/u/64174170?s=48" width="24" height="24" alt=""></a> [CelsoDeCarvalho](https://github.com/CelsoDeCarvalho)<br><sub>Celso Octaviano  De Carvalho</sub> | **593** | 220 | 0d | -18% | 41 | 76 | 0 | ▂▃▃▂▅▄▃▅▅█▂▁ |
 | 7 | <a href="https://github.com/americo"><img src="https://avatars.githubusercontent.com/u/62674418?s=48" width="24" height="24" alt=""></a> [americo](https://github.com/americo)<br><sub>Américo Júnior</sub> | **564** | 39 | 23d | +91% | 0 | 153 | · | ▂▃▂▄▃▆▃▂▄▄█▄ |
 | 8 | <a href="https://github.com/joseseie"><img src="https://avatars.githubusercontent.com/u/18400142?s=48" width="24" height="24" alt=""></a> [joseseie](https://github.com/joseseie)<br><sub>Jose Seie</sub> | **563** | 274 | 112d | +42% | 0 | 283 | · | ▃▅▅▇█▇▃▃▄▃▄▇ |
 | 9 | <a href="https://github.com/KevenGoncalves"><img src="https://avatars.githubusercontent.com/u/80492657?s=48" width="24" height="24" alt=""></a> [KevenGoncalves](https://github.com/KevenGoncalves)<br><sub>Keven Gonçalves</sub> | **558** | 426 | 0d | +124% | 2 | 31 | · | ▂▃▃▂▁▃▃▂▄▆█▅ |

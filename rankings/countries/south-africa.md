@@ -2,7 +2,7 @@
 
 102 ranked out of 58,789 developers who list South Africa on GitHub. Entry needs about 189 followers. Updated 2026-12-25.
 
-5 of the 5 people checked so far published commits co-authored with Claude in the past year.
+6 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/peterp"><img src="https://avatars.githubusercontent.com/u/44849?s=48" width="24" height="24" alt=""></a> [peterp](https://github.com/peterp)<br><sub>Peter Pistorius</sub> | **876** | 4,288 | 10d | +86% | 17 | 637 | 176 <sub>7.5%</sub> | ▂▂▆██▇▂▂▄▃▃▅ |
 | 4 | <a href="https://github.com/rebelchris"><img src="https://avatars.githubusercontent.com/u/554874?s=48" width="24" height="24" alt=""></a> [rebelchris](https://github.com/rebelchris)<br><sub>Chris Bongers</sub> | **838** | 1,869 | 3d | +54% | 284 | 891 | 218 <sub>27.1%</sub> | ▃█▅▃▂▂▂▂▄▄▅▂ |
 | 5 | <a href="https://github.com/alexmojaki"><img src="https://avatars.githubusercontent.com/u/3627481?s=48" width="24" height="24" alt=""></a> [alexmojaki](https://github.com/alexmojaki)<br><sub>Alex Hall</sub> | **824** | 1,357 | 0d | +61% | 291 | 961 | 87 <sub>7%</sub> | ▂█▆▂▃▄▂▂▂▂▄▂ |
-| 6 | <a href="https://github.com/fluffypony"><img src="https://avatars.githubusercontent.com/u/1944293?s=48" width="24" height="24" alt=""></a> [fluffypony](https://github.com/fluffypony)<br><sub>Riccardo Spagni</sub> | **810** | 28,511 | 4d | +279% | 0 | 1,539 | · | ▁▂▂▁▁▁▁▁▄▅█▅ |
+| 6 | <a href="https://github.com/fluffypony"><img src="https://avatars.githubusercontent.com/u/1944293?s=48" width="24" height="24" alt=""></a> [fluffypony](https://github.com/fluffypony)<br><sub>Riccardo Spagni</sub> | **810** | 28,511 | 4d | +279% | 0 | 1,539 | 3 | ▁▂▂▁▁▁▁▁▄▅█▅ |
 | 7 | <a href="https://github.com/keegancsmith"><img src="https://avatars.githubusercontent.com/u/187831?s=48" width="24" height="24" alt=""></a> [keegancsmith](https://github.com/keegancsmith)<br><sub>Keegan Carruthers-Smith</sub> | **802** | 926 | 5d | +5% | 272 | 334 | · | ▂▃▄▄▄▄▅▅▆▄█▄ |
 | 8 | <a href="https://github.com/tiaanduplessis"><img src="https://avatars.githubusercontent.com/u/18066992?s=48" width="24" height="24" alt=""></a> [tiaanduplessis](https://github.com/tiaanduplessis)<br><sub>Tiaan</sub> | **792** | 849 | 96d | +140% | 1 | 289 | · | ▁▂▂▂▂▃▄▃▃▆█▇ |
 | 9 | <a href="https://github.com/kamikazechaser"><img src="https://avatars.githubusercontent.com/u/18488025?s=48" width="24" height="24" alt=""></a> [kamikazechaser](https://github.com/kamikazechaser)<br><sub>Mohamed Sohail</sub> | **779** | 1,671 | 0d | +93% | 19 | 225 | · | ▁▂▂▂▂▃▃▃▄▄█▃ |

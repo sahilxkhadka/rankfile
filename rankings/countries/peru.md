@@ -2,7 +2,7 @@
 
 100 ranked out of 31,025 developers who list Peru on GitHub. Entry needs about 119 followers. Updated 2026-12-25.
 
-5 of the 5 people checked so far published commits co-authored with Claude in the past year.
+6 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -13,7 +13,7 @@
 | 3 | <a href="https://github.com/camilocbarrera"><img src="https://avatars.githubusercontent.com/u/85809276?s=48" width="24" height="24" alt=""></a> [camilocbarrera](https://github.com/camilocbarrera)<br><sub>Cris</sub> | **853** | 5,904 | 54d | +71% | 23 | 177 | 4 <sub>0.1%</sub> | ▇▆▄▅▃▄▃▅▅▅██ |
 | 4 | <a href="https://github.com/UltiRequiem"><img src="https://avatars.githubusercontent.com/u/71897736?s=48" width="24" height="24" alt=""></a> [UltiRequiem](https://github.com/UltiRequiem)<br><sub>Eliaz Bobadilla</sub> | **842** | 5,248 | 1d | +36% | 171 | 263 | 716 <sub>17.3%</sub> | ▄▆▇▆▃▄▄▅▃█▆▁ |
 | 5 | <a href="https://github.com/cuevaio"><img src="https://avatars.githubusercontent.com/u/83598208?s=48" width="24" height="24" alt=""></a> [cuevaio](https://github.com/cuevaio)<br><sub>anthony</sub> | **834** | 5,425 | 18d | -13% | 48 | 131 | 1 | ▃▂▂▃▃█▆▅▅▄▄▆ |
-| 6 | <a href="https://github.com/leotrs"><img src="https://avatars.githubusercontent.com/u/1096704?s=48" width="24" height="24" alt=""></a> [leotrs](https://github.com/leotrs)<br><sub>Leo Torres</sub> | **833** | 7,194 | 4d | +1,205% | 21 | 173 | · | ▂▂▃▂▁▂▁▁▁▁█▅ |
+| 6 | <a href="https://github.com/leotrs"><img src="https://avatars.githubusercontent.com/u/1096704?s=48" width="24" height="24" alt=""></a> [leotrs](https://github.com/leotrs)<br><sub>Leo Torres</sub> | **833** | 7,194 | 4d | +1,205% | 21 | 173 | 4,149 <sub>58.4%</sub> | ▂▂▃▂▁▂▁▁▁▁█▅ |
 | 7 | <a href="https://github.com/alainm23"><img src="https://avatars.githubusercontent.com/u/33765137?s=48" width="24" height="24" alt=""></a> [alainm23](https://github.com/alainm23)<br><sub>Alain</sub> | **820** | 910 | 1d | +35% | 106 | 412 | · | ▂▅▄▆▄▅▆▃▇▆█▇ |
 | 8 | <a href="https://github.com/MineiToshio"><img src="https://avatars.githubusercontent.com/u/38053554?s=48" width="24" height="24" alt=""></a> [MineiToshio](https://github.com/MineiToshio)<br><sub>Sergio Toshio Minei</sub> | **807** | 4,319 | 53d | +141% | 0 | 312 | · | ▁▂▂▂▂▆▅▂▄▆██ |
 | 9 | <a href="https://github.com/CristianOlivera1"><img src="https://avatars.githubusercontent.com/u/171596250?s=48" width="24" height="24" alt=""></a> [CristianOlivera1](https://github.com/CristianOlivera1)<br><sub>Cristian Olivera Chávez</sub> | **786** | 2,149 | 25d | +47% | 9 | 185 | · | ▂▂▁▃▄▄▅▆▃▅█▇ |
@@ -149,10 +149,11 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/UltiRequiem"><img src="https://avatars.githubusercontent.com/u/71897736?s=48" width="24" height="24" alt=""></a> [UltiRequiem](https://github.com/UltiRequiem)<br><sub>Eliaz Bobadilla</sub> | **716 <sub>17.3%</sub>** | ▄▆▇▆▃▄▄▅▃█▆▁ |
-| 2 | <a href="https://github.com/sergiodxa"><img src="https://avatars.githubusercontent.com/u/1312018?s=48" width="24" height="24" alt=""></a> [sergiodxa](https://github.com/sergiodxa)<br><sub>Sergio Xalambrí</sub> | **322 <sub>3.7%</sub>** | ▁▂▂▁▁▁▂▃▄▆▇█ |
-| 3 | <a href="https://github.com/Railly"><img src="https://avatars.githubusercontent.com/u/51397083?s=48" width="24" height="24" alt=""></a> [Railly](https://github.com/Railly)<br><sub>Railly Hugo</sub> | **162 <sub>1.6%</sub>** | ▂▃▃▅▄▂▄▆▃▇█▅ |
-| 4 | <a href="https://github.com/camilocbarrera"><img src="https://avatars.githubusercontent.com/u/85809276?s=48" width="24" height="24" alt=""></a> [camilocbarrera](https://github.com/camilocbarrera)<br><sub>Cris</sub> | **4 <sub>0.1%</sub>** | ▇▆▄▅▃▄▃▅▅▅██ |
+| 1 | <a href="https://github.com/leotrs"><img src="https://avatars.githubusercontent.com/u/1096704?s=48" width="24" height="24" alt=""></a> [leotrs](https://github.com/leotrs)<br><sub>Leo Torres</sub> | **4,149 <sub>58.4%</sub>** | ▂▂▃▂▁▂▁▁▁▁█▅ |
+| 2 | <a href="https://github.com/UltiRequiem"><img src="https://avatars.githubusercontent.com/u/71897736?s=48" width="24" height="24" alt=""></a> [UltiRequiem](https://github.com/UltiRequiem)<br><sub>Eliaz Bobadilla</sub> | **716 <sub>17.3%</sub>** | ▄▆▇▆▃▄▄▅▃█▆▁ |
+| 3 | <a href="https://github.com/sergiodxa"><img src="https://avatars.githubusercontent.com/u/1312018?s=48" width="24" height="24" alt=""></a> [sergiodxa](https://github.com/sergiodxa)<br><sub>Sergio Xalambrí</sub> | **322 <sub>3.7%</sub>** | ▁▂▂▁▁▁▂▃▄▆▇█ |
+| 4 | <a href="https://github.com/Railly"><img src="https://avatars.githubusercontent.com/u/51397083?s=48" width="24" height="24" alt=""></a> [Railly](https://github.com/Railly)<br><sub>Railly Hugo</sub> | **162 <sub>1.6%</sub>** | ▂▃▃▅▄▂▄▆▃▇█▅ |
+| 5 | <a href="https://github.com/camilocbarrera"><img src="https://avatars.githubusercontent.com/u/85809276?s=48" width="24" height="24" alt=""></a> [camilocbarrera](https://github.com/camilocbarrera)<br><sub>Cris</sub> | **4 <sub>0.1%</sub>** | ▇▆▄▅▃▄▃▅▅▅██ |
 
 </details>
 
