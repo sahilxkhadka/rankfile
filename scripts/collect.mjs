@@ -173,17 +173,22 @@ async function collectRankings() {
     // A guest's country goes first, so that joining shows up on the next run.
     const waiting = (c) => (visitors.get(c.slug) ?? []).some((v) => !loadCountry(c.slug)?.users.some((u) => u.login === v.login));
     if (!only) queue.unshift(...countries.filter((c) => waiting(c) && !queue.includes(c)));
-    // One at a time: GitHub limits query time per minute, and two at once spend most of it waiting.
-    for (const country of queue) {
-      try {
-        await collectCountry(country, visitors.get(country.slug));
-        failures = 0;
-      } catch (error) {
-        if (error instanceof OutOfTime || /401/.test(error.message)) throw error;
-        console.log(`${country.name}: failed, keeping the last version (${error.message})`);
-        if (++failures >= 5) throw new Error('Five countries failed in a row, stopping.');
+    const worker = async () => {
+      for (let country = queue.shift(); country; country = queue.shift()) {
+        try {
+          await collectCountry(country, visitors.get(country.slug));
+          failures = 0;
+        } catch (error) {
+          if (error instanceof OutOfTime || /401/.test(error.message)) throw error;
+          console.log(`${country.name}: failed, keeping the last version (${error.message})`);
+          if (++failures >= 5) throw new Error('Five countries failed in a row, stopping.');
+        }
       }
-    }
+    };
+    // Two at a time gets the most out of GitHub's limit on query time per minute.
+    const results = await Promise.allSettled([worker(), worker()]);
+    const failed = results.filter((r) => r.status === 'rejected').map((r) => r.reason);
+    if (failed.length) throw failed.find((reason) => !(reason instanceof OutOfTime)) ?? failed[0];
   } finally {
     collecting = false;
   }

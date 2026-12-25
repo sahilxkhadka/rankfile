@@ -3,8 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       rounds:
-        description: How many 20-minute rounds to run
-        default: '3'
+        description: How many 10-minute rounds to run. Each one commits what it collected.
+        default: '6'
       only:
         description: Limit to these countries (comma-separated slugs)
         default: ''
@@ -23,28 +23,31 @@ jobs:
     timeout-minutes: 350
     steps:
       - uses: actions/checkout@v5
+        with:
+          # A run that waited in the queue must start from the newest data, not from when it was queued.
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-node@v5
         with:
           node-version: 22
       - name: Collect, render and commit in rounds
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          ROUNDS: ${{ inputs.rounds || '3' }}
+          ROUNDS: ${{ inputs.rounds || '6' }}
           ONLY: ${{ inputs.only }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           for round in $(seq 1 "$ROUNDS"); do
             echo "::group::Round $round of $ROUNDS"
-            node scripts/collect.mjs --minutes 20 ${ONLY:+--only "$ONLY"}
-            # Only this job writes data/, so it always rebases cleanly. The Markdown is
-            # rendered after the rebase, so it can't conflict with edits to the README.
+            node scripts/collect.mjs --minutes ${MINUTES:-10} ${ONLY:+--only "$ONLY"}
+            # What was just collected wins over older data. The Markdown is rendered after
+            # the rebase, so it can't conflict with edits to the README.
             git add data
             git diff --cached --quiet || git commit -qm "data: refresh rankings $(date -u +%F)"
-            git pull --rebase -q
+            git pull --rebase -q -X theirs
             node scripts/render.mjs
             git add rankings README.md
             git diff --cached --quiet || git commit -qm "docs: render rankings $(date -u +%F)"
-            git push -q || { git pull --rebase -q && git push -q; }
+            git push -q || { git pull --rebase -q -X theirs && git push -q; }
             echo "::endgroup::"
           done

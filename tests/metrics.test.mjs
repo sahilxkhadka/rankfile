@@ -40,7 +40,7 @@ test('claude numbers survive commits copied into other repositories', () => {
 
 test('ranking drops people without a value and breaks ties by score', () => {
   const lens = LENSES.find((l) => l.key === 'claude');
-  const ranked = rankBy([{ login: 'a', score: 1, commits: 5, claude: { commits: 2 } }, { login: 'b', score: 9, commits: 5, claude: { commits: 2 } }, { login: 'c', score: 99 }], lens);
+  const ranked = rankBy([{ login: 'a', score: 1, commits: 5, claude: { commits: 2, total: 5 } }, { login: 'b', score: 9, commits: 5, claude: { commits: 2, total: 5 } }, { login: 'c', score: 99 }], lens);
   assert.deepEqual(ranked.map((u) => u.login), ['b', 'a']);
 });
 
