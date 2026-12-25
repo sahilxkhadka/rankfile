@@ -2,7 +2,7 @@
 
 102 ranked out of 269 developers who list Suriname on GitHub. Entry needs about 1 followers. Updated 2026-12-25.
 
-6 of the 10 people checked so far published commits co-authored with Claude in the past year.
+6 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/JoshKarta"><img src="https://avatars.githubusercontent.com/u/100480986?s=48" width="24" height="24" alt=""></a> [JoshKarta](https://github.com/JoshKarta)<br><sub>Josh K</sub> | **384** | 84 | 11d | +31% | 0 | 10 | 11 <sub>14.3%</sub> | ▂▂▁▂▁▄▂▃▄▂▄█ |
 | 9 | <a href="https://github.com/CreativeYudai"><img src="https://avatars.githubusercontent.com/u/70661045?s=48" width="24" height="24" alt=""></a> [CreativeYudai](https://github.com/CreativeYudai)<br><sub>Yudai Heber</sub> | **382** | 0 | 3d | +55% | 0 | 38 | 0 | ▄▇▅▄▄▇▄▅▆▇█▇ |
 | 10 | <a href="https://github.com/pawiromitchel"><img src="https://avatars.githubusercontent.com/u/11035568?s=48" width="24" height="24" alt=""></a> [pawiromitchel](https://github.com/pawiromitchel)<br><sub>Mitchel</sub> | **379** | 196 | 0d | +75% | 2 | 92 | 66 <sub>53.7%</sub> | ▁▃▁▁▁▁▁▁▃█▁▁ |
-| 11 | <a href="https://github.com/eSaniello"><img src="https://avatars.githubusercontent.com/u/36887478?s=48" width="24" height="24" alt=""></a> [eSaniello](https://github.com/eSaniello)<br><sub>Shaniel </sub> | **371** | 1 | 1d | +65% | 0 | 36 | · | ▁▂▂▂▂▂▂▃▅██▄ |
+| 11 | <a href="https://github.com/eSaniello"><img src="https://avatars.githubusercontent.com/u/36887478?s=48" width="24" height="24" alt=""></a> [eSaniello](https://github.com/eSaniello)<br><sub>Shaniel </sub> | **371** | 1 | 1d | +65% | 0 | 36 | 0 | ▁▂▂▂▂▂▂▃▅██▄ |
 | 12 | <a href="https://github.com/Karel95"><img src="https://avatars.githubusercontent.com/u/162202243?s=48" width="24" height="24" alt=""></a> [Karel95](https://github.com/Karel95)<br><sub>Karel Hernández</sub> | **359** | 29 | 3d | -4% | 0 | 33 | · | ▃▂▁▁▂█▆▇▂▃▆▄ |
 | 13 | <a href="https://github.com/MeABzZz"><img src="https://avatars.githubusercontent.com/u/73040345?s=48" width="24" height="24" alt=""></a> [MeABzZz](https://github.com/MeABzZz)<br><sub>Maya Parbhoe</sub> | **355** | 238 | 0d | +404% | 0 | 7 | · | ▁▁▁▁▁▁▁▁▁▅▆█ |
 | 14 | <a href="https://github.com/Sh1vZ"><img src="https://avatars.githubusercontent.com/u/38445188?s=48" width="24" height="24" alt=""></a> [Sh1vZ](https://github.com/Sh1vZ)<br><sub>Shivam</sub> | **338** | 113 | 0d | +10% | 0 | 34 | · | ▂▄▅▃▅▃▂▃▆█▄▂ |

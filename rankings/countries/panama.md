@@ -2,7 +2,7 @@
 
 97 ranked out of 5,103 developers who list Panama on GitHub. Entry needs about 25 followers. Updated 2026-12-25.
 
-7 of the 10 people checked so far published commits co-authored with Claude in the past year.
+8 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/ArkoSammy12"><img src="https://avatars.githubusercontent.com/u/121594394?s=48" width="24" height="24" alt=""></a> [ArkoSammy12](https://github.com/ArkoSammy12)<br><sub>James Villarreal</sub> | **654** | 1,494 | 0d | +5% | 0 | 32 | 0 | ▄▃▅▅██▄▃▅▅▆▃ |
 | 9 | <a href="https://github.com/ahmedrangel"><img src="https://avatars.githubusercontent.com/u/50090595?s=48" width="24" height="24" alt=""></a> [ahmedrangel](https://github.com/ahmedrangel)<br><sub>Ahmed Rangel</sub> | **641** | 1,270 | 1d | -1% | 2 | 42 | 1 <sub>0.1%</sub> | ▄▅▃▂▁▂▁█▅▂▄▅ |
 | 10 | <a href="https://github.com/berryhill"><img src="https://avatars.githubusercontent.com/u/2887364?s=48" width="24" height="24" alt=""></a> [berryhill](https://github.com/berryhill)<br><sub>Matt Berryhill</sub> | **640** | 549 | 9d | +92% | 0 | 33 | 2 <sub>0.6%</sub> | █▅▁▄▂▂▂▂▁▁▄▅ |
-| 11 | <a href="https://github.com/Commandtechno"><img src="https://avatars.githubusercontent.com/u/68407783?s=48" width="24" height="24" alt=""></a> [Commandtechno](https://github.com/Commandtechno)<br><sub>Techno</sub> | **636** | 409 | 6d | -3% | 0 | 49 | · | ▁▂▂▂▂▂▂▂▂▂▂█ |
+| 11 | <a href="https://github.com/Commandtechno"><img src="https://avatars.githubusercontent.com/u/68407783?s=48" width="24" height="24" alt=""></a> [Commandtechno](https://github.com/Commandtechno)<br><sub>Techno</sub> | **636** | 409 | 6d | -3% | 0 | 49 | 55 <sub>16.5%</sub> | ▁▂▂▂▂▂▂▂▂▂▂█ |
 | 12 | <a href="https://github.com/quitmeyer"><img src="https://avatars.githubusercontent.com/u/742627?s=48" width="24" height="24" alt=""></a> [quitmeyer](https://github.com/quitmeyer)<br><sub>Andrew Quitmeyer</sub> | **613** | 1,010 | 0d | +12% | 0 | 47 | · | ▅▇█▇▃▇▇▅▇██▄ |
 | 13 | <a href="https://github.com/jbrodriguez"><img src="https://avatars.githubusercontent.com/u/1305422?s=48" width="24" height="24" alt=""></a> [jbrodriguez](https://github.com/jbrodriguez)<br><sub>Juan B. Rodriguez</sub> | **612** | 164 | 1d | +178% | 1 | 46 | · | ▁▂▂▃▃▃▂▂▃▃▆█ |
 | 14 | <a href="https://github.com/SampleBias"><img src="https://avatars.githubusercontent.com/u/156245185?s=48" width="24" height="24" alt=""></a> [SampleBias](https://github.com/SampleBias)<br><sub>S4MPL3BI4S</sub> | **606** | 872 | 7d | +86% | 1 | 62 | · | ▂▄▄▆▄▄▄▂▃▃█▄ |
@@ -148,11 +148,12 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/dsfaccini"><img src="https://avatars.githubusercontent.com/u/64162682?s=48" width="24" height="24" alt=""></a> [dsfaccini](https://github.com/dsfaccini)<br><sub>David SF</sub> | **577 <sub>6.7%</sub>** | ▁▁▁▁▁▂▂▃▂▃██ |
 | 2 | <a href="https://github.com/demogar"><img src="https://avatars.githubusercontent.com/u/94550?s=48" width="24" height="24" alt=""></a> [demogar](https://github.com/demogar)<br><sub>Demostenes Garcia G.</sub> | **349 <sub>81.5%</sub>** | ▁▁▂▃▃▄▄▄▆▆█▅ |
-| 3 | <a href="https://github.com/neithanmo"><img src="https://avatars.githubusercontent.com/u/7524579?s=48" width="24" height="24" alt=""></a> [neithanmo](https://github.com/neithanmo)<br><sub>Natanael Mojica</sub> | **38 <sub>2.1%</sub>** | ▃▅▅▇▅▄▄▂▂▂█▃ |
-| 4 | <a href="https://github.com/ErickAgrazal"><img src="https://avatars.githubusercontent.com/u/2469331?s=48" width="24" height="24" alt=""></a> [ErickAgrazal](https://github.com/ErickAgrazal)<br><sub>Erick Agrazal</sub> | **31 <sub>49.2%</sub>** | ▂▃▄█▇▃▄▆▆▆▅▅ |
-| 5 | <a href="https://github.com/azapg"><img src="https://avatars.githubusercontent.com/u/61366528?s=48" width="24" height="24" alt=""></a> [azapg](https://github.com/azapg)<br><sub>Allan Zapata</sub> | **13 <sub>3.7%</sub>** | ▂▃▂▂▁▂▂▂▄▅▄█ |
-| 6 | <a href="https://github.com/berryhill"><img src="https://avatars.githubusercontent.com/u/2887364?s=48" width="24" height="24" alt=""></a> [berryhill](https://github.com/berryhill)<br><sub>Matt Berryhill</sub> | **2 <sub>0.6%</sub>** | █▅▁▄▂▂▂▂▁▁▄▅ |
-| 7 | <a href="https://github.com/ahmedrangel"><img src="https://avatars.githubusercontent.com/u/50090595?s=48" width="24" height="24" alt=""></a> [ahmedrangel](https://github.com/ahmedrangel)<br><sub>Ahmed Rangel</sub> | **1 <sub>0.1%</sub>** | ▄▅▃▂▁▂▁█▅▂▄▅ |
+| 3 | <a href="https://github.com/Commandtechno"><img src="https://avatars.githubusercontent.com/u/68407783?s=48" width="24" height="24" alt=""></a> [Commandtechno](https://github.com/Commandtechno)<br><sub>Techno</sub> | **55 <sub>16.5%</sub>** | ▁▂▂▂▂▂▂▂▂▂▂█ |
+| 4 | <a href="https://github.com/neithanmo"><img src="https://avatars.githubusercontent.com/u/7524579?s=48" width="24" height="24" alt=""></a> [neithanmo](https://github.com/neithanmo)<br><sub>Natanael Mojica</sub> | **38 <sub>2.1%</sub>** | ▃▅▅▇▅▄▄▂▂▂█▃ |
+| 5 | <a href="https://github.com/ErickAgrazal"><img src="https://avatars.githubusercontent.com/u/2469331?s=48" width="24" height="24" alt=""></a> [ErickAgrazal](https://github.com/ErickAgrazal)<br><sub>Erick Agrazal</sub> | **31 <sub>49.2%</sub>** | ▂▃▄█▇▃▄▆▆▆▅▅ |
+| 6 | <a href="https://github.com/azapg"><img src="https://avatars.githubusercontent.com/u/61366528?s=48" width="24" height="24" alt=""></a> [azapg](https://github.com/azapg)<br><sub>Allan Zapata</sub> | **13 <sub>3.7%</sub>** | ▂▃▂▂▁▂▂▂▄▅▄█ |
+| 7 | <a href="https://github.com/berryhill"><img src="https://avatars.githubusercontent.com/u/2887364?s=48" width="24" height="24" alt=""></a> [berryhill](https://github.com/berryhill)<br><sub>Matt Berryhill</sub> | **2 <sub>0.6%</sub>** | █▅▁▄▂▂▂▂▁▁▄▅ |
+| 8 | <a href="https://github.com/ahmedrangel"><img src="https://avatars.githubusercontent.com/u/50090595?s=48" width="24" height="24" alt=""></a> [ahmedrangel](https://github.com/ahmedrangel)<br><sub>Ahmed Rangel</sub> | **1 <sub>0.1%</sub>** | ▄▅▃▂▁▂▁█▅▂▄▅ |
 
 </details>
 

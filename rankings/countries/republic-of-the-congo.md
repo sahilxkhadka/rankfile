@@ -2,7 +2,7 @@
 
 98 ranked out of 518 developers who list Republic of the Congo on GitHub. Entry needs about 3 followers. Updated 2026-12-25.
 
-4 of the 10 people checked so far published commits co-authored with Claude in the past year.
+4 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/RICKOLLAS12"><img src="https://avatars.githubusercontent.com/u/192689209?s=48" width="24" height="24" alt=""></a> [RICKOLLAS12](https://github.com/RICKOLLAS12)<br><sub>rick ollas</sub> | **577** | 368 | 2d | +7% | 4 | 9 | 0 | ▂▂▂▃▄▅▂▃▃▃█▅ |
 | 9 | <a href="https://github.com/Flammeduciel"><img src="https://avatars.githubusercontent.com/u/187904627?s=48" width="24" height="24" alt=""></a> [Flammeduciel](https://github.com/Flammeduciel)<br><sub>Flamme Du Ciel WASS</sub> | **575** | 540 | 46d | +94% | 16 | 15 | 4 <sub>0.9%</sub> | ▁▁▁▁▁▁▁▂█▆█▆ |
 | 10 | <a href="https://github.com/Osiris-Balonga"><img src="https://avatars.githubusercontent.com/u/160490248?s=48" width="24" height="24" alt=""></a> [Osiris-Balonga](https://github.com/Osiris-Balonga)<br><sub>Emmanuel Osiris Balonga</sub> | **575** | 2,208 | 0d | -1% | 31 | 18 | 0 | ▁▁▁▁▁▁▂▃█▃▂▂ |
-| 11 | <a href="https://github.com/babacleven"><img src="https://avatars.githubusercontent.com/u/162316044?s=48" width="24" height="24" alt=""></a> [babacleven](https://github.com/babacleven)<br><sub>BABA Aristote Cleven </sub> | **526** | 306 | 1d | -23% | 5 | 9 | · | ▂▁▁▂▃▂▅█▄▇▃▂ |
+| 11 | <a href="https://github.com/babacleven"><img src="https://avatars.githubusercontent.com/u/162316044?s=48" width="24" height="24" alt=""></a> [babacleven](https://github.com/babacleven)<br><sub>BABA Aristote Cleven </sub> | **526** | 306 | 1d | -23% | 5 | 9 | 0 | ▂▁▁▂▃▂▅█▄▇▃▂ |
 | 12 | <a href="https://github.com/OrionWambert"><img src="https://avatars.githubusercontent.com/u/31405783?s=48" width="24" height="24" alt=""></a> [OrionWambert](https://github.com/OrionWambert)<br><sub>Orion WAMBERT</sub> | **525** | 93 | 0d | +53% | 0 | 21 | · | ▂▃▄▄▃▂▂▄▄▄█▄ |
 | 13 | <a href="https://github.com/JBixx"><img src="https://avatars.githubusercontent.com/u/191575966?s=48" width="24" height="24" alt=""></a> [JBixx](https://github.com/JBixx)<br><sub>HIRWA Jean Baptiste</sub> | **520** | 234 | 0d | -37% | 31 | 10 | · | ▂▂▂▂▂▂█▅▂▄▃▃ |
 | 14 | <a href="https://github.com/Saintrick-FM"><img src="https://avatars.githubusercontent.com/u/55754974?s=48" width="24" height="24" alt=""></a> [Saintrick-FM](https://github.com/Saintrick-FM)<br><sub>Francy Saintrick Malonga</sub> | **505** | 24 | 4d | +1% | 0 | 3 | · | ▂▂▂▂▂▂▃▄█▃▅▅ |

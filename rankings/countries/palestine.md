@@ -2,7 +2,7 @@
 
 87 ranked out of 8,079 developers who list Palestine on GitHub. Entry needs about 65 followers. Updated 2026-12-25.
 
-8 of the 10 people checked so far published commits co-authored with Claude in the past year.
+9 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/eyalroz"><img src="https://avatars.githubusercontent.com/u/8672255?s=48" width="24" height="24" alt=""></a> [eyalroz](https://github.com/eyalroz)<br><sub>Eyal Rozenberg</sub> | **660** | 910 | 1d | +221% | 13 | 180 | 1 <sub>0.4%</sub> | ▂▂▁▂▂▂▁▁▄█▂▁ |
 | 9 | <a href="https://github.com/zaqoutabed"><img src="https://avatars.githubusercontent.com/u/26047413?s=48" width="24" height="24" alt=""></a> [zaqoutabed](https://github.com/zaqoutabed)<br><sub>Abdallah A. Zaqout</sub> | **639** | 233 | 85d | +11% | 0 | 66 | 23 <sub>17.3%</sub> | ▂▂▁▂▁▂▂▃▄▄▆█ |
 | 10 | <a href="https://github.com/razannael"><img src="https://avatars.githubusercontent.com/u/127951072?s=48" width="24" height="24" alt=""></a> [razannael](https://github.com/razannael)<br><sub>Razan Tohimer</sub> | **634** | 1,579 | 25d | +340% | 0 | 65 | 15 <sub>0.8%</sub> | ▁▂▃▃▄▂▁▁▂▂█▄ |
-| 11 | <a href="https://github.com/mohammed4122002"><img src="https://avatars.githubusercontent.com/u/125014007?s=48" width="24" height="24" alt=""></a> [mohammed4122002](https://github.com/mohammed4122002)<br><sub>Mohammed abu saada</sub> | **627** | 581 | 4d | -38% | 9 | 413 | · | ▂▁▂▁▁▃▄█▂▁▃▇ |
+| 11 | <a href="https://github.com/mohammed4122002"><img src="https://avatars.githubusercontent.com/u/125014007?s=48" width="24" height="24" alt=""></a> [mohammed4122002](https://github.com/mohammed4122002)<br><sub>Mohammed abu saada</sub> | **627** | 581 | 4d | -38% | 9 | 413 | 22 <sub>5.2%</sub> | ▂▁▂▁▁▃▄█▂▁▃▇ |
 | 12 | <a href="https://github.com/ahmedfarani"><img src="https://avatars.githubusercontent.com/u/209498514?s=48" width="24" height="24" alt=""></a> [ahmedfarani](https://github.com/ahmedfarani)<br><sub>Ahmed Farani</sub> | **558** | 1,097 | 2d | -50% | 86 | 88 | · | ▁▁▁▂▁▂▅▅█▄▂▂ |
 | 13 | <a href="https://github.com/alaa-alsalehi"><img src="https://avatars.githubusercontent.com/u/1716129?s=48" width="24" height="24" alt=""></a> [alaa-alsalehi](https://github.com/alaa-alsalehi)<br><sub>Alaa Alsalehi</sub> | **550** | 79 | 3d | +441% | 27 | 69 | · | ▁▃▂▂▂▁▁▁▁▆▄█ |
 | 14 | <a href="https://github.com/skmail"><img src="https://avatars.githubusercontent.com/u/3670810?s=48" width="24" height="24" alt=""></a> [skmail](https://github.com/skmail) | **543** | 376 | 4d | +19% | 0 | 107 | · | ▁▁▁▂▁▁▃▅▇▆██ |
@@ -142,8 +142,9 @@
 | 4 | <a href="https://github.com/izadoesdev"><img src="https://avatars.githubusercontent.com/u/59828082?s=48" width="24" height="24" alt=""></a> [izadoesdev](https://github.com/izadoesdev)<br><sub>iza</sub> | **112 <sub>2.6%</sub>** | ▁▁▁▂▂▁▁▁▂▃▄█ |
 | 5 | <a href="https://github.com/slashben"><img src="https://avatars.githubusercontent.com/u/59160382?s=48" width="24" height="24" alt=""></a> [slashben](https://github.com/slashben)<br><sub>Ben Hirschberg</sub> | **42 <sub>4.7%</sub>** | ▃▃▂▃▆▃▅▂▂▃██ |
 | 6 | <a href="https://github.com/zaqoutabed"><img src="https://avatars.githubusercontent.com/u/26047413?s=48" width="24" height="24" alt=""></a> [zaqoutabed](https://github.com/zaqoutabed)<br><sub>Abdallah A. Zaqout</sub> | **23 <sub>17.3%</sub>** | ▂▂▁▂▁▂▂▃▄▄▆█ |
-| 7 | <a href="https://github.com/razannael"><img src="https://avatars.githubusercontent.com/u/127951072?s=48" width="24" height="24" alt=""></a> [razannael](https://github.com/razannael)<br><sub>Razan Tohimer</sub> | **15 <sub>0.8%</sub>** | ▁▂▃▃▄▂▁▁▂▂█▄ |
-| 8 | <a href="https://github.com/eyalroz"><img src="https://avatars.githubusercontent.com/u/8672255?s=48" width="24" height="24" alt=""></a> [eyalroz](https://github.com/eyalroz)<br><sub>Eyal Rozenberg</sub> | **1 <sub>0.4%</sub>** | ▂▂▁▂▂▂▁▁▄█▂▁ |
+| 7 | <a href="https://github.com/mohammed4122002"><img src="https://avatars.githubusercontent.com/u/125014007?s=48" width="24" height="24" alt=""></a> [mohammed4122002](https://github.com/mohammed4122002)<br><sub>Mohammed abu saada</sub> | **22 <sub>5.2%</sub>** | ▂▁▂▁▁▃▄█▂▁▃▇ |
+| 8 | <a href="https://github.com/razannael"><img src="https://avatars.githubusercontent.com/u/127951072?s=48" width="24" height="24" alt=""></a> [razannael](https://github.com/razannael)<br><sub>Razan Tohimer</sub> | **15 <sub>0.8%</sub>** | ▁▂▃▃▄▂▁▁▂▂█▄ |
+| 9 | <a href="https://github.com/eyalroz"><img src="https://avatars.githubusercontent.com/u/8672255?s=48" width="24" height="24" alt=""></a> [eyalroz](https://github.com/eyalroz)<br><sub>Eyal Rozenberg</sub> | **1 <sub>0.4%</sub>** | ▂▂▁▂▂▂▁▁▄█▂▁ |
 
 </details>
 

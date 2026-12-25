@@ -2,7 +2,7 @@
 
 100 ranked out of 3,218 developers who list Somalia on GitHub. Entry needs about 29 followers. Updated 2026-12-25.
 
-4 of the 10 people checked so far published commits co-authored with Claude in the past year.
+4 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/hayle01"><img src="https://avatars.githubusercontent.com/u/136359097?s=48" width="24" height="24" alt=""></a> [hayle01](https://github.com/hayle01)<br><sub> Mohamed Abdirahim Mohamed</sub> | **537** | 519 | 0d | -4% | 0 | 34 | 0 | ▁▂▂▃▂▃▄█▄▃▄▄ |
 | 9 | <a href="https://github.com/alidiamond1"><img src="https://avatars.githubusercontent.com/u/107695618?s=48" width="24" height="24" alt=""></a> [alidiamond1](https://github.com/alidiamond1)<br><sub>Ali Nor Abdulle</sub> | **531** | 82 | 3d | +95% | 0 | 85 | 14 <sub>25%</sub> | ▃▄▃▅▅▅▂▂█▃▇▆ |
 | 10 | <a href="https://github.com/ahmedibra28"><img src="https://avatars.githubusercontent.com/u/54572773?s=48" width="24" height="24" alt=""></a> [ahmedibra28](https://github.com/ahmedibra28)<br><sub>Ahmed Ibrahim</sub> | **519** | 57 | 2d | -3% | 0 | 78 | 0 | ▂▃▂▄▃▄▄▆▆▅█▃ |
-| 11 | <a href="https://github.com/mhbaando"><img src="https://avatars.githubusercontent.com/u/85341288?s=48" width="24" height="24" alt=""></a> [mhbaando](https://github.com/mhbaando)<br><sub>kamaal Abshir</sub> | **518** | 149 | 0d | 0% | 0 | 39 | · | ▁▂▂▂▃▂▄▅█▆▄▄ |
+| 11 | <a href="https://github.com/mhbaando"><img src="https://avatars.githubusercontent.com/u/85341288?s=48" width="24" height="24" alt=""></a> [mhbaando](https://github.com/mhbaando)<br><sub>kamaal Abshir</sub> | **518** | 149 | 0d | 0% | 0 | 39 | 0 | ▁▂▂▂▃▂▄▅█▆▄▄ |
 | 12 | <a href="https://github.com/ugaazka"><img src="https://avatars.githubusercontent.com/u/135448976?s=48" width="24" height="24" alt=""></a> [ugaazka](https://github.com/ugaazka)<br><sub>UgaaskaInTech</sub> | **516** | 70 | 63d | +71% | 0 | 172 | · | ▁▁▁▁▁▁▁▁▁▁▄█ |
 | 13 | <a href="https://github.com/najiibmohamed11"><img src="https://avatars.githubusercontent.com/u/114617596?s=48" width="24" height="24" alt=""></a> [najiibmohamed11](https://github.com/najiibmohamed11)<br><sub>Abdinajib </sub> | **499** | 58 | 28d | -3% | 0 | 63 | · | ▅▁▃▄▄▆▇█▇▅▄▄ |
 | 14 | <a href="https://github.com/abdorizak"><img src="https://avatars.githubusercontent.com/u/59319407?s=48" width="24" height="24" alt=""></a> [abdorizak](https://github.com/abdorizak)<br><sub>Abdirizak Abdalla </sub> | **496** | 197 | 0d | +3% | 0 | 91 | · | ▄▃█▄▄▂▂▄▅▂▅▄ |

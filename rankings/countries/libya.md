@@ -2,7 +2,7 @@
 
 99 ranked out of 1,847 developers who list Libya on GitHub. Entry needs about 24 followers. Updated 2026-12-25.
 
-7 of the 10 people checked so far published commits co-authored with Claude in the past year.
+8 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/alti3"><img src="https://avatars.githubusercontent.com/u/2446317?s=48" width="24" height="24" alt=""></a> [alti3](https://github.com/alti3)<br><sub>Altaher Emhemed</sub> | **625** | 192 | 28d | +26% | 0 | 26 | 0 | ▃▂▃▃▃▄▃▃▃▂▄█ |
 | 9 | <a href="https://github.com/ayagaidi"><img src="https://avatars.githubusercontent.com/u/42711252?s=48" width="24" height="24" alt=""></a> [ayagaidi](https://github.com/ayagaidi)<br><sub>Yaya</sub> | **620** | 155 | 50d | +76% | 0 | 39 | 0 | ▁▂▁▁▁▁▁▁▆▆█▆ |
 | 10 | <a href="https://github.com/khengari77"><img src="https://avatars.githubusercontent.com/u/56775117?s=48" width="24" height="24" alt=""></a> [khengari77](https://github.com/khengari77)<br><sub>Abdulrahman Khengari</sub> | **610** | 2,275 | 7d | +516% | 17 | 38 | 119 <sub>7.4%</sub> | ▁▁▁▁▁▁▁▁▁▁█▅ |
-| 11 | <a href="https://github.com/AliAgela-dev"><img src="https://avatars.githubusercontent.com/u/184314778?s=48" width="24" height="24" alt=""></a> [AliAgela-dev](https://github.com/AliAgela-dev)<br><sub>Ali Agela</sub> | **599** | 156 | 6d | -0% | 0 | 45 | · | ▂▂▃▃▂▄▃▃▇▃▄█ |
+| 11 | <a href="https://github.com/AliAgela-dev"><img src="https://avatars.githubusercontent.com/u/184314778?s=48" width="24" height="24" alt=""></a> [AliAgela-dev](https://github.com/AliAgela-dev)<br><sub>Ali Agela</sub> | **599** | 156 | 6d | -0% | 0 | 45 | 32 <sub>31.4%</sub> | ▂▂▃▃▂▄▃▃▇▃▄█ |
 | 12 | <a href="https://github.com/torgodly"><img src="https://avatars.githubusercontent.com/u/57685643?s=48" width="24" height="24" alt=""></a> [torgodly](https://github.com/torgodly)<br><sub>Abdullah al-hajj</sub> | **588** | 489 | 1d | +55% | 0 | 34 | · | ▃▄▃▃▃▃▂███▇▆ |
 | 13 | <a href="https://github.com/Mo7ammedXD"><img src="https://avatars.githubusercontent.com/u/141755868?s=48" width="24" height="24" alt=""></a> [Mo7ammedXD](https://github.com/Mo7ammedXD)<br><sub>MOHAMMED&#95;XD</sub> | **574** | 128 | 12d | +29% | 1 | 36 | · | ▂▄▅█▅▃▅▅▄▇▄█ |
 | 14 | <a href="https://github.com/Arjeeah"><img src="https://avatars.githubusercontent.com/u/160641647?s=48" width="24" height="24" alt=""></a> [Arjeeah](https://github.com/Arjeeah) | **547** | 103 | 20d | +12% | 2 | 47 | · | ▄▃▂▃▃▂▂▅▂▄▅█ |
@@ -154,7 +154,8 @@
 | 4 | <a href="https://github.com/khengari77"><img src="https://avatars.githubusercontent.com/u/56775117?s=48" width="24" height="24" alt=""></a> [khengari77](https://github.com/khengari77)<br><sub>Abdulrahman Khengari</sub> | **119 <sub>7.4%</sub>** | ▁▁▁▁▁▁▁▁▁▁█▅ |
 | 5 | <a href="https://github.com/mohn93"><img src="https://avatars.githubusercontent.com/u/11969733?s=48" width="24" height="24" alt=""></a> [mohn93](https://github.com/mohn93)<br><sub>Mohaned Benmesken</sub> | **60 <sub>2.4%</sub>** | ▁▃▂▃▄▅▂▃▅▇█▆ |
 | 6 | <a href="https://github.com/mosabsomaer"><img src="https://avatars.githubusercontent.com/u/50563652?s=48" width="24" height="24" alt=""></a> [mosabsomaer](https://github.com/mosabsomaer) | **35 <sub>12.1%</sub>** | ▂▂▄▃▂▂▂▂▆▇█▆ |
-| 7 | <a href="https://github.com/sulimanbenhalim"><img src="https://avatars.githubusercontent.com/u/44615499?s=48" width="24" height="24" alt=""></a> [sulimanbenhalim](https://github.com/sulimanbenhalim)<br><sub>Suliman Benhalim</sub> | **12 <sub>0.5%</sub>** | ▂▃▄▃▃▂▂▇▇██▄ |
+| 7 | <a href="https://github.com/AliAgela-dev"><img src="https://avatars.githubusercontent.com/u/184314778?s=48" width="24" height="24" alt=""></a> [AliAgela-dev](https://github.com/AliAgela-dev)<br><sub>Ali Agela</sub> | **32 <sub>31.4%</sub>** | ▂▂▃▃▂▄▃▃▇▃▄█ |
+| 8 | <a href="https://github.com/sulimanbenhalim"><img src="https://avatars.githubusercontent.com/u/44615499?s=48" width="24" height="24" alt=""></a> [sulimanbenhalim](https://github.com/sulimanbenhalim)<br><sub>Suliman Benhalim</sub> | **12 <sub>0.5%</sub>** | ▂▃▄▃▃▂▂▇▇██▄ |
 
 </details>
 

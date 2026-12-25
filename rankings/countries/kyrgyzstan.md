@@ -2,7 +2,7 @@
 
 100 ranked out of 4,757 developers who list Kyrgyzstan on GitHub. Entry needs about 38 followers. Updated 2026-12-25.
 
-7 of the 10 people checked so far published commits co-authored with Claude in the past year.
+8 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/ramilsalihar"><img src="https://avatars.githubusercontent.com/u/68570136?s=48" width="24" height="24" alt=""></a> [ramilsalihar](https://github.com/ramilsalihar)<br><sub>Rambo</sub> | **669** | 913 | 0d | +59% | 54 | 42 | 136 <sub>20.1%</sub> | ▁▃▂▆▇█▄▄▃▅█▆ |
 | 9 | <a href="https://github.com/dontsovcmc"><img src="https://avatars.githubusercontent.com/u/6192152?s=48" width="24" height="24" alt=""></a> [dontsovcmc](https://github.com/dontsovcmc)<br><sub>Evgeny Dontsov</sub> | **662** | 1,884 | 0d | +93% | 0 | 72 | 927 <sub>65.5%</sub> | ▁▁▁▃▃▁▁▂█▂▅▅ |
 | 10 | <a href="https://github.com/cengiz-pz"><img src="https://avatars.githubusercontent.com/u/112892340?s=48" width="24" height="24" alt=""></a> [cengiz-pz](https://github.com/cengiz-pz)<br><sub>Cengiz</sub> | **637** | 1,068 | 7d | +107% | 26 | 59 | 0 | ▂▃▃▄▂▂▁▁▁▁▂█ |
-| 11 | <a href="https://github.com/jumasheff"><img src="https://avatars.githubusercontent.com/u/3319967?s=48" width="24" height="24" alt=""></a> [jumasheff](https://github.com/jumasheff)<br><sub>murat</sub> | **608** | 137 | 6d | +70% | 0 | 71 | · | ▃▆▇▄▃▃▃▂▂▄█▆ |
+| 11 | <a href="https://github.com/jumasheff"><img src="https://avatars.githubusercontent.com/u/3319967?s=48" width="24" height="24" alt=""></a> [jumasheff](https://github.com/jumasheff)<br><sub>murat</sub> | **608** | 137 | 6d | +70% | 0 | 71 | 65 <sub>71.4%</sub> | ▃▆▇▄▃▃▃▂▂▄█▆ |
 | 12 | <a href="https://github.com/zoxon"><img src="https://avatars.githubusercontent.com/u/3866196?s=48" width="24" height="24" alt=""></a> [zoxon](https://github.com/zoxon)<br><sub>Zoxon</sub> | **587** | 194 | 8d | +12% | 0 | 78 | · | ▁▂▂▂▃▃▃▂▂▂█▄ |
 | 13 | <a href="https://github.com/Eldar2021"><img src="https://avatars.githubusercontent.com/u/76556278?s=48" width="24" height="24" alt=""></a> [Eldar2021](https://github.com/Eldar2021)<br><sub>Eldiiar Almazbek</sub> | **576** | 1,177 | 0d | -47% | 19 | 80 | · | ▃▄▂▃█▂▁▁▃▁▁▂ |
 | 14 | <a href="https://github.com/soffokl"><img src="https://avatars.githubusercontent.com/u/8612618?s=48" width="24" height="24" alt=""></a> [soffokl](https://github.com/soffokl)<br><sub>Dmitry Shihovtsev</sub> | **546** | 305 | 5d | +180% | 37 | 50 | · | ▁▂▁▂▁▂▂▂▂▃▄█ |
@@ -153,8 +153,9 @@
 | 2 | <a href="https://github.com/dontsovcmc"><img src="https://avatars.githubusercontent.com/u/6192152?s=48" width="24" height="24" alt=""></a> [dontsovcmc](https://github.com/dontsovcmc)<br><sub>Evgeny Dontsov</sub> | **927 <sub>65.5%</sub>** | ▁▁▁▃▃▁▁▂█▂▅▅ |
 | 3 | <a href="https://github.com/teimurjan"><img src="https://avatars.githubusercontent.com/u/17337276?s=48" width="24" height="24" alt=""></a> [teimurjan](https://github.com/teimurjan)<br><sub>Teimur Gasanov</sub> | **230 <sub>32.3%</sub>** | ▂▃▂▃▃▃▂▃▄▃█▃ |
 | 4 | <a href="https://github.com/ramilsalihar"><img src="https://avatars.githubusercontent.com/u/68570136?s=48" width="24" height="24" alt=""></a> [ramilsalihar](https://github.com/ramilsalihar)<br><sub>Rambo</sub> | **136 <sub>20.1%</sub>** | ▁▃▂▆▇█▄▄▃▅█▆ |
-| 5 | <a href="https://github.com/ilkhom19"><img src="https://avatars.githubusercontent.com/u/70379907?s=48" width="24" height="24" alt=""></a> [ilkhom19](https://github.com/ilkhom19)<br><sub>Ilkhom Sidikov</sub> | **24 <sub>3.5%</sub>** | ▁▂▂▄▂▃▂▂▇█▆▆ |
-| 6 | <a href="https://github.com/bashu"><img src="https://avatars.githubusercontent.com/u/144783?s=48" width="24" height="24" alt=""></a> [bashu](https://github.com/bashu)<br><sub>Basil Sh.</sub> | **6 <sub>0.7%</sub>** | ▄▄▂▂▂▂▂▅▇▃█▆ |
+| 5 | <a href="https://github.com/jumasheff"><img src="https://avatars.githubusercontent.com/u/3319967?s=48" width="24" height="24" alt=""></a> [jumasheff](https://github.com/jumasheff)<br><sub>murat</sub> | **65 <sub>71.4%</sub>** | ▃▆▇▄▃▃▃▂▂▄█▆ |
+| 6 | <a href="https://github.com/ilkhom19"><img src="https://avatars.githubusercontent.com/u/70379907?s=48" width="24" height="24" alt=""></a> [ilkhom19](https://github.com/ilkhom19)<br><sub>Ilkhom Sidikov</sub> | **24 <sub>3.5%</sub>** | ▁▂▂▄▂▃▂▂▇█▆▆ |
+| 7 | <a href="https://github.com/bashu"><img src="https://avatars.githubusercontent.com/u/144783?s=48" width="24" height="24" alt=""></a> [bashu](https://github.com/bashu)<br><sub>Basil Sh.</sub> | **6 <sub>0.7%</sub>** | ▄▄▂▂▂▂▂▅▇▃█▆ |
 
 </details>
 

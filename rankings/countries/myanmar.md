@@ -2,7 +2,7 @@
 
 99 ranked out of 7,864 developers who list Myanmar on GitHub. Entry needs about 59 followers. Updated 2026-12-25.
 
-6 of the 10 people checked so far published commits co-authored with Claude in the past year.
+7 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/MinKhantNaung"><img src="https://avatars.githubusercontent.com/u/117900000?s=48" width="24" height="24" alt=""></a> [MinKhantNaung](https://github.com/MinKhantNaung)<br><sub>Min Khant Naung</sub> | **643** | 263 | 3d | -34% | 0 | 390 | 0 | ▃▅▃▄▃▄▆▅█▃▅▆ |
 | 9 | <a href="https://github.com/ROM-robotics"><img src="https://avatars.githubusercontent.com/u/26279204?s=48" width="24" height="24" alt=""></a> [ROM-robotics](https://github.com/ROM-robotics)<br><sub>ROM Robotics</sub> | **634** | 675 | 21d | +360% | 2 | 154 | 0 | ▅▄▃▆▂▅▂▁▂▄█▄ |
 | 10 | <a href="https://github.com/PyaeSoneAungRgn"><img src="https://avatars.githubusercontent.com/u/44226349?s=48" width="24" height="24" alt=""></a> [PyaeSoneAungRgn](https://github.com/PyaeSoneAungRgn)<br><sub>Pyae Sone Aung</sub> | **633** | 157 | 9d | -15% | 6 | 89 | 32 <sub>23.2%</sub> | ▄▅▆▄▄█▆▅▄▃▆▅ |
-| 11 | <a href="https://github.com/Hein-HtetSan"><img src="https://avatars.githubusercontent.com/u/99192842?s=48" width="24" height="24" alt=""></a> [Hein-HtetSan](https://github.com/Hein-HtetSan)<br><sub>dev&#64;hnhts</sub> | **604** | 130 | 1d | -8% | 0 | 200 | · | ▃█▄▇▄▆▄▃▃▄▅▂ |
+| 11 | <a href="https://github.com/Hein-HtetSan"><img src="https://avatars.githubusercontent.com/u/99192842?s=48" width="24" height="24" alt=""></a> [Hein-HtetSan](https://github.com/Hein-HtetSan)<br><sub>dev&#64;hnhts</sub> | **604** | 130 | 1d | -8% | 0 | 200 | 2 <sub>1.9%</sub> | ▃█▄▇▄▆▄▃▃▄▅▂ |
 | 12 | <a href="https://github.com/myat-kyaw-thu"><img src="https://avatars.githubusercontent.com/u/149857208?s=48" width="24" height="24" alt=""></a> [myat-kyaw-thu](https://github.com/myat-kyaw-thu)<br><sub>Myat Kyaw Thu</sub> | **568** | 666 | 1d | +15% | 0 | 72 | · | ▅▃▃█▇▃▂▂▂▂▄▁ |
 | 13 | <a href="https://github.com/lwinmoepaing"><img src="https://avatars.githubusercontent.com/u/49163775?s=48" width="24" height="24" alt=""></a> [lwinmoepaing](https://github.com/lwinmoepaing)<br><sub>Lwin Moe Paing</sub> | **561** | 150 | 8d | +938% | 34 | 693 | · | ▁▁▂▁▁▁▁▁▁▂██ |
 | 14 | <a href="https://github.com/HyatMyat4"><img src="https://avatars.githubusercontent.com/u/111511055?s=48" width="24" height="24" alt=""></a> [HyatMyat4](https://github.com/HyatMyat4)<br><sub>Mr.HtetMyat</sub> | **547** | 86 | 0d | -5% | 0 | 91 | · | ▂▃▃▃██▅▅▆▅▅▄ |
@@ -153,7 +153,8 @@
 | 3 | <a href="https://github.com/minlaxz"><img src="https://avatars.githubusercontent.com/u/17030412?s=48" width="24" height="24" alt=""></a> [minlaxz](https://github.com/minlaxz)<br><sub>Min Min Latt</sub> | **291 <sub>36.6%</sub>** | ▂▃▃▂▂▂▂▇█▆▆▄ |
 | 4 | <a href="https://github.com/thanthtooaung-coding"><img src="https://avatars.githubusercontent.com/u/148937860?s=48" width="24" height="24" alt=""></a> [thanthtooaung-coding](https://github.com/thanthtooaung-coding)<br><sub>Thant Htoo Aung</sub> | **96 <sub>6.8%</sub>** | ▄▆▄▆▆▆▄▆▄▃██ |
 | 5 | <a href="https://github.com/PyaeSoneAungRgn"><img src="https://avatars.githubusercontent.com/u/44226349?s=48" width="24" height="24" alt=""></a> [PyaeSoneAungRgn](https://github.com/PyaeSoneAungRgn)<br><sub>Pyae Sone Aung</sub> | **32 <sub>23.2%</sub>** | ▄▅▆▄▄█▆▅▄▃▆▅ |
-| 6 | <a href="https://github.com/arkarmin-gg"><img src="https://avatars.githubusercontent.com/u/134714087?s=48" width="24" height="24" alt=""></a> [arkarmin-gg](https://github.com/arkarmin-gg)<br><sub>Arkar Min</sub> | **1 <sub>0.4%</sub>** | ▃▃▂▂▁▂▂▃▄▅█▃ |
+| 6 | <a href="https://github.com/Hein-HtetSan"><img src="https://avatars.githubusercontent.com/u/99192842?s=48" width="24" height="24" alt=""></a> [Hein-HtetSan](https://github.com/Hein-HtetSan)<br><sub>dev&#64;hnhts</sub> | **2 <sub>1.9%</sub>** | ▃█▄▇▄▆▄▃▃▄▅▂ |
+| 7 | <a href="https://github.com/arkarmin-gg"><img src="https://avatars.githubusercontent.com/u/134714087?s=48" width="24" height="24" alt=""></a> [arkarmin-gg](https://github.com/arkarmin-gg)<br><sub>Arkar Min</sub> | **1 <sub>0.4%</sub>** | ▃▃▂▂▁▂▂▃▄▅█▃ |
 
 </details>
 

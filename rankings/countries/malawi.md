@@ -2,7 +2,7 @@
 
 100 ranked out of 2,644 developers who list Malawi on GitHub. Entry needs about 33 followers. Updated 2026-12-25.
 
-3 of the 10 people checked so far published commits co-authored with Claude in the past year.
+4 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/ACT91"><img src="https://avatars.githubusercontent.com/u/123127143?s=48" width="24" height="24" alt=""></a> [ACT91](https://github.com/ACT91)<br><sub>Stanley Gersom</sub> | **602** | 259 | 25d | +16% | 1 | 749 | 0 | ▃▂▁▂▂▃▃▂▂▂▁█ |
 | 9 | <a href="https://github.com/Valent-p"><img src="https://avatars.githubusercontent.com/u/206994758?s=48" width="24" height="24" alt=""></a> [Valent-p](https://github.com/Valent-p)<br><sub>Valentino Phiri - Programmer</sub> | **586** | 244 | 292d | -21% | 1 | 40 | 0 | ▃▃▄▇▇▅▆▇▇▄█▄ |
 | 10 | <a href="https://github.com/IsaacKalambo22"><img src="https://avatars.githubusercontent.com/u/95420213?s=48" width="24" height="24" alt=""></a> [IsaacKalambo22](https://github.com/IsaacKalambo22)<br><sub>Isaac Kalambo</sub> | **569** | 694 | 365+d | +18% | 0 | 243 | 3 <sub>0.6%</sub> | ▂▄▃▅▅▆▃▄█▇▅▆ |
-| 11 | <a href="https://github.com/Marhardal"><img src="https://avatars.githubusercontent.com/u/114500768?s=48" width="24" height="24" alt=""></a> [Marhardal](https://github.com/Marhardal)<br><sub>Martin Harawa</sub> | **569** | 174 | 0d | +4% | 0 | 576 | · | ▄▄▄▅▃▄▃▄▄▂▃█ |
+| 11 | <a href="https://github.com/Marhardal"><img src="https://avatars.githubusercontent.com/u/114500768?s=48" width="24" height="24" alt=""></a> [Marhardal](https://github.com/Marhardal)<br><sub>Martin Harawa</sub> | **569** | 174 | 0d | +4% | 0 | 576 | 48 <sub>30.4%</sub> | ▄▄▄▅▃▄▃▄▄▂▃█ |
 | 12 | <a href="https://github.com/uniquedj95"><img src="https://avatars.githubusercontent.com/u/20181125?s=48" width="24" height="24" alt=""></a> [uniquedj95](https://github.com/uniquedj95)<br><sub>Daniel Justin</sub> | **553** | 924 | 0d | +139% | 211 | 51 | · | ▁▂▁▁▄▂▃▂▃▁█▆ |
 | 13 | <a href="https://github.com/dnlmgwi"><img src="https://avatars.githubusercontent.com/u/54575392?s=48" width="24" height="24" alt=""></a> [dnlmgwi](https://github.com/dnlmgwi)<br><sub>Daniel P. Mgawi</sub> | **541** | 54 | 2d | -29% | 0 | 78 | · | ▁▂▃▃▃▃▃▃▄▂▄█ |
 | 14 | <a href="https://github.com/TgkCapture"><img src="https://avatars.githubusercontent.com/u/71700867?s=48" width="24" height="24" alt=""></a> [TgkCapture](https://github.com/TgkCapture)<br><sub>tgkcapture</sub> | **540** | 1,126 | 3d | +786% | 13 | 197 | · | ▁▂▃▆▂▁▁▁▁▁█▅ |
@@ -150,8 +150,9 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/michsethowusu"><img src="https://avatars.githubusercontent.com/u/200200197?s=48" width="24" height="24" alt=""></a> [michsethowusu](https://github.com/michsethowusu)<br><sub>Mich-Seth Owusu</sub> | **836 <sub>30.8%</sub>** | ▂▄▄▂▂▄▂▄▇█▇▃ |
-| 2 | <a href="https://github.com/zikani03"><img src="https://avatars.githubusercontent.com/u/1501387?s=48" width="24" height="24" alt=""></a> [zikani03](https://github.com/zikani03)<br><sub>Zikani Nyirenda Mwase</sub> | **5 <sub>0.5%</sub>** | ▃▄▄▄▅▇█▅▄▄▅▃ |
-| 3 | <a href="https://github.com/IsaacKalambo22"><img src="https://avatars.githubusercontent.com/u/95420213?s=48" width="24" height="24" alt=""></a> [IsaacKalambo22](https://github.com/IsaacKalambo22)<br><sub>Isaac Kalambo</sub> | **3 <sub>0.6%</sub>** | ▂▄▃▅▅▆▃▄█▇▅▆ |
+| 2 | <a href="https://github.com/Marhardal"><img src="https://avatars.githubusercontent.com/u/114500768?s=48" width="24" height="24" alt=""></a> [Marhardal](https://github.com/Marhardal)<br><sub>Martin Harawa</sub> | **48 <sub>30.4%</sub>** | ▄▄▄▅▃▄▃▄▄▂▃█ |
+| 3 | <a href="https://github.com/zikani03"><img src="https://avatars.githubusercontent.com/u/1501387?s=48" width="24" height="24" alt=""></a> [zikani03](https://github.com/zikani03)<br><sub>Zikani Nyirenda Mwase</sub> | **5 <sub>0.5%</sub>** | ▃▄▄▄▅▇█▅▄▄▅▃ |
+| 4 | <a href="https://github.com/IsaacKalambo22"><img src="https://avatars.githubusercontent.com/u/95420213?s=48" width="24" height="24" alt=""></a> [IsaacKalambo22](https://github.com/IsaacKalambo22)<br><sub>Isaac Kalambo</sub> | **3 <sub>0.6%</sub>** | ▂▄▃▅▅▆▃▄█▇▅▆ |
 
 </details>
 

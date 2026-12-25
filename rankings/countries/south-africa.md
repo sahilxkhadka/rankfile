@@ -2,7 +2,7 @@
 
 101 ranked out of 58,789 developers who list South Africa on GitHub. Entry needs about 189 followers. Updated 2026-12-25.
 
-8 of the 10 people checked so far published commits co-authored with Claude in the past year.
+9 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/tiaanduplessis"><img src="https://avatars.githubusercontent.com/u/18066992?s=48" width="24" height="24" alt=""></a> [tiaanduplessis](https://github.com/tiaanduplessis)<br><sub>Tiaan</sub> | **792** | 849 | 96d | 0% | 1 | 289 | 135 <sub>27.7%</sub> | ▁▂▂▂▂▃▄▃▃▆█▇ |
 | 9 | <a href="https://github.com/kamikazechaser"><img src="https://avatars.githubusercontent.com/u/18488025?s=48" width="24" height="24" alt=""></a> [kamikazechaser](https://github.com/kamikazechaser)<br><sub>Mohamed Sohail</sub> | **779** | 1,671 | 0d | +18% | 19 | 225 | 3 <sub>0.3%</sub> | ▁▂▂▂▂▃▃▃▄▄█▃ |
 | 10 | <a href="https://github.com/roryp"><img src="https://avatars.githubusercontent.com/u/6388864?s=48" width="24" height="24" alt=""></a> [roryp](https://github.com/roryp)<br><sub>Rory Preddy</sub> | **778** | 2,195 | 1d | +89% | 6 | 255 | 0 | ▆▆▇█▅▆▅▂▃▄▇▅ |
-| 11 | <a href="https://github.com/BioGeek"><img src="https://avatars.githubusercontent.com/u/59344?s=48" width="24" height="24" alt=""></a> [BioGeek](https://github.com/BioGeek)<br><sub>Jeroen Van Goey</sub> | **775** | 2,157 | 3d | +42% | 48 | 215 | · | ▁▁▁▁▁▂▁▂▂▃█▄ |
+| 11 | <a href="https://github.com/BioGeek"><img src="https://avatars.githubusercontent.com/u/59344?s=48" width="24" height="24" alt=""></a> [BioGeek](https://github.com/BioGeek)<br><sub>Jeroen Van Goey</sub> | **775** | 2,157 | 3d | +42% | 48 | 215 | 1,068 <sub>63.5%</sub> | ▁▁▁▁▁▂▁▂▂▃█▄ |
 | 12 | <a href="https://github.com/rizonesoft"><img src="https://avatars.githubusercontent.com/u/8640728?s=48" width="24" height="24" alt=""></a> [rizonesoft](https://github.com/rizonesoft)<br><sub>Derick Payne</sub> | **770** | 34,746 | 51d | +51% | 1 | 301 | · | ▁▁▂▃▁▁▁▁▂▂▆█ |
 | 13 | <a href="https://github.com/abhi18av"><img src="https://avatars.githubusercontent.com/u/12799326?s=48" width="24" height="24" alt=""></a> [abhi18av](https://github.com/abhi18av)<br><sub>Abhinav Sharma</sub> | **753** | 1,750 | 6d | -27% | 7 | 310 | · | ▂▂▂▇▅█▆▄▅▂▅▅ |
 | 14 | <a href="https://github.com/ShaunSHamilton"><img src="https://avatars.githubusercontent.com/u/51722130?s=48" width="24" height="24" alt=""></a> [ShaunSHamilton](https://github.com/ShaunSHamilton)<br><sub>Shaun Hamilton</sub> | **752** | 1,051 | 4d | -35% | 139 | 194 | · | ▃▄▅▆▆▅▆▅▆▃▄█ |
@@ -151,12 +151,13 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/schalkneethling"><img src="https://avatars.githubusercontent.com/u/10350960?s=48" width="24" height="24" alt=""></a> [schalkneethling](https://github.com/schalkneethling)<br><sub>Schalk Neethling</sub> | **2,198 <sub>36.7%</sub>** | ▁▁▂▂▂▃▃▄▃▄█▅ |
-| 2 | <a href="https://github.com/rebelchris"><img src="https://avatars.githubusercontent.com/u/554874?s=48" width="24" height="24" alt=""></a> [rebelchris](https://github.com/rebelchris)<br><sub>Chris Bongers</sub> | **218 <sub>27.1%</sub>** | ▃█▅▃▂▂▂▂▄▄▅▂ |
-| 3 | <a href="https://github.com/peterp"><img src="https://avatars.githubusercontent.com/u/44849?s=48" width="24" height="24" alt=""></a> [peterp](https://github.com/peterp)<br><sub>Peter Pistorius</sub> | **176 <sub>7.5%</sub>** | ▂▂▆██▇▂▂▄▃▃▅ |
-| 4 | <a href="https://github.com/tiaanduplessis"><img src="https://avatars.githubusercontent.com/u/18066992?s=48" width="24" height="24" alt=""></a> [tiaanduplessis](https://github.com/tiaanduplessis)<br><sub>Tiaan</sub> | **135 <sub>27.7%</sub>** | ▁▂▂▂▂▃▄▃▃▆█▇ |
-| 5 | <a href="https://github.com/alexmojaki"><img src="https://avatars.githubusercontent.com/u/3627481?s=48" width="24" height="24" alt=""></a> [alexmojaki](https://github.com/alexmojaki)<br><sub>Alex Hall</sub> | **87 <sub>7%</sub>** | ▂█▆▂▃▄▂▂▂▂▄▂ |
-| 6 | <a href="https://github.com/mattleibow"><img src="https://avatars.githubusercontent.com/u/1096616?s=48" width="24" height="24" alt=""></a> [mattleibow](https://github.com/mattleibow)<br><sub>Matthew Leibowitz</sub> | **9 <sub>0.4%</sub>** | ▁▅▃█▅▅▅▃▅▅█▆ |
-| 7 | <a href="https://github.com/kamikazechaser"><img src="https://avatars.githubusercontent.com/u/18488025?s=48" width="24" height="24" alt=""></a> [kamikazechaser](https://github.com/kamikazechaser)<br><sub>Mohamed Sohail</sub> | **3 <sub>0.3%</sub>** | ▁▂▂▂▂▃▃▃▄▄█▃ |
+| 2 | <a href="https://github.com/BioGeek"><img src="https://avatars.githubusercontent.com/u/59344?s=48" width="24" height="24" alt=""></a> [BioGeek](https://github.com/BioGeek)<br><sub>Jeroen Van Goey</sub> | **1,068 <sub>63.5%</sub>** | ▁▁▁▁▁▂▁▂▂▃█▄ |
+| 3 | <a href="https://github.com/rebelchris"><img src="https://avatars.githubusercontent.com/u/554874?s=48" width="24" height="24" alt=""></a> [rebelchris](https://github.com/rebelchris)<br><sub>Chris Bongers</sub> | **218 <sub>27.1%</sub>** | ▃█▅▃▂▂▂▂▄▄▅▂ |
+| 4 | <a href="https://github.com/peterp"><img src="https://avatars.githubusercontent.com/u/44849?s=48" width="24" height="24" alt=""></a> [peterp](https://github.com/peterp)<br><sub>Peter Pistorius</sub> | **176 <sub>7.5%</sub>** | ▂▂▆██▇▂▂▄▃▃▅ |
+| 5 | <a href="https://github.com/tiaanduplessis"><img src="https://avatars.githubusercontent.com/u/18066992?s=48" width="24" height="24" alt=""></a> [tiaanduplessis](https://github.com/tiaanduplessis)<br><sub>Tiaan</sub> | **135 <sub>27.7%</sub>** | ▁▂▂▂▂▃▄▃▃▆█▇ |
+| 6 | <a href="https://github.com/alexmojaki"><img src="https://avatars.githubusercontent.com/u/3627481?s=48" width="24" height="24" alt=""></a> [alexmojaki](https://github.com/alexmojaki)<br><sub>Alex Hall</sub> | **87 <sub>7%</sub>** | ▂█▆▂▃▄▂▂▂▂▄▂ |
+| 7 | <a href="https://github.com/mattleibow"><img src="https://avatars.githubusercontent.com/u/1096616?s=48" width="24" height="24" alt=""></a> [mattleibow](https://github.com/mattleibow)<br><sub>Matthew Leibowitz</sub> | **9 <sub>0.4%</sub>** | ▁▅▃█▅▅▅▃▅▅█▆ |
+| 8 | <a href="https://github.com/kamikazechaser"><img src="https://avatars.githubusercontent.com/u/18488025?s=48" width="24" height="24" alt=""></a> [kamikazechaser](https://github.com/kamikazechaser)<br><sub>Mohamed Sohail</sub> | **3 <sub>0.3%</sub>** | ▁▂▂▂▂▃▃▃▄▄█▃ |
 
 </details>
 

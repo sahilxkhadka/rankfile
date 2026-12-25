@@ -2,7 +2,7 @@
 
 100 ranked out of 18,137 developers who list Tunisia on GitHub. Entry needs about 142 followers. Updated 2026-12-25.
 
-7 of the 10 people checked so far published commits co-authored with Claude in the past year.
+7 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/mehdibha"><img src="https://avatars.githubusercontent.com/u/12223900?s=48" width="24" height="24" alt=""></a> [mehdibha](https://github.com/mehdibha)<br><sub>mehdi</sub> | **713** | 1,688 | 0d | -34% | 2 | 205 | 265 <sub>39.7%</sub> | ▂▁▁▁▁▄▆▄▅█▂▁ |
 | 9 | <a href="https://github.com/AzyzHm"><img src="https://avatars.githubusercontent.com/u/128410730?s=48" width="24" height="24" alt=""></a> [AzyzHm](https://github.com/AzyzHm)<br><sub>Mohammed Aziz Hammemi</sub> | **708** | 2,076 | 2d | -58% | 21 | 174 | 0 | ▁▁▁▁▁▁▃██▂▃▂ |
 | 10 | <a href="https://github.com/anas1412"><img src="https://avatars.githubusercontent.com/u/29773651?s=48" width="24" height="24" alt=""></a> [anas1412](https://github.com/anas1412)<br><sub>Anas B.</sub> | **706** | 3,888 | 4d | +4% | 1 | 263 | 28 <sub>0.8%</sub> | ▁▅▅▂▂▄▃▃▄█▅▃ |
-| 11 | <a href="https://github.com/haythemgalelem"><img src="https://avatars.githubusercontent.com/u/26298059?s=48" width="24" height="24" alt=""></a> [haythemgalelem](https://github.com/haythemgalelem)<br><sub>HAGTIC</sub> | **689** | 25,872 | 6d | +32% | 0 | 183 | · | █▁▁▁▁▁▁▁▁▁▁▁ |
+| 11 | <a href="https://github.com/haythemgalelem"><img src="https://avatars.githubusercontent.com/u/26298059?s=48" width="24" height="24" alt=""></a> [haythemgalelem](https://github.com/haythemgalelem)<br><sub>HAGTIC</sub> | **689** | 25,872 | 6d | +32% | 0 | 183 | 0 | █▁▁▁▁▁▁▁▁▁▁▁ |
 | 12 | <a href="https://github.com/yosrikhiari"><img src="https://avatars.githubusercontent.com/u/148056014?s=48" width="24" height="24" alt=""></a> [yosrikhiari](https://github.com/yosrikhiari)<br><sub>Yosri Khiari</sub> | **674** | 1,287 | 1d | +9% | 1 | 258 | · | ▁▁▁▁▂▃▄▅█▅▆▂ |
 | 13 | <a href="https://github.com/01JAMIL"><img src="https://avatars.githubusercontent.com/u/82522763?s=48" width="24" height="24" alt=""></a> [01JAMIL](https://github.com/01JAMIL)<br><sub>Jamil Ben Brahim</sub> | **664** | 259 | 5d | -38% | 0 | 465 | · | ▆▆▅█▄█▄▃▄▃▂▃ |
 | 14 | <a href="https://github.com/ahmnouira"><img src="https://avatars.githubusercontent.com/u/31603793?s=48" width="24" height="24" alt=""></a> [ahmnouira](https://github.com/ahmnouira)<br><sub>Ahmed Nouira</sub> | **655** | 213 | 20d | -15% | 0 | 1,260 | · | ▃▃▄▅▅▅▃▅█▃▅▄ |

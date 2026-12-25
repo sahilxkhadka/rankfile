@@ -2,7 +2,7 @@
 
 97 ranked out of 2,948 developers who list Oman on GitHub. Entry needs about 23 followers. Updated 2026-12-25.
 
-9 of the 10 people checked so far published commits co-authored with Claude in the past year.
+10 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/pylover"><img src="https://avatars.githubusercontent.com/u/1302253?s=48" width="24" height="24" alt=""></a> [pylover](https://github.com/pylover)<br><sub>Vahid</sub> | **613** | 616 | 5d | -4% | 1 | 430 | 1 <sub>0.2%</sub> | ▁▃▃█▄▁▂█▆▄▄▅ |
 | 9 | <a href="https://github.com/iamsj7"><img src="https://avatars.githubusercontent.com/u/28638858?s=48" width="24" height="24" alt=""></a> [iamsj7](https://github.com/iamsj7)<br><sub>Shaik Jaleel</sub> | **596** | 352 | 2d | +8% | 0 | 46 | 0 | ▁▂▁▂▄▂▃▃▄▅▄█ |
 | 10 | <a href="https://github.com/falhad"><img src="https://avatars.githubusercontent.com/u/7738359?s=48" width="24" height="24" alt=""></a> [falhad](https://github.com/falhad)<br><sub>Farhad Navayazdan</sub> | **583** | 278 | 27d | +62% | 0 | 35 | 160 <sub>59.9%</sub> | ▁▁▁▂▇█▄▂▄█▅▆ |
-| 11 | <a href="https://github.com/byteab"><img src="https://avatars.githubusercontent.com/u/46188784?s=48" width="24" height="24" alt=""></a> [byteab](https://github.com/byteab)<br><sub>Ehsan sarshar</sub> | **575** | 168 | 4d | +41% | 0 | 108 | · | ▃▆▄▅▆▅▆▃█▆▇▆ |
+| 11 | <a href="https://github.com/byteab"><img src="https://avatars.githubusercontent.com/u/46188784?s=48" width="24" height="24" alt=""></a> [byteab](https://github.com/byteab)<br><sub>Ehsan sarshar</sub> | **575** | 168 | 4d | +41% | 0 | 108 | 50 <sub>27%</sub> | ▃▆▄▅▆▅▆▃█▆▇▆ |
 | 12 | <a href="https://github.com/prp-e"><img src="https://avatars.githubusercontent.com/u/1078404?s=48" width="24" height="24" alt=""></a> [prp-e](https://github.com/prp-e)<br><sub>Muhammadreza Haghiri</sub> | **562** | 17,973 | 0d | +60% | 0 | 398 | · | ▁▃▁▁▁▁▁▁▁▁▇█ |
 | 13 | <a href="https://github.com/nRafinia"><img src="https://avatars.githubusercontent.com/u/3767882?s=48" width="24" height="24" alt=""></a> [nRafinia](https://github.com/nRafinia)<br><sub>Vali &#40;naser&#41; Rafinia</sub> | **556** | 599 | 21d | +95% | 1 | 35 | · | ▁▁▁▁▁▂▁▂▅▃██ |
 | 14 | <a href="https://github.com/Sabermotamedi"><img src="https://avatars.githubusercontent.com/u/12557356?s=48" width="24" height="24" alt=""></a> [Sabermotamedi](https://github.com/Sabermotamedi)<br><sub>Saber</sub> | **554** | 409 | 3d | -36% | 0 | 25 | · | ▁▅▄█▃▄▄▂▇▂▄▃ |
@@ -149,10 +149,11 @@
 | 1 | <a href="https://github.com/shm379"><img src="https://avatars.githubusercontent.com/u/17412223?s=48" width="24" height="24" alt=""></a> [shm379](https://github.com/shm379)<br><sub>Hussein</sub> | **287 <sub>18.5%</sub>** | ▁▁▁▂▁▃▃▄▆▄█▆ |
 | 2 | <a href="https://github.com/truthofmatthew"><img src="https://avatars.githubusercontent.com/u/3770570?s=48" width="24" height="24" alt=""></a> [truthofmatthew](https://github.com/truthofmatthew)<br><sub>Matthew Truth</sub> | **245 <sub>84.5%</sub>** | ▁▁▁▁▃▅█▇▁▂▂▁ |
 | 3 | <a href="https://github.com/falhad"><img src="https://avatars.githubusercontent.com/u/7738359?s=48" width="24" height="24" alt=""></a> [falhad](https://github.com/falhad)<br><sub>Farhad Navayazdan</sub> | **160 <sub>59.9%</sub>** | ▁▁▁▂▇█▄▂▄█▅▆ |
-| 4 | <a href="https://github.com/sanjeed5"><img src="https://avatars.githubusercontent.com/u/40694326?s=48" width="24" height="24" alt=""></a> [sanjeed5](https://github.com/sanjeed5)<br><sub>Sanjeed</sub> | **13 <sub>3.6%</sub>** | ▂▂▂▂▂▂▄▅▄▃█▇ |
-| 5 | <a href="https://github.com/geek0609"><img src="https://avatars.githubusercontent.com/u/66074607?s=48" width="24" height="24" alt=""></a> [geek0609](https://github.com/geek0609)<br><sub>Ashwin Devi Srinivasan</sub> | **13 <sub>0.5%</sub>** | ▂▂▂▂▁▁▂▂▄█▅█ |
-| 6 | <a href="https://github.com/CodelineAtyab"><img src="https://avatars.githubusercontent.com/u/119934383?s=48" width="24" height="24" alt=""></a> [CodelineAtyab](https://github.com/CodelineAtyab)<br><sub>Syed Atyab Hussain</sub> | **2 <sub>0.6%</sub>** | ▂▂▂▃▃▄▂▂▂▇█▅ |
-| 7 | <a href="https://github.com/pylover"><img src="https://avatars.githubusercontent.com/u/1302253?s=48" width="24" height="24" alt=""></a> [pylover](https://github.com/pylover)<br><sub>Vahid</sub> | **1 <sub>0.2%</sub>** | ▁▃▃█▄▁▂█▆▄▄▅ |
+| 4 | <a href="https://github.com/byteab"><img src="https://avatars.githubusercontent.com/u/46188784?s=48" width="24" height="24" alt=""></a> [byteab](https://github.com/byteab)<br><sub>Ehsan sarshar</sub> | **50 <sub>27%</sub>** | ▃▆▄▅▆▅▆▃█▆▇▆ |
+| 5 | <a href="https://github.com/sanjeed5"><img src="https://avatars.githubusercontent.com/u/40694326?s=48" width="24" height="24" alt=""></a> [sanjeed5](https://github.com/sanjeed5)<br><sub>Sanjeed</sub> | **13 <sub>3.6%</sub>** | ▂▂▂▂▂▂▄▅▄▃█▇ |
+| 6 | <a href="https://github.com/geek0609"><img src="https://avatars.githubusercontent.com/u/66074607?s=48" width="24" height="24" alt=""></a> [geek0609](https://github.com/geek0609)<br><sub>Ashwin Devi Srinivasan</sub> | **13 <sub>0.5%</sub>** | ▂▂▂▂▁▁▂▂▄█▅█ |
+| 7 | <a href="https://github.com/CodelineAtyab"><img src="https://avatars.githubusercontent.com/u/119934383?s=48" width="24" height="24" alt=""></a> [CodelineAtyab](https://github.com/CodelineAtyab)<br><sub>Syed Atyab Hussain</sub> | **2 <sub>0.6%</sub>** | ▂▂▂▃▃▄▂▂▂▇█▅ |
+| 8 | <a href="https://github.com/pylover"><img src="https://avatars.githubusercontent.com/u/1302253?s=48" width="24" height="24" alt=""></a> [pylover](https://github.com/pylover)<br><sub>Vahid</sub> | **1 <sub>0.2%</sub>** | ▁▃▃█▄▁▂█▆▄▄▅ |
 
 </details>
 

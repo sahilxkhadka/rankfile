@@ -2,7 +2,7 @@
 
 100 ranked out of 3,199 developers who list Nicaragua on GitHub. Entry needs about 26 followers. Updated 2026-12-25.
 
-8 of the 10 people checked so far published commits co-authored with Claude in the past year.
+8 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/Crdzbird"><img src="https://avatars.githubusercontent.com/u/7727498?s=48" width="24" height="24" alt=""></a> [Crdzbird](https://github.com/Crdzbird)<br><sub>Luis Cardoza Bird</sub> | **617** | 2,156 | 6d | +64% | 0 | 50 | 104 <sub>6.7%</sub> | ▁▁▁▁▁▁▂▂▁▂█▅ |
 | 9 | <a href="https://github.com/felixicaza"><img src="https://avatars.githubusercontent.com/u/38303370?s=48" width="24" height="24" alt=""></a> [felixicaza](https://github.com/felixicaza)<br><sub>Felix Icaza</sub> | **608** | 587 | 0d | +20% | 27 | 75 | 0 | ▄▅▄███▃▅▅▆▃▄ |
 | 10 | <a href="https://github.com/FreeAoi"><img src="https://avatars.githubusercontent.com/u/45021001?s=48" width="24" height="24" alt=""></a> [FreeAoi](https://github.com/FreeAoi)<br><sub>Free 公園</sub> | **605** | 260 | 3d | +29% | 6 | 31 | 1 <sub>0.4%</sub> | ▂▃▄▆▇█▂▆█▇▇▇ |
-| 11 | <a href="https://github.com/JezerM"><img src="https://avatars.githubusercontent.com/u/59768785?s=48" width="24" height="24" alt=""></a> [JezerM](https://github.com/JezerM)<br><sub>Jezer Mejía</sub> | **554** | 46 | 33d | +324% | 0 | 76 | · | ▂▃▂▃▂▂▂▂▂▄█▄ |
+| 11 | <a href="https://github.com/JezerM"><img src="https://avatars.githubusercontent.com/u/59768785?s=48" width="24" height="24" alt=""></a> [JezerM](https://github.com/JezerM)<br><sub>Jezer Mejía</sub> | **554** | 46 | 33d | +324% | 0 | 76 | 0 | ▂▃▂▃▂▂▂▂▂▄█▄ |
 | 12 | <a href="https://github.com/slzno"><img src="https://avatars.githubusercontent.com/u/44006503?s=48" width="24" height="24" alt=""></a> [slzno](https://github.com/slzno)<br><sub>Luis Solorzano</sub> | **551** | 176 | 5d | -3% | 0 | 35 | · | ▃▄▅▄▂▅██▆▅▇▃ |
 | 13 | <a href="https://github.com/pacisauctor"><img src="https://avatars.githubusercontent.com/u/30581844?s=48" width="24" height="24" alt=""></a> [pacisauctor](https://github.com/pacisauctor)<br><sub>Axel Garcia</sub> | **524** | 28 | 12d | 0% | 0 | 51 | · | ▂▂▃▆▆▇▇▇█▇██ |
 | 14 | <a href="https://github.com/reymundotenorio"><img src="https://avatars.githubusercontent.com/u/14797730?s=48" width="24" height="24" alt=""></a> [reymundotenorio](https://github.com/reymundotenorio)<br><sub>Reymundo Tenorio</sub> | **523** | 81 | 0d | +36% | 1 | 41 | · | ▂▇▂▁▂█▇▆▂▆▇▆ |

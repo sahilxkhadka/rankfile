@@ -2,7 +2,7 @@
 
 102 ranked out of 64,127 developers who list Philippines on GitHub. Entry needs about 237 followers. Updated 2026-12-25.
 
-8 of the 10 people checked so far published commits co-authored with Claude in the past year.
+9 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/macalinao"><img src="https://avatars.githubusercontent.com/u/401263?s=48" width="24" height="24" alt=""></a> [macalinao](https://github.com/macalinao)<br><sub>Ian Macalinao</sub> | **845** | 2,650 | 8d | +32% | 0 | 789 | 113 <sub>5.4%</sub> | ▁▁▂▁▁▁▂▂▂▄█▄ |
 | 9 | <a href="https://github.com/lucifron28"><img src="https://avatars.githubusercontent.com/u/151751739?s=48" width="24" height="24" alt=""></a> [lucifron28](https://github.com/lucifron28)<br><sub>Ron Vincent Cada</sub> | **835** | 5,537 | 365+d | +9% | 20 | 378 | 0 | ▁▁▁▃▃▅▆▇▂▆█▄ |
 | 10 | <a href="https://github.com/Hazy019"><img src="https://avatars.githubusercontent.com/u/171913359?s=48" width="24" height="24" alt=""></a> [Hazy019](https://github.com/Hazy019)<br><sub>Kyrell Santillan</sub> | **832** | 4,408 | 6d | +8% | 0 | 2,526 | 0 | ▃▄▃▇▇▇▃▅█▆▅▄ |
-| 11 | <a href="https://github.com/nedpals"><img src="https://avatars.githubusercontent.com/u/7358345?s=48" width="24" height="24" alt=""></a> [nedpals](https://github.com/nedpals)<br><sub>Ned</sub> | **821** | 1,504 | 7d | +14% | 16 | 343 | · | ▆▃▅▆▃▄▄▅▃█▅▇ |
+| 11 | <a href="https://github.com/nedpals"><img src="https://avatars.githubusercontent.com/u/7358345?s=48" width="24" height="24" alt=""></a> [nedpals](https://github.com/nedpals)<br><sub>Ned</sub> | **821** | 1,504 | 7d | +14% | 16 | 343 | 396 <sub>57.3%</sub> | ▆▃▅▆▃▄▄▅▃█▅▇ |
 | 12 | <a href="https://github.com/audreyfeldroy"><img src="https://avatars.githubusercontent.com/u/74739?s=48" width="24" height="24" alt=""></a> [audreyfeldroy](https://github.com/audreyfeldroy)<br><sub>Audrey M. Roy Greenfeld</sub> | **818** | 1,075 | 0d | +35% | 11 | 2,180 | · | ▁▃▃▂▁▁▁▃█▄▂▂ |
 | 13 | <a href="https://github.com/carlocab"><img src="https://avatars.githubusercontent.com/u/30379873?s=48" width="24" height="24" alt=""></a> [carlocab](https://github.com/carlocab)<br><sub>Carlo Cabrera</sub> | **816** | 1,675 | 1d | -6% | 1,239 | 237 | · | ▁▂▃▂▂▃▃▃▃▃█▂ |
 | 14 | <a href="https://github.com/worksinshadow"><img src="https://avatars.githubusercontent.com/u/46703268?s=48" width="24" height="24" alt=""></a> [worksinshadow](https://github.com/worksinshadow)<br><sub>あゆみ</sub> | **810** | 2,834 | 365+d | 0% | 14 | 614 | · | ▆█▆▄▄▄▄▄▄▃▄▃ |
@@ -156,9 +156,10 @@
 | 3 | <a href="https://github.com/Qard"><img src="https://avatars.githubusercontent.com/u/205482?s=48" width="24" height="24" alt=""></a> [Qard](https://github.com/Qard)<br><sub>Stephen Belanger</sub> | **2,627 <sub>32.9%</sub>** | ▁▁▁▁▁▂▁▁▁▁▄█ |
 | 4 | <a href="https://github.com/jofftiquez"><img src="https://avatars.githubusercontent.com/u/8638243?s=48" width="24" height="24" alt=""></a> [jofftiquez](https://github.com/jofftiquez)<br><sub>Joff Tiquez</sub> | **807 <sub>55.7%</sub>** | ▁▃▃▅▃▆▃▄▃▆█▂ |
 | 5 | <a href="https://github.com/smmariquit"><img src="https://avatars.githubusercontent.com/u/137183321?s=48" width="24" height="24" alt=""></a> [smmariquit](https://github.com/smmariquit)<br><sub>Stimmie</sub> | **521 <sub>5.7%</sub>** | ▃▃▂▃▃▄█▂▂▂▅▂ |
-| 6 | <a href="https://github.com/macalinao"><img src="https://avatars.githubusercontent.com/u/401263?s=48" width="24" height="24" alt=""></a> [macalinao](https://github.com/macalinao)<br><sub>Ian Macalinao</sub> | **113 <sub>5.4%</sub>** | ▁▁▂▁▁▁▂▂▂▄█▄ |
-| 7 | <a href="https://github.com/warengonzaga"><img src="https://avatars.githubusercontent.com/u/15052701?s=48" width="24" height="24" alt=""></a> [warengonzaga](https://github.com/warengonzaga)<br><sub>Waren Gonzaga</sub> | **107 <sub>3.4%</sub>** | ▂█▅▂▃▂▃▂▂▆▅▃ |
-| 8 | <a href="https://github.com/bradpotts"><img src="https://avatars.githubusercontent.com/u/4887598?s=48" width="24" height="24" alt=""></a> [bradpotts](https://github.com/bradpotts)<br><sub>Bradley J Potts</sub> | **8 <sub>0.2%</sub>** | ▂▂▂█▆▇▄▆▂▂▂▂ |
+| 6 | <a href="https://github.com/nedpals"><img src="https://avatars.githubusercontent.com/u/7358345?s=48" width="24" height="24" alt=""></a> [nedpals](https://github.com/nedpals)<br><sub>Ned</sub> | **396 <sub>57.3%</sub>** | ▆▃▅▆▃▄▄▅▃█▅▇ |
+| 7 | <a href="https://github.com/macalinao"><img src="https://avatars.githubusercontent.com/u/401263?s=48" width="24" height="24" alt=""></a> [macalinao](https://github.com/macalinao)<br><sub>Ian Macalinao</sub> | **113 <sub>5.4%</sub>** | ▁▁▂▁▁▁▂▂▂▄█▄ |
+| 8 | <a href="https://github.com/warengonzaga"><img src="https://avatars.githubusercontent.com/u/15052701?s=48" width="24" height="24" alt=""></a> [warengonzaga](https://github.com/warengonzaga)<br><sub>Waren Gonzaga</sub> | **107 <sub>3.4%</sub>** | ▂█▅▂▃▂▃▂▂▆▅▃ |
+| 9 | <a href="https://github.com/bradpotts"><img src="https://avatars.githubusercontent.com/u/4887598?s=48" width="24" height="24" alt=""></a> [bradpotts](https://github.com/bradpotts)<br><sub>Bradley J Potts</sub> | **8 <sub>0.2%</sub>** | ▂▂▂█▆▇▄▆▂▂▂▂ |
 
 </details>
 

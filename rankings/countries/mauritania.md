@@ -2,7 +2,7 @@
 
 100 ranked out of 492 developers who list Mauritania on GitHub. Entry needs about 5 followers. Updated 2026-12-25.
 
-7 of the 10 people checked so far published commits co-authored with Claude in the past year.
+7 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/Hashimi01"><img src="https://avatars.githubusercontent.com/u/175608995?s=48" width="24" height="24" alt=""></a> [Hashimi01](https://github.com/Hashimi01)<br><sub>Hashimi El Hashimi</sub> | **516** | 344 | 5d | +16% | 0 | 6 | 179 <sub>55.2%</sub> | ▃█▅▅▃▆▅▃▂▃▅▂ |
 | 9 | <a href="https://github.com/medsabbar"><img src="https://avatars.githubusercontent.com/u/69307808?s=48" width="24" height="24" alt=""></a> [medsabbar](https://github.com/medsabbar)<br><sub>Mohamed Sabbar</sub> | **516** | 44 | 118d | 0% | 0 | 13 | 0 | ▁▁▁▂▁▂▂▂▂▄█▇ |
 | 10 | <a href="https://github.com/babasahi"><img src="https://avatars.githubusercontent.com/u/77709362?s=48" width="24" height="24" alt=""></a> [babasahi](https://github.com/babasahi)<br><sub>Babe Saleh Dahi</sub> | **507** | 100 | 15d | +9% | 0 | 35 | 2 <sub>2%</sub> | ▃▇▆█▆▅▃▃▆▅▅▅ |
-| 11 | <a href="https://github.com/iyehah"><img src="https://avatars.githubusercontent.com/u/117352746?s=48" width="24" height="24" alt=""></a> [iyehah](https://github.com/iyehah)<br><sub>Iyehah Hacen</sub> | **486** | 116 | 0d | -25% | 1 | 37 | · | ▃▅▂▄█▇▅▁▇▃▄▂ |
+| 11 | <a href="https://github.com/iyehah"><img src="https://avatars.githubusercontent.com/u/117352746?s=48" width="24" height="24" alt=""></a> [iyehah](https://github.com/iyehah)<br><sub>Iyehah Hacen</sub> | **486** | 116 | 0d | -25% | 1 | 37 | 0 | ▃▅▂▄█▇▅▁▇▃▄▂ |
 | 12 | <a href="https://github.com/hkairi"><img src="https://avatars.githubusercontent.com/u/28127?s=48" width="24" height="24" alt=""></a> [hkairi](https://github.com/hkairi)<br><sub>Hassane Moustapha</sub> | **481** | 19 | 0d | -41% | 0 | 111 | · | ▄▅█▄▃▄▅▄▆▄▅▁ |
 | 13 | <a href="https://github.com/aadeina"><img src="https://avatars.githubusercontent.com/u/100243770?s=48" width="24" height="24" alt=""></a> [aadeina](https://github.com/aadeina)<br><sub>Amar</sub> | **470** | 145 | 2d | -55% | 1 | 15 | · | ▄▅▄▃▁▃█▅▂▂▄▃ |
 | 14 | <a href="https://github.com/deidine"><img src="https://avatars.githubusercontent.com/u/92623952?s=48" width="24" height="24" alt=""></a> [deidine](https://github.com/deidine)<br><sub>deidine&#47;cheigeur</sub> | **450** | 39 | 6d | +59% | 0 | 13 | · | ▄▇▃▅▅▅▄▃▅▅▆█ |

@@ -2,7 +2,7 @@
 
 100 ranked out of 27,428 developers who list Saudi Arabia on GitHub. Entry needs about 125 followers. Updated 2026-12-25.
 
-5 of the 10 people checked so far published commits co-authored with Claude in the past year.
+6 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/anqorithm"><img src="https://avatars.githubusercontent.com/u/61029571?s=48" width="24" height="24" alt=""></a> [anqorithm](https://github.com/anqorithm)<br><sub>Abdullah Alqahtani </sub> | **678** | 332 | 77d | +181% | 0 | 180 | 1 <sub>0.2%</sub> | ▁▁▁▁▁▁▁▁▁▂█▆ |
 | 9 | <a href="https://github.com/xlmnxp"><img src="https://avatars.githubusercontent.com/u/20779154?s=48" width="24" height="24" alt=""></a> [xlmnxp](https://github.com/xlmnxp)<br><sub>Salem Yaslem</sub> | **668** | 586 | 13d | +74% | 0 | 166 | 0 | ▁▂▂▂▂▂▂▇▆▆██ |
 | 10 | <a href="https://github.com/NawafSwe"><img src="https://avatars.githubusercontent.com/u/35840833?s=48" width="24" height="24" alt=""></a> [NawafSwe](https://github.com/NawafSwe)<br><sub>Nawaf Alsharqi</sub> | **661** | 204 | 5d | +20% | 0 | 195 | 0 | ▇▇█▄▇▃▅▄▆▄█▅ |
-| 11 | <a href="https://github.com/devmsh"><img src="https://avatars.githubusercontent.com/u/9499808?s=48" width="24" height="24" alt=""></a> [devmsh](https://github.com/devmsh)<br><sub>Mohammed S Shurrab</sub> | **660** | 780 | 7d | +35% | 0 | 230 | · | ▁▁▁▂▂▄▂▁▄█▆▃ |
+| 11 | <a href="https://github.com/devmsh"><img src="https://avatars.githubusercontent.com/u/9499808?s=48" width="24" height="24" alt=""></a> [devmsh](https://github.com/devmsh)<br><sub>Mohammed S Shurrab</sub> | **660** | 780 | 7d | +35% | 0 | 230 | 618 <sub>80.6%</sub> | ▁▁▁▂▂▄▂▁▄█▆▃ |
 | 12 | <a href="https://github.com/SEAbdulbasit"><img src="https://avatars.githubusercontent.com/u/33172684?s=48" width="24" height="24" alt=""></a> [SEAbdulbasit](https://github.com/SEAbdulbasit)<br><sub>Abdul Basit</sub> | **653** | 96 | 40d | -21% | 4 | 751 | · | ▄▄▄▄▂▃▄█▇▄▄▅ |
 | 13 | <a href="https://github.com/Almo7aya"><img src="https://avatars.githubusercontent.com/u/17254073?s=48" width="24" height="24" alt=""></a> [Almo7aya](https://github.com/Almo7aya)<br><sub>Ali Almohaya</sub> | **635** | 335 | 4d | +154% | 0 | 176 | · | ▂▂▂▃▂▂▃▂▃▄█▄ |
 | 14 | <a href="https://github.com/Eng-Fouad"><img src="https://avatars.githubusercontent.com/u/1194488?s=48" width="24" height="24" alt=""></a> [Eng-Fouad](https://github.com/Eng-Fouad)<br><sub>Fouad Almalki</sub> | **631** | 2,543 | 0d | +288% | 1 | 156 | · | ▁▁▁▁▁▁▁▂▃▄█▇ |
@@ -149,10 +149,11 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/Vette1123"><img src="https://avatars.githubusercontent.com/u/26345237?s=48" width="24" height="24" alt=""></a> [Vette1123](https://github.com/Vette1123)<br><sub>Mohamed Gado</sub> | **278 <sub>3.4%</sub>** | ▁▁▁▁▁▂▃▃▄▄█▇ |
-| 2 | <a href="https://github.com/sja-thedude"><img src="https://avatars.githubusercontent.com/u/70269507?s=48" width="24" height="24" alt=""></a> [sja-thedude](https://github.com/sja-thedude)<br><sub>Syeda Juveria Afreen</sub> | **54 <sub>10.1%</sub>** | ▁▁▂▂▂▂▁▁▂▂██ |
-| 3 | <a href="https://github.com/FarisHijazi"><img src="https://avatars.githubusercontent.com/u/47270244?s=48" width="24" height="24" alt=""></a> [FarisHijazi](https://github.com/FarisHijazi)<br><sub>Faris Hijazi</sub> | **14 <sub>1.6%</sub>** | ▁▁▁▁▂▁▁▂▃▄██ |
-| 4 | <a href="https://github.com/anqorithm"><img src="https://avatars.githubusercontent.com/u/61029571?s=48" width="24" height="24" alt=""></a> [anqorithm](https://github.com/anqorithm)<br><sub>Abdullah Alqahtani </sub> | **1 <sub>0.2%</sub>** | ▁▁▁▁▁▁▁▁▁▂█▆ |
+| 1 | <a href="https://github.com/devmsh"><img src="https://avatars.githubusercontent.com/u/9499808?s=48" width="24" height="24" alt=""></a> [devmsh](https://github.com/devmsh)<br><sub>Mohammed S Shurrab</sub> | **618 <sub>80.6%</sub>** | ▁▁▁▂▂▄▂▁▄█▆▃ |
+| 2 | <a href="https://github.com/Vette1123"><img src="https://avatars.githubusercontent.com/u/26345237?s=48" width="24" height="24" alt=""></a> [Vette1123](https://github.com/Vette1123)<br><sub>Mohamed Gado</sub> | **278 <sub>3.4%</sub>** | ▁▁▁▁▁▂▃▃▄▄█▇ |
+| 3 | <a href="https://github.com/sja-thedude"><img src="https://avatars.githubusercontent.com/u/70269507?s=48" width="24" height="24" alt=""></a> [sja-thedude](https://github.com/sja-thedude)<br><sub>Syeda Juveria Afreen</sub> | **54 <sub>10.1%</sub>** | ▁▁▂▂▂▂▁▁▂▂██ |
+| 4 | <a href="https://github.com/FarisHijazi"><img src="https://avatars.githubusercontent.com/u/47270244?s=48" width="24" height="24" alt=""></a> [FarisHijazi](https://github.com/FarisHijazi)<br><sub>Faris Hijazi</sub> | **14 <sub>1.6%</sub>** | ▁▁▁▁▂▁▁▂▃▄██ |
+| 5 | <a href="https://github.com/anqorithm"><img src="https://avatars.githubusercontent.com/u/61029571?s=48" width="24" height="24" alt=""></a> [anqorithm](https://github.com/anqorithm)<br><sub>Abdullah Alqahtani </sub> | **1 <sub>0.2%</sub>** | ▁▁▁▁▁▁▁▁▁▂█▆ |
 
 </details>
 

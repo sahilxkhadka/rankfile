@@ -2,7 +2,7 @@
 
 102 ranked out of 12,879 developers who list Lithuania on GitHub. Entry needs about 72 followers. Updated 2026-12-25.
 
-8 of the 10 people checked so far published commits co-authored with Claude in the past year.
+8 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/bring-shrubbery"><img src="https://avatars.githubusercontent.com/u/29360707?s=48" width="24" height="24" alt=""></a> [bring-shrubbery](https://github.com/bring-shrubbery)<br><sub>Antoni Silvestrovič</sub> | **773** | 1,690 | 1d | +1% | 3 | 118 | 1,234 <sub>79.5%</sub> | ▁▃▄▄▃▅▄▅▅▇█▆ |
 | 9 | <a href="https://github.com/belomaxorka"><img src="https://avatars.githubusercontent.com/u/54049465?s=48" width="24" height="24" alt=""></a> [belomaxorka](https://github.com/belomaxorka)<br><sub>Roman Kelesidis</sub> | **772** | 1,711 | 11d | +54% | 2 | 236 | 903 <sub>70.3%</sub> | ▄▄▅▄▂▂▃▂▄█▇▆ |
 | 10 | <a href="https://github.com/laurynas-biveinis"><img src="https://avatars.githubusercontent.com/u/58894?s=48" width="24" height="24" alt=""></a> [laurynas-biveinis](https://github.com/laurynas-biveinis)<br><sub>Laurynas Biveinis</sub> | **761** | 1,613 | 12d | +19% | 10 | 77 | 586 <sub>44.9%</sub> | ▂▂▂▂▃▅▄▃▇▂▅█ |
-| 11 | <a href="https://github.com/deniz-blue"><img src="https://avatars.githubusercontent.com/u/43997085?s=48" width="24" height="24" alt=""></a> [deniz-blue](https://github.com/deniz-blue)<br><sub>deniz</sub> | **729** | 1,756 | 6d | +61% | 1 | 90 | · | ▂▂▁▂▁▂▂▃▅▃▃█ |
+| 11 | <a href="https://github.com/deniz-blue"><img src="https://avatars.githubusercontent.com/u/43997085?s=48" width="24" height="24" alt=""></a> [deniz-blue](https://github.com/deniz-blue)<br><sub>deniz</sub> | **729** | 1,756 | 6d | +61% | 1 | 90 | 0 | ▂▂▁▂▁▂▂▃▅▃▃█ |
 | 12 | <a href="https://github.com/LukasTy"><img src="https://avatars.githubusercontent.com/u/4941090?s=48" width="24" height="24" alt=""></a> [LukasTy](https://github.com/LukasTy)<br><sub>Lukas Tyla</sub> | **728** | 1,667 | 0d | +76% | 850 | 79 | · | ▂▂▂▄▄▄▄▄▃▅█▅ |
 | 13 | <a href="https://github.com/mkobuolys"><img src="https://avatars.githubusercontent.com/u/17415795?s=48" width="24" height="24" alt=""></a> [mkobuolys](https://github.com/mkobuolys)<br><sub>Mangirdas Kazlauskas</sub> | **720** | 286 | 5d | +19% | 3 | 837 | · | ▂▄▃▃▂▂▃▅▆▃█▇ |
 | 14 | <a href="https://github.com/GiedriusS"><img src="https://avatars.githubusercontent.com/u/2377233?s=48" width="24" height="24" alt=""></a> [GiedriusS](https://github.com/GiedriusS)<br><sub>Giedrius Statkevičius</sub> | **715** | 596 | 0d | +40% | 167 | 109 | · | ▄▆▅▂▂▃▅▅▄▆▆█ |

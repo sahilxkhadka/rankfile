@@ -2,7 +2,7 @@
 
 100 ranked out of 758 developers who list Papua New Guinea on GitHub. Entry needs about 2 followers. Updated 2026-12-25.
 
-3 of the 10 people checked so far published commits co-authored with Claude in the past year.
+3 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/Amesi"><img src="https://avatars.githubusercontent.com/u/51464486?s=48" width="24" height="24" alt=""></a> [Amesi](https://github.com/Amesi)<br><sub>Victor Temokang</sub> | **388** | 117 | 0d | +107% | 0 | 3 | 1 <sub>6.7%</sub> | ▁▁▁▁▁▂▃▃▁██▄ |
 | 9 | <a href="https://github.com/alefsolutions"><img src="https://avatars.githubusercontent.com/u/161412696?s=48" width="24" height="24" alt=""></a> [alefsolutions](https://github.com/alefsolutions)<br><sub>Louis Ronald</sub> | **387** | 280 | 0d | -4% | 0 | 6 | 0 | ▁▁▃▃▁▁▅█▄▇▄▁ |
 | 10 | <a href="https://github.com/kirioh"><img src="https://avatars.githubusercontent.com/u/46925403?s=48" width="24" height="24" alt=""></a> [kirioh](https://github.com/kirioh)<br><sub>Cieran Kelly</sub> | **365** | 1 | 18d | +2% | 0 | 27 | 0 | ▁▂▁▂▂▁▂▂▃█▅▅ |
-| 11 | <a href="https://github.com/eugene-pande"><img src="https://avatars.githubusercontent.com/u/217696629?s=48" width="24" height="24" alt=""></a> [eugene-pande](https://github.com/eugene-pande)<br><sub>Eugene Pande</sub> | **357** | 69 | 0d | -16% | 0 | 2 | · | ▁▂▆█▃▆▄▆▃▄▃▄ |
+| 11 | <a href="https://github.com/eugene-pande"><img src="https://avatars.githubusercontent.com/u/217696629?s=48" width="24" height="24" alt=""></a> [eugene-pande](https://github.com/eugene-pande)<br><sub>Eugene Pande</sub> | **357** | 69 | 0d | -16% | 0 | 2 | 0 | ▁▂▆█▃▆▄▆▃▄▃▄ |
 | 12 | <a href="https://github.com/NiuPay-Jason"><img src="https://avatars.githubusercontent.com/u/61810842?s=48" width="24" height="24" alt=""></a> [NiuPay-Jason](https://github.com/NiuPay-Jason)<br><sub>Jaye</sub> | **330** | 0 | 106d | +11% | 0 | 8 | · | ▁▁▁▁▁▁▁▂▂▅▇█ |
 | 13 | <a href="https://github.com/nshoresh"><img src="https://avatars.githubusercontent.com/u/179494221?s=48" width="24" height="24" alt=""></a> [nshoresh](https://github.com/nshoresh)<br><sub>Shoresh Nick Narowen</sub> | **325** | 107 | 2d | -7% | 0 | 3 | · | █▆▃▁▃▄▇▃▅▆▆▃ |
 | 14 | <a href="https://github.com/nessktn"><img src="https://avatars.githubusercontent.com/u/130320891?s=48" width="24" height="24" alt=""></a> [nessktn](https://github.com/nessktn)<br><sub>Johannes Kutan</sub> | **320** | 57 | 0d | -41% | 0 | 4 | · | ▂▁▁▆▅▄▂█▂▂▁▂ |

@@ -2,7 +2,7 @@
 
 86 ranked out of 1,418 developers who list Niger on GitHub. Entry needs about 10 followers. Updated 2026-12-25.
 
-3 of the 10 people checked so far published commits co-authored with Claude in the past year.
+3 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/FadelMamar"><img src="https://avatars.githubusercontent.com/u/52602628?s=48" width="24" height="24" alt=""></a> [FadelMamar](https://github.com/FadelMamar)<br><sub>Fadel</sub> | **489** | 939 | 0d | +148% | 0 | 12 | 0 | ▄▃▂▅▄▁▁▂▄▄█▁ |
 | 9 | <a href="https://github.com/petrozavodsky"><img src="https://avatars.githubusercontent.com/u/2689829?s=48" width="24" height="24" alt=""></a> [petrozavodsky](https://github.com/petrozavodsky)<br><sub>Vladimir Petrozavodsky</sub> | **488** | 5 | 365+d | +8% | 0 | 1,169 | 0 | ▃▅▃▄▂▃▃▄▇▄█▂ |
 | 10 | <a href="https://github.com/kidasniger"><img src="https://avatars.githubusercontent.com/u/321551555?s=48" width="24" height="24" alt=""></a> [kidasniger](https://github.com/kidasniger)<br><sub>Aboubacar Sidik Moussa Garba</sub> | **478** | 2,086 | 5d | +382% | 0 | 35 | 68 <sub>3.6%</sub> | ▁▁▁▁▁▁▁▁█▅█▂ |
-| 11 | <a href="https://github.com/demystik"><img src="https://avatars.githubusercontent.com/u/105487086?s=48" width="24" height="24" alt=""></a> [demystik](https://github.com/demystik)<br><sub>Abdrasheed Saoban</sub> | **455** | 447 | 11d | +116% | 0 | 41 | · | ▁▁▁▁▇▇▄▁▁▁█▆ |
+| 11 | <a href="https://github.com/demystik"><img src="https://avatars.githubusercontent.com/u/105487086?s=48" width="24" height="24" alt=""></a> [demystik](https://github.com/demystik)<br><sub>Abdrasheed Saoban</sub> | **455** | 447 | 11d | +116% | 0 | 41 | 0 | ▁▁▁▁▇▇▄▁▁▁█▆ |
 | 12 | <a href="https://github.com/gitcoder-aman"><img src="https://avatars.githubusercontent.com/u/96575890?s=48" width="24" height="24" alt=""></a> [gitcoder-aman](https://github.com/gitcoder-aman)<br><sub>Aman Kumar</sub> | **435** | 442 | 1d | -67% | 0 | 20 | · | ▃▁▂▂▁▅█▃▂▂▂▂ |
 | 13 | <a href="https://github.com/Mahamadou-Nouridine"><img src="https://avatars.githubusercontent.com/u/98597449?s=48" width="24" height="24" alt=""></a> [Mahamadou-Nouridine](https://github.com/Mahamadou-Nouridine)<br><sub>Mahamadou Nouridine</sub> | **401** | 75 | 0d | -5% | 0 | 71 | · | ▃▃▄▃▁▂▃▆▃▃█▁ |
 | 14 | <a href="https://github.com/jamilbachard"><img src="https://avatars.githubusercontent.com/u/90614993?s=48" width="24" height="24" alt=""></a> [jamilbachard](https://github.com/jamilbachard)<br><sub>Bachard Jamil</sub> | **385** | 5 | 4d | +6% | 0 | 13 | · | ▆▅▄█▅▅▆▃▄▄▃▅ |

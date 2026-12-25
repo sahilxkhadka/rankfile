@@ -2,7 +2,7 @@
 
 100 ranked out of 4,667 developers who list Luxembourg on GitHub. Entry needs about 58 followers. Updated 2026-12-25.
 
-9 of the 10 people checked so far published commits co-authored with Claude in the past year.
+9 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/exhuma"><img src="https://avatars.githubusercontent.com/u/65717?s=48" width="24" height="24" alt=""></a> [exhuma](https://github.com/exhuma)<br><sub>Michel Albert</sub> | **774** | 1,851 | 7d | +21% | 3 | 64 | 978 <sub>66.9%</sub> | ▃▂▃▄▂▃▅▄▅█▇▇ |
 | 9 | <a href="https://github.com/jhale"><img src="https://avatars.githubusercontent.com/u/2894451?s=48" width="24" height="24" alt=""></a> [jhale](https://github.com/jhale)<br><sub>Jack S. Hale</sub> | **747** | 1,764 | 4d | +91% | 122 | 86 | 295 <sub>21.1%</sub> | ▂▃▂▁▃▄▃▃▄▃██ |
 | 10 | <a href="https://github.com/geoffreycrofte"><img src="https://avatars.githubusercontent.com/u/452767?s=48" width="24" height="24" alt=""></a> [geoffreycrofte](https://github.com/geoffreycrofte)<br><sub>Geoffrey Crofte</sub> | **746** | 1,254 | 5d | +169% | 0 | 79 | 43 <sub>4.6%</sub> | ▁▂▃▅▃▂▂▁▂▄█▄ |
-| 11 | <a href="https://github.com/qdm12"><img src="https://avatars.githubusercontent.com/u/15654980?s=48" width="24" height="24" alt=""></a> [qdm12](https://github.com/qdm12)<br><sub>Quentin McGaw</sub> | **746** | 1,066 | 19d | +182% | 155 | 861 | · | ▃▄▅▄▄▂▂▃▂█▅▅ |
+| 11 | <a href="https://github.com/qdm12"><img src="https://avatars.githubusercontent.com/u/15654980?s=48" width="24" height="24" alt=""></a> [qdm12](https://github.com/qdm12)<br><sub>Quentin McGaw</sub> | **746** | 1,066 | 19d | +182% | 155 | 861 | 0 | ▃▄▅▄▄▂▂▃▂█▅▅ |
 | 12 | <a href="https://github.com/bwoebi"><img src="https://avatars.githubusercontent.com/u/3154871?s=48" width="24" height="24" alt=""></a> [bwoebi](https://github.com/bwoebi)<br><sub>Bob Weinand</sub> | **745** | 1,158 | 0d | 0% | 516 | 191 | · | ▃▃▃▇▅▇▅▅█▇█▁ |
 | 13 | <a href="https://github.com/morteza"><img src="https://avatars.githubusercontent.com/u/222198?s=48" width="24" height="24" alt=""></a> [morteza](https://github.com/morteza)<br><sub>Morteza Ansarinia</sub> | **743** | 1,514 | 9d | +53% | 0 | 301 | · | ▂▃▂▁▃▂▂▂▆█▄▂ |
 | 14 | <a href="https://github.com/255kb"><img src="https://avatars.githubusercontent.com/u/7489814?s=48" width="24" height="24" alt=""></a> [255kb](https://github.com/255kb)<br><sub>Guillaume</sub> | **740** | 747 | 15d | +199% | 96 | 396 | · | ▂▄▃▄▂▄▂▂▃▅▇█ |

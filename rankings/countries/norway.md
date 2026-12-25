@@ -2,7 +2,7 @@
 
 102 ranked out of 45,161 developers who list Norway on GitHub. Entry needs about 344 followers. Updated 2026-12-25.
 
-9 of the 10 people checked so far published commits co-authored with Claude in the past year.
+10 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/AndyMik90"><img src="https://avatars.githubusercontent.com/u/119136210?s=48" width="24" height="24" alt=""></a> [AndyMik90](https://github.com/AndyMik90)<br><sub>André Mikalsen</sub> | **878** | 1,690 | 145d | 0% | 600 | 563 | unclear | ▂▂▁▅▃▂▃▄▅▆█▅ |
 | 9 | <a href="https://github.com/ludeeus"><img src="https://avatars.githubusercontent.com/u/15093472?s=48" width="24" height="24" alt=""></a> [ludeeus](https://github.com/ludeeus)<br><sub>Joakim Sørensen</sub> | **869** | 2,502 | 1d | -7% | 1,202 | 741 | 180 <sub>30.3%</sub> | ▄█▆▄▃▃▅▃▃▄▄▃ |
 | 10 | <a href="https://github.com/oleavr"><img src="https://avatars.githubusercontent.com/u/735197?s=48" width="24" height="24" alt=""></a> [oleavr](https://github.com/oleavr)<br><sub>Ole André Vadla Ravnås</sub> | **863** | 10,822 | 4d | +10% | 36 | 2,003 | 1 | ▂▂▂▅▄▄▃▄▅▇█▆ |
-| 11 | <a href="https://github.com/raphw"><img src="https://avatars.githubusercontent.com/u/4489328?s=48" width="24" height="24" alt=""></a> [raphw](https://github.com/raphw)<br><sub>Rafael Winterhalter</sub> | **863** | 10,130 | 2d | -27% | 7 | 1,564 | · | ▁▁▁▁▁▂▄▄█▆▂▁ |
+| 11 | <a href="https://github.com/raphw"><img src="https://avatars.githubusercontent.com/u/4489328?s=48" width="24" height="24" alt=""></a> [raphw](https://github.com/raphw)<br><sub>Rafael Winterhalter</sub> | **863** | 10,130 | 2d | -27% | 7 | 1,564 | 18 <sub>0.3%</sub> | ▁▁▁▁▁▂▄▄█▆▂▁ |
 | 12 | <a href="https://github.com/alexeyzimarev"><img src="https://avatars.githubusercontent.com/u/2821205?s=48" width="24" height="24" alt=""></a> [alexeyzimarev](https://github.com/alexeyzimarev)<br><sub>Alexey Zimarev</sub> | **860** | 2,960 | 1d | +2% | 80 | 609 | · | ▁▁▇▇▄▆█▆█▇█▃ |
 | 13 | <a href="https://github.com/chrfalch"><img src="https://avatars.githubusercontent.com/u/875252?s=48" width="24" height="24" alt=""></a> [chrfalch](https://github.com/chrfalch)<br><sub>Christian Falch</sub> | **860** | 2,798 | 47d | +152% | 435 | 648 | · | ▁▁▂▂▁▁▁▁▁▁▃█ |
 | 14 | <a href="https://github.com/onmyway133"><img src="https://avatars.githubusercontent.com/u/2284279?s=48" width="24" height="24" alt=""></a> [onmyway133](https://github.com/onmyway133)<br><sub>Khoa</sub> | **850** | 2,503 | 61d | +208% | 0 | 2,438 | · | ▁▂▁▃▂▁▁▂▂██▇ |
@@ -157,7 +157,8 @@
 | 4 | <a href="https://github.com/mifi"><img src="https://avatars.githubusercontent.com/u/402547?s=48" width="24" height="24" alt=""></a> [mifi](https://github.com/mifi)<br><sub>Mikael Finstad</sub> | **178 <sub>9.8%</sub>** | ▁▂▂▁▁▂▁▂▃▆█▆ |
 | 5 | <a href="https://github.com/eonist"><img src="https://avatars.githubusercontent.com/u/11816788?s=48" width="24" height="24" alt=""></a> [eonist](https://github.com/eonist)<br><sub>André J</sub> | **77 <sub>0.8%</sub>** | ▅▁▁▇▄▇█▄▁▅▇▇ |
 | 6 | <a href="https://github.com/Starefossen"><img src="https://avatars.githubusercontent.com/u/968267?s=48" width="24" height="24" alt=""></a> [Starefossen](https://github.com/Starefossen)<br><sub>Hans Kristian Flaatten</sub> | **74 <sub>0.8%</sub>** | ▁▁▁▂▂▂▂▂▃▄██ |
-| 7 | <a href="https://github.com/antonbabenko"><img src="https://avatars.githubusercontent.com/u/393243?s=48" width="24" height="24" alt=""></a> [antonbabenko](https://github.com/antonbabenko)<br><sub>Anton Babenko</sub> | **2 <sub>0.1%</sub>** | ▁▁▁▂▂▃▁▂▅▆█▅ |
+| 7 | <a href="https://github.com/raphw"><img src="https://avatars.githubusercontent.com/u/4489328?s=48" width="24" height="24" alt=""></a> [raphw](https://github.com/raphw)<br><sub>Rafael Winterhalter</sub> | **18 <sub>0.3%</sub>** | ▁▁▁▁▁▂▄▄█▆▂▁ |
+| 8 | <a href="https://github.com/antonbabenko"><img src="https://avatars.githubusercontent.com/u/393243?s=48" width="24" height="24" alt=""></a> [antonbabenko](https://github.com/antonbabenko)<br><sub>Anton Babenko</sub> | **2 <sub>0.1%</sub>** | ▁▁▁▂▂▃▁▂▅▆█▅ |
 
 </details>
 

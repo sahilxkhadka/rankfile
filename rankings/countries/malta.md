@@ -2,7 +2,7 @@
 
 100 ranked out of 3,174 developers who list Malta on GitHub. Entry needs about 31 followers. Updated 2026-12-25.
 
-4 of the 10 people checked so far published commits co-authored with Claude in the past year.
+4 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/zcourts"><img src="https://avatars.githubusercontent.com/u/692396?s=48" width="24" height="24" alt=""></a> [zcourts](https://github.com/zcourts)<br><sub>Courtney Robinson</sub> | **712** | 3,259 | 0d | -18% | 6 | 87 | 0 | ▂▁▅▅▅▄▅▃█▄▅▃ |
 | 9 | <a href="https://github.com/stephenlautier"><img src="https://avatars.githubusercontent.com/u/3908723?s=48" width="24" height="24" alt=""></a> [stephenlautier](https://github.com/stephenlautier)<br><sub>Stephen Lautier</sub> | **706** | 521 | 39d | -0% | 42 | 46 | 29 <sub>11.1%</sub> | ▁▂▃▃▃▃▃▄▅▂▇█ |
 | 10 | <a href="https://github.com/nathan-abela"><img src="https://avatars.githubusercontent.com/u/50643013?s=48" width="24" height="24" alt=""></a> [nathan-abela](https://github.com/nathan-abela)<br><sub>Nathan Abela</sub> | **689** | 791 | 3d | +26% | 0 | 139 | 0 | ▃▅▄▅▄▆▄▄▄▇█▆ |
-| 11 | <a href="https://github.com/mattbeedle"><img src="https://avatars.githubusercontent.com/u/2170?s=48" width="24" height="24" alt=""></a> [mattbeedle](https://github.com/mattbeedle)<br><sub>Matt Beedle</sub> | **667** | 444 | 327d | -1% | 0 | 36 | · | ▂▃▂▂▄▆▄▃▄▄▄█ |
+| 11 | <a href="https://github.com/mattbeedle"><img src="https://avatars.githubusercontent.com/u/2170?s=48" width="24" height="24" alt=""></a> [mattbeedle](https://github.com/mattbeedle)<br><sub>Matt Beedle</sub> | **667** | 444 | 327d | -1% | 0 | 36 | 0 | ▂▃▂▂▄▆▄▃▄▄▄█ |
 | 12 | <a href="https://github.com/JuxhinDB"><img src="https://avatars.githubusercontent.com/u/8005101?s=48" width="24" height="24" alt=""></a> [JuxhinDB](https://github.com/JuxhinDB)<br><sub>Juxhin</sub> | **665** | 112 | 81d | +57% | 15 | 141 | · | ▄▂▁▂▂▂▂▂▃█▅▃ |
 | 13 | <a href="https://github.com/hofstede-matheus"><img src="https://avatars.githubusercontent.com/u/12226197?s=48" width="24" height="24" alt=""></a> [hofstede-matheus](https://github.com/hofstede-matheus)<br><sub>Matheus Hofstede</sub> | **659** | 272 | 0d | -26% | 5 | 75 | · | ▃▄▃█▆▅▄▄▅▃▆▃ |
 | 14 | <a href="https://github.com/zammitjames"><img src="https://avatars.githubusercontent.com/u/1213082?s=48" width="24" height="24" alt=""></a> [zammitjames](https://github.com/zammitjames)<br><sub>James Zammit</sub> | **653** | 192 | 27d | +14% | 5 | 33 | · | ▂▃▃▂▅▃▃▃▆▃▅█ |

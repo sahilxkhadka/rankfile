@@ -2,7 +2,7 @@
 
 102 ranked out of 56,591 developers who list Singapore on GitHub. Entry needs about 748 followers. Updated 2026-12-25.
 
-9 of the 10 people checked so far published commits co-authored with Claude in the past year.
+10 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/Boshen"><img src="https://avatars.githubusercontent.com/u/1430279?s=48" width="24" height="24" alt=""></a> [Boshen](https://github.com/Boshen) | **917** | 9,188 | 9d | +4% | 102 | 2,311 | 720 <sub>11.2%</sub> | ▃▅▆▆▄▆█▄▂▄▄▃ |
 | 9 | <a href="https://github.com/CMGS"><img src="https://avatars.githubusercontent.com/u/506216?s=48" width="24" height="24" alt=""></a> [CMGS](https://github.com/CMGS) | **896** | 11,244 | 20d | +9% | 68 | 1,074 | 252 <sub>2.9%</sub> | ▁▂▂▃▁▁▄▂▅█▇▃ |
 | 10 | <a href="https://github.com/hyfdev"><img src="https://avatars.githubusercontent.com/u/49502170?s=48" width="24" height="24" alt=""></a> [hyfdev](https://github.com/hyfdev)<br><sub>Yunfei He</sub> | **881** | 4,833 | 61d | -5% | 1,133 | 1,181 | 553 <sub>22.9%</sub> | ▃▃▃▂▁█▇▄▂▂▅▆ |
-| 11 | <a href="https://github.com/BugenZhao"><img src="https://avatars.githubusercontent.com/u/25862682?s=48" width="24" height="24" alt=""></a> [BugenZhao](https://github.com/BugenZhao)<br><sub>Bugen Zhao</sub> | **872** | 3,565 | 26d | +2% | 800 | 756 | · | ▁▁▁▂▂▅▄▃▅▆█▄ |
+| 11 | <a href="https://github.com/BugenZhao"><img src="https://avatars.githubusercontent.com/u/25862682?s=48" width="24" height="24" alt=""></a> [BugenZhao](https://github.com/BugenZhao)<br><sub>Bugen Zhao</sub> | **872** | 3,565 | 26d | +2% | 800 | 756 | unclear | ▁▁▁▂▂▅▄▃▅▆█▄ |
 | 12 | <a href="https://github.com/airingursb"><img src="https://avatars.githubusercontent.com/u/10513408?s=48" width="24" height="24" alt=""></a> [airingursb](https://github.com/airingursb)<br><sub>Airing</sub> | **870** | 3,601 | 95d | +198% | 52 | 1,910 | · | ▁▁▂█▇▄▁▁▂▃█▇ |
 | 13 | <a href="https://github.com/rustdesk"><img src="https://avatars.githubusercontent.com/u/71636191?s=48" width="24" height="24" alt=""></a> [rustdesk](https://github.com/rustdesk)<br><sub>RustDesk</sub> | **869** | 1,034 | 59d | +3% | 55 | 10,465 | · | ▂▂▃▂▂▃▄▅▇▃▅█ |
 | 14 | <a href="https://github.com/cmliu"><img src="https://avatars.githubusercontent.com/u/24787744?s=48" width="24" height="24" alt=""></a> [cmliu](https://github.com/cmliu)<br><sub>CMLiussss</sub> | **865** | 1,440 | 3d | -29% | 0 | 7,453 | · | ▆█▄▆▅▆▄▆▄▃▄▅ |

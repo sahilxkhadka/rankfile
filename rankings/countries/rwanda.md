@@ -2,7 +2,7 @@
 
 104 ranked out of 8,406 developers who list Rwanda on GitHub. Entry needs about 85 followers. Updated 2026-12-25.
 
-6 of the 10 people checked so far published commits co-authored with Claude in the past year.
+6 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/manziosee"><img src="https://avatars.githubusercontent.com/u/85952735?s=48" width="24" height="24" alt=""></a> [manziosee](https://github.com/manziosee)<br><sub>manzi osee</sub> | **748** | 1,557 | 5d | +20% | 5 | 87 | 52 <sub>4.9%</sub> | ▃▄▅▆█▆▅▄▄▄▅▅ |
 | 9 | <a href="https://github.com/kkipngenokoech"><img src="https://avatars.githubusercontent.com/u/84391547?s=48" width="24" height="24" alt=""></a> [kkipngenokoech](https://github.com/kkipngenokoech) | **734** | 1,807 | 1d | +106% | 1 | 129 | 55 <sub>11.5%</sub> | ▂▂▂█▂▁▂▁▂▂▃▁ |
 | 10 | <a href="https://github.com/sangwa-marius"><img src="https://avatars.githubusercontent.com/u/228671810?s=48" width="24" height="24" alt=""></a> [sangwa-marius](https://github.com/sangwa-marius)<br><sub>Marius</sub> | **734** | 1,613 | 0d | -67% | 0 | 109 | 12 <sub>1%</sub> | ▂▄▄█▅▅▄▅▄▁▃▁ |
-| 11 | <a href="https://github.com/elyse502"><img src="https://avatars.githubusercontent.com/u/125453474?s=48" width="24" height="24" alt=""></a> [elyse502](https://github.com/elyse502)<br><sub>Elysée NIYIBIZI</sub> | **715** | 1,281 | 13d | -28% | 3 | 116 | · | ▅▅▃▅▆█▄▄▅▃▃▅ |
+| 11 | <a href="https://github.com/elyse502"><img src="https://avatars.githubusercontent.com/u/125453474?s=48" width="24" height="24" alt=""></a> [elyse502](https://github.com/elyse502)<br><sub>Elysée NIYIBIZI</sub> | **715** | 1,281 | 13d | -28% | 3 | 116 | 0 | ▅▅▃▅▆█▄▄▅▃▃▅ |
 | 12 | <a href="https://github.com/ndungtse"><img src="https://avatars.githubusercontent.com/u/95475354?s=48" width="24" height="24" alt=""></a> [ndungtse](https://github.com/ndungtse)<br><sub>Ndungutse Charles</sub> | **709** | 445 | 0d | +2% | 0 | 113 | · | ▃▃▃▃▄█▄▃▄▃▆▃ |
 | 13 | <a href="https://github.com/shemaikuzwe"><img src="https://avatars.githubusercontent.com/u/130182097?s=48" width="24" height="24" alt=""></a> [shemaikuzwe](https://github.com/shemaikuzwe)<br><sub>Ikuzwe shema Elie</sub> | **701** | 542 | 6d | +7% | 2 | 312 | · | ▄▄▄█▅▅▅▅▅▅█▄ |
 | 14 | <a href="https://github.com/ndizeyedavid"><img src="https://avatars.githubusercontent.com/u/126089767?s=48" width="24" height="24" alt=""></a> [ndizeyedavid](https://github.com/ndizeyedavid)<br><sub>David Ndizeye</sub> | **699** | 1,955 | 2d | +19% | 28 | 162 | · | ▃▃▃▅▄▇▄██▄▆▇ |
