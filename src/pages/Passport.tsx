@@ -1,0 +1,86 @@
+import { motion, useSpring } from 'motion/react';
+import { useState } from 'react';
+import { Link, useParams } from 'react-router';
+import { Face } from '../components/Face';
+import { Meter, Weekdays, YearRing } from '../components/Year';
+import { drawCard } from '../lib/card';
+import { flag, num, signed, useCountry, useData, type Country, type CountryFile, type User } from '../lib/data';
+import { SCORE_PARTS, claudeShare, stamps } from '../lib/metrics';
+
+export default function Passport() {
+  const { country: slug, login } = useParams();
+  const country = useCountry(slug);
+  if (!country) return <Missing login={login!} />;
+  return <Found key={login} country={country} login={login!} />;
+}
+
+const Missing = ({ login }: { login: string }) => (
+  <main className="page notice"><h1>No passport for {login}</h1><p>They aren't ranked here now. Rankings start from each country's most-followed developers, and the list changes with every refresh. <Link to="/method">How ranking works</Link></p></main>
+);
+
+function Found({ country, login }: { country: Country; login: string }) {
+  const { users } = useData<CountryFile>(`countries/${country.slug}`);
+  const at = users.findIndex((u) => u.login.toLowerCase() === login.toLowerCase());
+  if (at < 0) return <Missing login={login} />;
+  return <Open user={users[at]} rank={at + 1} country={country} />;
+}
+
+function Open({ user: u, rank, country }: { user: User; rank: number; country: Country }) {
+  const rx = useSpring(0, { stiffness: 200, damping: 20 });
+  const ry = useSpring(0, { stiffness: 200, damping: 20 });
+  const marks = stamps(u);
+  const share = claudeShare(u.claude);
+  const [note, setNote] = useState('');
+  const base = `${location.origin}${location.pathname.replace(/[^/]*$/, '')}`;
+  const badge = `[![Wander GitRank](${base}badge/${country.slug}/${u.login}.svg)](${base}#/dev/${country.slug}/${u.login})`;
+  const say = (text: string) => { setNote(text); setTimeout(() => setNote(''), 2600); };
+  const copy = async (text: string, done: string) => { try { await navigator.clipboard.writeText(text); say(done); } catch { say("Your browser blocked copying. Select the text and copy it by hand."); } };
+
+  return (
+    <main className="page passport-page">
+      <motion.section className="passport" style={{ rotateX: rx, rotateY: ry }} initial={{ y: 60, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ type: 'spring', stiffness: 120, damping: 18 }}
+        onPointerMove={(e) => { if (e.pointerType !== 'mouse') return; const r = e.currentTarget.getBoundingClientRect(); ry.set(((e.clientX - r.left) / r.width - 0.5) * 7); rx.set((0.5 - (e.clientY - r.top) / r.height) * 7); }}
+        onPointerLeave={() => { rx.set(0); ry.set(0); }}>
+        <div className="cover">
+          <Face id={u.id} login={u.login} size={132} />
+          <h1>{u.name}</h1>
+          <a href={`https://github.com/${u.login}`}>@{u.login}</a>
+          <dl>
+            <div><dt>{flag(country.iso)} <Link to={`/country/${country.slug}`}>{country.name}</Link></dt><dd>#{rank}</dd></div>
+            <div><dt>Wander Score</dt><dd>{u.score}</dd></div>
+          </dl>
+          <p>{[u.location, u.company, `on GitHub since ${u.since}`].filter(Boolean).join(', ')}</p>
+        </div>
+        <YearRing weeks={u.weeks}><b>{num(u.contributions)}</b><span>contributions <br />this year</span></YearRing>
+        <ul className="stamps" aria-label="Stamps">
+          {marks.map((s, i) => (
+            <motion.li key={s.key} className={s.key === 'claude' ? 'clay' : ''} initial={{ scale: 2.6, opacity: 0, rotate: 0 }} animate={{ scale: 1, opacity: 1, rotate: ((i * 47) % 17) - 8 }} transition={{ delay: 0.7 + i * 0.16, type: 'spring', stiffness: 420, damping: 22 }}><b>{s.title}</b><span>{s.note}</span></motion.li>
+          ))}
+          {!marks.length && <li className="blank">No stamps yet. Long streaks, reviews and momentum earn them.</li>}
+        </ul>
+      </motion.section>
+
+      <div className="actions">
+        <button className="button" onClick={async () => { try { await drawCard(u, rank, country, marks); } catch { say("The image couldn't be made in this browser."); } }}>Download card</button>
+        <button className="button quiet" onClick={() => copy(badge, 'Badge copied. Paste it in your README.')}>Copy README badge</button>
+        <Link className="button quiet" to={`/duel?a=${country.slug}/${u.login}`}>Challenge someone</Link>
+        <span role="status">{note}</span>
+      </div>
+
+      <section className="facts">
+        <div><h2>Where the score comes from</h2>
+          <ul className="parts">{SCORE_PARTS.map((p, i) => <li key={p.key}><span>{p.label}</span><Meter value={p.of(u)} delay={i * 0.07} /><b>{Math.round(p.of(u) * p.weight)}<small> of {p.weight}</small></b></li>)}</ul>
+        </div>
+        <div><h2>Rhythm of the week</h2><Weekdays weekdays={u.weekdays} /></div>
+        <div className="clay-panel"><h2>With Claude</h2>
+          {!u.claude ? <p>Not checked yet. The next refresh picks this up.</p> : u.claude.commits ? <><strong>{share}%</strong><p>{num(u.claude.commits)} of {num(u.claude.total)} public commits this year name Claude as co-author.</p></> : <p>No public commits with Claude as co-author this year.</p>}
+        </div>
+      </section>
+      <dl className="numbers">
+        {([['Current streak', `${u.streak} days`], ['Longest streak', `${u.longestStreak} days`], ['Active days', num(u.activeDays)], ['Momentum', signed(u.momentum)], ['Pull requests', num(u.prs)], ['Reviews', num(u.reviews)], ['Issues', num(u.issues)], ['Followers', num(u.followers)], ['Stars', num(u.stars)], ['Private contributions', num(u.private)]] as const).map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
+        {u.topRepo && <div><dt>Most-starred repository</dt><dd><a href={`https://github.com/${u.login}/${u.topRepo.name}`}>{u.topRepo.name}</a></dd></div>}
+        {u.language && <div><dt>Main language</dt><dd>{u.language}</dd></div>}
+      </dl>
+    </main>
+  );
+}

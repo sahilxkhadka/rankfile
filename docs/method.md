@@ -1,0 +1,45 @@
+# How the ranking works
+
+Everything comes from GitHub's public API and covers the past year.
+
+1. For each country, take the most-followed people whose profile location names the country or one of its cities (`config/countries.json`). `config/settings.json` sets how many.
+2. Read each person's contribution calendar, reviews, pull requests, followers and repositories.
+3. Rank them.
+
+## The Wander Score
+
+| Part | Points | Full marks at |
+|:--|--:|:--|
+| Consistency | 300 | 260 days with a contribution |
+| Volume | 250 | 10,000 public contributions, log scale |
+| Collaboration | 200 | 1,500 pull requests, issues and reviews (reviews count twice), log scale |
+| Reach | 150 | 50,000 followers, log scale |
+| Craft | 100 | 50,000 stars on their ten most-starred repositories, log scale |
+
+Volume alone can earn 250 points at most, so automated commits can't carry an account to the top. The code is in [`scripts/lib/metrics.mjs`](../scripts/lib/metrics.mjs), and the website uses the same file.
+
+## Commits with Claude
+
+Claude Code adds a co-author line to commits it helps write. We search each person's public commits from the past year for that line (`noreply@anthropic.com`), and divide by all their public commits in the same search. It never changes the score.
+
+It misses private work, commits where the line was removed, and code from Claude that was committed by hand.
+
+The search allows 30 requests a minute, so each refresh checks as many people as it can, top ranks first. A dot in a table means "not checked yet".
+
+## Momentum and streaks
+
+Momentum compares the last 90 days with the 90 before: `(recent - before) / (before + 50)`. The 50 keeps a jump from 1 to 10 from reading as 900%. A current streak survives an empty today, because today isn't over yet.
+
+## What this can't see
+
+- Location is free text, so some people are missed and some land in the wrong country.
+- GitHub can't list people by contributions. Someone with few followers may be missing, however much they do.
+- Private contributions are shown but never ranked.
+
+## Leaving the rankings
+
+Open an issue from your account. We add a hash of your login to `config/opt-out.json`, so the list doesn't name you:
+
+```sh
+printf %s "wander-gitrank-$(echo YOUR_LOGIN | tr A-Z a-z)" | sha256sum
+```

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { LENSES, SCORE_PARTS, claudeShare, momentum, parseCalendar, rankBy, sparkline, streaks, wanderScore } from '../scripts/lib/metrics.mjs';
+import { LENSES, cityBoards, livesIn, SCORE_PARTS, claudeShare, momentum, parseCalendar, rankBy, sparkline, streaks, wanderScore } from '../scripts/lib/metrics.mjs';
 
 test('an empty today does not break a streak, an empty yesterday does', () => {
   assert.deepEqual(streaks([1, 1, 0, 1, 1, 1, 0]), { current: 3, longest: 3 });
@@ -39,6 +39,14 @@ test('ranking drops people without a value and breaks ties by score', () => {
   const lens = LENSES.find((l) => l.key === 'claude');
   const ranked = rankBy([{ login: 'a', score: 1, claude: { commits: 2 } }, { login: 'b', score: 9, claude: { commits: 2 } }, { login: 'c', score: 99 }], lens);
   assert.deepEqual(ranked.map((u) => u.login), ['b', 'a']);
+});
+
+test('cities match whole words, whatever the accents', () => {
+  assert.ok(livesIn('Zürich, CH', 'Zurich'));
+  assert.ok(livesIn('kathmandu,Nepal', 'Kathmandu'));
+  assert.ok(!livesIn('Romeoville', 'Rome'));
+  const users = [{ location: 'Pokhara' }, { location: 'Kathmandu' }, { location: 'Kathmandu, NP' }];
+  assert.deepEqual(cityBoards(users, ['Pokhara', 'Kathmandu'], 2), [{ name: 'Kathmandu', count: 2 }]);
 });
 
 test('sparkline always has twelve bars', () => {

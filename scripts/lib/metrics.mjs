@@ -127,3 +127,18 @@ export function sparkline(weeks, bars = 12) {
   const max = Math.max(...buckets, 1);
   return buckets.map((n) => BLOCKS[Math.round((n / max) * (BLOCKS.length - 1))]).join('');
 }
+
+const plain = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+/** Whether a free-text location names a city, as whole words ("Pokhara, Nepal" yes, "Romeo" no for Rome). */
+export function livesIn(location, city) {
+  const words = ` ${plain(location).replace(/[^\p{L}\p{N}]+/gu, ' ')} `;
+  return words.includes(` ${plain(city).replace(/[^\p{L}\p{N}]+/gu, ' ').trim()} `);
+}
+
+/** Cities with at least `least` ranked people, biggest first. */
+export function cityBoards(users, cities, least = 3) {
+  return cities
+    .map((name) => ({ name, count: users.filter((u) => livesIn(u.location, name)).length }))
+    .filter((city) => city.count >= least)
+    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+}

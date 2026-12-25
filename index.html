@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en" data-theme="day">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="GitHub developers ranked by country, streak, momentum and Claude co-authorship." />
+    <meta name="theme-color" content="#d9e4ea" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <title>Wander GitRank</title>
+    <script>
+      try {
+        const saved = localStorage.getItem('theme');
+        document.documentElement.dataset.theme = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'day');
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

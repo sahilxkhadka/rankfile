@@ -2,7 +2,7 @@
 // Writes the rankings as Markdown: README.md's generated part and rankings/.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { LENSES, claudeShare, rankBy, sparkline } from './lib/metrics.mjs';
+import { LENSES, cityBoards, claudeShare, livesIn, rankBy, sparkline } from './lib/metrics.mjs';
 import { ROOT, countries, loadAll, uniqueUsers, write } from './lib/store.mjs';
 
 const all = loadAll();
@@ -42,6 +42,7 @@ function lensTable(users, lens, limit, withCountry) {
 for (const c of all) {
   const scanned = c.users.filter((u) => u.claude);
   const flying = scanned.filter((u) => u.claude.commits > 0).length;
+  const cities = cityBoards(c.users, c.cities).slice(0, 12);
   const rest = LENSES.filter((lens) => lens.key !== 'score');
   write(`rankings/countries/${c.slug}.md`, `# ${flag(c.iso)} GitHub rankings: ${c.name}
 
@@ -58,7 +59,11 @@ ${c.users.map((u, i) => `| ${i + 1}${moveCell(u, i + 1)} | ${person(u)} | **${u.
 ## Other boards
 
 ${rest.map((lens) => `<details><summary>${lens.title}</summary>\n\n${lensTable(c.users, lens, 25)}\n</details>`).join('\n\n')}
-`);
+${cities.length ? `
+## By city
+
+${cities.map((city) => `<details><summary>${city.name} (${city.count})</summary>\n\n${lensTable(c.users.filter((u) => livesIn(u.location, city.name)), LENSES[0], 25)}\n</details>`).join('\n\n')}
+` : ''}`);
 }
 
 for (const lens of LENSES) {
