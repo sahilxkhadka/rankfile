@@ -2,7 +2,7 @@
 
 101 ranked out of 30,688 developers who list Nepal on GitHub. Entry needs about 155 followers. Updated 2026-12-25.
 
-6 of the 13 people checked so far published commits co-authored with Claude in the past year.
+7 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -42,7 +42,7 @@
 | 32 | <a href="https://github.com/RashikaKarki"><img src="https://avatars.githubusercontent.com/u/41114269?s=48" width="24" height="24" alt=""></a> [RashikaKarki](https://github.com/RashikaKarki)<br><sub>Rashika Karki</sub> | **567** | 70 | 3d | +174% | 7 | 199 | · | ▂▂▂▃▃▃▂▃▂▅█▄ |
 | 33 | <a href="https://github.com/cimplesid"><img src="https://avatars.githubusercontent.com/u/29953052?s=48" width="24" height="24" alt=""></a> [cimplesid](https://github.com/cimplesid)<br><sub>Siddhartha joshi</sub> | **556** | 58 | 26d | +76% | 0 | 195 | · | ▁▂▂▃▃▃▂▂▇█▃█ |
 | 34 | <a href="https://github.com/RobusGauli"><img src="https://avatars.githubusercontent.com/u/13016078?s=48" width="24" height="24" alt=""></a> [RobusGauli](https://github.com/RobusGauli)<br><sub>Robus Gauli</sub> | **542** | 111 | 1d | -64% | 0 | 247 | · | ▁▁▁▁▁▃▃▂█▃▁▁ |
-| 35 | <a href="https://github.com/sahilxkhadka"><img src="https://avatars.githubusercontent.com/u/85069355?s=48" width="24" height="24" alt=""></a> [sahilxkhadka](https://github.com/sahilxkhadka)<br><sub>Sahil Khadka</sub> | **538** | 46 | 65d | +238% | 0 | 94 | · | ▂▂▁▁▁▂▂▂▄▆█▆ |
+| 35 | <a href="https://github.com/sahilxkhadka"><img src="https://avatars.githubusercontent.com/u/85069355?s=48" width="24" height="24" alt=""></a> [sahilxkhadka](https://github.com/sahilxkhadka)<br><sub>Sahil Khadka</sub> | **538** | 46 | 65d | +238% | 0 | 94 | 1 <sub>2.9%</sub> | ▂▂▁▁▁▂▂▂▄▆█▆ |
 | 36 | <a href="https://github.com/ashokpant"><img src="https://avatars.githubusercontent.com/u/1482925?s=48" width="24" height="24" alt=""></a> [ashokpant](https://github.com/ashokpant)<br><sub>Ashok Kumar Pant</sub> | **530** | 66 | 4d | 0% | 0 | 205 | · | ▅█▅▇▅▄▃▄▅▂▄▇ |
 | 37 | <a href="https://github.com/Santoshkurmi"><img src="https://avatars.githubusercontent.com/u/49045680?s=48" width="24" height="24" alt=""></a> [Santoshkurmi](https://github.com/Santoshkurmi)<br><sub>Santosh kurmi</sub> | **528** | 1,458 | 6d | +178% | 0 | 183 | · | ▁▁▁▁▁▁▁▁▆▃▇█ |
 | 38 | <a href="https://github.com/dealbisac"><img src="https://avatars.githubusercontent.com/u/16040759?s=48" width="24" height="24" alt=""></a> [dealbisac](https://github.com/dealbisac)<br><sub>Dipendra Bahadur Chand</sub> | **521** | 58 | 0d | -19% | 0 | 158 | · | ▂█▅▇▃▁▂▂▂▃▁▁ |
@@ -156,6 +156,7 @@
 | 4 | <a href="https://github.com/Azathothas"><img src="https://avatars.githubusercontent.com/u/58171889?s=48" width="24" height="24" alt=""></a> [Azathothas](https://github.com/Azathothas)<br><sub>Ajam</sub> | **42 <sub>0.1%</sub>** | ▂▂▂▂▂▂▂▂▂▃█▅ |
 | 5 | <a href="https://github.com/devsargam"><img src="https://avatars.githubusercontent.com/u/76874341?s=48" width="24" height="24" alt=""></a> [devsargam](https://github.com/devsargam)<br><sub>Sargam</sub> | **20 <sub>3.8%</sub>** | ▃▄▄▆▆▇▆▇█▆█▆ |
 | 6 | <a href="https://github.com/saileshbro"><img src="https://avatars.githubusercontent.com/u/43571990?s=48" width="24" height="24" alt=""></a> [saileshbro](https://github.com/saileshbro)<br><sub>Sailesh Dahal</sub> | **5 <sub>2%</sub>** | ▁▁▁▂▂▂▄▃▇▅██ |
+| 7 | <a href="https://github.com/sahilxkhadka"><img src="https://avatars.githubusercontent.com/u/85069355?s=48" width="24" height="24" alt=""></a> [sahilxkhadka](https://github.com/sahilxkhadka)<br><sub>Sahil Khadka</sub> | **1 <sub>2.9%</sub>** | ▂▂▁▁▁▂▂▂▄▆█▆ |
 
 </details>
 

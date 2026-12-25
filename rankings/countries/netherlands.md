@@ -2,23 +2,23 @@
 
 108 ranked out of 109,134 developers who list Netherlands on GitHub. Entry needs about 1,096 followers. Updated 2026-12-25.
 
-1 of the 1 people checked so far published commits co-authored with Claude in the past year.
+10 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/frenck"><img src="https://avatars.githubusercontent.com/u/195327?s=48" width="24" height="24" alt=""></a> [frenck](https://github.com/frenck)<br><sub>Franck Nijhof</sub> | **958** | 19,847 | 33d | +207% | 9,543 | 5,286 | unclear | ▂▂▂▂▂▄▃▂▃█▄▅ |
-| 2 | <a href="https://github.com/pi0"><img src="https://avatars.githubusercontent.com/u/5158436?s=48" width="24" height="24" alt=""></a> [pi0](https://github.com/pi0)<br><sub>Pooya Parsa</sub> | **930** | 6,925 | 47d | -10% | 1,477 | 5,365 | · | ▃▆▇▅▃▂▅██▅▆▇ |
-| 3 | <a href="https://github.com/Koenkk"><img src="https://avatars.githubusercontent.com/u/2892853?s=48" width="24" height="24" alt=""></a> [Koenkk](https://github.com/Koenkk)<br><sub>Koen Kanters</sub> | **918** | 3,230 | 4d | +47% | 386 | 2,660 | · | ▇█▆▆▅▆▄▄▅▅█▆ |
-| 4 | <a href="https://github.com/thaJeztah"><img src="https://avatars.githubusercontent.com/u/1804568?s=48" width="24" height="24" alt=""></a> [thaJeztah](https://github.com/thaJeztah)<br><sub>Sebastiaan van Stijn</sub> | **905** | 9,613 | 12d | -39% | 2,815 | 2,003 | · | ▂▆▅▆▄▅▅▆█▅▅▃ |
-| 5 | <a href="https://github.com/soxoj"><img src="https://avatars.githubusercontent.com/u/31013580?s=48" width="24" height="24" alt=""></a> [soxoj](https://github.com/soxoj)<br><sub>Soxoj</sub> | **903** | 2,155 | 134d | +319% | 20 | 2,460 | · | ▁▁▁▂▂▂▁▂▃▄█▆ |
-| 6 | <a href="https://github.com/medvednikov"><img src="https://avatars.githubusercontent.com/u/687996?s=48" width="24" height="24" alt=""></a> [medvednikov](https://github.com/medvednikov)<br><sub>Alexander Medvednikov</sub> | **901** | 40,389 | 216d | +585% | 1,543 | 2,755 | · | ▁▁▁▂▁▁▁▁▃▅██ |
-| 7 | <a href="https://github.com/webpro"><img src="https://avatars.githubusercontent.com/u/456426?s=48" width="24" height="24" alt=""></a> [webpro](https://github.com/webpro)<br><sub>Lars Kappert</sub> | **901** | 3,157 | 0d | +37% | 540 | 1,140 | · | ▄▃▄▃▄▅▅▃▅▄█▅ |
-| 8 | <a href="https://github.com/jfversluis"><img src="https://avatars.githubusercontent.com/u/939291?s=48" width="24" height="24" alt=""></a> [jfversluis](https://github.com/jfversluis)<br><sub>Gerald Versluis</sub> | **899** | 3,937 | 3d | +155% | 711 | 1,948 | · | ▂▄▆▆▅▃▃▂▃▄▇█ |
-| 9 | <a href="https://github.com/saghul"><img src="https://avatars.githubusercontent.com/u/317464?s=48" width="24" height="24" alt=""></a> [saghul](https://github.com/saghul)<br><sub>Saúl Ibarra Corretgé</sub> | **896** | 2,239 | 5d | -27% | 922 | 2,060 | · | ▂▅▆▅▂▅▃█▇▆▅▃ |
-| 10 | <a href="https://github.com/Mytherin"><img src="https://avatars.githubusercontent.com/u/3978469?s=48" width="24" height="24" alt=""></a> [Mytherin](https://github.com/Mytherin)<br><sub>Mark</sub> | **893** | 7,151 | 0d | -28% | 601 | 1,425 | · | ▃▆▄▇▅█▂▃▄▃▃▁ |
-| 11 | <a href="https://github.com/JuliusBrussee"><img src="https://avatars.githubusercontent.com/u/104168679?s=48" width="24" height="24" alt=""></a> [JuliusBrussee](https://github.com/JuliusBrussee)<br><sub>Julius Brussee</sub> | **889** | 2,914 | 11d | +205% | 6 | 3,176 | · | ▁▂▂▃▂▃▂▃▃██▂ |
+| 2 | <a href="https://github.com/pi0"><img src="https://avatars.githubusercontent.com/u/5158436?s=48" width="24" height="24" alt=""></a> [pi0](https://github.com/pi0)<br><sub>Pooya Parsa</sub> | **930** | 6,925 | 47d | -10% | 1,477 | 5,365 | 488 <sub>3.6%</sub> | ▃▆▇▅▃▂▅██▅▆▇ |
+| 3 | <a href="https://github.com/Koenkk"><img src="https://avatars.githubusercontent.com/u/2892853?s=48" width="24" height="24" alt=""></a> [Koenkk](https://github.com/Koenkk)<br><sub>Koen Kanters</sub> | **918** | 3,230 | 4d | +47% | 386 | 2,660 | 19 <sub>0.8%</sub> | ▇█▆▆▅▆▄▄▅▅█▆ |
+| 4 | <a href="https://github.com/thaJeztah"><img src="https://avatars.githubusercontent.com/u/1804568?s=48" width="24" height="24" alt=""></a> [thaJeztah](https://github.com/thaJeztah)<br><sub>Sebastiaan van Stijn</sub> | **905** | 9,613 | 12d | -39% | 2,815 | 2,003 | 1 | ▂▆▅▆▄▅▅▆█▅▅▃ |
+| 5 | <a href="https://github.com/soxoj"><img src="https://avatars.githubusercontent.com/u/31013580?s=48" width="24" height="24" alt=""></a> [soxoj](https://github.com/soxoj)<br><sub>Soxoj</sub> | **903** | 2,155 | 134d | +319% | 20 | 2,460 | 25 <sub>0.7%</sub> | ▁▁▁▂▂▂▁▂▃▄█▆ |
+| 6 | <a href="https://github.com/medvednikov"><img src="https://avatars.githubusercontent.com/u/687996?s=48" width="24" height="24" alt=""></a> [medvednikov](https://github.com/medvednikov)<br><sub>Alexander Medvednikov</sub> | **901** | 40,389 | 216d | +585% | 1,543 | 2,755 | 88 <sub>0.2%</sub> | ▁▁▁▂▁▁▁▁▃▅██ |
+| 7 | <a href="https://github.com/webpro"><img src="https://avatars.githubusercontent.com/u/456426?s=48" width="24" height="24" alt=""></a> [webpro](https://github.com/webpro)<br><sub>Lars Kappert</sub> | **901** | 3,157 | 0d | +37% | 540 | 1,140 | 22 <sub>1%</sub> | ▄▃▄▃▄▅▅▃▅▄█▅ |
+| 8 | <a href="https://github.com/jfversluis"><img src="https://avatars.githubusercontent.com/u/939291?s=48" width="24" height="24" alt=""></a> [jfversluis](https://github.com/jfversluis)<br><sub>Gerald Versluis</sub> | **899** | 3,937 | 3d | +155% | 711 | 1,948 | 1 | ▂▄▆▆▅▃▃▂▃▄▇█ |
+| 9 | <a href="https://github.com/saghul"><img src="https://avatars.githubusercontent.com/u/317464?s=48" width="24" height="24" alt=""></a> [saghul](https://github.com/saghul)<br><sub>Saúl Ibarra Corretgé</sub> | **896** | 2,239 | 5d | -27% | 922 | 2,060 | 0 | ▂▅▆▅▂▅▃█▇▆▅▃ |
+| 10 | <a href="https://github.com/Mytherin"><img src="https://avatars.githubusercontent.com/u/3978469?s=48" width="24" height="24" alt=""></a> [Mytherin](https://github.com/Mytherin)<br><sub>Mark</sub> | **893** | 7,151 | 0d | -28% | 601 | 1,425 | unclear | ▃▆▄▇▅█▂▃▄▃▃▁ |
+| 11 | <a href="https://github.com/JuliusBrussee"><img src="https://avatars.githubusercontent.com/u/104168679?s=48" width="24" height="24" alt=""></a> [JuliusBrussee](https://github.com/JuliusBrussee)<br><sub>Julius Brussee</sub> | **889** | 2,914 | 11d | +205% | 6 | 3,176 | unclear | ▁▂▂▃▂▃▂▃▃██▂ |
 | 12 | <a href="https://github.com/jeroen"><img src="https://avatars.githubusercontent.com/u/216319?s=48" width="24" height="24" alt=""></a> [jeroen](https://github.com/jeroen)<br><sub>Jeroen Ooms</sub> | **885** | 7,202 | 0d | +13% | 29 | 1,884 | · | ▆▂▂▃▂█▂▂▂▂▃▂ |
 | 13 | <a href="https://github.com/koaning"><img src="https://avatars.githubusercontent.com/u/1019791?s=48" width="24" height="24" alt=""></a> [koaning](https://github.com/koaning)<br><sub>vincent d warmerdam </sub> | **885** | 1,984 | 55d | +120% | 34 | 2,889 | · | ▃▃▃▃▃▃▄▂▂▃▄█ |
 | 14 | <a href="https://github.com/can1357"><img src="https://avatars.githubusercontent.com/u/11807264?s=48" width="24" height="24" alt=""></a> [can1357](https://github.com/can1357)<br><sub>Can Bölük</sub> | **883** | 30,801 | 18d | +48% | 13 | 4,158 | · | ▃▃▂▂▄▇▅▅▄▄██ |
@@ -155,7 +155,13 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/pi0"><img src="https://avatars.githubusercontent.com/u/5158436?s=48" width="24" height="24" alt=""></a> [pi0](https://github.com/pi0)<br><sub>Pooya Parsa</sub> | **488 <sub>3.6%</sub>** | ▃▆▇▅▃▂▅██▅▆▇ |
+| 2 | <a href="https://github.com/medvednikov"><img src="https://avatars.githubusercontent.com/u/687996?s=48" width="24" height="24" alt=""></a> [medvednikov](https://github.com/medvednikov)<br><sub>Alexander Medvednikov</sub> | **88 <sub>0.2%</sub>** | ▁▁▁▂▁▁▁▁▃▅██ |
+| 3 | <a href="https://github.com/soxoj"><img src="https://avatars.githubusercontent.com/u/31013580?s=48" width="24" height="24" alt=""></a> [soxoj](https://github.com/soxoj)<br><sub>Soxoj</sub> | **25 <sub>0.7%</sub>** | ▁▁▁▂▂▂▁▂▃▄█▆ |
+| 4 | <a href="https://github.com/webpro"><img src="https://avatars.githubusercontent.com/u/456426?s=48" width="24" height="24" alt=""></a> [webpro](https://github.com/webpro)<br><sub>Lars Kappert</sub> | **22 <sub>1%</sub>** | ▄▃▄▃▄▅▅▃▅▄█▅ |
+| 5 | <a href="https://github.com/Koenkk"><img src="https://avatars.githubusercontent.com/u/2892853?s=48" width="24" height="24" alt=""></a> [Koenkk](https://github.com/Koenkk)<br><sub>Koen Kanters</sub> | **19 <sub>0.8%</sub>** | ▇█▆▆▅▆▄▄▅▅█▆ |
 
 </details>
 
