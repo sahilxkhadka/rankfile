@@ -2,7 +2,7 @@
 
 100 ranked out of 360 developers who list Guinea on GitHub. Entry needs about 2 followers. Updated 2026-12-25.
 
-1 of the 4 people checked so far published commits co-authored with Claude in the past year.
+1 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/SouleymaneSy7"><img src="https://avatars.githubusercontent.com/u/110754587?s=48" width="24" height="24" alt=""></a> [SouleymaneSy7](https://github.com/SouleymaneSy7)<br><sub>Souleymane Sy</sub> | **624** | 2,041 | 0d | -73% | 0 | 468 | 0 | ▂▅▆▅█▅▆▄▃▃▁▁ |
 | 3 | <a href="https://github.com/GYOM15"><img src="https://avatars.githubusercontent.com/u/116668599?s=48" width="24" height="24" alt=""></a> [GYOM15](https://github.com/GYOM15)<br><sub>Guy Olivier Millimouno</sub> | **607** | 1,245 | 2d | +401% | 0 | 8 | 0 | ▁▁▁▁▁▂▁▁▃▄█▅ |
 | 4 | <a href="https://github.com/hadpro24"><img src="https://avatars.githubusercontent.com/u/36333565?s=48" width="24" height="24" alt=""></a> [hadpro24](https://github.com/hadpro24)<br><sub>Harouna Diallo</sub> | **602** | 89 | 46d | +109% | 4 | 75 | 0 | ▂▂▂▂▂▂▁▃▆▃▇█ |
-| 5 | <a href="https://github.com/DialloYoussef"><img src="https://avatars.githubusercontent.com/u/127842379?s=48" width="24" height="24" alt=""></a> [DialloYoussef](https://github.com/DialloYoussef)<br><sub>Youssouf</sub> | **563** | 268 | 4d | +88% | 0 | 6 | · | ▂▄▃█▅▃▄▃▃▂▇█ |
+| 5 | <a href="https://github.com/DialloYoussef"><img src="https://avatars.githubusercontent.com/u/127842379?s=48" width="24" height="24" alt=""></a> [DialloYoussef](https://github.com/DialloYoussef)<br><sub>Youssouf</sub> | **563** | 268 | 4d | +88% | 0 | 6 | 0 | ▂▄▃█▅▃▄▃▃▂▇█ |
 | 6 | <a href="https://github.com/koulibalyamadou10"><img src="https://avatars.githubusercontent.com/u/175713981?s=48" width="24" height="24" alt=""></a> [koulibalyamadou10](https://github.com/koulibalyamadou10)<br><sub>Koulibaly</sub> | **537** | 259 | 5d | -21% | 0 | 13 | · | ▅█▅▇▅▅▄▃▄▃▃▃ |
 | 7 | <a href="https://github.com/korbonya"><img src="https://avatars.githubusercontent.com/u/61054482?s=48" width="24" height="24" alt=""></a> [korbonya](https://github.com/korbonya)<br><sub>Mamadou Alpha Baldé</sub> | **493** | 28 | 12d | -30% | 0 | 32 | · | ▂▂▂▄▂▅██▆▇▆▃ |
 | 8 | <a href="https://github.com/TheRealBerete"><img src="https://avatars.githubusercontent.com/u/68072447?s=48" width="24" height="24" alt=""></a> [TheRealBerete](https://github.com/TheRealBerete)<br><sub>BERETE 🇬🇳❤️</sub> | **480** | 93 | 3d | +42% | 0 | 6 | · | ▁▂▄▄▃█▇▂▃▅▆▄ |

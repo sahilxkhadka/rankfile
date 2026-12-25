@@ -1,0 +1,345 @@
+# 🇹🇼 GitHub rankings: Taiwan
+
+104 ranked out of 49,394 developers who list Taiwan on GitHub. Entry needs about 458 followers. Updated 2026-12-25.
+
+3 of the 4 people checked so far published commits co-authored with Claude in the past year.
+
+[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+
+| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+|--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
+| 1 | <a href="https://github.com/jserv"><img src="https://avatars.githubusercontent.com/u/478921?s=48" width="24" height="24" alt=""></a> [jserv](https://github.com/jserv)<br><sub>Jim Huang</sub> | **940** | 7,996 | 182d | +45% | 853 | 4,514 | 0 | ▃▃▂▃▃▂▃▄█▆█▇ |
+| 2 | <a href="https://github.com/vinta"><img src="https://avatars.githubusercontent.com/u/652070?s=48" width="24" height="24" alt=""></a> [vinta](https://github.com/vinta)<br><sub>Vinta Chen</sub> | **919** | 6,986 | 88d | +44% | 42 | 10,006 | 6,774 <sub>76.7%</sub> | ▂▄▇▇▂▁▃▆█▇██ |
+| 3 | <a href="https://github.com/audreyt"><img src="https://avatars.githubusercontent.com/u/20723?s=48" width="24" height="24" alt=""></a> [audreyt](https://github.com/audreyt)<br><sub>唐鳳</sub> | **914** | 5,384 | 9d | -35% | 17 | 9,012 | 1,650 <sub>33.6%</sub> | ▁▆▆▅▅▅█▄▃▃▃▄ |
+| 4 | <a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=48" width="24" height="24" alt=""></a> [appleboy](https://github.com/appleboy)<br><sub>Bo-Yi Wu</sub> | **912** | 3,505 | 18d | +28% | 133 | 7,594 | 1,174 <sub>34%</sub> | ▃▅▆█▅▇▅▅▆▇█▆ |
+| 5 | <a href="https://github.com/narumiruna"><img src="https://avatars.githubusercontent.com/u/4680567?s=48" width="24" height="24" alt=""></a> [narumiruna](https://github.com/narumiruna)<br><sub>なるみ</sub> | **906** | 26,781 | 198d | +9% | 193 | 603 | · | ▃▂▂▃▅▂▄▅█▅█▅ |
+| 6 | <a href="https://github.com/doggy8088"><img src="https://avatars.githubusercontent.com/u/88981?s=48" width="24" height="24" alt=""></a> [doggy8088](https://github.com/doggy8088)<br><sub>Will 保哥</sub> | **904** | 4,693 | 5d | +136% | 32 | 4,642 | · | ▄▃▄▃▅▄▃▂▄▅█▅ |
+| 7 | <a href="https://github.com/yuaanlin"><img src="https://avatars.githubusercontent.com/u/21105863?s=48" width="24" height="24" alt=""></a> [yuaanlin](https://github.com/yuaanlin)<br><sub>Yuanlin Lin</sub> | **895** | 9,542 | 86d | +529% | 520 | 812 | · | ▁▁▁▁▁▁▁▁▂▂█▄ |
+| 8 | <a href="https://github.com/kane50613"><img src="https://avatars.githubusercontent.com/u/33802653?s=48" width="24" height="24" alt=""></a> [kane50613](https://github.com/kane50613)<br><sub>Kane Wang</sub> | **894** | 5,038 | 20d | +81% | 13 | 526 | · | ▂▂▂▂▂▂▃▅▆█▇█ |
+| 9 | <a href="https://github.com/PeterDaveHello"><img src="https://avatars.githubusercontent.com/u/3691490?s=48" width="24" height="24" alt=""></a> [PeterDaveHello](https://github.com/PeterDaveHello)<br><sub>Peter Dave Hello</sub> | **892** | 3,014 | 7d | +35% | 403 | 1,900 | · | ▂▃▃▂▂▃▄▄▅▅█▄ |
+| 10 | <a href="https://github.com/yorukot"><img src="https://avatars.githubusercontent.com/u/107802416?s=48" width="24" height="24" alt=""></a> [yorukot](https://github.com/yorukot)<br><sub>Yorukot</sub> | **887** | 3,799 | 0d | +123% | 253 | 716 | · | ▁▁▁▂▄▃▄▁▁▂█▂ |
+| 11 | <a href="https://github.com/pan93412"><img src="https://avatars.githubusercontent.com/u/28441561?s=48" width="24" height="24" alt=""></a> [pan93412](https://github.com/pan93412)<br><sub>Yi-Jyun Pan</sub> | **885** | 9,405 | 114d | +959% | 175 | 712 | · | ▂▃▂▂▂▂▁▁▂▃█▆ |
+| 12 | <a href="https://github.com/weihanglo"><img src="https://avatars.githubusercontent.com/u/14314532?s=48" width="24" height="24" alt=""></a> [weihanglo](https://github.com/weihanglo)<br><sub>Weihang Lo</sub> | **873** | 3,501 | 104d | +47% | 718 | 643 | · | ▄▄▃▆▄▄▄▄▅▄▆█ |
+| 13 | <a href="https://github.com/Kudo"><img src="https://avatars.githubusercontent.com/u/46429?s=48" width="24" height="24" alt=""></a> [Kudo](https://github.com/Kudo)<br><sub>Kudo Chien</sub> | **868** | 2,213 | 0d | +56% | 1,185 | 793 | · | ▂▂▃▃▄▄▃▃▅█▇▁ |
+| 14 | <a href="https://github.com/jhen0409"><img src="https://avatars.githubusercontent.com/u/3001525?s=48" width="24" height="24" alt=""></a> [jhen0409](https://github.com/jhen0409)<br><sub>Jhen-Jie Hong</sub> | **863** | 1,890 | 370d | +9% | 94 | 754 | · | ▃▃▄▄▄▇▇▆▆▆█▆ |
+| 15 | <a href="https://github.com/zonble"><img src="https://avatars.githubusercontent.com/u/53011?s=48" width="24" height="24" alt=""></a> [zonble](https://github.com/zonble)<br><sub>Weizhong Yang a.k.a zonble</sub> | **862** | 5,320 | 34d | +12% | 157 | 694 | · | ▁▁▅▄▄▅▃█▇█▇▅ |
+| 16 | <a href="https://github.com/singyichen"><img src="https://avatars.githubusercontent.com/u/71552060?s=48" width="24" height="24" alt=""></a> [singyichen](https://github.com/singyichen)<br><sub>Ｍandy</sub> | **851** | 8,482 | 5d | +147% | 0 | 493 | · | ▁▁▁▁▁▁▁▂▅▄▅█ |
+| 17 | <a href="https://github.com/c9s"><img src="https://avatars.githubusercontent.com/u/50894?s=48" width="24" height="24" alt=""></a> [c9s](https://github.com/c9s) | **848** | 1,241 | 8d | +118% | 410 | 2,776 | · | ▂▁▂▃▂▄▂▄▃▅▅█ |
+| 18 | <a href="https://github.com/Yukaii"><img src="https://avatars.githubusercontent.com/u/4230968?s=48" width="24" height="24" alt=""></a> [Yukaii](https://github.com/Yukaii)<br><sub>Yukai Huang</sub> | **842** | 5,626 | 1d | +329% | 32 | 562 | · | ▁▂▃▁▂▂▁▂▃▄█▂ |
+| 19 | <a href="https://github.com/tigercosmos"><img src="https://avatars.githubusercontent.com/u/18013815?s=48" width="24" height="24" alt=""></a> [tigercosmos](https://github.com/tigercosmos)<br><sub>Liu, An-Chi</sub> | **840** | 3,040 | 11d | -33% | 303 | 569 | · | ▁▁▂▂▁▄▆▆██▃▃ |
+| 20 | <a href="https://github.com/JacobLinCool"><img src="https://avatars.githubusercontent.com/u/28478594?s=48" width="24" height="24" alt=""></a> [JacobLinCool](https://github.com/JacobLinCool) | **833** | 2,455 | 6d | -30% | 8 | 469 | · | ▂▄▃▄▂▅▃▅█▄▆▃ |
+| 21 | <a href="https://github.com/hoochanlon"><img src="https://avatars.githubusercontent.com/u/35732922?s=48" width="24" height="24" alt=""></a> [hoochanlon](https://github.com/hoochanlon)<br><sub>123456</sub> | **826** | 2,975 | 14d | -24% | 2 | 1,676 | · | █▆▁▁▁▂▄▄▆▃▄▅ |
+| 22 | <a href="https://github.com/peter279k"><img src="https://avatars.githubusercontent.com/u/9021747?s=48" width="24" height="24" alt=""></a> [peter279k](https://github.com/peter279k)<br><sub>Chun-Sheng, Li</sub> | **826** | 9,524 | 1d | -11% | 5 | 2,326 | · | ██▆▅▁▁▁▁▁▁▁▁ |
+| 23 | <a href="https://github.com/KohakuBlueleaf"><img src="https://avatars.githubusercontent.com/u/59680068?s=48" width="24" height="24" alt=""></a> [KohakuBlueleaf](https://github.com/KohakuBlueleaf)<br><sub>Kohaku-Blueleaf</sub> | **821** | 20,057 | 17d | +885% | 0 | 1,098 | · | ▁▁▁▃▂▁▁▁▂▂▆█ |
+| 24 | <a href="https://github.com/voidful"><img src="https://avatars.githubusercontent.com/u/10904842?s=48" width="24" height="24" alt=""></a> [voidful](https://github.com/voidful)<br><sub>Eric Lam</sub> | **817** | 2,196 | 34d | +574% | 0 | 535 | · | ▁▁▁▂▄▂▁▂▁▁▃█ |
+| 25 | <a href="https://github.com/topjohnwu"><img src="https://avatars.githubusercontent.com/u/7337301?s=48" width="24" height="24" alt=""></a> [topjohnwu](https://github.com/topjohnwu)<br><sub>John Wu</sub> | **807** | 1,028 | 0d | +65% | 68 | 12,481 | · | ▁▂▃▂▂▄▁▃▆▅█▃ |
+| 26 | <a href="https://github.com/1weiho"><img src="https://avatars.githubusercontent.com/u/75478661?s=48" width="24" height="24" alt=""></a> [1weiho](https://github.com/1weiho)<br><sub>Yiwei Ho</sub> | **806** | 1,171 | 5d | +33% | 56 | 694 | · | ▃▃▂▃█▃▄▁▂▂▄▂ |
+| 27 | <a href="https://github.com/tobychui"><img src="https://avatars.githubusercontent.com/u/24617523?s=48" width="24" height="24" alt=""></a> [tobychui](https://github.com/tobychui)<br><sub>Toby Chui</sub> | **795** | 808 | 1d | -39% | 111 | 593 | · | █▇▆▅▆▆▇▆▄▂▄▄ |
+| 28 | <a href="https://github.com/uranusjr"><img src="https://avatars.githubusercontent.com/u/605277?s=48" width="24" height="24" alt=""></a> [uranusjr](https://github.com/uranusjr)<br><sub>Tzu-ping Chung</sub> | **784** | 900 | 5d | +14% | 559 | 1,236 | · | ▇▂▅▄▄█▆▅▂▃▇▅ |
+| 29 | <a href="https://github.com/goodjack"><img src="https://avatars.githubusercontent.com/u/1116129?s=48" width="24" height="24" alt=""></a> [goodjack](https://github.com/goodjack)<br><sub>小克</sub> | **761** | 631 | 6d | +360% | 43 | 668 | · | ▁▁▁▁▁▁▂▂▃▆█▅ |
+| 30 | <a href="https://github.com/wellyshen"><img src="https://avatars.githubusercontent.com/u/21308003?s=48" width="24" height="24" alt=""></a> [wellyshen](https://github.com/wellyshen)<br><sub>Welly Shen</sub> | **756** | 747 | 4d | +21% | 114 | 860 | · | ▂▃▄▃▂▅▆▆▄█▅▆ |
+| 31 | <a href="https://github.com/seadog007"><img src="https://avatars.githubusercontent.com/u/5138409?s=48" width="24" height="24" alt=""></a> [seadog007](https://github.com/seadog007)<br><sub>尤理衡 &#40;Li-Heng Yu&#41;</sub> | **755** | 2,769 | 251d | -47% | 0 | 1,501 | · | ▄▇▃▃▆▆▅█▅▄▄▃ |
+| 32 | <a href="https://github.com/denny0223"><img src="https://avatars.githubusercontent.com/u/963044?s=48" width="24" height="24" alt=""></a> [denny0223](https://github.com/denny0223)<br><sub>Denny Huang</sub> | **751** | 1,897 | 2d | -9% | 5 | 579 | · | ▁▂▁▂█▅▃▂▃▂▃▂ |
+| 33 | <a href="https://github.com/kkdai"><img src="https://avatars.githubusercontent.com/u/2252691?s=48" width="24" height="24" alt=""></a> [kkdai](https://github.com/kkdai)<br><sub>Evan Lin</sub> | **750** | 1,799 | 4d | +165% | 5 | 1,704 | · | ▁▂▁▂▂▃▃▃▃▅█▇ |
+| 34 | <a href="https://github.com/roberthsu2003"><img src="https://avatars.githubusercontent.com/u/1614274?s=48" width="24" height="24" alt=""></a> [roberthsu2003](https://github.com/roberthsu2003)<br><sub>徐國堂</sub> | **749** | 5,175 | 28d | +11% | 1 | 753 | · | ▄▄▄▆▃▄▆▅█▇▇▇ |
+| 35 | <a href="https://github.com/tony1223"><img src="https://avatars.githubusercontent.com/u/225971?s=48" width="24" height="24" alt=""></a> [tony1223](https://github.com/tony1223)<br><sub>TonyQ Wang</sub> | **740** | 2,459 | 1d | -59% | 2 | 522 | · | ▂▂▃▇█▄▃▅▂▂▂▂ |
+| 36 | <a href="https://github.com/FongMi"><img src="https://avatars.githubusercontent.com/u/3471963?s=48" width="24" height="24" alt=""></a> [FongMi](https://github.com/FongMi) | **720** | 2,186 | 16d | +321% | 4 | 2,760 | · | ▂▁▂▂▃▂▂▂▃▅▅█ |
+| 37 | <a href="https://github.com/ronnywang"><img src="https://avatars.githubusercontent.com/u/527063?s=48" width="24" height="24" alt=""></a> [ronnywang](https://github.com/ronnywang)<br><sub>Ronny Wang</sub> | **718** | 6,156 | 370d | +44% | 0 | 465 | · | ▄▄▃▅▃▅▄▅▆▅▇█ |
+| 38 | <a href="https://github.com/evilryo0309"><img src="https://avatars.githubusercontent.com/u/48119301?s=48" width="24" height="24" alt=""></a> [evilryo0309](https://github.com/evilryo0309)<br><sub>Ian Ho</sub> | **715** | 269 | 32d | +163% | 0 | 630 | · | ▁▁▁▁▁▁▂▃▃█▆▄ |
+| 39 | <a href="https://github.com/Raymondhou0917"><img src="https://avatars.githubusercontent.com/u/14795468?s=48" width="24" height="24" alt=""></a> [Raymondhou0917](https://github.com/Raymondhou0917)<br><sub>Raymond Hou</sub> | **709** | 341 | 305d | +68% | 1 | 502 | · | ▁▁▂▂▁▅▄▄▅▄█▇ |
+| 40 | <a href="https://github.com/tommy351"><img src="https://avatars.githubusercontent.com/u/411425?s=48" width="24" height="24" alt=""></a> [tommy351](https://github.com/tommy351)<br><sub>Tommy Chen</sub> | **701** | 235 | 12d | +257% | 0 | 2,072 | · | ▁▂▂▁▂▂▂▂▂▂▄█ |
+| 41 | <a href="https://github.com/cw1997"><img src="https://avatars.githubusercontent.com/u/11588555?s=48" width="24" height="24" alt=""></a> [cw1997](https://github.com/cw1997)<br><sub>Chang Wei</sub> | **699** | 464 | 8d | +25% | 1 | 1,235 | · | █▂▅▆▄▆▅▃▃▇▄▂ |
+| 42 | <a href="https://github.com/Wcc723"><img src="https://avatars.githubusercontent.com/u/3422575?s=48" width="24" height="24" alt=""></a> [Wcc723](https://github.com/Wcc723)<br><sub>Casper</sub> | **699** | 827 | 105d | +397% | 0 | 483 | · | ▁▁▁▁▁▂▁▁▄█▅▇ |
+| 43 | <a href="https://github.com/chentsulin"><img src="https://avatars.githubusercontent.com/u/3382565?s=48" width="24" height="24" alt=""></a> [chentsulin](https://github.com/chentsulin)<br><sub>C. T. Lin</sub> | **691** | 45 | 9d | +47% | 0 | 1,944 | · | ▂▄▃▅▃▄▄▄▅▅█▄ |
+| 44 | <a href="https://github.com/ethanhuang13"><img src="https://avatars.githubusercontent.com/u/12409307?s=48" width="24" height="24" alt=""></a> [ethanhuang13](https://github.com/ethanhuang13)<br><sub>Ethan Huang</sub> | **691** | 183 | 47d | -10% | 1 | 458 | · | ▄█▂▄▄▄▅▃▇▄▆▄ |
+| 45 | <a href="https://github.com/twtrubiks"><img src="https://avatars.githubusercontent.com/u/16622269?s=48" width="24" height="24" alt=""></a> [twtrubiks](https://github.com/twtrubiks) | **687** | 1,877 | 4d | +27% | 1 | 2,398 | · | ▆▃▆▆▆█▆▂▃▃▆▃ |
+| 46 | <a href="https://github.com/jstarry"><img src="https://avatars.githubusercontent.com/u/1076145?s=48" width="24" height="24" alt=""></a> [jstarry](https://github.com/jstarry)<br><sub>Justin Starry</sub> | **685** | 845 | 76d | +251% | 20 | 709 | · | ▁▁▁▂▃▁▂▃▂▅█▄ |
+| 47 | <a href="https://github.com/kaochenlong"><img src="https://avatars.githubusercontent.com/u/33090?s=48" width="24" height="24" alt=""></a> [kaochenlong](https://github.com/kaochenlong)<br><sub>Eddie Kao 高見龍</sub> | **684** | 354 | 30d | +6% | 1 | 1,685 | · | ▆█▆▇▅▅▅▂▆▄▅▄ |
+| 48 | <a href="https://github.com/ihower"><img src="https://avatars.githubusercontent.com/u/4557?s=48" width="24" height="24" alt=""></a> [ihower](https://github.com/ihower)<br><sub>Wen-Tien Chang</sub> | **665** | 266 | 45d | +112% | 1 | 1,263 | · | ▂▂▃▅▄█▄▃▄▇▇▇ |
+| 49 | <a href="https://github.com/steward-fu"><img src="https://avatars.githubusercontent.com/u/10125704?s=48" width="24" height="24" alt=""></a> [steward-fu](https://github.com/steward-fu)<br><sub>Steward Fu</sub> | **654** | 905 | 12d | +138% | 0 | 468 | · | ▅▆▃▃▂▂▁▃▄▄█▅ |
+| 50 | <a href="https://github.com/cfsghost"><img src="https://avatars.githubusercontent.com/u/252072?s=48" width="24" height="24" alt=""></a> [cfsghost](https://github.com/cfsghost)<br><sub>Fred Chien&#40;錢逢祥&#41;</sub> | **625** | 254 | 51d | -2% | 0 | 524 | · | ▂▂▃▃▃▄▅▆▅█▄▅ |
+| 51 | <a href="https://github.com/qazbnm456"><img src="https://avatars.githubusercontent.com/u/6451933?s=48" width="24" height="24" alt=""></a> [qazbnm456](https://github.com/qazbnm456)<br><sub>Syue Siang Su</sub> | **624** | 2,497 | 0d | -60% | 3 | 1,087 | · | ▁▁▁▁▁▁▄▇█▅▂▂ |
+| 52 | <a href="https://github.com/hwchiu"><img src="https://avatars.githubusercontent.com/u/1932305?s=48" width="24" height="24" alt=""></a> [hwchiu](https://github.com/hwchiu)<br><sub>HungWei Chiu</sub> | **607** | 869 | 0d | -43% | 0 | 461 | · | ▁▁▂█▄▃▁▁▂▁▁▁ |
+| 53 | <a href="https://github.com/othree"><img src="https://avatars.githubusercontent.com/u/16474?s=48" width="24" height="24" alt=""></a> [othree](https://github.com/othree) | **590** | 112 | 12d | +359% | 0 | 546 | · | ▂▁▂▃▂▂▂▂▂▃▆█ |
+| 54 | <a href="https://github.com/david942j"><img src="https://avatars.githubusercontent.com/u/4191701?s=48" width="24" height="24" alt=""></a> [david942j](https://github.com/david942j) | **572** | 604 | 0d | -90% | 2 | 693 | · | ▁▁▁▁▁▁▃█▆▁▁▁ |
+| 55 | <a href="https://github.com/yoyo930021"><img src="https://avatars.githubusercontent.com/u/9126398?s=48" width="24" height="24" alt=""></a> [yoyo930021](https://github.com/yoyo930021)<br><sub>yoyoIU</sub> | **572** | 831 | 3d | +285% | 2 | 593 | · | ▁▄▂▂▅▂▂▁▂▄█▂ |
+| 56 | <a href="https://github.com/AllenFang"><img src="https://avatars.githubusercontent.com/u/5351390?s=48" width="24" height="24" alt=""></a> [AllenFang](https://github.com/AllenFang)<br><sub>allen</sub> | **554** | 9 | 4d | -6% | 0 | 511 | · | ▄▆█▅▄▆▅▆▅▅▆▄ |
+| 57 | <a href="https://github.com/shilman"><img src="https://avatars.githubusercontent.com/u/488689?s=48" width="24" height="24" alt=""></a> [shilman](https://github.com/shilman)<br><sub>Michael Shilman</sub> | **544** | 282 | 0d | -56% | 57 | 1,402 | · | ▂▃▃▄▁▂█▄▄▂▃▂ |
+| 58 | <a href="https://github.com/jrycw"><img src="https://avatars.githubusercontent.com/u/67060418?s=48" width="24" height="24" alt=""></a> [jrycw](https://github.com/jrycw)<br><sub>Jerry Wu</sub> | **543** | 397 | 4d | -5% | 1 | 479 | · | ▁▃▄▃▆▆█▄▄▄▆▄ |
+| 59 | <a href="https://github.com/oawu"><img src="https://avatars.githubusercontent.com/u/6509690?s=48" width="24" height="24" alt=""></a> [oawu](https://github.com/oawu)<br><sub>OA Wu</sub> | **532** | 231 | 0d | +197% | 0 | 612 | · | ▁▃▅▃▃▃▂▁▄▇█▁ |
+| 60 | <a href="https://github.com/pjchender"><img src="https://avatars.githubusercontent.com/u/13399740?s=48" width="24" height="24" alt=""></a> [pjchender](https://github.com/pjchender)<br><sub>Aaron Chen</sub> | **531** | 5 | 0d | -50% | 0 | 814 | · | ▁▁▂█▃▃▃▃▄▁▃▂ |
+| 61 | <a href="https://github.com/Inndy"><img src="https://avatars.githubusercontent.com/u/3402337?s=48" width="24" height="24" alt=""></a> [Inndy](https://github.com/Inndy) | **523** | 871 | 0d | +99% | 0 | 509 | · | ▁▁▂▂█▃▁▂▂▅▃▁ |
+| 62 | <a href="https://github.com/muan"><img src="https://avatars.githubusercontent.com/u/1153134?s=48" width="24" height="24" alt=""></a> [muan](https://github.com/muan)<br><sub>Mu-An Chiou</sub> | **520** | 194 | 1d | -91% | 3 | 11,382 | · | ▁▁▁▁▁▁██▅▁▁▁ |
+| 63 | <a href="https://github.com/z-huang"><img src="https://avatars.githubusercontent.com/u/39427017?s=48" width="24" height="24" alt=""></a> [z-huang](https://github.com/z-huang)<br><sub>Zion Huang</sub> | **504** | 272 | 10d | +310% | 0 | 475 | · | ▁▁▁▂▁▁▁▂▁▂▃█ |
+| 64 | <a href="https://github.com/rogeraabbccdd"><img src="https://avatars.githubusercontent.com/u/15815422?s=48" width="24" height="24" alt=""></a> [rogeraabbccdd](https://github.com/rogeraabbccdd)<br><sub>Kento</sub> | **499** | 539 | 0d | -5% | 0 | 821 | · | ▁▂▄▄▁▁▁▅██▄▂ |
+| 65 | <a href="https://github.com/r97221004"><img src="https://avatars.githubusercontent.com/u/79312588?s=48" width="24" height="24" alt=""></a> [r97221004](https://github.com/r97221004)<br><sub>Matt Chang</sub> | **498** | 829 | 0d | +180% | 0 | 932 | · | ▁▁▁▁▁▄▄▂▂▂██ |
+| 66 | <a href="https://github.com/tina1998612"><img src="https://avatars.githubusercontent.com/u/19768276?s=48" width="24" height="24" alt=""></a> [tina1998612](https://github.com/tina1998612)<br><sub>李婷婷 Lee Ting Ting</sub> | **493** | 1 | 113d | +126% | 0 | 1,153 | · | ▄▆▅▄▄▆▃▂▅██▅ |
+| 67 | <a href="https://github.com/PCMan"><img src="https://avatars.githubusercontent.com/u/46543?s=48" width="24" height="24" alt=""></a> [PCMan](https://github.com/PCMan)<br><sub>Hong Jen-Yee &#40;PCMan&#41;</sub> | **488** | 332 | 0d | +482% | 6 | 682 | · | ▁▁▁▁▁▁▁▁▁█▂▂ |
+| 68 | <a href="https://github.com/emn178"><img src="https://avatars.githubusercontent.com/u/3477613?s=48" width="24" height="24" alt=""></a> [emn178](https://github.com/emn178) | **482** | 386 | 0d | -59% | 0 | 535 | · | ▁▁▁▁▁▁██▅▁▄▃ |
+| 69 | <a href="https://github.com/kwea123"><img src="https://avatars.githubusercontent.com/u/11364490?s=48" width="24" height="24" alt=""></a> [kwea123](https://github.com/kwea123)<br><sub>AI葵</sub> | **469** | 0 | 0d | -43% | 0 | 2,457 | · | ▄█▅█▇▆▄▇▅▄▃▂ |
+| 70 | <a href="https://github.com/x200706"><img src="https://avatars.githubusercontent.com/u/99391710?s=48" width="24" height="24" alt=""></a> [x200706](https://github.com/x200706)<br><sub>Axcellen</sub> | **450** | 246 | 0d | +313% | 0 | 677 | · | ▁▁▃▅▁▄▂▁▂▄█▄ |
+| 71 | <a href="https://github.com/zake7749"><img src="https://avatars.githubusercontent.com/u/8327803?s=48" width="24" height="24" alt=""></a> [zake7749](https://github.com/zake7749)<br><sub>Justin Yang</sub> | **444** | 5 | 0d | -30% | 0 | 556 | · | ▁▆█▅▁▁▃▂▄▃▂▁ |
+| 72 | <a href="https://github.com/CurtisChou-51"><img src="https://avatars.githubusercontent.com/u/71554373?s=48" width="24" height="24" alt=""></a> [CurtisChou-51](https://github.com/CurtisChou-51)<br><sub>Curtis</sub> | **428** | 242 | 1d | +14% | 0 | 1,158 | · | ▅█▆▂▂▂▁▂▁▂▂▁ |
+| 73 | <a href="https://github.com/max32002"><img src="https://avatars.githubusercontent.com/u/4498233?s=48" width="24" height="24" alt=""></a> [max32002](https://github.com/max32002)<br><sub>Max</sub> | **424** | 195 | 0d | -2% | 0 | 869 | · | █▂▁▅▁▃▁▁▂▁▁▁ |
+| 74 | <a href="https://github.com/gonsakon"><img src="https://avatars.githubusercontent.com/u/2187968?s=48" width="24" height="24" alt=""></a> [gonsakon](https://github.com/gonsakon)<br><sub>洧杰 廖</sub> | **422** | 294 | 0d | -53% | 0 | 553 | · | ▂▃▂▄▂█▂▆▂▂▂▁ |
+| 75 | <a href="https://github.com/maple3142"><img src="https://avatars.githubusercontent.com/u/9370547?s=48" width="24" height="24" alt=""></a> [maple3142](https://github.com/maple3142)<br><sub>maple</sub> | **417** | 66 | 15d | +173% | 0 | 1,121 | · | ▂▁▁▁▁▁▃▁▁▂▁█ |
+| 76 | <a href="https://github.com/niclin"><img src="https://avatars.githubusercontent.com/u/7571949?s=48" width="24" height="24" alt=""></a> [niclin](https://github.com/niclin)<br><sub>Nic</sub> | **414** | 0 | 4d | +9% | 0 | 1,065 | · | ▁▁▂▆▂▄▃▄█▅▇▄ |
+| 77 | <a href="https://github.com/ywchiu"><img src="https://avatars.githubusercontent.com/u/2088096?s=48" width="24" height="24" alt=""></a> [ywchiu](https://github.com/ywchiu)<br><sub>David Chiu</sub> | **411** | 299 | 0d | +150% | 0 | 706 | · | ▁▁▁▄▂▂▃▁▂▂█▅ |
+| 78 | <a href="https://github.com/gyoridavid"><img src="https://avatars.githubusercontent.com/u/912459?s=48" width="24" height="24" alt=""></a> [gyoridavid](https://github.com/gyoridavid)<br><sub>David Gyori</sub> | **399** | 25 | 8d | +51% | 0 | 469 | · | ▁▆▅▂▂▂▂▄▇█▆▅ |
+| 79 | <a href="https://github.com/kdchang"><img src="https://avatars.githubusercontent.com/u/2097473?s=48" width="24" height="24" alt=""></a> [kdchang](https://github.com/kdchang)<br><sub>KD Chang</sub> | **373** | 175 | 0d | -5% | 0 | 775 | · | ▅▄▃█▆█▁▂▆▃▅▁ |
+| 80 | <a href="https://github.com/aaaddress1"><img src="https://avatars.githubusercontent.com/u/8559056?s=48" width="24" height="24" alt=""></a> [aaaddress1](https://github.com/aaaddress1)<br><sub>Sheng-Hao Ma</sub> | **369** | 137 | 0d | +116% | 1 | 1,515 | · | ▁▁▁▂▁▆▂▁▁▄█▁ |
+| 81 | <a href="https://github.com/aszx87410"><img src="https://avatars.githubusercontent.com/u/2755720?s=48" width="24" height="24" alt=""></a> [aszx87410](https://github.com/aszx87410)<br><sub>Huli</sub> | **348** | 70 | 3d | +237% | 0 | 2,064 | · | ▁▁▁▁▂▂▁▁▁▁▂█ |
+| 82 | <a href="https://github.com/L4ys"><img src="https://avatars.githubusercontent.com/u/5360374?s=48" width="24" height="24" alt=""></a> [L4ys](https://github.com/L4ys)<br><sub>Lays</sub> | **348** | 49 | 0d | 0% | 0 | 661 | · | ▁█▄▁▁▂▁▁▁▁▁▁ |
+| 83 | <a href="https://github.com/strategist922"><img src="https://avatars.githubusercontent.com/u/2128570?s=48" width="24" height="24" alt=""></a> [strategist922](https://github.com/strategist922)<br><sub>James Chang</sub> | **325** | 103 | 1d | +206% | 0 | 918 | · | ▁▁▁▁▁▁▁▁▁▁█▇ |
+| 84 | <a href="https://github.com/cmhungsteve"><img src="https://avatars.githubusercontent.com/u/17039429?s=48" width="24" height="24" alt=""></a> [cmhungsteve](https://github.com/cmhungsteve)<br><sub>Min-Hung &#40;Steve&#41; Chen</sub> | **322** | 24 | 0d | +6% | 0 | 652 | · | ▁▂▇█▂▆▁▂▂▂▂▂ |
+| 85 | <a href="https://github.com/kylemocode"><img src="https://avatars.githubusercontent.com/u/35811214?s=48" width="24" height="24" alt=""></a> [kylemocode](https://github.com/kylemocode)<br><sub>Kyle Mo</sub> | **319** | 113 | 1d | +170% | 0 | 648 | · | ▁▁▁▁▁▁▃▁▁▁█▄ |
+| 86 | <a href="https://github.com/samueltexa"><img src="https://avatars.githubusercontent.com/u/107931035?s=48" width="24" height="24" alt=""></a> [samueltexa](https://github.com/samueltexa)<br><sub>Alinda Samuel</sub> | **316** | 55 | 1d | -41% | 0 | 481 | · | ▁▁▁▃█▅▇▅▂▁▁▇ |
+| 87 | <a href="https://github.com/shaohua0116"><img src="https://avatars.githubusercontent.com/u/3007039?s=48" width="24" height="24" alt=""></a> [shaohua0116](https://github.com/shaohua0116)<br><sub>Shao-Hua Sun</sub> | **305** | 54 | 1d | +142% | 0 | 631 | · | ▂▁▁▁▁▂▁▁▁▂▁█ |
+| 88 | <a href="https://github.com/yenlung"><img src="https://avatars.githubusercontent.com/u/7669784?s=48" width="24" height="24" alt=""></a> [yenlung](https://github.com/yenlung)<br><sub>Yen-lung Tsai</sub> | **293** | 54 | 0d | +27% | 0 | 890 | · | ▁▁▄█▂▂▁▁▃▅▂▄ |
+| 89 | <a href="https://github.com/ButTaiwan"><img src="https://avatars.githubusercontent.com/u/5418570?s=48" width="24" height="24" alt=""></a> [ButTaiwan](https://github.com/ButTaiwan)<br><sub>But Ko</sub> | **287** | 20 | 0d | -2% | 0 | 945 | · | ▁▁▁█▁▁▁▁▁▁▁▁ |
+| 90 | <a href="https://github.com/fukuball"><img src="https://avatars.githubusercontent.com/u/646843?s=48" width="24" height="24" alt=""></a> [fukuball](https://github.com/fukuball)<br><sub>Fukuball Lin</sub> | **284** | 31 | 0d | -8% | 0 | 493 | · | █▂▅▁▁▁▁▁█▆▂▁ |
+| 91 | <a href="https://github.com/wiwikuan"><img src="https://avatars.githubusercontent.com/u/4676714?s=48" width="24" height="24" alt=""></a> [wiwikuan](https://github.com/wiwikuan)<br><sub>Wiwi Kuan</sub> | **274** | 16 | 0d | +2% | 0 | 576 | · | ▁▁▁▁█▁▂▁▁▁▂▁ |
+| 92 | <a href="https://github.com/kairen"><img src="https://avatars.githubusercontent.com/u/4667563?s=48" width="24" height="24" alt=""></a> [kairen](https://github.com/kairen)<br><sub>Kyle Bai</sub> | **259** | 4 | 0d | -72% | 0 | 505 | · | ▁▁▁▁▁▄█▁▁▁▁▁ |
+| 93 | <a href="https://github.com/yvchen"><img src="https://avatars.githubusercontent.com/u/2268109?s=48" width="24" height="24" alt=""></a> [yvchen](https://github.com/yvchen)<br><sub>Yun-Nung Vivian Chen</sub> | **212** | 10 | 0d | +4% | 0 | 614 | · | ▁▁▁▂▁▂▁▂▄▁▁█ |
+| 94 | <a href="https://github.com/ikatyang"><img src="https://avatars.githubusercontent.com/u/8341033?s=48" width="24" height="24" alt=""></a> [ikatyang](https://github.com/ikatyang)<br><sub>Ika</sub> | **202** | 0 | 0d | 0% | 0 | 3,596 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
+| 95 | <a href="https://github.com/morris821028"><img src="https://avatars.githubusercontent.com/u/4697855?s=48" width="24" height="24" alt=""></a> [morris821028](https://github.com/morris821028)<br><sub>Morris Yang, Shiang-Yun Yang</sub> | **192** | 1 | 0d | +2% | 0 | 726 | · | ▁▁▁▁▁▁▁▁▁▁█▁ |
+| 96 | <a href="https://github.com/xdite"><img src="https://avatars.githubusercontent.com/u/9004?s=48" width="24" height="24" alt=""></a> [xdite](https://github.com/xdite)<br><sub>Yi-Ting Cheng</sub> | **187** | 0 | 0d | 0% | 0 | 2,715 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
+| 97 | <a href="https://github.com/yuawn"><img src="https://avatars.githubusercontent.com/u/5111198?s=48" width="24" height="24" alt=""></a> [yuawn](https://github.com/yuawn)<br><sub>YC</sub> | **181** | 0 | 0d | +63% | 0 | 525 | · | ▁▁▁▂▆▃▁▁▂▁█▁ |
+| 98 | <a href="https://github.com/jkjung-avt"><img src="https://avatars.githubusercontent.com/u/19985967?s=48" width="24" height="24" alt=""></a> [jkjung-avt](https://github.com/jkjung-avt)<br><sub>JK Jung</sub> | **180** | 1 | 0d | -2% | 0 | 524 | · | ▁▁▁▁▁▁▁█▁▁▁▁ |
+| 99 | <a href="https://github.com/tomchentw"><img src="https://avatars.githubusercontent.com/u/922234?s=48" width="24" height="24" alt=""></a> [tomchentw](https://github.com/tomchentw)<br><sub>Tom Chen</sub> | **170** | 0 | 0d | 0% | 0 | 666 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
+| 100 | <a href="https://github.com/w181496"><img src="https://avatars.githubusercontent.com/u/6523871?s=48" width="24" height="24" alt=""></a> [w181496](https://github.com/w181496)<br><sub>Kaibro</sub> | **170** | 0 | 0d | -9% | 0 | 503 | · | ▄▁▁██▁▁▁█▁▁▁ |
+| 101 | <a href="https://github.com/scwuaptx"><img src="https://avatars.githubusercontent.com/u/3533327?s=48" width="24" height="24" alt=""></a> [scwuaptx](https://github.com/scwuaptx)<br><sub>Angelboy</sub> | **169** | 0 | 0d | 0% | 0 | 1,093 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
+| 102 | <a href="https://github.com/JustinSDK"><img src="https://avatars.githubusercontent.com/u/3424741?s=48" width="24" height="24" alt=""></a> [JustinSDK](https://github.com/JustinSDK)<br><sub>Justin Lin</sub> | **168** | 0 | 0d | 0% | 0 | 1,097 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
+| 103 | <a href="https://github.com/moskytw"><img src="https://avatars.githubusercontent.com/u/594141?s=48" width="24" height="24" alt=""></a> [moskytw](https://github.com/moskytw)<br><sub>Mosky Liu</sub> | **165** | 0 | 0d | 0% | 0 | 1,387 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
+| 104 | <a href="https://github.com/l0kihardt"><img src="https://avatars.githubusercontent.com/u/17106348?s=48" width="24" height="24" alt=""></a> [l0kihardt](https://github.com/l0kihardt)<br><sub>lokihardt</sub> | **113** | 0 | 0d | 0% | 0 | 544 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
+
+"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+
+## Other boards
+
+<details><summary>Contributions</summary>
+
+| # | Developer | Contributions | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/narumiruna"><img src="https://avatars.githubusercontent.com/u/4680567?s=48" width="24" height="24" alt=""></a> [narumiruna](https://github.com/narumiruna)<br><sub>なるみ</sub> | **26,781** | ▃▂▂▃▅▂▄▅█▅█▅ |
+| 2 | <a href="https://github.com/KohakuBlueleaf"><img src="https://avatars.githubusercontent.com/u/59680068?s=48" width="24" height="24" alt=""></a> [KohakuBlueleaf](https://github.com/KohakuBlueleaf)<br><sub>Kohaku-Blueleaf</sub> | **20,057** | ▁▁▁▃▂▁▁▁▂▂▆█ |
+| 3 | <a href="https://github.com/yuaanlin"><img src="https://avatars.githubusercontent.com/u/21105863?s=48" width="24" height="24" alt=""></a> [yuaanlin](https://github.com/yuaanlin)<br><sub>Yuanlin Lin</sub> | **9,542** | ▁▁▁▁▁▁▁▁▂▂█▄ |
+| 4 | <a href="https://github.com/peter279k"><img src="https://avatars.githubusercontent.com/u/9021747?s=48" width="24" height="24" alt=""></a> [peter279k](https://github.com/peter279k)<br><sub>Chun-Sheng, Li</sub> | **9,524** | ██▆▅▁▁▁▁▁▁▁▁ |
+| 5 | <a href="https://github.com/pan93412"><img src="https://avatars.githubusercontent.com/u/28441561?s=48" width="24" height="24" alt=""></a> [pan93412](https://github.com/pan93412)<br><sub>Yi-Jyun Pan</sub> | **9,405** | ▂▃▂▂▂▂▁▁▂▃█▆ |
+| 6 | <a href="https://github.com/singyichen"><img src="https://avatars.githubusercontent.com/u/71552060?s=48" width="24" height="24" alt=""></a> [singyichen](https://github.com/singyichen)<br><sub>Ｍandy</sub> | **8,482** | ▁▁▁▁▁▁▁▂▅▄▅█ |
+| 7 | <a href="https://github.com/jserv"><img src="https://avatars.githubusercontent.com/u/478921?s=48" width="24" height="24" alt=""></a> [jserv](https://github.com/jserv)<br><sub>Jim Huang</sub> | **7,996** | ▃▃▂▃▃▂▃▄█▆█▇ |
+| 8 | <a href="https://github.com/vinta"><img src="https://avatars.githubusercontent.com/u/652070?s=48" width="24" height="24" alt=""></a> [vinta](https://github.com/vinta)<br><sub>Vinta Chen</sub> | **6,986** | ▂▄▇▇▂▁▃▆█▇██ |
+| 9 | <a href="https://github.com/ronnywang"><img src="https://avatars.githubusercontent.com/u/527063?s=48" width="24" height="24" alt=""></a> [ronnywang](https://github.com/ronnywang)<br><sub>Ronny Wang</sub> | **6,156** | ▄▄▃▅▃▅▄▅▆▅▇█ |
+| 10 | <a href="https://github.com/Yukaii"><img src="https://avatars.githubusercontent.com/u/4230968?s=48" width="24" height="24" alt=""></a> [Yukaii](https://github.com/Yukaii)<br><sub>Yukai Huang</sub> | **5,626** | ▁▂▃▁▂▂▁▂▃▄█▂ |
+| 11 | <a href="https://github.com/audreyt"><img src="https://avatars.githubusercontent.com/u/20723?s=48" width="24" height="24" alt=""></a> [audreyt](https://github.com/audreyt)<br><sub>唐鳳</sub> | **5,384** | ▁▆▆▅▅▅█▄▃▃▃▄ |
+| 12 | <a href="https://github.com/zonble"><img src="https://avatars.githubusercontent.com/u/53011?s=48" width="24" height="24" alt=""></a> [zonble](https://github.com/zonble)<br><sub>Weizhong Yang a.k.a zonble</sub> | **5,320** | ▁▁▅▄▄▅▃█▇█▇▅ |
+| 13 | <a href="https://github.com/roberthsu2003"><img src="https://avatars.githubusercontent.com/u/1614274?s=48" width="24" height="24" alt=""></a> [roberthsu2003](https://github.com/roberthsu2003)<br><sub>徐國堂</sub> | **5,175** | ▄▄▄▆▃▄▆▅█▇▇▇ |
+| 14 | <a href="https://github.com/kane50613"><img src="https://avatars.githubusercontent.com/u/33802653?s=48" width="24" height="24" alt=""></a> [kane50613](https://github.com/kane50613)<br><sub>Kane Wang</sub> | **5,038** | ▂▂▂▂▂▂▃▅▆█▇█ |
+| 15 | <a href="https://github.com/doggy8088"><img src="https://avatars.githubusercontent.com/u/88981?s=48" width="24" height="24" alt=""></a> [doggy8088](https://github.com/doggy8088)<br><sub>Will 保哥</sub> | **4,693** | ▄▃▄▃▅▄▃▂▄▅█▅ |
+| 16 | <a href="https://github.com/yorukot"><img src="https://avatars.githubusercontent.com/u/107802416?s=48" width="24" height="24" alt=""></a> [yorukot](https://github.com/yorukot)<br><sub>Yorukot</sub> | **3,799** | ▁▁▁▂▄▃▄▁▁▂█▂ |
+| 17 | <a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=48" width="24" height="24" alt=""></a> [appleboy](https://github.com/appleboy)<br><sub>Bo-Yi Wu</sub> | **3,505** | ▃▅▆█▅▇▅▅▆▇█▆ |
+| 18 | <a href="https://github.com/weihanglo"><img src="https://avatars.githubusercontent.com/u/14314532?s=48" width="24" height="24" alt=""></a> [weihanglo](https://github.com/weihanglo)<br><sub>Weihang Lo</sub> | **3,501** | ▄▄▃▆▄▄▄▄▅▄▆█ |
+| 19 | <a href="https://github.com/tigercosmos"><img src="https://avatars.githubusercontent.com/u/18013815?s=48" width="24" height="24" alt=""></a> [tigercosmos](https://github.com/tigercosmos)<br><sub>Liu, An-Chi</sub> | **3,040** | ▁▁▂▂▁▄▆▆██▃▃ |
+| 20 | <a href="https://github.com/PeterDaveHello"><img src="https://avatars.githubusercontent.com/u/3691490?s=48" width="24" height="24" alt=""></a> [PeterDaveHello](https://github.com/PeterDaveHello)<br><sub>Peter Dave Hello</sub> | **3,014** | ▂▃▃▂▂▃▄▄▅▅█▄ |
+| 21 | <a href="https://github.com/hoochanlon"><img src="https://avatars.githubusercontent.com/u/35732922?s=48" width="24" height="24" alt=""></a> [hoochanlon](https://github.com/hoochanlon)<br><sub>123456</sub> | **2,975** | █▆▁▁▁▂▄▄▆▃▄▅ |
+| 22 | <a href="https://github.com/seadog007"><img src="https://avatars.githubusercontent.com/u/5138409?s=48" width="24" height="24" alt=""></a> [seadog007](https://github.com/seadog007)<br><sub>尤理衡 &#40;Li-Heng Yu&#41;</sub> | **2,769** | ▄▇▃▃▆▆▅█▅▄▄▃ |
+| 23 | <a href="https://github.com/qazbnm456"><img src="https://avatars.githubusercontent.com/u/6451933?s=48" width="24" height="24" alt=""></a> [qazbnm456](https://github.com/qazbnm456)<br><sub>Syue Siang Su</sub> | **2,497** | ▁▁▁▁▁▁▄▇█▅▂▂ |
+| 24 | <a href="https://github.com/tony1223"><img src="https://avatars.githubusercontent.com/u/225971?s=48" width="24" height="24" alt=""></a> [tony1223](https://github.com/tony1223)<br><sub>TonyQ Wang</sub> | **2,459** | ▂▂▃▇█▄▃▅▂▂▂▂ |
+| 25 | <a href="https://github.com/JacobLinCool"><img src="https://avatars.githubusercontent.com/u/28478594?s=48" width="24" height="24" alt=""></a> [JacobLinCool](https://github.com/JacobLinCool) | **2,455** | ▂▄▃▄▂▅▃▅█▄▆▃ |
+
+</details>
+
+<details><summary>Claude co-pilots</summary>
+
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/vinta"><img src="https://avatars.githubusercontent.com/u/652070?s=48" width="24" height="24" alt=""></a> [vinta](https://github.com/vinta)<br><sub>Vinta Chen</sub> | **6,774 <sub>76.7%</sub>** | ▂▄▇▇▂▁▃▆█▇██ |
+| 2 | <a href="https://github.com/audreyt"><img src="https://avatars.githubusercontent.com/u/20723?s=48" width="24" height="24" alt=""></a> [audreyt](https://github.com/audreyt)<br><sub>唐鳳</sub> | **1,650 <sub>33.6%</sub>** | ▁▆▆▅▅▅█▄▃▃▃▄ |
+| 3 | <a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=48" width="24" height="24" alt=""></a> [appleboy](https://github.com/appleboy)<br><sub>Bo-Yi Wu</sub> | **1,174 <sub>34%</sub>** | ▃▅▆█▅▇▅▅▆▇█▆ |
+
+</details>
+
+<details><summary>Current streak</summary>
+
+| # | Developer | Current streak | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/jhen0409"><img src="https://avatars.githubusercontent.com/u/3001525?s=48" width="24" height="24" alt=""></a> [jhen0409](https://github.com/jhen0409)<br><sub>Jhen-Jie Hong</sub> | **370d** | ▃▃▄▄▄▇▇▆▆▆█▆ |
+| 2 | <a href="https://github.com/ronnywang"><img src="https://avatars.githubusercontent.com/u/527063?s=48" width="24" height="24" alt=""></a> [ronnywang](https://github.com/ronnywang)<br><sub>Ronny Wang</sub> | **370d** | ▄▄▃▅▃▅▄▅▆▅▇█ |
+| 3 | <a href="https://github.com/Raymondhou0917"><img src="https://avatars.githubusercontent.com/u/14795468?s=48" width="24" height="24" alt=""></a> [Raymondhou0917](https://github.com/Raymondhou0917)<br><sub>Raymond Hou</sub> | **305d** | ▁▁▂▂▁▅▄▄▅▄█▇ |
+| 4 | <a href="https://github.com/seadog007"><img src="https://avatars.githubusercontent.com/u/5138409?s=48" width="24" height="24" alt=""></a> [seadog007](https://github.com/seadog007)<br><sub>尤理衡 &#40;Li-Heng Yu&#41;</sub> | **251d** | ▄▇▃▃▆▆▅█▅▄▄▃ |
+| 5 | <a href="https://github.com/narumiruna"><img src="https://avatars.githubusercontent.com/u/4680567?s=48" width="24" height="24" alt=""></a> [narumiruna](https://github.com/narumiruna)<br><sub>なるみ</sub> | **198d** | ▃▂▂▃▅▂▄▅█▅█▅ |
+| 6 | <a href="https://github.com/jserv"><img src="https://avatars.githubusercontent.com/u/478921?s=48" width="24" height="24" alt=""></a> [jserv](https://github.com/jserv)<br><sub>Jim Huang</sub> | **182d** | ▃▃▂▃▃▂▃▄█▆█▇ |
+| 7 | <a href="https://github.com/pan93412"><img src="https://avatars.githubusercontent.com/u/28441561?s=48" width="24" height="24" alt=""></a> [pan93412](https://github.com/pan93412)<br><sub>Yi-Jyun Pan</sub> | **114d** | ▂▃▂▂▂▂▁▁▂▃█▆ |
+| 8 | <a href="https://github.com/tina1998612"><img src="https://avatars.githubusercontent.com/u/19768276?s=48" width="24" height="24" alt=""></a> [tina1998612](https://github.com/tina1998612)<br><sub>李婷婷 Lee Ting Ting</sub> | **113d** | ▄▆▅▄▄▆▃▂▅██▅ |
+| 9 | <a href="https://github.com/Wcc723"><img src="https://avatars.githubusercontent.com/u/3422575?s=48" width="24" height="24" alt=""></a> [Wcc723](https://github.com/Wcc723)<br><sub>Casper</sub> | **105d** | ▁▁▁▁▁▂▁▁▄█▅▇ |
+| 10 | <a href="https://github.com/weihanglo"><img src="https://avatars.githubusercontent.com/u/14314532?s=48" width="24" height="24" alt=""></a> [weihanglo](https://github.com/weihanglo)<br><sub>Weihang Lo</sub> | **104d** | ▄▄▃▆▄▄▄▄▅▄▆█ |
+| 11 | <a href="https://github.com/vinta"><img src="https://avatars.githubusercontent.com/u/652070?s=48" width="24" height="24" alt=""></a> [vinta](https://github.com/vinta)<br><sub>Vinta Chen</sub> | **88d** | ▂▄▇▇▂▁▃▆█▇██ |
+| 12 | <a href="https://github.com/yuaanlin"><img src="https://avatars.githubusercontent.com/u/21105863?s=48" width="24" height="24" alt=""></a> [yuaanlin](https://github.com/yuaanlin)<br><sub>Yuanlin Lin</sub> | **86d** | ▁▁▁▁▁▁▁▁▂▂█▄ |
+| 13 | <a href="https://github.com/jstarry"><img src="https://avatars.githubusercontent.com/u/1076145?s=48" width="24" height="24" alt=""></a> [jstarry](https://github.com/jstarry)<br><sub>Justin Starry</sub> | **76d** | ▁▁▁▂▃▁▂▃▂▅█▄ |
+| 14 | <a href="https://github.com/cfsghost"><img src="https://avatars.githubusercontent.com/u/252072?s=48" width="24" height="24" alt=""></a> [cfsghost](https://github.com/cfsghost)<br><sub>Fred Chien&#40;錢逢祥&#41;</sub> | **51d** | ▂▂▃▃▃▄▅▆▅█▄▅ |
+| 15 | <a href="https://github.com/ethanhuang13"><img src="https://avatars.githubusercontent.com/u/12409307?s=48" width="24" height="24" alt=""></a> [ethanhuang13](https://github.com/ethanhuang13)<br><sub>Ethan Huang</sub> | **47d** | ▄█▂▄▄▄▅▃▇▄▆▄ |
+| 16 | <a href="https://github.com/ihower"><img src="https://avatars.githubusercontent.com/u/4557?s=48" width="24" height="24" alt=""></a> [ihower](https://github.com/ihower)<br><sub>Wen-Tien Chang</sub> | **45d** | ▂▂▃▅▄█▄▃▄▇▇▇ |
+| 17 | <a href="https://github.com/zonble"><img src="https://avatars.githubusercontent.com/u/53011?s=48" width="24" height="24" alt=""></a> [zonble](https://github.com/zonble)<br><sub>Weizhong Yang a.k.a zonble</sub> | **34d** | ▁▁▅▄▄▅▃█▇█▇▅ |
+| 18 | <a href="https://github.com/voidful"><img src="https://avatars.githubusercontent.com/u/10904842?s=48" width="24" height="24" alt=""></a> [voidful](https://github.com/voidful)<br><sub>Eric Lam</sub> | **34d** | ▁▁▁▂▄▂▁▂▁▁▃█ |
+| 19 | <a href="https://github.com/evilryo0309"><img src="https://avatars.githubusercontent.com/u/48119301?s=48" width="24" height="24" alt=""></a> [evilryo0309](https://github.com/evilryo0309)<br><sub>Ian Ho</sub> | **32d** | ▁▁▁▁▁▁▂▃▃█▆▄ |
+| 20 | <a href="https://github.com/kaochenlong"><img src="https://avatars.githubusercontent.com/u/33090?s=48" width="24" height="24" alt=""></a> [kaochenlong](https://github.com/kaochenlong)<br><sub>Eddie Kao 高見龍</sub> | **30d** | ▆█▆▇▅▅▅▂▆▄▅▄ |
+| 21 | <a href="https://github.com/roberthsu2003"><img src="https://avatars.githubusercontent.com/u/1614274?s=48" width="24" height="24" alt=""></a> [roberthsu2003](https://github.com/roberthsu2003)<br><sub>徐國堂</sub> | **28d** | ▄▄▄▆▃▄▆▅█▇▇▇ |
+| 22 | <a href="https://github.com/kane50613"><img src="https://avatars.githubusercontent.com/u/33802653?s=48" width="24" height="24" alt=""></a> [kane50613](https://github.com/kane50613)<br><sub>Kane Wang</sub> | **20d** | ▂▂▂▂▂▂▃▅▆█▇█ |
+| 23 | <a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=48" width="24" height="24" alt=""></a> [appleboy](https://github.com/appleboy)<br><sub>Bo-Yi Wu</sub> | **18d** | ▃▅▆█▅▇▅▅▆▇█▆ |
+| 24 | <a href="https://github.com/KohakuBlueleaf"><img src="https://avatars.githubusercontent.com/u/59680068?s=48" width="24" height="24" alt=""></a> [KohakuBlueleaf](https://github.com/KohakuBlueleaf)<br><sub>Kohaku-Blueleaf</sub> | **17d** | ▁▁▁▃▂▁▁▁▂▂▆█ |
+| 25 | <a href="https://github.com/FongMi"><img src="https://avatars.githubusercontent.com/u/3471963?s=48" width="24" height="24" alt=""></a> [FongMi](https://github.com/FongMi) | **16d** | ▂▁▂▂▃▂▂▂▃▅▅█ |
+
+</details>
+
+<details><summary>Momentum</summary>
+
+| # | Developer | Momentum | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/pan93412"><img src="https://avatars.githubusercontent.com/u/28441561?s=48" width="24" height="24" alt=""></a> [pan93412](https://github.com/pan93412)<br><sub>Yi-Jyun Pan</sub> | **+959%** | ▂▃▂▂▂▂▁▁▂▃█▆ |
+| 2 | <a href="https://github.com/KohakuBlueleaf"><img src="https://avatars.githubusercontent.com/u/59680068?s=48" width="24" height="24" alt=""></a> [KohakuBlueleaf](https://github.com/KohakuBlueleaf)<br><sub>Kohaku-Blueleaf</sub> | **+885%** | ▁▁▁▃▂▁▁▁▂▂▆█ |
+| 3 | <a href="https://github.com/voidful"><img src="https://avatars.githubusercontent.com/u/10904842?s=48" width="24" height="24" alt=""></a> [voidful](https://github.com/voidful)<br><sub>Eric Lam</sub> | **+574%** | ▁▁▁▂▄▂▁▂▁▁▃█ |
+| 4 | <a href="https://github.com/yuaanlin"><img src="https://avatars.githubusercontent.com/u/21105863?s=48" width="24" height="24" alt=""></a> [yuaanlin](https://github.com/yuaanlin)<br><sub>Yuanlin Lin</sub> | **+529%** | ▁▁▁▁▁▁▁▁▂▂█▄ |
+| 5 | <a href="https://github.com/PCMan"><img src="https://avatars.githubusercontent.com/u/46543?s=48" width="24" height="24" alt=""></a> [PCMan](https://github.com/PCMan)<br><sub>Hong Jen-Yee &#40;PCMan&#41;</sub> | **+482%** | ▁▁▁▁▁▁▁▁▁█▂▂ |
+| 6 | <a href="https://github.com/Wcc723"><img src="https://avatars.githubusercontent.com/u/3422575?s=48" width="24" height="24" alt=""></a> [Wcc723](https://github.com/Wcc723)<br><sub>Casper</sub> | **+397%** | ▁▁▁▁▁▂▁▁▄█▅▇ |
+| 7 | <a href="https://github.com/goodjack"><img src="https://avatars.githubusercontent.com/u/1116129?s=48" width="24" height="24" alt=""></a> [goodjack](https://github.com/goodjack)<br><sub>小克</sub> | **+360%** | ▁▁▁▁▁▁▂▂▃▆█▅ |
+| 8 | <a href="https://github.com/othree"><img src="https://avatars.githubusercontent.com/u/16474?s=48" width="24" height="24" alt=""></a> [othree](https://github.com/othree) | **+359%** | ▂▁▂▃▂▂▂▂▂▃▆█ |
+| 9 | <a href="https://github.com/Yukaii"><img src="https://avatars.githubusercontent.com/u/4230968?s=48" width="24" height="24" alt=""></a> [Yukaii](https://github.com/Yukaii)<br><sub>Yukai Huang</sub> | **+329%** | ▁▂▃▁▂▂▁▂▃▄█▂ |
+| 10 | <a href="https://github.com/FongMi"><img src="https://avatars.githubusercontent.com/u/3471963?s=48" width="24" height="24" alt=""></a> [FongMi](https://github.com/FongMi) | **+321%** | ▂▁▂▂▃▂▂▂▃▅▅█ |
+| 11 | <a href="https://github.com/x200706"><img src="https://avatars.githubusercontent.com/u/99391710?s=48" width="24" height="24" alt=""></a> [x200706](https://github.com/x200706)<br><sub>Axcellen</sub> | **+313%** | ▁▁▃▅▁▄▂▁▂▄█▄ |
+| 12 | <a href="https://github.com/z-huang"><img src="https://avatars.githubusercontent.com/u/39427017?s=48" width="24" height="24" alt=""></a> [z-huang](https://github.com/z-huang)<br><sub>Zion Huang</sub> | **+310%** | ▁▁▁▂▁▁▁▂▁▂▃█ |
+| 13 | <a href="https://github.com/yoyo930021"><img src="https://avatars.githubusercontent.com/u/9126398?s=48" width="24" height="24" alt=""></a> [yoyo930021](https://github.com/yoyo930021)<br><sub>yoyoIU</sub> | **+285%** | ▁▄▂▂▅▂▂▁▂▄█▂ |
+| 14 | <a href="https://github.com/tommy351"><img src="https://avatars.githubusercontent.com/u/411425?s=48" width="24" height="24" alt=""></a> [tommy351](https://github.com/tommy351)<br><sub>Tommy Chen</sub> | **+257%** | ▁▂▂▁▂▂▂▂▂▂▄█ |
+| 15 | <a href="https://github.com/jstarry"><img src="https://avatars.githubusercontent.com/u/1076145?s=48" width="24" height="24" alt=""></a> [jstarry](https://github.com/jstarry)<br><sub>Justin Starry</sub> | **+251%** | ▁▁▁▂▃▁▂▃▂▅█▄ |
+| 16 | <a href="https://github.com/strategist922"><img src="https://avatars.githubusercontent.com/u/2128570?s=48" width="24" height="24" alt=""></a> [strategist922](https://github.com/strategist922)<br><sub>James Chang</sub> | **+206%** | ▁▁▁▁▁▁▁▁▁▁█▇ |
+| 17 | <a href="https://github.com/oawu"><img src="https://avatars.githubusercontent.com/u/6509690?s=48" width="24" height="24" alt=""></a> [oawu](https://github.com/oawu)<br><sub>OA Wu</sub> | **+197%** | ▁▃▅▃▃▃▂▁▄▇█▁ |
+| 18 | <a href="https://github.com/r97221004"><img src="https://avatars.githubusercontent.com/u/79312588?s=48" width="24" height="24" alt=""></a> [r97221004](https://github.com/r97221004)<br><sub>Matt Chang</sub> | **+180%** | ▁▁▁▁▁▄▄▂▂▂██ |
+| 19 | <a href="https://github.com/kylemocode"><img src="https://avatars.githubusercontent.com/u/35811214?s=48" width="24" height="24" alt=""></a> [kylemocode](https://github.com/kylemocode)<br><sub>Kyle Mo</sub> | **+170%** | ▁▁▁▁▁▁▃▁▁▁█▄ |
+| 20 | <a href="https://github.com/kkdai"><img src="https://avatars.githubusercontent.com/u/2252691?s=48" width="24" height="24" alt=""></a> [kkdai](https://github.com/kkdai)<br><sub>Evan Lin</sub> | **+165%** | ▁▂▁▂▂▃▃▃▃▅█▇ |
+| 21 | <a href="https://github.com/evilryo0309"><img src="https://avatars.githubusercontent.com/u/48119301?s=48" width="24" height="24" alt=""></a> [evilryo0309](https://github.com/evilryo0309)<br><sub>Ian Ho</sub> | **+163%** | ▁▁▁▁▁▁▂▃▃█▆▄ |
+| 22 | <a href="https://github.com/ywchiu"><img src="https://avatars.githubusercontent.com/u/2088096?s=48" width="24" height="24" alt=""></a> [ywchiu](https://github.com/ywchiu)<br><sub>David Chiu</sub> | **+150%** | ▁▁▁▄▂▂▃▁▂▂█▅ |
+| 23 | <a href="https://github.com/singyichen"><img src="https://avatars.githubusercontent.com/u/71552060?s=48" width="24" height="24" alt=""></a> [singyichen](https://github.com/singyichen)<br><sub>Ｍandy</sub> | **+147%** | ▁▁▁▁▁▁▁▂▅▄▅█ |
+| 24 | <a href="https://github.com/steward-fu"><img src="https://avatars.githubusercontent.com/u/10125704?s=48" width="24" height="24" alt=""></a> [steward-fu](https://github.com/steward-fu)<br><sub>Steward Fu</sub> | **+138%** | ▅▆▃▃▂▂▁▃▄▄█▅ |
+| 25 | <a href="https://github.com/doggy8088"><img src="https://avatars.githubusercontent.com/u/88981?s=48" width="24" height="24" alt=""></a> [doggy8088](https://github.com/doggy8088)<br><sub>Will 保哥</sub> | **+136%** | ▄▃▄▃▅▄▃▂▄▅█▅ |
+
+</details>
+
+<details><summary>Code reviews</summary>
+
+| # | Developer | Code reviews | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/Kudo"><img src="https://avatars.githubusercontent.com/u/46429?s=48" width="24" height="24" alt=""></a> [Kudo](https://github.com/Kudo)<br><sub>Kudo Chien</sub> | **1,185** | ▂▂▃▃▄▄▃▃▅█▇▁ |
+| 2 | <a href="https://github.com/jserv"><img src="https://avatars.githubusercontent.com/u/478921?s=48" width="24" height="24" alt=""></a> [jserv](https://github.com/jserv)<br><sub>Jim Huang</sub> | **853** | ▃▃▂▃▃▂▃▄█▆█▇ |
+| 3 | <a href="https://github.com/weihanglo"><img src="https://avatars.githubusercontent.com/u/14314532?s=48" width="24" height="24" alt=""></a> [weihanglo](https://github.com/weihanglo)<br><sub>Weihang Lo</sub> | **718** | ▄▄▃▆▄▄▄▄▅▄▆█ |
+| 4 | <a href="https://github.com/uranusjr"><img src="https://avatars.githubusercontent.com/u/605277?s=48" width="24" height="24" alt=""></a> [uranusjr](https://github.com/uranusjr)<br><sub>Tzu-ping Chung</sub> | **559** | ▇▂▅▄▄█▆▅▂▃▇▅ |
+| 5 | <a href="https://github.com/yuaanlin"><img src="https://avatars.githubusercontent.com/u/21105863?s=48" width="24" height="24" alt=""></a> [yuaanlin](https://github.com/yuaanlin)<br><sub>Yuanlin Lin</sub> | **520** | ▁▁▁▁▁▁▁▁▂▂█▄ |
+| 6 | <a href="https://github.com/c9s"><img src="https://avatars.githubusercontent.com/u/50894?s=48" width="24" height="24" alt=""></a> [c9s](https://github.com/c9s) | **410** | ▂▁▂▃▂▄▂▄▃▅▅█ |
+| 7 | <a href="https://github.com/PeterDaveHello"><img src="https://avatars.githubusercontent.com/u/3691490?s=48" width="24" height="24" alt=""></a> [PeterDaveHello](https://github.com/PeterDaveHello)<br><sub>Peter Dave Hello</sub> | **403** | ▂▃▃▂▂▃▄▄▅▅█▄ |
+| 8 | <a href="https://github.com/tigercosmos"><img src="https://avatars.githubusercontent.com/u/18013815?s=48" width="24" height="24" alt=""></a> [tigercosmos](https://github.com/tigercosmos)<br><sub>Liu, An-Chi</sub> | **303** | ▁▁▂▂▁▄▆▆██▃▃ |
+| 9 | <a href="https://github.com/yorukot"><img src="https://avatars.githubusercontent.com/u/107802416?s=48" width="24" height="24" alt=""></a> [yorukot](https://github.com/yorukot)<br><sub>Yorukot</sub> | **253** | ▁▁▁▂▄▃▄▁▁▂█▂ |
+| 10 | <a href="https://github.com/narumiruna"><img src="https://avatars.githubusercontent.com/u/4680567?s=48" width="24" height="24" alt=""></a> [narumiruna](https://github.com/narumiruna)<br><sub>なるみ</sub> | **193** | ▃▂▂▃▅▂▄▅█▅█▅ |
+| 11 | <a href="https://github.com/pan93412"><img src="https://avatars.githubusercontent.com/u/28441561?s=48" width="24" height="24" alt=""></a> [pan93412](https://github.com/pan93412)<br><sub>Yi-Jyun Pan</sub> | **175** | ▂▃▂▂▂▂▁▁▂▃█▆ |
+| 12 | <a href="https://github.com/zonble"><img src="https://avatars.githubusercontent.com/u/53011?s=48" width="24" height="24" alt=""></a> [zonble](https://github.com/zonble)<br><sub>Weizhong Yang a.k.a zonble</sub> | **157** | ▁▁▅▄▄▅▃█▇█▇▅ |
+| 13 | <a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=48" width="24" height="24" alt=""></a> [appleboy](https://github.com/appleboy)<br><sub>Bo-Yi Wu</sub> | **133** | ▃▅▆█▅▇▅▅▆▇█▆ |
+| 14 | <a href="https://github.com/wellyshen"><img src="https://avatars.githubusercontent.com/u/21308003?s=48" width="24" height="24" alt=""></a> [wellyshen](https://github.com/wellyshen)<br><sub>Welly Shen</sub> | **114** | ▂▃▄▃▂▅▆▆▄█▅▆ |
+| 15 | <a href="https://github.com/tobychui"><img src="https://avatars.githubusercontent.com/u/24617523?s=48" width="24" height="24" alt=""></a> [tobychui](https://github.com/tobychui)<br><sub>Toby Chui</sub> | **111** | █▇▆▅▆▆▇▆▄▂▄▄ |
+| 16 | <a href="https://github.com/jhen0409"><img src="https://avatars.githubusercontent.com/u/3001525?s=48" width="24" height="24" alt=""></a> [jhen0409](https://github.com/jhen0409)<br><sub>Jhen-Jie Hong</sub> | **94** | ▃▃▄▄▄▇▇▆▆▆█▆ |
+| 17 | <a href="https://github.com/topjohnwu"><img src="https://avatars.githubusercontent.com/u/7337301?s=48" width="24" height="24" alt=""></a> [topjohnwu](https://github.com/topjohnwu)<br><sub>John Wu</sub> | **68** | ▁▂▃▂▂▄▁▃▆▅█▃ |
+| 18 | <a href="https://github.com/shilman"><img src="https://avatars.githubusercontent.com/u/488689?s=48" width="24" height="24" alt=""></a> [shilman](https://github.com/shilman)<br><sub>Michael Shilman</sub> | **57** | ▂▃▃▄▁▂█▄▄▂▃▂ |
+| 19 | <a href="https://github.com/1weiho"><img src="https://avatars.githubusercontent.com/u/75478661?s=48" width="24" height="24" alt=""></a> [1weiho](https://github.com/1weiho)<br><sub>Yiwei Ho</sub> | **56** | ▃▃▂▃█▃▄▁▂▂▄▂ |
+| 20 | <a href="https://github.com/goodjack"><img src="https://avatars.githubusercontent.com/u/1116129?s=48" width="24" height="24" alt=""></a> [goodjack](https://github.com/goodjack)<br><sub>小克</sub> | **43** | ▁▁▁▁▁▁▂▂▃▆█▅ |
+| 21 | <a href="https://github.com/vinta"><img src="https://avatars.githubusercontent.com/u/652070?s=48" width="24" height="24" alt=""></a> [vinta](https://github.com/vinta)<br><sub>Vinta Chen</sub> | **42** | ▂▄▇▇▂▁▃▆█▇██ |
+| 22 | <a href="https://github.com/doggy8088"><img src="https://avatars.githubusercontent.com/u/88981?s=48" width="24" height="24" alt=""></a> [doggy8088](https://github.com/doggy8088)<br><sub>Will 保哥</sub> | **32** | ▄▃▄▃▅▄▃▂▄▅█▅ |
+| 23 | <a href="https://github.com/Yukaii"><img src="https://avatars.githubusercontent.com/u/4230968?s=48" width="24" height="24" alt=""></a> [Yukaii](https://github.com/Yukaii)<br><sub>Yukai Huang</sub> | **32** | ▁▂▃▁▂▂▁▂▃▄█▂ |
+| 24 | <a href="https://github.com/jstarry"><img src="https://avatars.githubusercontent.com/u/1076145?s=48" width="24" height="24" alt=""></a> [jstarry](https://github.com/jstarry)<br><sub>Justin Starry</sub> | **20** | ▁▁▁▂▃▁▂▃▂▅█▄ |
+| 25 | <a href="https://github.com/audreyt"><img src="https://avatars.githubusercontent.com/u/20723?s=48" width="24" height="24" alt=""></a> [audreyt](https://github.com/audreyt)<br><sub>唐鳳</sub> | **17** | ▁▆▆▅▅▅█▄▃▃▃▄ |
+
+</details>
+
+<details><summary>Followers</summary>
+
+| # | Developer | Followers | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/topjohnwu"><img src="https://avatars.githubusercontent.com/u/7337301?s=48" width="24" height="24" alt=""></a> [topjohnwu](https://github.com/topjohnwu)<br><sub>John Wu</sub> | **12,481** | ▁▂▃▂▂▄▁▃▆▅█▃ |
+| 2 | <a href="https://github.com/muan"><img src="https://avatars.githubusercontent.com/u/1153134?s=48" width="24" height="24" alt=""></a> [muan](https://github.com/muan)<br><sub>Mu-An Chiou</sub> | **11,382** | ▁▁▁▁▁▁██▅▁▁▁ |
+| 3 | <a href="https://github.com/vinta"><img src="https://avatars.githubusercontent.com/u/652070?s=48" width="24" height="24" alt=""></a> [vinta](https://github.com/vinta)<br><sub>Vinta Chen</sub> | **10,006** | ▂▄▇▇▂▁▃▆█▇██ |
+| 4 | <a href="https://github.com/audreyt"><img src="https://avatars.githubusercontent.com/u/20723?s=48" width="24" height="24" alt=""></a> [audreyt](https://github.com/audreyt)<br><sub>唐鳳</sub> | **9,012** | ▁▆▆▅▅▅█▄▃▃▃▄ |
+| 5 | <a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=48" width="24" height="24" alt=""></a> [appleboy](https://github.com/appleboy)<br><sub>Bo-Yi Wu</sub> | **7,594** | ▃▅▆█▅▇▅▅▆▇█▆ |
+| 6 | <a href="https://github.com/doggy8088"><img src="https://avatars.githubusercontent.com/u/88981?s=48" width="24" height="24" alt=""></a> [doggy8088](https://github.com/doggy8088)<br><sub>Will 保哥</sub> | **4,642** | ▄▃▄▃▅▄▃▂▄▅█▅ |
+| 7 | <a href="https://github.com/jserv"><img src="https://avatars.githubusercontent.com/u/478921?s=48" width="24" height="24" alt=""></a> [jserv](https://github.com/jserv)<br><sub>Jim Huang</sub> | **4,514** | ▃▃▂▃▃▂▃▄█▆█▇ |
+| 8 | <a href="https://github.com/ikatyang"><img src="https://avatars.githubusercontent.com/u/8341033?s=48" width="24" height="24" alt=""></a> [ikatyang](https://github.com/ikatyang)<br><sub>Ika</sub> | **3,596** | ▁▁▁▁▁▁▁▁▁▁▁▁ |
+| 9 | <a href="https://github.com/c9s"><img src="https://avatars.githubusercontent.com/u/50894?s=48" width="24" height="24" alt=""></a> [c9s](https://github.com/c9s) | **2,776** | ▂▁▂▃▂▄▂▄▃▅▅█ |
+| 10 | <a href="https://github.com/FongMi"><img src="https://avatars.githubusercontent.com/u/3471963?s=48" width="24" height="24" alt=""></a> [FongMi](https://github.com/FongMi) | **2,760** | ▂▁▂▂▃▂▂▂▃▅▅█ |
+| 11 | <a href="https://github.com/xdite"><img src="https://avatars.githubusercontent.com/u/9004?s=48" width="24" height="24" alt=""></a> [xdite](https://github.com/xdite)<br><sub>Yi-Ting Cheng</sub> | **2,715** | ▁▁▁▁▁▁▁▁▁▁▁▁ |
+| 12 | <a href="https://github.com/kwea123"><img src="https://avatars.githubusercontent.com/u/11364490?s=48" width="24" height="24" alt=""></a> [kwea123](https://github.com/kwea123)<br><sub>AI葵</sub> | **2,457** | ▄█▅█▇▆▄▇▅▄▃▂ |
+| 13 | <a href="https://github.com/twtrubiks"><img src="https://avatars.githubusercontent.com/u/16622269?s=48" width="24" height="24" alt=""></a> [twtrubiks](https://github.com/twtrubiks) | **2,398** | ▆▃▆▆▆█▆▂▃▃▆▃ |
+| 14 | <a href="https://github.com/peter279k"><img src="https://avatars.githubusercontent.com/u/9021747?s=48" width="24" height="24" alt=""></a> [peter279k](https://github.com/peter279k)<br><sub>Chun-Sheng, Li</sub> | **2,326** | ██▆▅▁▁▁▁▁▁▁▁ |
+| 15 | <a href="https://github.com/tommy351"><img src="https://avatars.githubusercontent.com/u/411425?s=48" width="24" height="24" alt=""></a> [tommy351](https://github.com/tommy351)<br><sub>Tommy Chen</sub> | **2,072** | ▁▂▂▁▂▂▂▂▂▂▄█ |
+| 16 | <a href="https://github.com/aszx87410"><img src="https://avatars.githubusercontent.com/u/2755720?s=48" width="24" height="24" alt=""></a> [aszx87410](https://github.com/aszx87410)<br><sub>Huli</sub> | **2,064** | ▁▁▁▁▂▂▁▁▁▁▂█ |
+| 17 | <a href="https://github.com/chentsulin"><img src="https://avatars.githubusercontent.com/u/3382565?s=48" width="24" height="24" alt=""></a> [chentsulin](https://github.com/chentsulin)<br><sub>C. T. Lin</sub> | **1,944** | ▂▄▃▅▃▄▄▄▅▅█▄ |
+| 18 | <a href="https://github.com/PeterDaveHello"><img src="https://avatars.githubusercontent.com/u/3691490?s=48" width="24" height="24" alt=""></a> [PeterDaveHello](https://github.com/PeterDaveHello)<br><sub>Peter Dave Hello</sub> | **1,900** | ▂▃▃▂▂▃▄▄▅▅█▄ |
+| 19 | <a href="https://github.com/kkdai"><img src="https://avatars.githubusercontent.com/u/2252691?s=48" width="24" height="24" alt=""></a> [kkdai](https://github.com/kkdai)<br><sub>Evan Lin</sub> | **1,704** | ▁▂▁▂▂▃▃▃▃▅█▇ |
+| 20 | <a href="https://github.com/kaochenlong"><img src="https://avatars.githubusercontent.com/u/33090?s=48" width="24" height="24" alt=""></a> [kaochenlong](https://github.com/kaochenlong)<br><sub>Eddie Kao 高見龍</sub> | **1,685** | ▆█▆▇▅▅▅▂▆▄▅▄ |
+| 21 | <a href="https://github.com/hoochanlon"><img src="https://avatars.githubusercontent.com/u/35732922?s=48" width="24" height="24" alt=""></a> [hoochanlon](https://github.com/hoochanlon)<br><sub>123456</sub> | **1,676** | █▆▁▁▁▂▄▄▆▃▄▅ |
+| 22 | <a href="https://github.com/aaaddress1"><img src="https://avatars.githubusercontent.com/u/8559056?s=48" width="24" height="24" alt=""></a> [aaaddress1](https://github.com/aaaddress1)<br><sub>Sheng-Hao Ma</sub> | **1,515** | ▁▁▁▂▁▆▂▁▁▄█▁ |
+| 23 | <a href="https://github.com/seadog007"><img src="https://avatars.githubusercontent.com/u/5138409?s=48" width="24" height="24" alt=""></a> [seadog007](https://github.com/seadog007)<br><sub>尤理衡 &#40;Li-Heng Yu&#41;</sub> | **1,501** | ▄▇▃▃▆▆▅█▅▄▄▃ |
+| 24 | <a href="https://github.com/shilman"><img src="https://avatars.githubusercontent.com/u/488689?s=48" width="24" height="24" alt=""></a> [shilman](https://github.com/shilman)<br><sub>Michael Shilman</sub> | **1,402** | ▂▃▃▄▁▂█▄▄▂▃▂ |
+| 25 | <a href="https://github.com/moskytw"><img src="https://avatars.githubusercontent.com/u/594141?s=48" width="24" height="24" alt=""></a> [moskytw](https://github.com/moskytw)<br><sub>Mosky Liu</sub> | **1,387** | ▁▁▁▁▁▁▁▁▁▁▁▁ |
+
+</details>
+
+## By city
+
+<details><summary>Taipei (52)</summary>
+
+| # | Developer | Wander Score | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/jserv"><img src="https://avatars.githubusercontent.com/u/478921?s=48" width="24" height="24" alt=""></a> [jserv](https://github.com/jserv)<br><sub>Jim Huang</sub> | **940** | ▃▃▂▃▃▂▃▄█▆█▇ |
+| 2 | <a href="https://github.com/narumiruna"><img src="https://avatars.githubusercontent.com/u/4680567?s=48" width="24" height="24" alt=""></a> [narumiruna](https://github.com/narumiruna)<br><sub>なるみ</sub> | **906** | ▃▂▂▃▅▂▄▅█▅█▅ |
+| 3 | <a href="https://github.com/doggy8088"><img src="https://avatars.githubusercontent.com/u/88981?s=48" width="24" height="24" alt=""></a> [doggy8088](https://github.com/doggy8088)<br><sub>Will 保哥</sub> | **904** | ▄▃▄▃▅▄▃▂▄▅█▅ |
+| 4 | <a href="https://github.com/kane50613"><img src="https://avatars.githubusercontent.com/u/33802653?s=48" width="24" height="24" alt=""></a> [kane50613](https://github.com/kane50613)<br><sub>Kane Wang</sub> | **894** | ▂▂▂▂▂▂▃▅▆█▇█ |
+| 5 | <a href="https://github.com/Kudo"><img src="https://avatars.githubusercontent.com/u/46429?s=48" width="24" height="24" alt=""></a> [Kudo](https://github.com/Kudo)<br><sub>Kudo Chien</sub> | **868** | ▂▂▃▃▄▄▃▃▅█▇▁ |
+| 6 | <a href="https://github.com/jhen0409"><img src="https://avatars.githubusercontent.com/u/3001525?s=48" width="24" height="24" alt=""></a> [jhen0409](https://github.com/jhen0409)<br><sub>Jhen-Jie Hong</sub> | **863** | ▃▃▄▄▄▇▇▆▆▆█▆ |
+| 7 | <a href="https://github.com/zonble"><img src="https://avatars.githubusercontent.com/u/53011?s=48" width="24" height="24" alt=""></a> [zonble](https://github.com/zonble)<br><sub>Weizhong Yang a.k.a zonble</sub> | **862** | ▁▁▅▄▄▅▃█▇█▇▅ |
+| 8 | <a href="https://github.com/c9s"><img src="https://avatars.githubusercontent.com/u/50894?s=48" width="24" height="24" alt=""></a> [c9s](https://github.com/c9s) | **848** | ▂▁▂▃▂▄▂▄▃▅▅█ |
+| 9 | <a href="https://github.com/Yukaii"><img src="https://avatars.githubusercontent.com/u/4230968?s=48" width="24" height="24" alt=""></a> [Yukaii](https://github.com/Yukaii)<br><sub>Yukai Huang</sub> | **842** | ▁▂▃▁▂▂▁▂▃▄█▂ |
+| 10 | <a href="https://github.com/JacobLinCool"><img src="https://avatars.githubusercontent.com/u/28478594?s=48" width="24" height="24" alt=""></a> [JacobLinCool](https://github.com/JacobLinCool) | **833** | ▂▄▃▄▂▅▃▅█▄▆▃ |
+| 11 | <a href="https://github.com/peter279k"><img src="https://avatars.githubusercontent.com/u/9021747?s=48" width="24" height="24" alt=""></a> [peter279k](https://github.com/peter279k)<br><sub>Chun-Sheng, Li</sub> | **826** | ██▆▅▁▁▁▁▁▁▁▁ |
+| 12 | <a href="https://github.com/uranusjr"><img src="https://avatars.githubusercontent.com/u/605277?s=48" width="24" height="24" alt=""></a> [uranusjr](https://github.com/uranusjr)<br><sub>Tzu-ping Chung</sub> | **784** | ▇▂▅▄▄█▆▅▂▃▇▅ |
+| 13 | <a href="https://github.com/wellyshen"><img src="https://avatars.githubusercontent.com/u/21308003?s=48" width="24" height="24" alt=""></a> [wellyshen](https://github.com/wellyshen)<br><sub>Welly Shen</sub> | **756** | ▂▃▄▃▂▅▆▆▄█▅▆ |
+| 14 | <a href="https://github.com/seadog007"><img src="https://avatars.githubusercontent.com/u/5138409?s=48" width="24" height="24" alt=""></a> [seadog007](https://github.com/seadog007)<br><sub>尤理衡 &#40;Li-Heng Yu&#41;</sub> | **755** | ▄▇▃▃▆▆▅█▅▄▄▃ |
+| 15 | <a href="https://github.com/denny0223"><img src="https://avatars.githubusercontent.com/u/963044?s=48" width="24" height="24" alt=""></a> [denny0223](https://github.com/denny0223)<br><sub>Denny Huang</sub> | **751** | ▁▂▁▂█▅▃▂▃▂▃▂ |
+| 16 | <a href="https://github.com/kkdai"><img src="https://avatars.githubusercontent.com/u/2252691?s=48" width="24" height="24" alt=""></a> [kkdai](https://github.com/kkdai)<br><sub>Evan Lin</sub> | **750** | ▁▂▁▂▂▃▃▃▃▅█▇ |
+| 17 | <a href="https://github.com/roberthsu2003"><img src="https://avatars.githubusercontent.com/u/1614274?s=48" width="24" height="24" alt=""></a> [roberthsu2003](https://github.com/roberthsu2003)<br><sub>徐國堂</sub> | **749** | ▄▄▄▆▃▄▆▅█▇▇▇ |
+| 18 | <a href="https://github.com/tommy351"><img src="https://avatars.githubusercontent.com/u/411425?s=48" width="24" height="24" alt=""></a> [tommy351](https://github.com/tommy351)<br><sub>Tommy Chen</sub> | **701** | ▁▂▂▁▂▂▂▂▂▂▄█ |
+| 19 | <a href="https://github.com/cw1997"><img src="https://avatars.githubusercontent.com/u/11588555?s=48" width="24" height="24" alt=""></a> [cw1997](https://github.com/cw1997)<br><sub>Chang Wei</sub> | **699** | █▂▅▆▄▆▅▃▃▇▄▂ |
+| 20 | <a href="https://github.com/chentsulin"><img src="https://avatars.githubusercontent.com/u/3382565?s=48" width="24" height="24" alt=""></a> [chentsulin](https://github.com/chentsulin)<br><sub>C. T. Lin</sub> | **691** | ▂▄▃▅▃▄▄▄▅▅█▄ |
+| 21 | <a href="https://github.com/ethanhuang13"><img src="https://avatars.githubusercontent.com/u/12409307?s=48" width="24" height="24" alt=""></a> [ethanhuang13](https://github.com/ethanhuang13)<br><sub>Ethan Huang</sub> | **691** | ▄█▂▄▄▄▅▃▇▄▆▄ |
+| 22 | <a href="https://github.com/jstarry"><img src="https://avatars.githubusercontent.com/u/1076145?s=48" width="24" height="24" alt=""></a> [jstarry](https://github.com/jstarry)<br><sub>Justin Starry</sub> | **685** | ▁▁▁▂▃▁▂▃▂▅█▄ |
+| 23 | <a href="https://github.com/kaochenlong"><img src="https://avatars.githubusercontent.com/u/33090?s=48" width="24" height="24" alt=""></a> [kaochenlong](https://github.com/kaochenlong)<br><sub>Eddie Kao 高見龍</sub> | **684** | ▆█▆▇▅▅▅▂▆▄▅▄ |
+| 24 | <a href="https://github.com/othree"><img src="https://avatars.githubusercontent.com/u/16474?s=48" width="24" height="24" alt=""></a> [othree](https://github.com/othree) | **590** | ▂▁▂▃▂▂▂▂▂▃▆█ |
+| 25 | <a href="https://github.com/yoyo930021"><img src="https://avatars.githubusercontent.com/u/9126398?s=48" width="24" height="24" alt=""></a> [yoyo930021](https://github.com/yoyo930021)<br><sub>yoyoIU</sub> | **572** | ▁▄▂▂▅▂▂▁▂▄█▂ |
+
+</details>
+
+<details><summary>Kaohsiung (5)</summary>
+
+| # | Developer | Wander Score | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/singyichen"><img src="https://avatars.githubusercontent.com/u/71552060?s=48" width="24" height="24" alt=""></a> [singyichen](https://github.com/singyichen)<br><sub>Ｍandy</sub> | **851** | ▁▁▁▁▁▁▁▂▅▄▅█ |
+| 2 | <a href="https://github.com/Wcc723"><img src="https://avatars.githubusercontent.com/u/3422575?s=48" width="24" height="24" alt=""></a> [Wcc723](https://github.com/Wcc723)<br><sub>Casper</sub> | **699** | ▁▁▁▁▁▂▁▁▄█▅▇ |
+| 3 | <a href="https://github.com/gonsakon"><img src="https://avatars.githubusercontent.com/u/2187968?s=48" width="24" height="24" alt=""></a> [gonsakon](https://github.com/gonsakon)<br><sub>洧杰 廖</sub> | **422** | ▂▃▂▄▂█▂▆▂▂▂▁ |
+| 4 | <a href="https://github.com/tomchentw"><img src="https://avatars.githubusercontent.com/u/922234?s=48" width="24" height="24" alt=""></a> [tomchentw](https://github.com/tomchentw)<br><sub>Tom Chen</sub> | **170** | ▁▁▁▁▁▁▁▁▁▁▁▁ |
+| 5 | <a href="https://github.com/JustinSDK"><img src="https://avatars.githubusercontent.com/u/3424741?s=48" width="24" height="24" alt=""></a> [JustinSDK](https://github.com/JustinSDK)<br><sub>Justin Lin</sub> | **168** | ▁▁▁▁▁▁▁▁▁▁▁▁ |
+
+</details>
+
+<details><summary>Hsinchu (4)</summary>
+
+| # | Developer | Wander Score | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=48" width="24" height="24" alt=""></a> [appleboy](https://github.com/appleboy)<br><sub>Bo-Yi Wu</sub> | **912** | ▃▅▆█▅▇▅▅▆▇█▆ |
+| 2 | <a href="https://github.com/KohakuBlueleaf"><img src="https://avatars.githubusercontent.com/u/59680068?s=48" width="24" height="24" alt=""></a> [KohakuBlueleaf](https://github.com/KohakuBlueleaf)<br><sub>Kohaku-Blueleaf</sub> | **821** | ▁▁▁▃▂▁▁▁▂▂▆█ |
+| 3 | <a href="https://github.com/ihower"><img src="https://avatars.githubusercontent.com/u/4557?s=48" width="24" height="24" alt=""></a> [ihower](https://github.com/ihower)<br><sub>Wen-Tien Chang</sub> | **665** | ▂▂▃▅▄█▄▃▄▇▇▇ |
+| 4 | <a href="https://github.com/ikatyang"><img src="https://avatars.githubusercontent.com/u/8341033?s=48" width="24" height="24" alt=""></a> [ikatyang](https://github.com/ikatyang)<br><sub>Ika</sub> | **202** | ▁▁▁▁▁▁▁▁▁▁▁▁ |
+
+</details>

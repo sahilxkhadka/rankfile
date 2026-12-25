@@ -2,7 +2,7 @@
 
 100 ranked out of 8,284 developers who list Guatemala on GitHub. Entry needs about 41 followers. Updated 2026-12-25.
 
-2 of the 4 people checked so far published commits co-authored with Claude in the past year.
+2 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/oschrenk"><img src="https://avatars.githubusercontent.com/u/52898?s=48" width="24" height="24" alt=""></a> [oschrenk](https://github.com/oschrenk)<br><sub>Oliver Schrenk</sub> | **739** | 2,432 | 0d | -55% | 4 | 60 | 0 | ▁▂▁▂▂▂▂▃█▃▂▂ |
 | 3 | <a href="https://github.com/yoelfme"><img src="https://avatars.githubusercontent.com/u/4493680?s=48" width="24" height="24" alt=""></a> [yoelfme](https://github.com/yoelfme)<br><sub>Yoel</sub> | **739** | 1,579 | 227d | +458% | 1 | 52 | 59 <sub>4.5%</sub> | ▁▁▁▁▁▁▁▂▂▅█▂ |
 | 4 | <a href="https://github.com/eylles"><img src="https://avatars.githubusercontent.com/u/33670677?s=48" width="24" height="24" alt=""></a> [eylles](https://github.com/eylles) | **709** | 1,272 | 0d | +63% | 0 | 71 | 0 | ▂▅▅▅▄▅▄▃▄▄▅█ |
-| 5 | <a href="https://github.com/GlendyT"><img src="https://avatars.githubusercontent.com/u/130596452?s=48" width="24" height="24" alt=""></a> [GlendyT](https://github.com/GlendyT)<br><sub>Glendy Tuyuc</sub> | **709** | 833 | 0d | +21% | 8 | 76 | · | ▃▄▄▄▃▄▆▄▆▆█▅ |
+| 5 | <a href="https://github.com/GlendyT"><img src="https://avatars.githubusercontent.com/u/130596452?s=48" width="24" height="24" alt=""></a> [GlendyT](https://github.com/GlendyT)<br><sub>Glendy Tuyuc</sub> | **709** | 833 | 0d | +21% | 8 | 76 | 0 | ▃▄▄▄▃▄▆▄▆▆█▅ |
 | 6 | <a href="https://github.com/josejuanqm"><img src="https://avatars.githubusercontent.com/u/7193708?s=48" width="24" height="24" alt=""></a> [josejuanqm](https://github.com/josejuanqm)<br><sub>Jose Quintero</sub> | **675** | 483 | 1d | +456% | 1 | 83 | · | ▁▁▆▂▄▂▁▁▂█▃▃ |
 | 7 | <a href="https://github.com/acwilan"><img src="https://avatars.githubusercontent.com/u/317590?s=48" width="24" height="24" alt=""></a> [acwilan](https://github.com/acwilan)<br><sub>Andres Rovira</sub> | **660** | 1,278 | 1d | +58% | 0 | 92 | · | ▅▆▂▄▇▆▃▂▃▂▂█ |
 | 8 | <a href="https://github.com/fcpauldiaz"><img src="https://avatars.githubusercontent.com/u/4523284?s=48" width="24" height="24" alt=""></a> [fcpauldiaz](https://github.com/fcpauldiaz)<br><sub>Pablo Díaz</sub> | **643** | 408 | 1d | -40% | 0 | 45 | · | ▃▃▃▃▄▄▄▄█▄▃▄ |

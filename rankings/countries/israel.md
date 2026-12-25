@@ -2,7 +2,7 @@
 
 108 ranked out of 32,962 developers who list Israel on GitHub. Entry needs about 208 followers. Updated 2026-12-25.
 
-4 of the 4 people checked so far published commits co-authored with Claude in the past year.
+5 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=48" width="24" height="24" alt=""></a> [lirantal](https://github.com/lirantal)<br><sub>Liran Tal</sub> | **945** | 8,198 | 7d | +57% | 154 | 2,588 | 113 <sub>1.5%</sub> | ▂▂▂▂█▆▃▃▂▂▅▃ |
 | 3 | <a href="https://github.com/alexei-led"><img src="https://avatars.githubusercontent.com/u/1898375?s=48" width="24" height="24" alt=""></a> [alexei-led](https://github.com/alexei-led)<br><sub>Alexei Ledenev</sub> | **897** | 7,283 | 328d | +83% | 27 | 303 | 49 <sub>0.7%</sub> | ▂▂▂▃▃▄▃▃▄▆█▃ |
 | 4 | <a href="https://github.com/yairm210"><img src="https://avatars.githubusercontent.com/u/8366208?s=48" width="24" height="24" alt=""></a> [yairm210](https://github.com/yairm210)<br><sub>Yair Morgenstern</sub> | **897** | 1,982 | 7d | -11% | 547 | 2,457 | 1 | ▃▄▃▃▃▅▅▇█▇▆▄ |
-| 5 | <a href="https://github.com/shaypal5"><img src="https://avatars.githubusercontent.com/u/917954?s=48" width="24" height="24" alt=""></a> [shaypal5](https://github.com/shaypal5)<br><sub>Shay Palachy-Affek</sub> | **889** | 8,325 | 69d | +453% | 149 | 249 | · | ▁▁▁▁▃▂▁▂▂▂█▆ |
+| 5 | <a href="https://github.com/shaypal5"><img src="https://avatars.githubusercontent.com/u/917954?s=48" width="24" height="24" alt=""></a> [shaypal5](https://github.com/shaypal5)<br><sub>Shay Palachy-Affek</sub> | **889** | 8,325 | 69d | +453% | 149 | 249 | 1,773 <sub>51.2%</sub> | ▁▁▁▁▃▂▁▂▂▂█▆ |
 | 6 | <a href="https://github.com/tontinton"><img src="https://avatars.githubusercontent.com/u/19514176?s=48" width="24" height="24" alt=""></a> [tontinton](https://github.com/tontinton)<br><sub>Tony Solomonik</sub> | **876** | 3,839 | 2d | -22% | 542 | 332 | · | ▃▅▇█▃▄▅▃▅▄▄▃ |
 | 7 | <a href="https://github.com/bennypowers"><img src="https://avatars.githubusercontent.com/u/1466420?s=48" width="24" height="24" alt=""></a> [bennypowers](https://github.com/bennypowers)<br><sub>Benny Powers</sub> | **872** | 4,326 | 14d | +194% | 193 | 333 | · | ▅▃▅█▄▅▃▁▃▄▇▄ |
 | 8 | <a href="https://github.com/alexander-akait"><img src="https://avatars.githubusercontent.com/u/4567934?s=48" width="24" height="24" alt=""></a> [alexander-akait](https://github.com/alexander-akait)<br><sub>Alexander Akait</sub> | **868** | 7,744 | 125d | +95% | 1,328 | 1,060 | · | ▁▃▄▃▃▃▃▃▇▆▇█ |
@@ -157,8 +157,9 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=48" width="24" height="24" alt=""></a> [lirantal](https://github.com/lirantal)<br><sub>Liran Tal</sub> | **113 <sub>1.5%</sub>** | ▂▂▂▂█▆▃▃▂▂▅▃ |
-| 2 | <a href="https://github.com/alexei-led"><img src="https://avatars.githubusercontent.com/u/1898375?s=48" width="24" height="24" alt=""></a> [alexei-led](https://github.com/alexei-led)<br><sub>Alexei Ledenev</sub> | **49 <sub>0.7%</sub>** | ▂▂▂▃▃▄▃▃▄▆█▃ |
+| 1 | <a href="https://github.com/shaypal5"><img src="https://avatars.githubusercontent.com/u/917954?s=48" width="24" height="24" alt=""></a> [shaypal5](https://github.com/shaypal5)<br><sub>Shay Palachy-Affek</sub> | **1,773 <sub>51.2%</sub>** | ▁▁▁▁▃▂▁▂▂▂█▆ |
+| 2 | <a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=48" width="24" height="24" alt=""></a> [lirantal](https://github.com/lirantal)<br><sub>Liran Tal</sub> | **113 <sub>1.5%</sub>** | ▂▂▂▂█▆▃▃▂▂▅▃ |
+| 3 | <a href="https://github.com/alexei-led"><img src="https://avatars.githubusercontent.com/u/1898375?s=48" width="24" height="24" alt=""></a> [alexei-led](https://github.com/alexei-led)<br><sub>Alexei Ledenev</sub> | **49 <sub>0.7%</sub>** | ▂▂▂▃▃▄▃▃▄▆█▃ |
 
 </details>
 

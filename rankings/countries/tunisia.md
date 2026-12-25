@@ -2,14 +2,16 @@
 
 100 ranked out of 18,137 developers who list Tunisia on GitHub. Entry needs about 142 followers. Updated 2026-12-25.
 
+2 of the 4 people checked so far published commits co-authored with Claude in the past year.
+
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-| 1 | <a href="https://github.com/Nour-yahyaoui"><img src="https://avatars.githubusercontent.com/u/177131499?s=48" width="24" height="24" alt=""></a> [Nour-yahyaoui](https://github.com/Nour-yahyaoui)<br><sub>Nour-Yahyaoui</sub> | **891** | 21,766 | 180d | +8% | 70 | 1,143 | · | ▁▁▁▁▁▁▁▅██▄▄ |
-| 2 | <a href="https://github.com/anis-marrouchi"><img src="https://avatars.githubusercontent.com/u/3036133?s=48" width="24" height="24" alt=""></a> [anis-marrouchi](https://github.com/anis-marrouchi)<br><sub>Anis Marrouchi</sub> | **867** | 7,761 | 10d | +285% | 328 | 142 | · | ▁▂▁▃▃▁▂▂▄▆█▇ |
-| 3 | <a href="https://github.com/MohamedRejeb"><img src="https://avatars.githubusercontent.com/u/41842296?s=48" width="24" height="24" alt=""></a> [MohamedRejeb](https://github.com/MohamedRejeb)<br><sub>Mohamed Rejeb</sub> | **848** | 2,186 | 27d | +118% | 19 | 932 | · | ▁▂▂▅▃▂▃▄▄▇▅█ |
-| 4 | <a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=48" width="24" height="24" alt=""></a> [JawherKl](https://github.com/JawherKl)<br><sub>Jawher Kl</sub> | **784** | 1,057 | 223d | +512% | 1 | 3,288 | · | ▂▃▂▁▁▂▁▁▁▁▄█ |
+| 1 | <a href="https://github.com/Nour-yahyaoui"><img src="https://avatars.githubusercontent.com/u/177131499?s=48" width="24" height="24" alt=""></a> [Nour-yahyaoui](https://github.com/Nour-yahyaoui)<br><sub>Nour-Yahyaoui</sub> | **891** | 21,766 | 180d | +8% | 70 | 1,143 | 0 | ▁▁▁▁▁▁▁▅██▄▄ |
+| 2 | <a href="https://github.com/anis-marrouchi"><img src="https://avatars.githubusercontent.com/u/3036133?s=48" width="24" height="24" alt=""></a> [anis-marrouchi](https://github.com/anis-marrouchi)<br><sub>Anis Marrouchi</sub> | **867** | 7,761 | 10d | +285% | 328 | 142 | 1,653 <sub>45.6%</sub> | ▁▂▁▃▃▁▂▂▄▆█▇ |
+| 3 | <a href="https://github.com/MohamedRejeb"><img src="https://avatars.githubusercontent.com/u/41842296?s=48" width="24" height="24" alt=""></a> [MohamedRejeb](https://github.com/MohamedRejeb)<br><sub>Mohamed Rejeb</sub> | **848** | 2,186 | 27d | +118% | 19 | 932 | 2 <sub>0.1%</sub> | ▁▂▂▅▃▂▃▄▄▇▅█ |
+| 4 | <a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=48" width="24" height="24" alt=""></a> [JawherKl](https://github.com/JawherKl)<br><sub>Jawher Kl</sub> | **784** | 1,057 | 223d | +512% | 1 | 3,288 | 0 | ▂▃▂▁▁▂▁▁▁▁▄█ |
 | 5 | <a href="https://github.com/azizbecha"><img src="https://avatars.githubusercontent.com/u/63454940?s=48" width="24" height="24" alt=""></a> [azizbecha](https://github.com/azizbecha)<br><sub>Aziz Becha</sub> | **730** | 612 | 26d | +12% | 0 | 150 | · | ▄▄▃▄▅▆▆▇▆▇█▅ |
 | 6 | <a href="https://github.com/Loukious"><img src="https://avatars.githubusercontent.com/u/24696530?s=48" width="24" height="24" alt=""></a> [Loukious](https://github.com/Loukious) | **717** | 1,161 | 7d | +69% | 0 | 252 | · | ▂▂▂▄▃▄▃▄▇▆█▇ |
 | 7 | <a href="https://github.com/chahe-dridi"><img src="https://avatars.githubusercontent.com/u/91032735?s=48" width="24" height="24" alt=""></a> [chahe-dridi](https://github.com/chahe-dridi)<br><sub>chaher dridi</sub> | **713** | 710 | 0d | +31% | 18 | 3,640 | · | ▁▂▃▂▃▅▂▄▆▅█▁ |
@@ -145,7 +147,10 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/anis-marrouchi"><img src="https://avatars.githubusercontent.com/u/3036133?s=48" width="24" height="24" alt=""></a> [anis-marrouchi](https://github.com/anis-marrouchi)<br><sub>Anis Marrouchi</sub> | **1,653 <sub>45.6%</sub>** | ▁▂▁▃▃▁▂▂▄▆█▇ |
+| 2 | <a href="https://github.com/MohamedRejeb"><img src="https://avatars.githubusercontent.com/u/41842296?s=48" width="24" height="24" alt=""></a> [MohamedRejeb](https://github.com/MohamedRejeb)<br><sub>Mohamed Rejeb</sub> | **2 <sub>0.1%</sub>** | ▁▂▂▅▃▂▃▄▄▇▅█ |
 
 </details>
 

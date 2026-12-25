@@ -2,14 +2,16 @@
 
 100 ranked out of 1,469 developers who list Togo on GitHub. Entry needs about 16 followers. Updated 2026-12-25.
 
+3 of the 4 people checked so far published commits co-authored with Claude in the past year.
+
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-| 1 | <a href="https://github.com/hermannleboss"><img src="https://avatars.githubusercontent.com/u/28951070?s=48" width="24" height="24" alt=""></a> [hermannleboss](https://github.com/hermannleboss)<br><sub>Hermann EHO</sub> | **783** | 4,791 | 0d | -39% | 251 | 21 | · | ▃▃▄▇▄▆▇█▇▃▄▇ |
-| 2 | <a href="https://github.com/omarfarouk228"><img src="https://avatars.githubusercontent.com/u/35071109?s=48" width="24" height="24" alt=""></a> [omarfarouk228](https://github.com/omarfarouk228)<br><sub>Omar farouk KOUGBADA</sub> | **742** | 912 | 19d | +6% | 1 | 113 | · | ▁▂▂▂▂▃▃▄█▆▅▄ |
-| 3 | <a href="https://github.com/gausoft"><img src="https://avatars.githubusercontent.com/u/26385667?s=48" width="24" height="24" alt=""></a> [gausoft](https://github.com/gausoft)<br><sub>Gauthier Eholoum</sub> | **725** | 697 | 47d | -41% | 0 | 75 | · | ▃▆▄▇▇█▆▇▅▃▃▅ |
-| 4 | <a href="https://github.com/henocn"><img src="https://avatars.githubusercontent.com/u/147044619?s=48" width="24" height="24" alt=""></a> [henocn](https://github.com/henocn)<br><sub>Henoc N'GASAMA</sub> | **675** | 1,526 | 0d | +205% | 1 | 19 | · | ▂▅▄▃▁▃▁▂▃▄█▄ |
+| 1 | <a href="https://github.com/hermannleboss"><img src="https://avatars.githubusercontent.com/u/28951070?s=48" width="24" height="24" alt=""></a> [hermannleboss](https://github.com/hermannleboss)<br><sub>Hermann EHO</sub> | **783** | 4,791 | 0d | -39% | 251 | 21 | 0 | ▃▃▄▇▄▆▇█▇▃▄▇ |
+| 2 | <a href="https://github.com/omarfarouk228"><img src="https://avatars.githubusercontent.com/u/35071109?s=48" width="24" height="24" alt=""></a> [omarfarouk228](https://github.com/omarfarouk228)<br><sub>Omar farouk KOUGBADA</sub> | **742** | 912 | 19d | +6% | 1 | 113 | 2 <sub>0.3%</sub> | ▁▂▂▂▂▃▃▄█▆▅▄ |
+| 3 | <a href="https://github.com/gausoft"><img src="https://avatars.githubusercontent.com/u/26385667?s=48" width="24" height="24" alt=""></a> [gausoft](https://github.com/gausoft)<br><sub>Gauthier Eholoum</sub> | **725** | 697 | 47d | -41% | 0 | 75 | 8 <sub>2.1%</sub> | ▃▆▄▇▇█▆▇▅▃▃▅ |
+| 4 | <a href="https://github.com/henocn"><img src="https://avatars.githubusercontent.com/u/147044619?s=48" width="24" height="24" alt=""></a> [henocn](https://github.com/henocn)<br><sub>Henoc N'GASAMA</sub> | **675** | 1,526 | 0d | +205% | 1 | 19 | 58 <sub>4.5%</sub> | ▂▅▄▃▁▃▁▂▃▄█▄ |
 | 5 | <a href="https://github.com/Darrylwin"><img src="https://avatars.githubusercontent.com/u/152020049?s=48" width="24" height="24" alt=""></a> [Darrylwin](https://github.com/Darrylwin)<br><sub>Darryl-win LOGOSSOU</sub> | **666** | 869 | 9d | -39% | 4 | 56 | · | ▃▄▃▃▄█▅▃▂▂▃▂ |
 | 6 | <a href="https://github.com/JOJO165556"><img src="https://avatars.githubusercontent.com/u/190205817?s=48" width="24" height="24" alt=""></a> [JOJO165556](https://github.com/JOJO165556)<br><sub>Josué HOUNKPATI</sub> | **649** | 573 | 45d | +134% | 24 | 29 | · | ▁▂▃▅▇▇▄▂▃▆█▆ |
 | 7 | <a href="https://github.com/toutpuissantged"><img src="https://avatars.githubusercontent.com/u/58160473?s=48" width="24" height="24" alt=""></a> [toutpuissantged](https://github.com/toutpuissantged)<br><sub>Gedeon AMOUSSOU</sub> | **631** | 322 | 1d | -23% | 0 | 79 | · | ▃▄▄▅▂▅▅▆██▃▄ |
@@ -145,7 +147,11 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/henocn"><img src="https://avatars.githubusercontent.com/u/147044619?s=48" width="24" height="24" alt=""></a> [henocn](https://github.com/henocn)<br><sub>Henoc N'GASAMA</sub> | **58 <sub>4.5%</sub>** | ▂▅▄▃▁▃▁▂▃▄█▄ |
+| 2 | <a href="https://github.com/gausoft"><img src="https://avatars.githubusercontent.com/u/26385667?s=48" width="24" height="24" alt=""></a> [gausoft](https://github.com/gausoft)<br><sub>Gauthier Eholoum</sub> | **8 <sub>2.1%</sub>** | ▃▆▄▇▇█▆▇▅▃▃▅ |
+| 3 | <a href="https://github.com/omarfarouk228"><img src="https://avatars.githubusercontent.com/u/35071109?s=48" width="24" height="24" alt=""></a> [omarfarouk228](https://github.com/omarfarouk228)<br><sub>Omar farouk KOUGBADA</sub> | **2 <sub>0.3%</sub>** | ▁▂▂▂▂▃▃▄█▆▅▄ |
 
 </details>
 

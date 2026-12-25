@@ -2,7 +2,7 @@
 
 100 ranked out of 2,711 developers who list Cuba on GitHub. Entry needs about 24 followers. Updated 2026-12-25.
 
-2 of the 4 people checked so far published commits co-authored with Claude in the past year.
+2 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/sito8943"><img src="https://avatars.githubusercontent.com/u/40501794?s=48" width="24" height="24" alt=""></a> [sito8943](https://github.com/sito8943)<br><sub>Sito</sub> | **821** | 6,121 | 79d | +657% | 10 | 84 | 1,746 <sub>34.2%</sub> | ▁▂▂▂▂▂▂▁▂▃▇█ |
 | 3 | <a href="https://github.com/AlexSanchez-bit"><img src="https://avatars.githubusercontent.com/u/67154693?s=48" width="24" height="24" alt=""></a> [AlexSanchez-bit](https://github.com/AlexSanchez-bit)<br><sub>Alex Sánchez </sub> | **732** | 854 | 0d | -31% | 0 | 42 | 0 | ▃▅█▄▄▄▃▅▄▃▃▂ |
 | 4 | <a href="https://github.com/kaelthasmanu"><img src="https://avatars.githubusercontent.com/u/39976595?s=48" width="24" height="24" alt=""></a> [kaelthasmanu](https://github.com/kaelthasmanu)<br><sub>Manuel Gorrin</sub> | **719** | 2,135 | 14d | -30% | 2 | 28 | 0 | ▃▃▄█▆▄▄▆▄▄▃▄ |
-| 5 | <a href="https://github.com/rodnye"><img src="https://avatars.githubusercontent.com/u/89946391?s=48" width="24" height="24" alt=""></a> [rodnye](https://github.com/rodnye)<br><sub>Rodny Estrada León</sub> | **662** | 1,709 | 3d | +186% | 0 | 126 | · | ▃▄▆▄▆▅▄▂▁▂▇█ |
+| 5 | <a href="https://github.com/rodnye"><img src="https://avatars.githubusercontent.com/u/89946391?s=48" width="24" height="24" alt=""></a> [rodnye](https://github.com/rodnye)<br><sub>Rodny Estrada León</sub> | **662** | 1,709 | 3d | +186% | 0 | 126 | 0 | ▃▄▆▄▆▅▄▂▁▂▇█ |
 | 6 | <a href="https://github.com/danro-dev"><img src="https://avatars.githubusercontent.com/u/105675604?s=48" width="24" height="24" alt=""></a> [danro-dev](https://github.com/danro-dev)<br><sub>Daniel Rojas Grass</sub> | **650** | 456 | 18d | +307% | 0 | 29 | · | ▂▂▁▁▁▂▂▂▂▂▄█ |
 | 7 | <a href="https://github.com/EduardoProfe666"><img src="https://avatars.githubusercontent.com/u/119138695?s=48" width="24" height="24" alt=""></a> [EduardoProfe666](https://github.com/EduardoProfe666)<br><sub>Eduardo Alejandro González Martell</sub> | **650** | 4,709 | 370d | +188% | 0 | 70 | · | ▃▄▃▄▃▃▃▃▃▅██ |
 | 8 | <a href="https://github.com/markospy"><img src="https://avatars.githubusercontent.com/u/106089823?s=48" width="24" height="24" alt=""></a> [markospy](https://github.com/markospy)<br><sub>Marcos Avila</sub> | **638** | 125 | 11d | +23% | 29 | 65 | · | ▂▃▂▃▃▇▅▂▆▄▄█ |

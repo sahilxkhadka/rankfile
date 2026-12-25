@@ -2,7 +2,7 @@
 
 100 ranked out of 44,261 developers who list Denmark on GitHub. Entry needs about 331 followers. Updated 2026-12-25.
 
-3 of the 4 people checked so far published commits co-authored with Claude in the past year.
+3 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/larshp"><img src="https://avatars.githubusercontent.com/u/5888506?s=48" width="24" height="24" alt=""></a> [larshp](https://github.com/larshp)<br><sub>Lars Hvam</sub> | **894** | 6,190 | 40d | +88% | 1,353 | 1,029 | 169 <sub>7.2%</sub> | ▂▃▃▅▄▃▄▃▄▅▇█ |
 | 3 | <a href="https://github.com/crisbeto"><img src="https://avatars.githubusercontent.com/u/4450522?s=48" width="24" height="24" alt=""></a> [crisbeto](https://github.com/crisbeto)<br><sub>Kristiyan Kostadinov</sub> | **893** | 6,411 | 370d | +75% | 756 | 832 | 0 | ▃▃▃▄▄▄▃▃▆█▇▄ |
 | 4 | <a href="https://github.com/klauspost"><img src="https://avatars.githubusercontent.com/u/5663952?s=48" width="24" height="24" alt=""></a> [klauspost](https://github.com/klauspost)<br><sub>Klaus Post</sub> | **893** | 1,289 | 0d | +74% | 485 | 3,976 | 38 <sub>3.5%</sub> | ▃▃▃▄▄▃▄▃▄▅█▆ |
-| 5 | <a href="https://github.com/sepandhaghighi"><img src="https://avatars.githubusercontent.com/u/7515099?s=48" width="24" height="24" alt=""></a> [sepandhaghighi](https://github.com/sepandhaghighi)<br><sub>Sepand Haghighi</sub> | **891** | 2,835 | 259d | +13% | 218 | 931 | · | ▃▅▃▄▅█▆▅▅▅▆▆ |
+| 5 | <a href="https://github.com/sepandhaghighi"><img src="https://avatars.githubusercontent.com/u/7515099?s=48" width="24" height="24" alt=""></a> [sepandhaghighi](https://github.com/sepandhaghighi)<br><sub>Sepand Haghighi</sub> | **891** | 2,835 | 259d | +13% | 218 | 931 | 0 | ▃▅▃▄▅█▆▅▅▅▆▆ |
 | 6 | <a href="https://github.com/ThomasVitale"><img src="https://avatars.githubusercontent.com/u/8523418?s=48" width="24" height="24" alt=""></a> [ThomasVitale](https://github.com/ThomasVitale)<br><sub>Thomas Vitale</sub> | **883** | 4,663 | 1d | +363% | 473 | 1,312 | · | ▁▂▃▃▂▃▂▂▁▂█▃ |
 | 7 | <a href="https://github.com/davsclaus"><img src="https://avatars.githubusercontent.com/u/477100?s=48" width="24" height="24" alt=""></a> [davsclaus](https://github.com/davsclaus)<br><sub>Claus Ibsen</sub> | **879** | 15,076 | 124d | +208% | 6,209 | 708 | · | ▂▂▂▁▂▃▃▂▃▅█▅ |
 | 8 | <a href="https://github.com/ErikEJ"><img src="https://avatars.githubusercontent.com/u/4169187?s=48" width="24" height="24" alt=""></a> [ErikEJ](https://github.com/ErikEJ)<br><sub>Erik Ejlskov Jensen</sub> | **879** | 1,637 | 7d | +45% | 229 | 1,650 | · | ▃▄▃█▅▅▃▃▃▃▅▄ |

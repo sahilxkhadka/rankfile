@@ -2,7 +2,7 @@
 
 100 ranked out of 37,740 developers who list Czechia on GitHub. Entry needs about 298 followers. Updated 2026-12-25.
 
-2 of the 4 people checked so far published commits co-authored with Claude in the past year.
+3 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/Kobzol"><img src="https://avatars.githubusercontent.com/u/4539057?s=48" width="24" height="24" alt=""></a> [Kobzol](https://github.com/Kobzol)<br><sub>Jakub Beránek</sub> | **918** | 6,678 | 25d | -4% | 880 | 1,149 | 0 | ██▃▃▂▄▅▇█▇▇▅ |
 | 3 | <a href="https://github.com/TomasVotruba"><img src="https://avatars.githubusercontent.com/u/924196?s=48" width="24" height="24" alt=""></a> [TomasVotruba](https://github.com/TomasVotruba)<br><sub>Tomas Votruba</sub> | **918** | 17,189 | 370d | +129% | 239 | 1,646 | 26 <sub>0.2%</sub> | ▁▁▁▁▁▂▂▃▃▃▃█ |
 | 4 | <a href="https://github.com/panva"><img src="https://avatars.githubusercontent.com/u/241506?s=48" width="24" height="24" alt=""></a> [panva](https://github.com/panva)<br><sub>Filip Skokan</sub> | **916** | 3,655 | 7d | -55% | 751 | 1,775 | 0 | ▁▂▃▄▂▃▂▆█▃▄▂ |
-| 5 | <a href="https://github.com/kvaps"><img src="https://avatars.githubusercontent.com/u/7556217?s=48" width="24" height="24" alt=""></a> [kvaps](https://github.com/kvaps)<br><sub>Andrei Kvapil</sub> | **907** | 8,208 | 12d | +1% | 596 | 658 | · | ▅▇▄▄▇▆█▅▆▄█▇ |
+| 5 | <a href="https://github.com/kvaps"><img src="https://avatars.githubusercontent.com/u/7556217?s=48" width="24" height="24" alt=""></a> [kvaps](https://github.com/kvaps)<br><sub>Andrei Kvapil</sub> | **907** | 8,208 | 12d | +1% | 596 | 658 | 3,026 <sub>37.2%</sub> | ▅▇▄▄▇▆█▅▆▄█▇ |
 | 6 | <a href="https://github.com/Stranger6667"><img src="https://avatars.githubusercontent.com/u/1236561?s=48" width="24" height="24" alt=""></a> [Stranger6667](https://github.com/Stranger6667)<br><sub>Dmitry Dygalo</sub> | **898** | 11,177 | 132d | +200% | 53 | 332 | · | ▂▂▂▂▃▂▂▃▄▇▇█ |
 | 7 | <a href="https://github.com/ducha-aiki"><img src="https://avatars.githubusercontent.com/u/4803565?s=48" width="24" height="24" alt=""></a> [ducha-aiki](https://github.com/ducha-aiki)<br><sub>Dmytro Mishkin</sub> | **897** | 5,104 | 4d | +92% | 1,536 | 906 | · | ▁▁▁▂▂▁▂▃▆█▆▃ |
 | 8 | <a href="https://github.com/nijel"><img src="https://avatars.githubusercontent.com/u/212189?s=48" width="24" height="24" alt=""></a> [nijel](https://github.com/nijel)<br><sub>Michal Čihař</sub> | **878** | 11,246 | 0d | +64% | 220 | 478 | · | ▃▅▄▆▄▅▄▅▅▆█▇ |
@@ -150,7 +150,8 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Borda"><img src="https://avatars.githubusercontent.com/u/6035284?s=48" width="24" height="24" alt=""></a> [Borda](https://github.com/Borda)<br><sub>Jirka Borovec</sub> | **3,242 <sub>29.6%</sub>** | ▂█▇▆▄▅▅▇▇▅▇█ |
-| 2 | <a href="https://github.com/TomasVotruba"><img src="https://avatars.githubusercontent.com/u/924196?s=48" width="24" height="24" alt=""></a> [TomasVotruba](https://github.com/TomasVotruba)<br><sub>Tomas Votruba</sub> | **26 <sub>0.2%</sub>** | ▁▁▁▁▁▂▂▃▃▃▃█ |
+| 2 | <a href="https://github.com/kvaps"><img src="https://avatars.githubusercontent.com/u/7556217?s=48" width="24" height="24" alt=""></a> [kvaps](https://github.com/kvaps)<br><sub>Andrei Kvapil</sub> | **3,026 <sub>37.2%</sub>** | ▅▇▄▄▇▆█▅▆▄█▇ |
+| 3 | <a href="https://github.com/TomasVotruba"><img src="https://avatars.githubusercontent.com/u/924196?s=48" width="24" height="24" alt=""></a> [TomasVotruba](https://github.com/TomasVotruba)<br><sub>Tomas Votruba</sub> | **26 <sub>0.2%</sub>** | ▁▁▁▁▁▂▂▃▃▃▃█ |
 
 </details>
 

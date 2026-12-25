@@ -2,7 +2,7 @@
 
 100 ranked out of 2,522 developers who list Sudan on GitHub. Entry needs about 18 followers. Updated 2026-12-25.
 
-2 of the 3 people checked so far published commits co-authored with Claude in the past year.
+3 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -10,7 +10,7 @@
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/altyebv"><img src="https://avatars.githubusercontent.com/u/193164502?s=48" width="24" height="24" alt=""></a> [altyebv](https://github.com/altyebv)<br><sub>Altayeb Abdeljalil </sub> | **760** | 2,949 | 36d | +292% | 5 | 1,425 | 1,464 <sub>49%</sub> | ▁▂▂▂▂▂▁▁▄▅▄█ |
 | 2 | <a href="https://github.com/oovaa"><img src="https://avatars.githubusercontent.com/u/103980029?s=48" width="24" height="24" alt=""></a> [oovaa](https://github.com/oovaa)<br><sub>Omar </sub> | **718** | 1,103 | 2d | -16% | 10 | 113 | 0 | ▃▅▂▃▁▃▄▃█▆▅▂ |
-| 3 | <a href="https://github.com/Maiz27"><img src="https://avatars.githubusercontent.com/u/91534137?s=48" width="24" height="24" alt=""></a> [Maiz27](https://github.com/Maiz27)<br><sub>Maged Faiz</sub> | **671** | 1,348 | 0d | +39% | 3 | 443 | · | ▂▁▁▁▂▃▁▂▅█▁▁ |
+| 3 | <a href="https://github.com/Maiz27"><img src="https://avatars.githubusercontent.com/u/91534137?s=48" width="24" height="24" alt=""></a> [Maiz27](https://github.com/Maiz27)<br><sub>Maged Faiz</sub> | **671** | 1,348 | 0d | +39% | 3 | 443 | 415 <sub>35.6%</sub> | ▂▁▁▁▂▃▁▂▅█▁▁ |
 | 4 | <a href="https://github.com/star4droid"><img src="https://avatars.githubusercontent.com/u/81539602?s=48" width="24" height="24" alt=""></a> [star4droid](https://github.com/star4droid)<br><sub>Star4Droid </sub> | **627** | 1,139 | 2d | +22% | 0 | 28 | 6 <sub>1.5%</sub> | ▂█▅█▄█▆▃▄▆▇▄ |
 | 5 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | · | ▂▂▂▁▂▂▂█▇▅▃▁ |
 | 6 | <a href="https://github.com/Tayeb-Ali"><img src="https://avatars.githubusercontent.com/u/9208109?s=48" width="24" height="24" alt=""></a> [Tayeb-Ali](https://github.com/Tayeb-Ali)<br><sub>Dr.ELTAYEB</sub> | **606** | 387 | 20d | +6% | 0 | 114 | · | ▃▃▂▁▂▂▂▂█▅▄▃ |
@@ -150,7 +150,8 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/altyebv"><img src="https://avatars.githubusercontent.com/u/193164502?s=48" width="24" height="24" alt=""></a> [altyebv](https://github.com/altyebv)<br><sub>Altayeb Abdeljalil </sub> | **1,464 <sub>49%</sub>** | ▁▂▂▂▂▂▁▁▄▅▄█ |
-| 2 | <a href="https://github.com/star4droid"><img src="https://avatars.githubusercontent.com/u/81539602?s=48" width="24" height="24" alt=""></a> [star4droid](https://github.com/star4droid)<br><sub>Star4Droid </sub> | **6 <sub>1.5%</sub>** | ▂█▅█▄█▆▃▄▆▇▄ |
+| 2 | <a href="https://github.com/Maiz27"><img src="https://avatars.githubusercontent.com/u/91534137?s=48" width="24" height="24" alt=""></a> [Maiz27](https://github.com/Maiz27)<br><sub>Maged Faiz</sub> | **415 <sub>35.6%</sub>** | ▂▁▁▁▂▃▁▂▅█▁▁ |
+| 3 | <a href="https://github.com/star4droid"><img src="https://avatars.githubusercontent.com/u/81539602?s=48" width="24" height="24" alt=""></a> [star4droid](https://github.com/star4droid)<br><sub>Star4Droid </sub> | **6 <sub>1.5%</sub>** | ▂█▅█▄█▆▃▄▆▇▄ |
 
 </details>
 

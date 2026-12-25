@@ -2,7 +2,7 @@
 
 100 ranked out of 833 developers who list Haiti on GitHub. Entry needs about 7 followers. Updated 2026-12-25.
 
-1 of the 4 people checked so far published commits co-authored with Claude in the past year.
+2 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/jecode93"><img src="https://avatars.githubusercontent.com/u/45808742?s=48" width="24" height="24" alt=""></a> [jecode93](https://github.com/jecode93)<br><sub>Jean Emmanuel Cadet</sub> | **714** | 452 | 370d | +7% | 218 | 28 | 0 | ▄█▄▇▆▇▆▆▅▅▇▆ |
 | 3 | <a href="https://github.com/deldesir"><img src="https://avatars.githubusercontent.com/u/16546989?s=48" width="24" height="24" alt=""></a> [deldesir](https://github.com/deldesir)<br><sub>Blondel Mondesir</sub> | **649** | 1,321 | 28d | +588% | 16 | 48 | 0 | ▁▁▁▁▁▁▂▁▁▂▅█ |
 | 4 | <a href="https://github.com/odilson-dev"><img src="https://avatars.githubusercontent.com/u/109919684?s=48" width="24" height="24" alt=""></a> [odilson-dev](https://github.com/odilson-dev)<br><sub>Odilson W. Italis</sub> | **638** | 296 | 0d | +1% | 0 | 57 | 0 | ▅█▆▇▆▄▅▂▅▄▅▃ |
-| 5 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | · | ▂▂▂▁▂▂▂█▇▅▃▁ |
+| 5 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | 4 <sub>0.7%</sub> | ▂▂▂▁▂▂▂█▇▅▃▁ |
 | 6 | <a href="https://github.com/didierganthier"><img src="https://avatars.githubusercontent.com/u/45739963?s=48" width="24" height="24" alt=""></a> [didierganthier](https://github.com/didierganthier)<br><sub>Didier Peran Ganthier</sub> | **611** | 131 | 18d | +18% | 0 | 263 | · | ▃▄▃▃▂▃▅▄▄▃▃█ |
 | 7 | <a href="https://github.com/AD0791"><img src="https://avatars.githubusercontent.com/u/32604741?s=48" width="24" height="24" alt=""></a> [AD0791](https://github.com/AD0791)<br><sub>Alexandro Disla</sub> | **564** | 281 | 8d | +8% | 0 | 37 | · | ▂▅▃▅▇▂█▃▃▅▄▇ |
 | 8 | <a href="https://github.com/jsbeaudry"><img src="https://avatars.githubusercontent.com/u/44278705?s=48" width="24" height="24" alt=""></a> [jsbeaudry](https://github.com/jsbeaudry)<br><sub>Beaudry Jean Sauvenel</sub> | **547** | 155 | 1d | -34% | 0 | 25 | · | ▂▅▄▇▄█▆▄▄▃▃▄ |
@@ -150,6 +150,7 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/midsonlajeanty"><img src="https://avatars.githubusercontent.com/u/63215721?s=48" width="24" height="24" alt=""></a> [midsonlajeanty](https://github.com/midsonlajeanty)<br><sub>Louis Midson Lajeanty</sub> | **19 <sub>1%</sub>** | ▁▁▁▁▁▂▂▂▅▆█▄ |
+| 2 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **4 <sub>0.7%</sub>** | ▂▂▂▁▂▂▂█▇▅▃▁ |
 
 </details>
 

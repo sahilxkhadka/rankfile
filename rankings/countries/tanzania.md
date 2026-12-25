@@ -2,7 +2,7 @@
 
 100 ranked out of 8,295 developers who list Tanzania on GitHub. Entry needs about 71 followers. Updated 2026-12-25.
 
-1 of the 3 people checked so far published commits co-authored with Claude in the past year.
+1 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -11,7 +11,7 @@
 | 1 | <a href="https://github.com/tacheraSasi"><img src="https://avatars.githubusercontent.com/u/141908385?s=48" width="24" height="24" alt=""></a> [tacheraSasi](https://github.com/tacheraSasi)<br><sub>Tach</sub> | **804** | 3,841 | 5d | +24% | 33 | 94 | 0 | ▃▆▅▄▆▇▅▄▅▃▆█ |
 | 2 | <a href="https://github.com/cleven12"><img src="https://avatars.githubusercontent.com/u/168540659?s=48" width="24" height="24" alt=""></a> [cleven12](https://github.com/cleven12)<br><sub>cleven</sub> | **774** | 12,664 | 67d | -44% | 3 | 151 | 3 | ▁▁▁▁▁█▂▁▃▂▂▁ |
 | 3 | <a href="https://github.com/zuck30"><img src="https://avatars.githubusercontent.com/u/155255765?s=48" width="24" height="24" alt=""></a> [zuck30](https://github.com/zuck30)<br><sub>Shadrackovsky Takakura</sub> | **760** | 3,688 | 69d | +40% | 0 | 76 | 0 | ▂▃█▃▃▂▂▁▂▁▂▂ |
-| 4 | <a href="https://github.com/andylamax"><img src="https://avatars.githubusercontent.com/u/35181546?s=48" width="24" height="24" alt=""></a> [andylamax](https://github.com/andylamax) | **706** | 823 | 0d | +18% | 67 | 85 | · | █▅▃▅▄▄▆▃▃▃▅▅ |
+| 4 | <a href="https://github.com/andylamax"><img src="https://avatars.githubusercontent.com/u/35181546?s=48" width="24" height="24" alt=""></a> [andylamax](https://github.com/andylamax) | **706** | 823 | 0d | +18% | 67 | 85 | 0 | █▅▃▅▄▄▆▃▃▃▅▅ |
 | 5 | <a href="https://github.com/BaharaJr"><img src="https://avatars.githubusercontent.com/u/41388684?s=48" width="24" height="24" alt=""></a> [BaharaJr](https://github.com/BaharaJr)<br><sub>Bennett Benedict</sub> | **689** | 399 | 3d | +33% | 0 | 130 | · | ▃▃▃▃▆▇▂▅▇▅█▅ |
 | 6 | <a href="https://github.com/nnkogift"><img src="https://avatars.githubusercontent.com/u/30342309?s=48" width="24" height="24" alt=""></a> [nnkogift](https://github.com/nnkogift)<br><sub>Gift Nnko</sub> | **676** | 423 | 1d | -47% | 9 | 81 | · | ▃▄▃█▇▄▆▄▅▃▂▃ |
 | 7 | <a href="https://github.com/neicore"><img src="https://avatars.githubusercontent.com/u/28825727?s=48" width="24" height="24" alt=""></a> [neicore](https://github.com/neicore) | **671** | 504 | 0d | +101% | 9 | 142 | · | ▁▂▂▃▂▂▂▂▃▂█▂ |

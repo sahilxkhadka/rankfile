@@ -2,7 +2,7 @@
 
 100 ranked out of 3,416 developers who list Honduras on GitHub. Entry needs about 19 followers. Updated 2026-12-25.
 
-4 of the 4 people checked so far published commits co-authored with Claude in the past year.
+5 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/dansiegel"><img src="https://avatars.githubusercontent.com/u/3860573?s=48" width="24" height="24" alt=""></a> [dansiegel](https://github.com/dansiegel)<br><sub>Dan Siegel</sub> | **778** | 846 | 94d | +80% | 11 | 514 | 57 <sub>9.2%</sub> | ▁▁▁▁▂▄▅▅▄██▇ |
 | 3 | <a href="https://github.com/MGeovany"><img src="https://avatars.githubusercontent.com/u/37640685?s=48" width="24" height="24" alt=""></a> [MGeovany](https://github.com/MGeovany)<br><sub>Marlon Geovany Castro</sub> | **731** | 1,883 | 0d | -25% | 8 | 36 | 342 <sub>20.2%</sub> | ▁▂▂▁▃▃▂▄█▇▃▁ |
 | 4 | <a href="https://github.com/f1lander"><img src="https://avatars.githubusercontent.com/u/5679878?s=48" width="24" height="24" alt=""></a> [f1lander](https://github.com/f1lander)<br><sub>ethdax</sub> | **667** | 332 | 62d | +950% | 69 | 39 | 5 <sub>3.6%</sub> | ▁▁▁▁▁▂▁▁▁▂▄█ |
-| 5 | <a href="https://github.com/cafadev"><img src="https://avatars.githubusercontent.com/u/20230228?s=48" width="24" height="24" alt=""></a> [cafadev](https://github.com/cafadev)<br><sub>Christopher A. Flores</sub> | **665** | 432 | 27d | +45% | 0 | 21 | · | ▃▃▂▁▂▃▃▄▅▂▅█ |
+| 5 | <a href="https://github.com/cafadev"><img src="https://avatars.githubusercontent.com/u/20230228?s=48" width="24" height="24" alt=""></a> [cafadev](https://github.com/cafadev)<br><sub>Christopher A. Flores</sub> | **665** | 432 | 27d | +45% | 0 | 21 | 37 <sub>12.8%</sub> | ▃▃▂▁▂▃▃▄▅▂▅█ |
 | 6 | <a href="https://github.com/JoseGaldamez"><img src="https://avatars.githubusercontent.com/u/32886832?s=48" width="24" height="24" alt=""></a> [JoseGaldamez](https://github.com/JoseGaldamez)<br><sub>José Galdámez</sub> | **665** | 493 | 0d | +59% | 0 | 40 | · | ▃▂▃▃▄▂▂▃▄▃█▂ |
 | 7 | <a href="https://github.com/Turupawn"><img src="https://avatars.githubusercontent.com/u/707484?s=48" width="24" height="24" alt=""></a> [Turupawn](https://github.com/Turupawn)<br><sub>Ahmed Castro</sub> | **665** | 256 | 2d | +65% | 0 | 321 | · | ▂▂▂▁▂▂▅▄▃▅▅█ |
 | 8 | <a href="https://github.com/ajomuch92"><img src="https://avatars.githubusercontent.com/u/32050436?s=48" width="24" height="24" alt=""></a> [ajomuch92](https://github.com/ajomuch92)<br><sub>Aarón J. Montes</sub> | **643** | 933 | 12d | +31% | 0 | 45 | · | ▃▂▃▄▃▃▄▅▇▅█▆ |
@@ -151,7 +151,8 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/MGeovany"><img src="https://avatars.githubusercontent.com/u/37640685?s=48" width="24" height="24" alt=""></a> [MGeovany](https://github.com/MGeovany)<br><sub>Marlon Geovany Castro</sub> | **342 <sub>20.2%</sub>** | ▁▂▂▁▃▃▂▄█▇▃▁ |
 | 2 | <a href="https://github.com/dansiegel"><img src="https://avatars.githubusercontent.com/u/3860573?s=48" width="24" height="24" alt=""></a> [dansiegel](https://github.com/dansiegel)<br><sub>Dan Siegel</sub> | **57 <sub>9.2%</sub>** | ▁▁▁▁▂▄▅▅▄██▇ |
-| 3 | <a href="https://github.com/f1lander"><img src="https://avatars.githubusercontent.com/u/5679878?s=48" width="24" height="24" alt=""></a> [f1lander](https://github.com/f1lander)<br><sub>ethdax</sub> | **5 <sub>3.6%</sub>** | ▁▁▁▁▁▂▁▁▁▂▄█ |
+| 3 | <a href="https://github.com/cafadev"><img src="https://avatars.githubusercontent.com/u/20230228?s=48" width="24" height="24" alt=""></a> [cafadev](https://github.com/cafadev)<br><sub>Christopher A. Flores</sub> | **37 <sub>12.8%</sub>** | ▃▃▂▁▂▃▃▄▅▂▅█ |
+| 4 | <a href="https://github.com/f1lander"><img src="https://avatars.githubusercontent.com/u/5679878?s=48" width="24" height="24" alt=""></a> [f1lander](https://github.com/f1lander)<br><sub>ethdax</sub> | **5 <sub>3.6%</sub>** | ▁▁▁▁▁▂▁▁▁▂▄█ |
 
 </details>
 

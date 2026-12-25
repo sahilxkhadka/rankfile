@@ -2,7 +2,7 @@
 
 100 ranked out of 16,141 developers who list Ecuador on GitHub. Entry needs about 55 followers. Updated 2026-12-25.
 
-2 of the 4 people checked so far published commits co-authored with Claude in the past year.
+3 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/rowanseymour"><img src="https://avatars.githubusercontent.com/u/675558?s=48" width="24" height="24" alt=""></a> [rowanseymour](https://github.com/rowanseymour)<br><sub>Rowan Seymour</sub> | **840** | 9,349 | 55d | +109% | 116 | 87 | 202 <sub>3.2%</sub> | ▁▂▂▂▂▂▃▄▃▂██ |
 | 3 | <a href="https://github.com/jxlarrea"><img src="https://avatars.githubusercontent.com/u/309902?s=48" width="24" height="24" alt=""></a> [jxlarrea](https://github.com/jxlarrea)<br><sub>Xavier Larrea</sub> | **792** | 6,129 | 173d | +27% | 7 | 207 | 2 | ▁▃▃▂▁▂▄▆█▇▇█ |
 | 4 | <a href="https://github.com/eythaann"><img src="https://avatars.githubusercontent.com/u/76607907?s=48" width="24" height="24" alt=""></a> [eythaann](https://github.com/eythaann)<br><sub>Eythan David</sub> | **772** | 974 | 0d | +5% | 21 | 415 | 0 | ▄▄▅██▇▄▃▅▅▅▂ |
-| 5 | <a href="https://github.com/GianniCarlo"><img src="https://avatars.githubusercontent.com/u/14112819?s=48" width="24" height="24" alt=""></a> [GianniCarlo](https://github.com/GianniCarlo)<br><sub>Gianni Carlo</sub> | **761** | 1,533 | 3d | +43% | 32 | 76 | · | ▁▂▂▃▂▂▄▃▅▆█▂ |
+| 5 | <a href="https://github.com/GianniCarlo"><img src="https://avatars.githubusercontent.com/u/14112819?s=48" width="24" height="24" alt=""></a> [GianniCarlo](https://github.com/GianniCarlo)<br><sub>Gianni Carlo</sub> | **761** | 1,533 | 3d | +43% | 32 | 76 | 87 <sub>5.5%</sub> | ▁▂▂▃▂▂▄▃▅▆█▂ |
 | 6 | <a href="https://github.com/statick88"><img src="https://avatars.githubusercontent.com/u/4395506?s=48" width="24" height="24" alt=""></a> [statick88](https://github.com/statick88)<br><sub>Diego Medardo Saavedra García</sub> | **751** | 3,131 | 1d | +177% | 0 | 83 | · | ▂▃▃▃▂▅▃▃▂▅█▆ |
 | 7 | <a href="https://github.com/vargasjona"><img src="https://avatars.githubusercontent.com/u/23468720?s=48" width="24" height="24" alt=""></a> [vargasjona](https://github.com/vargasjona)<br><sub>Jonathan Vargas</sub> | **745** | 1,026 | 27d | +410% | 0 | 87 | · | ▁▂▂▂▂▂▁▁▃▃█▇ |
 | 8 | <a href="https://github.com/stsewd"><img src="https://avatars.githubusercontent.com/u/4975310?s=48" width="24" height="24" alt=""></a> [stsewd](https://github.com/stsewd)<br><sub>Santos Gallegos</sub> | **740** | 799 | 0d | +19% | 263 | 542 | · | ▂█▅▆▃▇▄▃▃▃▆▃ |
@@ -150,6 +150,7 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/rowanseymour"><img src="https://avatars.githubusercontent.com/u/675558?s=48" width="24" height="24" alt=""></a> [rowanseymour](https://github.com/rowanseymour)<br><sub>Rowan Seymour</sub> | **202 <sub>3.2%</sub>** | ▁▂▂▂▂▂▃▄▃▂██ |
+| 2 | <a href="https://github.com/GianniCarlo"><img src="https://avatars.githubusercontent.com/u/14112819?s=48" width="24" height="24" alt=""></a> [GianniCarlo](https://github.com/GianniCarlo)<br><sub>Gianni Carlo</sub> | **87 <sub>5.5%</sub>** | ▁▂▂▃▂▂▄▃▅▆█▂ |
 
 </details>
 

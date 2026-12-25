@@ -2,14 +2,16 @@
 
 100 ranked out of 631 developers who list Turkmenistan on GitHub. Entry needs about 14 followers. Updated 2026-12-25.
 
+2 of the 4 people checked so far published commits co-authored with Claude in the past year.
+
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-| 1 | <a href="https://github.com/Kemalstudio"><img src="https://avatars.githubusercontent.com/u/175585453?s=48" width="24" height="24" alt=""></a> [Kemalstudio](https://github.com/Kemalstudio)<br><sub>Kemal Atayev</sub> | **716** | 12,839 | 0d | +199% | 0 | 251 | · | ▂▂▁▂▂▂▂▂▂█▂▁ |
-| 2 | <a href="https://github.com/Shatlyk1011"><img src="https://avatars.githubusercontent.com/u/90685859?s=48" width="24" height="24" alt=""></a> [Shatlyk1011](https://github.com/Shatlyk1011)<br><sub>Shatlyk</sub> | **692** | 1,349 | 36d | +162% | 0 | 63 | · | ▃▆▃▄▄▆▅▃▂██▅ |
-| 3 | <a href="https://github.com/vbauerster"><img src="https://avatars.githubusercontent.com/u/2206533?s=48" width="24" height="24" alt=""></a> [vbauerster](https://github.com/vbauerster)<br><sub>Vladimir Bauer</sub> | **575** | 908 | 0d | -3% | 0 | 65 | · | ▃▃▁▂▁▁▃█▂▄▅▃ |
-| 4 | <a href="https://github.com/Dayanch437"><img src="https://avatars.githubusercontent.com/u/183587916?s=48" width="24" height="24" alt=""></a> [Dayanch437](https://github.com/Dayanch437)<br><sub>Salarov Dayanch Kemalovich</sub> | **561** | 93 | 4d | -43% | 0 | 21 | · | ▁▁▃▄▃▃▃▂█▃▃▂ |
+| 1 | <a href="https://github.com/Kemalstudio"><img src="https://avatars.githubusercontent.com/u/175585453?s=48" width="24" height="24" alt=""></a> [Kemalstudio](https://github.com/Kemalstudio)<br><sub>Kemal Atayev</sub> | **716** | 12,839 | 0d | +199% | 0 | 251 | 17 <sub>0.3%</sub> | ▂▂▁▂▂▂▂▂▂█▂▁ |
+| 2 | <a href="https://github.com/Shatlyk1011"><img src="https://avatars.githubusercontent.com/u/90685859?s=48" width="24" height="24" alt=""></a> [Shatlyk1011](https://github.com/Shatlyk1011)<br><sub>Shatlyk</sub> | **692** | 1,349 | 36d | +162% | 0 | 63 | 0 | ▃▆▃▄▄▆▅▃▂██▅ |
+| 3 | <a href="https://github.com/vbauerster"><img src="https://avatars.githubusercontent.com/u/2206533?s=48" width="24" height="24" alt=""></a> [vbauerster](https://github.com/vbauerster)<br><sub>Vladimir Bauer</sub> | **575** | 908 | 0d | -3% | 0 | 65 | 0 | ▃▃▁▂▁▁▃█▂▄▅▃ |
+| 4 | <a href="https://github.com/Dayanch437"><img src="https://avatars.githubusercontent.com/u/183587916?s=48" width="24" height="24" alt=""></a> [Dayanch437](https://github.com/Dayanch437)<br><sub>Salarov Dayanch Kemalovich</sub> | **561** | 93 | 4d | -43% | 0 | 21 | 24 <sub>35.3%</sub> | ▁▁▃▄▃▃▃▂█▃▃▂ |
 | 5 | <a href="https://github.com/erknvl"><img src="https://avatars.githubusercontent.com/u/7822696?s=48" width="24" height="24" alt=""></a> [erknvl](https://github.com/erknvl)<br><sub>Erkin Ovlyagulyyev</sub> | **552** | 53 | 6d | +44% | 2 | 29 | · | ▃▃▄▅▃▂▃▄▄▃▄█ |
 | 6 | <a href="https://github.com/atageldi194229"><img src="https://avatars.githubusercontent.com/u/75357565?s=48" width="24" height="24" alt=""></a> [atageldi194229](https://github.com/atageldi194229)<br><sub>Atageldi</sub> | **551** | 370 | 370d | 0% | 0 | 63 | · | ▇█▇█▇█▇▇█▇█▆ |
 | 7 | <a href="https://github.com/berdimyradov"><img src="https://avatars.githubusercontent.com/u/11317096?s=48" width="24" height="24" alt=""></a> [berdimyradov](https://github.com/berdimyradov)<br><sub>Berdimyradov Kerim</sub> | **545** | 232 | 0d | -47% | 0 | 24 | · | ▅█▇▅▃▄▄▂▂▁▃▁ |
@@ -145,7 +147,10 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/Dayanch437"><img src="https://avatars.githubusercontent.com/u/183587916?s=48" width="24" height="24" alt=""></a> [Dayanch437](https://github.com/Dayanch437)<br><sub>Salarov Dayanch Kemalovich</sub> | **24 <sub>35.3%</sub>** | ▁▁▃▄▃▃▃▂█▃▃▂ |
+| 2 | <a href="https://github.com/Kemalstudio"><img src="https://avatars.githubusercontent.com/u/175585453?s=48" width="24" height="24" alt=""></a> [Kemalstudio](https://github.com/Kemalstudio)<br><sub>Kemal Atayev</sub> | **17 <sub>0.3%</sub>** | ▂▂▁▂▂▂▂▂▂█▂▁ |
 
 </details>
 
