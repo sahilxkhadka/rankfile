@@ -2,14 +2,16 @@
 
 100 ranked out of 1,410 developers who list Botswana on GitHub. Entry needs about 9 followers. Updated 2026-12-25.
 
+1 of the 4 people checked so far published commits co-authored with Claude in the past year.
+
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-| 1 | <a href="https://github.com/darula-hpp"><img src="https://avatars.githubusercontent.com/u/24443769?s=48" width="24" height="24" alt=""></a> [darula-hpp](https://github.com/darula-hpp)<br><sub>Olebogeng Mbedzi</sub> | **762** | 1,145 | 5d | -52% | 4 | 88 | · | ▂▇▃█▆▂▆▆▃▂▃▄ |
-| 2 | <a href="https://github.com/mwmiller"><img src="https://avatars.githubusercontent.com/u/6280000?s=48" width="24" height="24" alt=""></a> [mwmiller](https://github.com/mwmiller)<br><sub>Matt Miller</sub> | **600** | 1,654 | 6d | +5% | 0 | 47 | · | ██▃▁▁▁▄▆▅▆▅▄ |
-| 3 | <a href="https://github.com/BakangMonei"><img src="https://avatars.githubusercontent.com/u/78691569?s=48" width="24" height="24" alt=""></a> [BakangMonei](https://github.com/BakangMonei)<br><sub>Monei Bakang</sub> | **565** | 1,260 | 370d | +27% | 0 | 33 | · | ▇█▆▇▆▄▃▂▃▃▄▃ |
-| 4 | <a href="https://github.com/Goitseone-Themba"><img src="https://avatars.githubusercontent.com/u/97857682?s=48" width="24" height="24" alt=""></a> [Goitseone-Themba](https://github.com/Goitseone-Themba)<br><sub>ISOTOPE &#124; THEMBA</sub> | **543** | 197 | 0d | +107% | 2 | 98 | · | ▂▃▃▅▂▆▃▄▅▇██ |
+| 1 | <a href="https://github.com/darula-hpp"><img src="https://avatars.githubusercontent.com/u/24443769?s=48" width="24" height="24" alt=""></a> [darula-hpp](https://github.com/darula-hpp)<br><sub>Olebogeng Mbedzi</sub> | **762** | 1,145 | 5d | -52% | 4 | 88 | 0 | ▂▇▃█▆▂▆▆▃▂▃▄ |
+| 2 | <a href="https://github.com/mwmiller"><img src="https://avatars.githubusercontent.com/u/6280000?s=48" width="24" height="24" alt=""></a> [mwmiller](https://github.com/mwmiller)<br><sub>Matt Miller</sub> | **600** | 1,654 | 6d | +5% | 0 | 47 | 2 <sub>0.1%</sub> | ██▃▁▁▁▄▆▅▆▅▄ |
+| 3 | <a href="https://github.com/BakangMonei"><img src="https://avatars.githubusercontent.com/u/78691569?s=48" width="24" height="24" alt=""></a> [BakangMonei](https://github.com/BakangMonei)<br><sub>Monei Bakang</sub> | **565** | 1,260 | 370d | +27% | 0 | 33 | 0 | ▇█▆▇▆▄▃▂▃▃▄▃ |
+| 4 | <a href="https://github.com/Goitseone-Themba"><img src="https://avatars.githubusercontent.com/u/97857682?s=48" width="24" height="24" alt=""></a> [Goitseone-Themba](https://github.com/Goitseone-Themba)<br><sub>ISOTOPE &#124; THEMBA</sub> | **543** | 197 | 0d | +107% | 2 | 98 | 0 | ▂▃▃▅▂▆▃▄▅▇██ |
 | 5 | <a href="https://github.com/the-dezeray"><img src="https://avatars.githubusercontent.com/u/146452474?s=48" width="24" height="24" alt=""></a> [the-dezeray](https://github.com/the-dezeray)<br><sub>Desiree Chingwaru</sub> | **537** | 313 | 5d | +26% | 0 | 33 | · | ▇▄▂▆▄▇▆▄▅▆▄█ |
 | 6 | <a href="https://github.com/WyvernPirate"><img src="https://avatars.githubusercontent.com/u/164012202?s=48" width="24" height="24" alt=""></a> [WyvernPirate](https://github.com/WyvernPirate)<br><sub>Phemelo Moloi</sub> | **525** | 360 | 0d | +18% | 5 | 35 | · | ▁▂▄▅▂▃▂▆▅▃█▂ |
 | 7 | <a href="https://github.com/kalungia"><img src="https://avatars.githubusercontent.com/u/85731451?s=48" width="24" height="24" alt=""></a> [kalungia](https://github.com/kalungia)<br><sub>Abraham Kalungi</sub> | **522** | 55 | 36d | +52% | 0 | 17 | · | ▂▂▄▄▄▃▃▃▅▃▄█ |
@@ -145,7 +147,9 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/mwmiller"><img src="https://avatars.githubusercontent.com/u/6280000?s=48" width="24" height="24" alt=""></a> [mwmiller](https://github.com/mwmiller)<br><sub>Matt Miller</sub> | **2 <sub>0.1%</sub>** | ██▃▁▁▁▄▆▅▆▅▄ |
 
 </details>
 

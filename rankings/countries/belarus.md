@@ -2,7 +2,7 @@
 
 100 ranked out of 25,915 developers who list Belarus on GitHub. Entry needs about 58 followers. Updated 2026-12-25.
 
-0 of the 2 people checked so far published commits co-authored with Claude in the past year.
+1 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -10,8 +10,8 @@
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/Nice3point"><img src="https://avatars.githubusercontent.com/u/20504884?s=48" width="24" height="24" alt=""></a> [Nice3point](https://github.com/Nice3point)<br><sub>Roman</sub> | **852** | 2,457 | 1d | +315% | 3 | 660 | 0 | ▂▂▁▁▁▁▂▂▃▄█▄ |
 | 2 | <a href="https://github.com/ermig1979"><img src="https://avatars.githubusercontent.com/u/11633100?s=48" width="24" height="24" alt=""></a> [ermig1979](https://github.com/ermig1979)<br><sub>Ihar Yermalayeu</sub> | **840** | 3,233 | 4d | -56% | 0 | 256 | 0 | ▁▂▂▄▂█▇▇▇▄▃▂ |
-| 3 | <a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=48" width="24" height="24" alt=""></a> [boykopovar](https://github.com/boykopovar) | **814** | 3,818 | 0d | +261% | 10 | 1,807 | · | ▁▁▁▁▂▂▂▂▃▅█▃ |
-| 4 | <a href="https://github.com/AndreiDrang"><img src="https://avatars.githubusercontent.com/u/16991365?s=48" width="24" height="24" alt=""></a> [AndreiDrang](https://github.com/AndreiDrang)<br><sub>Andrei</sub> | **766** | 2,018 | 68d | -42% | 5 | 61 | · | ▆▇▅▅▅▅██▄▃▅▅ |
+| 3 | <a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=48" width="24" height="24" alt=""></a> [boykopovar](https://github.com/boykopovar) | **814** | 3,818 | 0d | +261% | 10 | 1,807 | 0 | ▁▁▁▁▂▂▂▂▃▅█▃ |
+| 4 | <a href="https://github.com/AndreiDrang"><img src="https://avatars.githubusercontent.com/u/16991365?s=48" width="24" height="24" alt=""></a> [AndreiDrang](https://github.com/AndreiDrang)<br><sub>Andrei</sub> | **766** | 2,018 | 68d | -42% | 5 | 61 | 100 <sub>6.8%</sub> | ▆▇▅▅▅▅██▄▃▅▅ |
 | 5 | <a href="https://github.com/vng"><img src="https://avatars.githubusercontent.com/u/175612?s=48" width="24" height="24" alt=""></a> [vng](https://github.com/vng)<br><sub>Viktor Havaka</sub> | **763** | 1,534 | 13d | +160% | 802 | 102 | · | ▂▃▄▅▃▅▃▂▂▃█▅ |
 | 6 | <a href="https://github.com/kirich1409"><img src="https://avatars.githubusercontent.com/u/2403657?s=48" width="24" height="24" alt=""></a> [kirich1409](https://github.com/kirich1409)<br><sub>Kirill Rozov</sub> | **747** | 3,515 | 4d | -39% | 11 | 479 | · | ▁▃▃▅▂█▄▂▁▂▂▂ |
 | 7 | <a href="https://github.com/Bayselonarrend"><img src="https://avatars.githubusercontent.com/u/105596284?s=48" width="24" height="24" alt=""></a> [Bayselonarrend](https://github.com/Bayselonarrend)<br><sub>Anton Titovets</sub> | **738** | 3,773 | 20d | +80% | 1 | 150 | · | ▂▅▇█▇▇▂▁▁▁▂▃ |
@@ -147,7 +147,9 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/AndreiDrang"><img src="https://avatars.githubusercontent.com/u/16991365?s=48" width="24" height="24" alt=""></a> [AndreiDrang](https://github.com/AndreiDrang)<br><sub>Andrei</sub> | **100 <sub>6.8%</sub>** | ▆▇▅▅▅▅██▄▃▅▅ |
 
 </details>
 

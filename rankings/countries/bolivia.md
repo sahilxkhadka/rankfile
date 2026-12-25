@@ -2,14 +2,16 @@
 
 100 ranked out of 7,656 developers who list Bolivia on GitHub. Entry needs about 33 followers. Updated 2026-12-25.
 
+2 of the 4 people checked so far published commits co-authored with Claude in the past year.
+
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-| 1 | <a href="https://github.com/nicobytes"><img src="https://avatars.githubusercontent.com/u/7611944?s=48" width="24" height="24" alt=""></a> [nicobytes](https://github.com/nicobytes)<br><sub>Nicolas Molina Monroy</sub> | **819** | 1,255 | 5d | +5% | 124 | 1,401 | · | ▂▃▃▃▃▄▄▃█▅▅▆ |
-| 2 | <a href="https://github.com/SergioRibera"><img src="https://avatars.githubusercontent.com/u/56278796?s=48" width="24" height="24" alt=""></a> [SergioRibera](https://github.com/SergioRibera)<br><sub>Sergio Alejandro Ribera Costa</sub> | **809** | 7,173 | 5d | +495% | 47 | 262 | · | ▁▁▁▁▂▃▂▂▂▂▇█ |
-| 3 | <a href="https://github.com/ggonzalez94"><img src="https://avatars.githubusercontent.com/u/17907743?s=48" width="24" height="24" alt=""></a> [ggonzalez94](https://github.com/ggonzalez94)<br><sub>Gustavo Gonzalez</sub> | **758** | 1,188 | 89d | +210% | 86 | 60 | · | ▂▂▄▄▄▄▃▂▃▃▇█ |
-| 4 | <a href="https://github.com/Frosmin"><img src="https://avatars.githubusercontent.com/u/97764798?s=48" width="24" height="24" alt=""></a> [Frosmin](https://github.com/Frosmin)<br><sub>Simon Abasto Martinis</sub> | **736** | 612 | 21d | -3% | 9 | 2,498 | · | ▃▅▅█▇▄▄▃▃▃▄▃ |
+| 1 | <a href="https://github.com/nicobytes"><img src="https://avatars.githubusercontent.com/u/7611944?s=48" width="24" height="24" alt=""></a> [nicobytes](https://github.com/nicobytes)<br><sub>Nicolas Molina Monroy</sub> | **819** | 1,255 | 5d | +5% | 124 | 1,401 | 238 <sub>27.1%</sub> | ▂▃▃▃▃▄▄▃█▅▅▆ |
+| 2 | <a href="https://github.com/SergioRibera"><img src="https://avatars.githubusercontent.com/u/56278796?s=48" width="24" height="24" alt=""></a> [SergioRibera](https://github.com/SergioRibera)<br><sub>Sergio Alejandro Ribera Costa</sub> | **809** | 7,173 | 5d | +495% | 47 | 262 | 0 | ▁▁▁▁▂▃▂▂▂▂▇█ |
+| 3 | <a href="https://github.com/ggonzalez94"><img src="https://avatars.githubusercontent.com/u/17907743?s=48" width="24" height="24" alt=""></a> [ggonzalez94](https://github.com/ggonzalez94)<br><sub>Gustavo Gonzalez</sub> | **758** | 1,188 | 89d | +210% | 86 | 60 | 427 <sub>52.2%</sub> | ▂▂▄▄▄▄▃▂▃▃▇█ |
+| 4 | <a href="https://github.com/Frosmin"><img src="https://avatars.githubusercontent.com/u/97764798?s=48" width="24" height="24" alt=""></a> [Frosmin](https://github.com/Frosmin)<br><sub>Simon Abasto Martinis</sub> | **736** | 612 | 21d | -3% | 9 | 2,498 | 0 | ▃▅▅█▇▄▄▃▃▃▄▃ |
 | 5 | <a href="https://github.com/samuelloza"><img src="https://avatars.githubusercontent.com/u/4775012?s=48" width="24" height="24" alt=""></a> [samuelloza](https://github.com/samuelloza)<br><sub>Samuel Loza Ramirez</sub> | **708** | 1,502 | 5d | +67% | 0 | 53 | · | ▂▁▂▂▃▄▃▆▆█▇▇ |
 | 6 | <a href="https://github.com/ospfranco"><img src="https://avatars.githubusercontent.com/u/1634213?s=48" width="24" height="24" alt=""></a> [ospfranco](https://github.com/ospfranco)<br><sub>Oscar Franco</sub> | **695** | 725 | 3d | -52% | 5 | 582 | · | ▃▅▄█▆▅▄▅▃▂▂▂ |
 | 7 | <a href="https://github.com/AndyIbanez"><img src="https://avatars.githubusercontent.com/u/892112?s=48" width="24" height="24" alt=""></a> [AndyIbanez](https://github.com/AndyIbanez)<br><sub>Andy Ibanez</sub> | **660** | 25,437 | 370d | -3% | 0 | 140 | · | ▆█▆█▇█▇▆▇▆▇▇ |
@@ -145,7 +147,10 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/ggonzalez94"><img src="https://avatars.githubusercontent.com/u/17907743?s=48" width="24" height="24" alt=""></a> [ggonzalez94](https://github.com/ggonzalez94)<br><sub>Gustavo Gonzalez</sub> | **427 <sub>52.2%</sub>** | ▂▂▄▄▄▄▃▂▃▃▇█ |
+| 2 | <a href="https://github.com/nicobytes"><img src="https://avatars.githubusercontent.com/u/7611944?s=48" width="24" height="24" alt=""></a> [nicobytes](https://github.com/nicobytes)<br><sub>Nicolas Molina Monroy</sub> | **238 <sub>27.1%</sub>** | ▂▃▃▃▃▄▄▃█▅▅▆ |
 
 </details>
 

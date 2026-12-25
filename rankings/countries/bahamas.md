@@ -2,7 +2,7 @@
 
 100 ranked out of 408 developers who list Bahamas on GitHub. Entry needs about 4 followers. Updated 2026-12-25.
 
-2 of the 3 people checked so far published commits co-authored with Claude in the past year.
+2 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -11,7 +11,7 @@
 | 1 | <a href="https://github.com/KINGH242"><img src="https://avatars.githubusercontent.com/u/876963?s=48" width="24" height="24" alt=""></a> [KINGH242](https://github.com/KINGH242)<br><sub>Hareem Adderley</sub> | **583** | 2,504 | 4d | +153% | 0 | 19 | 113 <sub>4.9%</sub> | ▁▁▁▂▂▇▂▁▅▇█▃ |
 | 2 | <a href="https://github.com/zoejessica"><img src="https://avatars.githubusercontent.com/u/3765594?s=48" width="24" height="24" alt=""></a> [zoejessica](https://github.com/zoejessica)<br><sub>Zoë Smith</sub> | **551** | 14 | 18d | +1,719% | 4 | 100 | 0 | ▁▁▂▁▁▁▁▁▁▅▅█ |
 | 3 | <a href="https://github.com/justnardo"><img src="https://avatars.githubusercontent.com/u/32949367?s=48" width="24" height="24" alt=""></a> [justnardo](https://github.com/justnardo)<br><sub>Just&#95;Nardo</sub> | **501** | 467 | 24d | +38% | 0 | 5 | 76 <sub>24.1%</sub> | ▁▂▁▁▁▁▃▂█▄▆▆ |
-| 4 | <a href="https://github.com/dbraganca"><img src="https://avatars.githubusercontent.com/u/46991155?s=48" width="24" height="24" alt=""></a> [dbraganca](https://github.com/dbraganca) | **489** | 22 | 4d | +24% | 0 | 10 | · | ▃▇▆▆▄▅▄▇▅▆█▇ |
+| 4 | <a href="https://github.com/dbraganca"><img src="https://avatars.githubusercontent.com/u/46991155?s=48" width="24" height="24" alt=""></a> [dbraganca](https://github.com/dbraganca) | **489** | 22 | 4d | +24% | 0 | 10 | 0 | ▃▇▆▆▄▅▄▇▅▆█▇ |
 | 5 | <a href="https://github.com/brandanpratt"><img src="https://avatars.githubusercontent.com/u/64559404?s=48" width="24" height="24" alt=""></a> [brandanpratt](https://github.com/brandanpratt)<br><sub>Brandan Pratt</sub> | **440** | 135 | 4d | +205% | 0 | 96 | · | ▅▅▄▃▂▃▂▁▄▅█▇ |
 | 6 | <a href="https://github.com/gtsbahamas"><img src="https://avatars.githubusercontent.com/u/164244816?s=48" width="24" height="24" alt=""></a> [gtsbahamas](https://github.com/gtsbahamas)<br><sub>Ty Wells</sub> | **424** | 493 | 33d | -10% | 0 | 6 | · | ▁▁▁▁▁▅▂█▅▃▃▇ |
 | 7 | <a href="https://github.com/ivoinestrachan"><img src="https://avatars.githubusercontent.com/u/70272280?s=48" width="24" height="24" alt=""></a> [ivoinestrachan](https://github.com/ivoinestrachan)<br><sub>Ivoine Strachan</sub> | **423** | 392 | 0d | -78% | 0 | 66 | · | ▁▁▁▃▅█▃▂▃▁▁▁ |

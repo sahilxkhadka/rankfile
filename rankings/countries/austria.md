@@ -2,7 +2,7 @@
 
 100 ranked out of 42,368 developers who list Austria on GitHub. Entry needs about 379 followers. Updated 2026-12-25.
 
-2 of the 3 people checked so far published commits co-authored with Claude in the past year.
+3 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -11,7 +11,7 @@
 | 1 | <a href="https://github.com/mitsuhiko"><img src="https://avatars.githubusercontent.com/u/7396?s=48" width="24" height="24" alt=""></a> [mitsuhiko](https://github.com/mitsuhiko)<br><sub>Armin Ronacher</sub> | **941** | 10,335 | 370d | +219% | 30 | 26,955 | unclear | ▂▂▂▂▂▂▂▂▂▃█▂ |
 | 2 | <a href="https://github.com/nefarius"><img src="https://avatars.githubusercontent.com/u/286631?s=48" width="24" height="24" alt=""></a> [nefarius](https://github.com/nefarius)<br><sub>Benjamin Höglinger-Stelzer</sub> | **925** | 7,326 | 26d | +124% | 1 | 1,654 | 0 | ▁▂▂▂▂▂▂▂▅▃█▄ |
 | 3 | <a href="https://github.com/mrousavy"><img src="https://avatars.githubusercontent.com/u/15199031?s=48" width="24" height="24" alt=""></a> [mrousavy](https://github.com/mrousavy)<br><sub>Marc Rousavy</sub> | **911** | 3,333 | 10d | +412% | 193 | 5,336 | 2 <sub>0.1%</sub> | ▁▂▂▂▁▂▁▂▃▃▇█ |
-| 4 | <a href="https://github.com/mikepenz"><img src="https://avatars.githubusercontent.com/u/1476232?s=48" width="24" height="24" alt=""></a> [mikepenz](https://github.com/mikepenz)<br><sub>Mike Penz</sub> | **903** | 3,013 | 6d | +37% | 29 | 5,833 | · | ▁▂▂▄▃▃▃▄▅█▅▃ |
+| 4 | <a href="https://github.com/mikepenz"><img src="https://avatars.githubusercontent.com/u/1476232?s=48" width="24" height="24" alt=""></a> [mikepenz](https://github.com/mikepenz)<br><sub>Mike Penz</sub> | **903** | 3,013 | 6d | +37% | 29 | 5,833 | 435 <sub>15.9%</sub> | ▁▂▂▄▃▃▃▄▅█▅▃ |
 | 5 | <a href="https://github.com/martinus"><img src="https://avatars.githubusercontent.com/u/14386?s=48" width="24" height="24" alt=""></a> [martinus](https://github.com/martinus)<br><sub>Martin Leitner-Ankerl</sub> | **899** | 6,472 | 7d | +34% | 8 | 420 | · | ▁▁▂▁▁▁▄▅▆█▇▄ |
 | 6 | <a href="https://github.com/TkDodo"><img src="https://avatars.githubusercontent.com/u/1021430?s=48" width="24" height="24" alt=""></a> [TkDodo](https://github.com/TkDodo)<br><sub>Dominik Dorfmeister 🔮</sub> | **892** | 3,198 | 1d | +22% | 1,179 | 3,585 | · | ▄▆▇█▅▄▄▆▇▇█▆ |
 | 7 | <a href="https://github.com/odrobnik"><img src="https://avatars.githubusercontent.com/u/333270?s=48" width="24" height="24" alt=""></a> [odrobnik](https://github.com/odrobnik)<br><sub>Oliver Drobnik</sub> | **889** | 6,751 | 29d | +210% | 631 | 1,076 | · | ▂▄▄▃▅▅▂▂▄▄█▇ |
@@ -149,7 +149,8 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/mrousavy"><img src="https://avatars.githubusercontent.com/u/15199031?s=48" width="24" height="24" alt=""></a> [mrousavy](https://github.com/mrousavy)<br><sub>Marc Rousavy</sub> | **2 <sub>0.1%</sub>** | ▁▂▂▂▁▂▁▂▃▃▇█ |
+| 1 | <a href="https://github.com/mikepenz"><img src="https://avatars.githubusercontent.com/u/1476232?s=48" width="24" height="24" alt=""></a> [mikepenz](https://github.com/mikepenz)<br><sub>Mike Penz</sub> | **435 <sub>15.9%</sub>** | ▁▂▂▄▃▃▃▄▅█▅▃ |
+| 2 | <a href="https://github.com/mrousavy"><img src="https://avatars.githubusercontent.com/u/15199031?s=48" width="24" height="24" alt=""></a> [mrousavy](https://github.com/mrousavy)<br><sub>Marc Rousavy</sub> | **2 <sub>0.1%</sub>** | ▁▂▂▂▁▂▁▂▃▃▇█ |
 
 </details>
 

@@ -2,14 +2,16 @@
 
 102 ranked out of 40,267 developers who list Belgium on GitHub. Entry needs about 356 followers. Updated 2026-12-25.
 
+3 of the 4 people checked so far published commits co-authored with Claude in the past year.
+
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-| 1 | <a href="https://github.com/NielsRogge"><img src="https://avatars.githubusercontent.com/u/48327001?s=48" width="24" height="24" alt=""></a> [NielsRogge](https://github.com/NielsRogge) | **955** | 15,068 | 90d | +7% | 10 | 4,803 | · | ▃▄▄▄▄▄▄███▇▅ |
-| 2 | <a href="https://github.com/freekmurze"><img src="https://avatars.githubusercontent.com/u/483853?s=48" width="24" height="24" alt=""></a> [freekmurze](https://github.com/freekmurze)<br><sub>Freek Van der Herten</sub> | **935** | 11,767 | 26d | -4% | 201 | 5,298 | · | ▁▂▂▂▁▂▁▂█▄▃▅ |
-| 3 | <a href="https://github.com/snicoll"><img src="https://avatars.githubusercontent.com/u/490484?s=48" width="24" height="24" alt=""></a> [snicoll](https://github.com/snicoll)<br><sub>Stéphane Nicoll</sub> | **904** | 5,216 | 6d | +45% | 16 | 2,547 | · | ▂▃▄▅▂▃▆▄▄█▇▅ |
-| 4 | <a href="https://github.com/JoviDeCroock"><img src="https://avatars.githubusercontent.com/u/17125876?s=48" width="24" height="24" alt=""></a> [JoviDeCroock](https://github.com/JoviDeCroock)<br><sub>Jovi De Croock</sub> | **901** | 13,839 | 369d | +94% | 338 | 783 | · | ▁▂▃▃▂▃▄▄▄▆▅█ |
+| 1 | <a href="https://github.com/NielsRogge"><img src="https://avatars.githubusercontent.com/u/48327001?s=48" width="24" height="24" alt=""></a> [NielsRogge](https://github.com/NielsRogge) | **955** | 15,068 | 90d | +7% | 10 | 4,803 | 1,154 <sub>27.2%</sub> | ▃▄▄▄▄▄▄███▇▅ |
+| 2 | <a href="https://github.com/freekmurze"><img src="https://avatars.githubusercontent.com/u/483853?s=48" width="24" height="24" alt=""></a> [freekmurze](https://github.com/freekmurze)<br><sub>Freek Van der Herten</sub> | **935** | 11,767 | 26d | -4% | 201 | 5,298 | 3,679 <sub>33%</sub> | ▁▂▂▂▁▂▁▂█▄▃▅ |
+| 3 | <a href="https://github.com/snicoll"><img src="https://avatars.githubusercontent.com/u/490484?s=48" width="24" height="24" alt=""></a> [snicoll](https://github.com/snicoll)<br><sub>Stéphane Nicoll</sub> | **904** | 5,216 | 6d | +45% | 16 | 2,547 | 0 | ▂▃▄▅▂▃▆▄▄█▇▅ |
+| 4 | <a href="https://github.com/JoviDeCroock"><img src="https://avatars.githubusercontent.com/u/17125876?s=48" width="24" height="24" alt=""></a> [JoviDeCroock](https://github.com/JoviDeCroock)<br><sub>Jovi De Croock</sub> | **901** | 13,839 | 369d | +94% | 338 | 783 | 1,437 <sub>12.8%</sub> | ▁▂▃▃▂▃▄▄▄▆▅█ |
 | 5 | <a href="https://github.com/mariusandra"><img src="https://avatars.githubusercontent.com/u/53387?s=48" width="24" height="24" alt=""></a> [mariusandra](https://github.com/mariusandra)<br><sub>Marius Andra</sub> | **898** | 6,310 | 148d | +131% | 699 | 363 | · | ▁▂▂▂▂▂▂▃▅▄█▆ |
 | 6 | <a href="https://github.com/maleadt"><img src="https://avatars.githubusercontent.com/u/383068?s=48" width="24" height="24" alt=""></a> [maleadt](https://github.com/maleadt)<br><sub>Tim Besard</sub> | **895** | 12,278 | 40d | +244% | 466 | 700 | · | ▂▂▂▃▂▃▂▂▄█▇▅ |
 | 7 | <a href="https://github.com/JanDeDobbeleer"><img src="https://avatars.githubusercontent.com/u/2492783?s=48" width="24" height="24" alt=""></a> [JanDeDobbeleer](https://github.com/JanDeDobbeleer)<br><sub>Jan De Dobbeleer</sub> | **874** | 2,550 | 4d | +82% | 100 | 4,099 | · | ▂▂▂▄▂▂▄▂▂▂█▁ |
@@ -147,7 +149,11 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/freekmurze"><img src="https://avatars.githubusercontent.com/u/483853?s=48" width="24" height="24" alt=""></a> [freekmurze](https://github.com/freekmurze)<br><sub>Freek Van der Herten</sub> | **3,679 <sub>33%</sub>** | ▁▂▂▂▁▂▁▂█▄▃▅ |
+| 2 | <a href="https://github.com/JoviDeCroock"><img src="https://avatars.githubusercontent.com/u/17125876?s=48" width="24" height="24" alt=""></a> [JoviDeCroock](https://github.com/JoviDeCroock)<br><sub>Jovi De Croock</sub> | **1,437 <sub>12.8%</sub>** | ▁▂▃▃▂▃▄▄▄▆▅█ |
+| 3 | <a href="https://github.com/NielsRogge"><img src="https://avatars.githubusercontent.com/u/48327001?s=48" width="24" height="24" alt=""></a> [NielsRogge](https://github.com/NielsRogge) | **1,154 <sub>27.2%</sub>** | ▃▄▄▄▄▄▄███▇▅ |
 
 </details>
 
