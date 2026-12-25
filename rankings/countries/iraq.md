@@ -2,7 +2,7 @@
 
 99 ranked out of 7,775 developers who list Iraq on GitHub. Entry needs about 57 followers. Updated 2026-12-25.
 
-4 of the 10 people checked so far published commits co-authored with Claude in the past year.
+5 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/ZainabAlnajjar"><img src="https://avatars.githubusercontent.com/u/157504076?s=48" width="24" height="24" alt=""></a> [ZainabAlnajjar](https://github.com/ZainabAlnajjar)<br><sub>Zainab Alnajjar</sub> | **590** | 171 | 0d | +6% | 44 | 58 | 0 | ▇█▅▅▄▃▃▂▄▄▃▃ |
 | 9 | <a href="https://github.com/munafio"><img src="https://avatars.githubusercontent.com/u/20261627?s=48" width="24" height="24" alt=""></a> [munafio](https://github.com/munafio)<br><sub>Munaf A. Mahdi</sub> | **572** | 67 | 18d | -2% | 0 | 411 | 0 | ▆▇▇▇▅█▇▆▇▇█▆ |
 | 10 | <a href="https://github.com/devmuaz"><img src="https://avatars.githubusercontent.com/u/17835497?s=48" width="24" height="24" alt=""></a> [devmuaz](https://github.com/devmuaz)<br><sub>AbdulMuaz Aqeel</sub> | **536** | 514 | 0d | +153% | 0 | 322 | 0 | ▂▂▁█▆▁▁▂▄▄▄▂ |
-| 11 | <a href="https://github.com/broosk1993"><img src="https://avatars.githubusercontent.com/u/5348148?s=48" width="24" height="24" alt=""></a> [broosk1993](https://github.com/broosk1993)<br><sub>Brusk Awat</sub> | **526** | 27 | 6d | +82% | 6 | 148 | · | ▁▂▁▂▃▂▂▂▂█▅▇ |
+| 11 | <a href="https://github.com/broosk1993"><img src="https://avatars.githubusercontent.com/u/5348148?s=48" width="24" height="24" alt=""></a> [broosk1993](https://github.com/broosk1993)<br><sub>Brusk Awat</sub> | **526** | 27 | 6d | +82% | 6 | 148 | 11 <sub>61.1%</sub> | ▁▂▁▂▃▂▂▂▂█▅▇ |
 | 12 | <a href="https://github.com/dashty94"><img src="https://avatars.githubusercontent.com/u/25871642?s=48" width="24" height="24" alt=""></a> [dashty94](https://github.com/dashty94)<br><sub>Dashty Frya</sub> | **525** | 46 | 7d | +13% | 0 | 89 | · | ▄▅▄▅▅▆▅▆▄▇█▆ |
 | 13 | <a href="https://github.com/kosratdev"><img src="https://avatars.githubusercontent.com/u/10336475?s=48" width="24" height="24" alt=""></a> [kosratdev](https://github.com/kosratdev)<br><sub>Kosrat Ahmed</sub> | **520** | 17 | 14d | -5% | 0 | 170 | · | ▂▅▃▄▄▆▄▃▃▃▄█ |
 | 14 | <a href="https://github.com/RawandDev"><img src="https://avatars.githubusercontent.com/u/82733587?s=48" width="24" height="24" alt=""></a> [RawandDev](https://github.com/RawandDev)<br><sub>Rawand</sub> | **513** | 13 | 5d | +10% | 0 | 89 | · | ▅▆▄▇▄▃▅▅█▅█▄ |
@@ -150,8 +150,9 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/itsmbaqer"><img src="https://avatars.githubusercontent.com/u/29139715?s=48" width="24" height="24" alt=""></a> [itsmbaqer](https://github.com/itsmbaqer)<br><sub>Muhammed Baqer Ahmed </sub> | **75 <sub>37.3%</sub>** | ▂▁▁▁▁▂▂▂▂▄▄█ |
 | 2 | <a href="https://github.com/ultradevx"><img src="https://avatars.githubusercontent.com/u/77267002?s=48" width="24" height="24" alt=""></a> [ultradevx](https://github.com/ultradevx)<br><sub>Mohammed Khalid</sub> | **17 <sub>14.3%</sub>** | ▁▁▁▁▁▁▁▁▁▁▁█ |
-| 3 | <a href="https://github.com/Aziz-AXG"><img src="https://avatars.githubusercontent.com/u/74980212?s=48" width="24" height="24" alt=""></a> [Aziz-AXG](https://github.com/Aziz-AXG)<br><sub>Aziz falah</sub> | **6 <sub>16.7%</sub>** | ▂▃▃▃▃▄▄▃▄▂▅█ |
-| 4 | <a href="https://github.com/sajjad-salam"><img src="https://avatars.githubusercontent.com/u/110976991?s=48" width="24" height="24" alt=""></a> [sajjad-salam](https://github.com/sajjad-salam)<br><sub>sajjad&#95;salam</sub> | **5 <sub>3.4%</sub>** | ▄▅▂▄▁▁█▃▃▅▄▂ |
+| 3 | <a href="https://github.com/broosk1993"><img src="https://avatars.githubusercontent.com/u/5348148?s=48" width="24" height="24" alt=""></a> [broosk1993](https://github.com/broosk1993)<br><sub>Brusk Awat</sub> | **11 <sub>61.1%</sub>** | ▁▂▁▂▃▂▂▂▂█▅▇ |
+| 4 | <a href="https://github.com/Aziz-AXG"><img src="https://avatars.githubusercontent.com/u/74980212?s=48" width="24" height="24" alt=""></a> [Aziz-AXG](https://github.com/Aziz-AXG)<br><sub>Aziz falah</sub> | **6 <sub>16.7%</sub>** | ▂▃▃▃▃▄▄▃▄▂▅█ |
+| 5 | <a href="https://github.com/sajjad-salam"><img src="https://avatars.githubusercontent.com/u/110976991?s=48" width="24" height="24" alt=""></a> [sajjad-salam](https://github.com/sajjad-salam)<br><sub>sajjad&#95;salam</sub> | **5 <sub>3.4%</sub>** | ▄▅▂▄▁▁█▃▃▅▄▂ |
 
 </details>
 

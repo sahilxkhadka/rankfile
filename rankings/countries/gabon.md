@@ -2,7 +2,7 @@
 
 98 ranked out of 544 developers who list Gabon on GitHub. Entry needs about 3 followers. Updated 2026-12-25.
 
-5 of the 10 people checked so far published commits co-authored with Claude in the past year.
+5 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/stoneC0der"><img src="https://avatars.githubusercontent.com/u/11365636?s=48" width="24" height="24" alt=""></a> [stoneC0der](https://github.com/stoneC0der)<br><sub>Cedric Megnie N.</sub> | **414** | 49 | 4d | +155% | 0 | 32 | 0 | ▂▂▁▂▂▅▂▂▁▁█▆ |
 | 9 | <a href="https://github.com/glennNTM"><img src="https://avatars.githubusercontent.com/u/183907649?s=48" width="24" height="24" alt=""></a> [glennNTM](https://github.com/glennNTM)<br><sub>Glenn Ntoutoume</sub> | **409** | 362 | 0d | -16% | 0 | 8 | 13 <sub>4.4%</sub> | ▄▃▅▂▁██▄▁▅▄▂ |
 | 10 | <a href="https://github.com/MelSardes"><img src="https://avatars.githubusercontent.com/u/100629918?s=48" width="24" height="24" alt=""></a> [MelSardes](https://github.com/MelSardes)<br><sub>Mel Sardes</sub> | **376** | 98 | 0d | +2% | 0 | 50 | 0 | ▂▃▃▁▃█▂▁▁▅▂▂ |
-| 11 | <a href="https://github.com/Crazynotdev"><img src="https://avatars.githubusercontent.com/u/186198574?s=48" width="24" height="24" alt=""></a> [Crazynotdev](https://github.com/Crazynotdev)<br><sub>ZynXx</sub> | **357** | 697 | 0d | +25% | 0 | 16 | · | ▂▃█▃▃▄▂▁▁▁▂▁ |
+| 11 | <a href="https://github.com/Crazynotdev"><img src="https://avatars.githubusercontent.com/u/186198574?s=48" width="24" height="24" alt=""></a> [Crazynotdev](https://github.com/Crazynotdev)<br><sub>ZynXx</sub> | **357** | 697 | 0d | +25% | 0 | 16 | 0 | ▂▃█▃▃▄▂▁▁▁▂▁ |
 | 12 | <a href="https://github.com/Darys21"><img src="https://avatars.githubusercontent.com/u/128557939?s=48" width="24" height="24" alt=""></a> [Darys21](https://github.com/Darys21)<br><sub>Joan-Yves Darys ANGUILET</sub> | **341** | 343 | 0d | +318% | 2 | 24 | · | ▁▁▁▁▁▁▁▁▁▂▄█ |
 | 13 | <a href="https://github.com/MeylandMan"><img src="https://avatars.githubusercontent.com/u/125752061?s=48" width="24" height="24" alt=""></a> [MeylandMan](https://github.com/MeylandMan)<br><sub>M.Meyland</sub> | **329** | 274 | 0d | +300% | 0 | 7 | · | ▂▃▂▁▁▃▂▁▁▅█▁ |
 | 14 | <a href="https://github.com/waly2020"><img src="https://avatars.githubusercontent.com/u/73435658?s=48" width="24" height="24" alt=""></a> [waly2020](https://github.com/waly2020)<br><sub>waly le dev</sub> | **324** | 151 | 0d | -66% | 0 | 11 | · | ▃▁▁▁▁▅█▂▂▁▁▁ |

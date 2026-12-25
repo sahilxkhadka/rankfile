@@ -2,7 +2,7 @@
 
 100 ranked out of 102,226 developers who list Ukraine on GitHub. Entry needs about 395 followers. Updated 2026-12-25.
 
-5 of the 9 people checked so far published commits co-authored with Claude in the past year.
+5 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/Tyrrrz"><img src="https://avatars.githubusercontent.com/u/1935960?s=48" width="24" height="24" alt=""></a> [Tyrrrz](https://github.com/Tyrrrz)<br><sub>Oleksii Holub</sub> | **845** | 2,246 | 1d | +162% | 309 | 2,979 | 0 | ▁▁▄█▂▃▂▂▂▃▆▃ |
 | 8 | <a href="https://github.com/hebasto"><img src="https://avatars.githubusercontent.com/u/32963518?s=48" width="24" height="24" alt=""></a> [hebasto](https://github.com/hebasto)<br><sub>Hennadii Stepanov</sub> | **843** | 3,064 | 10d | +3% | 434 | 1,346 | unclear | ▆█▅▄▄▅▆▇▆▇█▆ |
 | 9 | <a href="https://github.com/makasim"><img src="https://avatars.githubusercontent.com/u/143206?s=48" width="24" height="24" alt=""></a> [makasim](https://github.com/makasim)<br><sub>Max Kotliar</sub> | **838** | 1,794 | 4d | -29% | 465 | 431 | 0 | ▄▆▄▇█▇▆▅▆▄▄▅ |
-| 10 | <a href="https://github.com/AChep"><img src="https://avatars.githubusercontent.com/u/990982?s=48" width="24" height="24" alt=""></a> [AChep](https://github.com/AChep)<br><sub>Artem Chepurnyi</sub> | **823** | 2,225 | 98d | +41% | 38 | 412 | · | ▃██▆▄▄▅▃▆▇▆▆ |
+| 10 | <a href="https://github.com/AChep"><img src="https://avatars.githubusercontent.com/u/990982?s=48" width="24" height="24" alt=""></a> [AChep](https://github.com/AChep)<br><sub>Artem Chepurnyi</sub> | **823** | 2,225 | 98d | +41% | 38 | 412 | 0 | ▃██▆▄▄▅▃▆▇▆▆ |
 | 11 | <a href="https://github.com/serhiy-storchaka"><img src="https://avatars.githubusercontent.com/u/3659035?s=48" width="24" height="24" alt=""></a> [serhiy-storchaka](https://github.com/serhiy-storchaka)<br><sub>Serhiy Storchaka</sub> | **822** | 3,004 | 15d | -41% | 531 | 589 | · | ▂▃▂▂▂▆█▄▄▂▁▂ |
 | 12 | <a href="https://github.com/DavertMik"><img src="https://avatars.githubusercontent.com/u/220264?s=48" width="24" height="24" alt=""></a> [DavertMik](https://github.com/DavertMik)<br><sub>Michael Bodnarchuk</sub> | **818** | 1,329 | 9d | +6% | 184 | 595 | · | ▁▂▂▃▄▅▄▃█▅▅▅ |
 | 13 | <a href="https://github.com/rashevskyv"><img src="https://avatars.githubusercontent.com/u/18294541?s=48" width="24" height="24" alt=""></a> [rashevskyv](https://github.com/rashevskyv)<br><sub>xHR</sub> | **817** | 5,153 | 86d | +103% | 0 | 524 | · | ▁▂▂▂▂▂▂▂▂█▄▂ |

@@ -2,7 +2,7 @@
 
 100 ranked out of 6,348 developers who list Cyprus on GitHub. Entry needs about 78 followers. Updated 2026-12-25.
 
-10 of the 10 people checked so far published commits co-authored with Claude in the past year.
+10 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/MakisChristou"><img src="https://avatars.githubusercontent.com/u/39631552?s=48" width="24" height="24" alt=""></a> [MakisChristou](https://github.com/MakisChristou)<br><sub>Makis Christou</sub> | **748** | 743 | 66d | -6% | 133 | 83 | 1 <sub>0.2%</sub> | ▁▁▁▂▃▅▂▂▂▂▅█ |
 | 9 | <a href="https://github.com/gosom"><img src="https://avatars.githubusercontent.com/u/454718?s=48" width="24" height="24" alt=""></a> [gosom](https://github.com/gosom)<br><sub>Georgios Komninos</sub> | **743** | 331 | 1d | +31% | 10 | 296 | unclear | ▄▇▄▄▆▇▄▆█▆█▇ |
 | 10 | <a href="https://github.com/ei-grad"><img src="https://avatars.githubusercontent.com/u/78607?s=48" width="24" height="24" alt=""></a> [ei-grad](https://github.com/ei-grad)<br><sub>Andrew Grigorev</sub> | **739** | 1,258 | 12d | -6% | 1 | 126 | 290 <sub>23.8%</sub> | ▁▁▂▃█▄▄▆▂▂▂▅ |
-| 11 | <a href="https://github.com/VISTALL"><img src="https://avatars.githubusercontent.com/u/542934?s=48" width="24" height="24" alt=""></a> [VISTALL](https://github.com/VISTALL)<br><sub>Valery Semenchuk</sub> | **738** | 4,710 | 28d | +27% | 1 | 125 | · | ▂▃▃▄▂▃▃▃▃▅█▆ |
+| 11 | <a href="https://github.com/VISTALL"><img src="https://avatars.githubusercontent.com/u/542934?s=48" width="24" height="24" alt=""></a> [VISTALL](https://github.com/VISTALL)<br><sub>Valery Semenchuk</sub> | **738** | 4,710 | 28d | +27% | 1 | 125 | 0 | ▂▃▃▄▂▃▃▃▃▅█▆ |
 | 12 | <a href="https://github.com/NicosNicolaou16"><img src="https://avatars.githubusercontent.com/u/59845938?s=48" width="24" height="24" alt=""></a> [NicosNicolaou16](https://github.com/NicosNicolaou16)<br><sub>Nicos Nicolaou</sub> | **732** | 4,630 | 2d | 0% | 0 | 219 | · | ▇▆▅▆▆▇▇▆█▇█▆ |
 | 13 | <a href="https://github.com/protesilaos"><img src="https://avatars.githubusercontent.com/u/12828033?s=48" width="24" height="24" alt=""></a> [protesilaos](https://github.com/protesilaos)<br><sub>Protesilaos</sub> | **732** | 3,977 | 2d | +11% | 0 | 1,396 | · | ▇▇▄▇▄▄▄▅█▇▇▄ |
 | 14 | <a href="https://github.com/alexmic"><img src="https://avatars.githubusercontent.com/u/333117?s=48" width="24" height="24" alt=""></a> [alexmic](https://github.com/alexmic)<br><sub>Alex Michael</sub> | **727** | 260 | 6d | +20% | 3 | 144 | · | ▁▅▅▃▃▄▅▃█▇▅▅ |

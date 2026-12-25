@@ -2,7 +2,7 @@
 
 100 ranked out of 60,740 developers who list Iran on GitHub. Entry needs about 591 followers. Updated 2026-12-25.
 
-1 of the 10 people checked so far published commits co-authored with Claude in the past year.
+1 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/YALDAKHOSHPEY"><img src="https://avatars.githubusercontent.com/u/165719263?s=48" width="24" height="24" alt=""></a> [YALDAKHOSHPEY](https://github.com/YALDAKHOSHPEY)<br><sub>YALDA KHOSHPEY</sub> | **676** | 945 | 172d | -17% | 0 | 1,103 | 0 | ▄▅▂▂▃▆▆██▇▇▄ |
 | 9 | <a href="https://github.com/ShekibHaidari"><img src="https://avatars.githubusercontent.com/u/152655078?s=48" width="24" height="24" alt=""></a> [ShekibHaidari](https://github.com/ShekibHaidari)<br><sub>Ahmad Shekib Haidari</sub> | **673** | 1,085 | 2d | -76% | 0 | 816 | 0 | ▅▆▆▇▅▇█▅▂▁▂▂ |
 | 10 | <a href="https://github.com/amir1376"><img src="https://avatars.githubusercontent.com/u/38394888?s=48" width="24" height="24" alt=""></a> [amir1376](https://github.com/amir1376)<br><sub>AmirHossein Abdolmotallebi</sub> | **645** | 543 | 0d | -41% | 24 | 1,126 | 0 | ▃▄▁▂▂█▄▄▃▃▂▂ |
-| 11 | <a href="https://github.com/VahidN"><img src="https://avatars.githubusercontent.com/u/766010?s=48" width="24" height="24" alt=""></a> [VahidN](https://github.com/VahidN)<br><sub>Vahid Nasiri</sub> | **629** | 717 | 0d | -47% | 1 | 1,185 | · | ▄▅▂▂█▅▆▄▄▂▃▂ |
+| 11 | <a href="https://github.com/VahidN"><img src="https://avatars.githubusercontent.com/u/766010?s=48" width="24" height="24" alt=""></a> [VahidN](https://github.com/VahidN)<br><sub>Vahid Nasiri</sub> | **629** | 717 | 0d | -47% | 1 | 1,185 | 0 | ▄▅▂▂█▅▆▄▄▂▃▂ |
 | 12 | <a href="https://github.com/junguler"><img src="https://avatars.githubusercontent.com/u/59083599?s=48" width="24" height="24" alt=""></a> [junguler](https://github.com/junguler)<br><sub>hossein s. borhani</sub> | **619** | 1,862 | 50d | +49% | 0 | 908 | · | ▃▂▁▂▂▃▄▄▄▆██ |
 | 13 | <a href="https://github.com/SoheilGtex"><img src="https://avatars.githubusercontent.com/u/95968394?s=48" width="24" height="24" alt=""></a> [SoheilGtex](https://github.com/SoheilGtex)<br><sub>Soheil Salmani</sub> | **612** | 550 | 15d | -3% | 46 | 1,527 | · | ▁▁▁▁▁▁█▂▅▆▃▄ |
 | 14 | <a href="https://github.com/armin-panahi"><img src="https://avatars.githubusercontent.com/u/208812309?s=48" width="24" height="24" alt=""></a> [armin-panahi](https://github.com/armin-panahi)<br><sub>𝗔𝗥𝗠𝗜𝗡 𝗣𝗔𝗡𝗔𝗛𝗜</sub> | **598** | 1,155 | 0d | +71% | 12 | 1,207 | · | ▁▁▁▁▁▅█▂▂▄▆█ |

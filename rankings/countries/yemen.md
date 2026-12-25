@@ -2,7 +2,7 @@
 
 99 ranked out of 3,578 developers who list Yemen on GitHub. Entry needs about 36 followers. Updated 2026-12-25.
 
-3 of the 9 people checked so far published commits co-authored with Claude in the past year.
+4 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/WatheqAlshowaiter"><img src="https://avatars.githubusercontent.com/u/24838274?s=48" width="24" height="24" alt=""></a> [WatheqAlshowaiter](https://github.com/WatheqAlshowaiter)<br><sub>Watheq Alshowaiter</sub> | **652** | 194 | 12d | +110% | 1 | 409 | 2 <sub>1.5%</sub> | ▂▂▂▄▄▂▃▃▄▇█▅ |
 | 8 | <a href="https://github.com/w3ntao"><img src="https://avatars.githubusercontent.com/u/6308795?s=48" width="24" height="24" alt=""></a> [w3ntao](https://github.com/w3ntao)<br><sub>Wentao Liu</sub> | **647** | 1,508 | 5d | -47% | 0 | 39 | 0 | ▂▂▂▂▂▂▄█▇▂▄▄ |
 | 9 | <a href="https://github.com/aymanalhattami"><img src="https://avatars.githubusercontent.com/u/34315778?s=48" width="24" height="24" alt=""></a> [aymanalhattami](https://github.com/aymanalhattami)<br><sub>Ayman Alhattami</sub> | **646** | 104 | 2d | +4% | 5 | 132 | 0 | ▆█▅▆▃▄▃▄▅▄▇▃ |
-| 10 | <a href="https://github.com/MokarmDev"><img src="https://avatars.githubusercontent.com/u/139019058?s=48" width="24" height="24" alt=""></a> [MokarmDev](https://github.com/MokarmDev)<br><sub>Mokarm Mohammed</sub> | **621** | 289 | 0d | +14% | 0 | 47 | · | ▂▂▂▂▂▃▁▄▄▄█▃ |
+| 10 | <a href="https://github.com/MokarmDev"><img src="https://avatars.githubusercontent.com/u/139019058?s=48" width="24" height="24" alt=""></a> [MokarmDev](https://github.com/MokarmDev)<br><sub>Mokarm Mohammed</sub> | **621** | 289 | 0d | +14% | 0 | 47 | 9 <sub>1.9%</sub> | ▂▂▂▂▂▃▁▄▄▄█▃ |
 | 11 | <a href="https://github.com/AhmadHRai"><img src="https://avatars.githubusercontent.com/u/72130324?s=48" width="24" height="24" alt=""></a> [AhmadHRai](https://github.com/AhmadHRai)<br><sub>Ahmad Alrai</sub> | **613** | 546 | 0d | +72% | 0 | 411 | · | ▃▃▂▂▃▃▃▄▅▅██ |
 | 12 | <a href="https://github.com/moatasem-alhilali"><img src="https://avatars.githubusercontent.com/u/102373038?s=48" width="24" height="24" alt=""></a> [moatasem-alhilali](https://github.com/moatasem-alhilali)<br><sub>Moatasem Alhilali</sub> | **605** | 435 | 0d | -9% | 0 | 40 | · | ▄▅▂▄▄▅▅▇█▅▇▂ |
 | 13 | <a href="https://github.com/ZikaZaki"><img src="https://avatars.githubusercontent.com/u/101884291?s=48" width="24" height="24" alt=""></a> [ZikaZaki](https://github.com/ZikaZaki)<br><sub>Zakariya Al-Khamisi</sub> | **604** | 242 | 31d | +321% | 0 | 47 | · | ▁▁▁▁▂▁▁▁▁▂▄█ |
@@ -148,9 +148,10 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/ahmed-aleryani"><img src="https://avatars.githubusercontent.com/u/14792877?s=48" width="24" height="24" alt=""></a> [ahmed-aleryani](https://github.com/ahmed-aleryani)<br><sub>Ahmed Aleryani</sub> | **4 <sub>3%</sub>** | ▁▂▂▂▂▃▂▁▂▂▃█ |
-| 2 | <a href="https://github.com/WatheqAlshowaiter"><img src="https://avatars.githubusercontent.com/u/24838274?s=48" width="24" height="24" alt=""></a> [WatheqAlshowaiter](https://github.com/WatheqAlshowaiter)<br><sub>Watheq Alshowaiter</sub> | **2 <sub>1.5%</sub>** | ▂▂▂▄▄▂▃▃▄▇█▅ |
-| 3 | <a href="https://github.com/hetari"><img src="https://avatars.githubusercontent.com/u/108173819?s=48" width="24" height="24" alt=""></a> [hetari](https://github.com/hetari)<br><sub>Ebraheem Alhetari</sub> | **1 <sub>0.1%</sub>** | ▇▅▄▅▄▄▄▄▇▆▆█ |
+| 1 | <a href="https://github.com/MokarmDev"><img src="https://avatars.githubusercontent.com/u/139019058?s=48" width="24" height="24" alt=""></a> [MokarmDev](https://github.com/MokarmDev)<br><sub>Mokarm Mohammed</sub> | **9 <sub>1.9%</sub>** | ▂▂▂▂▂▃▁▄▄▄█▃ |
+| 2 | <a href="https://github.com/ahmed-aleryani"><img src="https://avatars.githubusercontent.com/u/14792877?s=48" width="24" height="24" alt=""></a> [ahmed-aleryani](https://github.com/ahmed-aleryani)<br><sub>Ahmed Aleryani</sub> | **4 <sub>3%</sub>** | ▁▂▂▂▂▃▂▁▂▂▃█ |
+| 3 | <a href="https://github.com/WatheqAlshowaiter"><img src="https://avatars.githubusercontent.com/u/24838274?s=48" width="24" height="24" alt=""></a> [WatheqAlshowaiter](https://github.com/WatheqAlshowaiter)<br><sub>Watheq Alshowaiter</sub> | **2 <sub>1.5%</sub>** | ▂▂▂▄▄▂▃▃▄▇█▅ |
+| 4 | <a href="https://github.com/hetari"><img src="https://avatars.githubusercontent.com/u/108173819?s=48" width="24" height="24" alt=""></a> [hetari](https://github.com/hetari)<br><sub>Ebraheem Alhetari</sub> | **1 <sub>0.1%</sub>** | ▇▅▄▅▄▄▄▄▇▆▆█ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 100 ranked out of 8,295 developers who list Tanzania on GitHub. Entry needs about 71 followers. Updated 2026-12-25.
 
-3 of the 9 people checked so far published commits co-authored with Claude in the past year.
+4 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/neicore"><img src="https://avatars.githubusercontent.com/u/28825727?s=48" width="24" height="24" alt=""></a> [neicore](https://github.com/neicore) | **671** | 504 | 0d | +12% | 9 | 142 | 0 | ▁▂▂▃▂▂▂▂▃▂█▂ |
 | 8 | <a href="https://github.com/APKnation"><img src="https://avatars.githubusercontent.com/u/189861655?s=48" width="24" height="24" alt=""></a> [APKnation](https://github.com/APKnation)<br><sub>apknation</sub> | **658** | 3,359 | 298d | 0% | 1 | 117 | 0 | ▁▁▄█▄█▇▆█▇▆▄ |
 | 9 | <a href="https://github.com/nassdaq"><img src="https://avatars.githubusercontent.com/u/130301357?s=48" width="24" height="24" alt=""></a> [nassdaq](https://github.com/nassdaq)<br><sub>Suleiman Nassdaq</sub> | **654** | 681 | 2d | -3% | 2 | 197 | 125 <sub>19%</sub> | ▂▅▅▅█▇▅▇▆▆▇▃ |
-| 10 | <a href="https://github.com/eddiegulay"><img src="https://avatars.githubusercontent.com/u/88213379?s=48" width="24" height="24" alt=""></a> [eddiegulay](https://github.com/eddiegulay)<br><sub>Eddie Gulay</sub> | **653** | 348 | 33d | -5% | 3 | 77 | · | ▂▂▂▁▃▃▇█▅▃▅▄ |
+| 10 | <a href="https://github.com/eddiegulay"><img src="https://avatars.githubusercontent.com/u/88213379?s=48" width="24" height="24" alt=""></a> [eddiegulay](https://github.com/eddiegulay)<br><sub>Eddie Gulay</sub> | **653** | 348 | 33d | -5% | 3 | 77 | 16 <sub>5.2%</sub> | ▂▂▂▁▃▃▇█▅▃▅▄ |
 | 11 | <a href="https://github.com/fredygerman"><img src="https://avatars.githubusercontent.com/u/26197540?s=48" width="24" height="24" alt=""></a> [fredygerman](https://github.com/fredygerman)<br><sub>Fredy Mgimba</sub> | **646** | 357 | 9d | 0% | 3 | 124 | · | ▁▁▁▁▂▄▅▄▄█▇▄ |
 | 12 | <a href="https://github.com/gilbertmunuotz"><img src="https://avatars.githubusercontent.com/u/128461895?s=48" width="24" height="24" alt=""></a> [gilbertmunuotz](https://github.com/gilbertmunuotz)<br><sub>Gilbert Munuo</sub> | **645** | 366 | 0d | +149% | 0 | 247 | · | ▁▂█▆▄▄▁▂▂▃▄▃ |
 | 13 | <a href="https://github.com/chaliiwaui"><img src="https://avatars.githubusercontent.com/u/22730819?s=48" width="24" height="24" alt=""></a> [chaliiwaui](https://github.com/chaliiwaui)<br><sub>Chalii wa UI</sub> | **614** | 338 | 2d | +24% | 0 | 91 | · | ▂▃▂▁▂▂▁▂▄▁█▂ |
@@ -151,6 +151,7 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/nassdaq"><img src="https://avatars.githubusercontent.com/u/130301357?s=48" width="24" height="24" alt=""></a> [nassdaq](https://github.com/nassdaq)<br><sub>Suleiman Nassdaq</sub> | **125 <sub>19%</sub>** | ▂▅▅▅█▇▅▇▆▆▇▃ |
 | 2 | <a href="https://github.com/nnkogift"><img src="https://avatars.githubusercontent.com/u/30342309?s=48" width="24" height="24" alt=""></a> [nnkogift](https://github.com/nnkogift)<br><sub>Gift Nnko</sub> | **57 <sub>19.3%</sub>** | ▃▄▃█▇▄▆▄▅▃▂▃ |
+| 3 | <a href="https://github.com/eddiegulay"><img src="https://avatars.githubusercontent.com/u/88213379?s=48" width="24" height="24" alt=""></a> [eddiegulay](https://github.com/eddiegulay)<br><sub>Eddie Gulay</sub> | **16 <sub>5.2%</sub>** | ▂▂▂▁▃▃▇█▅▃▅▄ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 100 ranked out of 138,639 developers who list Türkiye on GitHub. Entry needs about 771 followers. Updated 2026-12-25.
 
-8 of the 9 people checked so far published commits co-authored with Claude in the past year.
+8 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/fcakyon"><img src="https://avatars.githubusercontent.com/u/34196005?s=48" width="24" height="24" alt=""></a> [fcakyon](https://github.com/fcakyon)<br><sub>fatih akyon</sub> | **861** | 1,893 | 124d | +16% | 50 | 836 | 2 <sub>0.1%</sub> | ▁▂▂▂▂▂▂▃▄▃█▇ |
 | 8 | <a href="https://github.com/buraksenyurt"><img src="https://avatars.githubusercontent.com/u/2705782?s=48" width="24" height="24" alt=""></a> [buraksenyurt](https://github.com/buraksenyurt)<br><sub>Burak Selim Senyurt</sub> | **826** | 1,937 | 1d | +156% | 210 | 2,464 | 156 <sub>9.4%</sub> | ▂▄▄▅▄▃▁▃▅▄█▅ |
 | 9 | <a href="https://github.com/saadeghi"><img src="https://avatars.githubusercontent.com/u/7342023?s=48" width="24" height="24" alt=""></a> [saadeghi](https://github.com/saadeghi)<br><sub>Pouya Saadeghi</sub> | **824** | 1,951 | 14d | -64% | 16 | 3,505 | 1 <sub>0.1%</sub> | ▃▃▃▄▃▅█▇▅▃▃▂ |
-| 10 | <a href="https://github.com/bahattinyunus"><img src="https://avatars.githubusercontent.com/u/83650878?s=48" width="24" height="24" alt=""></a> [bahattinyunus](https://github.com/bahattinyunus)<br><sub>Bahattin Yunus ÇETİN</sub> | **819** | 6,415 | 23d | +203% | 1 | 10,047 | · | ▂▁▁▂▂▁▁▁▁▁▁█ |
+| 10 | <a href="https://github.com/bahattinyunus"><img src="https://avatars.githubusercontent.com/u/83650878?s=48" width="24" height="24" alt=""></a> [bahattinyunus](https://github.com/bahattinyunus)<br><sub>Bahattin Yunus ÇETİN</sub> | **819** | 6,415 | 23d | +203% | 1 | 10,047 | 0 | ▂▁▁▂▂▁▁▁▁▁▁█ |
 | 11 | <a href="https://github.com/VB10"><img src="https://avatars.githubusercontent.com/u/17102578?s=48" width="24" height="24" alt=""></a> [VB10](https://github.com/VB10)<br><sub>Veli Bacik</sub> | **812** | 617 | 5d | +24% | 64 | 3,427 | · | ▂▃▃▂▂▂▂▃▃▅█▅ |
 | 12 | <a href="https://github.com/FurkanGozukara"><img src="https://avatars.githubusercontent.com/u/19240467?s=48" width="24" height="24" alt=""></a> [FurkanGozukara](https://github.com/FurkanGozukara)<br><sub>Furkan Gözükara</sub> | **794** | 1,749 | 8d | +78% | 0 | 1,259 | · | ▃▃▂▃▂▂▃▄▅▇█▇ |
 | 13 | <a href="https://github.com/hmert"><img src="https://avatars.githubusercontent.com/u/182906?s=48" width="24" height="24" alt=""></a> [hmert](https://github.com/hmert)<br><sub>Hüseyin Mert</sub> | **770** | 877 | 132d | 0% | 33 | 1,777 | · | ▃▂▂▂▂▃▄▂▃▇█▆ |

@@ -2,7 +2,7 @@
 
 97 ranked out of 2,711 developers who list Cuba on GitHub. Entry needs about 24 followers. Updated 2026-12-25.
 
-3 of the 10 people checked so far published commits co-authored with Claude in the past year.
+3 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/markospy"><img src="https://avatars.githubusercontent.com/u/106089823?s=48" width="24" height="24" alt=""></a> [markospy](https://github.com/markospy)<br><sub>Marcos Avila</sub> | **638** | 125 | 11d | +11% | 29 | 65 | 1 <sub>3.3%</sub> | ▂▃▂▃▃▇▅▂▆▄▄█ |
 | 9 | <a href="https://github.com/saulin18"><img src="https://avatars.githubusercontent.com/u/148368921?s=48" width="24" height="24" alt=""></a> [saulin18](https://github.com/saulin18)<br><sub>Saúl Sondón</sub> | **629** | 187 | 3d | -49% | 0 | 101 | 0 | ▄▅▅▄▅▇▃▇█▃▃▃ |
 | 10 | <a href="https://github.com/yudivian"><img src="https://avatars.githubusercontent.com/u/5324359?s=48" width="24" height="24" alt=""></a> [yudivian](https://github.com/yudivian)<br><sub>Yudivián Almeida Cruz</sub> | **605** | 868 | 0d | +68% | 0 | 117 | 0 | ▃▂▂▃▂▁▁▁██▃▄ |
-| 11 | <a href="https://github.com/brianpl990227"><img src="https://avatars.githubusercontent.com/u/42151736?s=48" width="24" height="24" alt=""></a> [brianpl990227](https://github.com/brianpl990227)<br><sub>Brian Pérez López</sub> | **571** | 53 | 5d | +99% | 4 | 29 | · | ▃▄▃▄▂▂▃▃▄▆▇█ |
+| 11 | <a href="https://github.com/brianpl990227"><img src="https://avatars.githubusercontent.com/u/42151736?s=48" width="24" height="24" alt=""></a> [brianpl990227](https://github.com/brianpl990227)<br><sub>Brian Pérez López</sub> | **571** | 53 | 5d | +99% | 4 | 29 | 0 | ▃▄▃▄▂▂▃▃▄▆▇█ |
 | 12 | <a href="https://github.com/PushoDev"><img src="https://avatars.githubusercontent.com/u/130678121?s=48" width="24" height="24" alt=""></a> [PushoDev](https://github.com/PushoDev)<br><sub>Luis A. Guisado</sub> | **570** | 169 | 2d | -4% | 0 | 135 | · | ▃▄▃▄▅▅▄█▆▇▆▂ |
 | 13 | <a href="https://github.com/blacknoize404"><img src="https://avatars.githubusercontent.com/u/43705332?s=48" width="24" height="24" alt=""></a> [blacknoize404](https://github.com/blacknoize404)<br><sub>Barnés</sub> | **556** | 874 | 9d | +140% | 1 | 70 | · | ▂▁▁▁▁▃▁▂▂▇█▃ |
 | 14 | <a href="https://github.com/Chichimokers"><img src="https://avatars.githubusercontent.com/u/87203631?s=48" width="24" height="24" alt=""></a> [Chichimokers](https://github.com/Chichimokers)<br><sub>Ernesto Rodriguez Castillo</sub> | **534** | 1,460 | 0d | +24% | 0 | 31 | · | ▂▆▂▅▂▃▆▂▂█▃▃ |

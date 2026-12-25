@@ -2,7 +2,7 @@
 
 100 ranked out of 5,023 developers who list Zimbabwe on GitHub. Entry needs about 35 followers. Updated 2026-12-25.
 
-9 of the 9 people checked so far published commits co-authored with Claude in the past year.
+9 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/fariraimasocha"><img src="https://avatars.githubusercontent.com/u/114150009?s=48" width="24" height="24" alt=""></a> [fariraimasocha](https://github.com/fariraimasocha)<br><sub>Farirai Masocha</sub> | **732** | 948 | 6d | -7% | 1 | 99 | 377 <sub>56.9%</sub> | ▇▆█▇▅▃▃▃▄▃▄▃ |
 | 8 | <a href="https://github.com/sehmaluva"><img src="https://avatars.githubusercontent.com/u/136622726?s=48" width="24" height="24" alt=""></a> [sehmaluva](https://github.com/sehmaluva)<br><sub>Malvin T. Machingura</sub> | **724** | 921 | 3d | +31% | 189 | 1,304 | 1 <sub>0.2%</sub> | ▃▅▅█▄▅▃▃▅▅▆▄ |
 | 9 | <a href="https://github.com/phoscoder"><img src="https://avatars.githubusercontent.com/u/42911769?s=48" width="24" height="24" alt=""></a> [phoscoder](https://github.com/phoscoder)<br><sub>Victor Phos</sub> | **707** | 920 | 13d | +1% | 0 | 59 | 30 <sub>3.9%</sub> | ▄▄▂▃▂▄▄▄▇██▆ |
-| 10 | <a href="https://github.com/DonnC"><img src="https://avatars.githubusercontent.com/u/47761288?s=48" width="24" height="24" alt=""></a> [DonnC](https://github.com/DonnC)<br><sub>Donald Chinhuru</sub> | **688** | 1,236 | 0d | +438% | 0 | 168 | · | ▁▂▃▂▂▂▂▁▁▂█▅ |
+| 10 | <a href="https://github.com/DonnC"><img src="https://avatars.githubusercontent.com/u/47761288?s=48" width="24" height="24" alt=""></a> [DonnC](https://github.com/DonnC)<br><sub>Donald Chinhuru</sub> | **688** | 1,236 | 0d | +438% | 0 | 168 | 0 | ▁▂▃▂▂▂▂▁▁▂█▅ |
 | 11 | <a href="https://github.com/farmhutsoftwareteam"><img src="https://avatars.githubusercontent.com/u/108745208?s=48" width="24" height="24" alt=""></a> [farmhutsoftwareteam](https://github.com/farmhutsoftwareteam)<br><sub>Munyaradzi Makosa</sub> | **688** | 646 | 4d | -5% | 0 | 46 | · | ▁▂▂▂▃▄▃▄▅▆██ |
 | 12 | <a href="https://github.com/xeroxzen"><img src="https://avatars.githubusercontent.com/u/40607507?s=48" width="24" height="24" alt=""></a> [xeroxzen](https://github.com/xeroxzen)<br><sub>Andile Jaden Mbele</sub> | **687** | 516 | 0d | -8% | 0 | 96 | · | ▅▇▅▅▄█▆▇▄▃█▅ |
 | 13 | <a href="https://github.com/mrfr8nk"><img src="https://avatars.githubusercontent.com/u/206129473?s=48" width="24" height="24" alt=""></a> [mrfr8nk](https://github.com/mrfr8nk)<br><sub>𝐃𝐀𝐑𝐑𝐄𝐋𝐋 𝐌𝐔𝐂𝐇𝐄𝐑𝐈 ⚡</sub> | **621** | 4,421 | 10d | -29% | 0 | 626 | · | ▁▁▁▂▃▄█▂▁▁▃▁ |

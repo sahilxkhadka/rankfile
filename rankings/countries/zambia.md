@@ -2,7 +2,7 @@
 
 100 ranked out of 3,799 developers who list Zambia on GitHub. Entry needs about 42 followers. Updated 2026-12-25.
 
-6 of the 9 people checked so far published commits co-authored with Claude in the past year.
+6 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/blessedjasonmwanza"><img src="https://avatars.githubusercontent.com/u/35315311?s=48" width="24" height="24" alt=""></a> [blessedjasonmwanza](https://github.com/blessedjasonmwanza)<br><sub>Blessed Jason Mwanza</sub> | **607** | 279 | 4d | +37% | 0 | 105 | 0 | ▂▂▃▃▁▃▂▃▃▃▅█ |
 | 8 | <a href="https://github.com/ElijahMwambazi"><img src="https://avatars.githubusercontent.com/u/62639996?s=48" width="24" height="24" alt=""></a> [ElijahMwambazi](https://github.com/ElijahMwambazi)<br><sub>Elijahhhh</sub> | **573** | 864 | 2d | +138% | 0 | 127 | 146 <sub>19.3%</sub> | ▁▁▁▅▃▁▃▁▃▃█▅ |
 | 9 | <a href="https://github.com/Mwapsam"><img src="https://avatars.githubusercontent.com/u/43408618?s=48" width="24" height="24" alt=""></a> [Mwapsam](https://github.com/Mwapsam)<br><sub>Samuel Chimfwembe</sub> | **556** | 219 | 3d | +16% | 0 | 52 | 7 <sub>3.6%</sub> | ▁▁▁▁▁▃▆▃█▆▆▄ |
-| 10 | <a href="https://github.com/ritchiemwewa"><img src="https://avatars.githubusercontent.com/u/74001397?s=48" width="24" height="24" alt=""></a> [ritchiemwewa](https://github.com/ritchiemwewa)<br><sub>Ritchie Mwewa</sub> | **553** | 663 | 0d | -13% | 0 | 311 | · | ▆█▃▂▁▂▂▂▂▂▁▃ |
+| 10 | <a href="https://github.com/ritchiemwewa"><img src="https://avatars.githubusercontent.com/u/74001397?s=48" width="24" height="24" alt=""></a> [ritchiemwewa](https://github.com/ritchiemwewa)<br><sub>Ritchie Mwewa</sub> | **553** | 663 | 0d | -13% | 0 | 311 | 0 | ▆█▃▂▁▂▂▂▂▂▁▃ |
 | 11 | <a href="https://github.com/AaronMk44"><img src="https://avatars.githubusercontent.com/u/77462566?s=48" width="24" height="24" alt=""></a> [AaronMk44](https://github.com/AaronMk44)<br><sub>Aaron Mkandawire</sub> | **538** | 486 | 0d | +50% | 0 | 51 | · | ▁▂▂▂▂▄▂▁▄▃█▄ |
 | 12 | <a href="https://github.com/kondwani0099"><img src="https://avatars.githubusercontent.com/u/101860589?s=48" width="24" height="24" alt=""></a> [kondwani0099](https://github.com/kondwani0099)<br><sub>Kondwani Nyirenda</sub> | **526** | 77 | 10d | +148% | 0 | 61 | · | ▂▂▂▃▂▃▂▃▄▄▆█ |
 | 13 | <a href="https://github.com/chandachewe10"><img src="https://avatars.githubusercontent.com/u/82529756?s=48" width="24" height="24" alt=""></a> [chandachewe10](https://github.com/chandachewe10)<br><sub>Chanda Chewe</sub> | **525** | 394 | 0d | -55% | 0 | 74 | · | ▆▆▄▁▁█▇▄▄▂▂▃ |

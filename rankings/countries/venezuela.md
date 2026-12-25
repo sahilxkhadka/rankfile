@@ -2,7 +2,7 @@
 
 100 ranked out of 17,552 developers who list Venezuela on GitHub. Entry needs about 63 followers. Updated 2026-12-25.
 
-4 of the 9 people checked so far published commits co-authored with Claude in the past year.
+5 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/jlcarrascof"><img src="https://avatars.githubusercontent.com/u/86327867?s=48" width="24" height="24" alt=""></a> [jlcarrascof](https://github.com/jlcarrascof)<br><sub>Javier Jesus Martínez Fariñas</sub> | **768** | 3,326 | 0d | +92% | 0 | 186 | 273 <sub>9.3%</sub> | █▇▆▅▃▄▃▄▂█▆▄ |
 | 8 | <a href="https://github.com/DtxdF"><img src="https://avatars.githubusercontent.com/u/40880686?s=48" width="24" height="24" alt=""></a> [DtxdF](https://github.com/DtxdF) | **747** | 3,967 | 0d | +3% | 3 | 97 | 0 | ▃█▄▄▂▃▄▆▃▆▅▃ |
 | 9 | <a href="https://github.com/maxsteeel"><img src="https://avatars.githubusercontent.com/u/109047395?s=48" width="24" height="24" alt=""></a> [maxsteeel](https://github.com/maxsteeel)<br><sub>Max</sub> | **727** | 1,092 | 0d | +2% | 3 | 128 | 0 | ▃▂█▇▄▂▂▃▅▃▃▂ |
-| 10 | <a href="https://github.com/asdrubalivan"><img src="https://avatars.githubusercontent.com/u/1117046?s=48" width="24" height="24" alt=""></a> [asdrubalivan](https://github.com/asdrubalivan)<br><sub>Asdrúbal Iván Suárez Rivera</sub> | **695** | 454 | 1d | +23% | 8 | 80 | · | ▄█▃▃▃▇▂▄▅▅█▂ |
+| 10 | <a href="https://github.com/asdrubalivan"><img src="https://avatars.githubusercontent.com/u/1117046?s=48" width="24" height="24" alt=""></a> [asdrubalivan](https://github.com/asdrubalivan)<br><sub>Asdrúbal Iván Suárez Rivera</sub> | **695** | 454 | 1d | +23% | 8 | 80 | 164 <sub>64.6%</sub> | ▄█▃▃▃▇▂▄▅▅█▂ |
 | 11 | <a href="https://github.com/mardous"><img src="https://avatars.githubusercontent.com/u/37917778?s=48" width="24" height="24" alt=""></a> [mardous](https://github.com/mardous)<br><sub>Christian</sub> | **663** | 922 | 1d | -66% | 10 | 172 | · | ▆▄▄▅█▅▄▅▆▂▁▂ |
 | 12 | <a href="https://github.com/wilsenhc"><img src="https://avatars.githubusercontent.com/u/13445515?s=48" width="24" height="24" alt=""></a> [wilsenhc](https://github.com/wilsenhc)<br><sub>Wilsen Hernández</sub> | **658** | 512 | 0d | +8% | 2 | 63 | · | ▃▆██▅▆▇▅▅▄█▆ |
 | 13 | <a href="https://github.com/AlexR1712"><img src="https://avatars.githubusercontent.com/u/8460736?s=48" width="24" height="24" alt=""></a> [AlexR1712](https://github.com/AlexR1712)<br><sub>Alexander J. Rodriguez D.</sub> | **654** | 192 | 90d | +74% | 0 | 228 | · | ▁▁▁▂▂▁▂▁▄█▃▅ |
@@ -151,8 +151,9 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jesusgraterol"><img src="https://avatars.githubusercontent.com/u/136823357?s=48" width="24" height="24" alt=""></a> [jesusgraterol](https://github.com/jesusgraterol)<br><sub>Jesus Graterol</sub> | **615 <sub>19.6%</sub>** | ▁▁▁▂▂▃▂▃▄▅█▅ |
 | 2 | <a href="https://github.com/jlcarrascof"><img src="https://avatars.githubusercontent.com/u/86327867?s=48" width="24" height="24" alt=""></a> [jlcarrascof](https://github.com/jlcarrascof)<br><sub>Javier Jesus Martínez Fariñas</sub> | **273 <sub>9.3%</sub>** | █▇▆▅▃▄▃▄▂█▆▄ |
-| 3 | <a href="https://github.com/danestves"><img src="https://avatars.githubusercontent.com/u/31737273?s=48" width="24" height="24" alt=""></a> [danestves](https://github.com/danestves)<br><sub>Daniel Esteves</sub> | **88 <sub>2.9%</sub>** | ▁▂▂▃▂▃▄█▄▅█▆ |
-| 4 | <a href="https://github.com/LuisAlejandro"><img src="https://avatars.githubusercontent.com/u/324683?s=48" width="24" height="24" alt=""></a> [LuisAlejandro](https://github.com/LuisAlejandro)<br><sub>Luis Alejandro Martínez</sub> | **2 <sub>0.1%</sub>** | ▂▂▂▂▂▆▇█▄▂█▆ |
+| 3 | <a href="https://github.com/asdrubalivan"><img src="https://avatars.githubusercontent.com/u/1117046?s=48" width="24" height="24" alt=""></a> [asdrubalivan](https://github.com/asdrubalivan)<br><sub>Asdrúbal Iván Suárez Rivera</sub> | **164 <sub>64.6%</sub>** | ▄█▃▃▃▇▂▄▅▅█▂ |
+| 4 | <a href="https://github.com/danestves"><img src="https://avatars.githubusercontent.com/u/31737273?s=48" width="24" height="24" alt=""></a> [danestves](https://github.com/danestves)<br><sub>Daniel Esteves</sub> | **88 <sub>2.9%</sub>** | ▁▂▂▃▂▃▄█▄▅█▆ |
+| 5 | <a href="https://github.com/LuisAlejandro"><img src="https://avatars.githubusercontent.com/u/324683?s=48" width="24" height="24" alt=""></a> [LuisAlejandro](https://github.com/LuisAlejandro)<br><sub>Luis Alejandro Martínez</sub> | **2 <sub>0.1%</sub>** | ▂▂▂▂▂▆▇█▄▂█▆ |
 
 </details>
 

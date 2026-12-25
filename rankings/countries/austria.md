@@ -2,7 +2,7 @@
 
 98 ranked out of 42,368 developers who list Austria on GitHub. Entry needs about 379 followers. Updated 2026-12-25.
 
-9 of the 10 people checked so far published commits co-authored with Claude in the past year.
+9 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/michaelbromley"><img src="https://avatars.githubusercontent.com/u/6275952?s=48" width="24" height="24" alt=""></a> [michaelbromley](https://github.com/michaelbromley)<br><sub>Michael Bromley</sub> | **879** | 1,935 | 47d | 0% | 343 | 969 | 39 <sub>1.5%</sub> | ▂▄▄▄▃▅▄▄█▅██ |
 | 9 | <a href="https://github.com/phax"><img src="https://avatars.githubusercontent.com/u/196219?s=48" width="24" height="24" alt=""></a> [phax](https://github.com/phax)<br><sub>Philip Helger</sub> | **872** | 13,035 | 1d | +6% | 30 | 453 | 42 <sub>0.3%</sub> | ▂▃▄▃▃▃▃▃▅▄█▆ |
 | 10 | <a href="https://github.com/HazAT"><img src="https://avatars.githubusercontent.com/u/363802?s=48" width="24" height="24" alt=""></a> [HazAT](https://github.com/HazAT)<br><sub>Daniel Griesser</sub> | **866** | 7,614 | 118d | +44% | 83 | 491 | 144 <sub>1.4%</sub> | ▁▃▂▂▁▁▁▁▂▃█▇ |
-| 11 | <a href="https://github.com/akoeplinger"><img src="https://avatars.githubusercontent.com/u/1376924?s=48" width="24" height="24" alt=""></a> [akoeplinger](https://github.com/akoeplinger)<br><sub>Alexander Köplinger</sub> | **858** | 5,048 | 0d | +1% | 3,690 | 445 | · | ▂▅▆▅▃▄▅▆▆▄█▆ |
+| 11 | <a href="https://github.com/akoeplinger"><img src="https://avatars.githubusercontent.com/u/1376924?s=48" width="24" height="24" alt=""></a> [akoeplinger](https://github.com/akoeplinger)<br><sub>Alexander Köplinger</sub> | **858** | 5,048 | 0d | +1% | 3,690 | 445 | 0 | ▂▅▆▅▃▄▅▆▆▄█▆ |
 | 12 | <a href="https://github.com/rstropek"><img src="https://avatars.githubusercontent.com/u/2341573?s=48" width="24" height="24" alt=""></a> [rstropek](https://github.com/rstropek)<br><sub>Rainer Stropek</sub> | **840** | 3,176 | 6d | +31% | 4 | 1,124 | · | ▄▆▅▅▃▄▄▆▇█▆▇ |
 | 13 | <a href="https://github.com/michael"><img src="https://avatars.githubusercontent.com/u/2931?s=48" width="24" height="24" alt=""></a> [michael](https://github.com/michael)<br><sub>Michael Aufreiter</sub> | **839** | 2,190 | 6d | -8% | 2 | 838 | · | ▁█▃▅▁▄▃▂▄▂▂▂ |
 | 14 | <a href="https://github.com/norbusan"><img src="https://avatars.githubusercontent.com/u/1735589?s=48" width="24" height="24" alt=""></a> [norbusan](https://github.com/norbusan)<br><sub>Norbert Preining</sub> | **838** | 1,975 | 365+d | +33% | 107 | 769 | · | ▃▅▄▅▄▆▄▄▆███ |

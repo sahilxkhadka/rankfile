@@ -2,7 +2,7 @@
 
 100 ranked out of 37,740 developers who list Czechia on GitHub. Entry needs about 298 followers. Updated 2026-12-25.
 
-7 of the 10 people checked so far published commits co-authored with Claude in the past year.
+8 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/nijel"><img src="https://avatars.githubusercontent.com/u/212189?s=48" width="24" height="24" alt=""></a> [nijel](https://github.com/nijel)<br><sub>Michal Čihař</sub> | **878** | 11,246 | 0d | +10% | 220 | 478 | 0 | ▃▅▄▆▄▅▄▅▅▆█▇ |
 | 9 | <a href="https://github.com/Crauzer"><img src="https://avatars.githubusercontent.com/u/18646077?s=48" width="24" height="24" alt=""></a> [Crauzer](https://github.com/Crauzer) | **871** | 4,756 | 10d | -5% | 87 | 299 | 15 <sub>0.4%</sub> | ▂▂▂▂▁▁▂▂█▅▆▂ |
 | 10 | <a href="https://github.com/ondrejmirtes"><img src="https://avatars.githubusercontent.com/u/104888?s=48" width="24" height="24" alt=""></a> [ondrejmirtes](https://github.com/ondrejmirtes)<br><sub>Ondřej Mirtes</sub> | **868** | 6,577 | 0d | +36% | 201 | 849 | 1,358 <sub>29.8%</sub> | ▁▃▂▂▂▂▂▂▅▂█▄ |
-| 11 | <a href="https://github.com/vonovak"><img src="https://avatars.githubusercontent.com/u/1566403?s=48" width="24" height="24" alt=""></a> [vonovak](https://github.com/vonovak)<br><sub>Vojtech Novak</sub> | **865** | 2,052 | 2d | +166% | 367 | 831 | · | ▂▃▄▄▃▂▁▃▄▄█▅ |
+| 11 | <a href="https://github.com/vonovak"><img src="https://avatars.githubusercontent.com/u/1566403?s=48" width="24" height="24" alt=""></a> [vonovak](https://github.com/vonovak)<br><sub>Vojtech Novak</sub> | **865** | 2,052 | 2d | +166% | 367 | 831 | 323 <sub>27.9%</sub> | ▂▃▄▄▃▂▁▃▄▄█▅ |
 | 12 | <a href="https://github.com/Meldiron"><img src="https://avatars.githubusercontent.com/u/19310830?s=48" width="24" height="24" alt=""></a> [Meldiron](https://github.com/Meldiron)<br><sub>Matej Bačo</sub> | **860** | 4,201 | 10d | +7% | 495 | 298 | · | ▃▄▄▆▅▃▄▇██▆▆ |
 | 13 | <a href="https://github.com/honzajavorek"><img src="https://avatars.githubusercontent.com/u/283441?s=48" width="24" height="24" alt=""></a> [honzajavorek](https://github.com/honzajavorek)<br><sub>Honza Javorek</sub> | **855** | 4,526 | 128d | +50% | 161 | 316 | · | ▂▃▃▃▂▃▂▃▃▃▅█ |
 | 14 | <a href="https://github.com/scholzj"><img src="https://avatars.githubusercontent.com/u/5658439?s=48" width="24" height="24" alt=""></a> [scholzj](https://github.com/scholzj)<br><sub>Jakub Scholz</sub> | **854** | 1,965 | 365+d | +12% | 851 | 543 | · | ▅▆▇▇▅█▆▅▆▆▇▆ |
@@ -153,8 +153,9 @@
 | 2 | <a href="https://github.com/kvaps"><img src="https://avatars.githubusercontent.com/u/7556217?s=48" width="24" height="24" alt=""></a> [kvaps](https://github.com/kvaps)<br><sub>Andrei Kvapil</sub> | **3,026 <sub>37.2%</sub>** | ▅▇▄▄▇▆█▅▆▄█▇ |
 | 3 | <a href="https://github.com/ondrejmirtes"><img src="https://avatars.githubusercontent.com/u/104888?s=48" width="24" height="24" alt=""></a> [ondrejmirtes](https://github.com/ondrejmirtes)<br><sub>Ondřej Mirtes</sub> | **1,358 <sub>29.8%</sub>** | ▁▃▂▂▂▂▂▂▅▂█▄ |
 | 4 | <a href="https://github.com/ducha-aiki"><img src="https://avatars.githubusercontent.com/u/4803565?s=48" width="24" height="24" alt=""></a> [ducha-aiki](https://github.com/ducha-aiki)<br><sub>Dmytro Mishkin</sub> | **523 <sub>48.8%</sub>** | ▁▁▁▂▂▁▂▃▆█▆▃ |
-| 5 | <a href="https://github.com/TomasVotruba"><img src="https://avatars.githubusercontent.com/u/924196?s=48" width="24" height="24" alt=""></a> [TomasVotruba](https://github.com/TomasVotruba)<br><sub>Tomas Votruba</sub> | **26 <sub>0.2%</sub>** | ▁▁▁▁▁▂▂▃▃▃▃█ |
-| 6 | <a href="https://github.com/Crauzer"><img src="https://avatars.githubusercontent.com/u/18646077?s=48" width="24" height="24" alt=""></a> [Crauzer](https://github.com/Crauzer) | **15 <sub>0.4%</sub>** | ▂▂▂▂▁▁▂▂█▅▆▂ |
+| 5 | <a href="https://github.com/vonovak"><img src="https://avatars.githubusercontent.com/u/1566403?s=48" width="24" height="24" alt=""></a> [vonovak](https://github.com/vonovak)<br><sub>Vojtech Novak</sub> | **323 <sub>27.9%</sub>** | ▂▃▄▄▃▂▁▃▄▄█▅ |
+| 6 | <a href="https://github.com/TomasVotruba"><img src="https://avatars.githubusercontent.com/u/924196?s=48" width="24" height="24" alt=""></a> [TomasVotruba](https://github.com/TomasVotruba)<br><sub>Tomas Votruba</sub> | **26 <sub>0.2%</sub>** | ▁▁▁▁▁▂▂▃▃▃▃█ |
+| 7 | <a href="https://github.com/Crauzer"><img src="https://avatars.githubusercontent.com/u/18646077?s=48" width="24" height="24" alt=""></a> [Crauzer](https://github.com/Crauzer) | **15 <sub>0.4%</sub>** | ▂▂▂▂▁▁▂▂█▅▆▂ |
 
 </details>
 

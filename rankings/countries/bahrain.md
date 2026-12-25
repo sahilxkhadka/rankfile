@@ -2,7 +2,7 @@
 
 100 ranked out of 1,980 developers who list Bahrain on GitHub. Entry needs about 11 followers. Updated 2026-12-25.
 
-7 of the 10 people checked so far published commits co-authored with Claude in the past year.
+8 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/fatema-maitham"><img src="https://avatars.githubusercontent.com/u/214379854?s=48" width="24" height="24" alt=""></a> [fatema-maitham](https://github.com/fatema-maitham)<br><sub>Fatema Maitham</sub> | **647** | 2,668 | 0d | -45% | 0 | 32 | 0 | ▁▁▂▄██▂▃▆█▁▁ |
 | 9 | <a href="https://github.com/Kwaddo"><img src="https://avatars.githubusercontent.com/u/139044444?s=48" width="24" height="24" alt=""></a> [Kwaddo](https://github.com/Kwaddo)<br><sub>Quad</sub> | **633** | 961 | 0d | +15% | 1 | 13 | 3 <sub>0.5%</sub> | ▁▁▂▁▁▃▃▂▆▆█▃ |
 | 10 | <a href="https://github.com/eslam-allam"><img src="https://avatars.githubusercontent.com/u/86079760?s=48" width="24" height="24" alt=""></a> [eslam-allam](https://github.com/eslam-allam)<br><sub>Eslam Allam</sub> | **598** | 783 | 0d | +211% | 0 | 12 | 0 | ▂▂▂▅▄▃▂▂▁▃█▁ |
-| 11 | <a href="https://github.com/halalgami"><img src="https://avatars.githubusercontent.com/u/136950?s=48" width="24" height="24" alt=""></a> [halalgami](https://github.com/halalgami)<br><sub>Algam</sub> | **579** | 330 | 1d | +11% | 0 | 15 | · | ▁▁▁▂▂▂▃▂▅▆█▄ |
+| 11 | <a href="https://github.com/halalgami"><img src="https://avatars.githubusercontent.com/u/136950?s=48" width="24" height="24" alt=""></a> [halalgami](https://github.com/halalgami)<br><sub>Algam</sub> | **579** | 330 | 1d | +11% | 0 | 15 | 141 <sub>73.8%</sub> | ▁▁▁▂▂▂▃▂▅▆█▄ |
 | 12 | <a href="https://github.com/amali01"><img src="https://avatars.githubusercontent.com/u/140966242?s=48" width="24" height="24" alt=""></a> [amali01](https://github.com/amali01)<br><sub>Amjad Ali</sub> | **559** | 352 | 0d | -4% | 1 | 25 | · | ▁▁▁▂▂▁▂▂▄▆█▂ |
 | 13 | <a href="https://github.com/kelvindecosta"><img src="https://avatars.githubusercontent.com/u/38982451?s=48" width="24" height="24" alt=""></a> [kelvindecosta](https://github.com/kelvindecosta)<br><sub>Kelvin DeCosta</sub> | **547** | 72 | 10d | +7% | 0 | 91 | · | ▁▃▁▂▄▄▄▃▃▄▄█ |
 | 14 | <a href="https://github.com/Maaz-24503"><img src="https://avatars.githubusercontent.com/u/103533417?s=48" width="24" height="24" alt=""></a> [Maaz-24503](https://github.com/Maaz-24503)<br><sub>Maaz Karim</sub> | **545** | 991 | 0d | -15% | 0 | 16 | · | ██▆▄▇▆▆▄▄▅▅▃ |
@@ -150,12 +150,13 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/UnbreakableMJ"><img src="https://avatars.githubusercontent.com/u/34196588?s=48" width="24" height="24" alt=""></a> [UnbreakableMJ](https://github.com/UnbreakableMJ)<br><sub>Mohamed Hammad</sub> | **1,634 <sub>66.4%</sub>** | ▃▁▁▂▅█▆▃▄▅▄▅ |
-| 2 | <a href="https://github.com/ExTBH"><img src="https://avatars.githubusercontent.com/u/84900328?s=48" width="24" height="24" alt=""></a> [ExTBH](https://github.com/ExTBH)<br><sub>Natheer Radhi</sub> | **57 <sub>42.5%</sub>** | ▃▂▂▃▂▃▂▂▂▄█▄ |
-| 3 | <a href="https://github.com/xCuzSkillz"><img src="https://avatars.githubusercontent.com/u/56883100?s=48" width="24" height="24" alt=""></a> [xCuzSkillz](https://github.com/xCuzSkillz)<br><sub>Ali M.</sub> | **23 <sub>11%</sub>** | ▂▂▂▁▁▂▃▅█▅▆█ |
-| 4 | <a href="https://github.com/FnrDev"><img src="https://avatars.githubusercontent.com/u/53066189?s=48" width="24" height="24" alt=""></a> [FnrDev](https://github.com/FnrDev)<br><sub>Ahmed</sub> | **13 <sub>2.6%</sub>** | ▄▂▃▇▂▆▆▅▃▃▅█ |
-| 5 | <a href="https://github.com/aldoyh"><img src="https://avatars.githubusercontent.com/u/5215449?s=48" width="24" height="24" alt=""></a> [aldoyh](https://github.com/aldoyh)<br><sub>Hasan AlDoy</sub> | **8 <sub>0.9%</sub>** | ▂▃▂▄▃█▂▂▃▃▃▃ |
-| 6 | <a href="https://github.com/fairbird"><img src="https://avatars.githubusercontent.com/u/1761779?s=48" width="24" height="24" alt=""></a> [fairbird](https://github.com/fairbird)<br><sub>RAED</sub> | **4 <sub>0.1%</sub>** | ▅▆▅▆▄▅▅█▇▇▇▇ |
-| 7 | <a href="https://github.com/Kwaddo"><img src="https://avatars.githubusercontent.com/u/139044444?s=48" width="24" height="24" alt=""></a> [Kwaddo](https://github.com/Kwaddo)<br><sub>Quad</sub> | **3 <sub>0.5%</sub>** | ▁▁▂▁▁▃▃▂▆▆█▃ |
+| 2 | <a href="https://github.com/halalgami"><img src="https://avatars.githubusercontent.com/u/136950?s=48" width="24" height="24" alt=""></a> [halalgami](https://github.com/halalgami)<br><sub>Algam</sub> | **141 <sub>73.8%</sub>** | ▁▁▁▂▂▂▃▂▅▆█▄ |
+| 3 | <a href="https://github.com/ExTBH"><img src="https://avatars.githubusercontent.com/u/84900328?s=48" width="24" height="24" alt=""></a> [ExTBH](https://github.com/ExTBH)<br><sub>Natheer Radhi</sub> | **57 <sub>42.5%</sub>** | ▃▂▂▃▂▃▂▂▂▄█▄ |
+| 4 | <a href="https://github.com/xCuzSkillz"><img src="https://avatars.githubusercontent.com/u/56883100?s=48" width="24" height="24" alt=""></a> [xCuzSkillz](https://github.com/xCuzSkillz)<br><sub>Ali M.</sub> | **23 <sub>11%</sub>** | ▂▂▂▁▁▂▃▅█▅▆█ |
+| 5 | <a href="https://github.com/FnrDev"><img src="https://avatars.githubusercontent.com/u/53066189?s=48" width="24" height="24" alt=""></a> [FnrDev](https://github.com/FnrDev)<br><sub>Ahmed</sub> | **13 <sub>2.6%</sub>** | ▄▂▃▇▂▆▆▅▃▃▅█ |
+| 6 | <a href="https://github.com/aldoyh"><img src="https://avatars.githubusercontent.com/u/5215449?s=48" width="24" height="24" alt=""></a> [aldoyh](https://github.com/aldoyh)<br><sub>Hasan AlDoy</sub> | **8 <sub>0.9%</sub>** | ▂▃▂▄▃█▂▂▃▃▃▃ |
+| 7 | <a href="https://github.com/fairbird"><img src="https://avatars.githubusercontent.com/u/1761779?s=48" width="24" height="24" alt=""></a> [fairbird](https://github.com/fairbird)<br><sub>RAED</sub> | **4 <sub>0.1%</sub>** | ▅▆▅▆▄▅▅█▇▇▇▇ |
+| 8 | <a href="https://github.com/Kwaddo"><img src="https://avatars.githubusercontent.com/u/139044444?s=48" width="24" height="24" alt=""></a> [Kwaddo](https://github.com/Kwaddo)<br><sub>Quad</sub> | **3 <sub>0.5%</sub>** | ▁▁▂▁▁▃▃▂▆▆█▃ |
 
 </details>
 

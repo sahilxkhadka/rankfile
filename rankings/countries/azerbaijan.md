@@ -2,7 +2,7 @@
 
 100 ranked out of 9,649 developers who list Azerbaijan on GitHub. Entry needs about 85 followers. Updated 2026-12-25.
 
-5 of the 10 people checked so far published commits co-authored with Claude in the past year.
+5 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/huseynovvusal"><img src="https://avatars.githubusercontent.com/u/87518350?s=48" width="24" height="24" alt=""></a> [huseynovvusal](https://github.com/huseynovvusal)<br><sub>Vusal Huseynov</sub> | **719** | 311 | 1d | +4% | 46 | 188 | 23 <sub>11.5%</sub> | ▂▂▃▃▂▃▂▃█▃▄▄ |
 | 9 | <a href="https://github.com/mearashadowfax"><img src="https://avatars.githubusercontent.com/u/125820963?s=48" width="24" height="24" alt=""></a> [mearashadowfax](https://github.com/mearashadowfax)<br><sub>Emil Gulamov</sub> | **719** | 989 | 0d | +60% | 0 | 119 | 31 <sub>0.8%</sub> | ▃▃▃▃▃▃▄▃▇▅▇█ |
 | 10 | <a href="https://github.com/anaraydinli55"><img src="https://avatars.githubusercontent.com/u/109851305?s=48" width="24" height="24" alt=""></a> [anaraydinli55](https://github.com/anaraydinli55)<br><sub>Anar Aydinli</sub> | **679** | 4,005 | 0d | -46% | 0 | 87 | 0 | █▄▃▇▃▄▃▃▃▂▂▂ |
-| 11 | <a href="https://github.com/MuradIsazade777"><img src="https://avatars.githubusercontent.com/u/202436042?s=48" width="24" height="24" alt=""></a> [MuradIsazade777](https://github.com/MuradIsazade777)<br><sub>Murad </sub> | **669** | 579 | 1d | -9% | 0 | 535 | · | ▄█▄▄▄▃▃▂▃▂▃▂ |
+| 11 | <a href="https://github.com/MuradIsazade777"><img src="https://avatars.githubusercontent.com/u/202436042?s=48" width="24" height="24" alt=""></a> [MuradIsazade777](https://github.com/MuradIsazade777)<br><sub>Murad </sub> | **669** | 579 | 1d | -9% | 0 | 535 | 0 | ▄█▄▄▄▃▃▂▃▂▃▂ |
 | 12 | <a href="https://github.com/KhanbalaRashidov"><img src="https://avatars.githubusercontent.com/u/50279392?s=48" width="24" height="24" alt=""></a> [KhanbalaRashidov](https://github.com/KhanbalaRashidov)<br><sub>Khanbala Rashidov</sub> | **625** | 221 | 12d | -3% | 1 | 364 | · | ▃█▅▇▆▃▅▅▄█▅▄ |
 | 13 | <a href="https://github.com/rahimasalman"><img src="https://avatars.githubusercontent.com/u/64548507?s=48" width="24" height="24" alt=""></a> [rahimasalman](https://github.com/rahimasalman)<br><sub>Rahima Salmanova</sub> | **611** | 306 | 5d | +27% | 0 | 104 | · | ▄▆▄▆▇▃█▅▃▇▇▆ |
 | 14 | <a href="https://github.com/Maharramoff"><img src="https://avatars.githubusercontent.com/u/9804406?s=48" width="24" height="24" alt=""></a> [Maharramoff](https://github.com/Maharramoff) | **567** | 79 | 4d | +350% | 0 | 127 | · | ▁▂▂▁▃▂▁▁▁▅█▃ |

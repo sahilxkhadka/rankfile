@@ -2,7 +2,7 @@
 
 99 ranked out of 83,164 developers who list Egypt on GitHub. Entry needs about 383 followers. Updated 2026-12-25.
 
-5 of the 10 people checked so far published commits co-authored with Claude in the past year.
+5 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/yshalsager"><img src="https://avatars.githubusercontent.com/u/17043808?s=48" width="24" height="24" alt=""></a> [yshalsager](https://github.com/yshalsager)<br><sub>Youssif Shaaban Alsager</sub> | **764** | 1,755 | 38d | +1% | 3 | 538 | 216 <sub>11.4%</sub> | ▂▂▂█▃▂▂▃▂▁▅█ |
 | 9 | <a href="https://github.com/hatemhosny"><img src="https://avatars.githubusercontent.com/u/10176547?s=48" width="24" height="24" alt=""></a> [hatemhosny](https://github.com/hatemhosny)<br><sub>Hatem Hosny</sub> | **748** | 1,788 | 0d | +48% | 5 | 512 | 0 | ▁▂▃▇▃▃▃▂▅█▃▂ |
 | 10 | <a href="https://github.com/moelzanaty3"><img src="https://avatars.githubusercontent.com/u/16934778?s=48" width="24" height="24" alt=""></a> [moelzanaty3](https://github.com/moelzanaty3)<br><sub>Mohammed Elzanaty</sub> | **735** | 520 | 24d | +2% | 1 | 449 | 0 | ▄▃▃▅▄▅▃▄▅▄██ |
-| 11 | <a href="https://github.com/revolover00"><img src="https://avatars.githubusercontent.com/u/263253198?s=48" width="24" height="24" alt=""></a> [revolover00](https://github.com/revolover00)<br><sub>patrick jane</sub> | **717** | 3,286 | 0d | +65% | 0 | 666 | · | ▁▁▁▁▂▄▁▂▃▄█▂ |
+| 11 | <a href="https://github.com/revolover00"><img src="https://avatars.githubusercontent.com/u/263253198?s=48" width="24" height="24" alt=""></a> [revolover00](https://github.com/revolover00)<br><sub>patrick jane</sub> | **717** | 3,286 | 0d | +65% | 0 | 666 | 0 | ▁▁▁▁▂▄▁▂▃▄█▂ |
 | 12 | <a href="https://github.com/m-abdelwahab"><img src="https://avatars.githubusercontent.com/u/27310414?s=48" width="24" height="24" alt=""></a> [m-abdelwahab](https://github.com/m-abdelwahab)<br><sub>Mahmoud Abdelwahab</sub> | **705** | 316 | 1d | -1% | 14 | 403 | · | ▂▂▂▂▃▅▆▇▆▂█▇ |
 | 13 | <a href="https://github.com/SoftEng-Islam"><img src="https://avatars.githubusercontent.com/u/142545372?s=48" width="24" height="24" alt=""></a> [SoftEng-Islam](https://github.com/SoftEng-Islam)<br><sub>Islam Ahmed</sub> | **696** | 1,983 | 8d | -41% | 0 | 485 | · | ▄█▅▃▄▃▂▂▇▁▂▃ |
 | 14 | <a href="https://github.com/noorgx"><img src="https://avatars.githubusercontent.com/u/61813444?s=48" width="24" height="24" alt=""></a> [noorgx](https://github.com/noorgx)<br><sub>Noor Zakaria</sub> | **691** | 2,908 | 20d | +19% | 0 | 1,977 | · | ▁▁▁▂▂▁▂▂▃▂▃█ |

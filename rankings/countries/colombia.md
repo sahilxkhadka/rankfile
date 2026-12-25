@@ -2,7 +2,7 @@
 
 99 ranked out of 83,396 developers who list Colombia on GitHub. Entry needs about 194 followers. Updated 2026-12-25.
 
-6 of the 10 people checked so far published commits co-authored with Claude in the past year.
+7 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/jahirfiquitiva"><img src="https://avatars.githubusercontent.com/u/10360816?s=48" width="24" height="24" alt=""></a> [jahirfiquitiva](https://github.com/jahirfiquitiva)<br><sub>Jahir Fiquitiva ☻</sub> | **755** | 532 | 11d | +51% | 1 | 930 | 0 | ▂▃▄▃▃▆▂▃▅▆▆█ |
 | 9 | <a href="https://github.com/lucas-barake"><img src="https://avatars.githubusercontent.com/u/86905052?s=48" width="24" height="24" alt=""></a> [lucas-barake](https://github.com/lucas-barake)<br><sub>Lucas Patron</sub> | **744** | 1,152 | 1d | -55% | 0 | 251 | 4 <sub>0.6%</sub> | ▄▆▄▁▂▆██▆▄▂▆ |
 | 10 | <a href="https://github.com/danyel117"><img src="https://avatars.githubusercontent.com/u/11917658?s=48" width="24" height="24" alt=""></a> [danyel117](https://github.com/danyel117)<br><sub>Daniel Saldarriaga López</sub> | **716** | 303 | 12d | +5% | 60 | 396 | 16 <sub>4.9%</sub> | ▃▇▅▃▄▃▂▄▃█▇▃ |
-| 11 | <a href="https://github.com/jdnichollsc"><img src="https://avatars.githubusercontent.com/u/2154886?s=48" width="24" height="24" alt=""></a> [jdnichollsc](https://github.com/jdnichollsc)<br><sub>J.D Nicholls</sub> | **716** | 1,372 | 19d | +221% | 4 | 610 | · | ▁▂▂▂▁▁▁▂▁▁▅█ |
+| 11 | <a href="https://github.com/jdnichollsc"><img src="https://avatars.githubusercontent.com/u/2154886?s=48" width="24" height="24" alt=""></a> [jdnichollsc](https://github.com/jdnichollsc)<br><sub>J.D Nicholls</sub> | **716** | 1,372 | 19d | +221% | 4 | 610 | 294 <sub>26.3%</sub> | ▁▂▂▂▁▁▁▂▁▁▅█ |
 | 12 | <a href="https://github.com/DiegoRBaquero"><img src="https://avatars.githubusercontent.com/u/2006839?s=48" width="24" height="24" alt=""></a> [DiegoRBaquero](https://github.com/DiegoRBaquero)<br><sub>Diego Rodríguez Baquero</sub> | **714** | 289 | 0d | +41% | 220 | 515 | · | ▃▅▆█▄▆▃▃▃▃▅▅ |
 | 13 | <a href="https://github.com/gndx"><img src="https://avatars.githubusercontent.com/u/10554486?s=48" width="24" height="24" alt=""></a> [gndx](https://github.com/gndx)<br><sub>Oscar Barajas Tavares</sub> | **703** | 186 | 26d | +16% | 1 | 3,270 | · | ▁▂▂▃▂▃▂▄▇▆█▆ |
 | 14 | <a href="https://github.com/lporras"><img src="https://avatars.githubusercontent.com/u/232293?s=48" width="24" height="24" alt=""></a> [lporras](https://github.com/lporras)<br><sub>Luis Alfredo Porras Páez</sub> | **689** | 535 | 2d | -33% | 0 | 205 | · | ▃▃▂▄▃▂▂▂█▃▂▂ |
@@ -149,10 +149,11 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/andresmontoyat"><img src="https://avatars.githubusercontent.com/u/779399?s=48" width="24" height="24" alt=""></a> [andresmontoyat](https://github.com/andresmontoyat)<br><sub>Carlos Andrés Montoya Tobón</sub> | **834 <sub>46.7%</sub>** | ▁▂▂▃▄█▇▇▆▆▄▂ |
-| 2 | <a href="https://github.com/germanescobar"><img src="https://avatars.githubusercontent.com/u/166389?s=48" width="24" height="24" alt=""></a> [germanescobar](https://github.com/germanescobar)<br><sub>German Escobar</sub> | **106 <sub>20.6%</sub>** | ▂▂▂▃▃█▅▅▆▄▃▄ |
-| 3 | <a href="https://github.com/danyel117"><img src="https://avatars.githubusercontent.com/u/11917658?s=48" width="24" height="24" alt=""></a> [danyel117](https://github.com/danyel117)<br><sub>Daniel Saldarriaga López</sub> | **16 <sub>4.9%</sub>** | ▃▇▅▃▄▃▂▄▃█▇▃ |
-| 4 | <a href="https://github.com/lucas-barake"><img src="https://avatars.githubusercontent.com/u/86905052?s=48" width="24" height="24" alt=""></a> [lucas-barake](https://github.com/lucas-barake)<br><sub>Lucas Patron</sub> | **4 <sub>0.6%</sub>** | ▄▆▄▁▂▆██▆▄▂▆ |
-| 5 | <a href="https://github.com/goanpeca"><img src="https://avatars.githubusercontent.com/u/3627835?s=48" width="24" height="24" alt=""></a> [goanpeca](https://github.com/goanpeca)<br><sub>Gonzalo Peña-Castellanos</sub> | **3 <sub>0.1%</sub>** | ▁▂▂▁▅▇▃▅▆▃█▅ |
+| 2 | <a href="https://github.com/jdnichollsc"><img src="https://avatars.githubusercontent.com/u/2154886?s=48" width="24" height="24" alt=""></a> [jdnichollsc](https://github.com/jdnichollsc)<br><sub>J.D Nicholls</sub> | **294 <sub>26.3%</sub>** | ▁▂▂▂▁▁▁▂▁▁▅█ |
+| 3 | <a href="https://github.com/germanescobar"><img src="https://avatars.githubusercontent.com/u/166389?s=48" width="24" height="24" alt=""></a> [germanescobar](https://github.com/germanescobar)<br><sub>German Escobar</sub> | **106 <sub>20.6%</sub>** | ▂▂▂▃▃█▅▅▆▄▃▄ |
+| 4 | <a href="https://github.com/danyel117"><img src="https://avatars.githubusercontent.com/u/11917658?s=48" width="24" height="24" alt=""></a> [danyel117](https://github.com/danyel117)<br><sub>Daniel Saldarriaga López</sub> | **16 <sub>4.9%</sub>** | ▃▇▅▃▄▃▂▄▃█▇▃ |
+| 5 | <a href="https://github.com/lucas-barake"><img src="https://avatars.githubusercontent.com/u/86905052?s=48" width="24" height="24" alt=""></a> [lucas-barake](https://github.com/lucas-barake)<br><sub>Lucas Patron</sub> | **4 <sub>0.6%</sub>** | ▄▆▄▁▂▆██▆▄▂▆ |
+| 6 | <a href="https://github.com/goanpeca"><img src="https://avatars.githubusercontent.com/u/3627835?s=48" width="24" height="24" alt=""></a> [goanpeca](https://github.com/goanpeca)<br><sub>Gonzalo Peña-Castellanos</sub> | **3 <sub>0.1%</sub>** | ▁▂▂▁▅▇▃▅▆▃█▅ |
 
 </details>
 

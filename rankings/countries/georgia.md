@@ -2,7 +2,7 @@
 
 100 ranked out of 8,221 developers who list Georgia on GitHub. Entry needs about 79 followers. Updated 2026-12-25.
 
-10 of the 10 people checked so far published commits co-authored with Claude in the past year.
+11 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/awarebayes"><img src="https://avatars.githubusercontent.com/u/42784580?s=48" width="24" height="24" alt=""></a> [awarebayes](https://github.com/awarebayes)<br><sub>Mikhail Scherbina</sub> | **808** | 4,442 | 20d | +15% | 4 | 109 | 1,144 <sub>32.9%</sub> | ▁▁▁▁▁▂▂▂▃▃█▇ |
 | 9 | <a href="https://github.com/ttodua"><img src="https://avatars.githubusercontent.com/u/7117978?s=48" width="24" height="24" alt=""></a> [ttodua](https://github.com/ttodua)<br><sub>T. Todua</sub> | **808** | 1,453 | 3d | -47% | 35 | 164 | 8 <sub>0.4%</sub> | ▂▅▅▆▆█▅▃▄▂▃▂ |
 | 10 | <a href="https://github.com/IrakliJani"><img src="https://avatars.githubusercontent.com/u/962095?s=48" width="24" height="24" alt=""></a> [IrakliJani](https://github.com/IrakliJani)<br><sub>Irakli Janiashvili</sub> | **782** | 1,420 | 0d | -19% | 81 | 151 | 56 <sub>3.2%</sub> | ▄▅▆▇▄█▆▇▆█▅▄ |
-| 11 | <a href="https://github.com/Giorgi"><img src="https://avatars.githubusercontent.com/u/580749?s=48" width="24" height="24" alt=""></a> [Giorgi](https://github.com/Giorgi)<br><sub>Giorgi Dalakishvili</sub> | **757** | 906 | 2d | +117% | 7 | 417 | · | ▁▂▂▁▂▂▂▃▂█▅▃ |
+| 11 | <a href="https://github.com/Giorgi"><img src="https://avatars.githubusercontent.com/u/580749?s=48" width="24" height="24" alt=""></a> [Giorgi](https://github.com/Giorgi)<br><sub>Giorgi Dalakishvili</sub> | **757** | 906 | 2d | +117% | 7 | 417 | 606 <sub>71.4%</sub> | ▁▂▂▁▂▂▂▃▂█▅▃ |
 | 12 | <a href="https://github.com/zhukovsd"><img src="https://avatars.githubusercontent.com/u/14361885?s=48" width="24" height="24" alt=""></a> [zhukovsd](https://github.com/zhukovsd)<br><sub>Sergey Zhukov</sub> | **749** | 1,203 | 1d | +90% | 181 | 242 | · | ▂▄▃▂▂█▂▂▃▂▄▄ |
 | 13 | <a href="https://github.com/zmievsa"><img src="https://avatars.githubusercontent.com/u/17561586?s=48" width="24" height="24" alt=""></a> [zmievsa](https://github.com/zmievsa)<br><sub>Stanislav Zmiev</sub> | **747** | 827 | 166d | +4% | 25 | 131 | · | ▁▁▁▁▁▁▂▂▂▄▆█ |
 | 14 | <a href="https://github.com/gokadzev"><img src="https://avatars.githubusercontent.com/u/79704324?s=48" width="24" height="24" alt=""></a> [gokadzev](https://github.com/gokadzev)<br><sub>Valeri Gokadze</sub> | **742** | 1,184 | 1d | -42% | 18 | 482 | · | ▅▅█▃▄▄▄▆▄▃▄▂ |
@@ -154,11 +154,12 @@
 | 3 | <a href="https://github.com/tornikegomareli"><img src="https://avatars.githubusercontent.com/u/24585160?s=48" width="24" height="24" alt=""></a> [tornikegomareli](https://github.com/tornikegomareli)<br><sub>Tornike Gomareli</sub> | **1,307 <sub>32.7%</sub>** | ▁▁▁▂▂▁▂▂▃█▆▆ |
 | 4 | <a href="https://github.com/awarebayes"><img src="https://avatars.githubusercontent.com/u/42784580?s=48" width="24" height="24" alt=""></a> [awarebayes](https://github.com/awarebayes)<br><sub>Mikhail Scherbina</sub> | **1,144 <sub>32.9%</sub>** | ▁▁▁▁▁▂▂▂▃▃█▇ |
 | 5 | <a href="https://github.com/DZakh"><img src="https://avatars.githubusercontent.com/u/49292466?s=48" width="24" height="24" alt=""></a> [DZakh](https://github.com/DZakh)<br><sub>Dmitry Zakharov</sub> | **837 <sub>87.2%</sub>** | ▂▄▄▆▅█▇▇█▄▆▆ |
-| 6 | <a href="https://github.com/Komzpa"><img src="https://avatars.githubusercontent.com/u/810638?s=48" width="24" height="24" alt=""></a> [Komzpa](https://github.com/Komzpa)<br><sub>Darafei Praliaskouski</sub> | **132 <sub>1.4%</sub>** | ▁▁▁▂▄▇▇▄▃▄▄█ |
-| 7 | <a href="https://github.com/IrakliJani"><img src="https://avatars.githubusercontent.com/u/962095?s=48" width="24" height="24" alt=""></a> [IrakliJani](https://github.com/IrakliJani)<br><sub>Irakli Janiashvili</sub> | **56 <sub>3.2%</sub>** | ▄▅▆▇▄█▆▇▆█▅▄ |
-| 8 | <a href="https://github.com/jkomyno"><img src="https://avatars.githubusercontent.com/u/12381818?s=48" width="24" height="24" alt=""></a> [jkomyno](https://github.com/jkomyno)<br><sub>Alberto Schiabel</sub> | **22 <sub>0.3%</sub>** | ▂▃▃▁▁▃▄▅▄▃█▆ |
-| 9 | <a href="https://github.com/ttodua"><img src="https://avatars.githubusercontent.com/u/7117978?s=48" width="24" height="24" alt=""></a> [ttodua](https://github.com/ttodua)<br><sub>T. Todua</sub> | **8 <sub>0.4%</sub>** | ▂▅▅▆▆█▅▃▄▂▃▂ |
-| 10 | <a href="https://github.com/Mamaduka"><img src="https://avatars.githubusercontent.com/u/240569?s=48" width="24" height="24" alt=""></a> [Mamaduka](https://github.com/Mamaduka)<br><sub>George Mamadashvili</sub> | **6 <sub>0.6%</sub>** | ▃█▆▆▅▇▇▆▅▃▆▃ |
+| 6 | <a href="https://github.com/Giorgi"><img src="https://avatars.githubusercontent.com/u/580749?s=48" width="24" height="24" alt=""></a> [Giorgi](https://github.com/Giorgi)<br><sub>Giorgi Dalakishvili</sub> | **606 <sub>71.4%</sub>** | ▁▂▂▁▂▂▂▃▂█▅▃ |
+| 7 | <a href="https://github.com/Komzpa"><img src="https://avatars.githubusercontent.com/u/810638?s=48" width="24" height="24" alt=""></a> [Komzpa](https://github.com/Komzpa)<br><sub>Darafei Praliaskouski</sub> | **132 <sub>1.4%</sub>** | ▁▁▁▂▄▇▇▄▃▄▄█ |
+| 8 | <a href="https://github.com/IrakliJani"><img src="https://avatars.githubusercontent.com/u/962095?s=48" width="24" height="24" alt=""></a> [IrakliJani](https://github.com/IrakliJani)<br><sub>Irakli Janiashvili</sub> | **56 <sub>3.2%</sub>** | ▄▅▆▇▄█▆▇▆█▅▄ |
+| 9 | <a href="https://github.com/jkomyno"><img src="https://avatars.githubusercontent.com/u/12381818?s=48" width="24" height="24" alt=""></a> [jkomyno](https://github.com/jkomyno)<br><sub>Alberto Schiabel</sub> | **22 <sub>0.3%</sub>** | ▂▃▃▁▁▃▄▅▄▃█▆ |
+| 10 | <a href="https://github.com/ttodua"><img src="https://avatars.githubusercontent.com/u/7117978?s=48" width="24" height="24" alt=""></a> [ttodua](https://github.com/ttodua)<br><sub>T. Todua</sub> | **8 <sub>0.4%</sub>** | ▂▅▅▆▆█▅▃▄▂▃▂ |
+| 11 | <a href="https://github.com/Mamaduka"><img src="https://avatars.githubusercontent.com/u/240569?s=48" width="24" height="24" alt=""></a> [Mamaduka](https://github.com/Mamaduka)<br><sub>George Mamadashvili</sub> | **6 <sub>0.6%</sub>** | ▃█▆▆▅▇▇▆▅▃▆▃ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 100 ranked out of 6,546 developers who list Cameroon on GitHub. Entry needs about 52 followers. Updated 2026-12-25.
 
-6 of the 10 people checked so far published commits co-authored with Claude in the past year.
+6 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/BorisGautier"><img src="https://avatars.githubusercontent.com/u/26621264?s=48" width="24" height="24" alt=""></a> [BorisGautier](https://github.com/BorisGautier)<br><sub>Boris Gautier </sub> | **736** | 796 | 0d | -8% | 116 | 132 | 43 <sub>8%</sub> | ▄▄▃█▆▇▄▄▄▄▇▂ |
 | 9 | <a href="https://github.com/elroykanye"><img src="https://avatars.githubusercontent.com/u/68631069?s=48" width="24" height="24" alt=""></a> [elroykanye](https://github.com/elroykanye)<br><sub>Elroy Kimbi</sub> | **731** | 1,431 | 6d | -4% | 0 | 86 | 1 <sub>0.1%</sub> | ▂▂▁▁▁▆█▃▇▄▄▅ |
 | 10 | <a href="https://github.com/bansikah22"><img src="https://avatars.githubusercontent.com/u/180421787?s=48" width="24" height="24" alt=""></a> [bansikah22](https://github.com/bansikah22)<br><sub>Noel Bansikah </sub> | **727** | 1,145 | 11d | -1% | 10 | 101 | 0 | ▄▇▆▇▆▅▃▆█▆▆▆ |
-| 11 | <a href="https://github.com/Level237"><img src="https://avatars.githubusercontent.com/u/84333489?s=48" width="24" height="24" alt=""></a> [Level237](https://github.com/Level237)<br><sub>Balep Martin</sub> | **721** | 1,165 | 3d | -10% | 1 | 252 | · | ▄▆▇█▃▃▅▅▅▅▄▄ |
+| 11 | <a href="https://github.com/Level237"><img src="https://avatars.githubusercontent.com/u/84333489?s=48" width="24" height="24" alt=""></a> [Level237](https://github.com/Level237)<br><sub>Balep Martin</sub> | **721** | 1,165 | 3d | -10% | 1 | 252 | 0 | ▄▆▇█▃▃▅▅▅▅▄▄ |
 | 12 | <a href="https://github.com/na2axl"><img src="https://avatars.githubusercontent.com/u/14062034?s=48" width="24" height="24" alt=""></a> [na2axl](https://github.com/na2axl)<br><sub>Nana Axel</sub> | **683** | 1,476 | 7d | +91% | 3 | 65 | · | ▁▂▂▂▄▃▃▂▂▄█▃ |
 | 13 | <a href="https://github.com/Valsuh45"><img src="https://avatars.githubusercontent.com/u/148695389?s=48" width="24" height="24" alt=""></a> [Valsuh45](https://github.com/Valsuh45)<br><sub>Valantine Suh</sub> | **680** | 361 | 6d | -5% | 33 | 68 | · | ▂▂▂▃▅▃▄▅▆█▃▇ |
 | 14 | <a href="https://github.com/andrew21-mch"><img src="https://avatars.githubusercontent.com/u/58951422?s=48" width="24" height="24" alt=""></a> [andrew21-mch](https://github.com/andrew21-mch)<br><sub>Nfon Andrew</sub> | **678** | 659 | 1d | +46% | 1 | 88 | · | ▂█▆▇▇▆▃▂▄▃▆▄ |

@@ -2,7 +2,7 @@
 
 98 ranked out of 1,469 developers who list Togo on GitHub. Entry needs about 16 followers. Updated 2026-12-25.
 
-4 of the 9 people checked so far published commits co-authored with Claude in the past year.
+4 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/toutpuissantged"><img src="https://avatars.githubusercontent.com/u/58160473?s=48" width="24" height="24" alt=""></a> [toutpuissantged](https://github.com/toutpuissantged)<br><sub>Gedeon AMOUSSOU</sub> | **631** | 322 | 1d | -17% | 0 | 79 | 106 <sub>35.5%</sub> | ▃▄▄▅▂▅▅▆██▃▄ |
 | 8 | <a href="https://github.com/MaximeKELI"><img src="https://avatars.githubusercontent.com/u/172617927?s=48" width="24" height="24" alt=""></a> [MaximeKELI](https://github.com/MaximeKELI)<br><sub>Maxime KELI</sub> | **618** | 7,247 | 1d | -61% | 0 | 19 | 0 | ▄▃▅▂▂▆█▂▁▁▂▁ |
 | 9 | <a href="https://github.com/ABP01"><img src="https://avatars.githubusercontent.com/u/90875123?s=48" width="24" height="24" alt=""></a> [ABP01](https://github.com/ABP01)<br><sub>Armel Bogue</sub> | **602** | 144 | 0d | +155% | 3 | 48 | 0 | ▃▄▃▃▃▄▄▂▄▆█▂ |
-| 10 | <a href="https://github.com/Donchaminade"><img src="https://avatars.githubusercontent.com/u/160006595?s=48" width="24" height="24" alt=""></a> [Donchaminade](https://github.com/Donchaminade)<br><sub>chaminade Dondah Adjolou </sub> | **595** | 1,408 | 8d | +53% | 0 | 34 | · | ▁▁▁▁▁▁▂▂▃█▅▆ |
+| 10 | <a href="https://github.com/Donchaminade"><img src="https://avatars.githubusercontent.com/u/160006595?s=48" width="24" height="24" alt=""></a> [Donchaminade](https://github.com/Donchaminade)<br><sub>chaminade Dondah Adjolou </sub> | **595** | 1,408 | 8d | +53% | 0 | 34 | 0 | ▁▁▁▁▁▁▂▂▃█▅▆ |
 | 11 | <a href="https://github.com/Giovidoh"><img src="https://avatars.githubusercontent.com/u/109474785?s=48" width="24" height="24" alt=""></a> [Giovidoh](https://github.com/Giovidoh)<br><sub>ICGreborns</sub> | **591** | 320 | 3d | +43% | 0 | 17 | · | ▄▄▃█▄█▂▄▃▃▄▄ |
 | 12 | <a href="https://github.com/Koj-Kyo"><img src="https://avatars.githubusercontent.com/u/122357318?s=48" width="24" height="24" alt=""></a> [Koj-Kyo](https://github.com/Koj-Kyo) | **574** | 374 | 23d | -1% | 0 | 65 | · | ▃▃▃█▄▄▃▃▃▂▄▃ |
 | 13 | <a href="https://github.com/sebandroidev"><img src="https://avatars.githubusercontent.com/u/80514409?s=48" width="24" height="24" alt=""></a> [sebandroidev](https://github.com/sebandroidev)<br><sub>Sebastien NOGBEDJI</sub> | **564** | 137 | 6d | +19% | 1 | 19 | · | ▁▁▂▃▂▃▂▂▄█▄▃ |

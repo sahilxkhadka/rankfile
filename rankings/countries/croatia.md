@@ -2,7 +2,7 @@
 
 104 ranked out of 13,186 developers who list Croatia on GitHub. Entry needs about 95 followers. Updated 2026-12-25.
 
-7 of the 10 people checked so far published commits co-authored with Claude in the past year.
+8 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/dkorunic"><img src="https://avatars.githubusercontent.com/u/3041939?s=48" width="24" height="24" alt=""></a> [dkorunic](https://github.com/dkorunic)<br><sub>Dinko Korunic</sub> | **744** | 2,005 | 0d | +297% | 2 | 145 | 7 <sub>0.4%</sub> | ▂▂▄▃▃▃▂▁▃█▆▅ |
 | 9 | <a href="https://github.com/AntonioErdeljac"><img src="https://avatars.githubusercontent.com/u/23248726?s=48" width="24" height="24" alt=""></a> [AntonioErdeljac](https://github.com/AntonioErdeljac)<br><sub>Antonio Erdeljac</sub> | **728** | 511 | 0d | -61% | 0 | 9,105 | unclear | ▇█▃▃▂▅▄▇▅▂▃▂ |
 | 10 | <a href="https://github.com/Zeko369"><img src="https://avatars.githubusercontent.com/u/3064377?s=48" width="24" height="24" alt=""></a> [Zeko369](https://github.com/Zeko369)<br><sub>Fran Zekan</sub> | **725** | 532 | 27d | +53% | 69 | 201 | 108 <sub>31.3%</sub> | ▄▃▂▂▂▂▃▂▃▄█▆ |
-| 11 | <a href="https://github.com/Swader"><img src="https://avatars.githubusercontent.com/u/1430603?s=48" width="24" height="24" alt=""></a> [Swader](https://github.com/Swader)<br><sub>Bruno Škvorc</sub> | **720** | 462 | 143d | +6% | 0 | 780 | · | ▁▃▁▁▁▂▂▂▄▆▇█ |
+| 11 | <a href="https://github.com/Swader"><img src="https://avatars.githubusercontent.com/u/1430603?s=48" width="24" height="24" alt=""></a> [Swader](https://github.com/Swader)<br><sub>Bruno Škvorc</sub> | **720** | 462 | 143d | +6% | 0 | 780 | 7 <sub>0.6%</sub> | ▁▃▁▁▁▂▂▂▄▆▇█ |
 | 12 | <a href="https://github.com/ivpusic"><img src="https://avatars.githubusercontent.com/u/450140?s=48" width="24" height="24" alt=""></a> [ivpusic](https://github.com/ivpusic)<br><sub>Ivan Pusic</sub> | **715** | 243 | 0d | +33% | 16 | 261 | · | ▁▄▅▄▃▄▄▄▆▅▆█ |
 | 13 | <a href="https://github.com/dpavlin"><img src="https://avatars.githubusercontent.com/u/15665?s=48" width="24" height="24" alt=""></a> [dpavlin](https://github.com/dpavlin)<br><sub>Dobrica Pavlinušić</sub> | **711** | 874 | 1d | +7% | 0 | 162 | · | ▁▃▆▅▄▃▇▂█▄▅▇ |
 | 14 | <a href="https://github.com/Tinche"><img src="https://avatars.githubusercontent.com/u/1909233?s=48" width="24" height="24" alt=""></a> [Tinche](https://github.com/Tinche)<br><sub>Tin Tvrtković</sub> | **708** | 155 | 0d | +41% | 17 | 203 | · | ▂▄▄▄▄▅▂▃▅█▅▂ |
@@ -158,7 +158,8 @@
 | 3 | <a href="https://github.com/Zeko369"><img src="https://avatars.githubusercontent.com/u/3064377?s=48" width="24" height="24" alt=""></a> [Zeko369](https://github.com/Zeko369)<br><sub>Fran Zekan</sub> | **108 <sub>31.3%</sub>** | ▄▃▂▂▂▂▃▂▃▄█▆ |
 | 4 | <a href="https://github.com/monorkin"><img src="https://avatars.githubusercontent.com/u/1655218?s=48" width="24" height="24" alt=""></a> [monorkin](https://github.com/monorkin)<br><sub>Stanko Krtalić</sub> | **14 <sub>0.5%</sub>** | ▁▂▁▁▁▂▁▂▄▃▅█ |
 | 5 | <a href="https://github.com/dkorunic"><img src="https://avatars.githubusercontent.com/u/3041939?s=48" width="24" height="24" alt=""></a> [dkorunic](https://github.com/dkorunic)<br><sub>Dinko Korunic</sub> | **7 <sub>0.4%</sub>** | ▂▂▄▃▃▃▂▁▃█▆▅ |
-| 6 | <a href="https://github.com/infomiho"><img src="https://avatars.githubusercontent.com/u/2223680?s=48" width="24" height="24" alt=""></a> [infomiho](https://github.com/infomiho)<br><sub>Mihovil Ilakovac</sub> | **1 <sub>0.1%</sub>** | ▃▄▂▂▂▃▅█▅▃▃▄ |
+| 6 | <a href="https://github.com/Swader"><img src="https://avatars.githubusercontent.com/u/1430603?s=48" width="24" height="24" alt=""></a> [Swader](https://github.com/Swader)<br><sub>Bruno Škvorc</sub> | **7 <sub>0.6%</sub>** | ▁▃▁▁▁▂▂▂▄▆▇█ |
+| 7 | <a href="https://github.com/infomiho"><img src="https://avatars.githubusercontent.com/u/2223680?s=48" width="24" height="24" alt=""></a> [infomiho](https://github.com/infomiho)<br><sub>Mihovil Ilakovac</sub> | **1 <sub>0.1%</sub>** | ▃▄▂▂▂▃▅█▅▃▃▄ |
 
 </details>
 

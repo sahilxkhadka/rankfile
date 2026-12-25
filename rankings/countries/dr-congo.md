@@ -2,7 +2,7 @@
 
 93 ranked out of 3,520 developers who list DR Congo on GitHub. Entry needs about 44 followers. Updated 2026-12-25.
 
-7 of the 10 people checked so far published commits co-authored with Claude in the past year.
+7 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/Johnkat-Mj"><img src="https://avatars.githubusercontent.com/u/59884686?s=48" width="24" height="24" alt=""></a> [Johnkat-Mj](https://github.com/Johnkat-Mj)<br><sub>Johnkat Mj</sub> | **652** | 248 | 4d | -35% | 0 | 69 | 12 <sub>6%</sub> | ▃▄▃▄▄█▅▄▅▄▄▃ |
 | 9 | <a href="https://github.com/bernard-ng"><img src="https://avatars.githubusercontent.com/u/31113941?s=48" width="24" height="24" alt=""></a> [bernard-ng](https://github.com/bernard-ng)<br><sub>Bernard Ngandu</sub> | **651** | 732 | 9d | +103% | 2 | 242 | 87 <sub>15.2%</sub> | ▁▁▁▁▂▂▂▂▃█▅▄ |
 | 10 | <a href="https://github.com/pierreclaverkoko"><img src="https://avatars.githubusercontent.com/u/22777282?s=48" width="24" height="24" alt=""></a> [pierreclaverkoko](https://github.com/pierreclaverkoko)<br><sub>Pierre-Claver Koko Banywerha</sub> | **610** | 217 | 10d | +133% | 0 | 68 | 103 <sub>52.8%</sub> | ▁▃▂▂▂▂▂▂▃▄█▇ |
-| 11 | <a href="https://github.com/adkif"><img src="https://avatars.githubusercontent.com/u/45813955?s=48" width="24" height="24" alt=""></a> [adkif](https://github.com/adkif)<br><sub>Kifungo A</sub> | **591** | 88 | 0d | -34% | 0 | 233 | · | ▂▃▄█▆▆▅▂▄▃▃▁ |
+| 11 | <a href="https://github.com/adkif"><img src="https://avatars.githubusercontent.com/u/45813955?s=48" width="24" height="24" alt=""></a> [adkif](https://github.com/adkif)<br><sub>Kifungo A</sub> | **591** | 88 | 0d | -34% | 0 | 233 | 0 | ▂▃▄█▆▆▅▂▄▃▃▁ |
 | 12 | <a href="https://github.com/RolandM99"><img src="https://avatars.githubusercontent.com/u/71874425?s=48" width="24" height="24" alt=""></a> [RolandM99](https://github.com/RolandM99)<br><sub>Roland MN</sub> | **586** | 60 | 0d | -31% | 0 | 84 | · | ▂▃▂▃▂█▆▇█▄▆▄ |
 | 13 | <a href="https://github.com/Gbelsalvador"><img src="https://avatars.githubusercontent.com/u/154845913?s=48" width="24" height="24" alt=""></a> [Gbelsalvador](https://github.com/Gbelsalvador)<br><sub>BANYI BANTU GEDEON</sub> | **576** | 419 | 1d | -11% | 0 | 151 | · | ▃▅▃▃▂▃▆█▄▄█▄ |
 | 14 | <a href="https://github.com/hktom"><img src="https://avatars.githubusercontent.com/u/26512879?s=48" width="24" height="24" alt=""></a> [hktom](https://github.com/hktom)<br><sub>Tom Hikari</sub> | **570** | 54 | 0d | -5% | 20 | 97 | · | ▅█▄▅▄▄▅▆▇▄▆▄ |

@@ -2,7 +2,7 @@
 
 100 ranked out of 721 developers who list Burundi on GitHub. Entry needs about 8 followers. Updated 2026-12-25.
 
-2 of the 10 people checked so far published commits co-authored with Claude in the past year.
+2 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/blasius"><img src="https://avatars.githubusercontent.com/u/14139534?s=48" width="24" height="24" alt=""></a> [blasius](https://github.com/blasius)<br><sub>Blaise NDUWIMANA</sub> | **449** | 623 | 1d | -30% | 0 | 99 | 0 | ▂▃▂▁▂█▂▄▂▃▂▂ |
 | 9 | <a href="https://github.com/sagintel"><img src="https://avatars.githubusercontent.com/u/70371441?s=48" width="24" height="24" alt=""></a> [sagintel](https://github.com/sagintel) | **449** | 85 | 0d | +26% | 0 | 11 | 0 | ▃█▄▂▂▂▁▁▁▂▁▁ |
 | 10 | <a href="https://github.com/sgenlecroyant"><img src="https://avatars.githubusercontent.com/u/77142775?s=48" width="24" height="24" alt=""></a> [sgenlecroyant](https://github.com/sgenlecroyant)<br><sub>Franck Nsabimana</sub> | **413** | 74 | 0d | +124% | 0 | 9 | 0 | ▁▂▁▂▃▂▁▂▃▅▆█ |
-| 11 | <a href="https://github.com/Dylan-io"><img src="https://avatars.githubusercontent.com/u/270315390?s=48" width="24" height="24" alt=""></a> [Dylan-io](https://github.com/Dylan-io)<br><sub>Ardy Dylan</sub> | **411** | 1,043 | 0d | +366% | 0 | 10 | · | ▁▁▁▁▁▁▁▁▃▅█▃ |
+| 11 | <a href="https://github.com/Dylan-io"><img src="https://avatars.githubusercontent.com/u/270315390?s=48" width="24" height="24" alt=""></a> [Dylan-io](https://github.com/Dylan-io)<br><sub>Ardy Dylan</sub> | **411** | 1,043 | 0d | +366% | 0 | 10 | 0 | ▁▁▁▁▁▁▁▁▃▅█▃ |
 | 12 | <a href="https://github.com/Janeirohurley"><img src="https://avatars.githubusercontent.com/u/93239335?s=48" width="24" height="24" alt=""></a> [Janeirohurley](https://github.com/Janeirohurley)<br><sub>Janeiro Hurley</sub> | **391** | 474 | 0d | +59% | 0 | 21 | · | ▁▃▂▃▁▁▅▂▄█▂▂ |
 | 13 | <a href="https://github.com/klauskira07"><img src="https://avatars.githubusercontent.com/u/92312934?s=48" width="24" height="24" alt=""></a> [klauskira07](https://github.com/klauskira07)<br><sub>Klaus KIRA</sub> | **387** | 312 | 0d | -51% | 0 | 43 | · | ▁▁▁▂▁▂▁█▂▂▁▁ |
 | 14 | <a href="https://github.com/Ahmadfils"><img src="https://avatars.githubusercontent.com/u/106875358?s=48" width="24" height="24" alt=""></a> [Ahmadfils](https://github.com/Ahmadfils) | **382** | 154 | 5d | +164% | 0 | 69 | · | ▂▃▄▂▃▁▁▂▁▁█▇ |

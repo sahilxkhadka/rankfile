@@ -2,7 +2,7 @@
 
 102 ranked out of 40,267 developers who list Belgium on GitHub. Entry needs about 356 followers. Updated 2026-12-25.
 
-8 of the 10 people checked so far published commits co-authored with Claude in the past year.
+8 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/duggytuxy"><img src="https://avatars.githubusercontent.com/u/61513268?s=48" width="24" height="24" alt=""></a> [duggytuxy](https://github.com/duggytuxy)<br><sub>Laurent Minne</sub> | **867** | 9,802 | 365+d | 0% | 14 | 380 | 0 | ▂▆▇▇▆█▇▆█▆▇▇ |
 | 9 | <a href="https://github.com/estruyf"><img src="https://avatars.githubusercontent.com/u/2900833?s=48" width="24" height="24" alt=""></a> [estruyf](https://github.com/estruyf)<br><sub>Elio Struyf</sub> | **863** | 4,044 | 47d | +26% | 14 | 602 | 952 <sub>27.6%</sub> | ▂▄▃▃▂▃▂▄▄▇█▅ |
 | 10 | <a href="https://github.com/maartenba"><img src="https://avatars.githubusercontent.com/u/485230?s=48" width="24" height="24" alt=""></a> [maartenba](https://github.com/maartenba)<br><sub>Maarten Balliauw</sub> | **858** | 2,556 | 11d | +57% | 258 | 836 | 1 <sub>0.1%</sub> | ▂▂▃▄▃▄▂▂▃▃▇█ |
-| 11 | <a href="https://github.com/MichaelDeBoey"><img src="https://avatars.githubusercontent.com/u/6643991?s=48" width="24" height="24" alt=""></a> [MichaelDeBoey](https://github.com/MichaelDeBoey)<br><sub>Michaël De Boey</sub> | **856** | 2,015 | 12d | +280% | 847 | 990 | · | ▃▂▂▂▂▂▂▂▂█▇▇ |
+| 11 | <a href="https://github.com/MichaelDeBoey"><img src="https://avatars.githubusercontent.com/u/6643991?s=48" width="24" height="24" alt=""></a> [MichaelDeBoey](https://github.com/MichaelDeBoey)<br><sub>Michaël De Boey</sub> | **856** | 2,015 | 12d | +280% | 847 | 990 | 0 | ▃▂▂▂▂▂▂▂▂█▇▇ |
 | 12 | <a href="https://github.com/ja7ad"><img src="https://avatars.githubusercontent.com/u/56496801?s=48" width="24" height="24" alt=""></a> [ja7ad](https://github.com/ja7ad)<br><sub>Javad Rajabzadeh</sub> | **840** | 2,798 | 1d | -10% | 126 | 571 | · | ▁▁▁▂▁▂▂▂▃▂▃█ |
 | 13 | <a href="https://github.com/sleeyax"><img src="https://avatars.githubusercontent.com/u/30344294?s=48" width="24" height="24" alt=""></a> [sleeyax](https://github.com/sleeyax)<br><sub>Sleeyax</sub> | **837** | 1,877 | 5d | +32% | 16 | 507 | · | ▂▃▂▄▄▂▃▃▆▇█▆ |
 | 14 | <a href="https://github.com/wardpeet"><img src="https://avatars.githubusercontent.com/u/1120926?s=48" width="24" height="24" alt=""></a> [wardpeet](https://github.com/wardpeet)<br><sub>Ward Peeters</sub> | **837** | 2,791 | 4d | +53% | 991 | 399 | · | ▂▄▅▅▄▆▄▃▆▅█▆ |

@@ -2,7 +2,7 @@
 
 100 ranked out of 16,141 developers who list Ecuador on GitHub. Entry needs about 55 followers. Updated 2026-12-25.
 
-7 of the 10 people checked so far published commits co-authored with Claude in the past year.
+7 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/stsewd"><img src="https://avatars.githubusercontent.com/u/4975310?s=48" width="24" height="24" alt=""></a> [stsewd](https://github.com/stsewd)<br><sub>Santos Gallegos</sub> | **740** | 799 | 0d | +36% | 263 | 542 | 42 <sub>11.9%</sub> | ▂█▅▆▃▇▄▃▃▃▆▃ |
 | 9 | <a href="https://github.com/sauljabin"><img src="https://avatars.githubusercontent.com/u/5039802?s=48" width="24" height="24" alt=""></a> [sauljabin](https://github.com/sauljabin)<br><sub>Saúl Piña</sub> | **739** | 1,093 | 0d | +49% | 72 | 102 | 2 <sub>0.3%</sub> | ▁▂▂▂▂▄▃▁█▅▄▂ |
 | 10 | <a href="https://github.com/cristofima"><img src="https://avatars.githubusercontent.com/u/19628355?s=48" width="24" height="24" alt=""></a> [cristofima](https://github.com/cristofima)<br><sub>Cristopher Coronado</sub> | **712** | 1,690 | 7d | -18% | 0 | 77 | 0 | ▃▂▃▁▃▆▅▂▂█▂▅ |
-| 11 | <a href="https://github.com/devrchancay"><img src="https://avatars.githubusercontent.com/u/4138285?s=48" width="24" height="24" alt=""></a> [devrchancay](https://github.com/devrchancay)<br><sub>Ramón Chancay Ortega </sub> | **685** | 358 | 32d | +2% | 0 | 109 | · | ▁▃▅█▅▄▃▂▅▄▃▅ |
+| 11 | <a href="https://github.com/devrchancay"><img src="https://avatars.githubusercontent.com/u/4138285?s=48" width="24" height="24" alt=""></a> [devrchancay](https://github.com/devrchancay)<br><sub>Ramón Chancay Ortega </sub> | **685** | 358 | 32d | +2% | 0 | 109 | 0 | ▁▃▅█▅▄▃▂▅▄▃▅ |
 | 12 | <a href="https://github.com/ronnypro1"><img src="https://avatars.githubusercontent.com/u/77854490?s=48" width="24" height="24" alt=""></a> [ronnypro1](https://github.com/ronnypro1)<br><sub>RN&#95;ny</sub> | **658** | 264 | 0d | +5% | 0 | 69 | · | ▄███▄▃▂▂▃▂▃▄ |
 | 13 | <a href="https://github.com/LuisReinoso"><img src="https://avatars.githubusercontent.com/u/7484215?s=48" width="24" height="24" alt=""></a> [LuisReinoso](https://github.com/LuisReinoso)<br><sub>Luis Reinoso</sub> | **641** | 620 | 1d | +22% | 0 | 99 | · | ▄▄▂▃▂▁▄▄▃▃▅█ |
 | 14 | <a href="https://github.com/cagr1"><img src="https://avatars.githubusercontent.com/u/18517357?s=48" width="24" height="24" alt=""></a> [cagr1](https://github.com/cagr1)<br><sub>Carlos Gallardo</sub> | **634** | 2,638 | 166d | +63% | 0 | 73 | · | ▁▂▁▂▂▃▃▃▆█▇█ |

@@ -2,7 +2,7 @@
 
 99 ranked out of 1,114 developers who list Burkina Faso on GitHub. Entry needs about 8 followers. Updated 2026-12-25.
 
-7 of the 10 people checked so far published commits co-authored with Claude in the past year.
+7 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/jomvick"><img src="https://avatars.githubusercontent.com/u/217502378?s=48" width="24" height="24" alt=""></a> [jomvick](https://github.com/jomvick)<br><sub>koanda chekib</sub> | **612** | 1,162 | 1d | +121% | 1 | 10 | 1 <sub>0.1%</sub> | ▁▁▁▁▂▃▁▃▅▆█▆ |
 | 9 | <a href="https://github.com/PANK4SS"><img src="https://avatars.githubusercontent.com/u/187225425?s=48" width="24" height="24" alt=""></a> [PANK4SS](https://github.com/PANK4SS)<br><sub>Pankassi Jean-Louis Rayane BICABA</sub> | **592** | 868 | 0d | +33% | 9 | 42 | 0 | ▁▂▁▁▁▂▂▂▂█▇▄ |
 | 10 | <a href="https://github.com/serge-eric-kalaga"><img src="https://avatars.githubusercontent.com/u/73985179?s=48" width="24" height="24" alt=""></a> [serge-eric-kalaga](https://github.com/serge-eric-kalaga)<br><sub>KALAGA Serge Eric</sub> | **580** | 570 | 11d | +45% | 0 | 24 | 0 | ▃▅█▇▅▅▅▂▅▄▅▄ |
-| 11 | <a href="https://github.com/ao627515"><img src="https://avatars.githubusercontent.com/u/104501708?s=48" width="24" height="24" alt=""></a> [ao627515](https://github.com/ao627515)<br><sub>Abdoul Aziz Ouedraogo</sub> | **571** | 155 | 0d | -42% | 0 | 15 | · | ▆▆▄▃▆█▄▅▆▄▃▃ |
+| 11 | <a href="https://github.com/ao627515"><img src="https://avatars.githubusercontent.com/u/104501708?s=48" width="24" height="24" alt=""></a> [ao627515](https://github.com/ao627515)<br><sub>Abdoul Aziz Ouedraogo</sub> | **571** | 155 | 0d | -42% | 0 | 15 | 0 | ▆▆▄▃▆█▄▅▆▄▃▃ |
 | 12 | <a href="https://github.com/ArielShadrac"><img src="https://avatars.githubusercontent.com/u/155587622?s=48" width="24" height="24" alt=""></a> [ArielShadrac](https://github.com/ArielShadrac)<br><sub>Ouedraogo Fildouindé Ariel Shadrac</sub> | **569** | 1,360 | 0d | -15% | 6 | 39 | · | ▁▂▅▄█▄▂▁▂▃▁▂ |
 | 13 | <a href="https://github.com/NockiDevTech"><img src="https://avatars.githubusercontent.com/u/178903818?s=48" width="24" height="24" alt=""></a> [NockiDevTech](https://github.com/NockiDevTech)<br><sub>Lankoande  Enock</sub> | **553** | 314 | 1d | +62% | 0 | 57 | · | ▁▁▂▂▃▃▄▄▄▆█▅ |
 | 14 | <a href="https://github.com/Will-create"><img src="https://avatars.githubusercontent.com/u/58294883?s=48" width="24" height="24" alt=""></a> [Will-create](https://github.com/Will-create)<br><sub>Louis Bertson</sub> | **550** | 73 | 0d | -24% | 0 | 177 | · | ▅█▇▂▃▄▄▄▄▃▄▂ |

@@ -2,7 +2,7 @@
 
 100 ranked out of 631 developers who list Turkmenistan on GitHub. Entry needs about 14 followers. Updated 2026-12-25.
 
-4 of the 9 people checked so far published commits co-authored with Claude in the past year.
+4 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/berdimyradov"><img src="https://avatars.githubusercontent.com/u/11317096?s=48" width="24" height="24" alt=""></a> [berdimyradov](https://github.com/berdimyradov)<br><sub>Berdimyradov Kerim</sub> | **545** | 232 | 0d | -48% | 0 | 24 | 0 | ▅█▇▅▃▄▄▂▂▁▃▁ |
 | 8 | <a href="https://github.com/agamyratchariyev"><img src="https://avatars.githubusercontent.com/u/65080855?s=48" width="24" height="24" alt=""></a> [agamyratchariyev](https://github.com/agamyratchariyev)<br><sub>Agamyrat</sub> | **532** | 111 | 1d | +21% | 0 | 50 | 34 <sub>33.3%</sub> | ▄█▄▇▄▅▄▅▆▅▆▄ |
 | 9 | <a href="https://github.com/bridgecoresystems-cmd"><img src="https://avatars.githubusercontent.com/u/236211990?s=48" width="24" height="24" alt=""></a> [bridgecoresystems-cmd](https://github.com/bridgecoresystems-cmd)<br><sub>BridgeCore SYSTEMS</sub> | **526** | 87 | 187d | -19% | 0 | 117 | 64 <sub>66%</sub> | ▁▁▁▂▃▅█▅▅▅▅▃ |
-| 10 | <a href="https://github.com/bruno-keiko"><img src="https://avatars.githubusercontent.com/u/93909709?s=48" width="24" height="24" alt=""></a> [bruno-keiko](https://github.com/bruno-keiko)<br><sub>Bruno</sub> | **519** | 33 | 13d | 0% | 2 | 17 | · | ▂▃▃▃▃▄▄▅▆▆█▇ |
+| 10 | <a href="https://github.com/bruno-keiko"><img src="https://avatars.githubusercontent.com/u/93909709?s=48" width="24" height="24" alt=""></a> [bruno-keiko](https://github.com/bruno-keiko)<br><sub>Bruno</sub> | **519** | 33 | 13d | 0% | 2 | 17 | 0 | ▂▃▃▃▃▄▄▅▆▆█▇ |
 | 11 | <a href="https://github.com/noxur05"><img src="https://avatars.githubusercontent.com/u/149511416?s=48" width="24" height="24" alt=""></a> [noxur05](https://github.com/noxur05)<br><sub>Bagtyyar Rejepov</sub> | **517** | 198 | 4d | -23% | 0 | 21 | · | ▄▆▅█▇█▇▆▆▄▅▄ |
 | 12 | <a href="https://github.com/orazchollaev"><img src="https://avatars.githubusercontent.com/u/163140593?s=48" width="24" height="24" alt=""></a> [orazchollaev](https://github.com/orazchollaev)<br><sub>Oraznyýaz Çollaýew</sub> | **508** | 1,133 | 5d | +289% | 0 | 115 | · | ▁▂▂▁▂▁▁▁▄▅█▃ |
 | 13 | <a href="https://github.com/nazarovberdi"><img src="https://avatars.githubusercontent.com/u/87562105?s=48" width="24" height="24" alt=""></a> [nazarovberdi](https://github.com/nazarovberdi)<br><sub>Berdimyrat</sub> | **501** | 109 | 4d | +67% | 0 | 20 | · | ▃▃▃▃▂▃▂▄▆▃█▅ |

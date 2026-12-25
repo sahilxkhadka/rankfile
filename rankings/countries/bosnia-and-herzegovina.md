@@ -2,7 +2,7 @@
 
 100 ranked out of 4,675 developers who list Bosnia and Herzegovina on GitHub. Entry needs about 30 followers. Updated 2026-12-25.
 
-6 of the 10 people checked so far published commits co-authored with Claude in the past year.
+6 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/Arqu"><img src="https://avatars.githubusercontent.com/u/1760977?s=48" width="24" height="24" alt=""></a> [Arqu](https://github.com/Arqu)<br><sub>Asmir Avdicevic</sub> | **681** | 440 | 0d | -12% | 105 | 42 | 0 | ▂█▆▇▃▄▃▄▂▃▃▂ |
 | 9 | <a href="https://github.com/kemo"><img src="https://avatars.githubusercontent.com/u/100160?s=48" width="24" height="24" alt=""></a> [kemo](https://github.com/kemo) | **675** | 757 | 6d | +5% | 1 | 66 | 0 | ▁▂▃▅▃▂▄▂▅██▇ |
 | 10 | <a href="https://github.com/muhamed-didovic"><img src="https://avatars.githubusercontent.com/u/3872717?s=48" width="24" height="24" alt=""></a> [muhamed-didovic](https://github.com/muhamed-didovic)<br><sub>Muhamed</sub> | **665** | 1,647 | 141d | +2% | 0 | 53 | 337 <sub>33.3%</sub> | ▁▁▁▁▁▁▁▁▆▇█▂ |
-| 11 | <a href="https://github.com/MocLG"><img src="https://avatars.githubusercontent.com/u/143273094?s=48" width="24" height="24" alt=""></a> [MocLG](https://github.com/MocLG)<br><sub>Luka Gejak</sub> | **654** | 1,254 | 4d | +55% | 3 | 30 | · | █▄▄▃▅▆▅▂▂▂▆▆ |
+| 11 | <a href="https://github.com/MocLG"><img src="https://avatars.githubusercontent.com/u/143273094?s=48" width="24" height="24" alt=""></a> [MocLG](https://github.com/MocLG)<br><sub>Luka Gejak</sub> | **654** | 1,254 | 4d | +55% | 3 | 30 | 0 | █▄▄▃▅▆▅▂▂▂▆▆ |
 | 12 | <a href="https://github.com/penumbra23"><img src="https://avatars.githubusercontent.com/u/27889599?s=48" width="24" height="24" alt=""></a> [penumbra23](https://github.com/penumbra23)<br><sub>Branimir Malesevic</sub> | **643** | 131 | 5d | +102% | 32 | 45 | · | ▁▂▂▂▁▁▂▃▃▄█▅ |
 | 13 | <a href="https://github.com/esensar"><img src="https://avatars.githubusercontent.com/u/2764831?s=48" width="24" height="24" alt=""></a> [esensar](https://github.com/esensar)<br><sub>Ensar Sarajčić</sub> | **625** | 656 | 4d | -1% | 5 | 67 | · | ▃█▃▆▇▄▄▅▇▃▄▅ |
 | 14 | <a href="https://github.com/elvircrn"><img src="https://avatars.githubusercontent.com/u/5296734?s=48" width="24" height="24" alt=""></a> [elvircrn](https://github.com/elvircrn)<br><sub>Elvir Crnčević</sub> | **611** | 643 | 0d | +45% | 3 | 48 | · | ▅▃▃▂▃▄▃█▄▃█▇ |

@@ -2,7 +2,7 @@
 
 102 ranked out of 40,619 developers who list Thailand on GitHub. Entry needs about 219 followers. Updated 2026-12-25.
 
-8 of the 9 people checked so far published commits co-authored with Claude in the past year.
+8 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/siriwatknp"><img src="https://avatars.githubusercontent.com/u/18292247?s=48" width="24" height="24" alt=""></a> [siriwatknp](https://github.com/siriwatknp)<br><sub>Siriwat K</sub> | **835** | 1,004 | 96d | +88% | 241 | 933 | 79 <sub>12.6%</sub> | ▆▄▅▄▄▄▂▂▄▅█▄ |
 | 8 | <a href="https://github.com/zacksiri"><img src="https://avatars.githubusercontent.com/u/134488?s=48" width="24" height="24" alt=""></a> [zacksiri](https://github.com/zacksiri)<br><sub>Zack Siri</sub> | **821** | 4,132 | 54d | +31% | 9 | 263 | 1,076 <sub>31.5%</sub> | ▂▂▂▂▂▂▁▂▄▅▅█ |
 | 9 | <a href="https://github.com/narze"><img src="https://avatars.githubusercontent.com/u/248741?s=48" width="24" height="24" alt=""></a> [narze](https://github.com/narze)<br><sub>Manassarn "Noom" Manoonchai</sub> | **816** | 1,509 | 54d | +8% | 27 | 822 | 601 <sub>54.6%</sub> | ▂▂▂▃▂▄▅▄▃▆█▇ |
-| 10 | <a href="https://github.com/mightyiam"><img src="https://avatars.githubusercontent.com/u/635591?s=48" width="24" height="24" alt=""></a> [mightyiam](https://github.com/mightyiam)<br><sub>Shahar "Dawn" Or</sub> | **815** | 1,596 | 19d | -45% | 77 | 446 | · | ▃▄▂▃▄█▅▆▅▂▃▆ |
+| 10 | <a href="https://github.com/mightyiam"><img src="https://avatars.githubusercontent.com/u/635591?s=48" width="24" height="24" alt=""></a> [mightyiam](https://github.com/mightyiam)<br><sub>Shahar "Dawn" Or</sub> | **815** | 1,596 | 19d | -45% | 77 | 446 | 0 | ▃▄▂▃▄█▅▆▅▂▃▆ |
 | 11 | <a href="https://github.com/katopz"><img src="https://avatars.githubusercontent.com/u/97060?s=48" width="24" height="24" alt=""></a> [katopz](https://github.com/katopz)<br><sub>Todsaporn Banjerdkit</sub> | **783** | 22,574 | 239d | 0% | 0 | 531 | · | ▁▂▁▁▂▃▃▄▆▄██ |
 | 12 | <a href="https://github.com/un4ckn0wl3z"><img src="https://avatars.githubusercontent.com/u/16059320?s=48" width="24" height="24" alt=""></a> [un4ckn0wl3z](https://github.com/un4ckn0wl3z)<br><sub>unacknowledged¹³³⁷</sub> | **772** | 3,056 | 2d | +9% | 0 | 625 | · | ▃█▅▃▂▃▄▃▃▄▅▂ |
 | 13 | <a href="https://github.com/satnaing"><img src="https://avatars.githubusercontent.com/u/53733092?s=48" width="24" height="24" alt=""></a> [satnaing](https://github.com/satnaing)<br><sub>Sat Naing</sub> | **770** | 206 | 15d | +36% | 43 | 1,221 | · | ▂▃▂▃▃▅▇▃▂▄█▆ |

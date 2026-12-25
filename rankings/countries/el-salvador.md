@@ -2,7 +2,7 @@
 
 100 ranked out of 5,412 developers who list El Salvador on GitHub. Entry needs about 28 followers. Updated 2026-12-25.
 
-6 of the 10 people checked so far published commits co-authored with Claude in the past year.
+7 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/DiazzzDev"><img src="https://avatars.githubusercontent.com/u/174159480?s=48" width="24" height="24" alt=""></a> [DiazzzDev](https://github.com/DiazzzDev)<br><sub>Edwin Díaz</sub> | **678** | 923 | 0d | -11% | 17 | 33 | 0 | ▂▂▃▃▆▇▇▇█▆█▄ |
 | 9 | <a href="https://github.com/FredyRivera-dev"><img src="https://avatars.githubusercontent.com/u/116135955?s=48" width="24" height="24" alt=""></a> [FredyRivera-dev](https://github.com/FredyRivera-dev)<br><sub>Fredy Rivera</sub> | **676** | 797 | 0d | +3% | 1 | 30 | 0 | █▅▄▄▄▄▃▄▄▄▄▄ |
 | 10 | <a href="https://github.com/MarvinQuevedo"><img src="https://avatars.githubusercontent.com/u/28677010?s=48" width="24" height="24" alt=""></a> [MarvinQuevedo](https://github.com/MarvinQuevedo)<br><sub>Marvin Quevedo</sub> | **675** | 680 | 5d | +7% | 1 | 31 | 288 <sub>51.9%</sub> | ▁▁▁▂▂▂▂▂██▅▄ |
-| 11 | <a href="https://github.com/beihaili"><img src="https://avatars.githubusercontent.com/u/90946134?s=48" width="24" height="24" alt=""></a> [beihaili](https://github.com/beihaili)<br><sub>bhbtc1337</sub> | **648** | 990 | 11d | +133% | 31 | 35 | · | ▂▂▄█▇▂▂▃▄▄▂█ |
+| 11 | <a href="https://github.com/beihaili"><img src="https://avatars.githubusercontent.com/u/90946134?s=48" width="24" height="24" alt=""></a> [beihaili](https://github.com/beihaili)<br><sub>bhbtc1337</sub> | **648** | 990 | 11d | +133% | 31 | 35 | 239 <sub>39.6%</sub> | ▂▂▄█▇▂▂▃▄▄▂█ |
 | 12 | <a href="https://github.com/saulhdev"><img src="https://avatars.githubusercontent.com/u/6044050?s=48" width="24" height="24" alt=""></a> [saulhdev](https://github.com/saulhdev)<br><sub>Saul Henriquez</sub> | **642** | 683 | 2d | +17% | 4 | 57 | · | ▄▄▃▃▄▃▅▄▅▄█▃ |
 | 13 | <a href="https://github.com/eliseo-arevalo"><img src="https://avatars.githubusercontent.com/u/96401071?s=48" width="24" height="24" alt=""></a> [eliseo-arevalo](https://github.com/eliseo-arevalo)<br><sub>Eliseo Arévalo</sub> | **635** | 441 | 2d | +7% | 7 | 41 | · | ▂▄▂▃▃▂▄▃▄█▅▁ |
 | 14 | <a href="https://github.com/D3Portillo"><img src="https://avatars.githubusercontent.com/u/26236985?s=48" width="24" height="24" alt=""></a> [D3Portillo](https://github.com/D3Portillo)<br><sub>Denny Portillo</sub> | **630** | 422 | 0d | -2% | 3 | 200 | · | ▃▇▆█▄▃▃▅▆▃▇▄ |
@@ -150,11 +150,12 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/MarvinQuevedo"><img src="https://avatars.githubusercontent.com/u/28677010?s=48" width="24" height="24" alt=""></a> [MarvinQuevedo](https://github.com/MarvinQuevedo)<br><sub>Marvin Quevedo</sub> | **288 <sub>51.9%</sub>** | ▁▁▁▂▂▂▂▂██▅▄ |
-| 2 | <a href="https://github.com/wmoralesdev"><img src="https://avatars.githubusercontent.com/u/45005491?s=48" width="24" height="24" alt=""></a> [wmoralesdev](https://github.com/wmoralesdev)<br><sub>Walter Morales</sub> | **95 <sub>13.3%</sub>** | ▁▂▂▃▃▄▃▅▄▇█▆ |
-| 3 | <a href="https://github.com/LemonMantis5571"><img src="https://avatars.githubusercontent.com/u/85099589?s=48" width="24" height="24" alt=""></a> [LemonMantis5571](https://github.com/LemonMantis5571)<br><sub>Leonel Guerrero</sub> | **75 <sub>4%</sub>** | ▂▃▃▂▂▂▂█▄▃▅▆ |
-| 4 | <a href="https://github.com/Skalas"><img src="https://avatars.githubusercontent.com/u/5437081?s=48" width="24" height="24" alt=""></a> [Skalas](https://github.com/Skalas)<br><sub>Miguel Angel Escalante</sub> | **55 <sub>27.8%</sub>** | ▁▂▂▂▁▆▅▂▆▄█▅ |
-| 5 | <a href="https://github.com/Forte11Cuba"><img src="https://avatars.githubusercontent.com/u/113469736?s=48" width="24" height="24" alt=""></a> [Forte11Cuba](https://github.com/Forte11Cuba)<br><sub>Forte11</sub> | **24 <sub>1.5%</sub>** | ▁▄▅▄▃▂▁▁▃█▃▃ |
-| 6 | <a href="https://github.com/KevLehman"><img src="https://avatars.githubusercontent.com/u/11577696?s=48" width="24" height="24" alt=""></a> [KevLehman](https://github.com/KevLehman)<br><sub>Kevin Aleman</sub> | **20 <sub>1.5%</sub>** | ▂▃▃▄▃▆▆▃▃▄█▆ |
+| 2 | <a href="https://github.com/beihaili"><img src="https://avatars.githubusercontent.com/u/90946134?s=48" width="24" height="24" alt=""></a> [beihaili](https://github.com/beihaili)<br><sub>bhbtc1337</sub> | **239 <sub>39.6%</sub>** | ▂▂▄█▇▂▂▃▄▄▂█ |
+| 3 | <a href="https://github.com/wmoralesdev"><img src="https://avatars.githubusercontent.com/u/45005491?s=48" width="24" height="24" alt=""></a> [wmoralesdev](https://github.com/wmoralesdev)<br><sub>Walter Morales</sub> | **95 <sub>13.3%</sub>** | ▁▂▂▃▃▄▃▅▄▇█▆ |
+| 4 | <a href="https://github.com/LemonMantis5571"><img src="https://avatars.githubusercontent.com/u/85099589?s=48" width="24" height="24" alt=""></a> [LemonMantis5571](https://github.com/LemonMantis5571)<br><sub>Leonel Guerrero</sub> | **75 <sub>4%</sub>** | ▂▃▃▂▂▂▂█▄▃▅▆ |
+| 5 | <a href="https://github.com/Skalas"><img src="https://avatars.githubusercontent.com/u/5437081?s=48" width="24" height="24" alt=""></a> [Skalas](https://github.com/Skalas)<br><sub>Miguel Angel Escalante</sub> | **55 <sub>27.8%</sub>** | ▁▂▂▂▁▆▅▂▆▄█▅ |
+| 6 | <a href="https://github.com/Forte11Cuba"><img src="https://avatars.githubusercontent.com/u/113469736?s=48" width="24" height="24" alt=""></a> [Forte11Cuba](https://github.com/Forte11Cuba)<br><sub>Forte11</sub> | **24 <sub>1.5%</sub>** | ▁▄▅▄▃▂▁▁▃█▃▃ |
+| 7 | <a href="https://github.com/KevLehman"><img src="https://avatars.githubusercontent.com/u/11577696?s=48" width="24" height="24" alt=""></a> [KevLehman](https://github.com/KevLehman)<br><sub>Kevin Aleman</sub> | **20 <sub>1.5%</sub>** | ▂▃▃▄▃▆▆▃▃▄█▆ |
 
 </details>
 

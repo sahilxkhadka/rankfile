@@ -2,7 +2,7 @@
 
 98 ranked out of 833 developers who list Haiti on GitHub. Entry needs about 7 followers. Updated 2026-12-25.
 
-6 of the 10 people checked so far published commits co-authored with Claude in the past year.
+7 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/thecassion"><img src="https://avatars.githubusercontent.com/u/12730875?s=48" width="24" height="24" alt=""></a> [thecassion](https://github.com/thecassion)<br><sub>Pierre Robentz CASSION</sub> | **518** | 291 | 0d | +43% | 0 | 31 | 11 <sub>4.8%</sub> | ▁▂▁▂▁▂▂▄▆▇█▂ |
 | 9 | <a href="https://github.com/jkenley"><img src="https://avatars.githubusercontent.com/u/8725648?s=48" width="24" height="24" alt=""></a> [jkenley](https://github.com/jkenley)<br><sub>Kenley Jean</sub> | **516** | 135 | 57d | 0% | 0 | 84 | 1 <sub>1.6%</sub> | ▂▁▂▅▅█▆▂▄▃▇▄ |
 | 10 | <a href="https://github.com/jbob9"><img src="https://avatars.githubusercontent.com/u/66387067?s=48" width="24" height="24" alt=""></a> [jbob9](https://github.com/jbob9)<br><sub>Jean Baptiste Berlensky O.</sub> | **482** | 129 | 9d | +37% | 0 | 14 | 32 <sub>26.9%</sub> | ▄█▃▄▃▄▃▃▄▄▇▆ |
-| 11 | <a href="https://github.com/bendy2509"><img src="https://avatars.githubusercontent.com/u/135654002?s=48" width="24" height="24" alt=""></a> [bendy2509](https://github.com/bendy2509)<br><sub>Bendy SERVILUS</sub> | **471** | 265 | 0d | +70% | 0 | 7 | · | ▄▂▂▄▂▁▄▄▃▆█▅ |
+| 11 | <a href="https://github.com/bendy2509"><img src="https://avatars.githubusercontent.com/u/135654002?s=48" width="24" height="24" alt=""></a> [bendy2509](https://github.com/bendy2509)<br><sub>Bendy SERVILUS</sub> | **471** | 265 | 0d | +70% | 0 | 7 | 81 <sub>35.1%</sub> | ▄▂▂▄▂▁▄▄▃▆█▅ |
 | 12 | <a href="https://github.com/EdManDev"><img src="https://avatars.githubusercontent.com/u/29899463?s=48" width="24" height="24" alt=""></a> [EdManDev](https://github.com/EdManDev) | **454** | 118 | 0d | -30% | 0 | 44 | · | ▄█▅█▅▃▆▆▃▅▅▂ |
 | 13 | <a href="https://github.com/FalandyJEAN"><img src="https://avatars.githubusercontent.com/u/128002258?s=48" width="24" height="24" alt=""></a> [FalandyJEAN](https://github.com/FalandyJEAN)<br><sub>Falandy Jean</sub> | **444** | 181 | 0d | +26% | 0 | 7 | · | ▁▁▂▁▂█▅▃▂▆▂▆ |
 | 14 | <a href="https://github.com/KeitelDOG"><img src="https://avatars.githubusercontent.com/u/14042152?s=48" width="24" height="24" alt=""></a> [KeitelDOG](https://github.com/KeitelDOG)<br><sub>Keitel Jovin</sub> | **436** | 37 | 0d | +94% | 1 | 32 | · | ▁▂▂▃▄▂▃▄▃▇█▃ |
@@ -147,12 +147,13 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/jsbeaudry"><img src="https://avatars.githubusercontent.com/u/44278705?s=48" width="24" height="24" alt=""></a> [jsbeaudry](https://github.com/jsbeaudry)<br><sub>Beaudry Jean Sauvenel</sub> | **60 <sub>50.4%</sub>** | ▂▅▄▇▄█▆▄▄▃▃▄ |
-| 2 | <a href="https://github.com/jbob9"><img src="https://avatars.githubusercontent.com/u/66387067?s=48" width="24" height="24" alt=""></a> [jbob9](https://github.com/jbob9)<br><sub>Jean Baptiste Berlensky O.</sub> | **32 <sub>26.9%</sub>** | ▄█▃▄▃▄▃▃▄▄▇▆ |
-| 3 | <a href="https://github.com/midsonlajeanty"><img src="https://avatars.githubusercontent.com/u/63215721?s=48" width="24" height="24" alt=""></a> [midsonlajeanty](https://github.com/midsonlajeanty)<br><sub>Louis Midson Lajeanty</sub> | **19 <sub>1%</sub>** | ▁▁▁▁▁▂▂▂▅▆█▄ |
-| 4 | <a href="https://github.com/thecassion"><img src="https://avatars.githubusercontent.com/u/12730875?s=48" width="24" height="24" alt=""></a> [thecassion](https://github.com/thecassion)<br><sub>Pierre Robentz CASSION</sub> | **11 <sub>4.8%</sub>** | ▁▂▁▂▁▂▂▄▆▇█▂ |
-| 5 | <a href="https://github.com/AD0791"><img src="https://avatars.githubusercontent.com/u/32604741?s=48" width="24" height="24" alt=""></a> [AD0791](https://github.com/AD0791)<br><sub>Alexandro Disla</sub> | **6 <sub>3%</sub>** | ▂▅▃▅▇▂█▃▃▅▄▇ |
-| 6 | <a href="https://github.com/jkenley"><img src="https://avatars.githubusercontent.com/u/8725648?s=48" width="24" height="24" alt=""></a> [jkenley](https://github.com/jkenley)<br><sub>Kenley Jean</sub> | **1 <sub>1.6%</sub>** | ▂▁▂▅▅█▆▂▄▃▇▄ |
+| 1 | <a href="https://github.com/bendy2509"><img src="https://avatars.githubusercontent.com/u/135654002?s=48" width="24" height="24" alt=""></a> [bendy2509](https://github.com/bendy2509)<br><sub>Bendy SERVILUS</sub> | **81 <sub>35.1%</sub>** | ▄▂▂▄▂▁▄▄▃▆█▅ |
+| 2 | <a href="https://github.com/jsbeaudry"><img src="https://avatars.githubusercontent.com/u/44278705?s=48" width="24" height="24" alt=""></a> [jsbeaudry](https://github.com/jsbeaudry)<br><sub>Beaudry Jean Sauvenel</sub> | **60 <sub>50.4%</sub>** | ▂▅▄▇▄█▆▄▄▃▃▄ |
+| 3 | <a href="https://github.com/jbob9"><img src="https://avatars.githubusercontent.com/u/66387067?s=48" width="24" height="24" alt=""></a> [jbob9](https://github.com/jbob9)<br><sub>Jean Baptiste Berlensky O.</sub> | **32 <sub>26.9%</sub>** | ▄█▃▄▃▄▃▃▄▄▇▆ |
+| 4 | <a href="https://github.com/midsonlajeanty"><img src="https://avatars.githubusercontent.com/u/63215721?s=48" width="24" height="24" alt=""></a> [midsonlajeanty](https://github.com/midsonlajeanty)<br><sub>Louis Midson Lajeanty</sub> | **19 <sub>1%</sub>** | ▁▁▁▁▁▂▂▂▅▆█▄ |
+| 5 | <a href="https://github.com/thecassion"><img src="https://avatars.githubusercontent.com/u/12730875?s=48" width="24" height="24" alt=""></a> [thecassion](https://github.com/thecassion)<br><sub>Pierre Robentz CASSION</sub> | **11 <sub>4.8%</sub>** | ▁▂▁▂▁▂▂▄▆▇█▂ |
+| 6 | <a href="https://github.com/AD0791"><img src="https://avatars.githubusercontent.com/u/32604741?s=48" width="24" height="24" alt=""></a> [AD0791](https://github.com/AD0791)<br><sub>Alexandro Disla</sub> | **6 <sub>3%</sub>** | ▂▅▃▅▇▂█▃▃▅▄▇ |
+| 7 | <a href="https://github.com/jkenley"><img src="https://avatars.githubusercontent.com/u/8725648?s=48" width="24" height="24" alt=""></a> [jkenley](https://github.com/jkenley)<br><sub>Kenley Jean</sub> | **1 <sub>1.6%</sub>** | ▂▁▂▅▅█▆▂▄▃▇▄ |
 
 </details>
 

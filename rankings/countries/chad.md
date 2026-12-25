@@ -2,7 +2,7 @@
 
 99 ranked out of 352 developers who list Chad on GitHub. Entry needs about 3 followers. Updated 2026-12-25.
 
-1 of the 10 people checked so far published commits co-authored with Claude in the past year.
+1 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/steveyandev"><img src="https://avatars.githubusercontent.com/u/142183898?s=48" width="24" height="24" alt=""></a> [steveyandev](https://github.com/steveyandev)<br><sub>Steve Yanyara</sub> | **259** | 45 | 0d | +17% | 0 | 4 | 0 | ▁▁▁▂▅▃▄▃▃█▁▂ |
 | 9 | <a href="https://github.com/BenjosMB235"><img src="https://avatars.githubusercontent.com/u/166937143?s=48" width="24" height="24" alt=""></a> [BenjosMB235](https://github.com/BenjosMB235)<br><sub>MBAIRAM BENJAMIN BEASSOUM</sub> | **244** | 89 | 0d | -11% | 1 | 4 | 0 | ▁▁▆█▃▁▁▂▁▁▁▁ |
 | 10 | <a href="https://github.com/Djerade"><img src="https://avatars.githubusercontent.com/u/70259653?s=48" width="24" height="24" alt=""></a> [Djerade](https://github.com/Djerade)<br><sub>Djeradé Golbé Parfait</sub> | **237** | 87 | 1d | +24% | 0 | 8 | 0 | ▇▆▅█▅▂▁▁▁▂▃▄ |
-| 11 | <a href="https://github.com/AliAttyallahAli"><img src="https://avatars.githubusercontent.com/u/101755510?s=48" width="24" height="24" alt=""></a> [AliAttyallahAli](https://github.com/AliAttyallahAli)<br><sub>Ali Attyallah Ali</sub> | **220** | 176 | 0d | +120% | 0 | 13 | · | █▂▁▁▃▁▁▁▁▄▃▁ |
+| 11 | <a href="https://github.com/AliAttyallahAli"><img src="https://avatars.githubusercontent.com/u/101755510?s=48" width="24" height="24" alt=""></a> [AliAttyallahAli](https://github.com/AliAttyallahAli)<br><sub>Ali Attyallah Ali</sub> | **220** | 176 | 0d | +120% | 0 | 13 | 0 | █▂▁▁▃▁▁▁▁▄▃▁ |
 | 12 | <a href="https://github.com/Mbaigo"><img src="https://avatars.githubusercontent.com/u/16645019?s=48" width="24" height="24" alt=""></a> [Mbaigo](https://github.com/Mbaigo)<br><sub>Evrard</sub> | **219** | 94 | 0d | +3% | 0 | 3 | · | ▃▁▂█▂▂▄▂▁▂▄▁ |
 | 13 | <a href="https://github.com/TomkerDev"><img src="https://avatars.githubusercontent.com/u/168757921?s=48" width="24" height="24" alt=""></a> [TomkerDev](https://github.com/TomkerDev)<br><sub>TOMTE Hassane</sub> | **213** | 259 | 0d | +96% | 0 | 3 | · | ▁▃▃▄▅▁▄▁▅█▁▁ |
 | 14 | <a href="https://github.com/chupacker"><img src="https://avatars.githubusercontent.com/u/91909231?s=48" width="24" height="24" alt=""></a> [chupacker](https://github.com/chupacker)<br><sub>chu pack</sub> | **211** | 54 | 0d | -20% | 0 | 9 | · | ▁▁▂▁▅█▄▆▁▄▁▁ |

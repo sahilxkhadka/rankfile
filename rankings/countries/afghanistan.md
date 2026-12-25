@@ -2,7 +2,7 @@
 
 100 ranked out of 4,796 developers who list Afghanistan on GitHub. Entry needs about 45 followers. Updated 2026-12-25.
 
-3 of the 10 people checked so far published commits co-authored with Claude in the past year.
+3 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/sulimanshams"><img src="https://avatars.githubusercontent.com/u/155476691?s=48" width="24" height="24" alt=""></a> [sulimanshams](https://github.com/sulimanshams)<br><sub>Soliman Shams</sub> | **587** | 224 | 65d | +154% | 0 | 67 | 0 | ▂▂▁▂▂▃▃▃▃▂█▇ |
 | 9 | <a href="https://github.com/Satayesh-Esmaily"><img src="https://avatars.githubusercontent.com/u/206318544?s=48" width="24" height="24" alt=""></a> [Satayesh-Esmaily](https://github.com/Satayesh-Esmaily)<br><sub>Satayesh Esmaily</sub> | **582** | 1,283 | 2d | -38% | 52 | 69 | 0 | ▃▅▅▅▇▆▃▆▄▂█▄ |
 | 10 | <a href="https://github.com/MOwaisAzizi"><img src="https://avatars.githubusercontent.com/u/153943409?s=48" width="24" height="24" alt=""></a> [MOwaisAzizi](https://github.com/MOwaisAzizi)<br><sub>Mohammad Owais Azizi</sub> | **580** | 112 | 8d | -14% | 0 | 105 | 0 | █▅▄▄▄▄▅▆▇▆▅▃ |
-| 11 | <a href="https://github.com/shahghasiadil"><img src="https://avatars.githubusercontent.com/u/64509320?s=48" width="24" height="24" alt=""></a> [shahghasiadil](https://github.com/shahghasiadil)<br><sub>Shahghasi Adil</sub> | **579** | 84 | 0d | +15% | 1 | 115 | · | ▃▂▅█▆▃▁▃▃▃▃▂ |
+| 11 | <a href="https://github.com/shahghasiadil"><img src="https://avatars.githubusercontent.com/u/64509320?s=48" width="24" height="24" alt=""></a> [shahghasiadil](https://github.com/shahghasiadil)<br><sub>Shahghasi Adil</sub> | **579** | 84 | 0d | +15% | 1 | 115 | 0 | ▃▂▅█▆▃▁▃▃▃▃▂ |
 | 12 | <a href="https://github.com/ahmadjoya"><img src="https://avatars.githubusercontent.com/u/35627961?s=48" width="24" height="24" alt=""></a> [ahmadjoya](https://github.com/ahmadjoya)<br><sub>Ahmad Joya</sub> | **552** | 23 | 103d | +63% | 0 | 94 | · | ▁▁▁▁▁▁▁▂▄▅█▃ |
 | 13 | <a href="https://github.com/FatemaAhm4di"><img src="https://avatars.githubusercontent.com/u/161871547?s=48" width="24" height="24" alt=""></a> [FatemaAhm4di](https://github.com/FatemaAhm4di)<br><sub>Fatema Ahmadi</sub> | **551** | 377 | 0d | -42% | 0 | 80 | · | ▁▃▅█▆▆▇▄▆▄▄▁ |
 | 14 | <a href="https://github.com/M-Anwar-Hussaini"><img src="https://avatars.githubusercontent.com/u/131291114?s=48" width="24" height="24" alt=""></a> [M-Anwar-Hussaini](https://github.com/M-Anwar-Hussaini)<br><sub>Anwar Hussaini</sub> | **546** | 77 | 6d | +3% | 0 | 52 | · | ▂▂█▄▂▂▃▂▃▂▄▂ |

@@ -2,7 +2,7 @@
 
 100 ranked out of 15,736 developers who list Kazakhstan on GitHub. Entry needs about 72 followers. Updated 2026-12-25.
 
-8 of the 10 people checked so far published commits co-authored with Claude in the past year.
+9 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/rodion-m"><img src="https://avatars.githubusercontent.com/u/36400912?s=48" width="24" height="24" alt=""></a> [rodion-m](https://github.com/rodion-m)<br><sub>Rodion Mostovoi</sub> | **749** | 1,275 | 87d | 0% | 0 | 161 | 477 <sub>46.5%</sub> | ▁▂▁▁▂▂▃▂▄▅▆█ |
 | 9 | <a href="https://github.com/0xAX"><img src="https://avatars.githubusercontent.com/u/2699235?s=48" width="24" height="24" alt=""></a> [0xAX](https://github.com/0xAX)<br><sub>Alex Kuleshov</sub> | **733** | 750 | 3d | +45% | 33 | 3,816 | 0 | ▁▃▄▂▂▃▅▃▅▅█▂ |
 | 10 | <a href="https://github.com/bivlked"><img src="https://avatars.githubusercontent.com/u/50226185?s=48" width="24" height="24" alt=""></a> [bivlked](https://github.com/bivlked)<br><sub>Ivan Bondarev</sub> | **733** | 1,301 | 0d | +39% | 6 | 81 | 701 <sub>35.5%</sub> | █▃▅▄▂▄▃▃▆▅▄▅ |
-| 11 | <a href="https://github.com/adiletpn"><img src="https://avatars.githubusercontent.com/u/249669826?s=48" width="24" height="24" alt=""></a> [adiletpn](https://github.com/adiletpn)<br><sub>Adilet Zholdasbek</sub> | **710** | 3,687 | 0d | +182% | 0 | 82 | · | ▁▁▁▁▁▁▁▁▅█▆▃ |
+| 11 | <a href="https://github.com/adiletpn"><img src="https://avatars.githubusercontent.com/u/249669826?s=48" width="24" height="24" alt=""></a> [adiletpn](https://github.com/adiletpn)<br><sub>Adilet Zholdasbek</sub> | **710** | 3,687 | 0d | +182% | 0 | 82 | 250 <sub>8.3%</sub> | ▁▁▁▁▁▁▁▁▅█▆▃ |
 | 12 | <a href="https://github.com/SapphoSys"><img src="https://avatars.githubusercontent.com/u/22654782?s=48" width="24" height="24" alt=""></a> [SapphoSys](https://github.com/SapphoSys)<br><sub>Chloe</sub> | **697** | 2,387 | 1d | -69% | 9 | 391 | · | ▅▃▆▅▄█▅▅▁▂▂▁ |
 | 13 | <a href="https://github.com/kekekeks"><img src="https://avatars.githubusercontent.com/u/1067584?s=48" width="24" height="24" alt=""></a> [kekekeks](https://github.com/kekekeks)<br><sub>Nikita Tsukanov</sub> | **693** | 578 | 0d | -6% | 87 | 530 | · | ▁▄▇▇▅█▇▃▅▄▅▄ |
 | 14 | <a href="https://github.com/artemnovichkov"><img src="https://avatars.githubusercontent.com/u/5051597?s=48" width="24" height="24" alt=""></a> [artemnovichkov](https://github.com/artemnovichkov)<br><sub>Artem Novichkov</sub> | **679** | 1,178 | 4d | +83% | 3 | 619 | · | █▄▂▁▂▂▂▂▅█▃▃ |
@@ -154,8 +154,9 @@
 | 3 | <a href="https://github.com/bivlked"><img src="https://avatars.githubusercontent.com/u/50226185?s=48" width="24" height="24" alt=""></a> [bivlked](https://github.com/bivlked)<br><sub>Ivan Bondarev</sub> | **701 <sub>35.5%</sub>** | █▃▅▄▂▄▃▃▆▅▄▅ |
 | 4 | <a href="https://github.com/rodion-m"><img src="https://avatars.githubusercontent.com/u/36400912?s=48" width="24" height="24" alt=""></a> [rodion-m](https://github.com/rodion-m)<br><sub>Rodion Mostovoi</sub> | **477 <sub>46.5%</sub>** | ▁▂▁▁▂▂▃▂▄▅▆█ |
 | 5 | <a href="https://github.com/anuveyatsu"><img src="https://avatars.githubusercontent.com/u/17809581?s=48" width="24" height="24" alt=""></a> [anuveyatsu](https://github.com/anuveyatsu)<br><sub>Anuar Ustayev &#40;aka Anu&#41;</sub> | **472 <sub>43.9%</sub>** | ▂▃▃▂▃▅▃▃█▇▆▇ |
-| 6 | <a href="https://github.com/skulmakov-oss"><img src="https://avatars.githubusercontent.com/u/261052971?s=48" width="24" height="24" alt=""></a> [skulmakov-oss](https://github.com/skulmakov-oss)<br><sub>Said</sub> | **230 <sub>12.7%</sub>** | ▁▁▂▃▆█▆▄▃▃▄▃ |
-| 7 | <a href="https://github.com/emil14"><img src="https://avatars.githubusercontent.com/u/6453537?s=48" width="24" height="24" alt=""></a> [emil14](https://github.com/emil14)<br><sub>Emil Valeev</sub> | **207 <sub>15.6%</sub>** | ▂▂▂▅▂▂▂▄▆█▇▆ |
+| 6 | <a href="https://github.com/adiletpn"><img src="https://avatars.githubusercontent.com/u/249669826?s=48" width="24" height="24" alt=""></a> [adiletpn](https://github.com/adiletpn)<br><sub>Adilet Zholdasbek</sub> | **250 <sub>8.3%</sub>** | ▁▁▁▁▁▁▁▁▅█▆▃ |
+| 7 | <a href="https://github.com/skulmakov-oss"><img src="https://avatars.githubusercontent.com/u/261052971?s=48" width="24" height="24" alt=""></a> [skulmakov-oss](https://github.com/skulmakov-oss)<br><sub>Said</sub> | **230 <sub>12.7%</sub>** | ▁▁▂▃▆█▆▄▃▃▄▃ |
+| 8 | <a href="https://github.com/emil14"><img src="https://avatars.githubusercontent.com/u/6453537?s=48" width="24" height="24" alt=""></a> [emil14](https://github.com/emil14)<br><sub>Emil Valeev</sub> | **207 <sub>15.6%</sub>** | ▂▂▂▅▂▂▂▄▆█▇▆ |
 
 </details>
 

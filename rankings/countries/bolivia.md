@@ -2,7 +2,7 @@
 
 98 ranked out of 7,656 developers who list Bolivia on GitHub. Entry needs about 33 followers. Updated 2026-12-25.
 
-5 of the 10 people checked so far published commits co-authored with Claude in the past year.
+6 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/stanlee321"><img src="https://avatars.githubusercontent.com/u/7696948?s=48" width="24" height="24" alt=""></a> [stanlee321](https://github.com/stanlee321)<br><sub>Stanley Salvatierra</sub> | **633** | 228 | 0d | +9% | 3 | 54 | 130 <sub>65.7%</sub> | ▁▂▂▃▃▃▂▃▅█▇▄ |
 | 9 | <a href="https://github.com/carlos-olivera"><img src="https://avatars.githubusercontent.com/u/1182541?s=48" width="24" height="24" alt=""></a> [carlos-olivera](https://github.com/carlos-olivera)<br><sub>Carlos Olivera Terrazas</sub> | **627** | 312 | 5d | +32% | 37 | 46 | 4 <sub>2.8%</sub> | ▂▄▂▂▃▂▃▆▅▄█▅ |
 | 10 | <a href="https://github.com/FernandoVCG33"><img src="https://avatars.githubusercontent.com/u/197964541?s=48" width="24" height="24" alt=""></a> [FernandoVCG33](https://github.com/FernandoVCG33)<br><sub>Fernando Vidal Catacora Gonzales</sub> | **627** | 667 | 0d | -27% | 0 | 66 | 0 | █▇▃▂▂▂▂▂▂▂▂▁ |
-| 11 | <a href="https://github.com/mauforonda"><img src="https://avatars.githubusercontent.com/u/4010711?s=48" width="24" height="24" alt=""></a> [mauforonda](https://github.com/mauforonda)<br><sub>Mau Foronda</sub> | **620** | 546 | 22d | -4% | 0 | 120 | · | ▆▇▂▆▆▇▄▆█▅█▅ |
+| 11 | <a href="https://github.com/mauforonda"><img src="https://avatars.githubusercontent.com/u/4010711?s=48" width="24" height="24" alt=""></a> [mauforonda](https://github.com/mauforonda)<br><sub>Mau Foronda</sub> | **620** | 546 | 22d | -4% | 0 | 120 | 19 <sub>6.4%</sub> | ▆▇▂▆▆▇▄▆█▅█▅ |
 | 12 | <a href="https://github.com/Walsen"><img src="https://avatars.githubusercontent.com/u/10902?s=48" width="24" height="24" alt=""></a> [Walsen](https://github.com/Walsen)<br><sub>Sergio D. Rodríguez Inclán</sub> | **605** | 1,692 | 0d | -63% | 8 | 37 | · | ▁▃█▁▂▂▁▁▂▁▁▁ |
 | 13 | <a href="https://github.com/mariocesar"><img src="https://avatars.githubusercontent.com/u/25034?s=48" width="24" height="24" alt=""></a> [mariocesar](https://github.com/mariocesar)<br><sub>Mario-César</sub> | **597** | 903 | 5d | +164% | 5 | 176 | · | ▁▁▁▁▂▁▁▁▆█▆▄ |
 | 14 | <a href="https://github.com/rivera-ernesto"><img src="https://avatars.githubusercontent.com/u/1261982?s=48" width="24" height="24" alt=""></a> [rivera-ernesto](https://github.com/rivera-ernesto)<br><sub>Ernesto Rivera</sub> | **597** | 296 | 3d | +1% | 0 | 189 | · | ▁▁▁▁▁▂▅▃▄█▇▃ |
@@ -150,8 +150,9 @@
 | 1 | <a href="https://github.com/ggonzalez94"><img src="https://avatars.githubusercontent.com/u/17907743?s=48" width="24" height="24" alt=""></a> [ggonzalez94](https://github.com/ggonzalez94)<br><sub>Gustavo Gonzalez</sub> | **427 <sub>52.2%</sub>** | ▂▂▄▄▄▄▃▂▃▃▇█ |
 | 2 | <a href="https://github.com/nicobytes"><img src="https://avatars.githubusercontent.com/u/7611944?s=48" width="24" height="24" alt=""></a> [nicobytes](https://github.com/nicobytes)<br><sub>Nicolas Molina Monroy</sub> | **238 <sub>27.1%</sub>** | ▂▃▃▃▃▄▄▃█▅▅▆ |
 | 3 | <a href="https://github.com/stanlee321"><img src="https://avatars.githubusercontent.com/u/7696948?s=48" width="24" height="24" alt=""></a> [stanlee321](https://github.com/stanlee321)<br><sub>Stanley Salvatierra</sub> | **130 <sub>65.7%</sub>** | ▁▂▂▃▃▃▂▃▅█▇▄ |
-| 4 | <a href="https://github.com/ospfranco"><img src="https://avatars.githubusercontent.com/u/1634213?s=48" width="24" height="24" alt=""></a> [ospfranco](https://github.com/ospfranco)<br><sub>Oscar Franco</sub> | **16 <sub>2.7%</sub>** | ▃▅▄█▆▅▄▅▃▂▂▂ |
-| 5 | <a href="https://github.com/carlos-olivera"><img src="https://avatars.githubusercontent.com/u/1182541?s=48" width="24" height="24" alt=""></a> [carlos-olivera](https://github.com/carlos-olivera)<br><sub>Carlos Olivera Terrazas</sub> | **4 <sub>2.8%</sub>** | ▂▄▂▂▃▂▃▆▅▄█▅ |
+| 4 | <a href="https://github.com/mauforonda"><img src="https://avatars.githubusercontent.com/u/4010711?s=48" width="24" height="24" alt=""></a> [mauforonda](https://github.com/mauforonda)<br><sub>Mau Foronda</sub> | **19 <sub>6.4%</sub>** | ▆▇▂▆▆▇▄▆█▅█▅ |
+| 5 | <a href="https://github.com/ospfranco"><img src="https://avatars.githubusercontent.com/u/1634213?s=48" width="24" height="24" alt=""></a> [ospfranco](https://github.com/ospfranco)<br><sub>Oscar Franco</sub> | **16 <sub>2.7%</sub>** | ▃▅▄█▆▅▄▅▃▂▂▂ |
+| 6 | <a href="https://github.com/carlos-olivera"><img src="https://avatars.githubusercontent.com/u/1182541?s=48" width="24" height="24" alt=""></a> [carlos-olivera](https://github.com/carlos-olivera)<br><sub>Carlos Olivera Terrazas</sub> | **4 <sub>2.8%</sub>** | ▂▄▂▂▃▂▃▆▅▄█▅ |
 
 </details>
 
