@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { LENSES, cityBoards, livesIn, SCORE_PARTS, claudeShare, momentum, parseCalendar, rankBy, sparkline, streaks, wanderScore } from '../scripts/lib/metrics.mjs';
+import { LENSES, cityBoards, homeOf, livesIn, SCORE_PARTS, claudeShare, momentum, parseCalendar, rankBy, sparkline, streaks, wanderScore } from '../scripts/lib/metrics.mjs';
 
 test('an empty today does not break a streak, an empty yesterday does', () => {
   assert.deepEqual(streaks([1, 1, 0, 1, 1, 1, 0]), { current: 3, longest: 3 });
@@ -47,6 +47,13 @@ test('cities match whole words, whatever the accents', () => {
   assert.ok(!livesIn('Romeoville', 'Rome'));
   const users = [{ location: 'Pokhara' }, { location: 'Kathmandu' }, { location: 'Kathmandu, NP' }];
   assert.deepEqual(cityBoards(users, ['Pokhara', 'Kathmandu'], 2), [{ name: 'Kathmandu', count: 2 }]);
+});
+
+test('a home needs exactly one matching country', () => {
+  const list = [{ slug: 'nepal', terms: ['nepal', 'kathmandu'] }, { slug: 'india', terms: ['india', 'delhi'] }];
+  assert.equal(homeOf('Kathmandu', list), 'nepal');
+  assert.equal(homeOf('Delhi and Kathmandu', list), null);
+  assert.equal(homeOf('', list), null);
 });
 
 test('sparkline always has twelve bars', () => {

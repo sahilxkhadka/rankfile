@@ -49,7 +49,7 @@ export class GitHub {
         await this.waitForLimit(response);
         continue;
       }
-      if (body?.data?.search && !body.errors) return body.data;
+      if (body?.data && !body.errors) return body.data;
       if (attempt >= 2) throw new Error(`GraphQL ${response.status}: ${JSON.stringify(body?.errors ?? body)?.slice(0, 200)}`);
       await this.pause(3000);
     }

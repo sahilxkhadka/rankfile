@@ -27,7 +27,9 @@ export default function Method() {
       <h2>Momentum and streaks</h2>
       <p>Momentum compares the last 90 days with the 90 before. A current streak survives an empty today, because today isn't over yet.</p>
       <h2>What this can't see</h2>
-      <p>Location is free text, so some people are missed and some land in the wrong country. GitHub can't list people by contributions, so someone with few followers may be missing however much they do. Private contributions are shown but never ranked.</p>
+      <p>Location is free text, so some people are missed and some land in the wrong country. GitHub can't list people by contributions, so someone with few followers is missing until they add themselves. Private contributions are shown but never ranked.</p>
+      <h2 id="join">Not on the list?</h2>
+      <p>You don't need a following. Add your username to <code>config/guests.json</code> in <a href="https://github.com/sahilxkhadka/wander-gitrank">the repository</a>, make sure your GitHub location names one country, and the next refresh ranks you with everyone else.</p>
       <h2 id="opt-out">Leaving the rankings</h2>
       <p>Open an issue from your account on <a href="https://github.com/sahilxkhadka/wander-gitrank/issues">the repository</a>. The opt-out list stores a hash, so it doesn't name you.</p>
     </main>

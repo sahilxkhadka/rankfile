@@ -13,6 +13,7 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 
 - **Seven boards**: Wander Score, contributions, Claude co-pilots, current streak, momentum, code reviews and followers.
 - **Country and city boards**, all readable right here as Markdown.
+- **Anyone can join**: add your username to [`config/guests.json`](config/guests.json), no following needed.
 - **Passports**: a page per developer with their year, stamps, a share card and a README badge.
 - **Duels**: any two developers, eight rounds.
 - **A website worth exploring**: a globe that flies as you scroll, a split-flap board, and a plane cabin that fills with Claude users.

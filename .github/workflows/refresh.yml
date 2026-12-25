@@ -16,6 +16,7 @@ permissions:
   contents: write
 concurrency:
   group: refresh
+  cancel-in-progress: false
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -36,11 +37,14 @@ jobs:
           for round in $(seq 1 "$ROUNDS"); do
             echo "::group::Round $round of $ROUNDS"
             node scripts/collect.mjs --minutes 20 ${ONLY:+--only "$ONLY"}
+            # Only this job writes data/, so it always rebases cleanly. The Markdown is
+            # rendered after the rebase, so it can't conflict with edits to the README.
+            git add data
+            git diff --cached --quiet || git commit -qm "data: refresh rankings $(date -u +%F)"
+            git pull --rebase -q
             node scripts/render.mjs
-            git add data rankings README.md
-            if ! git diff --cached --quiet; then
-              git commit -qm "data: refresh rankings $(date -u +%F)"
-              git pull --rebase -q && git push -q
-            fi
+            git add rankings README.md
+            git diff --cached --quiet || git commit -qm "docs: render rankings $(date -u +%F)"
+            git push -q || { git pull --rebase -q && git push -q; }
             echo "::endgroup::"
           done

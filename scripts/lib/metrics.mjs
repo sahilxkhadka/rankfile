@@ -142,3 +142,9 @@ export function cityBoards(users, cities, least = 3) {
     .filter((city) => city.count >= least)
     .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
 }
+
+/** The country a free-text location names, or null when none or several match. */
+export function homeOf(location, countries) {
+  const hits = countries.filter((c) => c.terms.some((term) => livesIn(location, term)) && !c.exclude?.some((term) => livesIn(location, term)));
+  return hits.length === 1 ? hits[0].slug : null;
+}

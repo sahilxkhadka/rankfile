@@ -33,8 +33,12 @@ Momentum compares the last 90 days with the 90 before: `(recent - before) / (bef
 ## What this can't see
 
 - Location is free text, so some people are missed and some land in the wrong country.
-- GitHub can't list people by contributions. Someone with few followers may be missing, however much they do.
+- GitHub can't list people by contributions. Someone with few followers is missing until they add themselves.
 - Private contributions are shown but never ranked.
+
+## Not on the list?
+
+Add your username to [`config/guests.json`](../config/guests.json) in a pull request, and make sure your GitHub location names one country. The next refresh ranks you with everyone else, however many followers you have.
 
 ## Leaving the rankings
 

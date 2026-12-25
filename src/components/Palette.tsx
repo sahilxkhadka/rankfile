@@ -62,7 +62,7 @@ export function Palette({ onClose, onPick }: { onClose: () => void; onPick?: (ro
         ))}
       </ul>
       {failed && <p>Search didn't load. Close this and try again.</p>}
-      {!failed && rows && text && hits.length === 0 && <p>No one ranked matches “{text}”. Rankings start from each country's most-followed developers, so newer accounts may be missing.</p>}
+      {!failed && rows && text && hits.length === 0 && <p>No one ranked matches “{text}”. Rankings start from each country's most-followed developers. <a href="#/method#join" onClick={onClose}>You can still ask to be added</a>.</p>}
     </motion.dialog>
   );
 }

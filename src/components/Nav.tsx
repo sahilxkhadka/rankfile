@@ -13,7 +13,7 @@ export function Nav({ onSearch }: { onSearch: () => void }) {
   useMotionValueEvent(scrollY, 'change', (y) => { const before = scrollY.getPrevious() ?? 0; if (Math.abs(y - before) > 2) setHidden(y > before && y > 200); });
 
   const flip = () => {
-    const next = document.documentElement.dataset.theme === 'night' ? 'day' : 'night';
+    const next = /night|dark/.test(document.documentElement.dataset.theme ?? '') ? 'day' : 'night';
     const apply = () => { document.documentElement.dataset.theme = next; };
     try { localStorage.setItem('theme', next); } catch { /* private mode */ }
     if (document.startViewTransition) document.startViewTransition(apply); else apply();

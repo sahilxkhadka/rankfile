@@ -2,8 +2,8 @@
 // Refreshes data/countries, stalest country first, until the time budget is spent.
 //   GITHUB_TOKEN=... node scripts/collect.mjs --minutes 20 [--only nepal,india]
 import { GitHub, OutOfTime } from './lib/github.mjs';
-import { toRow } from './lib/metrics.mjs';
-import { countries, isOptedOut, loadCountry, saveCountry, settings } from './lib/store.mjs';
+import { homeOf, toRow } from './lib/metrics.mjs';
+import { countries, guests, isOptedOut, loadCountry, saveCountry, settings } from './lib/store.mjs';
 
 const args = Object.fromEntries(process.argv.slice(2).join(' ').split('--').filter(Boolean).map((a) => a.trim().split(/[ =]/)));
 const minutes = Number(args.minutes ?? 20);
@@ -11,24 +11,26 @@ const only = args.only?.split(',');
 const github = new GitHub(process.env.GITHUB_TOKEN, Date.now() + minutes * 60_000);
 const freshFor = Number(args.fresh ?? 20) * 3600_000;
 
+const PERSON = `fragment Person on User {
+  login databaseId name location company createdAt
+  followers { totalCount }
+  repositories(first: 10, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, orderBy: { field: STARGAZERS, direction: DESC }) {
+    nodes { name stargazerCount primaryLanguage { name } }
+  }
+  contributionsCollection {
+    totalCommitContributions totalPullRequestContributions totalPullRequestReviewContributions
+    totalIssueContributions restrictedContributionsCount
+    contributionCalendar { totalContributions weeks { contributionDays { contributionCount date } } }
+  }
+}`;
 const QUERY = `query($q: String!, $first: Int!, $after: String) {
   search(type: USER, query: $q, first: $first, after: $after) {
     userCount
     pageInfo { hasNextPage endCursor }
-    nodes { ... on User {
-      login databaseId name location company createdAt
-      followers { totalCount }
-      repositories(first: 10, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, orderBy: { field: STARGAZERS, direction: DESC }) {
-        nodes { name stargazerCount primaryLanguage { name } }
-      }
-      contributionsCollection {
-        totalCommitContributions totalPullRequestContributions totalPullRequestReviewContributions
-        totalIssueContributions restrictedContributionsCount
-        contributionCalendar { totalContributions weeks { contributionDays { contributionCount date } } }
-      }
-    } }
+    nodes { ...Person }
   }
-}`;
+} ${PERSON}`;
+const GUEST = `query($login: String!) { user(login: $login) { ...Person } } ${PERSON}`;
 const SKIP = `query($q: String!, $first: Int!, $after: String) {
   search(type: USER, query: $q, first: $first, after: $after) { userCount pageInfo { hasNextPage endCursor } }
 }`;
@@ -37,7 +39,24 @@ const quote = (term) => `"${term}"`;
 const searchFor = (country) =>
   ['type:user', ...country.terms.map((t) => `location:${quote(t)}`), ...(country.exclude ?? []).map((t) => `-location:${quote(t)}`), 'sort:followers-desc'].join(' ');
 
-async function collectCountry(country) {
+/** Loads config/guests.json, grouped by the country each profile names. */
+async function loadGuests() {
+  const byCountry = new Map();
+  for (const login of guests.filter((g) => !isOptedOut(g))) {
+    try {
+      const { user } = await github.graphql(GUEST, { login });
+      const slug = homeOf(user.location ?? '', countries);
+      if (slug) byCountry.set(slug, [...(byCountry.get(slug) ?? []), { ...toRow(user), guest: true }]);
+      else console.log(`Guest ${login}: their location ("${user.location ?? ''}") doesn't name exactly one country`);
+    } catch (error) {
+      if (error instanceof OutOfTime || /401/.test(error.message)) throw error;
+      console.log(`Guest ${login}: ${error.message}`);
+    }
+  }
+  return byCountry;
+}
+
+async function collectCountry(country, visitors = []) {
   const q = searchFor(country);
   const before = loadCountry(country.slug);
   const known = new Map(before?.users.map((user, i) => [user.login, { claude: user.claude, rank: i + 1 }]));
@@ -71,6 +90,8 @@ async function collectCountry(country) {
     if (size < settings.pageSize && seen % settings.pageSize === 0) size = settings.pageSize;
   }
   if (rows.length === 0) throw new Error('no one found');
+  const entryFollowers = Math.min(...rows.map((r) => r.followers));
+  rows.push(...visitors.filter((v) => !rows.some((r) => r.login === v.login)));
   rows.sort((a, b) => b.score - a.score || a.login.localeCompare(b.login));
   for (const row of rows) {
     const old = known.get(row.login);
@@ -81,7 +102,7 @@ async function collectCountry(country) {
     slug: country.slug,
     updatedAt: new Date().toISOString(),
     developers,
-    entryFollowers: Math.min(...rows.map((r) => r.followers)),
+    entryFollowers,
     users: rows,
   });
   console.log(`${country.name}: ${rows.length} ranked of ${developers}${skipped ? `, ${skipped} skipped` : ''}`);
@@ -144,9 +165,13 @@ async function collectRankings() {
   console.log(`${queue.length} countries to refresh, ${minutes} minutes`);
   let failures = 0;
   try {
+    const visitors = await loadGuests();
+    // A guest's country goes first, so that joining shows up on the next run.
+    const waiting = (c) => (visitors.get(c.slug) ?? []).some((v) => !loadCountry(c.slug)?.users.some((u) => u.login === v.login));
+    if (!only) queue.unshift(...countries.filter((c) => waiting(c) && !queue.includes(c)));
     for (const country of queue) {
       try {
-        await collectCountry(country);
+        await collectCountry(country, visitors.get(country.slug));
         failures = 0;
       } catch (error) {
         if (error instanceof OutOfTime || /401/.test(error.message)) throw error;

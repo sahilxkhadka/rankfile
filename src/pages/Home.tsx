@@ -178,7 +178,7 @@ function Cabin() {
           ))}
         </ol>
       )}
-      <p className="more"><Link to="/board?lens=claude">See the Claude board</Link>{checked > 0 && <span>Across everyone ranked: {num(withClaude)} of {num(checked)} checked.</span>}</p>
+      <p className="more"><Link to="/board?lens=claude">See the Claude board</Link>{checked > 0 && <span>Among everyone ranked, {num(withClaude)} of the {num(checked)} checked use Claude.</span>}</p>
     </section>
   );
 }

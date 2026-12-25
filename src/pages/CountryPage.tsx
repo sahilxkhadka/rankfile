@@ -23,7 +23,7 @@ function Ranked({ country }: { country: Country }) {
   const list = useMemo(() => rankBy(file.users.filter((u) => !city || livesIn(u.location, city)), lens), [file, lens, city]);
   const set = (key: string, value: string) => setParams((p) => { if (value) p.set(key, value); else p.delete(key); return p; }, { replace: true });
   const small = matchMedia('(max-width: 860px)').matches;
-  const view = useRef(startView({ lat: country.lat, lng: country.lng, zoom: small ? 0.95 : 1.5, x: small ? 0 : 0.24, y: small ? -0.24 : -0.1, focus: country.slug, spin: 0 }));
+  const view = useRef(startView({ lat: country.lat, lng: country.lng, zoom: small ? 0.72 : 1.5, x: small ? 0.1 : 0.27, y: small ? -0.3 : -0.1, focus: country.slug, spin: 0 }));
   const weekdays = useMemo(() => file.users.reduce((sum, u) => sum.map((n, i) => n + u.weekdays[i]), [0, 0, 0, 0, 0, 0, 0]), [file]);
   const languages = useMemo(() => {
     const count = new Map<string, number>();

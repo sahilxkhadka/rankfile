@@ -6,7 +6,7 @@ export type User = {
   followers: number; contributions: number; private: number; commits: number; prs: number; reviews: number; issues: number;
   stars: number; topRepo: { name: string; stars: number } | null; language: string | null;
   weeks: number[]; weekdays: number[]; activeDays: number; streak: number; longestStreak: number; momentum: number;
-  score: number; claude?: Claude; before?: number | null;
+  score: number; claude?: Claude; before?: number | null; guest?: boolean;
 };
 export type Country = {
   slug: string; name: string; iso: string; region: string; lat: number; lng: number; developers: number; ranked: number;

@@ -15,7 +15,7 @@ export default function Passport() {
 }
 
 const Missing = ({ login }: { login: string }) => (
-  <main className="page notice"><h1>No passport for {login}</h1><p>They aren't ranked here now. Rankings start from each country's most-followed developers, and the list changes with every refresh. <Link to="/method">How ranking works</Link></p></main>
+  <main className="page notice"><h1>No passport for {login}</h1><p>They aren't ranked here now. Rankings start from each country's most-followed developers, and the list changes with every refresh. Is this you? <Link to="/method#join">Ask to be added</Link>.</p></main>
 );
 
 function Found({ country, login }: { country: Country; login: string }) {

@@ -8,6 +8,8 @@ const read = (path, fallback) => (existsSync(join(ROOT, path)) ? JSON.parse(read
 
 export const countries = read('config/countries.json');
 export const settings = read('config/settings.json');
+/** People who asked to be ranked although they aren't among their country's most-followed. */
+export const guests = read('config/guests.json', []);
 const optedOut = new Set(read('config/opt-out.json', []));
 
 /** Opt-outs are stored as hashes so that the list itself names nobody. */
