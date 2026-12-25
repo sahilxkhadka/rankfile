@@ -2,7 +2,7 @@
 
 108 ranked out of 243,727 developers who list France on GitHub. Entry needs about 1,337 followers. Updated 2026-12-25.
 
-12 of the 14 people checked so far published commits co-authored with Claude in the past year.
+12 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/jedisct1"><img src="https://avatars.githubusercontent.com/u/124872?s=48" width="24" height="24" alt=""></a> [jedisct1](https://github.com/jedisct1)<br><sub>Frank Denis</sub> | **917** | 8,702 | 60d | +61% | 95 | 4,487 | 0 | ▅▄▆▇▆▅▃▃▆▄▆█ |
 | 13 | <a href="https://github.com/jeromeetienne"><img src="https://avatars.githubusercontent.com/u/252962?s=48" width="24" height="24" alt=""></a> [jeromeetienne](https://github.com/jeromeetienne)<br><sub>Jerome Etienne</sub> | **911** | 6,825 | 0d | +95% | 2 | 2,823 | 58 <sub>1.3%</sub> | ▁▁▂▂▂▄▃▅▂█▅▂ |
 | 14 | <a href="https://github.com/dunglas"><img src="https://avatars.githubusercontent.com/u/57224?s=48" width="24" height="24" alt=""></a> [dunglas](https://github.com/dunglas)<br><sub>Kévin Dunglas</sub> | **907** | 2,102 | 11d | +59% | 230 | 4,671 | 95 <sub>3%</sub> | ▂▃▃▄▅▂▃▃▇▆█▆ |
-| 15 | <a href="https://github.com/Calinou"><img src="https://avatars.githubusercontent.com/u/180032?s=48" width="24" height="24" alt=""></a> [Calinou](https://github.com/Calinou)<br><sub>Hugo Locurcio</sub> | **905** | 2,589 | 3d | -21% | 1,171 | 1,676 | · | ▄█▅▆▅▆▅▅▆▄▄▄ |
+| 15 | <a href="https://github.com/Calinou"><img src="https://avatars.githubusercontent.com/u/180032?s=48" width="24" height="24" alt=""></a> [Calinou](https://github.com/Calinou)<br><sub>Hugo Locurcio</sub> | **905** | 2,589 | 3d | -21% | 1,171 | 1,676 | 0 | ▄█▅▆▅▆▅▅▆▄▄▄ |
 | 16 | <a href="https://github.com/emersion"><img src="https://avatars.githubusercontent.com/u/506932?s=48" width="24" height="24" alt=""></a> [emersion](https://github.com/emersion)<br><sub>Simon Ser</sub> | **904** | 2,195 | 1d | -27% | 1,105 | 2,202 | · | ▅▆▄█▆▇▇█▇▁█▇ |
 | 17 | <a href="https://github.com/4ian"><img src="https://avatars.githubusercontent.com/u/1280130?s=48" width="24" height="24" alt=""></a> [4ian](https://github.com/4ian)<br><sub>Florian Rival</sub> | **903** | 1,673 | 33d | +64% | 364 | 2,767 | · | ▃▅▄▄▃▄▄▄▅▆▆█ |
 | 18 | <a href="https://github.com/GuillaumeGomez"><img src="https://avatars.githubusercontent.com/u/3050060?s=48" width="24" height="24" alt=""></a> [GuillaumeGomez](https://github.com/GuillaumeGomez)<br><sub>Guillaume Gomez</sub> | **903** | 3,737 | 102d | +11% | 865 | 1,692 | · | ▅▆▄▅▄▅▅▅▆▅█▄ |

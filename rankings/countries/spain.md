@@ -2,7 +2,7 @@
 
 100 ranked out of 181,858 developers who list Spain on GitHub. Entry needs about 1,015 followers. Updated 2026-12-25.
 
-9 of the 11 people checked so far published commits co-authored with Claude in the past year.
+11 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,9 +19,9 @@
 | 9 | <a href="https://github.com/facontidavide"><img src="https://avatars.githubusercontent.com/u/2822888?s=48" width="24" height="24" alt=""></a> [facontidavide](https://github.com/facontidavide)<br><sub>Davide Faconti</sub> | **905** | 4,239 | 22d | +97% | 20 | 1,921 | 2,758 <sub>70.9%</sub> | ▂▃▂▂▁▃▃▂▅▃▆█ |
 | 10 | <a href="https://github.com/dani-garcia"><img src="https://avatars.githubusercontent.com/u/725423?s=48" width="24" height="24" alt=""></a> [dani-garcia](https://github.com/dani-garcia)<br><sub>Daniel García</sub> | **899** | 1,465 | 18d | +91% | 771 | 1,431 | 0 | ▂▃▃█▅▃▃▃▄▅▆▅ |
 | 11 | <a href="https://github.com/midudev"><img src="https://avatars.githubusercontent.com/u/1561955?s=48" width="24" height="24" alt=""></a> [midudev](https://github.com/midudev)<br><sub>Miguel Ángel Durán</sub> | **896** | 4,379 | 26d | +104% | 9 | 40,573 | 56 <sub>0.9%</sub> | ▄▃▃▅▅▅▅▄▂▆▆█ |
-| 12 | <a href="https://github.com/gaborcsardi"><img src="https://avatars.githubusercontent.com/u/660288?s=48" width="24" height="24" alt=""></a> [gaborcsardi](https://github.com/gaborcsardi)<br><sub>Gábor Csárdi</sub> | **888** | 9,644 | 370d | -22% | 86 | 1,520 | · | ▄▇▇▆▄█▇▆▇▅▆▄ |
-| 13 | <a href="https://github.com/ngosang"><img src="https://avatars.githubusercontent.com/u/10577978?s=48" width="24" height="24" alt=""></a> [ngosang](https://github.com/ngosang)<br><sub>Diego Heras</sub> | **882** | 1,756 | 370d | -38% | 12 | 1,393 | · | ▂▂▂▂▂█▃▃▅▃▃▂ |
-| 14 | <a href="https://github.com/javiereguiluz"><img src="https://avatars.githubusercontent.com/u/73419?s=48" width="24" height="24" alt=""></a> [javiereguiluz](https://github.com/javiereguiluz)<br><sub>Javier Eguiluz</sub> | **878** | 5,654 | 53d | +45% | 32 | 1,681 | · | ▃▅█▆▃▃▄▃▃▄▅▅ |
+| 12 | <a href="https://github.com/gaborcsardi"><img src="https://avatars.githubusercontent.com/u/660288?s=48" width="24" height="24" alt=""></a> [gaborcsardi](https://github.com/gaborcsardi)<br><sub>Gábor Csárdi</sub> | **888** | 9,644 | 370d | -22% | 86 | 1,520 | 77 <sub>1.4%</sub> | ▄▇▇▆▄█▇▆▇▅▆▄ |
+| 13 | <a href="https://github.com/ngosang"><img src="https://avatars.githubusercontent.com/u/10577978?s=48" width="24" height="24" alt=""></a> [ngosang](https://github.com/ngosang)<br><sub>Diego Heras</sub> | **882** | 1,756 | 370d | -38% | 12 | 1,393 | 7 <sub>0.4%</sub> | ▂▂▂▂▂█▃▃▅▃▃▂ |
+| 14 | <a href="https://github.com/javiereguiluz"><img src="https://avatars.githubusercontent.com/u/73419?s=48" width="24" height="24" alt=""></a> [javiereguiluz](https://github.com/javiereguiluz)<br><sub>Javier Eguiluz</sub> | **878** | 5,654 | 53d | +45% | 32 | 1,681 | 0 | ▃▅█▆▃▃▄▃▃▄▅▅ |
 | 15 | <a href="https://github.com/tomayac"><img src="https://avatars.githubusercontent.com/u/145676?s=48" width="24" height="24" alt=""></a> [tomayac](https://github.com/tomayac)<br><sub>Thomas Steiner</sub> | **872** | 2,530 | 96d | +69% | 182 | 2,043 | · | ▂▃▃▂▃▅▃▄▆█▆▇ |
 | 16 | <a href="https://github.com/nucliweb"><img src="https://avatars.githubusercontent.com/u/1307927?s=48" width="24" height="24" alt=""></a> [nucliweb](https://github.com/nucliweb)<br><sub>Joan León</sub> | **871** | 2,754 | 3d | +205% | 40 | 1,434 | · | ▃▂▂▂▂▂▂▂▄▇█▂ |
 | 17 | <a href="https://github.com/tshemsedinov"><img src="https://avatars.githubusercontent.com/u/4405297?s=48" width="24" height="24" alt=""></a> [tshemsedinov](https://github.com/tshemsedinov)<br><sub>Timur Shemsedinov</sub> | **870** | 2,490 | 2d | +13% | 34 | 5,400 | · | ▃▃▄▄▂▂▃▇▆▆█▄ |
@@ -154,8 +154,10 @@
 | 3 | <a href="https://github.com/facontidavide"><img src="https://avatars.githubusercontent.com/u/2822888?s=48" width="24" height="24" alt=""></a> [facontidavide](https://github.com/facontidavide)<br><sub>Davide Faconti</sub> | **2,758 <sub>70.9%</sub>** | ▂▃▂▂▁▃▃▂▅▃▆█ |
 | 4 | <a href="https://github.com/1995parham"><img src="https://avatars.githubusercontent.com/u/8181240?s=48" width="24" height="24" alt=""></a> [1995parham](https://github.com/1995parham)<br><sub>Parham Alvani</sub> | **1,696 <sub>18.8%</sub>** | ▂▃▂▂▂▃▃▄▄▆█▆ |
 | 5 | <a href="https://github.com/Kikobeats"><img src="https://avatars.githubusercontent.com/u/2096101?s=48" width="24" height="24" alt=""></a> [Kikobeats](https://github.com/Kikobeats)<br><sub>Jose Francisco 'Kiko' Verdú Gambín</sub> | **1,344 <sub>19.8%</sub>** | ▂▃▃▄▃▃▃▄▄▃▅█ |
-| 6 | <a href="https://github.com/midudev"><img src="https://avatars.githubusercontent.com/u/1561955?s=48" width="24" height="24" alt=""></a> [midudev](https://github.com/midudev)<br><sub>Miguel Ángel Durán</sub> | **56 <sub>0.9%</sub>** | ▄▃▃▅▅▅▅▄▂▆▆█ |
-| 7 | <a href="https://github.com/ai"><img src="https://avatars.githubusercontent.com/u/19343?s=48" width="24" height="24" alt=""></a> [ai](https://github.com/ai)<br><sub>Andrey Sitnik</sub> | **9 <sub>0.1%</sub>** | ▂▃▄▅▂▃▆▅█▆█▇ |
+| 6 | <a href="https://github.com/gaborcsardi"><img src="https://avatars.githubusercontent.com/u/660288?s=48" width="24" height="24" alt=""></a> [gaborcsardi](https://github.com/gaborcsardi)<br><sub>Gábor Csárdi</sub> | **77 <sub>1.4%</sub>** | ▄▇▇▆▄█▇▆▇▅▆▄ |
+| 7 | <a href="https://github.com/midudev"><img src="https://avatars.githubusercontent.com/u/1561955?s=48" width="24" height="24" alt=""></a> [midudev](https://github.com/midudev)<br><sub>Miguel Ángel Durán</sub> | **56 <sub>0.9%</sub>** | ▄▃▃▅▅▅▅▄▂▆▆█ |
+| 8 | <a href="https://github.com/ai"><img src="https://avatars.githubusercontent.com/u/19343?s=48" width="24" height="24" alt=""></a> [ai](https://github.com/ai)<br><sub>Andrey Sitnik</sub> | **9 <sub>0.1%</sub>** | ▂▃▄▅▂▃▆▅█▆█▇ |
+| 9 | <a href="https://github.com/ngosang"><img src="https://avatars.githubusercontent.com/u/10577978?s=48" width="24" height="24" alt=""></a> [ngosang](https://github.com/ngosang)<br><sub>Diego Heras</sub> | **7 <sub>0.4%</sub>** | ▂▂▂▂▂█▃▃▅▃▃▂ |
 
 </details>
 

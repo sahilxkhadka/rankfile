@@ -2,7 +2,7 @@
 
 104 ranked out of 97,969 developers who list Nigeria on GitHub. Entry needs about 296 followers. Updated 2026-12-25.
 
-6 of the 13 people checked so far published commits co-authored with Claude in the past year.
+6 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/Nwokike"><img src="https://avatars.githubusercontent.com/u/194400238?s=48" width="24" height="24" alt=""></a> [Nwokike](https://github.com/Nwokike)<br><sub>Onyeka Nwokike</sub> | **734** | 2,184 | 1d | +22% | 2 | 357 | 0 | ▂▂▁▄▃▃▃▃▇█▆▃ |
 | 12 | <a href="https://github.com/dohoudaniel"><img src="https://avatars.githubusercontent.com/u/106144737?s=48" width="24" height="24" alt=""></a> [dohoudaniel](https://github.com/dohoudaniel)<br><sub>Daniel Favour Dohou</sub> | **733** | 611 | 56d | +254% | 3 | 376 | 337 <sub>42.9%</sub> | ▂▂▂▂▂▃▂▂▃▃▄█ |
 | 13 | <a href="https://github.com/aniebietafia"><img src="https://avatars.githubusercontent.com/u/54312052?s=48" width="24" height="24" alt=""></a> [aniebietafia](https://github.com/aniebietafia)<br><sub>Aniebiet Afia</sub> | **727** | 547 | 279d | -5% | 0 | 312 | 0 | ▂▂▄▃▅█▃▃▄▃▃▃ |
-| 14 | <a href="https://github.com/abiosoft"><img src="https://avatars.githubusercontent.com/u/240448?s=48" width="24" height="24" alt=""></a> [abiosoft](https://github.com/abiosoft)<br><sub>Abiola Ibrahim</sub> | **726** | 786 | 1d | -10% | 69 | 1,668 | · | ▁▃▂█▂▃▂▃▅▂▆▁ |
+| 14 | <a href="https://github.com/abiosoft"><img src="https://avatars.githubusercontent.com/u/240448?s=48" width="24" height="24" alt=""></a> [abiosoft](https://github.com/abiosoft)<br><sub>Abiola Ibrahim</sub> | **726** | 786 | 1d | -10% | 69 | 1,668 | 0 | ▁▃▂█▂▃▂▃▅▂▆▁ |
 | 15 | <a href="https://github.com/timigod"><img src="https://avatars.githubusercontent.com/u/8492819?s=48" width="24" height="24" alt=""></a> [timigod](https://github.com/timigod)<br><sub>Timi Ajiboye</sub> | **708** | 174 | 183d | +119% | 0 | 615 | · | ▁▁▁▁▁▂▂▃▅█▇▄ |
 | 16 | <a href="https://github.com/ayoisaiah"><img src="https://avatars.githubusercontent.com/u/13372163?s=48" width="24" height="24" alt=""></a> [ayoisaiah](https://github.com/ayoisaiah)<br><sub>Ayooluwa Isaiah</sub> | **704** | 521 | 26d | +63% | 1 | 559 | · | ▂▂▂▄▅▃▃▂▅▂▃█ |
 | 17 | <a href="https://github.com/heyrapto"><img src="https://avatars.githubusercontent.com/u/155694747?s=48" width="24" height="24" alt=""></a> [heyrapto](https://github.com/heyrapto)<br><sub>Caleb Kale&#33;</sub> | **695** | 692 | 5d | -21% | 0 | 420 | · | ▇▄▃▄█▄▄▃▄▃▃▃ |

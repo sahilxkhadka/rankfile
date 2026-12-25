@@ -2,7 +2,7 @@
 
 [Wander Score](score.md) · [Contributions](contributions.md) · [Claude co-pilots](claude.md) · [Current streak](streak.md) · [Momentum](momentum.md) · [Code reviews](reviews.md) · **Followers**
 
-Top 100 of 1,845 ranked developers in 18 countries.
+Top 100 of 2,150 ranked developers in 21 countries.
 
 | # | Developer | Country | Followers | Year |
 |--:|:--|:--|--:|:--|
@@ -100,9 +100,9 @@ Top 100 of 1,845 ranked developers in 18 countries.
 | 92 | <a href="https://github.com/maykbrito"><img src="https://avatars.githubusercontent.com/u/6643122?s=48" width="24" height="24" alt=""></a> [maykbrito](https://github.com/maykbrito)<br><sub>Mayk Brito</sub> | 🇧🇷 [Brazil](../countries/brazil.md) | **16,692** | ▃▄▆██▇▂▃▃▂▆▁ |
 | 93 | <a href="https://github.com/jlord"><img src="https://avatars.githubusercontent.com/u/1305617?s=48" width="24" height="24" alt=""></a> [jlord](https://github.com/jlord)<br><sub>Jessica Lord</sub> | 🇬🇧 [United Kingdom](../countries/united-kingdom.md) | **16,608** | ▁▁▁▁▂█▃▂▁▁▁▁ |
 | 94 | <a href="https://github.com/idimetrix"><img src="https://avatars.githubusercontent.com/u/6536323?s=48" width="24" height="24" alt=""></a> [idimetrix](https://github.com/idimetrix)<br><sub>Dmitry Selikhov</sub> | 🇺🇸 [United States](../countries/united-states.md) | **16,573** | ▁▁▁▁▁▂▃▄▂▆█▃ |
-| 95 | <a href="https://github.com/isaacs"><img src="https://avatars.githubusercontent.com/u/9287?s=48" width="24" height="24" alt=""></a> [isaacs](https://github.com/isaacs) | 🇺🇸 [United States](../countries/united-states.md) | **16,371** | ▁▃▂▂▂▂▂▁▂▂██ |
-| 96 | <a href="https://github.com/stormzhang"><img src="https://avatars.githubusercontent.com/u/2267900?s=48" width="24" height="24" alt=""></a> [stormzhang](https://github.com/stormzhang) | 🇨🇳 [China](../countries/china.md) | **16,335** | ▁▂▅▆▇█▆▃▃▂▁▂ |
-| 97 | <a href="https://github.com/LeaVerou"><img src="https://avatars.githubusercontent.com/u/175836?s=48" width="24" height="24" alt=""></a> [LeaVerou](https://github.com/LeaVerou)<br><sub>Lea Verou</sub> | 🇺🇸 [United States](../countries/united-states.md) | **16,318** | ▃█▅▄▃▆▅▂▃▃▃▂ |
-| 98 | <a href="https://github.com/mosh-hamedani"><img src="https://avatars.githubusercontent.com/u/5441280?s=48" width="24" height="24" alt=""></a> [mosh-hamedani](https://github.com/mosh-hamedani)<br><sub>Mosh Hamedani</sub> | 🇺🇸 [United States](../countries/united-states.md) | **16,123** | ▁▂█▁▁▁▁▁▁▁▁▁ |
-| 99 | <a href="https://github.com/Ovilia"><img src="https://avatars.githubusercontent.com/u/779050?s=48" width="24" height="24" alt=""></a> [Ovilia](https://github.com/Ovilia) | 🇨🇳 [China](../countries/china.md) | **16,103** | █▄▆▃▅▃▃▄▂▂▁▁ |
-| 100 | <a href="https://github.com/ForrestKnight"><img src="https://avatars.githubusercontent.com/u/15620553?s=48" width="24" height="24" alt=""></a> [ForrestKnight](https://github.com/ForrestKnight)<br><sub>Forrest Knight</sub> | 🇺🇸 [United States](../countries/united-states.md) | **16,059** | ▄█▄▇▁▂▄▁▃▅▂▃ |
+| 95 | <a href="https://github.com/josevalim"><img src="https://avatars.githubusercontent.com/u/9582?s=48" width="24" height="24" alt=""></a> [josevalim](https://github.com/josevalim)<br><sub>José Valim</sub> | 🇵🇱 [Poland](../countries/poland.md) | **16,453** | ▃▃▃▃▃▃▂▃▂▅█▇ |
+| 96 | <a href="https://github.com/isaacs"><img src="https://avatars.githubusercontent.com/u/9287?s=48" width="24" height="24" alt=""></a> [isaacs](https://github.com/isaacs) | 🇺🇸 [United States](../countries/united-states.md) | **16,371** | ▁▃▂▂▂▂▂▁▂▂██ |
+| 97 | <a href="https://github.com/stormzhang"><img src="https://avatars.githubusercontent.com/u/2267900?s=48" width="24" height="24" alt=""></a> [stormzhang](https://github.com/stormzhang) | 🇨🇳 [China](../countries/china.md) | **16,335** | ▁▂▅▆▇█▆▃▃▂▁▂ |
+| 98 | <a href="https://github.com/LeaVerou"><img src="https://avatars.githubusercontent.com/u/175836?s=48" width="24" height="24" alt=""></a> [LeaVerou](https://github.com/LeaVerou)<br><sub>Lea Verou</sub> | 🇺🇸 [United States](../countries/united-states.md) | **16,318** | ▃█▅▄▃▆▅▂▃▃▃▂ |
+| 99 | <a href="https://github.com/mosh-hamedani"><img src="https://avatars.githubusercontent.com/u/5441280?s=48" width="24" height="24" alt=""></a> [mosh-hamedani](https://github.com/mosh-hamedani)<br><sub>Mosh Hamedani</sub> | 🇺🇸 [United States](../countries/united-states.md) | **16,123** | ▁▂█▁▁▁▁▁▁▁▁▁ |
+| 100 | <a href="https://github.com/Ovilia"><img src="https://avatars.githubusercontent.com/u/779050?s=48" width="24" height="24" alt=""></a> [Ovilia](https://github.com/Ovilia) | 🇨🇳 [China](../countries/china.md) | **16,103** | █▄▆▃▅▃▃▄▂▂▁▁ |

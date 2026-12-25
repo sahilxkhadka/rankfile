@@ -2,25 +2,27 @@
 
 102 ranked out of 185,495 developers who list Indonesia on GitHub. Entry needs about 546 followers. Updated 2026-12-25.
 
+12 of the 15 people checked so far published commits co-authored with Claude in the past year.
+
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-| 1 | <a href="https://github.com/hendisantika"><img src="https://avatars.githubusercontent.com/u/3713580?s=48" width="24" height="24" alt=""></a> [hendisantika](https://github.com/hendisantika)<br><sub>Hendi Santika</sub> | **927** | 39,704 | 370d | +47% | 0 | 2,081 | · | ▃▄▃▄▃▃▄▄▆▄█▆ |
-| 2 | <a href="https://github.com/dwisiswant0"><img src="https://avatars.githubusercontent.com/u/25837540?s=48" width="24" height="24" alt=""></a> [dwisiswant0](https://github.com/dwisiswant0)<br><sub>dw1</sub> | **924** | 4,304 | 248d | +503% | 838 | 2,344 | · | ▂▂▃▂▂▂▂▂▂▃▆█ |
-| 3 | <a href="https://github.com/fzn0x"><img src="https://avatars.githubusercontent.com/u/50759463?s=48" width="24" height="24" alt=""></a> [fzn0x](https://github.com/fzn0x)<br><sub>functionx.dev</sub> | **899** | 7,206 | 135d | +234% | 30 | 742 | · | ▁▃▂▂▂▂▂▂▃▃█▄ |
-| 4 | <a href="https://github.com/ahmadrosid"><img src="https://avatars.githubusercontent.com/u/29406408?s=48" width="24" height="24" alt=""></a> [ahmadrosid](https://github.com/ahmadrosid) | **891** | 4,650 | 39d | -16% | 211 | 931 | · | ▂▂▁▁▁▅▆▇██▅▅ |
-| 5 | <a href="https://github.com/samsonasik"><img src="https://avatars.githubusercontent.com/u/459648?s=48" width="24" height="24" alt=""></a> [samsonasik](https://github.com/samsonasik)<br><sub>Abdul Malik Ikhsan</sub> | **890** | 7,468 | 271d | -12% | 351 | 757 | · | ▃▄▃▆▆██▇▇▅▇█ |
-| 6 | <a href="https://github.com/naufaldi"><img src="https://avatars.githubusercontent.com/u/13159420?s=48" width="24" height="24" alt=""></a> [naufaldi](https://github.com/naufaldi)<br><sub>Naufaldi</sub> | **884** | 4,982 | 33d | +1,091% | 12 | 643 | · | ▁▁▂▂▁▁▁▁▂▃█▆ |
-| 7 | <a href="https://github.com/elianiva"><img src="https://avatars.githubusercontent.com/u/51877647?s=48" width="24" height="24" alt=""></a> [elianiva](https://github.com/elianiva)<br><sub>Dicha Zelianivan Arkana</sub> | **869** | 5,615 | 88d | +297% | 87 | 870 | · | ▂▂▂▂▂▂▂▂▃▄█▅ |
-| 8 | <a href="https://github.com/rmyndharis"><img src="https://avatars.githubusercontent.com/u/2390382?s=48" width="24" height="24" alt=""></a> [rmyndharis](https://github.com/rmyndharis)<br><sub>Yudhi Armyndharis</sub> | **869** | 14,715 | 52d | +52% | 82 | 577 | · | ▁▁▁▁▁▂▃█▄██▅ |
-| 9 | <a href="https://github.com/zainfathoni"><img src="https://avatars.githubusercontent.com/u/6315466?s=48" width="24" height="24" alt=""></a> [zainfathoni](https://github.com/zainfathoni)<br><sub>Zain Fathoni</sub> | **848** | 2,239 | 341d | -44% | 127 | 991 | · | ▅▆▄▅▄▆▇▅█▄▃▅ |
-| 10 | <a href="https://github.com/alsyundawy"><img src="https://avatars.githubusercontent.com/u/6451849?s=48" width="24" height="24" alt=""></a> [alsyundawy](https://github.com/alsyundawy)<br><sub>༺ Initial H ༻</sub> | **837** | 4,688 | 1d | +75% | 14 | 685 | · | ▂▂▂▂▂▂▂▄▄▆█▂ |
-| 11 | <a href="https://github.com/itsflaid"><img src="https://avatars.githubusercontent.com/u/188039725?s=48" width="24" height="24" alt=""></a> [itsflaid](https://github.com/itsflaid)<br><sub>Muhammad Fadil</sub> | **814** | 2,501 | 3d | +5% | 10 | 776 | · | ▁▁▂▃▃▄▄▅▆█▄▄ |
-| 12 | <a href="https://github.com/zakirkun"><img src="https://avatars.githubusercontent.com/u/61570975?s=48" width="24" height="24" alt=""></a> [zakirkun](https://github.com/zakirkun)<br><sub>Muhammad Zakir Ramadhan </sub> | **814** | 5,282 | 370d | -27% | 0 | 1,207 | · | ▅▅▅▅▄█▄▃▃▃▃▃ |
-| 13 | <a href="https://github.com/zuramai"><img src="https://avatars.githubusercontent.com/u/45036724?s=48" width="24" height="24" alt=""></a> [zuramai](https://github.com/zuramai)<br><sub>Saugi</sub> | **811** | 2,743 | 370d | +74% | 3 | 1,631 | · | ▄▅▄▄▄▅▃▃▄▆█▃ |
-| 14 | <a href="https://github.com/fdciabdul"><img src="https://avatars.githubusercontent.com/u/31664438?s=48" width="24" height="24" alt=""></a> [fdciabdul](https://github.com/fdciabdul)<br><sub>taqin</sub> | **810** | 1,909 | 95d | -12% | 2 | 642 | · | ▃▂▂▄▃▆▅█▇▇▆▅ |
-| 15 | <a href="https://github.com/gadingnst"><img src="https://avatars.githubusercontent.com/u/38345393?s=48" width="24" height="24" alt=""></a> [gadingnst](https://github.com/gadingnst)<br><sub>Gading Nasution</sub> | **804** | 2,975 | 38d | +211% | 37 | 565 | · | ▂▃▂▂▂▁▂▃▃▅█▆ |
+| 1 | <a href="https://github.com/hendisantika"><img src="https://avatars.githubusercontent.com/u/3713580?s=48" width="24" height="24" alt=""></a> [hendisantika](https://github.com/hendisantika)<br><sub>Hendi Santika</sub> | **927** | 39,704 | 370d | +47% | 0 | 2,081 | 2,678 <sub>7.2%</sub> | ▃▄▃▄▃▃▄▄▆▄█▆ |
+| 2 | <a href="https://github.com/dwisiswant0"><img src="https://avatars.githubusercontent.com/u/25837540?s=48" width="24" height="24" alt=""></a> [dwisiswant0](https://github.com/dwisiswant0)<br><sub>dw1</sub> | **924** | 4,304 | 248d | +503% | 838 | 2,344 | 0 | ▂▂▃▂▂▂▂▂▂▃▆█ |
+| 3 | <a href="https://github.com/fzn0x"><img src="https://avatars.githubusercontent.com/u/50759463?s=48" width="24" height="24" alt=""></a> [fzn0x](https://github.com/fzn0x)<br><sub>functionx.dev</sub> | **899** | 7,206 | 135d | +234% | 30 | 742 | 2,458 <sub>38.6%</sub> | ▁▃▂▂▂▂▂▂▃▃█▄ |
+| 4 | <a href="https://github.com/ahmadrosid"><img src="https://avatars.githubusercontent.com/u/29406408?s=48" width="24" height="24" alt=""></a> [ahmadrosid](https://github.com/ahmadrosid) | **891** | 4,650 | 39d | -16% | 211 | 931 | 155 <sub>4.9%</sub> | ▂▂▁▁▁▅▆▇██▅▅ |
+| 5 | <a href="https://github.com/samsonasik"><img src="https://avatars.githubusercontent.com/u/459648?s=48" width="24" height="24" alt=""></a> [samsonasik](https://github.com/samsonasik)<br><sub>Abdul Malik Ikhsan</sub> | **890** | 7,468 | 271d | -12% | 351 | 757 | 2 | ▃▄▃▆▆██▇▇▅▇█ |
+| 6 | <a href="https://github.com/naufaldi"><img src="https://avatars.githubusercontent.com/u/13159420?s=48" width="24" height="24" alt=""></a> [naufaldi](https://github.com/naufaldi)<br><sub>Naufaldi</sub> | **884** | 4,982 | 33d | +1,091% | 12 | 643 | 751 <sub>25.9%</sub> | ▁▁▂▂▁▁▁▁▂▃█▆ |
+| 7 | <a href="https://github.com/elianiva"><img src="https://avatars.githubusercontent.com/u/51877647?s=48" width="24" height="24" alt=""></a> [elianiva](https://github.com/elianiva)<br><sub>Dicha Zelianivan Arkana</sub> | **869** | 5,615 | 88d | +297% | 87 | 870 | 10 <sub>0.2%</sub> | ▂▂▂▂▂▂▂▂▃▄█▅ |
+| 8 | <a href="https://github.com/rmyndharis"><img src="https://avatars.githubusercontent.com/u/2390382?s=48" width="24" height="24" alt=""></a> [rmyndharis](https://github.com/rmyndharis)<br><sub>Yudhi Armyndharis</sub> | **869** | 14,715 | 52d | +52% | 82 | 577 | unclear | ▁▁▁▁▁▂▃█▄██▅ |
+| 9 | <a href="https://github.com/zainfathoni"><img src="https://avatars.githubusercontent.com/u/6315466?s=48" width="24" height="24" alt=""></a> [zainfathoni](https://github.com/zainfathoni)<br><sub>Zain Fathoni</sub> | **848** | 2,239 | 341d | -44% | 127 | 991 | 11 <sub>0.9%</sub> | ▅▆▄▅▄▆▇▅█▄▃▅ |
+| 10 | <a href="https://github.com/alsyundawy"><img src="https://avatars.githubusercontent.com/u/6451849?s=48" width="24" height="24" alt=""></a> [alsyundawy](https://github.com/alsyundawy)<br><sub>༺ Initial H ༻</sub> | **837** | 4,688 | 1d | +75% | 14 | 685 | 0 | ▂▂▂▂▂▂▂▄▄▆█▂ |
+| 11 | <a href="https://github.com/itsflaid"><img src="https://avatars.githubusercontent.com/u/188039725?s=48" width="24" height="24" alt=""></a> [itsflaid](https://github.com/itsflaid)<br><sub>Muhammad Fadil</sub> | **814** | 2,501 | 3d | +5% | 10 | 776 | 43 <sub>2.3%</sub> | ▁▁▂▃▃▄▄▅▆█▄▄ |
+| 12 | <a href="https://github.com/zakirkun"><img src="https://avatars.githubusercontent.com/u/61570975?s=48" width="24" height="24" alt=""></a> [zakirkun](https://github.com/zakirkun)<br><sub>Muhammad Zakir Ramadhan </sub> | **814** | 5,282 | 370d | -27% | 0 | 1,207 | 70 <sub>0.7%</sub> | ▅▅▅▅▄█▄▃▃▃▃▃ |
+| 13 | <a href="https://github.com/zuramai"><img src="https://avatars.githubusercontent.com/u/45036724?s=48" width="24" height="24" alt=""></a> [zuramai](https://github.com/zuramai)<br><sub>Saugi</sub> | **811** | 2,743 | 370d | +74% | 3 | 1,631 | 0 | ▄▅▄▄▄▅▃▃▄▆█▃ |
+| 14 | <a href="https://github.com/fdciabdul"><img src="https://avatars.githubusercontent.com/u/31664438?s=48" width="24" height="24" alt=""></a> [fdciabdul](https://github.com/fdciabdul)<br><sub>taqin</sub> | **810** | 1,909 | 95d | -12% | 2 | 642 | unclear | ▃▂▂▄▃▆▅█▇▇▆▅ |
+| 15 | <a href="https://github.com/gadingnst"><img src="https://avatars.githubusercontent.com/u/38345393?s=48" width="24" height="24" alt=""></a> [gadingnst](https://github.com/gadingnst)<br><sub>Gading Nasution</sub> | **804** | 2,975 | 38d | +211% | 37 | 565 | 59 <sub>2%</sub> | ▂▃▂▂▂▁▂▃▃▅█▆ |
 | 16 | <a href="https://github.com/ikhsan3adi"><img src="https://avatars.githubusercontent.com/u/93766033?s=48" width="24" height="24" alt=""></a> [ikhsan3adi](https://github.com/ikhsan3adi)<br><sub>Ikhsan Satriadi</sub> | **784** | 1,327 | 2d | +3% | 33 | 619 | · | ▃▅▂▂▅█▅▄▃▂▇▃ |
 | 17 | <a href="https://github.com/endymuhardin"><img src="https://avatars.githubusercontent.com/u/324925?s=48" width="24" height="24" alt=""></a> [endymuhardin](https://github.com/endymuhardin)<br><sub>Endy Muhardin</sub> | **773** | 3,832 | 4d | +266% | 5 | 1,229 | · | ▇▅▅▃▃▃▃▂▂█▄▆ |
 | 18 | <a href="https://github.com/rizafahmi"><img src="https://avatars.githubusercontent.com/u/1147918?s=48" width="24" height="24" alt=""></a> [rizafahmi](https://github.com/rizafahmi)<br><sub>Riza Fahmi</sub> | **766** | 2,452 | 0d | -34% | 11 | 1,283 | · | ▂▇▄▁▃▄▃█▅▄▆▁ |
@@ -147,7 +149,17 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/hendisantika"><img src="https://avatars.githubusercontent.com/u/3713580?s=48" width="24" height="24" alt=""></a> [hendisantika](https://github.com/hendisantika)<br><sub>Hendi Santika</sub> | **2,678 <sub>7.2%</sub>** | ▃▄▃▄▃▃▄▄▆▄█▆ |
+| 2 | <a href="https://github.com/fzn0x"><img src="https://avatars.githubusercontent.com/u/50759463?s=48" width="24" height="24" alt=""></a> [fzn0x](https://github.com/fzn0x)<br><sub>functionx.dev</sub> | **2,458 <sub>38.6%</sub>** | ▁▃▂▂▂▂▂▂▃▃█▄ |
+| 3 | <a href="https://github.com/naufaldi"><img src="https://avatars.githubusercontent.com/u/13159420?s=48" width="24" height="24" alt=""></a> [naufaldi](https://github.com/naufaldi)<br><sub>Naufaldi</sub> | **751 <sub>25.9%</sub>** | ▁▁▂▂▁▁▁▁▂▃█▆ |
+| 4 | <a href="https://github.com/ahmadrosid"><img src="https://avatars.githubusercontent.com/u/29406408?s=48" width="24" height="24" alt=""></a> [ahmadrosid](https://github.com/ahmadrosid) | **155 <sub>4.9%</sub>** | ▂▂▁▁▁▅▆▇██▅▅ |
+| 5 | <a href="https://github.com/zakirkun"><img src="https://avatars.githubusercontent.com/u/61570975?s=48" width="24" height="24" alt=""></a> [zakirkun](https://github.com/zakirkun)<br><sub>Muhammad Zakir Ramadhan </sub> | **70 <sub>0.7%</sub>** | ▅▅▅▅▄█▄▃▃▃▃▃ |
+| 6 | <a href="https://github.com/gadingnst"><img src="https://avatars.githubusercontent.com/u/38345393?s=48" width="24" height="24" alt=""></a> [gadingnst](https://github.com/gadingnst)<br><sub>Gading Nasution</sub> | **59 <sub>2%</sub>** | ▂▃▂▂▂▁▂▃▃▅█▆ |
+| 7 | <a href="https://github.com/itsflaid"><img src="https://avatars.githubusercontent.com/u/188039725?s=48" width="24" height="24" alt=""></a> [itsflaid](https://github.com/itsflaid)<br><sub>Muhammad Fadil</sub> | **43 <sub>2.3%</sub>** | ▁▁▂▃▃▄▄▅▆█▄▄ |
+| 8 | <a href="https://github.com/zainfathoni"><img src="https://avatars.githubusercontent.com/u/6315466?s=48" width="24" height="24" alt=""></a> [zainfathoni](https://github.com/zainfathoni)<br><sub>Zain Fathoni</sub> | **11 <sub>0.9%</sub>** | ▅▆▄▅▄▆▇▅█▄▃▅ |
+| 9 | <a href="https://github.com/elianiva"><img src="https://avatars.githubusercontent.com/u/51877647?s=48" width="24" height="24" alt=""></a> [elianiva](https://github.com/elianiva)<br><sub>Dicha Zelianivan Arkana</sub> | **10 <sub>0.2%</sub>** | ▂▂▂▂▂▂▂▂▃▄█▅ |
 
 </details>
 

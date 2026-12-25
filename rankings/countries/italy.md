@@ -2,7 +2,7 @@
 
 102 ranked out of 109,596 developers who list Italy on GitHub. Entry needs about 682 followers. Updated 2026-12-25.
 
-11 of the 12 people checked so far published commits co-authored with Claude in the past year.
+12 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,9 +20,9 @@
 | 10 | <a href="https://github.com/feder-cr"><img src="https://avatars.githubusercontent.com/u/85809106?s=48" width="24" height="24" alt=""></a> [feder-cr](https://github.com/feder-cr)<br><sub>Federico Elia</sub> | **884** | 10,351 | 90d | +533% | 6 | 2,182 | 1,927 <sub>10.2%</sub> | ▁▁▁▁▁▁▁▂▂▃▃█ |
 | 11 | <a href="https://github.com/FiloSottile"><img src="https://avatars.githubusercontent.com/u/1225294?s=48" width="24" height="24" alt=""></a> [FiloSottile](https://github.com/FiloSottile)<br><sub>Filippo Valsorda</sub> | **879** | 1,450 | 20d | +35% | 51 | 9,823 | unclear | ▆▅▅▅▄▄▄▅▅▄▆█ |
 | 12 | <a href="https://github.com/gcanti"><img src="https://avatars.githubusercontent.com/u/878912?s=48" width="24" height="24" alt=""></a> [gcanti](https://github.com/gcanti)<br><sub>Giulio Canti</sub> | **878** | 1,390 | 1d | -43% | 62 | 2,680 | 5 <sub>0.3%</sub> | ▄█▆▆▄▇▅▅▅▄▃▂ |
-| 13 | <a href="https://github.com/edoardottt"><img src="https://avatars.githubusercontent.com/u/35783570?s=48" width="24" height="24" alt=""></a> [edoardottt](https://github.com/edoardottt)<br><sub>Edoardo Ottavianelli</sub> | **877** | 1,856 | 370d | +119% | 243 | 1,790 | · | ▄█▄█▅▆▃▃▅▇▇█ |
-| 14 | <a href="https://github.com/tshemsedinov"><img src="https://avatars.githubusercontent.com/u/4405297?s=48" width="24" height="24" alt=""></a> [tshemsedinov](https://github.com/tshemsedinov)<br><sub>Timur Shemsedinov</sub> | **870** | 2,490 | 2d | +13% | 34 | 5,400 | · | ▃▃▄▄▂▂▃▇▆▆█▄ |
-| 15 | <a href="https://github.com/0xdea"><img src="https://avatars.githubusercontent.com/u/30093440?s=48" width="24" height="24" alt=""></a> [0xdea](https://github.com/0xdea)<br><sub>raptor</sub> | **867** | 2,914 | 1d | +41% | 257 | 1,167 | · | ▃▃▃▃▃▃▄▃▆▆█▄ |
+| 13 | <a href="https://github.com/edoardottt"><img src="https://avatars.githubusercontent.com/u/35783570?s=48" width="24" height="24" alt=""></a> [edoardottt](https://github.com/edoardottt)<br><sub>Edoardo Ottavianelli</sub> | **877** | 1,856 | 370d | +119% | 243 | 1,790 | 0 | ▄█▄█▅▆▃▃▅▇▇█ |
+| 14 | <a href="https://github.com/tshemsedinov"><img src="https://avatars.githubusercontent.com/u/4405297?s=48" width="24" height="24" alt=""></a> [tshemsedinov](https://github.com/tshemsedinov)<br><sub>Timur Shemsedinov</sub> | **870** | 2,490 | 2d | +13% | 34 | 5,400 | 0 | ▃▃▄▄▂▂▃▇▆▆█▄ |
+| 15 | <a href="https://github.com/0xdea"><img src="https://avatars.githubusercontent.com/u/30093440?s=48" width="24" height="24" alt=""></a> [0xdea](https://github.com/0xdea)<br><sub>raptor</sub> | **867** | 2,914 | 1d | +41% | 257 | 1,167 | 3 <sub>0.1%</sub> | ▃▃▃▃▃▃▄▃▆▆█▄ |
 | 16 | <a href="https://github.com/giampaolo"><img src="https://avatars.githubusercontent.com/u/681260?s=48" width="24" height="24" alt=""></a> [giampaolo](https://github.com/giampaolo)<br><sub>Giampaolo Rodola</sub> | **854** | 2,733 | 7d | +74% | 17 | 794 | · | ▂▄▃██▃▂█▂▇▅▆ |
 | 17 | <a href="https://github.com/mlocati"><img src="https://avatars.githubusercontent.com/u/928116?s=48" width="24" height="24" alt=""></a> [mlocati](https://github.com/mlocati)<br><sub>Michele Locati</sub> | **849** | 2,518 | 11d | +104% | 28 | 686 | · | ▂▃▃▃▁▃▃▃▄▂▇█ |
 | 18 | <a href="https://github.com/jamescalam"><img src="https://avatars.githubusercontent.com/u/35938317?s=48" width="24" height="24" alt=""></a> [jamescalam](https://github.com/jamescalam)<br><sub>James Briggs</sub> | **842** | 2,343 | 54d | +894% | 32 | 1,380 | · | ▁▁▁▁▁▁▁▁▂█▇▄ |
@@ -159,7 +159,8 @@
 | 6 | <a href="https://github.com/remorses"><img src="https://avatars.githubusercontent.com/u/31321188?s=48" width="24" height="24" alt=""></a> [remorses](https://github.com/remorses)<br><sub>Tommy D. Rossi</sub> | **24 <sub>0.1%</sub>** | ▆█▃▃▂▂▁▁▂▂▂▁ |
 | 7 | <a href="https://github.com/LukeMathWalker"><img src="https://avatars.githubusercontent.com/u/20745048?s=48" width="24" height="24" alt=""></a> [LukeMathWalker](https://github.com/LukeMathWalker)<br><sub>Luca Palmieri</sub> | **15 <sub>1.3%</sub>** | ▁▂▄▂▃▂▃▅▄▅▄█ |
 | 8 | <a href="https://github.com/gcanti"><img src="https://avatars.githubusercontent.com/u/878912?s=48" width="24" height="24" alt=""></a> [gcanti](https://github.com/gcanti)<br><sub>Giulio Canti</sub> | **5 <sub>0.3%</sub>** | ▄█▆▆▄▇▅▅▅▄▃▂ |
-| 9 | <a href="https://github.com/GyulyVGC"><img src="https://avatars.githubusercontent.com/u/100347457?s=48" width="24" height="24" alt=""></a> [GyulyVGC](https://github.com/GyulyVGC)<br><sub>Giuliano Bellini</sub> | **2 <sub>0.1%</sub>** | ▄█▆▅▄▄▃▅▆▃▆▄ |
+| 9 | <a href="https://github.com/0xdea"><img src="https://avatars.githubusercontent.com/u/30093440?s=48" width="24" height="24" alt=""></a> [0xdea](https://github.com/0xdea)<br><sub>raptor</sub> | **3 <sub>0.1%</sub>** | ▃▃▃▃▃▃▄▃▆▆█▄ |
+| 10 | <a href="https://github.com/GyulyVGC"><img src="https://avatars.githubusercontent.com/u/100347457?s=48" width="24" height="24" alt=""></a> [GyulyVGC](https://github.com/GyulyVGC)<br><sub>Giuliano Bellini</sub> | **2 <sub>0.1%</sub>** | ▄█▆▅▄▄▃▅▆▃▆▄ |
 
 </details>
 

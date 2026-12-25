@@ -2,7 +2,7 @@
 
 102 ranked out of 1,265,587 developers who list India on GitHub. Entry needs about 2,093 followers. Updated 2026-12-25.
 
-8 of the 13 people checked so far published commits co-authored with Claude in the past year.
+10 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,8 +21,8 @@
 | 11 | <a href="https://github.com/hiteshchoudhary"><img src="https://avatars.githubusercontent.com/u/11613311?s=48" width="24" height="24" alt=""></a> [hiteshchoudhary](https://github.com/hiteshchoudhary)<br><sub>Hitesh Choudhary</sub> | **744** | 221 | 29d | +91% | 0 | 62,073 | 108 <sub>35.2%</sub> | ▂▄▃▄▃▂▂▅▅▇█▇ |
 | 12 | <a href="https://github.com/Sunil56224972"><img src="https://avatars.githubusercontent.com/u/180283757?s=48" width="24" height="24" alt=""></a> [Sunil56224972](https://github.com/Sunil56224972)<br><sub>Sunil</sub> | **740** | 1,464 | 0d | +37% | 0 | 2,226 | 0 | ▁▁▅█▇▇▄▄▅██▁ |
 | 13 | <a href="https://github.com/anuraghazra"><img src="https://avatars.githubusercontent.com/u/35374649?s=48" width="24" height="24" alt=""></a> [anuraghazra](https://github.com/anuraghazra)<br><sub>Anurag Hazra</sub> | **732** | 212 | 0d | +350% | 126 | 15,006 | 0 | ▁▂▂▁▁▁▁▁▂▁█▃ |
-| 14 | <a href="https://github.com/amitshekhariitbhu"><img src="https://avatars.githubusercontent.com/u/9877145?s=48" width="24" height="24" alt=""></a> [amitshekhariitbhu](https://github.com/amitshekhariitbhu)<br><sub>AMIT SHEKHAR</sub> | **731** | 1,842 | 73d | +174% | 0 | 9,135 | · | ▁▂▂▆▅█▄▂▃▅█▅ |
-| 15 | <a href="https://github.com/Prince-Mendiratta"><img src="https://avatars.githubusercontent.com/u/54077356?s=48" width="24" height="24" alt=""></a> [Prince-Mendiratta](https://github.com/Prince-Mendiratta)<br><sub>Prince Mendiratta</sub> | **716** | 1,021 | 0d | -89% | 1 | 4,767 | · | ▁▂▁▁▂▂▂▆█▁▁▂ |
+| 14 | <a href="https://github.com/amitshekhariitbhu"><img src="https://avatars.githubusercontent.com/u/9877145?s=48" width="24" height="24" alt=""></a> [amitshekhariitbhu](https://github.com/amitshekhariitbhu)<br><sub>AMIT SHEKHAR</sub> | **731** | 1,842 | 73d | +174% | 0 | 9,135 | 44 <sub>1.5%</sub> | ▁▂▂▆▅█▄▂▃▅█▅ |
+| 15 | <a href="https://github.com/Prince-Mendiratta"><img src="https://avatars.githubusercontent.com/u/54077356?s=48" width="24" height="24" alt=""></a> [Prince-Mendiratta](https://github.com/Prince-Mendiratta)<br><sub>Prince Mendiratta</sub> | **716** | 1,021 | 0d | -89% | 1 | 4,767 | 53 <sub>5.2%</sub> | ▁▂▁▁▂▂▂▆█▁▁▂ |
 | 16 | <a href="https://github.com/ravi-yadav-23"><img src="https://avatars.githubusercontent.com/u/176812589?s=48" width="24" height="24" alt=""></a> [ravi-yadav-23](https://github.com/ravi-yadav-23)<br><sub>Ravi Yadav</sub> | **715** | 1,517 | 4d | +34% | 1 | 2,182 | · | ▁▄▂▄▂▅▄▃▄▂█▅ |
 | 17 | <a href="https://github.com/techiescamp"><img src="https://avatars.githubusercontent.com/u/106984297?s=48" width="24" height="24" alt=""></a> [techiescamp](https://github.com/techiescamp)<br><sub>DevOpsCube</sub> | **708** | 653 | 0d | +88% | 2 | 2,135 | · | ▁▆█▃▃▃▃▂▃▃█▃ |
 | 18 | <a href="https://github.com/ni5arga"><img src="https://avatars.githubusercontent.com/u/45588772?s=48" width="24" height="24" alt=""></a> [ni5arga](https://github.com/ni5arga)<br><sub>Nisarga Adhikary</sub> | **698** | 519 | 1d | -74% | 39 | 2,760 | · | ▃█▆▅▃▆▇▆▇▂▂▂ |
@@ -154,9 +154,11 @@
 | 1 | <a href="https://github.com/sayakpaul"><img src="https://avatars.githubusercontent.com/u/22957388?s=48" width="24" height="24" alt=""></a> [sayakpaul](https://github.com/sayakpaul)<br><sub>Sayak Paul</sub> | **156 <sub>4.3%</sub>** | ▄▅▄▆▅█▅▆█▅▆▄ |
 | 2 | <a href="https://github.com/hiteshchoudhary"><img src="https://avatars.githubusercontent.com/u/11613311?s=48" width="24" height="24" alt=""></a> [hiteshchoudhary](https://github.com/hiteshchoudhary)<br><sub>Hitesh Choudhary</sub> | **108 <sub>35.2%</sub>** | ▂▄▃▄▃▂▂▅▅▇█▇ |
 | 3 | <a href="https://github.com/kovidgoyal"><img src="https://avatars.githubusercontent.com/u/1308621?s=48" width="24" height="24" alt=""></a> [kovidgoyal](https://github.com/kovidgoyal)<br><sub>Kovid Goyal</sub> | **68 <sub>0.2%</sub>** | ▃▂▂▃▂▂▃▃▃▃▅█ |
-| 4 | <a href="https://github.com/thetutlage"><img src="https://avatars.githubusercontent.com/u/1706381?s=48" width="24" height="24" alt=""></a> [thetutlage](https://github.com/thetutlage)<br><sub>Harminder Virk</sub> | **37 <sub>2.1%</sub>** | ▂▂▂▂▂▂▁▁▁▂▇█ |
-| 5 | <a href="https://github.com/aasimansari1"><img src="https://avatars.githubusercontent.com/u/161616901?s=48" width="24" height="24" alt=""></a> [aasimansari1](https://github.com/aasimansari1)<br><sub>Mohd Aasim Ansari</sub> | **29 <sub>0.7%</sub>** | ▁▁▁▁█▂▂▂▁▁▁▁ |
-| 6 | <a href="https://github.com/PatilShreyas"><img src="https://avatars.githubusercontent.com/u/19620536?s=48" width="24" height="24" alt=""></a> [PatilShreyas](https://github.com/PatilShreyas)<br><sub>Shreyas Patil</sub> | **6 <sub>2.2%</sub>** | ▂▃▅█▃▆▃▆█▅▇▃ |
+| 4 | <a href="https://github.com/Prince-Mendiratta"><img src="https://avatars.githubusercontent.com/u/54077356?s=48" width="24" height="24" alt=""></a> [Prince-Mendiratta](https://github.com/Prince-Mendiratta)<br><sub>Prince Mendiratta</sub> | **53 <sub>5.2%</sub>** | ▁▂▁▁▂▂▂▆█▁▁▂ |
+| 5 | <a href="https://github.com/amitshekhariitbhu"><img src="https://avatars.githubusercontent.com/u/9877145?s=48" width="24" height="24" alt=""></a> [amitshekhariitbhu](https://github.com/amitshekhariitbhu)<br><sub>AMIT SHEKHAR</sub> | **44 <sub>1.5%</sub>** | ▁▂▂▆▅█▄▂▃▅█▅ |
+| 6 | <a href="https://github.com/thetutlage"><img src="https://avatars.githubusercontent.com/u/1706381?s=48" width="24" height="24" alt=""></a> [thetutlage](https://github.com/thetutlage)<br><sub>Harminder Virk</sub> | **37 <sub>2.1%</sub>** | ▂▂▂▂▂▂▁▁▁▂▇█ |
+| 7 | <a href="https://github.com/aasimansari1"><img src="https://avatars.githubusercontent.com/u/161616901?s=48" width="24" height="24" alt=""></a> [aasimansari1](https://github.com/aasimansari1)<br><sub>Mohd Aasim Ansari</sub> | **29 <sub>0.7%</sub>** | ▁▁▁▁█▂▂▂▁▁▁▁ |
+| 8 | <a href="https://github.com/PatilShreyas"><img src="https://avatars.githubusercontent.com/u/19620536?s=48" width="24" height="24" alt=""></a> [PatilShreyas](https://github.com/PatilShreyas)<br><sub>Shreyas Patil</sub> | **6 <sub>2.2%</sub>** | ▂▃▅█▃▆▃▆█▅▇▃ |
 
 </details>
 

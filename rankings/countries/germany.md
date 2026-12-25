@@ -2,7 +2,7 @@
 
 100 ranked out of 352,478 developers who list Germany on GitHub. Entry needs about 2,060 followers. Updated 2026-12-25.
 
-11 of the 14 people checked so far published commits co-authored with Claude in the past year.
+12 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/d4rken"><img src="https://avatars.githubusercontent.com/u/1439229?s=48" width="24" height="24" alt=""></a> [d4rken](https://github.com/d4rken)<br><sub>Matthias Urhahn</sub> | **917** | 15,556 | 0d | +90% | 2 | 2,393 | 83 <sub>0.5%</sub> | ▁▂▂▂▃▂▂▃▅▂█▅ |
 | 13 | <a href="https://github.com/schickling"><img src="https://avatars.githubusercontent.com/u/1567498?s=48" width="24" height="24" alt=""></a> [schickling](https://github.com/schickling)<br><sub>Johannes Schickling</sub> | **913** | 2,875 | 214d | +500% | 219 | 2,483 | 550 <sub>24.7%</sub> | ▂▃▂▃▁▂▂▂▂▇█▃ |
 | 14 | <a href="https://github.com/sokra"><img src="https://avatars.githubusercontent.com/u/1365881?s=48" width="24" height="24" alt=""></a> [sokra](https://github.com/sokra)<br><sub>Tobias Koppers</sub> | **911** | 2,101 | 5d | -6% | 638 | 9,617 | 247 <sub>18.2%</sub> | ▂▄▇▄▂▅█▆▅▇▇▅ |
-| 15 | <a href="https://github.com/nlohmann"><img src="https://avatars.githubusercontent.com/u/159488?s=48" width="24" height="24" alt=""></a> [nlohmann](https://github.com/nlohmann)<br><sub>Niels Lohmann</sub> | **899** | 1,681 | 20d | +49% | 316 | 3,145 | · | ▁▁▁▁▁▁▃▆▇▆█▇ |
+| 15 | <a href="https://github.com/nlohmann"><img src="https://avatars.githubusercontent.com/u/159488?s=48" width="24" height="24" alt=""></a> [nlohmann](https://github.com/nlohmann)<br><sub>Niels Lohmann</sub> | **899** | 1,681 | 20d | +49% | 316 | 3,145 | 70 <sub>6.9%</sub> | ▁▁▁▁▁▁▃▆▇▆█▇ |
 | 16 | <a href="https://github.com/rusty1s"><img src="https://avatars.githubusercontent.com/u/6945922?s=48" width="24" height="24" alt=""></a> [rusty1s](https://github.com/rusty1s)<br><sub>Matthias Fey</sub> | **887** | 1,724 | 0d | -41% | 260 | 5,249 | · | ▆▇▅▆▄▆██▆▇▅▂ |
 | 17 | <a href="https://github.com/Neo23x0"><img src="https://avatars.githubusercontent.com/u/2851492?s=48" width="24" height="24" alt=""></a> [Neo23x0](https://github.com/Neo23x0)<br><sub>Florian Roth</sub> | **886** | 2,951 | 4d | +1,167% | 14 | 6,403 | · | ▂▂▁▁▃▁▁▂▁▆█▃ |
 | 18 | <a href="https://github.com/mre"><img src="https://avatars.githubusercontent.com/u/175809?s=48" width="24" height="24" alt=""></a> [mre](https://github.com/mre)<br><sub>Matthias Endler</sub> | **883** | 2,325 | 3d | -12% | 160 | 2,196 | · | ▅█▅▆▆▇▆▄█▄▅▆ |
@@ -157,7 +157,8 @@
 | 6 | <a href="https://github.com/schickling"><img src="https://avatars.githubusercontent.com/u/1567498?s=48" width="24" height="24" alt=""></a> [schickling](https://github.com/schickling)<br><sub>Johannes Schickling</sub> | **550 <sub>24.7%</sub>** | ▂▃▂▃▁▂▂▂▂▇█▃ |
 | 7 | <a href="https://github.com/sokra"><img src="https://avatars.githubusercontent.com/u/1365881?s=48" width="24" height="24" alt=""></a> [sokra](https://github.com/sokra)<br><sub>Tobias Koppers</sub> | **247 <sub>18.2%</sub>** | ▂▄▇▄▂▅█▆▅▇▇▅ |
 | 8 | <a href="https://github.com/d4rken"><img src="https://avatars.githubusercontent.com/u/1439229?s=48" width="24" height="24" alt=""></a> [d4rken](https://github.com/d4rken)<br><sub>Matthias Urhahn</sub> | **83 <sub>0.5%</sub>** | ▁▂▂▂▃▂▂▃▅▂█▅ |
-| 9 | <a href="https://github.com/posva"><img src="https://avatars.githubusercontent.com/u/664177?s=48" width="24" height="24" alt=""></a> [posva](https://github.com/posva)<br><sub>Eduardo San Martin Morote</sub> | **4 <sub>0.1%</sub>** | ▄▇▄▅▃▅▅▂▇▄▆█ |
+| 9 | <a href="https://github.com/nlohmann"><img src="https://avatars.githubusercontent.com/u/159488?s=48" width="24" height="24" alt=""></a> [nlohmann](https://github.com/nlohmann)<br><sub>Niels Lohmann</sub> | **70 <sub>6.9%</sub>** | ▁▁▁▁▁▁▃▆▇▆█▇ |
+| 10 | <a href="https://github.com/posva"><img src="https://avatars.githubusercontent.com/u/664177?s=48" width="24" height="24" alt=""></a> [posva](https://github.com/posva)<br><sub>Eduardo San Martin Morote</sub> | **4 <sub>0.1%</sub>** | ▄▇▄▅▃▅▅▂▇▄▆█ |
 
 </details>
 

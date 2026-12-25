@@ -2,7 +2,7 @@
 
 101 ranked out of 30,688 developers who list Nepal on GitHub. Entry needs about 155 followers. Updated 2026-12-25.
 
-7 of the 14 people checked so far published commits co-authored with Claude in the past year.
+8 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,8 +21,8 @@
 | 11 | <a href="https://github.com/devsargam"><img src="https://avatars.githubusercontent.com/u/76874341?s=48" width="24" height="24" alt=""></a> [devsargam](https://github.com/devsargam)<br><sub>Sargam</sub> | **715** | 569 | 5d | +3% | 2 | 2,017 | 20 <sub>3.8%</sub> | ▃▄▄▆▆▇▆▇█▆█▆ |
 | 12 | <a href="https://github.com/dipeshdulal"><img src="https://avatars.githubusercontent.com/u/8201857?s=48" width="24" height="24" alt=""></a> [dipeshdulal](https://github.com/dipeshdulal)<br><sub>Dipesh Dulal</sub> | **715** | 591 | 12d | -30% | 2 | 168 | 0 | ▄▄▃▃▂▃▂█▃▂▄▃ |
 | 13 | <a href="https://github.com/ghimiresunil"><img src="https://avatars.githubusercontent.com/u/40186859?s=48" width="24" height="24" alt=""></a> [ghimiresunil](https://github.com/ghimiresunil)<br><sub>Sunil Ghimire</sub> | **704** | 556 | 4d | -12% | 9 | 272 | 0 | █▄▄▄▃▆▄▄█▄▅▅ |
-| 14 | <a href="https://github.com/BikramGole"><img src="https://avatars.githubusercontent.com/u/173899168?s=48" width="24" height="24" alt=""></a> [BikramGole](https://github.com/BikramGole)<br><sub>Bikram Gole</sub> | **682** | 1,829 | 2d | +123% | 0 | 222 | · | ▁▁▁▁▁▃▄▃▃█▃▄ |
-| 15 | <a href="https://github.com/mesaugat"><img src="https://avatars.githubusercontent.com/u/4240991?s=48" width="24" height="24" alt=""></a> [mesaugat](https://github.com/mesaugat)<br><sub>Saugat Acharya</sub> | **682** | 158 | 5d | +8% | 17 | 258 | · | ▄▅▅▃▅▅▅█▅▅▅█ |
+| 14 | <a href="https://github.com/BikramGole"><img src="https://avatars.githubusercontent.com/u/173899168?s=48" width="24" height="24" alt=""></a> [BikramGole](https://github.com/BikramGole)<br><sub>Bikram Gole</sub> | **682** | 1,829 | 2d | +123% | 0 | 222 | 0 | ▁▁▁▁▁▃▄▃▃█▃▄ |
+| 15 | <a href="https://github.com/mesaugat"><img src="https://avatars.githubusercontent.com/u/4240991?s=48" width="24" height="24" alt=""></a> [mesaugat](https://github.com/mesaugat)<br><sub>Saugat Acharya</sub> | **682** | 158 | 5d | +8% | 17 | 258 | 30 <sub>33%</sub> | ▄▅▅▃▅▅▅█▅▅▅█ |
 | 16 | <a href="https://github.com/springmusk026"><img src="https://avatars.githubusercontent.com/u/85071855?s=48" width="24" height="24" alt=""></a> [springmusk026](https://github.com/springmusk026)<br><sub>Basanta</sub> | **679** | 1,684 | 10d | +2,151% | 0 | 335 | · | ▁▁▁▁▁▁▁▁▁▁█▆ |
 | 17 | <a href="https://github.com/theArjun"><img src="https://avatars.githubusercontent.com/u/33110520?s=48" width="24" height="24" alt=""></a> [theArjun](https://github.com/theArjun)<br><sub>Arjun Adhikari</sub> | **679** | 222 | 19d | +60% | 26 | 166 | · | ▄█▇▇▅▃▃▂▃▃▃▆ |
 | 18 | <a href="https://github.com/paurakhsharma"><img src="https://avatars.githubusercontent.com/u/20378877?s=48" width="24" height="24" alt=""></a> [paurakhsharma](https://github.com/paurakhsharma)<br><sub>Paurakh Sharma Humagain</sub> | **674** | 126 | 5d | +79% | 11 | 220 | · | ▂▅▇▅▆▅▄▅▄▅▇█ |
@@ -154,9 +154,10 @@
 | 2 | <a href="https://github.com/CaffeineDuck"><img src="https://avatars.githubusercontent.com/u/64601348?s=48" width="24" height="24" alt=""></a> [CaffeineDuck](https://github.com/CaffeineDuck)<br><sub>Samrid</sub> | **1,794 <sub>71.5%</sub>** | ▁▁▁▁▁▁▂▂▂▃▆█ |
 | 3 | <a href="https://github.com/twlite"><img src="https://avatars.githubusercontent.com/u/46562212?s=48" width="24" height="24" alt=""></a> [twlite](https://github.com/twlite)<br><sub>Twilight</sub> | **85 <sub>3.2%</sub>** | ▃▂▂▄▂▄▃▂▂▂█▇ |
 | 4 | <a href="https://github.com/Azathothas"><img src="https://avatars.githubusercontent.com/u/58171889?s=48" width="24" height="24" alt=""></a> [Azathothas](https://github.com/Azathothas)<br><sub>Ajam</sub> | **42 <sub>0.1%</sub>** | ▂▂▂▂▂▂▂▂▂▃█▅ |
-| 5 | <a href="https://github.com/devsargam"><img src="https://avatars.githubusercontent.com/u/76874341?s=48" width="24" height="24" alt=""></a> [devsargam](https://github.com/devsargam)<br><sub>Sargam</sub> | **20 <sub>3.8%</sub>** | ▃▄▄▆▆▇▆▇█▆█▆ |
-| 6 | <a href="https://github.com/saileshbro"><img src="https://avatars.githubusercontent.com/u/43571990?s=48" width="24" height="24" alt=""></a> [saileshbro](https://github.com/saileshbro)<br><sub>Sailesh Dahal</sub> | **5 <sub>2%</sub>** | ▁▁▁▂▂▂▄▃▇▅██ |
-| 7 | <a href="https://github.com/sahilxkhadka"><img src="https://avatars.githubusercontent.com/u/85069355?s=48" width="24" height="24" alt=""></a> [sahilxkhadka](https://github.com/sahilxkhadka)<br><sub>Sahil Khadka</sub> | **1 <sub>2.9%</sub>** | ▂▂▁▁▁▂▂▂▄▆█▆ |
+| 5 | <a href="https://github.com/mesaugat"><img src="https://avatars.githubusercontent.com/u/4240991?s=48" width="24" height="24" alt=""></a> [mesaugat](https://github.com/mesaugat)<br><sub>Saugat Acharya</sub> | **30 <sub>33%</sub>** | ▄▅▅▃▅▅▅█▅▅▅█ |
+| 6 | <a href="https://github.com/devsargam"><img src="https://avatars.githubusercontent.com/u/76874341?s=48" width="24" height="24" alt=""></a> [devsargam](https://github.com/devsargam)<br><sub>Sargam</sub> | **20 <sub>3.8%</sub>** | ▃▄▄▆▆▇▆▇█▆█▆ |
+| 7 | <a href="https://github.com/saileshbro"><img src="https://avatars.githubusercontent.com/u/43571990?s=48" width="24" height="24" alt=""></a> [saileshbro](https://github.com/saileshbro)<br><sub>Sailesh Dahal</sub> | **5 <sub>2%</sub>** | ▁▁▁▂▂▂▄▃▇▅██ |
+| 8 | <a href="https://github.com/sahilxkhadka"><img src="https://avatars.githubusercontent.com/u/85069355?s=48" width="24" height="24" alt=""></a> [sahilxkhadka](https://github.com/sahilxkhadka)<br><sub>Sahil Khadka</sub> | **1 <sub>2.9%</sub>** | ▂▂▁▁▁▂▂▂▄▆█▆ |
 
 </details>
 

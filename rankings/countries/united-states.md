@@ -2,7 +2,7 @@
 
 101 ranked out of 1,991,158 developers who list United States on GitHub. Entry needs about 10,830 followers. Updated 2026-12-25.
 
-11 of the 13 people checked so far published commits co-authored with Claude in the past year.
+11 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/mattt"><img src="https://avatars.githubusercontent.com/u/7659?s=48" width="24" height="24" alt=""></a> [mattt](https://github.com/mattt)<br><sub>Mattt</sub> | **948** | 3,756 | 88d | +711% | 59 | 19,350 | 0 | ▁▁▁▁▁▁▁▂▂▄█▇ |
 | 12 | <a href="https://github.com/davidfowl"><img src="https://avatars.githubusercontent.com/u/95136?s=48" width="24" height="24" alt=""></a> [davidfowl](https://github.com/davidfowl)<br><sub>David Fowler</sub> | **946** | 3,626 | 118d | +1,699% | 849 | 14,485 | 391 <sub>16.3%</sub> | ▂▂▁▁▂▂▁▁▁▃█▄ |
 | 13 | <a href="https://github.com/bradfitz"><img src="https://avatars.githubusercontent.com/u/2621?s=48" width="24" height="24" alt=""></a> [bradfitz](https://github.com/bradfitz)<br><sub>Brad Fitzpatrick</sub> | **943** | 4,075 | 223d | +42% | 736 | 13,984 | unclear | ▂▃▅▅▃▅▅▄█▇▇█ |
-| 14 | <a href="https://github.com/geohot"><img src="https://avatars.githubusercontent.com/u/72895?s=48" width="24" height="24" alt=""></a> [geohot](https://github.com/geohot)<br><sub>George Hotz</sub> | **939** | 2,088 | 4d | +89% | 56 | 48,290 | · | ▃▄▃▄▂▃▃▃▃▆█▂ |
+| 14 | <a href="https://github.com/geohot"><img src="https://avatars.githubusercontent.com/u/72895?s=48" width="24" height="24" alt=""></a> [geohot](https://github.com/geohot)<br><sub>George Hotz</sub> | **939** | 2,088 | 4d | +89% | 56 | 48,290 | 0 | ▃▄▃▄▂▃▃▃▃▆█▂ |
 | 15 | <a href="https://github.com/isaacs"><img src="https://avatars.githubusercontent.com/u/9287?s=48" width="24" height="24" alt=""></a> [isaacs](https://github.com/isaacs) | **938** | 3,086 | 6d | +481% | 307 | 16,371 | · | ▁▃▂▂▂▂▂▁▂▂██ |
 | 16 | <a href="https://github.com/LeaVerou"><img src="https://avatars.githubusercontent.com/u/175836?s=48" width="24" height="24" alt=""></a> [LeaVerou](https://github.com/LeaVerou)<br><sub>Lea Verou</sub> | **937** | 2,666 | 0d | -28% | 486 | 16,318 | · | ▃█▅▄▃▆▅▂▃▃▃▂ |
 | 17 | <a href="https://github.com/wycats"><img src="https://avatars.githubusercontent.com/u/4?s=48" width="24" height="24" alt=""></a> [wycats](https://github.com/wycats)<br><sub>Yehuda Katz</sub> | **937** | 4,381 | 40d | +80% | 3 | 10,830 | · | ▁▁▁▂▂█▂▁▁▁▁▂ |
