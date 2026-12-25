@@ -40,17 +40,4 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          for round in $(seq 1 "$ROUNDS"); do
-            echo "::group::Round $round of $ROUNDS"
-            node scripts/collect.mjs --minutes ${MINUTES:-10} ${ONLY:+--only "$ONLY"}
-            # What was just collected wins over older data. The Markdown is rendered after
-            # the rebase, so it can't conflict with edits to the README.
-            git add data
-            git diff --cached --quiet || git commit -qm "data: refresh rankings $(date -u +%F)"
-            git pull --rebase -q -X theirs
-            node scripts/render.mjs
-            git add rankings README.md
-            git diff --cached --quiet || git commit -qm "docs: render rankings $(date -u +%F)"
-            git push -q || { git pull --rebase -q -X theirs && git push -q; }
-            echo "::endgroup::"
-          done
+          scripts/refresh.sh

@@ -43,6 +43,7 @@ Momentum compares the last 90 days with the 90 before: `(recent - before) / (bef
 The [Refresh rankings](../.github/workflows/refresh.yml) workflow runs weekly and starts with the country that has waited longest.
 
 - It commits every 10 minutes, so a run that stops early loses little and the next one carries on from there.
+- When a push fails, it tries again, then carries the results into the next round.
 - When GitHub fails or limits a request, that country keeps its last good rankings.
 - A result that looks wrong never replaces a good one: a list that shrinks by half, empty calendars, duplicates or incomplete rows.
 - The website is a static build of the last good data, so it stays up whatever happens to a refresh.
