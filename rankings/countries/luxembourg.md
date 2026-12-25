@@ -2,15 +2,15 @@
 
 100 ranked out of 4,667 developers who list Luxembourg on GitHub. Entry needs about 58 followers. Updated 2026-12-25.
 
-0 of the 1 people checked so far published commits co-authored with Claude in the past year.
+2 of the 3 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/b-rodrigues"><img src="https://avatars.githubusercontent.com/u/2998834?s=48" width="24" height="24" alt=""></a> [b-rodrigues](https://github.com/b-rodrigues)<br><sub>Bruno Rodrigues</sub> | **860** | 7,613 | 99d | +20% | 23 | 470 | 0 | ▃▇▇▆█▆▄▇▇▆▆▇ |
-| 2 | <a href="https://github.com/fmind"><img src="https://avatars.githubusercontent.com/u/3929438?s=48" width="24" height="24" alt=""></a> [fmind](https://github.com/fmind)<br><sub>Médéric Hurier &#40;Fmind&#41;</sub> | **834** | 4,551 | 71d | +5% | 1 | 313 | · | ▁▁▁▁▁▁▅▃▅█▄▃ |
-| 3 | <a href="https://github.com/mvo5"><img src="https://avatars.githubusercontent.com/u/914418?s=48" width="24" height="24" alt=""></a> [mvo5](https://github.com/mvo5)<br><sub>Michael Vogt</sub> | **808** | 1,231 | 2d | +25% | 212 | 185 | · | ▂▃▄▆▄▄▅▄▆▄█▆ |
+| 2 | <a href="https://github.com/fmind"><img src="https://avatars.githubusercontent.com/u/3929438?s=48" width="24" height="24" alt=""></a> [fmind](https://github.com/fmind)<br><sub>Médéric Hurier &#40;Fmind&#41;</sub> | **834** | 4,551 | 71d | +5% | 1 | 313 | 3 <sub>0.1%</sub> | ▁▁▁▁▁▁▅▃▅█▄▃ |
+| 3 | <a href="https://github.com/mvo5"><img src="https://avatars.githubusercontent.com/u/914418?s=48" width="24" height="24" alt=""></a> [mvo5](https://github.com/mvo5)<br><sub>Michael Vogt</sub> | **808** | 1,231 | 2d | +25% | 212 | 185 | 3 <sub>0.2%</sub> | ▂▃▄▆▄▄▅▄▆▄█▆ |
 | 4 | <a href="https://github.com/dbarzin"><img src="https://avatars.githubusercontent.com/u/43208232?s=48" width="24" height="24" alt=""></a> [dbarzin](https://github.com/dbarzin)<br><sub>Didier Barzin</sub> | **797** | 3,916 | 1d | +21% | 1 | 149 | · | ▄▆▆▇▄█▄▅▅▇▇▃ |
 | 5 | <a href="https://github.com/righel"><img src="https://avatars.githubusercontent.com/u/1659902?s=48" width="24" height="24" alt=""></a> [righel](https://github.com/righel)<br><sub>Luciano Righetti</sub> | **785** | 2,105 | 4d | +99% | 5 | 82 | · | ▂▆▇█▅▃▂▂▄█▃▄ |
 | 6 | <a href="https://github.com/barnumbirr"><img src="https://avatars.githubusercontent.com/u/2029239?s=48" width="24" height="24" alt=""></a> [barnumbirr](https://github.com/barnumbirr)<br><sub>Martin Simon</sub> | **776** | 2,119 | 4d | +25% | 4 | 144 | · | ▁▂▃▅▁▂▂▆█▆▆▇ |
@@ -147,7 +147,10 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/fmind"><img src="https://avatars.githubusercontent.com/u/3929438?s=48" width="24" height="24" alt=""></a> [fmind](https://github.com/fmind)<br><sub>Médéric Hurier &#40;Fmind&#41;</sub> | **3 <sub>0.1%</sub>** | ▁▁▁▁▁▁▅▃▅█▄▃ |
+| 2 | <a href="https://github.com/mvo5"><img src="https://avatars.githubusercontent.com/u/914418?s=48" width="24" height="24" alt=""></a> [mvo5](https://github.com/mvo5)<br><sub>Michael Vogt</sub> | **3 <sub>0.2%</sub>** | ▂▃▄▆▄▄▅▄▆▄█▆ |
 
 </details>
 

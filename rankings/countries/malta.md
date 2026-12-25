@@ -2,13 +2,15 @@
 
 100 ranked out of 3,174 developers who list Malta on GitHub. Entry needs about 31 followers. Updated 2026-12-25.
 
+2 of the 3 people checked so far published commits co-authored with Claude in the past year.
+
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-| 1 | <a href="https://github.com/ripienaar"><img src="https://avatars.githubusercontent.com/u/82342?s=48" width="24" height="24" alt=""></a> [ripienaar](https://github.com/ripienaar)<br><sub>R.I.Pienaar</sub> | **940** | 3,901 | 10d | +14% | 428 | 4,148 | · | ▃▄▄▄▄▃▃▄▆▄█▃ |
-| 2 | <a href="https://github.com/novatechflow"><img src="https://avatars.githubusercontent.com/u/1323575?s=48" width="24" height="24" alt=""></a> [novatechflow](https://github.com/novatechflow)<br><sub>Alexander Alten</sub> | **823** | 3,594 | 5d | +154% | 92 | 72 | · | ▂▃▆▂▂▂▃▂▄█▅▄ |
-| 3 | <a href="https://github.com/camilamacedo86"><img src="https://avatars.githubusercontent.com/u/7708031?s=48" width="24" height="24" alt=""></a> [camilamacedo86](https://github.com/camilamacedo86)<br><sub>Camila Macedo</sub> | **815** | 2,822 | 2d | +35% | 819 | 445 | · | ▄▇▄█▂▂▂▂▂▂▂▃ |
+| 1 | <a href="https://github.com/ripienaar"><img src="https://avatars.githubusercontent.com/u/82342?s=48" width="24" height="24" alt=""></a> [ripienaar](https://github.com/ripienaar)<br><sub>R.I.Pienaar</sub> | **940** | 3,901 | 10d | +14% | 428 | 4,148 | 0 | ▃▄▄▄▄▃▃▄▆▄█▃ |
+| 2 | <a href="https://github.com/novatechflow"><img src="https://avatars.githubusercontent.com/u/1323575?s=48" width="24" height="24" alt=""></a> [novatechflow](https://github.com/novatechflow)<br><sub>Alexander Alten</sub> | **823** | 3,594 | 5d | +154% | 92 | 72 | 18 <sub>0.7%</sub> | ▂▃▆▂▂▂▃▂▄█▅▄ |
+| 3 | <a href="https://github.com/camilamacedo86"><img src="https://avatars.githubusercontent.com/u/7708031?s=48" width="24" height="24" alt=""></a> [camilamacedo86](https://github.com/camilamacedo86)<br><sub>Camila Macedo</sub> | **815** | 2,822 | 2d | +35% | 819 | 445 | 14 <sub>1%</sub> | ▄▇▄█▂▂▂▂▂▂▂▃ |
 | 4 | <a href="https://github.com/mbj"><img src="https://avatars.githubusercontent.com/u/117966?s=48" width="24" height="24" alt=""></a> [mbj](https://github.com/mbj)<br><sub>Markus Schirp</sub> | **814** | 1,262 | 9d | +110% | 85 | 295 | · | ▃▅▅▃▃▄▃▃▄▅█▅ |
 | 5 | <a href="https://github.com/jonathan-vella"><img src="https://avatars.githubusercontent.com/u/25802147?s=48" width="24" height="24" alt=""></a> [jonathan-vella](https://github.com/jonathan-vella)<br><sub>Jonathan Vella</sub> | **800** | 5,123 | 0d | +72% | 46 | 146 | · | ▁▃▃▃▂▂▅▅▃▇█▆ |
 | 6 | <a href="https://github.com/terranc"><img src="https://avatars.githubusercontent.com/u/224353?s=48" width="24" height="24" alt=""></a> [terranc](https://github.com/terranc)<br><sub>Terran</sub> | **737** | 2,835 | 85d | -17% | 0 | 59 | · | ▁▁▁▂▆█▃▄▃▃▄▂ |
@@ -145,7 +147,10 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/novatechflow"><img src="https://avatars.githubusercontent.com/u/1323575?s=48" width="24" height="24" alt=""></a> [novatechflow](https://github.com/novatechflow)<br><sub>Alexander Alten</sub> | **18 <sub>0.7%</sub>** | ▂▃▆▂▂▂▃▂▄█▅▄ |
+| 2 | <a href="https://github.com/camilamacedo86"><img src="https://avatars.githubusercontent.com/u/7708031?s=48" width="24" height="24" alt=""></a> [camilamacedo86](https://github.com/camilamacedo86)<br><sub>Camila Macedo</sub> | **14 <sub>1%</sub>** | ▄▇▄█▂▂▂▂▂▂▂▃ |
 
 </details>
 

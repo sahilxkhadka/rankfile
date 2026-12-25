@@ -2,15 +2,15 @@
 
 102 ranked out of 12,879 developers who list Lithuania on GitHub. Entry needs about 72 followers. Updated 2026-12-25.
 
-1 of the 1 people checked so far published commits co-authored with Claude in the past year.
+3 of the 3 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/kibertoad"><img src="https://avatars.githubusercontent.com/u/1847934?s=48" width="24" height="24" alt=""></a> [kibertoad](https://github.com/kibertoad)<br><sub>Igor Savin</sub> | **895** | 33,781 | 110d | +301% | 344 | 398 | 1,677 <sub>7%</sub> | ▁▁▁▁▁▂▃▂▃▆▆█ |
-| 2 | <a href="https://github.com/Nedomas"><img src="https://avatars.githubusercontent.com/u/1877286?s=48" width="24" height="24" alt=""></a> [Nedomas](https://github.com/Nedomas)<br><sub>Domas Bitvinskas</sub> | **888** | 11,170 | 37d | +62% | 0 | 207 | · | ▁▁▁▁▂▃▆▃▃▅▄█ |
-| 3 | <a href="https://github.com/mjudeikis"><img src="https://avatars.githubusercontent.com/u/3225744?s=48" width="24" height="24" alt=""></a> [mjudeikis](https://github.com/mjudeikis)<br><sub>Mangirdas Judeikis</sub> | **835** | 4,465 | 0d | +36% | 752 | 114 | · | ▂▃▃▃▃▆▄▄▆▃██ |
+| 2 | <a href="https://github.com/Nedomas"><img src="https://avatars.githubusercontent.com/u/1877286?s=48" width="24" height="24" alt=""></a> [Nedomas](https://github.com/Nedomas)<br><sub>Domas Bitvinskas</sub> | **888** | 11,170 | 37d | +62% | 0 | 207 | 745 <sub>5.1%</sub> | ▁▁▁▁▂▃▆▃▃▅▄█ |
+| 3 | <a href="https://github.com/mjudeikis"><img src="https://avatars.githubusercontent.com/u/3225744?s=48" width="24" height="24" alt=""></a> [mjudeikis](https://github.com/mjudeikis)<br><sub>Mangirdas Judeikis</sub> | **835** | 4,465 | 0d | +36% | 752 | 114 | 367 <sub>15.5%</sub> | ▂▃▃▃▃▆▄▄▆▃██ |
 | 4 | <a href="https://github.com/savonarola"><img src="https://avatars.githubusercontent.com/u/4236?s=48" width="24" height="24" alt=""></a> [savonarola](https://github.com/savonarola)<br><sub>Ilia Averianov</sub> | **808** | 2,177 | 19d | +5% | 324 | 118 | · | ▅█▂▃▄▇▃▃▃▂▄▄ |
 | 5 | <a href="https://github.com/keith-hall"><img src="https://avatars.githubusercontent.com/u/11882719?s=48" width="24" height="24" alt=""></a> [keith-hall](https://github.com/keith-hall)<br><sub>Keith Hall</sub> | **792** | 1,902 | 31d | +105% | 413 | 124 | · | ▄▅▅█▅▃▃▃▄▃█▇ |
 | 6 | <a href="https://github.com/simison"><img src="https://avatars.githubusercontent.com/u/87168?s=48" width="24" height="24" alt=""></a> [simison](https://github.com/simison)<br><sub>Mikael Korpela</sub> | **787** | 2,793 | 5d | +34% | 563 | 222 | · | ▃▆▆█▅▄▇▂▅▅▇▆ |
@@ -152,6 +152,8 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/kibertoad"><img src="https://avatars.githubusercontent.com/u/1847934?s=48" width="24" height="24" alt=""></a> [kibertoad](https://github.com/kibertoad)<br><sub>Igor Savin</sub> | **1,677 <sub>7%</sub>** | ▁▁▁▁▁▂▃▂▃▆▆█ |
+| 2 | <a href="https://github.com/Nedomas"><img src="https://avatars.githubusercontent.com/u/1877286?s=48" width="24" height="24" alt=""></a> [Nedomas](https://github.com/Nedomas)<br><sub>Domas Bitvinskas</sub> | **745 <sub>5.1%</sub>** | ▁▁▁▁▂▃▆▃▃▅▄█ |
+| 3 | <a href="https://github.com/mjudeikis"><img src="https://avatars.githubusercontent.com/u/3225744?s=48" width="24" height="24" alt=""></a> [mjudeikis](https://github.com/mjudeikis)<br><sub>Mangirdas Judeikis</sub> | **367 <sub>15.5%</sub>** | ▂▃▃▃▃▆▄▄▆▃██ |
 
 </details>
 

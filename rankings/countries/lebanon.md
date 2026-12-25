@@ -2,7 +2,7 @@
 
 100 ranked out of 7,480 developers who list Lebanon on GitHub. Entry needs about 39 followers. Updated 2026-12-25.
 
-2 of the 2 people checked so far published commits co-authored with Claude in the past year.
+2 of the 3 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -10,7 +10,7 @@
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/shahednasser"><img src="https://avatars.githubusercontent.com/u/27354907?s=48" width="24" height="24" alt=""></a> [shahednasser](https://github.com/shahednasser)<br><sub>Shahed Nasser</sub> | **906** | 3,772 | 5d | -26% | 953 | 2,912 | unclear | ▄▅▃█▇▇█▇▇▇▆▄ |
 | 2 | <a href="https://github.com/KhaledSaeed18"><img src="https://avatars.githubusercontent.com/u/147975926?s=48" width="24" height="24" alt=""></a> [KhaledSaeed18](https://github.com/KhaledSaeed18)<br><sub>Khaled Saeed</sub> | **839** | 7,135 | 36d | +127% | 3 | 420 | 184 <sub>2.7%</sub> | ▂▃▂▃▂▂▃▃▄█▃▇ |
-| 3 | <a href="https://github.com/KABBOUCHI"><img src="https://avatars.githubusercontent.com/u/9212274?s=48" width="24" height="24" alt=""></a> [KABBOUCHI](https://github.com/KABBOUCHI)<br><sub>Georges KABBOUCHI</sub> | **666** | 425 | 0d | -61% | 4 | 150 | · | ▃▅▄▄▃▃▄█▄▄▃▁ |
+| 3 | <a href="https://github.com/KABBOUCHI"><img src="https://avatars.githubusercontent.com/u/9212274?s=48" width="24" height="24" alt=""></a> [KABBOUCHI](https://github.com/KABBOUCHI)<br><sub>Georges KABBOUCHI</sub> | **666** | 425 | 0d | -61% | 4 | 150 | 0 | ▃▅▄▄▃▃▄█▄▄▃▁ |
 | 4 | <a href="https://github.com/Omar7tech"><img src="https://avatars.githubusercontent.com/u/130991308?s=48" width="24" height="24" alt=""></a> [Omar7tech](https://github.com/Omar7tech)<br><sub>Omar Abi Farraj</sub> | **662** | 2,489 | 2d | -24% | 0 | 74 | · | ▁▂▂▆▄█▄▄▅▆▄▂ |
 | 5 | <a href="https://github.com/rhamzeh"><img src="https://avatars.githubusercontent.com/u/536147?s=48" width="24" height="24" alt=""></a> [rhamzeh](https://github.com/rhamzeh)<br><sub>Raghd Hamzeh</sub> | **642** | 644 | 3d | +35% | 479 | 102 | · | ▂▄▃█▆▄▄▂▂▃▃▅ |
 | 6 | <a href="https://github.com/Ghamza-Jd"><img src="https://avatars.githubusercontent.com/u/26389705?s=48" width="24" height="24" alt=""></a> [Ghamza-Jd](https://github.com/Ghamza-Jd)<br><sub>Hamza Jadid</sub> | **639** | 378 | 0d | +12% | 8 | 64 | · | ▂▅▃▂▁▄▄▄▄▃█▂ |

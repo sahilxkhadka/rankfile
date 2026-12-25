@@ -2,15 +2,15 @@
 
 100 ranked out of 1,454 developers who list Macau on GitHub. Entry needs about 18 followers. Updated 2026-12-25.
 
-1 of the 1 people checked so far published commits co-authored with Claude in the past year.
+1 of the 3 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/RyanKung"><img src="https://avatars.githubusercontent.com/u/662346?s=48" width="24" height="24" alt=""></a> [RyanKung](https://github.com/RyanKung)<br><sub>Elder Ryan</sub> | **802** | 8,049 | 68d | +1,137% | 55 | 207 | 1,734 <sub>28.1%</sub> | ▁▁▁▁▁▁▁▁▂▇█▃ |
-| 2 | <a href="https://github.com/spiritLHLS"><img src="https://avatars.githubusercontent.com/u/103393591?s=48" width="24" height="24" alt=""></a> [spiritLHLS](https://github.com/spiritLHLS)<br><sub>spiritlhl</sub> | **766** | 4,882 | 4d | -6% | 0 | 408 | · | ▆▃▄▆▆▇▆▅▆█▆▂ |
-| 3 | <a href="https://github.com/sfcheung"><img src="https://avatars.githubusercontent.com/u/7019263?s=48" width="24" height="24" alt=""></a> [sfcheung](https://github.com/sfcheung)<br><sub>Shu Fai Cheung</sub> | **760** | 2,855 | 0d | -49% | 0 | 27 | · | ▂▅▅▄▅█▄▃▆▃▃▂ |
+| 2 | <a href="https://github.com/spiritLHLS"><img src="https://avatars.githubusercontent.com/u/103393591?s=48" width="24" height="24" alt=""></a> [spiritLHLS](https://github.com/spiritLHLS)<br><sub>spiritlhl</sub> | **766** | 4,882 | 4d | -6% | 0 | 408 | 0 | ▆▃▄▆▆▇▆▅▆█▆▂ |
+| 3 | <a href="https://github.com/sfcheung"><img src="https://avatars.githubusercontent.com/u/7019263?s=48" width="24" height="24" alt=""></a> [sfcheung](https://github.com/sfcheung)<br><sub>Shu Fai Cheung</sub> | **760** | 2,855 | 0d | -49% | 0 | 27 | 0 | ▂▅▅▄▅█▄▃▆▃▃▂ |
 | 4 | <a href="https://github.com/sou350121"><img src="https://avatars.githubusercontent.com/u/26254602?s=48" width="24" height="24" alt=""></a> [sou350121](https://github.com/sou350121)<br><sub>KenSou</sub> | **755** | 6,666 | 74d | +38% | 0 | 47 | · | ▅▄█▆▄▅▄▄▅▅▆▆ |
 | 5 | <a href="https://github.com/godbout"><img src="https://avatars.githubusercontent.com/u/121373?s=48" width="24" height="24" alt=""></a> [godbout](https://github.com/godbout)<br><sub>G.</sub> | **724** | 757 | 10d | +105% | 0 | 225 | · | ▃█▄▆▄▂▃▄▂▃▅▇ |
 | 6 | <a href="https://github.com/1595901624"><img src="https://avatars.githubusercontent.com/u/35366425?s=48" width="24" height="24" alt=""></a> [1595901624](https://github.com/1595901624)<br><sub>Cloris</sub> | **670** | 852 | 2d | -70% | 0 | 70 | · | ▄▃▃▅▅█▂▄▃▂▁▁ |

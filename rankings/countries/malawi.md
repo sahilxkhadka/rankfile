@@ -2,15 +2,15 @@
 
 100 ranked out of 2,644 developers who list Malawi on GitHub. Entry needs about 33 followers. Updated 2026-12-25.
 
-1 of the 1 people checked so far published commits co-authored with Claude in the past year.
+2 of the 3 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/zikani03"><img src="https://avatars.githubusercontent.com/u/1501387?s=48" width="24" height="24" alt=""></a> [zikani03](https://github.com/zikani03)<br><sub>Zikani Nyirenda Mwase</sub> | **834** | 1,673 | 0d | -30% | 616 | 496 | 5 <sub>0.5%</sub> | ▃▄▄▄▅▇█▅▄▄▅▃ |
-| 2 | <a href="https://github.com/Iankulani"><img src="https://avatars.githubusercontent.com/u/161088906?s=48" width="24" height="24" alt=""></a> [Iankulani](https://github.com/Iankulani)<br><sub>Ian Carter Kulani</sub> | **706** | 1,895 | 1d | +75% | 0 | 2,887 | · | ▅▅▄▆▄▄▄▃▆▇▅█ |
-| 3 | <a href="https://github.com/michsethowusu"><img src="https://avatars.githubusercontent.com/u/200200197?s=48" width="24" height="24" alt=""></a> [michsethowusu](https://github.com/michsethowusu)<br><sub>Mich-Seth Owusu</sub> | **695** | 2,937 | 1d | +44% | 0 | 48 | · | ▂▄▄▂▂▄▂▄▇█▇▃ |
+| 2 | <a href="https://github.com/Iankulani"><img src="https://avatars.githubusercontent.com/u/161088906?s=48" width="24" height="24" alt=""></a> [Iankulani](https://github.com/Iankulani)<br><sub>Ian Carter Kulani</sub> | **706** | 1,895 | 1d | +75% | 0 | 2,887 | 0 | ▅▅▄▆▄▄▄▃▆▇▅█ |
+| 3 | <a href="https://github.com/michsethowusu"><img src="https://avatars.githubusercontent.com/u/200200197?s=48" width="24" height="24" alt=""></a> [michsethowusu](https://github.com/michsethowusu)<br><sub>Mich-Seth Owusu</sub> | **695** | 2,937 | 1d | +44% | 0 | 48 | 836 <sub>30.8%</sub> | ▂▄▄▂▂▄▂▄▇█▇▃ |
 | 4 | <a href="https://github.com/melodykellys"><img src="https://avatars.githubusercontent.com/u/194480268?s=48" width="24" height="24" alt=""></a> [melodykellys](https://github.com/melodykellys)<br><sub>Kelly</sub> | **654** | 365 | 49d | +72% | 4 | 148 | · | ▄▇█▂▂▃▂▄▃▃▆▇ |
 | 5 | <a href="https://github.com/darlingson"><img src="https://avatars.githubusercontent.com/u/62630338?s=48" width="24" height="24" alt=""></a> [darlingson](https://github.com/darlingson)<br><sub>Darlingson Makuwila</sub> | **641** | 763 | 0d | +27% | 0 | 104 | · | ▅▅▅▁▂▆▅▅██▆▇ |
 | 6 | <a href="https://github.com/Cod3ddy"><img src="https://avatars.githubusercontent.com/u/97362835?s=48" width="24" height="24" alt=""></a> [Cod3ddy](https://github.com/Cod3ddy)<br><sub>Edward Chirwa</sub> | **625** | 134 | 4d | +210% | 1 | 99 | · | ▁▂▂▂▂▂▂▂▃▄█▅ |
@@ -149,7 +149,8 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/zikani03"><img src="https://avatars.githubusercontent.com/u/1501387?s=48" width="24" height="24" alt=""></a> [zikani03](https://github.com/zikani03)<br><sub>Zikani Nyirenda Mwase</sub> | **5 <sub>0.5%</sub>** | ▃▄▄▄▅▇█▅▄▄▅▃ |
+| 1 | <a href="https://github.com/michsethowusu"><img src="https://avatars.githubusercontent.com/u/200200197?s=48" width="24" height="24" alt=""></a> [michsethowusu](https://github.com/michsethowusu)<br><sub>Mich-Seth Owusu</sub> | **836 <sub>30.8%</sub>** | ▂▄▄▂▂▄▂▄▇█▇▃ |
+| 2 | <a href="https://github.com/zikani03"><img src="https://avatars.githubusercontent.com/u/1501387?s=48" width="24" height="24" alt=""></a> [zikani03](https://github.com/zikani03)<br><sub>Zikani Nyirenda Mwase</sub> | **5 <sub>0.5%</sub>** | ▃▄▄▄▅▇█▅▄▄▅▃ |
 
 </details>
 

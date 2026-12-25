@@ -2,12 +2,14 @@
 
 100 ranked out of 492 developers who list Mauritania on GitHub. Entry needs about 5 followers. Updated 2026-12-25.
 
+1 of the 2 people checked so far published commits co-authored with Claude in the past year.
+
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-| 1 | <a href="https://github.com/OussamaTeyib"><img src="https://avatars.githubusercontent.com/u/103289000?s=48" width="24" height="24" alt=""></a> [OussamaTeyib](https://github.com/OussamaTeyib)<br><sub>Oussama Teyib</sub> | **736** | 1,243 | 25d | -19% | 105 | 17 | · | ▃▂▂▆██▆▄▂▁▂▇ |
-| 2 | <a href="https://github.com/ahmed-abdat"><img src="https://avatars.githubusercontent.com/u/102254583?s=48" width="24" height="24" alt=""></a> [ahmed-abdat](https://github.com/ahmed-abdat)<br><sub>Ahmed Abdellahi Abdat</sub> | **654** | 1,262 | 40d | +294% | 0 | 33 | · | ▁▁▁▁▂▂▂▂▃▅█▆ |
+| 1 | <a href="https://github.com/OussamaTeyib"><img src="https://avatars.githubusercontent.com/u/103289000?s=48" width="24" height="24" alt=""></a> [OussamaTeyib](https://github.com/OussamaTeyib)<br><sub>Oussama Teyib</sub> | **736** | 1,243 | 25d | -19% | 105 | 17 | 0 | ▃▂▂▆██▆▄▂▁▂▇ |
+| 2 | <a href="https://github.com/ahmed-abdat"><img src="https://avatars.githubusercontent.com/u/102254583?s=48" width="24" height="24" alt=""></a> [ahmed-abdat](https://github.com/ahmed-abdat)<br><sub>Ahmed Abdellahi Abdat</sub> | **654** | 1,262 | 40d | +294% | 0 | 33 | 3 <sub>0.3%</sub> | ▁▁▁▁▂▂▂▂▃▅█▆ |
 | 3 | <a href="https://github.com/LeminEly"><img src="https://avatars.githubusercontent.com/u/208537302?s=48" width="24" height="24" alt=""></a> [LeminEly](https://github.com/LeminEly)<br><sub>Lemin</sub> | **577** | 245 | 3d | +46% | 0 | 32 | · | ▁▁▁▂█▂▁▁▁▂▁▁ |
 | 4 | <a href="https://github.com/LhacenMed"><img src="https://avatars.githubusercontent.com/u/134001661?s=48" width="24" height="24" alt=""></a> [LhacenMed](https://github.com/LhacenMed)<br><sub>Lhacen Med</sub> | **571** | 1,583 | 4d | +52% | 0 | 9 | · | ▁▁▁▃▂▂▁▃█▅▆▅ |
 | 5 | <a href="https://github.com/BechirAhmed"><img src="https://avatars.githubusercontent.com/u/18298101?s=48" width="24" height="24" alt=""></a> [BechirAhmed](https://github.com/BechirAhmed)<br><sub>Bechir Ahmed</sub> | **555** | 104 | 22d | +854% | 0 | 24 | · | ▂▂▂▂▂▂▂▂▁▅█▇ |
@@ -145,7 +147,9 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/ahmed-abdat"><img src="https://avatars.githubusercontent.com/u/102254583?s=48" width="24" height="24" alt=""></a> [ahmed-abdat](https://github.com/ahmed-abdat)<br><sub>Ahmed Abdellahi Abdat</sub> | **3 <sub>0.3%</sub>** | ▁▁▁▁▂▂▂▂▃▅█▆ |
 
 </details>
 
