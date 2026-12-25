@@ -2,7 +2,7 @@
 
 102 ranked out of 45,161 developers who list Norway on GitHub. Entry needs about 344 followers. Updated 2026-12-25.
 
-3 of the 3 people checked so far published commits co-authored with Claude in the past year.
+3 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -11,7 +11,7 @@
 | 1 | <a href="https://github.com/antonbabenko"><img src="https://avatars.githubusercontent.com/u/393243?s=48" width="24" height="24" alt=""></a> [antonbabenko](https://github.com/antonbabenko)<br><sub>Anton Babenko</sub> | **914** | 2,474 | 108d | +238% | 125 | 5,654 | 2 <sub>0.1%</sub> | ▁▁▁▂▂▃▁▂▅▆█▅ |
 | 2 | <a href="https://github.com/aurorascharff"><img src="https://avatars.githubusercontent.com/u/66901228?s=48" width="24" height="24" alt=""></a> [aurorascharff](https://github.com/aurorascharff)<br><sub>Aurora Scharff</sub> | **910** | 7,320 | 54d | +5% | 404 | 1,426 | 180 <sub>2.5%</sub> | ▁▂▄█▅█▅▅▅▅▆▅ |
 | 3 | <a href="https://github.com/eonist"><img src="https://avatars.githubusercontent.com/u/11816788?s=48" width="24" height="24" alt=""></a> [eonist](https://github.com/eonist)<br><sub>André J</sub> | **909** | 13,148 | 89d | +54% | 32 | 499 | 77 <sub>0.8%</sub> | ▅▁▁▇▄▇█▄▁▅▇▇ |
-| 4 | <a href="https://github.com/stipsan"><img src="https://avatars.githubusercontent.com/u/81981?s=48" width="24" height="24" alt=""></a> [stipsan](https://github.com/stipsan)<br><sub>Cody Olsen</sub> | **903** | 12,402 | 5d | +37% | 6,314 | 437 | · | ▃▂▂▃▂▅▅▅▅▆▇█ |
+| 4 | <a href="https://github.com/stipsan"><img src="https://avatars.githubusercontent.com/u/81981?s=48" width="24" height="24" alt=""></a> [stipsan](https://github.com/stipsan)<br><sub>Cody Olsen</sub> | **903** | 12,402 | 5d | +37% | 6,314 | 437 | 0 | ▃▂▂▃▂▅▅▅▅▆▇█ |
 | 5 | <a href="https://github.com/mifi"><img src="https://avatars.githubusercontent.com/u/402547?s=48" width="24" height="24" alt=""></a> [mifi](https://github.com/mifi)<br><sub>Mikael Finstad</sub> | **891** | 1,728 | 113d | +384% | 208 | 2,122 | · | ▁▂▂▁▁▂▁▂▃▆█▆ |
 | 6 | <a href="https://github.com/Starefossen"><img src="https://avatars.githubusercontent.com/u/968267?s=48" width="24" height="24" alt=""></a> [Starefossen](https://github.com/Starefossen)<br><sub>Hans Kristian Flaatten</sub> | **888** | 16,356 | 6d | +254% | 114 | 399 | · | ▁▁▁▂▂▂▂▂▃▄██ |
 | 7 | <a href="https://github.com/bep"><img src="https://avatars.githubusercontent.com/u/394382?s=48" width="24" height="24" alt=""></a> [bep](https://github.com/bep)<br><sub>Bjørn Erik Pedersen</sub> | **883** | 2,948 | 26d | +11% | 43 | 2,536 | · | ▅█▅▅▄▅▂▄▄▄▄▄ |

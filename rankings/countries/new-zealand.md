@@ -2,7 +2,7 @@
 
 102 ranked out of 37,692 developers who list New Zealand on GitHub. Entry needs about 299 followers. Updated 2026-12-25.
 
-3 of the 3 people checked so far published commits co-authored with Claude in the past year.
+3 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -11,7 +11,7 @@
 | 1 | <a href="https://github.com/tim-smart"><img src="https://avatars.githubusercontent.com/u/40680?s=48" width="24" height="24" alt=""></a> [tim-smart](https://github.com/tim-smart)<br><sub>Tim</sub> | **912** | 9,373 | 1d | +8% | 753 | 911 | 782 <sub>7.1%</sub> | ▂▅▅▃▂▂▂▅▆█▄▁ |
 | 2 | <a href="https://github.com/ndbroadbent"><img src="https://avatars.githubusercontent.com/u/139536?s=48" width="24" height="24" alt=""></a> [ndbroadbent](https://github.com/ndbroadbent)<br><sub>Nathan Broadbent</sub> | **899** | 14,559 | 102d | +3,981% | 6 | 359 | 368 <sub>3.5%</sub> | ▁▁▁▁▁▁▁▁▁▃▄█ |
 | 3 | <a href="https://github.com/ryanbr"><img src="https://avatars.githubusercontent.com/u/1659004?s=48" width="24" height="24" alt=""></a> [ryanbr](https://github.com/ryanbr)<br><sub>Fanboynz</sub> | **895** | 64,762 | 370d | +45% | 157 | 584 | 3,703 <sub>3%</sub> | ▄▆▅▆▄▅▅▄▆▅█▇ |
-| 4 | <a href="https://github.com/ioquatix"><img src="https://avatars.githubusercontent.com/u/30030?s=48" width="24" height="24" alt=""></a> [ioquatix](https://github.com/ioquatix)<br><sub>Samuel Williams</sub> | **894** | 4,723 | 22d | +593% | 232 | 1,419 | · | ▁▂▂▂▂▁▁▂▂▁█▆ |
+| 4 | <a href="https://github.com/ioquatix"><img src="https://avatars.githubusercontent.com/u/30030?s=48" width="24" height="24" alt=""></a> [ioquatix](https://github.com/ioquatix)<br><sub>Samuel Williams</sub> | **894** | 4,723 | 22d | +593% | 232 | 1,419 | 0 | ▁▂▂▂▂▁▁▂▂▁█▆ |
 | 5 | <a href="https://github.com/passcod"><img src="https://avatars.githubusercontent.com/u/155787?s=48" width="24" height="24" alt=""></a> [passcod](https://github.com/passcod)<br><sub>Félix Saparelli</sub> | **875** | 11,039 | 2d | +61% | 66 | 318 | · | ▁▃▃▄▄▅▄▄▆▅██ |
 | 6 | <a href="https://github.com/jesserockz"><img src="https://avatars.githubusercontent.com/u/3060199?s=48" width="24" height="24" alt=""></a> [jesserockz](https://github.com/jesserockz)<br><sub>Jesse Hills</sub> | **870** | 5,106 | 0d | -10% | 1,292 | 441 | · | ▁▂▃▆▅▆▅▄▆▅█▂ |
 | 7 | <a href="https://github.com/wesbos"><img src="https://avatars.githubusercontent.com/u/176013?s=48" width="24" height="24" alt=""></a> [wesbos](https://github.com/wesbos)<br><sub>Wes Bos</sub> | **866** | 4,889 | 12d | +803% | 8 | 36,856 | · | ▁▂▁▁▁▁▁▁▂▂▁█ |

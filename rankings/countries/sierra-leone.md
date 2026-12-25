@@ -2,7 +2,7 @@
 
 100 ranked out of 1,050 developers who list Sierra Leone on GitHub. Entry needs about 5 followers. Updated 2026-12-25.
 
-2 of the 2 people checked so far published commits co-authored with Claude in the past year.
+4 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -10,8 +10,8 @@
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/mkk2026"><img src="https://avatars.githubusercontent.com/u/175357468?s=48" width="24" height="24" alt=""></a> [mkk2026](https://github.com/mkk2026)<br><sub>Momodu Kamara-Kolleh</sub> | **716** | 819 | 3d | +4% | 0 | 17 | 22 <sub>11.2%</sub> | ▁▄▃▃▅█▄▃▄▂▆▃ |
 | 2 | <a href="https://github.com/saidubundukamara"><img src="https://avatars.githubusercontent.com/u/165312202?s=48" width="24" height="24" alt=""></a> [saidubundukamara](https://github.com/saidubundukamara)<br><sub>Saidu</sub> | **699** | 2,409 | 12d | -26% | 18 | 9 | 1 | ▁▂▃▄▂▆▆▅▆▃▂█ |
-| 3 | <a href="https://github.com/bnjox"><img src="https://avatars.githubusercontent.com/u/61359802?s=48" width="24" height="24" alt=""></a> [bnjox](https://github.com/bnjox)<br><sub>Ben</sub> | **675** | 973 | 0d | -68% | 12 | 64 | · | ▂▃▄▃▃▄▆█▂▂▂▂ |
-| 4 | <a href="https://github.com/walonCode"><img src="https://avatars.githubusercontent.com/u/193446375?s=48" width="24" height="24" alt=""></a> [walonCode](https://github.com/walonCode)<br><sub>Mohamed Lamin Walon Jalloh</sub> | **649** | 1,855 | 1d | +63% | 2 | 10 | · | ▂▂▁▂▁▂▃▁█▅█▄ |
+| 3 | <a href="https://github.com/bnjox"><img src="https://avatars.githubusercontent.com/u/61359802?s=48" width="24" height="24" alt=""></a> [bnjox](https://github.com/bnjox)<br><sub>Ben</sub> | **675** | 973 | 0d | -68% | 12 | 64 | 13 <sub>1.5%</sub> | ▂▃▄▃▃▄▆█▂▂▂▂ |
+| 4 | <a href="https://github.com/walonCode"><img src="https://avatars.githubusercontent.com/u/193446375?s=48" width="24" height="24" alt=""></a> [walonCode](https://github.com/walonCode)<br><sub>Mohamed Lamin Walon Jalloh</sub> | **649** | 1,855 | 1d | +63% | 2 | 10 | 13 <sub>0.8%</sub> | ▂▂▁▂▁▂▃▁█▅█▄ |
 | 5 | <a href="https://github.com/EmmanuelKeifala"><img src="https://avatars.githubusercontent.com/u/54929076?s=48" width="24" height="24" alt=""></a> [EmmanuelKeifala](https://github.com/EmmanuelKeifala)<br><sub>Emmanuel Keifala</sub> | **617** | 454 | 6d | +33% | 1 | 6 | · | ▃▂▂▂▆█▁▄▃▄▃▄ |
 | 6 | <a href="https://github.com/dominicOT"><img src="https://avatars.githubusercontent.com/u/110516773?s=48" width="24" height="24" alt=""></a> [dominicOT](https://github.com/dominicOT)<br><sub>Dominic Oladapo-Tonade</sub> | **609** | 170 | 0d | -34% | 0 | 65 | · | ▄▇▃▃▂██▅▇▆▅▃ |
 | 7 | <a href="https://github.com/BarrieLAJ"><img src="https://avatars.githubusercontent.com/u/41100890?s=48" width="24" height="24" alt=""></a> [BarrieLAJ](https://github.com/BarrieLAJ)<br><sub>Alhaji Abubakarr Barrie</sub> | **534** | 123 | 3d | +263% | 0 | 20 | · | ▂▂▂▂▁▁▂▂▂█▃▃ |
@@ -150,6 +150,8 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mkk2026"><img src="https://avatars.githubusercontent.com/u/175357468?s=48" width="24" height="24" alt=""></a> [mkk2026](https://github.com/mkk2026)<br><sub>Momodu Kamara-Kolleh</sub> | **22 <sub>11.2%</sub>** | ▁▄▃▃▅█▄▃▄▂▆▃ |
+| 2 | <a href="https://github.com/bnjox"><img src="https://avatars.githubusercontent.com/u/61359802?s=48" width="24" height="24" alt=""></a> [bnjox](https://github.com/bnjox)<br><sub>Ben</sub> | **13 <sub>1.5%</sub>** | ▂▃▄▃▃▄▆█▂▂▂▂ |
+| 3 | <a href="https://github.com/walonCode"><img src="https://avatars.githubusercontent.com/u/193446375?s=48" width="24" height="24" alt=""></a> [walonCode](https://github.com/walonCode)<br><sub>Mohamed Lamin Walon Jalloh</sub> | **13 <sub>0.8%</sub>** | ▂▂▁▂▁▂▃▁█▅█▄ |
 
 </details>
 

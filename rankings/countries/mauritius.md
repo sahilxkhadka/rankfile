@@ -2,7 +2,7 @@
 
 100 ranked out of 2,022 developers who list Mauritius on GitHub. Entry needs about 20 followers. Updated 2026-12-25.
 
-1 of the 3 people checked so far published commits co-authored with Claude in the past year.
+2 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -11,7 +11,7 @@
 | 1 | <a href="https://github.com/eznix86"><img src="https://avatars.githubusercontent.com/u/26553194?s=48" width="24" height="24" alt=""></a> [eznix86](https://github.com/eznix86)<br><sub>Bruno Bernard</sub> | **778** | 2,042 | 13d | +192% | 6 | 155 | 0 | ▂▃▂▂▂▃▂▂▂▁▃█ |
 | 2 | <a href="https://github.com/MrSunshyne"><img src="https://avatars.githubusercontent.com/u/1721611?s=48" width="24" height="24" alt=""></a> [MrSunshyne](https://github.com/MrSunshyne)<br><sub>Sandeep Ramgolam</sub> | **764** | 1,661 | 5d | +74% | 7 | 112 | 20 <sub>1.5%</sub> | ▂▄▄▄▃▃▃▄▄▂▆█ |
 | 3 | <a href="https://github.com/EdgarEldy"><img src="https://avatars.githubusercontent.com/u/26207338?s=48" width="24" height="24" alt=""></a> [EdgarEldy](https://github.com/EdgarEldy)<br><sub>EDGAR MUHAMYANGABO</sub> | **756** | 13,587 | 4d | +65% | 0 | 78 | 0 | ▁▁▂▁▃▂▄▃▄▂█▆ |
-| 4 | <a href="https://github.com/asvinb"><img src="https://avatars.githubusercontent.com/u/31818?s=48" width="24" height="24" alt=""></a> [asvinb](https://github.com/asvinb)<br><sub>Asvin Balloo</sub> | **724** | 2,033 | 0d | +33% | 364 | 31 | · | ▄▄▃▆▇▇▅▃▇█▇▄ |
+| 4 | <a href="https://github.com/asvinb"><img src="https://avatars.githubusercontent.com/u/31818?s=48" width="24" height="24" alt=""></a> [asvinb](https://github.com/asvinb)<br><sub>Asvin Balloo</sub> | **724** | 2,033 | 0d | +33% | 364 | 31 | 48 <sub>3.1%</sub> | ▄▄▃▆▇▇▅▃▇█▇▄ |
 | 5 | <a href="https://github.com/BarbUk"><img src="https://avatars.githubusercontent.com/u/64371?s=48" width="24" height="24" alt=""></a> [BarbUk](https://github.com/BarbUk)<br><sub>Julien Virey</sub> | **700** | 750 | 2d | -12% | 7 | 48 | · | ▆█▄█▂▂▄▅▃▄▅▂ |
 | 6 | <a href="https://github.com/Abdur-rahmaanJ"><img src="https://avatars.githubusercontent.com/u/22630684?s=48" width="24" height="24" alt=""></a> [Abdur-rahmaanJ](https://github.com/Abdur-rahmaanJ)<br><sub>Abdur-Rahmaan Janhangeer</sub> | **695** | 1,763 | 5d | +626% | 9 | 728 | · | ▅▃▆▆▃▇▂▁▁█▄▄ |
 | 7 | <a href="https://github.com/w1am"><img src="https://avatars.githubusercontent.com/u/33353798?s=48" width="24" height="24" alt=""></a> [w1am](https://github.com/w1am)<br><sub>William Chong</sub> | **691** | 660 | 1d | -74% | 29 | 20 | · | ▁▁▃█▄▄▂▃▆▂▂▁ |
@@ -149,7 +149,8 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/MrSunshyne"><img src="https://avatars.githubusercontent.com/u/1721611?s=48" width="24" height="24" alt=""></a> [MrSunshyne](https://github.com/MrSunshyne)<br><sub>Sandeep Ramgolam</sub> | **20 <sub>1.5%</sub>** | ▂▄▄▄▃▃▃▄▄▂▆█ |
+| 1 | <a href="https://github.com/asvinb"><img src="https://avatars.githubusercontent.com/u/31818?s=48" width="24" height="24" alt=""></a> [asvinb](https://github.com/asvinb)<br><sub>Asvin Balloo</sub> | **48 <sub>3.1%</sub>** | ▄▄▃▆▇▇▅▃▇█▇▄ |
+| 2 | <a href="https://github.com/MrSunshyne"><img src="https://avatars.githubusercontent.com/u/1721611?s=48" width="24" height="24" alt=""></a> [MrSunshyne](https://github.com/MrSunshyne)<br><sub>Sandeep Ramgolam</sub> | **20 <sub>1.5%</sub>** | ▂▄▄▄▃▃▃▄▄▂▆█ |
 
 </details>
 

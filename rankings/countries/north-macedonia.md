@@ -2,7 +2,7 @@
 
 100 ranked out of 4,749 developers who list North Macedonia on GitHub. Entry needs about 33 followers. Updated 2026-12-25.
 
-2 of the 3 people checked so far published commits co-authored with Claude in the past year.
+3 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -11,7 +11,7 @@
 | 1 | <a href="https://github.com/ZoranPandovski"><img src="https://avatars.githubusercontent.com/u/7192539?s=48" width="24" height="24" alt=""></a> [ZoranPandovski](https://github.com/ZoranPandovski)<br><sub>Zoran Pandovski</sub> | **848** | 1,573 | 5d | +29% | 347 | 604 | 18 <sub>1.8%</sub> | ▁▂▂▆▄▅▃▆▇▅██ |
 | 2 | <a href="https://github.com/Delemangi"><img src="https://avatars.githubusercontent.com/u/64418237?s=48" width="24" height="24" alt=""></a> [Delemangi](https://github.com/Delemangi)<br><sub>Stefan Milev</sub> | **839** | 7,332 | 44d | +46% | 17 | 94 | 0 | ▂▂▃▂▂▃▆▃▃▃▆█ |
 | 3 | <a href="https://github.com/martinmitrevski"><img src="https://avatars.githubusercontent.com/u/2971717?s=48" width="24" height="24" alt=""></a> [martinmitrevski](https://github.com/martinmitrevski)<br><sub>Martin Mitrevski</sub> | **827** | 2,479 | 6d | +223% | 1,181 | 94 | 170 <sub>22.5%</sub> | ▂▃▃▃▂▃▂▃▂▃▇█ |
-| 4 | <a href="https://github.com/tino097"><img src="https://avatars.githubusercontent.com/u/2707446?s=48" width="24" height="24" alt=""></a> [tino097](https://github.com/tino097)<br><sub>Konstantin Sivakov</sub> | **797** | 2,008 | 12d | +40% | 384 | 168 | · | ▂▃▄█▇▅▃▃▆▅▇▄ |
+| 4 | <a href="https://github.com/tino097"><img src="https://avatars.githubusercontent.com/u/2707446?s=48" width="24" height="24" alt=""></a> [tino097](https://github.com/tino097)<br><sub>Konstantin Sivakov</sub> | **797** | 2,008 | 12d | +40% | 384 | 168 | 179 <sub>7.7%</sub> | ▂▃▄█▇▅▃▃▆▅▇▄ |
 | 5 | <a href="https://github.com/bor0"><img src="https://avatars.githubusercontent.com/u/1620929?s=48" width="24" height="24" alt=""></a> [bor0](https://github.com/bor0)<br><sub>Boro Sitnikovski</sub> | **788** | 1,341 | 6d | +55% | 206 | 169 | · | ▄▆█▇▄▅▃▄▆▆▇▆ |
 | 6 | <a href="https://github.com/davorminchorov"><img src="https://avatars.githubusercontent.com/u/6518995?s=48" width="24" height="24" alt=""></a> [davorminchorov](https://github.com/davorminchorov)<br><sub>Davor Minchorov</sub> | **783** | 1,616 | 19d | +167% | 0 | 186 | · | ▁▁▂▂▁▂▂▂▃▃█▃ |
 | 7 | <a href="https://github.com/ivasilov"><img src="https://avatars.githubusercontent.com/u/568291?s=48" width="24" height="24" alt=""></a> [ivasilov](https://github.com/ivasilov)<br><sub>Ivan Vasilov</sub> | **775** | 1,159 | 7d | +28% | 513 | 81 | · | ▄▅▅▆▃▆▆▅▆█▇▇ |
@@ -149,8 +149,9 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/martinmitrevski"><img src="https://avatars.githubusercontent.com/u/2971717?s=48" width="24" height="24" alt=""></a> [martinmitrevski](https://github.com/martinmitrevski)<br><sub>Martin Mitrevski</sub> | **170 <sub>22.5%</sub>** | ▂▃▃▃▂▃▂▃▂▃▇█ |
-| 2 | <a href="https://github.com/ZoranPandovski"><img src="https://avatars.githubusercontent.com/u/7192539?s=48" width="24" height="24" alt=""></a> [ZoranPandovski](https://github.com/ZoranPandovski)<br><sub>Zoran Pandovski</sub> | **18 <sub>1.8%</sub>** | ▁▂▂▆▄▅▃▆▇▅██ |
+| 1 | <a href="https://github.com/tino097"><img src="https://avatars.githubusercontent.com/u/2707446?s=48" width="24" height="24" alt=""></a> [tino097](https://github.com/tino097)<br><sub>Konstantin Sivakov</sub> | **179 <sub>7.7%</sub>** | ▂▃▄█▇▅▃▃▆▅▇▄ |
+| 2 | <a href="https://github.com/martinmitrevski"><img src="https://avatars.githubusercontent.com/u/2971717?s=48" width="24" height="24" alt=""></a> [martinmitrevski](https://github.com/martinmitrevski)<br><sub>Martin Mitrevski</sub> | **170 <sub>22.5%</sub>** | ▂▃▃▃▂▃▂▃▂▃▇█ |
+| 3 | <a href="https://github.com/ZoranPandovski"><img src="https://avatars.githubusercontent.com/u/7192539?s=48" width="24" height="24" alt=""></a> [ZoranPandovski](https://github.com/ZoranPandovski)<br><sub>Zoran Pandovski</sub> | **18 <sub>1.8%</sub>** | ▁▂▂▆▄▅▃▆▇▅██ |
 
 </details>
 

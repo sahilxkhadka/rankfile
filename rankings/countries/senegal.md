@@ -2,7 +2,7 @@
 
 100 ranked out of 3,432 developers who list Senegal on GitHub. Entry needs about 45 followers. Updated 2026-12-25.
 
-0 of the 2 people checked so far published commits co-authored with Claude in the past year.
+2 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -10,8 +10,8 @@
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/iib0011"><img src="https://avatars.githubusercontent.com/u/58892076?s=48" width="24" height="24" alt=""></a> [iib0011](https://github.com/iib0011)<br><sub>Ibrahima G. Coulibaly</sub> | **787** | 1,888 | 2d | -80% | 35 | 120 | 0 | ▆█▇▅▄▄▃▇▄▁▁▂ |
 | 2 | <a href="https://github.com/elias-ba"><img src="https://avatars.githubusercontent.com/u/86059666?s=48" width="24" height="24" alt=""></a> [elias-ba](https://github.com/elias-ba)<br><sub>Elias Waly Ba</sub> | **775** | 758 | 5d | 0% | 99 | 237 | 0 | ▂▂▂▁▂█▆▃▄▅▃▅ |
-| 3 | <a href="https://github.com/LordPhenixDeNetra"><img src="https://avatars.githubusercontent.com/u/69590712?s=48" width="24" height="24" alt=""></a> [LordPhenixDeNetra](https://github.com/LordPhenixDeNetra)<br><sub>MOUSSA THIOR</sub> | **729** | 1,402 | 0d | +121% | 0 | 73 | · | ▂▂▃▃▃▂▂▃▃▄█▂ |
-| 4 | <a href="https://github.com/Gblack98"><img src="https://avatars.githubusercontent.com/u/76962264?s=48" width="24" height="24" alt=""></a> [Gblack98](https://github.com/Gblack98)<br><sub>Ibrahima Gabar Diop</sub> | **680** | 571 | 0d | -22% | 8 | 85 | · | ▄██▇▂▃▇▅▅▄▆▃ |
+| 3 | <a href="https://github.com/LordPhenixDeNetra"><img src="https://avatars.githubusercontent.com/u/69590712?s=48" width="24" height="24" alt=""></a> [LordPhenixDeNetra](https://github.com/LordPhenixDeNetra)<br><sub>MOUSSA THIOR</sub> | **729** | 1,402 | 0d | +121% | 0 | 73 | 7 <sub>0.6%</sub> | ▂▂▃▃▃▂▂▃▃▄█▂ |
+| 4 | <a href="https://github.com/Gblack98"><img src="https://avatars.githubusercontent.com/u/76962264?s=48" width="24" height="24" alt=""></a> [Gblack98](https://github.com/Gblack98)<br><sub>Ibrahima Gabar Diop</sub> | **680** | 571 | 0d | -22% | 8 | 85 | 7 <sub>2.4%</sub> | ▄██▇▂▃▇▅▅▄▆▃ |
 | 5 | <a href="https://github.com/tobianakondra"><img src="https://avatars.githubusercontent.com/u/226085793?s=48" width="24" height="24" alt=""></a> [tobianakondra](https://github.com/tobianakondra)<br><sub>Richard D.</sub> | **672** | 751 | 11d | +162% | 0 | 110 | · | ▁▁▁▂▂▂▃▁▃▃▆█ |
 | 6 | <a href="https://github.com/aloundoye"><img src="https://avatars.githubusercontent.com/u/45608228?s=48" width="24" height="24" alt=""></a> [aloundoye](https://github.com/aloundoye)<br><sub>Alassane Ndoye</sub> | **667** | 766 | 6d | +86% | 0 | 89 | · | ▁▂▄█▄▁▂▂▂▂▄▃ |
 | 7 | <a href="https://github.com/khossdev"><img src="https://avatars.githubusercontent.com/u/90140491?s=48" width="24" height="24" alt=""></a> [khossdev](https://github.com/khossdev)<br><sub>Alpha Diop</sub> | **650** | 670 | 0d | -89% | 1 | 47 | · | ▅███▆▇▅▅▄▁▁▁ |
@@ -147,7 +147,10 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/LordPhenixDeNetra"><img src="https://avatars.githubusercontent.com/u/69590712?s=48" width="24" height="24" alt=""></a> [LordPhenixDeNetra](https://github.com/LordPhenixDeNetra)<br><sub>MOUSSA THIOR</sub> | **7 <sub>0.6%</sub>** | ▂▂▃▃▃▂▂▃▃▄█▂ |
+| 2 | <a href="https://github.com/Gblack98"><img src="https://avatars.githubusercontent.com/u/76962264?s=48" width="24" height="24" alt=""></a> [Gblack98](https://github.com/Gblack98)<br><sub>Ibrahima Gabar Diop</sub> | **7 <sub>2.4%</sub>** | ▄██▇▂▃▇▅▅▄▆▃ |
 
 </details>
 

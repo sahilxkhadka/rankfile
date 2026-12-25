@@ -2,7 +2,7 @@
 
 104 ranked out of 8,406 developers who list Rwanda on GitHub. Entry needs about 85 followers. Updated 2026-12-25.
 
-2 of the 2 people checked so far published commits co-authored with Claude in the past year.
+2 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -10,8 +10,8 @@
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/NdekoCode"><img src="https://avatars.githubusercontent.com/u/85836702?s=48" width="24" height="24" alt=""></a> [NdekoCode](https://github.com/NdekoCode)<br><sub>Arick B</sub> | **853** | 6,905 | 5d | +753% | 25 | 294 | 129 <sub>1.9%</sub> | ▁▁▁▁▁▁▂▁▁▂█▄ |
 | 2 | <a href="https://github.com/CREDO23"><img src="https://avatars.githubusercontent.com/u/103337221?s=48" width="24" height="24" alt=""></a> [CREDO23](https://github.com/CREDO23)<br><sub>Thierry CH.</sub> | **787** | 3,670 | 4d | +69% | 55 | 158 | 142 <sub>1.2%</sub> | ▃▃▂▄▃▅▃▃▄▃█▅ |
-| 3 | <a href="https://github.com/AlineHub-tech"><img src="https://avatars.githubusercontent.com/u/218368977?s=48" width="24" height="24" alt=""></a> [AlineHub-tech](https://github.com/AlineHub-tech)<br><sub>Umugwaneza Aline</sub> | **775** | 25,002 | 0d | -75% | 0 | 529 | · | ▂▄▇▇▄█▅▆▄▂▂▁ |
-| 4 | <a href="https://github.com/Goal651"><img src="https://avatars.githubusercontent.com/u/151470917?s=48" width="24" height="24" alt=""></a> [Goal651](https://github.com/Goal651)<br><sub> Wilson Goal BUGIRI</sub> | **757** | 2,215 | 11d | +243% | 1 | 384 | · | ▇█▇▇▄▇▂▂▁▂▅▅ |
+| 3 | <a href="https://github.com/AlineHub-tech"><img src="https://avatars.githubusercontent.com/u/218368977?s=48" width="24" height="24" alt=""></a> [AlineHub-tech](https://github.com/AlineHub-tech)<br><sub>Umugwaneza Aline</sub> | **775** | 25,002 | 0d | -75% | 0 | 529 | 0 | ▂▄▇▇▄█▅▆▄▂▂▁ |
+| 4 | <a href="https://github.com/Goal651"><img src="https://avatars.githubusercontent.com/u/151470917?s=48" width="24" height="24" alt=""></a> [Goal651](https://github.com/Goal651)<br><sub> Wilson Goal BUGIRI</sub> | **757** | 2,215 | 11d | +243% | 1 | 384 | 0 | ▇█▇▇▄▇▂▂▁▂▅▅ |
 | 5 | <a href="https://github.com/Manzi-Elvis"><img src="https://avatars.githubusercontent.com/u/141098290?s=48" width="24" height="24" alt=""></a> [Manzi-Elvis](https://github.com/Manzi-Elvis)<br><sub>Elvis Manzi Rurangirwa</sub> | **750** | 5,621 | 0d | -37% | 2 | 297 | · | ▆█▃▁▃▃▂▃▂▂▂▁ |
 | 6 | <a href="https://github.com/Cedric921"><img src="https://avatars.githubusercontent.com/u/83704005?s=48" width="24" height="24" alt=""></a> [Cedric921](https://github.com/Cedric921)<br><sub>Cédric K. &#124; Lord VB</sub> | **749** | 1,194 | 2d | -10% | 1 | 125 | · | ▃▄▅▄▃▆▄█▄▇▆▁ |
 | 7 | <a href="https://github.com/Josephat-S"><img src="https://avatars.githubusercontent.com/u/194397238?s=48" width="24" height="24" alt=""></a> [Josephat-S](https://github.com/Josephat-S)<br><sub>Josephat Sangwa</sub> | **748** | 1,187 | 1d | +47% | 18 | 162 | · | ▂▂▅█▂▃▂▂▃▅▃▂ |

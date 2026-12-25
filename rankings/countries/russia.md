@@ -2,7 +2,7 @@
 
 100 ranked out of 159,864 developers who list Russia on GitHub. Entry needs about 397 followers. Updated 2026-12-25.
 
-1 of the 2 people checked so far published commits co-authored with Claude in the past year.
+2 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -10,8 +10,8 @@
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/T8RIN"><img src="https://avatars.githubusercontent.com/u/52178347?s=48" width="24" height="24" alt=""></a> [T8RIN](https://github.com/T8RIN)<br><sub>Malik Mukhametzyanov</sub> | **927** | 6,376 | 370d | +4% | 72 | 1,230 | 0 | ▃▆█▂▂▃▃▂▂▂▃▂ |
 | 2 | <a href="https://github.com/StressOzz"><img src="https://avatars.githubusercontent.com/u/131419324?s=48" width="24" height="24" alt=""></a> [StressOzz](https://github.com/StressOzz) | **802** | 6,280 | 29d | -41% | 0 | 420 | 45 <sub>1.1%</sub> | ██▅▇▄▃▅▆▇▄▄▃ |
-| 3 | <a href="https://github.com/floatdrop"><img src="https://avatars.githubusercontent.com/u/365089?s=48" width="24" height="24" alt=""></a> [floatdrop](https://github.com/floatdrop)<br><sub>Vsevolod Strukchinsky</sub> | **787** | 5,161 | 38d | -25% | 5 | 526 | · | ▁▁▁▁▁▁▅▇█▄▅▇ |
-| 4 | <a href="https://github.com/Dvurechensky"><img src="https://avatars.githubusercontent.com/u/46356631?s=48" width="24" height="24" alt=""></a> [Dvurechensky](https://github.com/Dvurechensky) | **782** | 9,009 | 73d | -13% | 0 | 3,097 | · | ▄▅▄█▇█▆▆▇▆▇▅ |
+| 3 | <a href="https://github.com/floatdrop"><img src="https://avatars.githubusercontent.com/u/365089?s=48" width="24" height="24" alt=""></a> [floatdrop](https://github.com/floatdrop)<br><sub>Vsevolod Strukchinsky</sub> | **787** | 5,161 | 38d | -25% | 5 | 526 | 3,978 <sub>86.4%</sub> | ▁▁▁▁▁▁▅▇█▄▅▇ |
+| 4 | <a href="https://github.com/Dvurechensky"><img src="https://avatars.githubusercontent.com/u/46356631?s=48" width="24" height="24" alt=""></a> [Dvurechensky](https://github.com/Dvurechensky) | **782** | 9,009 | 73d | -13% | 0 | 3,097 | 0 | ▄▅▄█▇█▆▆▇▆▇▅ |
 | 5 | <a href="https://github.com/1t1sCooL"><img src="https://avatars.githubusercontent.com/u/137305666?s=48" width="24" height="24" alt=""></a> [1t1sCooL](https://github.com/1t1sCooL)<br><sub>Mikhail Alabugin</sub> | **780** | 1,672 | 0d | -35% | 1 | 892 | · | ▅▃▂▃▅█▆▅▅▄▅▂ |
 | 6 | <a href="https://github.com/AlariCode"><img src="https://avatars.githubusercontent.com/u/2528600?s=48" width="24" height="24" alt=""></a> [AlariCode](https://github.com/AlariCode)<br><sub>Anton Larichev</sub> | **775** | 1,103 | 27d | +206% | 2 | 884 | · | ▃▃▁▂▃▃▃▃▃▅▆█ |
 | 7 | <a href="https://github.com/mahenzon"><img src="https://avatars.githubusercontent.com/u/20804158?s=48" width="24" height="24" alt=""></a> [mahenzon](https://github.com/mahenzon)<br><sub>Suren Khorenyan</sub> | **757** | 1,969 | 47d | +103% | 0 | 535 | · | ▄█▅▅▅▃▄▃▃▄▆▇ |
@@ -149,7 +149,8 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/StressOzz"><img src="https://avatars.githubusercontent.com/u/131419324?s=48" width="24" height="24" alt=""></a> [StressOzz](https://github.com/StressOzz) | **45 <sub>1.1%</sub>** | ██▅▇▄▃▅▆▇▄▄▃ |
+| 1 | <a href="https://github.com/floatdrop"><img src="https://avatars.githubusercontent.com/u/365089?s=48" width="24" height="24" alt=""></a> [floatdrop](https://github.com/floatdrop)<br><sub>Vsevolod Strukchinsky</sub> | **3,978 <sub>86.4%</sub>** | ▁▁▁▁▁▁▅▇█▄▅▇ |
+| 2 | <a href="https://github.com/StressOzz"><img src="https://avatars.githubusercontent.com/u/131419324?s=48" width="24" height="24" alt=""></a> [StressOzz](https://github.com/StressOzz) | **45 <sub>1.1%</sub>** | ██▅▇▄▃▅▆▇▄▄▃ |
 
 </details>
 

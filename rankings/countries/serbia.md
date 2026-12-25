@@ -2,7 +2,7 @@
 
 100 ranked out of 26,110 developers who list Serbia on GitHub. Entry needs about 139 followers. Updated 2026-12-25.
 
-2 of the 2 people checked so far published commits co-authored with Claude in the past year.
+3 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -10,8 +10,8 @@
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/valentinajemuovic"><img src="https://avatars.githubusercontent.com/u/677159?s=48" width="24" height="24" alt=""></a> [valentinajemuovic](https://github.com/valentinajemuovic)<br><sub>Valentina Jemuović </sub> | **894** | 12,778 | 59d | +1,220% | 0 | 485 | 7,276 <sub>73.5%</sub> | ▁▂▂▃▂▂▁▁▁▂▆█ |
 | 2 | <a href="https://github.com/proffesor-for-testing"><img src="https://avatars.githubusercontent.com/u/214853444?s=48" width="24" height="24" alt=""></a> [proffesor-for-testing](https://github.com/proffesor-for-testing)<br><sub>Dragan Spiridonov</sub> | **873** | 5,298 | 174d | +6% | 199 | 326 | 2,086 <sub>34.2%</sub> | ▁▂▂▂▂▂▃█▅▇▆▄ |
-| 3 | <a href="https://github.com/MilosPaunovic"><img src="https://avatars.githubusercontent.com/u/62475782?s=48" width="24" height="24" alt=""></a> [MilosPaunovic](https://github.com/MilosPaunovic)<br><sub>Miloš Paunović</sub> | **840** | 3,552 | 34d | +87% | 1,294 | 334 | · | ▄▃▃▃▂▄▂▄▅▅█▅ |
-| 4 | <a href="https://github.com/m-jovanovic"><img src="https://avatars.githubusercontent.com/u/34191235?s=48" width="24" height="24" alt=""></a> [m-jovanovic](https://github.com/m-jovanovic)<br><sub>Milan Jovanović</sub> | **810** | 1,405 | 65d | +170% | 0 | 5,175 | · | ▁▁▁▁▁▂▃▂▂▃▆█ |
+| 3 | <a href="https://github.com/MilosPaunovic"><img src="https://avatars.githubusercontent.com/u/62475782?s=48" width="24" height="24" alt=""></a> [MilosPaunovic](https://github.com/MilosPaunovic)<br><sub>Miloš Paunović</sub> | **840** | 3,552 | 34d | +87% | 1,294 | 334 | 0 | ▄▃▃▃▂▄▂▄▅▅█▅ |
+| 4 | <a href="https://github.com/m-jovanovic"><img src="https://avatars.githubusercontent.com/u/34191235?s=48" width="24" height="24" alt=""></a> [m-jovanovic](https://github.com/m-jovanovic)<br><sub>Milan Jovanović</sub> | **810** | 1,405 | 65d | +170% | 0 | 5,175 | 1 <sub>0.1%</sub> | ▁▁▁▁▁▂▃▂▂▃▆█ |
 | 5 | <a href="https://github.com/SemyonSinchenko"><img src="https://avatars.githubusercontent.com/u/29755009?s=48" width="24" height="24" alt=""></a> [SemyonSinchenko](https://github.com/SemyonSinchenko)<br><sub>Sem</sub> | **789** | 983 | 13d | +107% | 172 | 216 | · | ▂▄▅▅▄▄▃▃▄▄▇█ |
 | 6 | <a href="https://github.com/kristijanhusak"><img src="https://avatars.githubusercontent.com/u/1782860?s=48" width="24" height="24" alt=""></a> [kristijanhusak](https://github.com/kristijanhusak)<br><sub>Kristijan Husak</sub> | **788** | 1,585 | 0d | +497% | 68 | 355 | · | ▁▁▂▁▂▂▁▂▁█▃▁ |
 | 7 | <a href="https://github.com/s3rius"><img src="https://avatars.githubusercontent.com/u/18153319?s=48" width="24" height="24" alt=""></a> [s3rius](https://github.com/s3rius)<br><sub>Pavel Kirilin</sub> | **787** | 727 | 5d | +45% | 94 | 310 | · | ▂▂▂▃▂▄▃▄▅▃▃█ |
@@ -151,6 +151,7 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/valentinajemuovic"><img src="https://avatars.githubusercontent.com/u/677159?s=48" width="24" height="24" alt=""></a> [valentinajemuovic](https://github.com/valentinajemuovic)<br><sub>Valentina Jemuović </sub> | **7,276 <sub>73.5%</sub>** | ▁▂▂▃▂▂▁▁▁▂▆█ |
 | 2 | <a href="https://github.com/proffesor-for-testing"><img src="https://avatars.githubusercontent.com/u/214853444?s=48" width="24" height="24" alt=""></a> [proffesor-for-testing](https://github.com/proffesor-for-testing)<br><sub>Dragan Spiridonov</sub> | **2,086 <sub>34.2%</sub>** | ▁▂▂▂▂▂▃█▅▇▆▄ |
+| 3 | <a href="https://github.com/m-jovanovic"><img src="https://avatars.githubusercontent.com/u/34191235?s=48" width="24" height="24" alt=""></a> [m-jovanovic](https://github.com/m-jovanovic)<br><sub>Milan Jovanović</sub> | **1 <sub>0.1%</sub>** | ▁▁▁▁▁▂▃▂▂▃▆█ |
 
 </details>
 
