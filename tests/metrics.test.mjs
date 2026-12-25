@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { LENSES, cityBoards, homeOf, livesIn, SCORE_PARTS, claudeShare, momentum, parseCalendar, rankBy, sparkline, streaks, wanderScore } from '../scripts/lib/metrics.mjs';
+import { LENSES, cityBoards, claudeCommits, homeOf, livesIn, SCORE_PARTS, claudeShare, momentum, parseCalendar, rankBy, sparkline, streaks, wanderScore } from '../scripts/lib/metrics.mjs';
 
 test('an empty today does not break a streak, an empty yesterday does', () => {
   assert.deepEqual(streaks([1, 1, 0, 1, 1, 1, 0]), { current: 3, longest: 3 });
@@ -29,15 +29,18 @@ test('the score tops out at 1000 and volume alone cannot win', () => {
   assert.equal(wanderScore({ activeDays: 366, contributions: 1e6, prs: 1e5, reviews: 1e5, issues: 0, followers: 1e6, stars: 1e6 }), 1000);
 });
 
-test('claude share is a capped percentage', () => {
-  assert.equal(claudeShare(undefined), 0);
-  assert.equal(claudeShare({ commits: 0, total: 0 }), 0);
-  assert.equal(claudeShare({ commits: 1, total: 3 }), 33.3);
+test('claude numbers survive commits copied into other repositories', () => {
+  assert.equal(claudeShare({ commits: 5 }), null);
+  assert.equal(claudeShare({ commits: 5, claude: { commits: 0, total: 0 } }), 0);
+  assert.equal(claudeShare({ commits: 3, claude: { commits: 1, total: 3 } }), 33.3);
+  const copied = { commits: 100, claude: { commits: 2000, total: 90000 } };
+  assert.equal(claudeCommits(copied), 100);
+  assert.equal(claudeShare(copied), null);
 });
 
 test('ranking drops people without a value and breaks ties by score', () => {
   const lens = LENSES.find((l) => l.key === 'claude');
-  const ranked = rankBy([{ login: 'a', score: 1, claude: { commits: 2 } }, { login: 'b', score: 9, claude: { commits: 2 } }, { login: 'c', score: 99 }], lens);
+  const ranked = rankBy([{ login: 'a', score: 1, commits: 5, claude: { commits: 2 } }, { login: 'b', score: 9, commits: 5, claude: { commits: 2 } }, { login: 'c', score: 99 }], lens);
   assert.deepEqual(ranked.map((u) => u.login), ['b', 'a']);
 });
 

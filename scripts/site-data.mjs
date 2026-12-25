@@ -4,7 +4,7 @@ import { createRequire } from 'node:module';
 import { readFileSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { feature } from 'topojson-client';
-import { LENSES, cityBoards, claudeShare, rankBy } from './lib/metrics.mjs';
+import { LENSES, cityBoards, claudeCommits, claudeShare, rankBy } from './lib/metrics.mjs';
 import { ROOT, countries, loadAll, uniqueUsers, write } from './lib/store.mjs';
 
 const all = loadAll();
@@ -16,14 +16,14 @@ out('index.json', {
   updatedAt: all.map((c) => c.updatedAt).sort().at(-1) ?? null,
   people: people.length,
   checked: people.filter((u) => u.claude).length,
-  withClaude: people.filter((u) => u.claude?.commits > 0).length,
+  withClaude: people.filter((u) => claudeCommits(u) > 0).length,
   countries: all.map((c) => {
     const checked = c.users.filter((u) => u.claude);
     const { login, id, name, score, weeks } = c.users[0];
     return {
       slug: c.slug, name: c.name, iso: c.iso, region: c.region, lat: c.lat, lng: c.lng,
       developers: c.developers, ranked: c.users.length, entryFollowers: c.entryFollowers,
-      checked: checked.length, withClaude: checked.filter((u) => u.claude.commits > 0).length,
+      checked: checked.length, withClaude: checked.filter((u) => claudeCommits(u) > 0).length,
       average: Math.round(c.users.reduce((s, u) => s + u.score, 0) / c.users.length),
       top: { login, id, name, score, weeks },
     };
@@ -77,7 +77,7 @@ out('land.json', { slugs: countries.map((c) => c.slug), dots });
 for (const c of all) {
   c.users.forEach((u, i) => {
     const left = `${c.name} #${i + 1}`;
-    const share = claudeShare(u.claude);
+    const share = claudeShare(u) ?? 0;
     const right = share >= 1 ? `score ${u.score} · Claude ${Math.round(share)}%` : `score ${u.score}`;
     const w1 = Math.round(left.length * 6.8 + 34);
     const w2 = Math.round(right.length * 6.6 + 18);

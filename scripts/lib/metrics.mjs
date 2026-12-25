@@ -96,9 +96,23 @@ export function toRow(node) {
   return row;
 }
 
-/** Share of a person's public commits, in percent, that name Claude as co-author. */
-export function claudeShare(claude) {
-  if (!claude || !claude.total) return 0;
+/**
+ * Public commits this year that name Claude as co-author. GitHub's commit search also finds
+ * copies of a commit in other people's repositories, so the count stops at the person's own total.
+ */
+export function claudeCommits(user) {
+  return user.claude ? Math.min(user.claude.commits, user.commits) : 0;
+}
+
+/**
+ * Share of a person's public commits that name Claude, in percent. Null when unchecked, or when
+ * copies drown out the original commits and neither count nor share can be trusted.
+ */
+export function claudeShare(user) {
+  const { claude, commits } = user;
+  if (!claude) return null;
+  if (!claudeCommits(user)) return 0;
+  if (claude.total > 5 * Math.max(commits, 20)) return null;
   return Math.min(100, Math.round((claude.commits / claude.total) * 1000) / 10);
 }
 
@@ -106,7 +120,7 @@ export function claudeShare(claude) {
 export const LENSES = [
   { key: 'score', title: 'Wander Score', unit: '', value: (u) => u.score },
   { key: 'contributions', title: 'Contributions', unit: '', value: (u) => u.contributions },
-  { key: 'claude', title: 'Claude co-pilots', unit: '', value: (u) => u.claude?.commits ?? 0, keep: (u) => (u.claude?.commits ?? 0) > 0 },
+  { key: 'claude', title: 'Claude co-pilots', unit: '', value: claudeCommits, keep: (u) => (claudeShare(u) ?? 0) > 0 },
   { key: 'streak', title: 'Current streak', unit: 'd', value: (u) => u.streak, keep: (u) => u.streak > 0 },
   { key: 'momentum', title: 'Momentum', unit: '%', value: (u) => u.momentum, keep: (u) => u.momentum > 0 && u.contributions >= 100 },
   { key: 'reviews', title: 'Code reviews', unit: '', value: (u) => u.reviews, keep: (u) => u.reviews > 0 },

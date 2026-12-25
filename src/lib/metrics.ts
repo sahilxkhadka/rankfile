@@ -1,11 +1,12 @@
-import { LENSES as RAW, SCORE_PARTS as PARTS, claudeShare as share, livesIn as lives, rankBy as rank } from '../../scripts/lib/metrics.mjs';
-import { num, signed, type Claude, type User } from './data';
+import { LENSES as RAW, SCORE_PARTS as PARTS, claudeCommits as withClaude, claudeShare as share, livesIn as lives, rankBy as rank } from '../../scripts/lib/metrics.mjs';
+import { num, signed, type User } from './data';
 
 // The website and the data pipeline share one implementation of every metric.
 export type Lens = { key: string; title: string; unit: string; value: (u: User) => number; keep?: (u: User) => boolean };
 export const LENSES = RAW as unknown as Lens[];
 export const SCORE_PARTS = PARTS as unknown as { key: string; weight: number; ceiling: number; label: string; of: (u: User) => number }[];
-export const claudeShare = share as (claude?: Claude) => number;
+export const claudeCommits = withClaude as (u: User) => number;
+export const claudeShare = share as (u: User) => number | null;
 export const rankBy = rank as unknown as (users: User[], lens: Lens) => User[];
 export const livesIn = lives as (location: string, city: string) => boolean;
 export const lensOf = (key: string | null) => LENSES.find((l) => l.key === key) ?? LENSES[0];
@@ -28,7 +29,7 @@ export function stamps(u: User): Stamp[] {
   const list: [boolean, string, string, string][] = [
     [u.longestStreak >= 100, 'streak', 'Long haul', `${u.longestStreak} days in a row`],
     [u.activeDays >= 330, 'year', 'All seasons', `Active ${u.activeDays} days this year`],
-    [(u.claude?.commits ?? 0) >= 25, 'claude', 'Co-pilot', `${num(u.claude?.commits ?? 0)} commits with Claude`],
+    [claudeCommits(u) >= 25 && claudeShare(u) !== null, 'claude', 'Co-pilot', `${num(claudeCommits(u))} commits with Claude`],
     [u.momentum >= 50, 'climb', 'Climbing', `${signed(u.momentum)} in 90 days`],
     [u.reviews >= 200, 'review', 'Second pair of eyes', `${num(u.reviews)} reviews`],
     [u.stars >= 10000, 'stars', 'Star carrier', `${num(u.stars)} stars`],

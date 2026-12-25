@@ -22,6 +22,8 @@ Volume alone can earn 250 points at most, so automated commits can't carry an ac
 
 Claude Code adds a co-author line to commits it helps write. We search each person's public commits from the past year for that line (`noreply@anthropic.com`), and divide by all their public commits in the same search. It never changes the score.
 
+GitHub's commit search also finds copies of a commit in other people's repositories. So the count never goes above the person's own commits, and it is marked unclear and left off the Claude board when copies outnumber them five to one.
+
 It misses private work, commits where the line was removed, and code from Claude that was committed by hand.
 
 The search allows 30 requests a minute, so each refresh checks as many people as it can, top ranks first. A dot in a table means "not checked yet".

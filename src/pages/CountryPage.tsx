@@ -5,7 +5,7 @@ import { LensTabs } from '../components/LensTabs';
 import { RankTable } from '../components/RankTable';
 import { Weekdays } from '../components/Year';
 import { Globe, startView } from '../globe/Globe';
-import { flag, num, useCountry, useData, useIndex, type Country, type CountryFile } from '../lib/data';
+import { claudeUse, flag, num, useCountry, useData, useIndex, type Country, type CountryFile } from '../lib/data';
 import { LENS_NOTES, lensOf, livesIn, rankBy } from '../lib/metrics';
 
 export default function CountryPage() {
@@ -49,7 +49,7 @@ function Ranked({ country }: { country: Country }) {
         <section className="facts">
           <div><h2>When they work</h2><Weekdays weekdays={weekdays} /></div>
           <div><h2>What they write</h2><ol className="languages">{languages.map(([name, n]) => <li key={name} style={{ '--share': n / languages[0][1] } as React.CSSProperties}><b>{name}</b><span>{n}</span></li>)}</ol></div>
-          <div className="clay-panel"><h2>With Claude</h2>{country.checked ? <><strong>{Math.round((country.withClaude / country.checked) * 100)}%</strong><p>{country.withClaude} of {country.checked} checked developers shipped public commits co-authored with Claude this year.</p></> : <p>Not checked yet. The next refresh picks this up.</p>}</div>
+          <div className="clay-panel"><h2>With Claude</h2>{country.checked ? <><strong>{claudeUse(country)}</strong><p>{country.checked >= 30 ? `${country.withClaude} of the ${country.checked}` : 'That many of the'} top developers checked so far shipped at least one public commit with Claude this year.</p></> : <p>Not checked yet. The next refresh picks this up.</p>}</div>
         </section>
         <LensTabs value={lens.key} onChange={(key) => set('lens', key === 'score' ? '' : key)} />
         <p className="lens-note">{LENS_NOTES[lens.key]}</p>

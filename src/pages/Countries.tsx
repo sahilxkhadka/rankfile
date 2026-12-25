@@ -7,7 +7,7 @@ import { compact, flag, useIndex, type Country } from '../lib/data';
 const SORTS: Record<string, [string, (c: Country) => number, (c: Country) => string]> = {
   developers: ['Most developers', (c) => c.developers, (c) => `${compact(c.developers)} developers`],
   average: ['Highest average score', (c) => c.average, (c) => `${c.average} average score`],
-  claude: ['Most Claude use', (c) => (c.checked >= 5 ? c.withClaude / c.checked : -1), (c) => (c.checked >= 5 ? `${Math.round((c.withClaude / c.checked) * 100)}% of ${c.checked} use Claude` : 'Not enough checked yet')],
+  claude: ['Most Claude use', (c) => (c.checked >= 10 ? c.withClaude / c.checked : -1), (c) => (c.checked >= 10 ? `${c.withClaude} of ${c.checked} use Claude` : 'Not enough checked yet')],
   entry: ['Easiest to enter', (c) => -c.entryFollowers, (c) => `${c.entryFollowers} followers to enter`],
 };
 

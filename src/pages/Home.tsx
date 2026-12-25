@@ -8,8 +8,8 @@ import { Face } from '../components/Face';
 import { Meter } from '../components/Year';
 import { DuelBars } from '../components/DuelBars';
 import { Globe, startView, type View } from '../globe/Globe';
-import { compact, flag, num, useData, useIndex, type Country, type User, type World } from '../lib/data';
-import { claudeShare } from '../lib/metrics';
+import { claudeUse, compact, flag, num, useData, useIndex, type Country, type User, type World } from '../lib/data';
+import { claudeCommits, claudeShare } from '../lib/metrics';
 import { wander } from '../lib/wander';
 
 const ROUTE = ['nepal', 'japan', 'germany', 'nigeria', 'brazil', 'united-states'];
@@ -69,8 +69,8 @@ function Flight({ onSearch }: { onSearch: () => void }) {
     });
     tl.to(pass, { t: stops.length + 0.5, duration: stops.length + 0.5 }, 0);
     tl.to('.opening', { yPercent: -30, autoAlpha: 0, duration: 0.4 }, 0.1);
-    tl.fromTo('.path', { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.2 }, 0.6);
-    tl.fromTo('.path i', { scaleX: 0 }, { scaleX: 1, duration: last }, 1.15);
+    if (last > 0) tl.fromTo('.path', { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.2 }, 0.6);
+    if (last > 0) tl.fromTo('.path i', { scaleX: 0 }, { scaleX: 1, duration: last }, 1.15);
     cards.forEach((card, i) => {
       tl.fromTo(card, { autoAlpha: 0, y: 90, rotateX: -24 }, { autoAlpha: 1, y: 0, rotateX: 0, duration: 0.25, ease: 'power2.out' }, i + 0.72);
       if (i < last) tl.to(card, { autoAlpha: 0, y: -90, rotateX: 18, duration: 0.2, ease: 'power2.in' }, i + 1.42);
@@ -97,7 +97,7 @@ function Flight({ onSearch }: { onSearch: () => void }) {
             <dl>
               <div><dt>Developers</dt><dd>{compact(c.developers)}</dd></div>
               <div><dt>Average score</dt><dd>{c.average}</dd></div>
-              <div className="clay"><dt>With Claude</dt><dd>{c.checked ? `${Math.round((c.withClaude / c.checked) * 100)}%` : 'Soon'}</dd></div>
+              <div className="clay"><dt>With Claude</dt><dd>{claudeUse(c)}</dd></div>
             </dl>
             <footer><Face id={c.top.id} login={c.top.login} size={52} /><span><b>{c.top.login}</b>Number one, score {c.top.score}</span></footer>
           </Link>
@@ -133,7 +133,7 @@ function Cabin() {
   const { users, boards } = useData<World>('world');
   const { countries, checked, withClaude } = useIndex();
   const seats = boards.score.slice(0, 180).map((i) => users[i]);
-  const lit = seats.filter((u) => u.claude?.commits).length;
+  const lit = seats.filter((u) => claudeCommits(u)).length;
   const seen = seats.filter((u) => u.claude).length;
   const leaders = boards.claude.slice(0, 5).map((i) => users[i]);
   const [over, setOver] = useState<User | null>(null);
@@ -150,13 +150,13 @@ function Cabin() {
     <section className="band cabin" ref={root}>
       <div className="lead">
         <h2>Who's flying <br />with a co-pilot</h2>
-        <p>{seen ? <>Each seat is one of the world's {seats.length} highest scores. <b>{lit} of the {seen}</b> checked so far shipped public commits with Claude as co-author this year.</> : 'Claude co-author counts are still being collected.'}</p>
+        <p>{seen ? <>Each seat is one of the world's {seats.length} highest scores. <b>{lit} of the {seen}</b> checked so far shipped at least one public commit with Claude as co-author this year.</> : 'Claude co-author counts are still being collected.'}</p>
       </div>
       <div className="fuselage" aria-hidden="true" onPointerLeave={() => setOver(null)}>
         <div className="seats">
           {seats.map((u) => (
-            <Link key={u.login} tabIndex={-1} to={`/dev/${u.country}/${u.login}`} className={`seat${u.claude?.commits ? ' lit' : ''}`} onPointerEnter={() => setOver(u)}>
-              <i style={{ height: `${u.claude?.commits ? 25 + claudeShare(u.claude) * 0.75 : 0}%` }} />
+            <Link key={u.login} tabIndex={-1} to={`/dev/${u.country}/${u.login}`} className={`seat${claudeCommits(u) ? ' lit' : ''}`} onPointerEnter={() => setOver(u)}>
+              <i style={{ height: `${claudeCommits(u) ? 25 + (claudeShare(u) ?? 0) * 0.75 : 0}%` }} />
             </Link>
           ))}
         </div>
@@ -164,7 +164,7 @@ function Cabin() {
       <div className="manifest" aria-hidden="true">
         <AnimatePresence mode="popLayout" initial={false}>
           <motion.p key={over?.login ?? 'none'} initial={{ y: 16, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: -16, opacity: 0 }} transition={{ duration: 0.18 }}>
-            {over ? <><Face id={over.id} login={over.login} size={30} /><b>{over.login}</b> {names.get(over.country!)}. {over.claude ? over.claude.commits ? `${num(over.claude.commits)} commits with Claude, ${claudeShare(over.claude)}% of their public commits.` : 'No public commits with Claude this year.' : 'Not checked yet.'}</> : 'Hover a seat to see who is in it. The fuller the seat, the larger the share written with Claude.'}
+            {over ? <><Face id={over.id} login={over.login} size={30} /><b>{over.login}</b> {names.get(over.country!)}. {over.claude ? claudeCommits(over) ? claudeShare(over) === null ? 'Ships commits with Claude, count unclear.' : `${num(claudeCommits(over))} commits with Claude, ${claudeShare(over)}% of their public commits.` : 'No public commits with Claude this year.' : 'Not checked yet.'}</> : 'Hover a seat to see who is in it. The fuller the seat, the larger the share written with Claude.'}
           </motion.p>
         </AnimatePresence>
       </div>
@@ -172,8 +172,8 @@ function Cabin() {
         <ol className="crew">
           {leaders.map((u) => (
             <li key={u.login}><Link to={`/dev/${u.country}/${u.login}`}>
-              <Face id={u.id} login={u.login} size={64} /><b>{u.login}</b><span>{num(u.claude!.commits)} commits</span>
-              <Meter value={claudeShare(u.claude) / 100} /><span>{claudeShare(u.claude)}% of commits</span>
+              <Face id={u.id} login={u.login} size={64} /><b>{u.login}</b><span>{num(claudeCommits(u))} commits</span>
+              <Meter value={(claudeShare(u) ?? 0) / 100} /><span>{claudeShare(u)}% of commits</span>
             </Link></li>
           ))}
         </ol>

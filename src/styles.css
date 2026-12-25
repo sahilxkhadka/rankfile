@@ -334,6 +334,9 @@ tr:hover .spark polyline { stroke: var(--signal-ink); stroke-width: 2.5; }
   .passport { grid-template-columns: 1fr; }
   .stamps { border-left: 0; border-top: 2px dashed var(--line); }
   .page, .arrival { padding-top: 160px; }
+  .arrival { min-height: 0; }
+  .arrival .globe { opacity: 0.5; }
+  .clay-panel strong { font-size: 4.4rem; }
 }
 @media (max-width: 760px) {
   .wide { display: none; }

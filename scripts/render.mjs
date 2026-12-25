@@ -2,7 +2,7 @@
 // Writes the rankings as Markdown: README.md's generated part and rankings/.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { LENSES, cityBoards, claudeShare, livesIn, rankBy, sparkline } from './lib/metrics.mjs';
+import { LENSES, cityBoards, claudeCommits, claudeShare, livesIn, rankBy, sparkline } from './lib/metrics.mjs';
 import { ROOT, countries, loadAll, uniqueUsers, write } from './lib/store.mjs';
 
 const all = loadAll();
@@ -15,7 +15,12 @@ const safe = (text) =>
   String(text).replace(/[\r\n]+/g, ' ').replace(/[&<>|[\]`*_~\\@:/#!$()]/g, (ch) => `&#${ch.charCodeAt(0)};`).slice(0, 400);
 const person = (u) =>
   `<a href="https://github.com/${u.login}"><img src="https://avatars.githubusercontent.com/u/${u.id}?s=48" width="24" height="24" alt=""></a> [${u.login}](https://github.com/${u.login})${u.name !== u.login ? `<br><sub>${safe(u.name)}</sub>` : ''}`;
-const claudeCell = (u) => (!u.claude ? '·' : u.claude.commits ? `${n(u.claude.commits)} <sub>${claudeShare(u.claude)}%</sub>` : '0');
+const claudeCell = (u) => {
+  if (!u.claude) return '·';
+  const share = claudeShare(u);
+  if (share === null) return 'unclear';
+  return `${n(claudeCommits(u))}${share ? ` <sub>${share}%</sub>` : ''}`;
+};
 const moveCell = (u, rank) => {
   if (u.before === undefined) return '';
   if (u.before === null) return ' <sub>new</sub>';
@@ -41,7 +46,7 @@ function lensTable(users, lens, limit, withCountry) {
 
 for (const c of all) {
   const scanned = c.users.filter((u) => u.claude);
-  const flying = scanned.filter((u) => u.claude.commits > 0).length;
+  const flying = scanned.filter((u) => claudeCommits(u) > 0).length;
   const cities = cityBoards(c.users, c.cities).slice(0, 12);
   const rest = LENSES.filter((lens) => lens.key !== 'score');
   write(`rankings/countries/${c.slug}.md`, `# ${flag(c.iso)} GitHub rankings: ${c.name}
@@ -54,7 +59,7 @@ ${scanned.length ? `\n${flying} of the ${scanned.length} people checked so far p
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 ${c.users.map((u, i) => `| ${i + 1}${moveCell(u, i + 1)} | ${person(u)} | **${u.score}** | ${n(u.contributions)} | ${u.streak}d | ${signed(u.momentum)} | ${n(u.reviews)} | ${n(u.followers)} | ${claudeCell(u)} | ${sparkline(u.weeks)} |`).join('\n')}
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet.
+"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
 ## Other boards
 
@@ -101,7 +106,7 @@ ${Object.keys(regions).sort().map((region) => `<details${region === 'Asia' ? ' o
 ${regions[region].map((c) => {
   const top = c.users[0];
   const scanned = c.users.filter((u) => u.claude);
-  const using = scanned.filter((u) => u.claude.commits > 0).length;
+  const using = scanned.filter((u) => claudeCommits(u) > 0).length;
   return `| ${flag(c.iso)} [${c.name}](rankings/countries/${c.slug}.md) | ${n(c.developers)} | [${top.login}](https://github.com/${top.login}) | ${top.score} | ${scanned.length ? `${using} of ${scanned.length}` : '·'} |`;
 }).join('\n')}
 

@@ -1,13 +1,15 @@
 import { motion } from 'motion/react';
 import { Link } from 'react-router';
 import { num, signed, type User } from '../lib/data';
-import { claudeShare } from '../lib/metrics';
+import { claudeCommits, claudeShare } from '../lib/metrics';
 import { Face } from './Face';
 
 const ROUNDS: [string, (u: User) => number, ((n: number) => string)?][] = [
   ['Wander Score', (u) => u.score], ['Contributions', (u) => u.contributions], ['Active days', (u) => u.activeDays], ['Current streak', (u) => u.streak],
   ['Momentum', (u) => u.momentum, signed], ['Code reviews', (u) => u.reviews], ['Stars', (u) => u.stars], ['Followers', (u) => u.followers],
 ];
+
+const claudeCell = (u: User) => (!u.claude ? 'Not checked' : claudeShare(u) === null ? 'Unclear' : num(claudeCommits(u)));
 
 export function DuelBars({ a, b }: { a: User; b: User }) {
   const wins = (x: User, y: User) => ROUNDS.filter(([, of]) => of(x) > of(y)).length;
@@ -32,7 +34,7 @@ export function DuelBars({ a, b }: { a: User; b: User }) {
               </tr>
             );
           })}
-          <tr className="neutral"><td>{a.claude ? `${claudeShare(a.claude)}%` : 'Not checked'}</td><th scope="row"><span>Commits with Claude</span></th><td>{b.claude ? `${claudeShare(b.claude)}%` : 'Not checked'}</td></tr>
+          <tr className="neutral"><td>{claudeCell(a)}</td><th scope="row"><span>Commits with Claude</span></th><td>{claudeCell(b)}</td></tr>
         </tbody>
       </table>
     </div>

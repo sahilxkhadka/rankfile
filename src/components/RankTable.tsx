@@ -2,7 +2,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import { useMemo } from 'react';
 import { Link } from 'react-router';
 import { flag, num, useIndex, type User } from '../lib/data';
-import { claudeShare, show, type Lens } from '../lib/metrics';
+import { claudeCommits, claudeShare, show, type Lens } from '../lib/metrics';
 import { Face } from './Face';
 import { Spark } from './Year';
 
@@ -27,8 +27,8 @@ export function RankTable({ users, lens, places, country }: { users: User[]; len
                 <th scope="row"><Link to={`/dev/${home?.slug}/${u.login}`}><Face id={u.id} login={u.login} size={42} /><span><b>{u.login}</b><small>{u.name !== u.login ? u.name : u.language ?? ''}</small></span></Link></th>
                 {!country && <td className="wide"><Link to={`/country/${home?.slug}`}>{home && flag(home.iso)} {home?.name}</Link></td>}
                 <td className="wide"><Spark weeks={u.weeks} /></td>
-                {extra && <td className="wide n clay-text">{u.claude ? u.claude.commits ? `${claudeShare(u.claude)}%` : '0' : <span title="Not checked yet">·</span>}</td>}
-                <td className="n value">{show(lens, u)}{lens.key === 'claude' && <small>{claudeShare(u.claude)}% of {num(u.claude!.total)}</small>}</td>
+                {extra && <td className="wide n clay-text">{u.claude ? (claudeShare(u) === null ? <span title="Copies in other repositories drown out the real number">unclear</span> : num(claudeCommits(u))) : <span title="Not checked yet">·</span>}</td>}
+                <td className="n value">{show(lens, u)}{lens.key === 'claude' && claudeShare(u) !== null && <small>{claudeShare(u)}% of commits</small>}</td>
               </motion.tr>
             );
           })}

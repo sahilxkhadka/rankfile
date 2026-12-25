@@ -23,6 +23,7 @@ export default function Method() {
       <dl>{SCORE_PARTS.map((p) => <div key={p.key}><dt>{p.label}</dt><dd>{HOW[p.key]}</dd></div>)}</dl>
       <h2>Commits with Claude</h2>
       <p>Claude Code signs the commits it helps write with a co-author line. We count a person's public commits from the past year that carry it, and divide by all their public commits in the same search. It's a fact about how someone works, so it never adds to or takes away from the score.</p>
+      <p>GitHub's commit search also finds copies of a commit in other people's repositories. So the count never goes above the person's own commits, and we mark it unclear and leave it off the Claude board when copies outnumber them five to one.</p>
       <p>The count misses private work, commits where the line was removed, and code from Claude that was committed by hand.</p>
       <h2>Momentum and streaks</h2>
       <p>Momentum compares the last 90 days with the 90 before. A current streak survives an empty today, because today isn't over yet.</p>

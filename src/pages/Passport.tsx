@@ -5,7 +5,7 @@ import { Face } from '../components/Face';
 import { Meter, Weekdays, YearRing } from '../components/Year';
 import { drawCard } from '../lib/card';
 import { flag, num, signed, useCountry, useData, type Country, type CountryFile, type User } from '../lib/data';
-import { SCORE_PARTS, claudeShare, stamps } from '../lib/metrics';
+import { SCORE_PARTS, claudeCommits, claudeShare, stamps } from '../lib/metrics';
 
 export default function Passport() {
   const { country: slug, login } = useParams();
@@ -29,7 +29,7 @@ function Open({ user: u, rank, country }: { user: User; rank: number; country: C
   const rx = useSpring(0, { stiffness: 200, damping: 20 });
   const ry = useSpring(0, { stiffness: 200, damping: 20 });
   const marks = stamps(u);
-  const share = claudeShare(u.claude);
+  const share = claudeShare(u);
   const [note, setNote] = useState('');
   const base = `${location.origin}${location.pathname.replace(/[^/]*$/, '')}`;
   const badge = `[![Wander GitRank](${base}badge/${country.slug}/${u.login}.svg)](${base}#/dev/${country.slug}/${u.login})`;
@@ -73,7 +73,11 @@ function Open({ user: u, rank, country }: { user: User; rank: number; country: C
         </div>
         <div><h2>Rhythm of the week</h2><Weekdays weekdays={u.weekdays} /></div>
         <div className="clay-panel"><h2>With Claude</h2>
-          {!u.claude ? <p>Not checked yet. The next refresh picks this up.</p> : u.claude.commits ? <><strong>{share}%</strong><p>{num(u.claude.commits)} of {num(u.claude.total)} public commits this year name Claude as co-author.</p></> : <p>No public commits with Claude as co-author this year.</p>}
+          {!u.claude ? <p>Not checked yet. The next refresh picks this up.</p> : claudeCommits(u) ? <>
+            <strong>{share === null ? 'Yes' : `${share}%`}</strong>
+            <p>{share === null ? 'They ship public commits with Claude, but their work is copied into so many repositories that a count would mislead.' : `${num(claudeCommits(u))} public commits this year name Claude as co-author, ${share}% of what GitHub search finds.`}</p>
+            <a href={`https://github.com/search?type=commits&q=${encodeURIComponent(`author:${u.login} "noreply@anthropic.com"`)}`}>See them on GitHub</a>
+          </> : <p>No public commits with Claude as co-author this year.</p>}
         </div>
       </section>
       <dl className="numbers">

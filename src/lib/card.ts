@@ -33,7 +33,7 @@ export async function drawCard(u: User, rank: number, country: Country, marks: S
   fit(`@${u.login}`, 500, 28, 480); g.fillText(`@${u.login}`, 236, 168);
   font(900, 190); g.fillText(`#${rank}`, 40, 410);
   fit(`in ${country.name}`, 700, 46, 660); g.fillText(`in ${country.name}`, 50, 470);
-  const line = [`Score ${u.score}`, marks[0]?.title, u.claude?.commits ? `${claudeShare(u.claude)}% with Claude` : ''].filter(Boolean).join('   ');
+  const line = [`Score ${u.score}`, marks[0]?.title, claudeShare(u) ? `${claudeShare(u)}% with Claude` : ''].filter(Boolean).join('   ');
   fit(line, 600, 28, 660); g.fillText(line, 50, 522);
   font(500, 22); g.fillText('Wander GitRank', 50, 582);
 

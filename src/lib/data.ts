@@ -41,3 +41,5 @@ export const compact = (value: number) => Intl.NumberFormat('en-US', { notation:
 export const flag = (iso: string) => String.fromCodePoint(...[...iso].map((ch) => 0x1f1a5 + ch.charCodeAt(0)));
 export const signed = (value: number) => `${value > 0 ? '+' : ''}${num(value)}%`;
 export const avatar = (id: number, size = 96) => `https://avatars.githubusercontent.com/u/${id}?s=${size}`;
+/** A percentage once enough people are checked to mean something, plain counts before that. */
+export const claudeUse = (c: Country) => (c.checked >= 30 ? `${Math.round((c.withClaude / c.checked) * 100)}%` : c.checked ? `${c.withClaude} of ${c.checked}` : 'Soon');
