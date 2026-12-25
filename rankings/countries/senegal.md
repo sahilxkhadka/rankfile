@@ -2,7 +2,7 @@
 
 100 ranked out of 3,432 developers who list Senegal on GitHub. Entry needs about 45 followers. Updated 2026-12-25.
 
-3 of the 9 people checked so far published commits co-authored with Claude in the past year.
+4 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/khossdev"><img src="https://avatars.githubusercontent.com/u/90140491?s=48" width="24" height="24" alt=""></a> [khossdev](https://github.com/khossdev)<br><sub>Alpha Diop</sub> | **650** | 670 | 0d | -91% | 1 | 47 | 0 | ▅███▆▇▅▅▄▁▁▁ |
 | 8 | <a href="https://github.com/sibylassana95"><img src="https://avatars.githubusercontent.com/u/103085452?s=48" width="24" height="24" alt=""></a> [sibylassana95](https://github.com/sibylassana95)<br><sub>Lassana siby </sub> | **628** | 159 | 9d | +21% | 0 | 119 | 0 | ▃▄▃▃▂▃▃▄▃▅█▆ |
 | 9 | <a href="https://github.com/tonux"><img src="https://avatars.githubusercontent.com/u/882254?s=48" width="24" height="24" alt=""></a> [tonux](https://github.com/tonux)<br><sub>Tonux SAMB</sub> | **625** | 137 | 0d | +150% | 1 | 129 | 6 <sub>6%</sub> | ▄▇▇▇▅▂▃▃▆██▇ |
-| 10 | <a href="https://github.com/dofbi"><img src="https://avatars.githubusercontent.com/u/84446?s=48" width="24" height="24" alt=""></a> [dofbi](https://github.com/dofbi)<br><sub>dofbi.eth</sub> | **610** | 585 | 14d | -3% | 0 | 188 | · | ▁▂▂▂▂█▄▃▄▃▄▆ |
+| 10 | <a href="https://github.com/dofbi"><img src="https://avatars.githubusercontent.com/u/84446?s=48" width="24" height="24" alt=""></a> [dofbi](https://github.com/dofbi)<br><sub>dofbi.eth</sub> | **610** | 585 | 14d | -3% | 0 | 188 | 102 <sub>25.6%</sub> | ▁▂▂▂▂█▄▃▄▃▄▆ |
 | 11 | <a href="https://github.com/takanome-dev"><img src="https://avatars.githubusercontent.com/u/79809121?s=48" width="24" height="24" alt=""></a> [takanome-dev](https://github.com/takanome-dev)<br><sub>El Hadji Malick Seck</sub> | **597** | 148 | 3d | +83% | 2 | 198 | · | ▂▄▂▂▃▂▂▄▃▅█▂ |
 | 12 | <a href="https://github.com/aniasse"><img src="https://avatars.githubusercontent.com/u/76425361?s=48" width="24" height="24" alt=""></a> [aniasse](https://github.com/aniasse)<br><sub>Adama Niasse</sub> | **582** | 382 | 6d | +63% | 0 | 97 | · | ▂▂▃█▅▆▂▂▅█▃▅ |
 | 13 | <a href="https://github.com/Denver-sn"><img src="https://avatars.githubusercontent.com/u/50638006?s=48" width="24" height="24" alt=""></a> [Denver-sn](https://github.com/Denver-sn)<br><sub>DℰℕVℰℛ</sub> | **569** | 93 | 89d | +38% | 1 | 46 | · | ▂▃▂▃▃▃▂▃▄▅▇█ |
@@ -149,9 +149,10 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/LordPhenixDeNetra"><img src="https://avatars.githubusercontent.com/u/69590712?s=48" width="24" height="24" alt=""></a> [LordPhenixDeNetra](https://github.com/LordPhenixDeNetra)<br><sub>MOUSSA THIOR</sub> | **7 <sub>0.6%</sub>** | ▂▂▃▃▃▂▂▃▃▄█▂ |
-| 2 | <a href="https://github.com/Gblack98"><img src="https://avatars.githubusercontent.com/u/76962264?s=48" width="24" height="24" alt=""></a> [Gblack98](https://github.com/Gblack98)<br><sub>Ibrahima Gabar Diop</sub> | **7 <sub>2.4%</sub>** | ▄██▇▂▃▇▅▅▄▆▃ |
-| 3 | <a href="https://github.com/tonux"><img src="https://avatars.githubusercontent.com/u/882254?s=48" width="24" height="24" alt=""></a> [tonux](https://github.com/tonux)<br><sub>Tonux SAMB</sub> | **6 <sub>6%</sub>** | ▄▇▇▇▅▂▃▃▆██▇ |
+| 1 | <a href="https://github.com/dofbi"><img src="https://avatars.githubusercontent.com/u/84446?s=48" width="24" height="24" alt=""></a> [dofbi](https://github.com/dofbi)<br><sub>dofbi.eth</sub> | **102 <sub>25.6%</sub>** | ▁▂▂▂▂█▄▃▄▃▄▆ |
+| 2 | <a href="https://github.com/LordPhenixDeNetra"><img src="https://avatars.githubusercontent.com/u/69590712?s=48" width="24" height="24" alt=""></a> [LordPhenixDeNetra](https://github.com/LordPhenixDeNetra)<br><sub>MOUSSA THIOR</sub> | **7 <sub>0.6%</sub>** | ▂▂▃▃▃▂▂▃▃▄█▂ |
+| 3 | <a href="https://github.com/Gblack98"><img src="https://avatars.githubusercontent.com/u/76962264?s=48" width="24" height="24" alt=""></a> [Gblack98](https://github.com/Gblack98)<br><sub>Ibrahima Gabar Diop</sub> | **7 <sub>2.4%</sub>** | ▄██▇▂▃▇▅▅▄▆▃ |
+| 4 | <a href="https://github.com/tonux"><img src="https://avatars.githubusercontent.com/u/882254?s=48" width="24" height="24" alt=""></a> [tonux](https://github.com/tonux)<br><sub>Tonux SAMB</sub> | **6 <sub>6%</sub>** | ▄▇▇▇▅▂▃▃▆██▇ |
 
 </details>
 

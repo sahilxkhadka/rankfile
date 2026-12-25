@@ -2,7 +2,7 @@
 
 102 ranked out of 4,500 developers who list Moldova on GitHub. Entry needs about 29 followers. Updated 2026-12-25.
 
-6 of the 9 people checked so far published commits co-authored with Claude in the past year.
+6 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/strdr4605"><img src="https://avatars.githubusercontent.com/u/16056918?s=48" width="24" height="24" alt=""></a> [strdr4605](https://github.com/strdr4605)<br><sub>Dragoș Străinu</sub> | **716** | 675 | 76d | +306% | 7 | 102 | 59 <sub>11.2%</sub> | ▂▅▃▆▃▂▂▂▂▄█▄ |
 | 8 | <a href="https://github.com/mitica"><img src="https://avatars.githubusercontent.com/u/1456557?s=48" width="24" height="24" alt=""></a> [mitica](https://github.com/mitica)<br><sub>Dumitru C.</sub> | **714** | 945 | 1d | -11% | 0 | 30 | 102 <sub>14.9%</sub> | ▁▃▂▃▃▇█▂▄▇▃▂ |
 | 9 | <a href="https://github.com/sighook"><img src="https://avatars.githubusercontent.com/u/1980640?s=48" width="24" height="24" alt=""></a> [sighook](https://github.com/sighook)<br><sub>Alex Savca</sub> | **700** | 4,084 | 0d | -48% | 0 | 209 | 0 | ▂▂▂▂▂▁▄█▄▃▂▁ |
-| 10 | <a href="https://github.com/evgheni7"><img src="https://avatars.githubusercontent.com/u/810573?s=48" width="24" height="24" alt=""></a> [evgheni7](https://github.com/evgheni7)<br><sub>Evgheni</sub> | **696** | 688 | 0d | -5% | 41 | 42 | · | ▃▃▄▄▆▅▅▅█▇▆▃ |
+| 10 | <a href="https://github.com/evgheni7"><img src="https://avatars.githubusercontent.com/u/810573?s=48" width="24" height="24" alt=""></a> [evgheni7](https://github.com/evgheni7)<br><sub>Evgheni</sub> | **696** | 688 | 0d | -5% | 41 | 42 | 0 | ▃▃▄▄▆▅▅▅█▇▆▃ |
 | 11 | <a href="https://github.com/awps"><img src="https://avatars.githubusercontent.com/u/1436534?s=48" width="24" height="24" alt=""></a> [awps](https://github.com/awps)<br><sub>Andrei Surdu</sub> | **674** | 286 | 5d | -2% | 0 | 55 | · | ▂▂▂▃▂▂▂▃▃█▅▂ |
 | 12 | <a href="https://github.com/maximmasiutin"><img src="https://avatars.githubusercontent.com/u/25011752?s=48" width="24" height="24" alt=""></a> [maximmasiutin](https://github.com/maximmasiutin)<br><sub>Maxim Masiutin</sub> | **661** | 1,294 | 0d | -38% | 1 | 64 | · | ▂▂▄▆▃▁▁█▂▃▁▁ |
 | 13 | <a href="https://github.com/nickmessing"><img src="https://avatars.githubusercontent.com/u/1633826?s=48" width="24" height="24" alt=""></a> [nickmessing](https://github.com/nickmessing)<br><sub>Nick Messing</sub> | **661** | 126 | 77d | +50% | 5 | 346 | · | ▁▁▁▁▁▁▁▁▁▁▇█ |

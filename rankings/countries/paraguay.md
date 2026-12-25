@@ -2,7 +2,7 @@
 
 102 ranked out of 4,784 developers who list Paraguay on GitHub. Entry needs about 39 followers. Updated 2026-12-25.
 
-6 of the 9 people checked so far published commits co-authored with Claude in the past year.
+6 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/nemesiscodex"><img src="https://avatars.githubusercontent.com/u/3976562?s=48" width="24" height="24" alt=""></a> [nemesiscodex](https://github.com/nemesiscodex)<br><sub>Julio Daniel Reyes</sub> | **677** | 420 | 82d | +60% | 2 | 208 | 0 | ▂▂▂▂▂▁▂▂▂▃█▆ |
 | 8 | <a href="https://github.com/kiquetal"><img src="https://avatars.githubusercontent.com/u/5652772?s=48" width="24" height="24" alt=""></a> [kiquetal](https://github.com/kiquetal)<br><sub>Enrique&#92;m&#47;Talavera</sub> | **657** | 3,549 | 363d | +4% | 0 | 59 | 0 | ▂▃▃▃▃▄▂▄▇▃█▆ |
 | 9 | <a href="https://github.com/replay"><img src="https://avatars.githubusercontent.com/u/195371?s=48" width="24" height="24" alt=""></a> [replay](https://github.com/replay)<br><sub>Mauro Stettler</sub> | **653** | 173 | 3d | +31% | 79 | 104 | 10 <sub>18.2%</sub> | ▄▅█▃▂▅▄▄▄▆▆▅ |
-| 10 | <a href="https://github.com/garyservin"><img src="https://avatars.githubusercontent.com/u/475165?s=48" width="24" height="24" alt=""></a> [garyservin](https://github.com/garyservin)<br><sub>Gary Servin</sub> | **639** | 149 | 0d | +105% | 78 | 154 | · | ▂▂▇▃▃▄▂▃▄▄█▂ |
+| 10 | <a href="https://github.com/garyservin"><img src="https://avatars.githubusercontent.com/u/475165?s=48" width="24" height="24" alt=""></a> [garyservin](https://github.com/garyservin)<br><sub>Gary Servin</sub> | **639** | 149 | 0d | +105% | 78 | 154 | 0 | ▂▂▇▃▃▄▂▃▄▄█▂ |
 | 11 | <a href="https://github.com/tchx84"><img src="https://avatars.githubusercontent.com/u/481418?s=48" width="24" height="24" alt=""></a> [tchx84](https://github.com/tchx84)<br><sub>Martin Abente Lahaye</sub> | **618** | 378 | 0d | +82% | 105 | 266 | · | ▃▇██▅▂▁▂▄▃▄▄ |
 | 12 | <a href="https://github.com/juanhuttemann"><img src="https://avatars.githubusercontent.com/u/6674725?s=48" width="24" height="24" alt=""></a> [juanhuttemann](https://github.com/juanhuttemann)<br><sub>Juan Hüttemann</sub> | **609** | 1,218 | 16d | +54% | 0 | 82 | · | ▃▄▅▂▂▅▄▆▄▆█▇ |
 | 13 | <a href="https://github.com/kennym"><img src="https://avatars.githubusercontent.com/u/160117?s=48" width="24" height="24" alt=""></a> [kennym](https://github.com/kennym)<br><sub>Kenny Meyer</sub> | **605** | 54 | 4d | +1% | 3 | 193 | · | ▂▃▄▄▃▃▅▄▆▅█▄ |

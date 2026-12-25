@@ -2,7 +2,7 @@
 
 102 ranked out of 45,161 developers who list Norway on GitHub. Entry needs about 344 followers. Updated 2026-12-25.
 
-8 of the 9 people checked so far published commits co-authored with Claude in the past year.
+9 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/bep"><img src="https://avatars.githubusercontent.com/u/394382?s=48" width="24" height="24" alt=""></a> [bep](https://github.com/bep)<br><sub>Bjørn Erik Pedersen</sub> | **883** | 2,948 | 26d | +11% | 43 | 2,536 | 227 <sub>10.5%</sub> | ▅█▅▅▄▅▂▄▄▄▄▄ |
 | 8 | <a href="https://github.com/AndyMik90"><img src="https://avatars.githubusercontent.com/u/119136210?s=48" width="24" height="24" alt=""></a> [AndyMik90](https://github.com/AndyMik90)<br><sub>André Mikalsen</sub> | **878** | 1,690 | 145d | 0% | 600 | 563 | unclear | ▂▂▁▅▃▂▃▄▅▆█▅ |
 | 9 | <a href="https://github.com/ludeeus"><img src="https://avatars.githubusercontent.com/u/15093472?s=48" width="24" height="24" alt=""></a> [ludeeus](https://github.com/ludeeus)<br><sub>Joakim Sørensen</sub> | **869** | 2,502 | 1d | -7% | 1,202 | 741 | 180 <sub>30.3%</sub> | ▄█▆▄▃▃▅▃▃▄▄▃ |
-| 10 | <a href="https://github.com/oleavr"><img src="https://avatars.githubusercontent.com/u/735197?s=48" width="24" height="24" alt=""></a> [oleavr](https://github.com/oleavr)<br><sub>Ole André Vadla Ravnås</sub> | **863** | 10,822 | 4d | +10% | 36 | 2,003 | · | ▂▂▂▅▄▄▃▄▅▇█▆ |
+| 10 | <a href="https://github.com/oleavr"><img src="https://avatars.githubusercontent.com/u/735197?s=48" width="24" height="24" alt=""></a> [oleavr](https://github.com/oleavr)<br><sub>Ole André Vadla Ravnås</sub> | **863** | 10,822 | 4d | +10% | 36 | 2,003 | 1 | ▂▂▂▅▄▄▃▄▅▇█▆ |
 | 11 | <a href="https://github.com/raphw"><img src="https://avatars.githubusercontent.com/u/4489328?s=48" width="24" height="24" alt=""></a> [raphw](https://github.com/raphw)<br><sub>Rafael Winterhalter</sub> | **863** | 10,130 | 2d | -27% | 7 | 1,564 | · | ▁▁▁▁▁▂▄▄█▆▂▁ |
 | 12 | <a href="https://github.com/alexeyzimarev"><img src="https://avatars.githubusercontent.com/u/2821205?s=48" width="24" height="24" alt=""></a> [alexeyzimarev](https://github.com/alexeyzimarev)<br><sub>Alexey Zimarev</sub> | **860** | 2,960 | 1d | +2% | 80 | 609 | · | ▁▁▇▇▄▆█▆█▇█▃ |
 | 13 | <a href="https://github.com/chrfalch"><img src="https://avatars.githubusercontent.com/u/875252?s=48" width="24" height="24" alt=""></a> [chrfalch](https://github.com/chrfalch)<br><sub>Christian Falch</sub> | **860** | 2,798 | 47d | +152% | 435 | 648 | · | ▁▁▂▂▁▁▁▁▁▁▃█ |

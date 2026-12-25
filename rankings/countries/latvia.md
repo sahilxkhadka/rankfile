@@ -2,7 +2,7 @@
 
 100 ranked out of 8,205 developers who list Latvia on GitHub. Entry needs about 55 followers. Updated 2026-12-25.
 
-8 of the 9 people checked so far published commits co-authored with Claude in the past year.
+8 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/nezvers"><img src="https://avatars.githubusercontent.com/u/26794315?s=48" width="24" height="24" alt=""></a> [nezvers](https://github.com/nezvers)<br><sub>Agnis Aldiņš "NeZvērs"</sub> | **752** | 3,639 | 31d | +193% | 0 | 167 | 11 <sub>0.4%</sub> | ▁▁▁▁▁▁▁▁▁▁▄█ |
 | 8 | <a href="https://github.com/Vilsol"><img src="https://avatars.githubusercontent.com/u/1759390?s=48" width="24" height="24" alt=""></a> [Vilsol](https://github.com/Vilsol) | **748** | 2,017 | 10d | +7% | 18 | 96 | 210 <sub>5.5%</sub> | ▁▁▂▃▂▂▃▇█▄▅▅ |
 | 9 | <a href="https://github.com/mbrock"><img src="https://avatars.githubusercontent.com/u/8154?s=48" width="24" height="24" alt=""></a> [mbrock](https://github.com/mbrock)<br><sub>Mikael Brockman</sub> | **744** | 8,964 | 27d | +13% | 0 | 202 | 899 <sub>13.8%</sub> | ▁▁▁▂▃▄▅▆▃▆▆█ |
-| 10 | <a href="https://github.com/bodrovis"><img src="https://avatars.githubusercontent.com/u/646942?s=48" width="24" height="24" alt=""></a> [bodrovis](https://github.com/bodrovis)<br><sub>Elijah S. Krukowski</sub> | **737** | 1,266 | 4d | +4% | 2 | 532 | · | ▃█▆█▆█▇▅█▆▆▇ |
+| 10 | <a href="https://github.com/bodrovis"><img src="https://avatars.githubusercontent.com/u/646942?s=48" width="24" height="24" alt=""></a> [bodrovis](https://github.com/bodrovis)<br><sub>Elijah S. Krukowski</sub> | **737** | 1,266 | 4d | +4% | 2 | 532 | 0 | ▃█▆█▆█▇▅█▆▆▇ |
 | 11 | <a href="https://github.com/victory-sokolov"><img src="https://avatars.githubusercontent.com/u/11943459?s=48" width="24" height="24" alt=""></a> [victory-sokolov](https://github.com/victory-sokolov)<br><sub>Viktor Sokolov</sub> | **717** | 1,246 | 37d | +29% | 1 | 65 | · | ▄▅▅█▃▃▂▂▁▂▃█ |
 | 12 | <a href="https://github.com/kagg-design"><img src="https://avatars.githubusercontent.com/u/28291450?s=48" width="24" height="24" alt=""></a> [kagg-design](https://github.com/kagg-design)<br><sub>Igor at KAGG Design</sub> | **697** | 736 | 19d | +2% | 3 | 82 | · | ▁▁▁▂▂▂▂▂▃▂▇█ |
 | 13 | <a href="https://github.com/lafriks"><img src="https://avatars.githubusercontent.com/u/165205?s=48" width="24" height="24" alt=""></a> [lafriks](https://github.com/lafriks)<br><sub>Lauris B</sub> | **688** | 662 | 1d | -7% | 248 | 107 | · | ▅▄▂▅▃█▆▄█▅█▅ |

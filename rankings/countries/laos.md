@@ -2,7 +2,7 @@
 
 98 ranked out of 720 developers who list Laos on GitHub. Entry needs about 5 followers. Updated 2026-12-25.
 
-6 of the 9 people checked so far published commits co-authored with Claude in the past year.
+7 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/khatthaphone"><img src="https://avatars.githubusercontent.com/u/8247636?s=48" width="24" height="24" alt=""></a> [khatthaphone](https://github.com/khatthaphone)<br><sub>Khatthaphone Sengvilai</sub> | **477** | 82 | 4d | +2% | 0 | 23 | 70 <sub>89.7%</sub> | ▂▂▂▃▄▅▆█▇▇█▅ |
 | 8 | <a href="https://github.com/tibeemts"><img src="https://avatars.githubusercontent.com/u/72777657?s=48" width="24" height="24" alt=""></a> [tibeemts](https://github.com/tibeemts)<br><sub>Tibee Bouasavanh</sub> | **462** | 157 | 0d | -19% | 0 | 5 | 3 <sub>4.6%</sub> | ▂▃▁▂▂▇▇▄▂▂█▁ |
 | 9 | <a href="https://github.com/BounkhongDev"><img src="https://avatars.githubusercontent.com/u/55630182?s=48" width="24" height="24" alt=""></a> [BounkhongDev](https://github.com/BounkhongDev) | **452** | 20 | 4d | -22% | 1 | 6 | 9 <sub>56.3%</sub> | ▂▄▄▄▅█▇▃▂▅▄▃ |
-| 10 | <a href="https://github.com/dhecaptain"><img src="https://avatars.githubusercontent.com/u/133240337?s=48" width="24" height="24" alt=""></a> [dhecaptain](https://github.com/dhecaptain)<br><sub>David Wambua</sub> | **441** | 481 | 0d | +83% | 8 | 22 | · | ▁▁▁▂▂▁▁▁█▃▂▃ |
+| 10 | <a href="https://github.com/dhecaptain"><img src="https://avatars.githubusercontent.com/u/133240337?s=48" width="24" height="24" alt=""></a> [dhecaptain](https://github.com/dhecaptain)<br><sub>David Wambua</sub> | **441** | 481 | 0d | +83% | 8 | 22 | 77 <sub>21.5%</sub> | ▁▁▁▂▂▁▁▁█▃▂▃ |
 | 11 | <a href="https://github.com/barluscuda"><img src="https://avatars.githubusercontent.com/u/146638751?s=48" width="24" height="24" alt=""></a> [barluscuda](https://github.com/barluscuda)<br><sub>BarlusCuda</sub> | **415** | 322 | 1d | -24% | 0 | 27 | · | ▁▁▂█▆▅▁▁▆▄▁▁ |
 | 12 | <a href="https://github.com/Bee777"><img src="https://avatars.githubusercontent.com/u/25630823?s=48" width="24" height="24" alt=""></a> [Bee777](https://github.com/Bee777)<br><sub>Bee</sub> | **390** | 2 | 26d | -3% | 0 | 8 | · | ▁▂▂▂▂▃▄█▃▃▅▆ |
 | 13 | <a href="https://github.com/tinbotu"><img src="https://avatars.githubusercontent.com/u/666730?s=48" width="24" height="24" alt=""></a> [tinbotu](https://github.com/tinbotu)<br><sub>Akira KUMAGAI</sub> | **363** | 19 | 1d | +150% | 0 | 27 | · | ▃▆▄▂█▇▂▁▄▅█▂ |
@@ -148,11 +148,12 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/bobby-sills"><img src="https://avatars.githubusercontent.com/u/76852105?s=48" width="24" height="24" alt=""></a> [bobby-sills](https://github.com/bobby-sills)<br><sub>Bobby Sills</sub> | **78 <sub>8.9%</sub>** | ▂▂▂▁█▅▂▃▂▂▃▂ |
-| 2 | <a href="https://github.com/khatthaphone"><img src="https://avatars.githubusercontent.com/u/8247636?s=48" width="24" height="24" alt=""></a> [khatthaphone](https://github.com/khatthaphone)<br><sub>Khatthaphone Sengvilai</sub> | **70 <sub>89.7%</sub>** | ▂▂▂▃▄▅▆█▇▇█▅ |
-| 3 | <a href="https://github.com/tyecode"><img src="https://avatars.githubusercontent.com/u/102734704?s=48" width="24" height="24" alt=""></a> [tyecode](https://github.com/tyecode)<br><sub>Sengphachanh CHANTHAVONG</sub> | **36 <sub>5.6%</sub>** | ▆▆▆█▆▅▅▅▅▃▄▃ |
-| 4 | <a href="https://github.com/huevangxp"><img src="https://avatars.githubusercontent.com/u/58817289?s=48" width="24" height="24" alt=""></a> [huevangxp](https://github.com/huevangxp)<br><sub>Hue Vang</sub> | **10 <sub>0.4%</sub>** | ▄▅▄▅▆█▅▄▄▆█▂ |
-| 5 | <a href="https://github.com/BounkhongDev"><img src="https://avatars.githubusercontent.com/u/55630182?s=48" width="24" height="24" alt=""></a> [BounkhongDev](https://github.com/BounkhongDev) | **9 <sub>56.3%</sub>** | ▂▄▄▄▅█▇▃▂▅▄▃ |
-| 6 | <a href="https://github.com/tibeemts"><img src="https://avatars.githubusercontent.com/u/72777657?s=48" width="24" height="24" alt=""></a> [tibeemts](https://github.com/tibeemts)<br><sub>Tibee Bouasavanh</sub> | **3 <sub>4.6%</sub>** | ▂▃▁▂▂▇▇▄▂▂█▁ |
+| 2 | <a href="https://github.com/dhecaptain"><img src="https://avatars.githubusercontent.com/u/133240337?s=48" width="24" height="24" alt=""></a> [dhecaptain](https://github.com/dhecaptain)<br><sub>David Wambua</sub> | **77 <sub>21.5%</sub>** | ▁▁▁▂▂▁▁▁█▃▂▃ |
+| 3 | <a href="https://github.com/khatthaphone"><img src="https://avatars.githubusercontent.com/u/8247636?s=48" width="24" height="24" alt=""></a> [khatthaphone](https://github.com/khatthaphone)<br><sub>Khatthaphone Sengvilai</sub> | **70 <sub>89.7%</sub>** | ▂▂▂▃▄▅▆█▇▇█▅ |
+| 4 | <a href="https://github.com/tyecode"><img src="https://avatars.githubusercontent.com/u/102734704?s=48" width="24" height="24" alt=""></a> [tyecode](https://github.com/tyecode)<br><sub>Sengphachanh CHANTHAVONG</sub> | **36 <sub>5.6%</sub>** | ▆▆▆█▆▅▅▅▅▃▄▃ |
+| 5 | <a href="https://github.com/huevangxp"><img src="https://avatars.githubusercontent.com/u/58817289?s=48" width="24" height="24" alt=""></a> [huevangxp](https://github.com/huevangxp)<br><sub>Hue Vang</sub> | **10 <sub>0.4%</sub>** | ▄▅▄▅▆█▅▄▄▆█▂ |
+| 6 | <a href="https://github.com/BounkhongDev"><img src="https://avatars.githubusercontent.com/u/55630182?s=48" width="24" height="24" alt=""></a> [BounkhongDev](https://github.com/BounkhongDev) | **9 <sub>56.3%</sub>** | ▂▄▄▄▅█▇▃▂▅▄▃ |
+| 7 | <a href="https://github.com/tibeemts"><img src="https://avatars.githubusercontent.com/u/72777657?s=48" width="24" height="24" alt=""></a> [tibeemts](https://github.com/tibeemts)<br><sub>Tibee Bouasavanh</sub> | **3 <sub>4.6%</sub>** | ▂▃▁▂▂▇▇▄▂▂█▁ |
 
 </details>
 

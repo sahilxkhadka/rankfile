@@ -2,7 +2,7 @@
 
 98 ranked out of 31,025 developers who list Peru on GitHub. Entry needs about 119 followers. Updated 2026-12-25.
 
-8 of the 9 people checked so far published commits co-authored with Claude in the past year.
+8 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/alainm23"><img src="https://avatars.githubusercontent.com/u/33765137?s=48" width="24" height="24" alt=""></a> [alainm23](https://github.com/alainm23)<br><sub>Alain</sub> | **820** | 910 | 1d | +18% | 106 | 412 | 0 | ▂▅▄▆▄▅▆▃▇▆█▇ |
 | 8 | <a href="https://github.com/MineiToshio"><img src="https://avatars.githubusercontent.com/u/38053554?s=48" width="24" height="24" alt=""></a> [MineiToshio](https://github.com/MineiToshio)<br><sub>Sergio Toshio Minei</sub> | **807** | 4,319 | 53d | +26% | 0 | 312 | 3,577 <sub>83.4%</sub> | ▁▂▂▂▂▆▅▂▄▆██ |
 | 9 | <a href="https://github.com/CristianOlivera1"><img src="https://avatars.githubusercontent.com/u/171596250?s=48" width="24" height="24" alt=""></a> [CristianOlivera1](https://github.com/CristianOlivera1)<br><sub>Cristian Olivera Chávez</sub> | **786** | 2,149 | 25d | +33% | 9 | 185 | 10 <sub>0.1%</sub> | ▂▂▁▃▄▄▅▆▃▅█▇ |
-| 10 | <a href="https://github.com/marcelo-earth"><img src="https://avatars.githubusercontent.com/u/47821093?s=48" width="24" height="24" alt=""></a> [marcelo-earth](https://github.com/marcelo-earth)<br><sub>Marcelo</sub> | **775** | 1,501 | 284d | 0% | 1 | 176 | · | ▂▃▂▂▃▃▃▃▅▇█▄ |
+| 10 | <a href="https://github.com/marcelo-earth"><img src="https://avatars.githubusercontent.com/u/47821093?s=48" width="24" height="24" alt=""></a> [marcelo-earth](https://github.com/marcelo-earth)<br><sub>Marcelo</sub> | **775** | 1,501 | 284d | 0% | 1 | 176 | 0 | ▂▃▂▂▃▃▃▃▅▇█▄ |
 | 11 | <a href="https://github.com/Lamk-S"><img src="https://avatars.githubusercontent.com/u/173479017?s=48" width="24" height="24" alt=""></a> [Lamk-S](https://github.com/Lamk-S)<br><sub>Melvin López</sub> | **741** | 1,284 | 173d | +1% | 0 | 307 | · | ▃▄▁▃▄▅▅▆█▅▇▇ |
 | 12 | <a href="https://github.com/jorgemunozl"><img src="https://avatars.githubusercontent.com/u/133463267?s=48" width="24" height="24" alt=""></a> [jorgemunozl](https://github.com/jorgemunozl)<br><sub>jorge-munoz-lar</sub> | **733** | 785 | 13d | +49% | 0 | 666 | · | ▇▇▃▆▄▆▅▄▄▄█▇ |
 | 13 | <a href="https://github.com/csaybar"><img src="https://avatars.githubusercontent.com/u/16768318?s=48" width="24" height="24" alt=""></a> [csaybar](https://github.com/csaybar)<br><sub>Cesar Aybar</sub> | **731** | 2,318 | 8d | +74% | 0 | 582 | · | ▂▁▁▁▂▂▂▃█▄█▄ |

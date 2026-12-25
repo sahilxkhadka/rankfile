@@ -2,7 +2,7 @@
 
 94 ranked out of 79,199 developers who list Portugal on GitHub. Entry needs about 484 followers. Updated 2026-12-25.
 
-7 of the 9 people checked so far published commits co-authored with Claude in the past year.
+7 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/nelsonic"><img src="https://avatars.githubusercontent.com/u/194400?s=48" width="24" height="24" alt=""></a> [nelsonic](https://github.com/nelsonic)<br><sub>Nelson</sub> | **897** | 4,057 | 0d | -18% | 1,856 | 3,424 | 0 | ▂█▅▅▄▅▆▅▆▃▅▅ |
 | 8 | <a href="https://github.com/otaviojava"><img src="https://avatars.githubusercontent.com/u/863011?s=48" width="24" height="24" alt=""></a> [otaviojava](https://github.com/otaviojava)<br><sub>Otávio Santana</sub> | **885** | 11,243 | 8d | -1% | 230 | 1,322 | 0 | ▄▄▃▄▄▆▃▆▆▅█▇ |
 | 9 | <a href="https://github.com/DiogoRibeiro7"><img src="https://avatars.githubusercontent.com/u/15965640?s=48" width="24" height="24" alt=""></a> [DiogoRibeiro7](https://github.com/DiogoRibeiro7)<br><sub>Diogo Ribeiro</sub> | **880** | 37,196 | 120d | 0% | 875 | 684 | 1 | ▁▁▂▂▁▂▂▂█▄▄▄ |
-| 10 | <a href="https://github.com/rcarmo"><img src="https://avatars.githubusercontent.com/u/392683?s=48" width="24" height="24" alt=""></a> [rcarmo](https://github.com/rcarmo)<br><sub>Rui Carmo</sub> | **880** | 33,059 | 365+d | 0% | 22 | 745 | · | ▁▂▃▄▆▆▂▂▅▅█▃ |
+| 10 | <a href="https://github.com/rcarmo"><img src="https://avatars.githubusercontent.com/u/392683?s=48" width="24" height="24" alt=""></a> [rcarmo](https://github.com/rcarmo)<br><sub>Rui Carmo</sub> | **880** | 33,059 | 365+d | 0% | 22 | 745 | 0 | ▁▂▃▄▆▆▂▂▅▅█▃ |
 | 11 | <a href="https://github.com/snipe"><img src="https://avatars.githubusercontent.com/u/197404?s=48" width="24" height="24" alt=""></a> [snipe](https://github.com/snipe) | **875** | 5,930 | 1d | -5% | 24 | 2,015 | · | ▂▃▄▅▅▄▆▇▅▆█▄ |
 | 12 | <a href="https://github.com/macabeus"><img src="https://avatars.githubusercontent.com/u/9501115?s=48" width="24" height="24" alt=""></a> [macabeus](https://github.com/macabeus)<br><sub>Bruno Macabeus</sub> | **854** | 3,289 | 3d | -2% | 16 | 722 | · | ▂▃▄▅▂▂▅▄▅█▅▃ |
 | 13 | <a href="https://github.com/WendellAdriel"><img src="https://avatars.githubusercontent.com/u/11641518?s=48" width="24" height="24" alt=""></a> [WendellAdriel](https://github.com/WendellAdriel)<br><sub>Wendell Adriel</sub> | **853** | 2,844 | 0d | +13% | 48 | 796 | · | ▂▂▂▂▂▂▂▂▂▂▅█ |

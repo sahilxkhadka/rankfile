@@ -2,7 +2,7 @@
 
 100 ranked out of 4,625 developers who list Madagascar on GitHub. Entry needs about 46 followers. Updated 2026-12-25.
 
-4 of the 9 people checked so far published commits co-authored with Claude in the past year.
+4 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/GhosTHaise"><img src="https://avatars.githubusercontent.com/u/68249758?s=48" width="24" height="24" alt=""></a> [GhosTHaise](https://github.com/GhosTHaise)<br><sub>Fitiavana Sambatra</sub> | **711** | 564 | 365+d | +9% | 1 | 210 | 1 <sub>0.2%</sub> | ▁▁▁▁▁▁▂▂▄▃▆█ |
 | 8 | <a href="https://github.com/gigasandwich"><img src="https://avatars.githubusercontent.com/u/155570344?s=48" width="24" height="24" alt=""></a> [gigasandwich](https://github.com/gigasandwich)<br><sub>Yvan Noah</sub> | **706** | 1,084 | 2d | +51% | 10 | 65 | 0 | ▂█▃▇▆▅▃▂█▅▆▄ |
 | 9 | <a href="https://github.com/GasyCoder"><img src="https://avatars.githubusercontent.com/u/34341565?s=48" width="24" height="24" alt=""></a> [GasyCoder](https://github.com/GasyCoder)<br><sub>BEZARA Florent</sub> | **703** | 1,935 | 18d | +39% | 0 | 67 | 109 <sub>6%</sub> | ▂▂▂▁▁▁▂▂▁█▃▃ |
-| 10 | <a href="https://github.com/lubain"><img src="https://avatars.githubusercontent.com/u/156168338?s=48" width="24" height="24" alt=""></a> [lubain](https://github.com/lubain)<br><sub>fadhel</sub> | **682** | 778 | 0d | -37% | 0 | 109 | · | ▃▅▄▅▅▇▆▆█▇▄▁ |
+| 10 | <a href="https://github.com/lubain"><img src="https://avatars.githubusercontent.com/u/156168338?s=48" width="24" height="24" alt=""></a> [lubain](https://github.com/lubain)<br><sub>fadhel</sub> | **682** | 778 | 0d | -37% | 0 | 109 | 0 | ▃▅▄▅▅▇▆▆█▇▄▁ |
 | 11 | <a href="https://github.com/tsanta22Kyle"><img src="https://avatars.githubusercontent.com/u/152197350?s=48" width="24" height="24" alt=""></a> [tsanta22Kyle](https://github.com/tsanta22Kyle) | **680** | 768 | 11d | +81% | 0 | 48 | · | ▂▁▂▃▂▃▂▂▃▄▅█ |
 | 12 | <a href="https://github.com/hatixntsoa"><img src="https://avatars.githubusercontent.com/u/76181981?s=48" width="24" height="24" alt=""></a> [hatixntsoa](https://github.com/hatixntsoa)<br><sub>Hatix Ntsoa</sub> | **673** | 1,088 | 0d | -3% | 0 | 407 | · | ▃█▇█▇▅▄█▆▅█▄ |
 | 13 | <a href="https://github.com/andostronaut"><img src="https://avatars.githubusercontent.com/u/65276708?s=48" width="24" height="24" alt=""></a> [andostronaut](https://github.com/andostronaut)<br><sub>Ando</sub> | **662** | 256 | 0d | +11% | 0 | 102 | · | ▂▂▁▂▃▂▄▃▅▆██ |

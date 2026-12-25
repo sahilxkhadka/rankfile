@@ -2,7 +2,7 @@
 
 100 ranked out of 39,651 developers who list Sri Lanka on GitHub. Entry needs about 184 followers. Updated 2026-12-25.
 
-7 of the 9 people checked so far published commits co-authored with Claude in the past year.
+7 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/ivantha"><img src="https://avatars.githubusercontent.com/u/14804283?s=48" width="24" height="24" alt=""></a> [ivantha](https://github.com/ivantha)<br><sub>Oshan Mudannayake</sub> | **762** | 1,249 | 104d | +12% | 211 | 195 | 151 <sub>19.5%</sub> | ▁▁▁▁▂▁▁▂▃▆█▃ |
 | 8 | <a href="https://github.com/nuuuwan"><img src="https://avatars.githubusercontent.com/u/1114457?s=48" width="24" height="24" alt=""></a> [nuuuwan](https://github.com/nuuuwan)<br><sub>Nuwan I. Senaratna</sub> | **760** | 121,772 | 365+d | 0% | 4 | 302 | 0 | █▇▆▆▄▅▅▅▆▅▅▄ |
 | 9 | <a href="https://github.com/sajeetharan"><img src="https://avatars.githubusercontent.com/u/4833351?s=48" width="24" height="24" alt=""></a> [sajeetharan](https://github.com/sajeetharan)<br><sub>Sajeetharan</sub> | **752** | 1,749 | 0d | -41% | 122 | 616 | 0 | ▁▂▁▂▃▃▂█▇▃▂▂ |
-| 10 | <a href="https://github.com/shenald-dev"><img src="https://avatars.githubusercontent.com/u/245350826?s=48" width="24" height="24" alt=""></a> [shenald-dev](https://github.com/shenald-dev)<br><sub>Shenal Diluksha</sub> | **751** | 6,079 | 64d | +946% | 0 | 741 | · | ▁▁▂▅▇█▁▁▁▁▄▁ |
+| 10 | <a href="https://github.com/shenald-dev"><img src="https://avatars.githubusercontent.com/u/245350826?s=48" width="24" height="24" alt=""></a> [shenald-dev](https://github.com/shenald-dev)<br><sub>Shenal Diluksha</sub> | **751** | 6,079 | 64d | +946% | 0 | 741 | 0 | ▁▁▂▅▇█▁▁▁▁▄▁ |
 | 11 | <a href="https://github.com/sirinath"><img src="https://avatars.githubusercontent.com/u/637415?s=48" width="24" height="24" alt=""></a> [sirinath](https://github.com/sirinath)<br><sub>Suminda Sirinath Salpitikorala Dharmasena</sub> | **692** | 656 | 13d | +8% | 4 | 403 | · | ▂▁▁▂▁▁▁▂▁▁▁█ |
 | 12 | <a href="https://github.com/SadeeshaJayaweera"><img src="https://avatars.githubusercontent.com/u/132116738?s=48" width="24" height="24" alt=""></a> [SadeeshaJayaweera](https://github.com/SadeeshaJayaweera)<br><sub>Sadeesha Jayaweera</sub> | **670** | 4,848 | 5d | +52% | 1 | 989 | · | ▁▂▁▁▁▁▁▇█▄▄▄ |
 | 13 | <a href="https://github.com/ChanithaAbey"><img src="https://avatars.githubusercontent.com/u/88194333?s=48" width="24" height="24" alt=""></a> [ChanithaAbey](https://github.com/ChanithaAbey)<br><sub>Chanitha Abeygunawardena </sub> | **655** | 431 | 69d | +192% | 0 | 632 | · | ▁▂▁▂▃▂▁▂▂▂▄█ |

@@ -2,7 +2,7 @@
 
 101 ranked out of 58,789 developers who list South Africa on GitHub. Entry needs about 189 followers. Updated 2026-12-25.
 
-8 of the 9 people checked so far published commits co-authored with Claude in the past year.
+8 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/keegancsmith"><img src="https://avatars.githubusercontent.com/u/187831?s=48" width="24" height="24" alt=""></a> [keegancsmith](https://github.com/keegancsmith)<br><sub>Keegan Carruthers-Smith</sub> | **802** | 926 | 5d | -7% | 272 | 334 | 0 | ▂▃▄▄▄▄▅▅▆▄█▄ |
 | 8 | <a href="https://github.com/tiaanduplessis"><img src="https://avatars.githubusercontent.com/u/18066992?s=48" width="24" height="24" alt=""></a> [tiaanduplessis](https://github.com/tiaanduplessis)<br><sub>Tiaan</sub> | **792** | 849 | 96d | 0% | 1 | 289 | 135 <sub>27.7%</sub> | ▁▂▂▂▂▃▄▃▃▆█▇ |
 | 9 | <a href="https://github.com/kamikazechaser"><img src="https://avatars.githubusercontent.com/u/18488025?s=48" width="24" height="24" alt=""></a> [kamikazechaser](https://github.com/kamikazechaser)<br><sub>Mohamed Sohail</sub> | **779** | 1,671 | 0d | +18% | 19 | 225 | 3 <sub>0.3%</sub> | ▁▂▂▂▂▃▃▃▄▄█▃ |
-| 10 | <a href="https://github.com/roryp"><img src="https://avatars.githubusercontent.com/u/6388864?s=48" width="24" height="24" alt=""></a> [roryp](https://github.com/roryp)<br><sub>Rory Preddy</sub> | **778** | 2,195 | 1d | +89% | 6 | 255 | · | ▆▆▇█▅▆▅▂▃▄▇▅ |
+| 10 | <a href="https://github.com/roryp"><img src="https://avatars.githubusercontent.com/u/6388864?s=48" width="24" height="24" alt=""></a> [roryp](https://github.com/roryp)<br><sub>Rory Preddy</sub> | **778** | 2,195 | 1d | +89% | 6 | 255 | 0 | ▆▆▇█▅▆▅▂▃▄▇▅ |
 | 11 | <a href="https://github.com/BioGeek"><img src="https://avatars.githubusercontent.com/u/59344?s=48" width="24" height="24" alt=""></a> [BioGeek](https://github.com/BioGeek)<br><sub>Jeroen Van Goey</sub> | **775** | 2,157 | 3d | +42% | 48 | 215 | · | ▁▁▁▁▁▂▁▂▂▃█▄ |
 | 12 | <a href="https://github.com/rizonesoft"><img src="https://avatars.githubusercontent.com/u/8640728?s=48" width="24" height="24" alt=""></a> [rizonesoft](https://github.com/rizonesoft)<br><sub>Derick Payne</sub> | **770** | 34,746 | 51d | +51% | 1 | 301 | · | ▁▁▂▃▁▁▁▁▂▂▆█ |
 | 13 | <a href="https://github.com/abhi18av"><img src="https://avatars.githubusercontent.com/u/12799326?s=48" width="24" height="24" alt=""></a> [abhi18av](https://github.com/abhi18av)<br><sub>Abhinav Sharma</sub> | **753** | 1,750 | 6d | -27% | 7 | 310 | · | ▂▂▂▇▅█▆▄▅▂▅▅ |

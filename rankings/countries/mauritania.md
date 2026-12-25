@@ -2,7 +2,7 @@
 
 100 ranked out of 492 developers who list Mauritania on GitHub. Entry needs about 5 followers. Updated 2026-12-25.
 
-6 of the 9 people checked so far published commits co-authored with Claude in the past year.
+7 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/Th3-attacker"><img src="https://avatars.githubusercontent.com/u/47328817?s=48" width="24" height="24" alt=""></a> [Th3-attacker](https://github.com/Th3-attacker)<br><sub>Elhadj Malick Ndiaye</sub> | **518** | 1,744 | 0d | +85% | 1 | 8 | 348 <sub>30.7%</sub> | ▁▁▁▁▁▁▁▄▁▄█▁ |
 | 8 | <a href="https://github.com/Hashimi01"><img src="https://avatars.githubusercontent.com/u/175608995?s=48" width="24" height="24" alt=""></a> [Hashimi01](https://github.com/Hashimi01)<br><sub>Hashimi El Hashimi</sub> | **516** | 344 | 5d | +16% | 0 | 6 | 179 <sub>55.2%</sub> | ▃█▅▅▃▆▅▃▂▃▅▂ |
 | 9 | <a href="https://github.com/medsabbar"><img src="https://avatars.githubusercontent.com/u/69307808?s=48" width="24" height="24" alt=""></a> [medsabbar](https://github.com/medsabbar)<br><sub>Mohamed Sabbar</sub> | **516** | 44 | 118d | 0% | 0 | 13 | 0 | ▁▁▁▂▁▂▂▂▂▄█▇ |
-| 10 | <a href="https://github.com/babasahi"><img src="https://avatars.githubusercontent.com/u/77709362?s=48" width="24" height="24" alt=""></a> [babasahi](https://github.com/babasahi)<br><sub>Babe Saleh Dahi</sub> | **507** | 100 | 15d | +9% | 0 | 35 | · | ▃▇▆█▆▅▃▃▆▅▅▅ |
+| 10 | <a href="https://github.com/babasahi"><img src="https://avatars.githubusercontent.com/u/77709362?s=48" width="24" height="24" alt=""></a> [babasahi](https://github.com/babasahi)<br><sub>Babe Saleh Dahi</sub> | **507** | 100 | 15d | +9% | 0 | 35 | 2 <sub>2%</sub> | ▃▇▆█▆▅▃▃▆▅▅▅ |
 | 11 | <a href="https://github.com/iyehah"><img src="https://avatars.githubusercontent.com/u/117352746?s=48" width="24" height="24" alt=""></a> [iyehah](https://github.com/iyehah)<br><sub>Iyehah Hacen</sub> | **486** | 116 | 0d | -25% | 1 | 37 | · | ▃▅▂▄█▇▅▁▇▃▄▂ |
 | 12 | <a href="https://github.com/hkairi"><img src="https://avatars.githubusercontent.com/u/28127?s=48" width="24" height="24" alt=""></a> [hkairi](https://github.com/hkairi)<br><sub>Hassane Moustapha</sub> | **481** | 19 | 0d | -41% | 0 | 111 | · | ▄▅█▄▃▄▅▄▆▄▅▁ |
 | 13 | <a href="https://github.com/aadeina"><img src="https://avatars.githubusercontent.com/u/100243770?s=48" width="24" height="24" alt=""></a> [aadeina](https://github.com/aadeina)<br><sub>Amar</sub> | **470** | 145 | 2d | -55% | 1 | 15 | · | ▄▅▄▃▁▃█▅▂▂▄▃ |
@@ -154,7 +154,8 @@
 | 3 | <a href="https://github.com/LhacenMed"><img src="https://avatars.githubusercontent.com/u/134001661?s=48" width="24" height="24" alt=""></a> [LhacenMed](https://github.com/LhacenMed)<br><sub>Lhacen Med</sub> | **42 <sub>3%</sub>** | ▁▁▁▃▂▂▁▃█▅▆▅ |
 | 4 | <a href="https://github.com/BechirAhmed"><img src="https://avatars.githubusercontent.com/u/18298101?s=48" width="24" height="24" alt=""></a> [BechirAhmed](https://github.com/BechirAhmed)<br><sub>Bechir Ahmed</sub> | **33 <sub>66%</sub>** | ▂▂▂▂▂▂▂▂▁▅█▇ |
 | 5 | <a href="https://github.com/ahmed-abdat"><img src="https://avatars.githubusercontent.com/u/102254583?s=48" width="24" height="24" alt=""></a> [ahmed-abdat](https://github.com/ahmed-abdat)<br><sub>Ahmed Abdellahi Abdat</sub> | **3 <sub>0.3%</sub>** | ▁▁▁▁▂▂▂▂▃▅█▆ |
-| 6 | <a href="https://github.com/mohameden19961"><img src="https://avatars.githubusercontent.com/u/205305118?s=48" width="24" height="24" alt=""></a> [mohameden19961](https://github.com/mohameden19961)<br><sub>abdy mohameden</sub> | **1 <sub>0.1%</sub>** | ▁▁▁▁▂█▁▁▁▁▁▁ |
+| 6 | <a href="https://github.com/babasahi"><img src="https://avatars.githubusercontent.com/u/77709362?s=48" width="24" height="24" alt=""></a> [babasahi](https://github.com/babasahi)<br><sub>Babe Saleh Dahi</sub> | **2 <sub>2%</sub>** | ▃▇▆█▆▅▃▃▆▅▅▅ |
+| 7 | <a href="https://github.com/mohameden19961"><img src="https://avatars.githubusercontent.com/u/205305118?s=48" width="24" height="24" alt=""></a> [mohameden19961](https://github.com/mohameden19961)<br><sub>abdy mohameden</sub> | **1 <sub>0.1%</sub>** | ▁▁▁▁▂█▁▁▁▁▁▁ |
 
 </details>
 

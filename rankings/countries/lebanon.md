@@ -2,7 +2,7 @@
 
 92 ranked out of 7,480 developers who list Lebanon on GitHub. Entry needs about 39 followers. Updated 2026-12-25.
 
-5 of the 9 people checked so far published commits co-authored with Claude in the past year.
+6 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/moehamade"><img src="https://avatars.githubusercontent.com/u/69801237?s=48" width="24" height="24" alt=""></a> [moehamade](https://github.com/moehamade)<br><sub>Moe Hamade</sub> | **625** | 125 | 6d | +69% | 6 | 43 | unclear | ▁▂▁▁▁▂▁▂▂▂▇█ |
 | 8 | <a href="https://github.com/ramyatrouny"><img src="https://avatars.githubusercontent.com/u/15694506?s=48" width="24" height="24" alt=""></a> [ramyatrouny](https://github.com/ramyatrouny)<br><sub>Rami Atrouni</sub> | **620** | 170 | 2d | -27% | 9 | 54 | 45 <sub>31.3%</sub> | ▁▂▂▂▁▃█▄▆▆▃▃ |
 | 9 | <a href="https://github.com/jihadkhawaja"><img src="https://avatars.githubusercontent.com/u/47315122?s=48" width="24" height="24" alt=""></a> [jihadkhawaja](https://github.com/jihadkhawaja)<br><sub>Jay Khawaja</sub> | **616** | 430 | 2d | +44% | 0 | 58 | 0 | ▅▃█▅▂▂▂▄▄▃▇▄ |
-| 10 | <a href="https://github.com/kamicut"><img src="https://avatars.githubusercontent.com/u/719357?s=48" width="24" height="24" alt=""></a> [kamicut](https://github.com/kamicut)<br><sub>Marc Farra</sub> | **610** | 376 | 2d | -5% | 62 | 139 | · | ▃▃▂▃▂▄▄▄▄█▄▂ |
+| 10 | <a href="https://github.com/kamicut"><img src="https://avatars.githubusercontent.com/u/719357?s=48" width="24" height="24" alt=""></a> [kamicut](https://github.com/kamicut)<br><sub>Marc Farra</sub> | **610** | 376 | 2d | -5% | 62 | 139 | 104 <sub>40.5%</sub> | ▃▃▂▃▂▄▄▄▄█▄▂ |
 | 11 | <a href="https://github.com/FadiZahhar"><img src="https://avatars.githubusercontent.com/u/8089881?s=48" width="24" height="24" alt=""></a> [FadiZahhar](https://github.com/FadiZahhar)<br><sub>Fadi Nicolas Zahhar</sub> | **606** | 160 | 42d | -1% | 0 | 47 | · | ▂▂▂▂▂▂▂▂▃▇▄█ |
 | 12 | <a href="https://github.com/samish-dev"><img src="https://avatars.githubusercontent.com/u/47642506?s=48" width="24" height="24" alt=""></a> [samish-dev](https://github.com/samish-dev)<br><sub>Sami Shames El Deen</sub> | **602** | 54 | 1d | +59% | 25 | 75 | · | ▃▃▃▅▃▃▅▃▆█▄█ |
 | 13 | <a href="https://github.com/abedshaaban"><img src="https://avatars.githubusercontent.com/u/72554214?s=48" width="24" height="24" alt=""></a> [abedshaaban](https://github.com/abedshaaban)<br><sub>Abed Al Ghani Shaaban</sub> | **598** | 520 | 33d | 0% | 0 | 41 | · | ▁▂▂▂▂▃▃▃▄██▇ |
@@ -142,8 +142,9 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/KhaledSaeed18"><img src="https://avatars.githubusercontent.com/u/147975926?s=48" width="24" height="24" alt=""></a> [KhaledSaeed18](https://github.com/KhaledSaeed18)<br><sub>Khaled Saeed</sub> | **184 <sub>2.7%</sub>** | ▂▃▂▃▂▂▃▃▄█▃▇ |
-| 2 | <a href="https://github.com/ramyatrouny"><img src="https://avatars.githubusercontent.com/u/15694506?s=48" width="24" height="24" alt=""></a> [ramyatrouny](https://github.com/ramyatrouny)<br><sub>Rami Atrouni</sub> | **45 <sub>31.3%</sub>** | ▁▂▂▂▁▃█▄▆▆▃▃ |
-| 3 | <a href="https://github.com/Omar7tech"><img src="https://avatars.githubusercontent.com/u/130991308?s=48" width="24" height="24" alt=""></a> [Omar7tech](https://github.com/Omar7tech)<br><sub>Omar Abi Farraj</sub> | **9 <sub>0.4%</sub>** | ▁▂▂▆▄█▄▄▅▆▄▂ |
+| 2 | <a href="https://github.com/kamicut"><img src="https://avatars.githubusercontent.com/u/719357?s=48" width="24" height="24" alt=""></a> [kamicut](https://github.com/kamicut)<br><sub>Marc Farra</sub> | **104 <sub>40.5%</sub>** | ▃▃▂▃▂▄▄▄▄█▄▂ |
+| 3 | <a href="https://github.com/ramyatrouny"><img src="https://avatars.githubusercontent.com/u/15694506?s=48" width="24" height="24" alt=""></a> [ramyatrouny](https://github.com/ramyatrouny)<br><sub>Rami Atrouni</sub> | **45 <sub>31.3%</sub>** | ▁▂▂▂▁▃█▄▆▆▃▃ |
+| 4 | <a href="https://github.com/Omar7tech"><img src="https://avatars.githubusercontent.com/u/130991308?s=48" width="24" height="24" alt=""></a> [Omar7tech](https://github.com/Omar7tech)<br><sub>Omar Abi Farraj</sub> | **9 <sub>0.4%</sub>** | ▁▂▂▆▄█▄▄▅▆▄▂ |
 
 </details>
 

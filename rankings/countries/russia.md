@@ -2,7 +2,7 @@
 
 99 ranked out of 159,864 developers who list Russia on GitHub. Entry needs about 397 followers. Updated 2026-12-25.
 
-5 of the 9 people checked so far published commits co-authored with Claude in the past year.
+5 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/mahenzon"><img src="https://avatars.githubusercontent.com/u/20804158?s=48" width="24" height="24" alt=""></a> [mahenzon](https://github.com/mahenzon)<br><sub>Suren Khorenyan</sub> | **757** | 1,969 | 47d | +32% | 0 | 535 | 30 <sub>2%</sub> | ▄█▅▅▅▃▄▃▃▄▆▇ |
 | 8 | <a href="https://github.com/dstogov"><img src="https://avatars.githubusercontent.com/u/2510034?s=48" width="24" height="24" alt=""></a> [dstogov](https://github.com/dstogov)<br><sub>Dmitry Stogov</sub> | **755** | 1,095 | 5d | +55% | 193 | 1,545 | 0 | ▂▃▂▃▃▅▂▃▆▄▅█ |
 | 9 | <a href="https://github.com/mrDIMAS"><img src="https://avatars.githubusercontent.com/u/2785135?s=48" width="24" height="24" alt=""></a> [mrDIMAS](https://github.com/mrDIMAS)<br><sub>Dmitry Stepanov</sub> | **745** | 1,137 | 0d | +64% | 16 | 530 | 0 | ▃▇█▃▃▂▂▂▃▃▄▃ |
-| 10 | <a href="https://github.com/Sega757"><img src="https://avatars.githubusercontent.com/u/110115549?s=48" width="24" height="24" alt=""></a> [Sega757](https://github.com/Sega757)<br><sub>Sega</sub> | **721** | 1,468 | 3d | +58% | 4 | 1,213 | · | ▁▁▁▁▁▁▁▃▅█▅▂ |
+| 10 | <a href="https://github.com/Sega757"><img src="https://avatars.githubusercontent.com/u/110115549?s=48" width="24" height="24" alt=""></a> [Sega757](https://github.com/Sega757)<br><sub>Sega</sub> | **721** | 1,468 | 3d | +58% | 4 | 1,213 | 0 | ▁▁▁▁▁▁▁▃▅█▅▂ |
 | 11 | <a href="https://github.com/the1Riddle"><img src="https://avatars.githubusercontent.com/u/125451537?s=48" width="24" height="24" alt=""></a> [the1Riddle](https://github.com/the1Riddle)<br><sub>Elvis M.</sub> | **718** | 430 | 2d | +37% | 15 | 1,164 | · | ▁█▄▁▁▂▁▁▁▁▂▁ |
 | 12 | <a href="https://github.com/klen"><img src="https://avatars.githubusercontent.com/u/90699?s=48" width="24" height="24" alt=""></a> [klen](https://github.com/klen)<br><sub>Kirill Klenov</sub> | **711** | 1,543 | 5d | +72% | 2 | 803 | · | ▁▃▄▃▂▃▂▂▂▃█▄ |
 | 13 | <a href="https://github.com/antonkomarev"><img src="https://avatars.githubusercontent.com/u/1849174?s=48" width="24" height="24" alt=""></a> [antonkomarev](https://github.com/antonkomarev)<br><sub>Anton Komarev</sub> | **708** | 291 | 1d | +78% | 2 | 1,060 | · | ▁▂▃▄█▄▃▂▇▆▆▇ |

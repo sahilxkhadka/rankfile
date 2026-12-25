@@ -2,7 +2,7 @@
 
 103 ranked out of 49,394 developers who list Taiwan on GitHub. Entry needs about 458 followers. Updated 2026-12-25.
 
-8 of the 9 people checked so far published commits co-authored with Claude in the past year.
+9 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/yuaanlin"><img src="https://avatars.githubusercontent.com/u/21105863?s=48" width="24" height="24" alt=""></a> [yuaanlin](https://github.com/yuaanlin)<br><sub>Yuanlin Lin</sub> | **895** | 9,542 | 86d | +29% | 520 | 812 | 2,641 <sub>71.7%</sub> | ▁▁▁▁▁▁▁▁▂▂█▄ |
 | 8 | <a href="https://github.com/kane50613"><img src="https://avatars.githubusercontent.com/u/33802653?s=48" width="24" height="24" alt=""></a> [kane50613](https://github.com/kane50613)<br><sub>Kane Wang</sub> | **894** | 5,038 | 20d | +4% | 13 | 526 | 1 | ▂▂▂▂▂▂▃▅▆█▇█ |
 | 9 | <a href="https://github.com/PeterDaveHello"><img src="https://avatars.githubusercontent.com/u/3691490?s=48" width="24" height="24" alt=""></a> [PeterDaveHello](https://github.com/PeterDaveHello)<br><sub>Peter Dave Hello</sub> | **892** | 3,014 | 7d | +32% | 403 | 1,900 | unclear | ▂▃▃▂▂▃▄▄▅▅█▄ |
-| 10 | <a href="https://github.com/yorukot"><img src="https://avatars.githubusercontent.com/u/107802416?s=48" width="24" height="24" alt=""></a> [yorukot](https://github.com/yorukot)<br><sub>Yorukot</sub> | **887** | 3,799 | 0d | +44% | 253 | 716 | · | ▁▁▁▂▄▃▄▁▁▂█▂ |
+| 10 | <a href="https://github.com/yorukot"><img src="https://avatars.githubusercontent.com/u/107802416?s=48" width="24" height="24" alt=""></a> [yorukot](https://github.com/yorukot)<br><sub>Yorukot</sub> | **887** | 3,799 | 0d | +44% | 253 | 716 | 7 <sub>0.2%</sub> | ▁▁▁▂▄▃▄▁▁▂█▂ |
 | 11 | <a href="https://github.com/pan93412"><img src="https://avatars.githubusercontent.com/u/28441561?s=48" width="24" height="24" alt=""></a> [pan93412](https://github.com/pan93412)<br><sub>Yi-Jyun Pan</sub> | **885** | 9,405 | 114d | +35% | 175 | 712 | · | ▂▃▂▂▂▂▁▁▂▃█▆ |
 | 12 | <a href="https://github.com/weihanglo"><img src="https://avatars.githubusercontent.com/u/14314532?s=48" width="24" height="24" alt=""></a> [weihanglo](https://github.com/weihanglo)<br><sub>Weihang Lo</sub> | **873** | 3,501 | 104d | +18% | 718 | 643 | · | ▄▄▃▆▄▄▄▄▅▄▆█ |
 | 13 | <a href="https://github.com/Kudo"><img src="https://avatars.githubusercontent.com/u/46429?s=48" width="24" height="24" alt=""></a> [Kudo](https://github.com/Kudo)<br><sub>Kudo Chien</sub> | **868** | 2,213 | 0d | +44% | 1,185 | 793 | · | ▂▂▃▃▄▄▃▃▅█▇▁ |
@@ -158,6 +158,7 @@
 | 4 | <a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=48" width="24" height="24" alt=""></a> [appleboy](https://github.com/appleboy)<br><sub>Bo-Yi Wu</sub> | **1,174 <sub>34%</sub>** | ▃▅▆█▅▇▅▅▆▇█▆ |
 | 5 | <a href="https://github.com/narumiruna"><img src="https://avatars.githubusercontent.com/u/4680567?s=48" width="24" height="24" alt=""></a> [narumiruna](https://github.com/narumiruna)<br><sub>なるみ</sub> | **94 <sub>0.3%</sub>** | ▃▂▂▃▅▂▄▅█▅█▅ |
 | 6 | <a href="https://github.com/doggy8088"><img src="https://avatars.githubusercontent.com/u/88981?s=48" width="24" height="24" alt=""></a> [doggy8088](https://github.com/doggy8088)<br><sub>Will 保哥</sub> | **10 <sub>0.2%</sub>** | ▄▃▄▃▅▄▃▂▄▅█▅ |
+| 7 | <a href="https://github.com/yorukot"><img src="https://avatars.githubusercontent.com/u/107802416?s=48" width="24" height="24" alt=""></a> [yorukot](https://github.com/yorukot)<br><sub>Yorukot</sub> | **7 <sub>0.2%</sub>** | ▁▁▁▂▄▃▄▁▁▂█▂ |
 
 </details>
 

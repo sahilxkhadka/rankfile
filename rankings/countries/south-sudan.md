@@ -2,7 +2,7 @@
 
 100 ranked out of 544 developers who list South Sudan on GitHub. Entry needs about 2 followers. Updated 2026-12-25.
 
-3 of the 9 people checked so far published commits co-authored with Claude in the past year.
+3 of the 10 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,7 +17,7 @@
 | 7 | <a href="https://github.com/stephen-morlex"><img src="https://avatars.githubusercontent.com/u/27579780?s=48" width="24" height="24" alt=""></a> [stephen-morlex](https://github.com/stephen-morlex)<br><sub>Stephen Victor</sub> | **408** | 591 | 0d | +149% | 0 | 25 | 238 <sub>55.6%</sub> | ▁▁▁▁▁▁▁▁█▅▂▂ |
 | 8 | <a href="https://github.com/jameswol-ai"><img src="https://avatars.githubusercontent.com/u/207107002?s=48" width="24" height="24" alt=""></a> [jameswol-ai](https://github.com/jameswol-ai)<br><sub>James Wol</sub> | **402** | 5,210 | 0d | -96% | 0 | 5 | 0 | ▁▁▁▃▄▂▆█▆▁▁▁ |
 | 9 | <a href="https://github.com/felixuxx"><img src="https://avatars.githubusercontent.com/u/187205883?s=48" width="24" height="24" alt=""></a> [felixuxx](https://github.com/felixuxx)<br><sub>...</sub> | **380** | 267 | 0d | -82% | 0 | 14 | 0 | ▃█▄▂▅▃▅▄▂▁▁▁ |
-| 10 | <a href="https://github.com/uojai"><img src="https://avatars.githubusercontent.com/u/141369370?s=48" width="24" height="24" alt=""></a> [uojai](https://github.com/uojai)<br><sub>UoJ Artificial Intelligence</sub> | **374** | 366 | 0d | +49% | 0 | 34 | · | ▂▃▃▃▂█▄▃▆▇▅▆ |
+| 10 | <a href="https://github.com/uojai"><img src="https://avatars.githubusercontent.com/u/141369370?s=48" width="24" height="24" alt=""></a> [uojai](https://github.com/uojai)<br><sub>UoJ Artificial Intelligence</sub> | **374** | 366 | 0d | +49% | 0 | 34 | 0 | ▂▃▃▃▂█▄▃▆▇▅▆ |
 | 11 | <a href="https://github.com/JohnMarit"><img src="https://avatars.githubusercontent.com/u/108179310?s=48" width="24" height="24" alt=""></a> [JohnMarit](https://github.com/JohnMarit)<br><sub>John Marit</sub> | **361** | 389 | 0d | 0% | 0 | 37 | · | █▂▄▁▁▁▁▁▁▁▁▁ |
 | 12 | <a href="https://github.com/nhial-cham"><img src="https://avatars.githubusercontent.com/u/138439688?s=48" width="24" height="24" alt=""></a> [nhial-cham](https://github.com/nhial-cham)<br><sub>Nhial Cham</sub> | **356** | 296 | 0d | -51% | 0 | 4 | · | ▁▃▄▆▂██▁▂▁▃▁ |
 | 13 | <a href="https://github.com/John-Tongun"><img src="https://avatars.githubusercontent.com/u/99638425?s=48" width="24" height="24" alt=""></a> [John-Tongun](https://github.com/John-Tongun)<br><sub>John Tongun Wani</sub> | **318** | 343 | 0d | -29% | 0 | 2 | · | ▁▃▂▅█▃▁▂▂▁▂▁ |
