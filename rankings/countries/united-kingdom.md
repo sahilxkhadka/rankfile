@@ -2,7 +2,7 @@
 
 108 ranked out of 320,688 developers who list United Kingdom on GitHub. Entry needs about 2,053 followers. Updated 2026-12-25.
 
-12 of the 14 people checked so far published commits co-authored with Claude in the past year.
+13 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/danharrin"><img src="https://avatars.githubusercontent.com/u/41773797?s=48" width="24" height="24" alt=""></a> [danharrin](https://github.com/danharrin)<br><sub>Dan Harrin</sub> | **909** | 7,303 | 5d | +145% | 1,806 | 2,056 | 3 | ▃▄▃▃▃▄▄▂▄▆▇█ |
 | 13 | <a href="https://github.com/MaggieAppleton"><img src="https://avatars.githubusercontent.com/u/5599295?s=48" width="24" height="24" alt=""></a> [MaggieAppleton](https://github.com/MaggieAppleton)<br><sub>Maggie Appleton</sub> | **905** | 4,120 | 0d | +110% | 24 | 2,361 | 1,764 <sub>42.4%</sub> | ▁▂▂▃▃▂▃▄▃█▄▅ |
 | 14 | <a href="https://github.com/cortinico"><img src="https://avatars.githubusercontent.com/u/3001957?s=48" width="24" height="24" alt=""></a> [cortinico](https://github.com/cortinico)<br><sub>Nicola Corti</sub> | **896** | 2,475 | 216d | +2% | 1,162 | 2,235 | 32 <sub>2.9%</sub> | ▃▅▆▃▇▆▇▅█▅▇▇ |
-| 15 | <a href="https://github.com/remy"><img src="https://avatars.githubusercontent.com/u/13700?s=48" width="24" height="24" alt=""></a> [remy](https://github.com/remy)<br><sub>Remy Sharp</sub> | **896** | 2,402 | 0d | -63% | 8 | 7,897 | · | ▃▆▄▇▅█▅▅▆▃▃▂ |
+| 15 | <a href="https://github.com/remy"><img src="https://avatars.githubusercontent.com/u/13700?s=48" width="24" height="24" alt=""></a> [remy](https://github.com/remy)<br><sub>Remy Sharp</sub> | **896** | 2,402 | 0d | -63% | 8 | 7,897 | 182 <sub>11%</sub> | ▃▆▄▇▅█▅▅▆▃▃▂ |
 | 16 | <a href="https://github.com/lpil"><img src="https://avatars.githubusercontent.com/u/6134406?s=48" width="24" height="24" alt=""></a> [lpil](https://github.com/lpil)<br><sub>Louis Pilfold</sub> | **893** | 2,313 | 3d | -40% | 778 | 2,574 | · | ▄█▆▇▆▆▅▅▆▃▄▃ |
 | 17 | <a href="https://github.com/andrewlock"><img src="https://avatars.githubusercontent.com/u/18755388?s=48" width="24" height="24" alt=""></a> [andrewlock](https://github.com/andrewlock)<br><sub>Andrew Lock</sub> | **892** | 1,776 | 5d | +16% | 850 | 2,702 | · | █▆▅▆▆▅▄▅▆▃█▅ |
 | 18 | <a href="https://github.com/samuelcolvin"><img src="https://avatars.githubusercontent.com/u/4039449?s=48" width="24" height="24" alt=""></a> [samuelcolvin](https://github.com/samuelcolvin)<br><sub>Samuel Colvin</sub> | **892** | 1,884 | 40d | +27% | 62 | 6,811 | · | ▆▅▂▄▃▃▅▅▅▄▇█ |
@@ -160,11 +160,12 @@
 | 1 | <a href="https://github.com/PaulKinlan"><img src="https://avatars.githubusercontent.com/u/45510?s=48" width="24" height="24" alt=""></a> [PaulKinlan](https://github.com/PaulKinlan)<br><sub>Paul Kinlan</sub> | **3,504 <sub>10.7%</sub>** | ▁▁▁▂▁▄▂▃▄█▄▂ |
 | 2 | <a href="https://github.com/MaggieAppleton"><img src="https://avatars.githubusercontent.com/u/5599295?s=48" width="24" height="24" alt=""></a> [MaggieAppleton](https://github.com/MaggieAppleton)<br><sub>Maggie Appleton</sub> | **1,764 <sub>42.4%</sub>** | ▁▂▂▃▃▂▃▄▃█▄▅ |
 | 3 | <a href="https://github.com/steveruizok"><img src="https://avatars.githubusercontent.com/u/23072548?s=48" width="24" height="24" alt=""></a> [steveruizok](https://github.com/steveruizok)<br><sub>Steve Ruiz</sub> | **186 <sub>15.4%</sub>** | ▂▁▁▁▁▂▂▃▃▃█▃ |
-| 4 | <a href="https://github.com/chrisbanes"><img src="https://avatars.githubusercontent.com/u/227486?s=48" width="24" height="24" alt=""></a> [chrisbanes](https://github.com/chrisbanes)<br><sub>Chris Banes</sub> | **155 <sub>5.6%</sub>** | ▁▄▂▂▁▂▂▃▂▇▇█ |
-| 5 | <a href="https://github.com/championswimmer"><img src="https://avatars.githubusercontent.com/u/1327050?s=48" width="24" height="24" alt=""></a> [championswimmer](https://github.com/championswimmer)<br><sub>Arnav Gupta</sub> | **46 <sub>0.8%</sub>** | ▂▄▄▅▆▄▂▂▄▆▆█ |
-| 6 | <a href="https://github.com/trueadm"><img src="https://avatars.githubusercontent.com/u/1519870?s=48" width="24" height="24" alt=""></a> [trueadm](https://github.com/trueadm)<br><sub>Dominic Gannaway</sub> | **35 <sub>1.6%</sub>** | ▁▂▂▃▂▃▄▂▂█▄▄ |
-| 7 | <a href="https://github.com/cortinico"><img src="https://avatars.githubusercontent.com/u/3001957?s=48" width="24" height="24" alt=""></a> [cortinico](https://github.com/cortinico)<br><sub>Nicola Corti</sub> | **32 <sub>2.9%</sub>** | ▃▅▆▃▇▆▇▅█▅▇▇ |
-| 8 | <a href="https://github.com/andrew"><img src="https://avatars.githubusercontent.com/u/1060?s=48" width="24" height="24" alt=""></a> [andrew](https://github.com/andrew)<br><sub>Andrew Nesbitt</sub> | **21 <sub>0.1%</sub>** | ▄▄▄▃▄▃▃▅▅▄▇█ |
+| 4 | <a href="https://github.com/remy"><img src="https://avatars.githubusercontent.com/u/13700?s=48" width="24" height="24" alt=""></a> [remy](https://github.com/remy)<br><sub>Remy Sharp</sub> | **182 <sub>11%</sub>** | ▃▆▄▇▅█▅▅▆▃▃▂ |
+| 5 | <a href="https://github.com/chrisbanes"><img src="https://avatars.githubusercontent.com/u/227486?s=48" width="24" height="24" alt=""></a> [chrisbanes](https://github.com/chrisbanes)<br><sub>Chris Banes</sub> | **155 <sub>5.6%</sub>** | ▁▄▂▂▁▂▂▃▂▇▇█ |
+| 6 | <a href="https://github.com/championswimmer"><img src="https://avatars.githubusercontent.com/u/1327050?s=48" width="24" height="24" alt=""></a> [championswimmer](https://github.com/championswimmer)<br><sub>Arnav Gupta</sub> | **46 <sub>0.8%</sub>** | ▂▄▄▅▆▄▂▂▄▆▆█ |
+| 7 | <a href="https://github.com/trueadm"><img src="https://avatars.githubusercontent.com/u/1519870?s=48" width="24" height="24" alt=""></a> [trueadm](https://github.com/trueadm)<br><sub>Dominic Gannaway</sub> | **35 <sub>1.6%</sub>** | ▁▂▂▃▂▃▄▂▂█▄▄ |
+| 8 | <a href="https://github.com/cortinico"><img src="https://avatars.githubusercontent.com/u/3001957?s=48" width="24" height="24" alt=""></a> [cortinico](https://github.com/cortinico)<br><sub>Nicola Corti</sub> | **32 <sub>2.9%</sub>** | ▃▅▆▃▇▆▇▅█▅▇▇ |
+| 9 | <a href="https://github.com/andrew"><img src="https://avatars.githubusercontent.com/u/1060?s=48" width="24" height="24" alt=""></a> [andrew](https://github.com/andrew)<br><sub>Andrew Nesbitt</sub> | **21 <sub>0.1%</sub>** | ▄▄▄▃▄▃▃▅▅▄▇█ |
 
 </details>
 

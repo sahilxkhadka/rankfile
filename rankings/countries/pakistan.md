@@ -2,7 +2,7 @@
 
 100 ranked out of 176,351 developers who list Pakistan on GitHub. Entry needs about 549 followers. Updated 2026-12-25.
 
-6 of the 14 people checked so far published commits co-authored with Claude in the past year.
+7 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/abdulrdeveloper"><img src="https://avatars.githubusercontent.com/u/228225682?s=48" width="24" height="24" alt=""></a> [abdulrdeveloper](https://github.com/abdulrdeveloper)<br><sub>Abdul Rahman</sub> | **752** | 1,265 | 2d | +84% | 3 | 2,499 | 0 | ▁▁▁▃▇▆▄▅▃▄█▆ |
 | 13 | <a href="https://github.com/AsharibAli"><img src="https://avatars.githubusercontent.com/u/102221198?s=48" width="24" height="24" alt=""></a> [AsharibAli](https://github.com/AsharibAli)<br><sub>Asharib Ali</sub> | **727** | 353 | 370d | +164% | 0 | 1,414 | 67 <sub>16.5%</sub> | ▂▃▂▃▂▂▂▂▂▃▂█ |
 | 14 | <a href="https://github.com/Faizan-khan144"><img src="https://avatars.githubusercontent.com/u/212717009?s=48" width="24" height="24" alt=""></a> [Faizan-khan144](https://github.com/Faizan-khan144)<br><sub>Muhammad Faizan Khan</sub> | **722** | 1,493 | 0d | -66% | 4 | 572 | 0 | ▅▆▄▆▆▇▆▇█▄▃▂ |
-| 15 | <a href="https://github.com/evildevill"><img src="https://avatars.githubusercontent.com/u/66058079?s=48" width="24" height="24" alt=""></a> [evildevill](https://github.com/evildevill)<br><sub>Waseem Akram</sub> | **700** | 436 | 10d | +294% | 1 | 1,338 | · | ▃▂▂▃▂▂▃▂▂▆█▆ |
+| 15 | <a href="https://github.com/evildevill"><img src="https://avatars.githubusercontent.com/u/66058079?s=48" width="24" height="24" alt=""></a> [evildevill](https://github.com/evildevill)<br><sub>Waseem Akram</sub> | **700** | 436 | 10d | +294% | 1 | 1,338 | 15 <sub>4.3%</sub> | ▃▂▂▃▂▂▃▂▂▆█▆ |
 | 16 | <a href="https://github.com/tkarim45"><img src="https://avatars.githubusercontent.com/u/86923612?s=48" width="24" height="24" alt=""></a> [tkarim45](https://github.com/tkarim45)<br><sub>Taimour Abdul Karim</sub> | **687** | 633 | 12d | +219% | 2 | 549 | · | ▁▂▁▄▂▂▃▂▂▅█▆ |
 | 17 | <a href="https://github.com/wajahatkarim3"><img src="https://avatars.githubusercontent.com/u/8867121?s=48" width="24" height="24" alt=""></a> [wajahatkarim3](https://github.com/wajahatkarim3)<br><sub>Wajahat Karim</sub> | **683** | 262 | 26d | +49% | 0 | 1,845 | · | ▁▂▂▁▄█▃▃▂▂▃▅ |
 | 18 | <a href="https://github.com/yousufkalim"><img src="https://avatars.githubusercontent.com/u/86219218?s=48" width="24" height="24" alt=""></a> [yousufkalim](https://github.com/yousufkalim)<br><sub>Yousuf K.</sub> | **672** | 159 | 5d | +32% | 8 | 672 | · | ▃▃▃▃▂▃▄▆▅▅▆█ |
@@ -152,7 +152,8 @@
 | 1 | <a href="https://github.com/osamaayub"><img src="https://avatars.githubusercontent.com/u/77015981?s=48" width="24" height="24" alt=""></a> [osamaayub](https://github.com/osamaayub)<br><sub>Osama Ayub</sub> | **164 <sub>10.1%</sub>** | ▂▃▂▃▃▂▂▂▃▅█▄ |
 | 2 | <a href="https://github.com/AsharibAli"><img src="https://avatars.githubusercontent.com/u/102221198?s=48" width="24" height="24" alt=""></a> [AsharibAli](https://github.com/AsharibAli)<br><sub>Asharib Ali</sub> | **67 <sub>16.5%</sub>** | ▂▃▂▃▂▂▂▂▂▃▂█ |
 | 3 | <a href="https://github.com/AhmadHassan-BTed"><img src="https://avatars.githubusercontent.com/u/123323526?s=48" width="24" height="24" alt=""></a> [AhmadHassan-BTed](https://github.com/AhmadHassan-BTed)<br><sub>Ahmad Hassan &#40;B-Ted&#41;</sub> | **46 <sub>1.9%</sub>** | ▁▁▁▁▂▂▅▃▃█▆▅ |
-| 4 | <a href="https://github.com/ammarahm-ed"><img src="https://avatars.githubusercontent.com/u/40239442?s=48" width="24" height="24" alt=""></a> [ammarahm-ed](https://github.com/ammarahm-ed)<br><sub>Ammar Ahmed</sub> | **11 <sub>0.2%</sub>** | ▂▁▂▂▂▂▁▃▃▇█▇ |
+| 4 | <a href="https://github.com/evildevill"><img src="https://avatars.githubusercontent.com/u/66058079?s=48" width="24" height="24" alt=""></a> [evildevill](https://github.com/evildevill)<br><sub>Waseem Akram</sub> | **15 <sub>4.3%</sub>** | ▃▂▂▃▂▂▃▂▂▆█▆ |
+| 5 | <a href="https://github.com/ammarahm-ed"><img src="https://avatars.githubusercontent.com/u/40239442?s=48" width="24" height="24" alt=""></a> [ammarahm-ed](https://github.com/ammarahm-ed)<br><sub>Ammar Ahmed</sub> | **11 <sub>0.2%</sub>** | ▂▁▂▂▂▂▁▃▃▇█▇ |
 
 </details>
 

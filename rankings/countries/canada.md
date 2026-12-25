@@ -2,7 +2,7 @@
 
 102 ranked out of 276,043 developers who list Canada on GitHub. Entry needs about 1,564 followers. Updated 2026-12-25.
 
-13 of the 15 people checked so far published commits co-authored with Claude in the past year.
+13 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/Xe"><img src="https://avatars.githubusercontent.com/u/529003?s=48" width="24" height="24" alt=""></a> [Xe](https://github.com/Xe)<br><sub>Xe Iaso</sub> | **886** | 2,887 | 6d | -48% | 134 | 4,299 | 57 <sub>1.7%</sub> | ▄▄▂▃█▃▅▅▇▄▃▃ |
 | 14 | <a href="https://github.com/standardgalactic"><img src="https://avatars.githubusercontent.com/u/43516554?s=48" width="24" height="24" alt=""></a> [standardgalactic](https://github.com/standardgalactic)<br><sub>Cogito Ergo Sum</sub> | **880** | 29,591 | 96d | -95% | 0 | 34,769 | 0 | ▁▁▁▁▁▁▁▂█▁▁▁ |
 | 15 | <a href="https://github.com/swankjesse"><img src="https://avatars.githubusercontent.com/u/133019?s=48" width="24" height="24" alt=""></a> [swankjesse](https://github.com/swankjesse)<br><sub>Jesse Wilson</sub> | **871** | 1,760 | 10d | -41% | 340 | 6,541 | 0 | ▆▅▅▅▄█▅▅▆▂▃▅ |
-| 16 | <a href="https://github.com/travisjeffery"><img src="https://avatars.githubusercontent.com/u/15225?s=48" width="24" height="24" alt=""></a> [travisjeffery](https://github.com/travisjeffery)<br><sub>Travis Jeffery</sub> | **871** | 1,657 | 2d | +69% | 0 | 1,813 | · | ▁▂▂▂▂▃▅▃▅█▆█ |
+| 16 | <a href="https://github.com/travisjeffery"><img src="https://avatars.githubusercontent.com/u/15225?s=48" width="24" height="24" alt=""></a> [travisjeffery](https://github.com/travisjeffery)<br><sub>Travis Jeffery</sub> | **871** | 1,657 | 2d | +69% | 0 | 1,813 | 0 | ▁▂▂▂▂▃▅▃▅█▆█ |
 | 17 | <a href="https://github.com/jennybc"><img src="https://avatars.githubusercontent.com/u/599454?s=48" width="24" height="24" alt=""></a> [jennybc](https://github.com/jennybc)<br><sub>Jennifer &#40;Jenny&#41; Bryan</sub> | **869** | 2,220 | 370d | +2% | 104 | 5,703 | · | ▄█▆▇▆▅▃▄▇▆▆▃ |
 | 18 | <a href="https://github.com/brentvatne"><img src="https://avatars.githubusercontent.com/u/90494?s=48" width="24" height="24" alt=""></a> [brentvatne](https://github.com/brentvatne)<br><sub>Brent Vatne</sub> | **866** | 2,446 | 18d | +41% | 141 | 4,562 | · | ▁▅▂▁▂▁▄▅▄█▄▅ |
 | 19 | <a href="https://github.com/fnando"><img src="https://avatars.githubusercontent.com/u/3009?s=48" width="24" height="24" alt=""></a> [fnando](https://github.com/fnando)<br><sub>Nando Vieira</sub> | **863** | 1,351 | 0d | +147% | 158 | 1,985 | · | ▂▂▂▃▂▃▄▂▃▅█▃ |

@@ -2,7 +2,7 @@
 
 102 ranked out of 85,113 developers who list Sweden on GitHub. Entry needs about 638 followers. Updated 2026-12-25.
 
-8 of the 13 people checked so far published commits co-authored with Claude in the past year.
+10 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,8 +21,8 @@
 | 11 | <a href="https://github.com/spydon"><img src="https://avatars.githubusercontent.com/u/744771?s=48" width="24" height="24" alt=""></a> [spydon](https://github.com/spydon)<br><sub>Lukas Klingsbo</sub> | **876** | 6,598 | 27d | +42% | 1,271 | 787 | 0 | ▂▂▃▄▂▄▄▄▆▄▇█ |
 | 12 | <a href="https://github.com/wader"><img src="https://avatars.githubusercontent.com/u/185566?s=48" width="24" height="24" alt=""></a> [wader](https://github.com/wader)<br><sub>Mattias Wadman</sub> | **874** | 1,540 | 27d | +36% | 125 | 1,624 | 0 | ▃▅▆▄▄▄▄▆▅▆▆█ |
 | 13 | <a href="https://github.com/ericmj"><img src="https://avatars.githubusercontent.com/u/316890?s=48" width="24" height="24" alt=""></a> [ericmj](https://github.com/ericmj)<br><sub>Eric Meadows-Jönsson</sub> | **872** | 2,784 | 40d | +121% | 70 | 1,208 | 6 <sub>0.4%</sub> | ▁▂▃▃▂▃▂▃▅▆▄█ |
-| 14 | <a href="https://github.com/kushaldas"><img src="https://avatars.githubusercontent.com/u/272303?s=48" width="24" height="24" alt=""></a> [kushaldas](https://github.com/kushaldas)<br><sub>Kushal Das</sub> | **871** | 4,254 | 6d | +13% | 48 | 961 | · | ▅▃▂█▄▆▇▂▃▄▄▆ |
-| 15 | <a href="https://github.com/KATT"><img src="https://avatars.githubusercontent.com/u/459267?s=48" width="24" height="24" alt=""></a> [KATT](https://github.com/KATT)<br><sub>Alex &#47; KATT</sub> | **866** | 2,710 | 1d | +192% | 88 | 3,148 | · | ▂▂▃▂▁▃▂▃▂▅█▂ |
+| 14 | <a href="https://github.com/kushaldas"><img src="https://avatars.githubusercontent.com/u/272303?s=48" width="24" height="24" alt=""></a> [kushaldas](https://github.com/kushaldas)<br><sub>Kushal Das</sub> | **871** | 4,254 | 6d | +13% | 48 | 961 | 1 | ▅▃▂█▄▆▇▂▃▄▄▆ |
+| 15 | <a href="https://github.com/KATT"><img src="https://avatars.githubusercontent.com/u/459267?s=48" width="24" height="24" alt=""></a> [KATT](https://github.com/KATT)<br><sub>Alex &#47; KATT</sub> | **866** | 2,710 | 1d | +192% | 88 | 3,148 | 353 <sub>22.4%</sub> | ▂▂▃▂▁▃▂▃▂▅█▂ |
 | 16 | <a href="https://github.com/LinusU"><img src="https://avatars.githubusercontent.com/u/189580?s=48" width="24" height="24" alt=""></a> [LinusU](https://github.com/LinusU)<br><sub>Linus Unnebäck</sub> | **866** | 11,087 | 44d | +165% | 6 | 1,059 | · | ▁▁▁▁▁▁▁▃▅█▅▆ |
 | 17 | <a href="https://github.com/homanp"><img src="https://avatars.githubusercontent.com/u/2464556?s=48" width="24" height="24" alt=""></a> [homanp](https://github.com/homanp)<br><sub>Ismail Pelaseyed</sub> | **862** | 1,922 | 0d | +4% | 12 | 1,906 | · | ▂▄█▆▅█▆▅▆▅▅█ |
 | 18 | <a href="https://github.com/danbev"><img src="https://avatars.githubusercontent.com/u/432351?s=48" width="24" height="24" alt=""></a> [danbev](https://github.com/danbev)<br><sub>Daniel Bevenius</sub> | **852** | 1,314 | 0d | -11% | 423 | 662 | · | ▅█▄▄▄▄▂▅▆▄▆▂ |
@@ -155,8 +155,9 @@
 | 2 | <a href="https://github.com/emilk"><img src="https://avatars.githubusercontent.com/u/1148717?s=48" width="24" height="24" alt=""></a> [emilk](https://github.com/emilk)<br><sub>Emil Ernerfeldt</sub> | **1,709 <sub>26.8%</sub>** | ▂▃▃▅▃▄▂▄▇▆█▇ |
 | 3 | <a href="https://github.com/smakosh"><img src="https://avatars.githubusercontent.com/u/20082141?s=48" width="24" height="24" alt=""></a> [smakosh](https://github.com/smakosh)<br><sub>Ismail Ghallou </sub> | **1,217 <sub>67.1%</sub>** | ▃▄▂▃▄▅▅▆▆▆█▆ |
 | 4 | <a href="https://github.com/fornwall"><img src="https://avatars.githubusercontent.com/u/277251?s=48" width="24" height="24" alt=""></a> [fornwall](https://github.com/fornwall)<br><sub>Fredrik Fornwall</sub> | **453 <sub>4.3%</sub>** | ▁▁▁▁▁▁▂▅▄▅█▅ |
-| 5 | <a href="https://github.com/ErikBjare"><img src="https://avatars.githubusercontent.com/u/1405370?s=48" width="24" height="24" alt=""></a> [ErikBjare](https://github.com/ErikBjare)<br><sub>Erik Bjäreholt</sub> | **15 <sub>1.1%</sub>** | ▂▅▃▂▁▂▂▂▃▄▅█ |
-| 6 | <a href="https://github.com/ericmj"><img src="https://avatars.githubusercontent.com/u/316890?s=48" width="24" height="24" alt=""></a> [ericmj](https://github.com/ericmj)<br><sub>Eric Meadows-Jönsson</sub> | **6 <sub>0.4%</sub>** | ▁▂▃▃▂▃▂▃▅▆▄█ |
+| 5 | <a href="https://github.com/KATT"><img src="https://avatars.githubusercontent.com/u/459267?s=48" width="24" height="24" alt=""></a> [KATT](https://github.com/KATT)<br><sub>Alex &#47; KATT</sub> | **353 <sub>22.4%</sub>** | ▂▂▃▂▁▃▂▃▂▅█▂ |
+| 6 | <a href="https://github.com/ErikBjare"><img src="https://avatars.githubusercontent.com/u/1405370?s=48" width="24" height="24" alt=""></a> [ErikBjare](https://github.com/ErikBjare)<br><sub>Erik Bjäreholt</sub> | **15 <sub>1.1%</sub>** | ▂▅▃▂▁▂▂▂▃▄▅█ |
+| 7 | <a href="https://github.com/ericmj"><img src="https://avatars.githubusercontent.com/u/316890?s=48" width="24" height="24" alt=""></a> [ericmj](https://github.com/ericmj)<br><sub>Eric Meadows-Jönsson</sub> | **6 <sub>0.4%</sub>** | ▁▂▃▃▂▃▂▃▅▆▄█ |
 
 </details>
 

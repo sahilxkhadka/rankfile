@@ -2,7 +2,7 @@
 
 101 ranked out of 63,952 developers who list Switzerland on GitHub. Entry needs about 666 followers. Updated 2026-12-25.
 
-9 of the 13 people checked so far published commits co-authored with Claude in the past year.
+10 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,8 +21,8 @@
 | 11 | <a href="https://github.com/andimarafioti"><img src="https://avatars.githubusercontent.com/u/9143109?s=48" width="24" height="24" alt=""></a> [andimarafioti](https://github.com/andimarafioti)<br><sub>Andrés Marafioti</sub> | **877** | 3,414 | 4d | +50% | 301 | 696 | unclear | ▁▄▄▃▃▄▃▅▄▆█▄ |
 | 12 | <a href="https://github.com/antonmedv"><img src="https://avatars.githubusercontent.com/u/141232?s=48" width="24" height="24" alt=""></a> [antonmedv](https://github.com/antonmedv)<br><sub>Anton Medvedev</sub> | **876** | 3,146 | 69d | +173% | 87 | 3,250 | 9 <sub>0.3%</sub> | ▂▂▂▃▂▂▃▂▃▄█▄ |
 | 13 | <a href="https://github.com/sandy081"><img src="https://avatars.githubusercontent.com/u/10746682?s=48" width="24" height="24" alt=""></a> [sandy081](https://github.com/sandy081)<br><sub>Sandeep Somavarapu</sub> | **876** | 4,004 | 0d | +24% | 833 | 1,319 | unclear | ▂▄▃▄▄▅▅▄▅▆█▂ |
-| 14 | <a href="https://github.com/ahojnnes"><img src="https://avatars.githubusercontent.com/u/134307?s=48" width="24" height="24" alt=""></a> [ahojnnes](https://github.com/ahojnnes)<br><sub>Johannes Schönberger</sub> | **869** | 1,826 | 19d | +79% | 575 | 3,543 | · | ▇▄▇▃▂▂▄▂▆▄▇█ |
-| 15 | <a href="https://github.com/FrancescoSaverioZuppichini"><img src="https://avatars.githubusercontent.com/u/15908060?s=48" width="24" height="24" alt=""></a> [FrancescoSaverioZuppichini](https://github.com/FrancescoSaverioZuppichini)<br><sub>Francesco Saverio Zuppichini</sub> | **865** | 2,151 | 39d | +218% | 41 | 1,315 | · | ▂▃▅▆▂▂▃▂▂▂▆█ |
+| 14 | <a href="https://github.com/ahojnnes"><img src="https://avatars.githubusercontent.com/u/134307?s=48" width="24" height="24" alt=""></a> [ahojnnes](https://github.com/ahojnnes)<br><sub>Johannes Schönberger</sub> | **869** | 1,826 | 19d | +79% | 575 | 3,543 | 0 | ▇▄▇▃▂▂▄▂▆▄▇█ |
+| 15 | <a href="https://github.com/FrancescoSaverioZuppichini"><img src="https://avatars.githubusercontent.com/u/15908060?s=48" width="24" height="24" alt=""></a> [FrancescoSaverioZuppichini](https://github.com/FrancescoSaverioZuppichini)<br><sub>Francesco Saverio Zuppichini</sub> | **865** | 2,151 | 39d | +218% | 41 | 1,315 | 361 <sub>7.5%</sub> | ▂▃▅▆▂▂▃▂▂▂▆█ |
 | 16 | <a href="https://github.com/Seldaek"><img src="https://avatars.githubusercontent.com/u/183678?s=48" width="24" height="24" alt=""></a> [Seldaek](https://github.com/Seldaek)<br><sub>Jordi Boggiano</sub> | **865** | 1,722 | 0d | +96% | 80 | 4,738 | · | ▃▃▄▄▄▅▄▂▆▅██ |
 | 17 | <a href="https://github.com/alan-agius4"><img src="https://avatars.githubusercontent.com/u/17563226?s=48" width="24" height="24" alt=""></a> [alan-agius4](https://github.com/alan-agius4)<br><sub>Alan Agius</sub> | **850** | 4,391 | 0d | -11% | 2,090 | 689 | · | ▂▄█▅▅▆▃▆▇▆▆▃ |
 | 18 | <a href="https://github.com/lszomoru"><img src="https://avatars.githubusercontent.com/u/3372902?s=48" width="24" height="24" alt=""></a> [lszomoru](https://github.com/lszomoru)<br><sub>Ladislau Szomoru</sub> | **849** | 4,847 | 26d | +112% | 1,707 | 875 | · | ▃▅▄▇▄▄▃▂▅▄█▄ |
@@ -152,11 +152,12 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/oetiker"><img src="https://avatars.githubusercontent.com/u/429279?s=48" width="24" height="24" alt=""></a> [oetiker](https://github.com/oetiker)<br><sub>Tobias Oetiker</sub> | **8,102 <sub>77.6%</sub>** | ▁▂▂▃▁▅▃▆▄██▄ |
 | 2 | <a href="https://github.com/JonnyBurger"><img src="https://avatars.githubusercontent.com/u/1629785?s=48" width="24" height="24" alt=""></a> [JonnyBurger](https://github.com/JonnyBurger)<br><sub>Jonny Burger</sub> | **3,795 <sub>6.6%</sub>** | ▄▇▅▃▆▆▄▄▇██▅ |
-| 3 | <a href="https://github.com/mafintosh"><img src="https://avatars.githubusercontent.com/u/376661?s=48" width="24" height="24" alt=""></a> [mafintosh](https://github.com/mafintosh)<br><sub>Mathias Buus</sub> | **250 <sub>15.2%</sub>** | ▂▄▆▄▆▄▃▄█▃▄▃ |
-| 4 | <a href="https://github.com/MrNeRF"><img src="https://avatars.githubusercontent.com/u/33876434?s=48" width="24" height="24" alt=""></a> [MrNeRF](https://github.com/MrNeRF)<br><sub>janusch</sub> | **62 <sub>0.5%</sub>** | ▂▂▂▂▁▂▁▃▄█▃▄ |
-| 5 | <a href="https://github.com/wcandillon"><img src="https://avatars.githubusercontent.com/u/306134?s=48" width="24" height="24" alt=""></a> [wcandillon](https://github.com/wcandillon)<br><sub>William Candillon</sub> | **49 <sub>5.7%</sub>** | ▃▅▄▃▂▄▄▃▄▆▆█ |
-| 6 | <a href="https://github.com/RicoSuter"><img src="https://avatars.githubusercontent.com/u/2603405?s=48" width="24" height="24" alt=""></a> [RicoSuter](https://github.com/RicoSuter)<br><sub>Rico Suter</sub> | **23 <sub>3.9%</sub>** | ▂▃▂▄▃▂▂▃▄▇█▅ |
-| 7 | <a href="https://github.com/antonmedv"><img src="https://avatars.githubusercontent.com/u/141232?s=48" width="24" height="24" alt=""></a> [antonmedv](https://github.com/antonmedv)<br><sub>Anton Medvedev</sub> | **9 <sub>0.3%</sub>** | ▂▂▂▃▂▂▃▂▃▄█▄ |
+| 3 | <a href="https://github.com/FrancescoSaverioZuppichini"><img src="https://avatars.githubusercontent.com/u/15908060?s=48" width="24" height="24" alt=""></a> [FrancescoSaverioZuppichini](https://github.com/FrancescoSaverioZuppichini)<br><sub>Francesco Saverio Zuppichini</sub> | **361 <sub>7.5%</sub>** | ▂▃▅▆▂▂▃▂▂▂▆█ |
+| 4 | <a href="https://github.com/mafintosh"><img src="https://avatars.githubusercontent.com/u/376661?s=48" width="24" height="24" alt=""></a> [mafintosh](https://github.com/mafintosh)<br><sub>Mathias Buus</sub> | **250 <sub>15.2%</sub>** | ▂▄▆▄▆▄▃▄█▃▄▃ |
+| 5 | <a href="https://github.com/MrNeRF"><img src="https://avatars.githubusercontent.com/u/33876434?s=48" width="24" height="24" alt=""></a> [MrNeRF](https://github.com/MrNeRF)<br><sub>janusch</sub> | **62 <sub>0.5%</sub>** | ▂▂▂▂▁▂▁▃▄█▃▄ |
+| 6 | <a href="https://github.com/wcandillon"><img src="https://avatars.githubusercontent.com/u/306134?s=48" width="24" height="24" alt=""></a> [wcandillon](https://github.com/wcandillon)<br><sub>William Candillon</sub> | **49 <sub>5.7%</sub>** | ▃▅▄▃▂▄▄▃▄▆▆█ |
+| 7 | <a href="https://github.com/RicoSuter"><img src="https://avatars.githubusercontent.com/u/2603405?s=48" width="24" height="24" alt=""></a> [RicoSuter](https://github.com/RicoSuter)<br><sub>Rico Suter</sub> | **23 <sub>3.9%</sub>** | ▂▃▂▄▃▂▂▃▄▇█▅ |
+| 8 | <a href="https://github.com/antonmedv"><img src="https://avatars.githubusercontent.com/u/141232?s=48" width="24" height="24" alt=""></a> [antonmedv](https://github.com/antonmedv)<br><sub>Anton Medvedev</sub> | **9 <sub>0.3%</sub>** | ▂▂▂▃▂▂▃▂▃▄█▄ |
 
 </details>
 

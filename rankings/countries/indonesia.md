@@ -2,7 +2,7 @@
 
 102 ranked out of 185,495 developers who list Indonesia on GitHub. Entry needs about 546 followers. Updated 2026-12-25.
 
-12 of the 15 people checked so far published commits co-authored with Claude in the past year.
+12 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/zuramai"><img src="https://avatars.githubusercontent.com/u/45036724?s=48" width="24" height="24" alt=""></a> [zuramai](https://github.com/zuramai)<br><sub>Saugi</sub> | **811** | 2,743 | 370d | +74% | 3 | 1,631 | 0 | ▄▅▄▄▄▅▃▃▄▆█▃ |
 | 14 | <a href="https://github.com/fdciabdul"><img src="https://avatars.githubusercontent.com/u/31664438?s=48" width="24" height="24" alt=""></a> [fdciabdul](https://github.com/fdciabdul)<br><sub>taqin</sub> | **810** | 1,909 | 95d | -12% | 2 | 642 | unclear | ▃▂▂▄▃▆▅█▇▇▆▅ |
 | 15 | <a href="https://github.com/gadingnst"><img src="https://avatars.githubusercontent.com/u/38345393?s=48" width="24" height="24" alt=""></a> [gadingnst](https://github.com/gadingnst)<br><sub>Gading Nasution</sub> | **804** | 2,975 | 38d | +211% | 37 | 565 | 59 <sub>2%</sub> | ▂▃▂▂▂▁▂▃▃▅█▆ |
-| 16 | <a href="https://github.com/ikhsan3adi"><img src="https://avatars.githubusercontent.com/u/93766033?s=48" width="24" height="24" alt=""></a> [ikhsan3adi](https://github.com/ikhsan3adi)<br><sub>Ikhsan Satriadi</sub> | **784** | 1,327 | 2d | +3% | 33 | 619 | · | ▃▅▂▂▅█▅▄▃▂▇▃ |
+| 16 | <a href="https://github.com/ikhsan3adi"><img src="https://avatars.githubusercontent.com/u/93766033?s=48" width="24" height="24" alt=""></a> [ikhsan3adi](https://github.com/ikhsan3adi)<br><sub>Ikhsan Satriadi</sub> | **784** | 1,327 | 2d | +3% | 33 | 619 | 0 | ▃▅▂▂▅█▅▄▃▂▇▃ |
 | 17 | <a href="https://github.com/endymuhardin"><img src="https://avatars.githubusercontent.com/u/324925?s=48" width="24" height="24" alt=""></a> [endymuhardin](https://github.com/endymuhardin)<br><sub>Endy Muhardin</sub> | **773** | 3,832 | 4d | +266% | 5 | 1,229 | · | ▇▅▅▃▃▃▃▂▂█▄▆ |
 | 18 | <a href="https://github.com/rizafahmi"><img src="https://avatars.githubusercontent.com/u/1147918?s=48" width="24" height="24" alt=""></a> [rizafahmi](https://github.com/rizafahmi)<br><sub>Riza Fahmi</sub> | **766** | 2,452 | 0d | -34% | 11 | 1,283 | · | ▂▇▄▁▃▄▃█▅▄▆▁ |
 | 19 | <a href="https://github.com/mhaidarhanif"><img src="https://avatars.githubusercontent.com/u/235584?s=48" width="24" height="24" alt=""></a> [mhaidarhanif](https://github.com/mhaidarhanif)<br><sub>Heyda Han</sub> | **752** | 493 | 4d | +5% | 1 | 1,701 | · | ▂▃▄▄▃▃▆▅▅▄█▅ |

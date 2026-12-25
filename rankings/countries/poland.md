@@ -2,7 +2,7 @@
 
 104 ranked out of 119,092 developers who list Poland on GitHub. Entry needs about 608 followers. Updated 2026-12-25.
 
-10 of the 14 people checked so far published commits co-authored with Claude in the past year.
+11 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/potiuk"><img src="https://avatars.githubusercontent.com/u/595491?s=48" width="24" height="24" alt=""></a> [potiuk](https://github.com/potiuk)<br><sub>Jarek Potiuk</sub> | **875** | 12,886 | 32d | +48% | 4,091 | 932 | 1,286 <sub>8.5%</sub> | ▂▂▃▅▅▅▅▄▆▅▆█ |
 | 13 | <a href="https://github.com/pivovarit"><img src="https://avatars.githubusercontent.com/u/2182533?s=48" width="24" height="24" alt=""></a> [pivovarit](https://github.com/pivovarit)<br><sub>Grzegorz Piwowarek</sub> | **874** | 2,942 | 5d | +3% | 689 | 680 | 0 | ▅▇█▇▅▅▄▄▅▃▆▃ |
 | 14 | <a href="https://github.com/EgorBo"><img src="https://avatars.githubusercontent.com/u/523221?s=48" width="24" height="24" alt=""></a> [EgorBo](https://github.com/EgorBo)<br><sub>Egor Bogatov</sub> | **873** | 1,962 | 23d | +11% | 519 | 894 | 0 | ▂▄▃▃▃▄▃▃█▆▅▅ |
-| 15 | <a href="https://github.com/mrholek"><img src="https://avatars.githubusercontent.com/u/3524167?s=48" width="24" height="24" alt=""></a> [mrholek](https://github.com/mrholek)<br><sub>Łukasz Holeczek</sub> | **871** | 2,901 | 54d | +60% | 0 | 1,116 | · | ▁▁▁▂▁▂▄▄▇▇▇█ |
+| 15 | <a href="https://github.com/mrholek"><img src="https://avatars.githubusercontent.com/u/3524167?s=48" width="24" height="24" alt=""></a> [mrholek](https://github.com/mrholek)<br><sub>Łukasz Holeczek</sub> | **871** | 2,901 | 54d | +60% | 0 | 1,116 | 2 <sub>0.2%</sub> | ▁▁▁▂▁▂▄▄▇▇▇█ |
 | 16 | <a href="https://github.com/pawurb"><img src="https://avatars.githubusercontent.com/u/1131944?s=48" width="24" height="24" alt=""></a> [pawurb](https://github.com/pawurb)<br><sub>Paweł Urbanek</sub> | **869** | 2,945 | 0d | +29% | 0 | 631 | · | ▄▆▄▃▂█▄▃▅▆▇▂ |
 | 17 | <a href="https://github.com/czlonkowski"><img src="https://avatars.githubusercontent.com/u/56956555?s=48" width="24" height="24" alt=""></a> [czlonkowski](https://github.com/czlonkowski)<br><sub>Romuald Członkowski</sub> | **867** | 1,528 | 34d | +22% | 9 | 1,274 | · | ▁▂▃▃▄▄▇▅▅▄▅█ |
 | 18 | <a href="https://github.com/qarmin"><img src="https://avatars.githubusercontent.com/u/41945903?s=48" width="24" height="24" alt=""></a> [qarmin](https://github.com/qarmin)<br><sub>Rafał Mikrut</sub> | **865** | 4,434 | 3d | +1,189% | 15 | 1,140 | · | ▁▂▁▁▁▁▁▁▁▃█▃ |
@@ -161,6 +161,7 @@
 | 6 | <a href="https://github.com/mrexodia"><img src="https://avatars.githubusercontent.com/u/2458265?s=48" width="24" height="24" alt=""></a> [mrexodia](https://github.com/mrexodia)<br><sub>Duncan Ogilvie</sub> | **14 <sub>0.1%</sub>** | ▅▄▃▅█▃▅▆▆▄▂█ |
 | 7 | <a href="https://github.com/josevalim"><img src="https://avatars.githubusercontent.com/u/9582?s=48" width="24" height="24" alt=""></a> [josevalim](https://github.com/josevalim)<br><sub>José Valim</sub> | **6 <sub>0.2%</sub>** | ▃▃▃▃▃▃▂▃▂▅█▇ |
 | 8 | <a href="https://github.com/satya164"><img src="https://avatars.githubusercontent.com/u/1174278?s=48" width="24" height="24" alt=""></a> [satya164](https://github.com/satya164)<br><sub>Satyajit Sahoo</sub> | **2 <sub>0.1%</sub>** | ▅█▇▅▅█▆▃▄▆▄█ |
+| 9 | <a href="https://github.com/mrholek"><img src="https://avatars.githubusercontent.com/u/3524167?s=48" width="24" height="24" alt=""></a> [mrholek](https://github.com/mrholek)<br><sub>Łukasz Holeczek</sub> | **2 <sub>0.2%</sub>** | ▁▁▁▂▁▂▄▄▇▇▇█ |
 
 </details>
 

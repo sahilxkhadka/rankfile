@@ -2,7 +2,7 @@
 
 101 ranked out of 1,991,158 developers who list United States on GitHub. Entry needs about 10,830 followers. Updated 2026-12-25.
 
-11 of the 14 people checked so far published commits co-authored with Claude in the past year.
+12 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/davidfowl"><img src="https://avatars.githubusercontent.com/u/95136?s=48" width="24" height="24" alt=""></a> [davidfowl](https://github.com/davidfowl)<br><sub>David Fowler</sub> | **946** | 3,626 | 118d | +1,699% | 849 | 14,485 | 391 <sub>16.3%</sub> | ▂▂▁▁▂▂▁▁▁▃█▄ |
 | 13 | <a href="https://github.com/bradfitz"><img src="https://avatars.githubusercontent.com/u/2621?s=48" width="24" height="24" alt=""></a> [bradfitz](https://github.com/bradfitz)<br><sub>Brad Fitzpatrick</sub> | **943** | 4,075 | 223d | +42% | 736 | 13,984 | unclear | ▂▃▅▅▃▅▅▄█▇▇█ |
 | 14 | <a href="https://github.com/geohot"><img src="https://avatars.githubusercontent.com/u/72895?s=48" width="24" height="24" alt=""></a> [geohot](https://github.com/geohot)<br><sub>George Hotz</sub> | **939** | 2,088 | 4d | +89% | 56 | 48,290 | 0 | ▃▄▃▄▂▃▃▃▃▆█▂ |
-| 15 | <a href="https://github.com/isaacs"><img src="https://avatars.githubusercontent.com/u/9287?s=48" width="24" height="24" alt=""></a> [isaacs](https://github.com/isaacs) | **938** | 3,086 | 6d | +481% | 307 | 16,371 | · | ▁▃▂▂▂▂▂▁▂▂██ |
+| 15 | <a href="https://github.com/isaacs"><img src="https://avatars.githubusercontent.com/u/9287?s=48" width="24" height="24" alt=""></a> [isaacs](https://github.com/isaacs) | **938** | 3,086 | 6d | +481% | 307 | 16,371 | 1,106 <sub>42.3%</sub> | ▁▃▂▂▂▂▂▁▂▂██ |
 | 16 | <a href="https://github.com/LeaVerou"><img src="https://avatars.githubusercontent.com/u/175836?s=48" width="24" height="24" alt=""></a> [LeaVerou](https://github.com/LeaVerou)<br><sub>Lea Verou</sub> | **937** | 2,666 | 0d | -28% | 486 | 16,318 | · | ▃█▅▄▃▆▅▂▃▃▃▂ |
 | 17 | <a href="https://github.com/wycats"><img src="https://avatars.githubusercontent.com/u/4?s=48" width="24" height="24" alt=""></a> [wycats](https://github.com/wycats)<br><sub>Yehuda Katz</sub> | **937** | 4,381 | 40d | +80% | 3 | 10,830 | · | ▁▁▁▂▂█▂▁▁▁▁▂ |
 | 18 | <a href="https://github.com/taylorotwell"><img src="https://avatars.githubusercontent.com/u/463230?s=48" width="24" height="24" alt=""></a> [taylorotwell](https://github.com/taylorotwell)<br><sub>Taylor Otwell</sub> | **936** | 8,319 | 5d | +315% | 8 | 36,849 | · | ▃▃▂▂▂▂▂▂▂▂█▂ |
@@ -152,10 +152,11 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/wesm"><img src="https://avatars.githubusercontent.com/u/329591?s=48" width="24" height="24" alt=""></a> [wesm](https://github.com/wesm)<br><sub>Wes McKinney</sub> | **3,776 <sub>41.7%</sub>** | ▂▃▂▂▂▂▃▃▂▃▃█ |
 | 2 | <a href="https://github.com/simonw"><img src="https://avatars.githubusercontent.com/u/9599?s=48" width="24" height="24" alt=""></a> [simonw](https://github.com/simonw)<br><sub>Simon Willison</sub> | **3,219 <sub>31.3%</sub>** | ▂▃▂▃▃█▃▂▃▂▅▃ |
-| 3 | <a href="https://github.com/davidfowl"><img src="https://avatars.githubusercontent.com/u/95136?s=48" width="24" height="24" alt=""></a> [davidfowl](https://github.com/davidfowl)<br><sub>David Fowler</sub> | **391 <sub>16.3%</sub>** | ▂▂▁▁▂▂▁▁▁▃█▄ |
-| 4 | <a href="https://github.com/kentcdodds"><img src="https://avatars.githubusercontent.com/u/1500684?s=48" width="24" height="24" alt=""></a> [kentcdodds](https://github.com/kentcdodds)<br><sub>Kent C. Dodds</sub> | **31 <sub>0.2%</sub>** | ▃▅▃▃▂▃▄▇▆█▆▄ |
-| 5 | <a href="https://github.com/hadley"><img src="https://avatars.githubusercontent.com/u/4196?s=48" width="24" height="24" alt=""></a> [hadley](https://github.com/hadley)<br><sub>Hadley Wickham</sub> | **27 <sub>0.9%</sub>** | ▅▄▆▅▄█▆▆▆▆▆▇ |
-| 6 | <a href="https://github.com/JakeWharton"><img src="https://avatars.githubusercontent.com/u/66577?s=48" width="24" height="24" alt=""></a> [JakeWharton](https://github.com/JakeWharton)<br><sub>Jake Wharton</sub> | **1 <sub>0.2%</sub>** | ▂▂▅▇▆▇▆▇█▅▇█ |
+| 3 | <a href="https://github.com/isaacs"><img src="https://avatars.githubusercontent.com/u/9287?s=48" width="24" height="24" alt=""></a> [isaacs](https://github.com/isaacs) | **1,106 <sub>42.3%</sub>** | ▁▃▂▂▂▂▂▁▂▂██ |
+| 4 | <a href="https://github.com/davidfowl"><img src="https://avatars.githubusercontent.com/u/95136?s=48" width="24" height="24" alt=""></a> [davidfowl](https://github.com/davidfowl)<br><sub>David Fowler</sub> | **391 <sub>16.3%</sub>** | ▂▂▁▁▂▂▁▁▁▃█▄ |
+| 5 | <a href="https://github.com/kentcdodds"><img src="https://avatars.githubusercontent.com/u/1500684?s=48" width="24" height="24" alt=""></a> [kentcdodds](https://github.com/kentcdodds)<br><sub>Kent C. Dodds</sub> | **31 <sub>0.2%</sub>** | ▃▅▃▃▂▃▄▇▆█▆▄ |
+| 6 | <a href="https://github.com/hadley"><img src="https://avatars.githubusercontent.com/u/4196?s=48" width="24" height="24" alt=""></a> [hadley](https://github.com/hadley)<br><sub>Hadley Wickham</sub> | **27 <sub>0.9%</sub>** | ▅▄▆▅▄█▆▆▆▆▆▇ |
+| 7 | <a href="https://github.com/JakeWharton"><img src="https://avatars.githubusercontent.com/u/66577?s=48" width="24" height="24" alt=""></a> [JakeWharton](https://github.com/JakeWharton)<br><sub>Jake Wharton</sub> | **1 <sub>0.2%</sub>** | ▂▂▅▇▆▇▆▇█▅▇█ |
 
 </details>
 

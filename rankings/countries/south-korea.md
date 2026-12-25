@@ -2,25 +2,27 @@
 
 101 ranked out of 118,919 developers who list South Korea on GitHub. Entry needs about 659 followers. Updated 2026-12-25.
 
+14 of the 15 people checked so far published commits co-authored with Claude in the past year.
+
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
 | # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-| 1 | <a href="https://github.com/Yeachan-Heo"><img src="https://avatars.githubusercontent.com/u/54757707?s=48" width="24" height="24" alt=""></a> [Yeachan-Heo](https://github.com/Yeachan-Heo)<br><sub>Bellman</sub> | **968** | 33,669 | 342d | +30% | 3,604 | 4,861 | · | ▁▃▅▆▃▄▄▅▄▄▄█ |
-| 2 | <a href="https://github.com/code-yeongyu"><img src="https://avatars.githubusercontent.com/u/11153873?s=48" width="24" height="24" alt=""></a> [code-yeongyu](https://github.com/code-yeongyu)<br><sub>YeonGyu-Kim</sub> | **966** | 83,510 | 285d | +216% | 917 | 4,431 | · | ▁▁▁▁▂▂▂▃▃▅█▅ |
-| 3 | <a href="https://github.com/devxoul"><img src="https://avatars.githubusercontent.com/u/931655?s=48" width="24" height="24" alt=""></a> [devxoul](https://github.com/devxoul)<br><sub>Jeon Suyeol</sub> | **954** | 13,847 | 358d | +106% | 21 | 4,041 | · | ▂▃▃▃▃▆▂▃▇▅██ |
-| 4 | <a href="https://github.com/hahwul"><img src="https://avatars.githubusercontent.com/u/13212227?s=48" width="24" height="24" alt=""></a> [hahwul](https://github.com/hahwul) | **953** | 33,720 | 370d | +124% | 1,101 | 3,162 | · | ▂▃▃▆▃▄▃▃▄▅▆█ |
-| 5 | <a href="https://github.com/utilForever"><img src="https://avatars.githubusercontent.com/u/5622661?s=48" width="24" height="24" alt=""></a> [utilForever](https://github.com/utilForever)<br><sub>Chris Ohk</sub> | **944** | 8,048 | 85d | -39% | 487 | 4,164 | · | ▁▂▂▅██▇▅▄▃▃▄ |
-| 6 | <a href="https://github.com/samchon"><img src="https://avatars.githubusercontent.com/u/13158709?s=48" width="24" height="24" alt=""></a> [samchon](https://github.com/samchon)<br><sub>Jeongho Nam</sub> | **943** | 26,852 | 257d | -53% | 806 | 2,245 | · | ▂▁▂▂▁▃▆▅█▂▃▅ |
-| 7 | <a href="https://github.com/lidge-jun"><img src="https://avatars.githubusercontent.com/u/243035832?s=48" width="24" height="24" alt=""></a> [lidge-jun](https://github.com/lidge-jun)<br><sub>JUN</sub> | **941** | 45,451 | 202d | +14% | 394 | 1,320 | · | ▁▁▁▂▂▄▄▅▆▄▄█ |
-| 8 | <a href="https://github.com/junhoyeo"><img src="https://avatars.githubusercontent.com/u/32605822?s=48" width="24" height="24" alt=""></a> [junhoyeo](https://github.com/junhoyeo)<br><sub>Junho Yeo</sub> | **937** | 11,556 | 173d | +78% | 338 | 1,688 | · | ▂▂▂▃▂▂▃▄▆▅▇█ |
-| 9 | <a href="https://github.com/dahlia"><img src="https://avatars.githubusercontent.com/u/12431?s=48" width="24" height="24" alt=""></a> [dahlia](https://github.com/dahlia)<br><sub>Hong Minhee &#40;洪 民憙&#41;</sub> | **933** | 19,507 | 12d | +5% | 548 | 1,380 | · | ▄▃███▇█▃▅█▇▂ |
-| 10 | <a href="https://github.com/kdy1"><img src="https://avatars.githubusercontent.com/u/29931815?s=48" width="24" height="24" alt=""></a> [kdy1](https://github.com/kdy1)<br><sub>Donny&#47;강동윤</sub> | **926** | 16,452 | 308d | +319% | 962 | 4,518 | · | ▂▃▃▃▃▃▂▂▃▇█▆ |
-| 11 | <a href="https://github.com/posquit0"><img src="https://avatars.githubusercontent.com/u/1484002?s=48" width="24" height="24" alt=""></a> [posquit0](https://github.com/posquit0)<br><sub>Byungjin Park &#40;Claud&#41;</sub> | **920** | 3,795 | 54d | +141% | 5 | 1,549 | · | ▂▃▂▂▁▂▂▄▄▅█▇ |
-| 12 | <a href="https://github.com/jundot"><img src="https://avatars.githubusercontent.com/u/64250138?s=48" width="24" height="24" alt=""></a> [jundot](https://github.com/jundot)<br><sub>Jun Kim</sub> | **917** | 4,353 | 12d | +118% | 1,043 | 950 | · | ▁▃▆▆▃▄▃▄▄▇█▆ |
-| 13 | <a href="https://github.com/youknowone"><img src="https://avatars.githubusercontent.com/u/69878?s=48" width="24" height="24" alt=""></a> [youknowone](https://github.com/youknowone)<br><sub>Jeong, YunWon</sub> | **914** | 16,489 | 27d | +16% | 2,199 | 660 | · | ▂▂▃█▃▂▃▄▄▄▄▄ |
-| 14 | <a href="https://github.com/Q00"><img src="https://avatars.githubusercontent.com/u/31264094?s=48" width="24" height="24" alt=""></a> [Q00](https://github.com/Q00) | **899** | 4,301 | 39d | +297% | 362 | 683 | · | ▁▁▂▁▂▂▂▃▂▂▅█ |
-| 15 | <a href="https://github.com/hyochan"><img src="https://avatars.githubusercontent.com/u/27461460?s=48" width="24" height="24" alt=""></a> [hyochan](https://github.com/hyochan)<br><sub>Hyo</sub> | **897** | 3,566 | 82d | +38% | 237 | 918 | · | ▅▄▂▄▂▂▃▄█▆▇█ |
+| 1 | <a href="https://github.com/Yeachan-Heo"><img src="https://avatars.githubusercontent.com/u/54757707?s=48" width="24" height="24" alt=""></a> [Yeachan-Heo](https://github.com/Yeachan-Heo)<br><sub>Bellman</sub> | **968** | 33,669 | 342d | +30% | 3,604 | 4,861 | unclear | ▁▃▅▆▃▄▄▅▄▄▄█ |
+| 2 | <a href="https://github.com/code-yeongyu"><img src="https://avatars.githubusercontent.com/u/11153873?s=48" width="24" height="24" alt=""></a> [code-yeongyu](https://github.com/code-yeongyu)<br><sub>YeonGyu-Kim</sub> | **966** | 83,510 | 285d | +216% | 917 | 4,431 | 5,943 <sub>1.8%</sub> | ▁▁▁▁▂▂▂▃▃▅█▅ |
+| 3 | <a href="https://github.com/devxoul"><img src="https://avatars.githubusercontent.com/u/931655?s=48" width="24" height="24" alt=""></a> [devxoul](https://github.com/devxoul)<br><sub>Jeon Suyeol</sub> | **954** | 13,847 | 358d | +106% | 21 | 4,041 | 3 | ▂▃▃▃▃▆▂▃▇▅██ |
+| 4 | <a href="https://github.com/hahwul"><img src="https://avatars.githubusercontent.com/u/13212227?s=48" width="24" height="24" alt=""></a> [hahwul](https://github.com/hahwul) | **953** | 33,720 | 370d | +124% | 1,101 | 3,162 | 69 <sub>0.3%</sub> | ▂▃▃▆▃▄▃▃▄▅▆█ |
+| 5 | <a href="https://github.com/utilForever"><img src="https://avatars.githubusercontent.com/u/5622661?s=48" width="24" height="24" alt=""></a> [utilForever](https://github.com/utilForever)<br><sub>Chris Ohk</sub> | **944** | 8,048 | 85d | -39% | 487 | 4,164 | 0 | ▁▂▂▅██▇▅▄▃▃▄ |
+| 6 | <a href="https://github.com/samchon"><img src="https://avatars.githubusercontent.com/u/13158709?s=48" width="24" height="24" alt=""></a> [samchon](https://github.com/samchon)<br><sub>Jeongho Nam</sub> | **943** | 26,852 | 257d | -53% | 806 | 2,245 | 4,045 <sub>41.4%</sub> | ▂▁▂▂▁▃▆▅█▂▃▅ |
+| 7 | <a href="https://github.com/lidge-jun"><img src="https://avatars.githubusercontent.com/u/243035832?s=48" width="24" height="24" alt=""></a> [lidge-jun](https://github.com/lidge-jun)<br><sub>JUN</sub> | **941** | 45,451 | 202d | +14% | 394 | 1,320 | 7,641 <sub>6.8%</sub> | ▁▁▁▂▂▄▄▅▆▄▄█ |
+| 8 | <a href="https://github.com/junhoyeo"><img src="https://avatars.githubusercontent.com/u/32605822?s=48" width="24" height="24" alt=""></a> [junhoyeo](https://github.com/junhoyeo)<br><sub>Junho Yeo</sub> | **937** | 11,556 | 173d | +78% | 338 | 1,688 | 6 | ▂▂▂▃▂▂▃▄▆▅▇█ |
+| 9 | <a href="https://github.com/dahlia"><img src="https://avatars.githubusercontent.com/u/12431?s=48" width="24" height="24" alt=""></a> [dahlia](https://github.com/dahlia)<br><sub>Hong Minhee &#40;洪 民憙&#41;</sub> | **933** | 19,507 | 12d | +5% | 548 | 1,380 | 1,987 <sub>12.1%</sub> | ▄▃███▇█▃▅█▇▂ |
+| 10 | <a href="https://github.com/kdy1"><img src="https://avatars.githubusercontent.com/u/29931815?s=48" width="24" height="24" alt=""></a> [kdy1](https://github.com/kdy1)<br><sub>Donny&#47;강동윤</sub> | **926** | 16,452 | 308d | +319% | 962 | 4,518 | 3,096 <sub>48.2%</sub> | ▂▃▃▃▃▃▂▂▃▇█▆ |
+| 11 | <a href="https://github.com/posquit0"><img src="https://avatars.githubusercontent.com/u/1484002?s=48" width="24" height="24" alt=""></a> [posquit0](https://github.com/posquit0)<br><sub>Byungjin Park &#40;Claud&#41;</sub> | **920** | 3,795 | 54d | +141% | 5 | 1,549 | 13 <sub>0.6%</sub> | ▂▃▂▂▁▂▂▄▄▅█▇ |
+| 12 | <a href="https://github.com/jundot"><img src="https://avatars.githubusercontent.com/u/64250138?s=48" width="24" height="24" alt=""></a> [jundot](https://github.com/jundot)<br><sub>Jun Kim</sub> | **917** | 4,353 | 12d | +118% | 1,043 | 950 | unclear | ▁▃▆▆▃▄▃▄▄▇█▆ |
+| 13 | <a href="https://github.com/youknowone"><img src="https://avatars.githubusercontent.com/u/69878?s=48" width="24" height="24" alt=""></a> [youknowone](https://github.com/youknowone)<br><sub>Jeong, YunWon</sub> | **914** | 16,489 | 27d | +16% | 2,199 | 660 | 40 <sub>0.5%</sub> | ▂▂▃█▃▂▃▄▄▄▄▄ |
+| 14 | <a href="https://github.com/Q00"><img src="https://avatars.githubusercontent.com/u/31264094?s=48" width="24" height="24" alt=""></a> [Q00](https://github.com/Q00) | **899** | 4,301 | 39d | +297% | 362 | 683 | 1,774 <sub>53%</sub> | ▁▁▂▁▂▂▂▃▂▂▅█ |
+| 15 | <a href="https://github.com/hyochan"><img src="https://avatars.githubusercontent.com/u/27461460?s=48" width="24" height="24" alt=""></a> [hyochan](https://github.com/hyochan)<br><sub>Hyo</sub> | **897** | 3,566 | 82d | +38% | 237 | 918 | 843 <sub>47.5%</sub> | ▅▄▂▄▂▂▃▄█▆▇█ |
 | 16 | <a href="https://github.com/revfactory"><img src="https://avatars.githubusercontent.com/u/2889542?s=48" width="24" height="24" alt=""></a> [revfactory](https://github.com/revfactory)<br><sub>Minho Hwang</sub> | **889** | 2,931 | 370d | +482% | 3 | 1,120 | · | ▁▂▂▂▂▂▂▁▁▁▃█ |
 | 17 | <a href="https://github.com/chrisryugj"><img src="https://avatars.githubusercontent.com/u/212630997?s=48" width="24" height="24" alt=""></a> [chrisryugj](https://github.com/chrisryugj)<br><sub>딴짓하는 류주임</sub> | **877** | 7,967 | 33d | +359% | 30 | 966 | · | ▂▁▃▄▁▂▃▁▁▄▃█ |
 | 18 | <a href="https://github.com/hmmhmmhm"><img src="https://avatars.githubusercontent.com/u/38493722?s=48" width="24" height="24" alt=""></a> [hmmhmmhm](https://github.com/hmmhmmhm)<br><sub>&#60;hmmhmmhm&#47;&#62;</sub> | **863** | 4,584 | 18d | -4% | 56 | 755 | · | ▃▄▃▅███▆▄▇▇▄ |
@@ -146,7 +148,18 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/lidge-jun"><img src="https://avatars.githubusercontent.com/u/243035832?s=48" width="24" height="24" alt=""></a> [lidge-jun](https://github.com/lidge-jun)<br><sub>JUN</sub> | **7,641 <sub>6.8%</sub>** | ▁▁▁▂▂▄▄▅▆▄▄█ |
+| 2 | <a href="https://github.com/code-yeongyu"><img src="https://avatars.githubusercontent.com/u/11153873?s=48" width="24" height="24" alt=""></a> [code-yeongyu](https://github.com/code-yeongyu)<br><sub>YeonGyu-Kim</sub> | **5,943 <sub>1.8%</sub>** | ▁▁▁▁▂▂▂▃▃▅█▅ |
+| 3 | <a href="https://github.com/samchon"><img src="https://avatars.githubusercontent.com/u/13158709?s=48" width="24" height="24" alt=""></a> [samchon](https://github.com/samchon)<br><sub>Jeongho Nam</sub> | **4,045 <sub>41.4%</sub>** | ▂▁▂▂▁▃▆▅█▂▃▅ |
+| 4 | <a href="https://github.com/kdy1"><img src="https://avatars.githubusercontent.com/u/29931815?s=48" width="24" height="24" alt=""></a> [kdy1](https://github.com/kdy1)<br><sub>Donny&#47;강동윤</sub> | **3,096 <sub>48.2%</sub>** | ▂▃▃▃▃▃▂▂▃▇█▆ |
+| 5 | <a href="https://github.com/dahlia"><img src="https://avatars.githubusercontent.com/u/12431?s=48" width="24" height="24" alt=""></a> [dahlia](https://github.com/dahlia)<br><sub>Hong Minhee &#40;洪 民憙&#41;</sub> | **1,987 <sub>12.1%</sub>** | ▄▃███▇█▃▅█▇▂ |
+| 6 | <a href="https://github.com/Q00"><img src="https://avatars.githubusercontent.com/u/31264094?s=48" width="24" height="24" alt=""></a> [Q00](https://github.com/Q00) | **1,774 <sub>53%</sub>** | ▁▁▂▁▂▂▂▃▂▂▅█ |
+| 7 | <a href="https://github.com/hyochan"><img src="https://avatars.githubusercontent.com/u/27461460?s=48" width="24" height="24" alt=""></a> [hyochan](https://github.com/hyochan)<br><sub>Hyo</sub> | **843 <sub>47.5%</sub>** | ▅▄▂▄▂▂▃▄█▆▇█ |
+| 8 | <a href="https://github.com/hahwul"><img src="https://avatars.githubusercontent.com/u/13212227?s=48" width="24" height="24" alt=""></a> [hahwul](https://github.com/hahwul) | **69 <sub>0.3%</sub>** | ▂▃▃▆▃▄▃▃▄▅▆█ |
+| 9 | <a href="https://github.com/youknowone"><img src="https://avatars.githubusercontent.com/u/69878?s=48" width="24" height="24" alt=""></a> [youknowone](https://github.com/youknowone)<br><sub>Jeong, YunWon</sub> | **40 <sub>0.5%</sub>** | ▂▂▃█▃▂▃▄▄▄▄▄ |
+| 10 | <a href="https://github.com/posquit0"><img src="https://avatars.githubusercontent.com/u/1484002?s=48" width="24" height="24" alt=""></a> [posquit0](https://github.com/posquit0)<br><sub>Byungjin Park &#40;Claud&#41;</sub> | **13 <sub>0.6%</sub>** | ▂▃▂▂▁▂▂▄▄▅█▇ |
 
 </details>
 

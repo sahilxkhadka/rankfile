@@ -2,7 +2,7 @@
 
 102 ranked out of 163,468 developers who list Australia on GitHub. Entry needs about 1,031 followers. Updated 2026-12-25.
 
-13 of the 15 people checked so far published commits co-authored with Claude in the past year.
+14 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/SamSaffron"><img src="https://avatars.githubusercontent.com/u/5213?s=48" width="24" height="24" alt=""></a> [SamSaffron](https://github.com/SamSaffron)<br><sub>Sam</sub> | **894** | 3,744 | 49d | +31% | 307 | 1,474 | 26 <sub>0.4%</sub> | ▅█▆▄▅▆▃▄█▄█▇ |
 | 14 | <a href="https://github.com/DonJayamanne"><img src="https://avatars.githubusercontent.com/u/1948812?s=48" width="24" height="24" alt=""></a> [DonJayamanne](https://github.com/DonJayamanne)<br><sub>Don Jayamanne</sub> | **887** | 3,278 | 0d | -52% | 1,170 | 2,157 | unclear | ▃█▆▇▄▅▄▅▂▂▂▃ |
 | 15 | <a href="https://github.com/freakboy3742"><img src="https://avatars.githubusercontent.com/u/37345?s=48" width="24" height="24" alt=""></a> [freakboy3742](https://github.com/freakboy3742)<br><sub>Russell Keith-Magee</sub> | **883** | 3,452 | 5d | -3% | 1,345 | 1,983 | 0 | ▂▄▆▅▅▆▆▅▇▅█▅ |
-| 16 | <a href="https://github.com/tridge"><img src="https://avatars.githubusercontent.com/u/831867?s=48" width="24" height="24" alt=""></a> [tridge](https://github.com/tridge)<br><sub>Andrew Tridgell</sub> | **883** | 5,008 | 5d | +32% | 673 | 1,404 | · | ▄▃▂▃▄▆▃▄██▇▅ |
+| 16 | <a href="https://github.com/tridge"><img src="https://avatars.githubusercontent.com/u/831867?s=48" width="24" height="24" alt=""></a> [tridge](https://github.com/tridge)<br><sub>Andrew Tridgell</sub> | **883** | 5,008 | 5d | +32% | 673 | 1,404 | 1,958 <sub>17.4%</sub> | ▄▃▂▃▄▆▃▄██▇▅ |
 | 17 | <a href="https://github.com/nnethercote"><img src="https://avatars.githubusercontent.com/u/1940286?s=48" width="24" height="24" alt=""></a> [nnethercote](https://github.com/nnethercote)<br><sub>Nicholas Nethercote 🌴 </sub> | **860** | 1,552 | 0d | -47% | 286 | 1,108 | · | ▃▇▇▇▄▄▆▇█▄▄▄ |
 | 18 | <a href="https://github.com/JayZeeDesign"><img src="https://avatars.githubusercontent.com/u/22532527?s=48" width="24" height="24" alt=""></a> [JayZeeDesign](https://github.com/JayZeeDesign)<br><sub>Jason Zhou</sub> | **858** | 2,491 | 124d | -45% | 29 | 1,515 | · | ▄▃▂▅▂▆▇▇█▅▄▄ |
 | 19 | <a href="https://github.com/loftwah"><img src="https://avatars.githubusercontent.com/u/19922556?s=48" width="24" height="24" alt=""></a> [loftwah](https://github.com/loftwah)<br><sub>Dean Lofts</sub> | **854** | 8,444 | 5d | +227% | 2 | 1,171 | · | ▁▁▁▁▁▁▁▁▅▆█▅ |
@@ -153,15 +153,16 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mnot"><img src="https://avatars.githubusercontent.com/u/74384?s=48" width="24" height="24" alt=""></a> [mnot](https://github.com/mnot)<br><sub>Mark Nottingham</sub> | **2,657 <sub>45.8%</sub>** | ▂▁▁▂▂▄▃▂▁▄▄█ |
 | 2 | <a href="https://github.com/thomasdavis"><img src="https://avatars.githubusercontent.com/u/416209?s=48" width="24" height="24" alt=""></a> [thomasdavis](https://github.com/thomasdavis)<br><sub>Thomas Davis</sub> | **1,993 <sub>44.1%</sub>** | ▄▄▄▂▃▄▄▄█▆▆▄ |
-| 3 | <a href="https://github.com/alecthomas"><img src="https://avatars.githubusercontent.com/u/41767?s=48" width="24" height="24" alt=""></a> [alecthomas](https://github.com/alecthomas)<br><sub>Alec Thomas</sub> | **815 <sub>48.9%</sub>** | ▂▅▃▅▃▄▅█▅▅▆▃ |
-| 4 | <a href="https://github.com/harlan-zw"><img src="https://avatars.githubusercontent.com/u/5326365?s=48" width="24" height="24" alt=""></a> [harlan-zw](https://github.com/harlan-zw)<br><sub>Harlan Wilton</sub> | **417 <sub>3.4%</sub>** | ▂▃▃▃▂▃▃▅▆▇▆█ |
-| 5 | <a href="https://github.com/jxom"><img src="https://avatars.githubusercontent.com/u/7336481?s=48" width="24" height="24" alt=""></a> [jxom](https://github.com/jxom) | **191 <sub>3%</sub>** | ▁▃▂▂▂▂▃▃▃▃█▇ |
-| 6 | <a href="https://github.com/davecheney"><img src="https://avatars.githubusercontent.com/u/7171?s=48" width="24" height="24" alt=""></a> [davecheney](https://github.com/davecheney)<br><sub>Dave Cheney</sub> | **92 <sub>7.6%</sub>** | ▃▄▄▄▂▂▃▃█▅▇▇ |
-| 7 | <a href="https://github.com/SamSaffron"><img src="https://avatars.githubusercontent.com/u/5213?s=48" width="24" height="24" alt=""></a> [SamSaffron](https://github.com/SamSaffron)<br><sub>Sam</sub> | **26 <sub>0.4%</sub>** | ▅█▆▄▅▆▃▄█▄█▇ |
-| 8 | <a href="https://github.com/jph00"><img src="https://avatars.githubusercontent.com/u/346999?s=48" width="24" height="24" alt=""></a> [jph00](https://github.com/jph00)<br><sub>Jeremy Howard</sub> | **19 <sub>0.2%</sub>** | ▂▃▂▃▂▂▄▄▅▂▅█ |
-| 9 | <a href="https://github.com/rstacruz"><img src="https://avatars.githubusercontent.com/u/74385?s=48" width="24" height="24" alt=""></a> [rstacruz](https://github.com/rstacruz)<br><sub>Rico Sta. Cruz</sub> | **3 <sub>0.3%</sub>** | ▄▃▂▃▃▄▄▄▃▄█▆ |
-| 10 | <a href="https://github.com/atomiks"><img src="https://avatars.githubusercontent.com/u/22450188?s=48" width="24" height="24" alt=""></a> [atomiks](https://github.com/atomiks) | **3 <sub>0.2%</sub>** | ▄▇▆▆▄▇█▆▄▆▂█ |
-| 11 | <a href="https://github.com/rvagg"><img src="https://avatars.githubusercontent.com/u/495647?s=48" width="24" height="24" alt=""></a> [rvagg](https://github.com/rvagg)<br><sub>Rod Vagg</sub> | **1 <sub>0.1%</sub>** | ▂▆▄▃▆▄▇▅▄▄█▅ |
+| 3 | <a href="https://github.com/tridge"><img src="https://avatars.githubusercontent.com/u/831867?s=48" width="24" height="24" alt=""></a> [tridge](https://github.com/tridge)<br><sub>Andrew Tridgell</sub> | **1,958 <sub>17.4%</sub>** | ▄▃▂▃▄▆▃▄██▇▅ |
+| 4 | <a href="https://github.com/alecthomas"><img src="https://avatars.githubusercontent.com/u/41767?s=48" width="24" height="24" alt=""></a> [alecthomas](https://github.com/alecthomas)<br><sub>Alec Thomas</sub> | **815 <sub>48.9%</sub>** | ▂▅▃▅▃▄▅█▅▅▆▃ |
+| 5 | <a href="https://github.com/harlan-zw"><img src="https://avatars.githubusercontent.com/u/5326365?s=48" width="24" height="24" alt=""></a> [harlan-zw](https://github.com/harlan-zw)<br><sub>Harlan Wilton</sub> | **417 <sub>3.4%</sub>** | ▂▃▃▃▂▃▃▅▆▇▆█ |
+| 6 | <a href="https://github.com/jxom"><img src="https://avatars.githubusercontent.com/u/7336481?s=48" width="24" height="24" alt=""></a> [jxom](https://github.com/jxom) | **191 <sub>3%</sub>** | ▁▃▂▂▂▂▃▃▃▃█▇ |
+| 7 | <a href="https://github.com/davecheney"><img src="https://avatars.githubusercontent.com/u/7171?s=48" width="24" height="24" alt=""></a> [davecheney](https://github.com/davecheney)<br><sub>Dave Cheney</sub> | **92 <sub>7.6%</sub>** | ▃▄▄▄▂▂▃▃█▅▇▇ |
+| 8 | <a href="https://github.com/SamSaffron"><img src="https://avatars.githubusercontent.com/u/5213?s=48" width="24" height="24" alt=""></a> [SamSaffron](https://github.com/SamSaffron)<br><sub>Sam</sub> | **26 <sub>0.4%</sub>** | ▅█▆▄▅▆▃▄█▄█▇ |
+| 9 | <a href="https://github.com/jph00"><img src="https://avatars.githubusercontent.com/u/346999?s=48" width="24" height="24" alt=""></a> [jph00](https://github.com/jph00)<br><sub>Jeremy Howard</sub> | **19 <sub>0.2%</sub>** | ▂▃▂▃▂▂▄▄▅▂▅█ |
+| 10 | <a href="https://github.com/rstacruz"><img src="https://avatars.githubusercontent.com/u/74385?s=48" width="24" height="24" alt=""></a> [rstacruz](https://github.com/rstacruz)<br><sub>Rico Sta. Cruz</sub> | **3 <sub>0.3%</sub>** | ▄▃▂▃▃▄▄▄▃▄█▆ |
+| 11 | <a href="https://github.com/atomiks"><img src="https://avatars.githubusercontent.com/u/22450188?s=48" width="24" height="24" alt=""></a> [atomiks](https://github.com/atomiks) | **3 <sub>0.2%</sub>** | ▄▇▆▆▄▇█▆▄▆▂█ |
+| 12 | <a href="https://github.com/rvagg"><img src="https://avatars.githubusercontent.com/u/495647?s=48" width="24" height="24" alt=""></a> [rvagg](https://github.com/rvagg)<br><sub>Rod Vagg</sub> | **1 <sub>0.1%</sub>** | ▂▆▄▃▆▄▇▅▄▄█▅ |
 
 </details>
 
