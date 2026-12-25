@@ -7,6 +7,10 @@ GitHub developers in 150 countries, ranked by how they work.
 
 [World boards](rankings/world/score.md) · [Countries](#countries) · [How ranking works](docs/method.md) · [Contributing](CONTRIBUTING.md)
 
+<img src="docs/images/home.jpg" alt="The Wander GitRank website: a dotted globe on yellow, under the headline Every commit comes from somewhere" width="100%">
+
+<img src="docs/images/board.jpg" alt="A split-flap board of the ten highest Wander Scores" width="32%"> <img src="docs/images/cabin.jpg" alt="A plane cabin where fuller seats mean more commits written with Claude" width="32%"> <img src="docs/images/passport.jpg" alt="A developer passport with a year ring, rank and stamps" width="32%">
+
 </div>
 
 Most GitHub rankings sort by one number, and automated commits win. Wander GitRank looks at steady days, code review, momentum and teamwork, and shows how much of someone's public work is co-authored with Claude.
