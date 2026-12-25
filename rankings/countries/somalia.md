@@ -2,7 +2,7 @@
 
 100 ranked out of 3,218 developers who list Somalia on GitHub. Entry needs about 29 followers. Updated 2026-12-25.
 
-2 of the 4 people checked so far published commits co-authored with Claude in the past year.
+2 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/omartood"><img src="https://avatars.githubusercontent.com/u/129175570?s=48" width="24" height="24" alt=""></a> [omartood](https://github.com/omartood)<br><sub>Omar Tood</sub> | **708** | 1,168 | 1d | -30% | 483 | 609 | 0 | ▁▅▃▂▁▂▂█▂▁▄▃ |
 | 3 | <a href="https://github.com/khalidhussein957"><img src="https://avatars.githubusercontent.com/u/54541944?s=48" width="24" height="24" alt=""></a> [khalidhussein957](https://github.com/khalidhussein957)<br><sub>khalid Hussein</sub> | **657** | 312 | 6d | -31% | 0 | 32 | 72 <sub>21.2%</sub> | ▁▂▁▂▃▅▆▃█▅▃▅ |
 | 4 | <a href="https://github.com/a4koshin"><img src="https://avatars.githubusercontent.com/u/136695592?s=48" width="24" height="24" alt=""></a> [a4koshin](https://github.com/a4koshin)<br><sub>Abdirahman Kooshin</sub> | **634** | 4,364 | 22d | +2% | 0 | 35 | 263 <sub>4.8%</sub> | ▃▂▁▂▂█▅▅▄▄▅▅ |
-| 5 | <a href="https://github.com/abdullahi4444"><img src="https://avatars.githubusercontent.com/u/173564581?s=48" width="24" height="24" alt=""></a> [abdullahi4444](https://github.com/abdullahi4444)<br><sub>Abdullahi Abdiweli Adam</sub> | **592** | 285 | 0d | +321% | 0 | 49 | · | ▁▂▂▂▂▂▃▂▁██▁ |
+| 5 | <a href="https://github.com/abdullahi4444"><img src="https://avatars.githubusercontent.com/u/173564581?s=48" width="24" height="24" alt=""></a> [abdullahi4444](https://github.com/abdullahi4444)<br><sub>Abdullahi Abdiweli Adam</sub> | **592** | 285 | 0d | +321% | 0 | 49 | 0 | ▁▂▂▂▂▂▃▂▁██▁ |
 | 6 | <a href="https://github.com/sadaqhassan"><img src="https://avatars.githubusercontent.com/u/190603625?s=48" width="24" height="24" alt=""></a> [sadaqhassan](https://github.com/sadaqhassan)<br><sub>Sadak Hassan Ahmed</sub> | **587** | 362 | 1d | -70% | 0 | 225 | · | ▅▆▇▆▅█▆▇█▅▁▁ |
 | 7 | <a href="https://github.com/mohaaosman"><img src="https://avatars.githubusercontent.com/u/21177710?s=48" width="24" height="24" alt=""></a> [mohaaosman](https://github.com/mohaaosman)<br><sub>Mohamed Osman</sub> | **577** | 92 | 29d | +44% | 0 | 36 | · | ▃▃▅▇▇▆▅▃▅█▆▄ |
 | 8 | <a href="https://github.com/hayle01"><img src="https://avatars.githubusercontent.com/u/136359097?s=48" width="24" height="24" alt=""></a> [hayle01](https://github.com/hayle01)<br><sub> Mohamed Abdirahim Mohamed</sub> | **537** | 519 | 0d | -42% | 0 | 34 | · | ▁▂▂▃▂▃▄█▄▃▄▄ |

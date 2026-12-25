@@ -2,7 +2,7 @@
 
 104 ranked out of 11,416 developers who list Jordan on GitHub. Entry needs about 66 followers. Updated 2026-12-25.
 
-3 of the 4 people checked so far published commits co-authored with Claude in the past year.
+4 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/MKAbuMattar"><img src="https://avatars.githubusercontent.com/u/18540082?s=48" width="24" height="24" alt=""></a> [MKAbuMattar](https://github.com/MKAbuMattar)<br><sub>Mohammad Abu Mattar</sub> | **839** | 11,808 | 6d | +164% | 10 | 93 | 0 | ▁▁▁▁▁▃▂▂▄▅▇█ |
 | 3 | <a href="https://github.com/AliOsm"><img src="https://avatars.githubusercontent.com/u/7662492?s=48" width="24" height="24" alt=""></a> [AliOsm](https://github.com/AliOsm)<br><sub>Ali Hamdi Ali Fadel</sub> | **837** | 3,248 | 153d | +163% | 14 | 478 | 1,045 <sub>42%</sub> | ▂▅▂▂▃▂▂▄▄███ |
 | 4 | <a href="https://github.com/aaronshaf"><img src="https://avatars.githubusercontent.com/u/122654?s=48" width="24" height="24" alt=""></a> [aaronshaf](https://github.com/aaronshaf)<br><sub>Aaron Shafovaloff</sub> | **834** | 2,781 | 215d | -35% | 1 | 261 | 1,217 <sub>39.1%</sub> | ▁▃▂▁▂▃▅▇█▄▄▆ |
-| 5 | <a href="https://github.com/abuaboud"><img src="https://avatars.githubusercontent.com/u/1812998?s=48" width="24" height="24" alt=""></a> [abuaboud](https://github.com/abuaboud)<br><sub>Mo AbuAboud</sub> | **817** | 1,556 | 13d | +91% | 347 | 512 | · | ▂▂▂▂▂▃▃▃▄▂█▆ |
+| 5 | <a href="https://github.com/abuaboud"><img src="https://avatars.githubusercontent.com/u/1812998?s=48" width="24" height="24" alt=""></a> [abuaboud](https://github.com/abuaboud)<br><sub>Mo AbuAboud</sub> | **817** | 1,556 | 13d | +91% | 347 | 512 | unclear | ▂▂▂▂▂▃▃▃▄▂█▆ |
 | 6 | <a href="https://github.com/DefinetlyNotAI"><img src="https://avatars.githubusercontent.com/u/150605201?s=48" width="24" height="24" alt=""></a> [DefinetlyNotAI](https://github.com/DefinetlyNotAI)<br><sub>Shahm Najeeb</sub> | **812** | 3,931 | 3d | +28% | 240 | 73 | · | ▃▂▅▃▄▂▁▂█▆▅▂ |
 | 7 | <a href="https://github.com/jaberjaber23"><img src="https://avatars.githubusercontent.com/u/103749727?s=48" width="24" height="24" alt=""></a> [jaberjaber23](https://github.com/jaberjaber23)<br><sub>Jaber Jaber</sub> | **747** | 1,097 | 14d | +371% | 52 | 469 | · | ▁▁▁▁▂▂▂▂▂▃██ |
 | 8 | <a href="https://github.com/MohammadShehadeh"><img src="https://avatars.githubusercontent.com/u/60213956?s=48" width="24" height="24" alt=""></a> [MohammadShehadeh](https://github.com/MohammadShehadeh)<br><sub>Mohammad Shehadeh</sub> | **733** | 589 | 7d | +46% | 2 | 117 | · | ▂▃▂▃▆▆▄▄▄▂▆█ |

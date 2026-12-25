@@ -2,7 +2,7 @@
 
 100 ranked out of 3,578 developers who list Yemen on GitHub. Entry needs about 36 followers. Updated 2026-12-25.
 
-0 of the 2 people checked so far published commits co-authored with Claude in the past year.
+1 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -10,8 +10,8 @@
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/hishamco"><img src="https://avatars.githubusercontent.com/u/3237266?s=48" width="24" height="24" alt=""></a> [hishamco](https://github.com/hishamco)<br><sub>Hisham Bin Ateya</sub> | **808** | 1,229 | 9d | +16% | 167 | 335 | 0 | ▃▂▄▆█▆▄▃▃▃▄▄ |
 | 2 | <a href="https://github.com/Ammar-1993"><img src="https://avatars.githubusercontent.com/u/91396720?s=48" width="24" height="24" alt=""></a> [Ammar-1993](https://github.com/Ammar-1993)<br><sub>Ammar Al-Najjar</sub> | **718** | 2,210 | 71d | -40% | 2 | 50 | 0 | ▆▂▂▅▆▅█▇▆▅▃▅ |
-| 3 | <a href="https://github.com/hetari"><img src="https://avatars.githubusercontent.com/u/108173819?s=48" width="24" height="24" alt=""></a> [hetari](https://github.com/hetari)<br><sub>Ebraheem Alhetari</sub> | **712** | 826 | 1d | +34% | 2 | 157 | · | ▇▅▄▅▄▄▄▄▇▆▆█ |
-| 4 | <a href="https://github.com/AhmedSaadi0"><img src="https://avatars.githubusercontent.com/u/68832470?s=48" width="24" height="24" alt=""></a> [AhmedSaadi0](https://github.com/AhmedSaadi0)<br><sub>Ahmed Alsaadi</sub> | **682** | 352 | 1d | +27% | 8 | 58 | · | ▆▆▃█▆▂▃▃▄▂▂▇ |
+| 3 | <a href="https://github.com/hetari"><img src="https://avatars.githubusercontent.com/u/108173819?s=48" width="24" height="24" alt=""></a> [hetari](https://github.com/hetari)<br><sub>Ebraheem Alhetari</sub> | **712** | 826 | 1d | +34% | 2 | 157 | 1 <sub>0.1%</sub> | ▇▅▄▅▄▄▄▄▇▆▆█ |
+| 4 | <a href="https://github.com/AhmedSaadi0"><img src="https://avatars.githubusercontent.com/u/68832470?s=48" width="24" height="24" alt=""></a> [AhmedSaadi0](https://github.com/AhmedSaadi0)<br><sub>Ahmed Alsaadi</sub> | **682** | 352 | 1d | +27% | 8 | 58 | 0 | ▆▆▃█▆▂▃▃▄▂▂▇ |
 | 5 | <a href="https://github.com/omaralalwi"><img src="https://avatars.githubusercontent.com/u/25439498?s=48" width="24" height="24" alt=""></a> [omaralalwi](https://github.com/omaralalwi)<br><sub>Omar Alalwi</sub> | **669** | 142 | 199d | +157% | 3 | 388 | · | ▁▂▂▂▂▃▂▄▃▄██ |
 | 6 | <a href="https://github.com/ahmed-aleryani"><img src="https://avatars.githubusercontent.com/u/14792877?s=48" width="24" height="24" alt=""></a> [ahmed-aleryani](https://github.com/ahmed-aleryani)<br><sub>Ahmed Aleryani</sub> | **660** | 307 | 6d | +420% | 2 | 62 | · | ▁▂▂▂▂▃▂▁▂▂▃█ |
 | 7 | <a href="https://github.com/WatheqAlshowaiter"><img src="https://avatars.githubusercontent.com/u/24838274?s=48" width="24" height="24" alt=""></a> [WatheqAlshowaiter](https://github.com/WatheqAlshowaiter)<br><sub>Watheq Alshowaiter</sub> | **652** | 194 | 12d | +121% | 1 | 409 | · | ▂▂▂▄▄▂▃▃▄▇█▅ |
@@ -147,7 +147,9 @@
 
 <details><summary>Claude co-pilots</summary>
 
-_Nobody on this board yet._
+| # | Developer | Claude co-pilots | Year |
+|--:|:--|--:|:--|
+| 1 | <a href="https://github.com/hetari"><img src="https://avatars.githubusercontent.com/u/108173819?s=48" width="24" height="24" alt=""></a> [hetari](https://github.com/hetari)<br><sub>Ebraheem Alhetari</sub> | **1 <sub>0.1%</sub>** | ▇▅▄▅▄▄▄▄▇▆▆█ |
 
 </details>
 

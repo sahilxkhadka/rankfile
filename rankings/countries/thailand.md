@@ -2,7 +2,7 @@
 
 102 ranked out of 40,619 developers who list Thailand on GitHub. Entry needs about 219 followers. Updated 2026-12-25.
 
-4 of the 4 people checked so far published commits co-authored with Claude in the past year.
+4 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/dtinth"><img src="https://avatars.githubusercontent.com/u/193136?s=48" width="24" height="24" alt=""></a> [dtinth](https://github.com/dtinth)<br><sub>Thai Pangsakulyanont</sub> | **873** | 3,847 | 370d | +108% | 60 | 2,158 | 766 <sub>25.5%</sub> | ▂▂▃▃▃▃▃▂▅▄▆█ |
 | 3 | <a href="https://github.com/nazt"><img src="https://avatars.githubusercontent.com/u/89108?s=48" width="24" height="24" alt=""></a> [nazt](https://github.com/nazt)<br><sub>Nat</sub> | **866** | 23,143 | 370d | -14% | 92 | 326 | 10,243 <sub>59.1%</sub> | ▃▄▅▅▅█▆▆▆▃▄█ |
 | 4 | <a href="https://github.com/bflatastic"><img src="https://avatars.githubusercontent.com/u/46063141?s=48" width="24" height="24" alt=""></a> [bflatastic](https://github.com/bflatastic)<br><sub>BFlat</sub> | **863** | 20,695 | 83d | +8,949% | 281 | 875 | unclear | ▁▁▁▁▁▁▁▁▁▆█▄ |
-| 5 | <a href="https://github.com/Aethersailor"><img src="https://avatars.githubusercontent.com/u/22260104?s=48" width="24" height="24" alt=""></a> [Aethersailor](https://github.com/Aethersailor) | **845** | 8,203 | 1d | -3% | 0 | 303 | · | ▄█▅▇▂▁▂▄▃▄▃▃ |
+| 5 | <a href="https://github.com/Aethersailor"><img src="https://avatars.githubusercontent.com/u/22260104?s=48" width="24" height="24" alt=""></a> [Aethersailor](https://github.com/Aethersailor) | **845** | 8,203 | 1d | -3% | 0 | 303 | 0 | ▄█▅▇▂▁▂▄▃▄▃▃ |
 | 6 | <a href="https://github.com/acoshift"><img src="https://avatars.githubusercontent.com/u/6111610?s=48" width="24" height="24" alt=""></a> [acoshift](https://github.com/acoshift)<br><sub>Thanatat Tamtan</sub> | **837** | 3,046 | 48d | -29% | 1 | 403 | · | ▁▁▁▁▂█▄▂▂▂▃▃ |
 | 7 | <a href="https://github.com/siriwatknp"><img src="https://avatars.githubusercontent.com/u/18292247?s=48" width="24" height="24" alt=""></a> [siriwatknp](https://github.com/siriwatknp)<br><sub>Siriwat K</sub> | **835** | 1,004 | 96d | +164% | 241 | 933 | · | ▆▄▅▄▄▄▂▂▄▅█▄ |
 | 8 | <a href="https://github.com/zacksiri"><img src="https://avatars.githubusercontent.com/u/134488?s=48" width="24" height="24" alt=""></a> [zacksiri](https://github.com/zacksiri)<br><sub>Zack Siri</sub> | **821** | 4,132 | 54d | +234% | 9 | 263 | · | ▂▂▂▂▂▂▁▂▄▅▅█ |

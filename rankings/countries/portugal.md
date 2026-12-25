@@ -2,7 +2,7 @@
 
 106 ranked out of 79,199 developers who list Portugal on GitHub. Entry needs about 484 followers. Updated 2026-12-25.
 
-4 of the 4 people checked so far published commits co-authored with Claude in the past year.
+5 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/Th0rgal"><img src="https://avatars.githubusercontent.com/u/41830259?s=48" width="24" height="24" alt=""></a> [Th0rgal](https://github.com/Th0rgal)<br><sub>Thomas Marchand</sub> | **920** | 32,747 | 221d | +103% | 191 | 684 | 1,588 <sub>6.8%</sub> | ▂▄▅▂▂▃▃▄▅▇██ |
 | 3 | <a href="https://github.com/nunomaduro"><img src="https://avatars.githubusercontent.com/u/5457236?s=48" width="24" height="24" alt=""></a> [nunomaduro](https://github.com/nunomaduro) | **915** | 3,985 | 17d | +96% | 14 | 9,566 | 110 <sub>1%</sub> | ▃▄▂▄▇▆▄▃▄▅█▅ |
 | 4 | <a href="https://github.com/pirapira"><img src="https://avatars.githubusercontent.com/u/44281?s=48" width="24" height="24" alt=""></a> [pirapira](https://github.com/pirapira)<br><sub>Yoichi Hirai</sub> | **914** | 88,957 | 59d | -15% | 295 | 820 | 12,748 <sub>11.5%</sub> | ▁▁▁▃▇█▃▃▇▆▄▂ |
-| 5 | <a href="https://github.com/daniel3303"><img src="https://avatars.githubusercontent.com/u/36623265?s=48" width="24" height="24" alt=""></a> [daniel3303](https://github.com/daniel3303)<br><sub>Daniel Oliveira</sub> | **902** | 16,223 | 365d | +132% | 14 | 581 | · | ▁▂▂▂▄█▂▂▂▃▃▃ |
+| 5 | <a href="https://github.com/daniel3303"><img src="https://avatars.githubusercontent.com/u/36623265?s=48" width="24" height="24" alt=""></a> [daniel3303](https://github.com/daniel3303)<br><sub>Daniel Oliveira</sub> | **902** | 16,223 | 365d | +132% | 14 | 581 | 32 <sub>0.2%</sub> | ▁▂▂▂▄█▂▂▂▃▃▃ |
 | 6 | <a href="https://github.com/rubenmarcus"><img src="https://avatars.githubusercontent.com/u/8454267?s=48" width="24" height="24" alt=""></a> [rubenmarcus](https://github.com/rubenmarcus)<br><sub>Ruben</sub> | **899** | 8,999 | 6d | +579% | 57 | 1,284 | · | ▁▁▁▁▁▁▁▂▃▄▇█ |
 | 7 | <a href="https://github.com/nelsonic"><img src="https://avatars.githubusercontent.com/u/194400?s=48" width="24" height="24" alt=""></a> [nelsonic](https://github.com/nelsonic)<br><sub>Nelson</sub> | **897** | 4,057 | 0d | -23% | 1,856 | 3,424 | · | ▂█▅▅▄▅▆▅▆▃▅▅ |
 | 8 | <a href="https://github.com/otaviojava"><img src="https://avatars.githubusercontent.com/u/863011?s=48" width="24" height="24" alt=""></a> [otaviojava](https://github.com/otaviojava)<br><sub>Otávio Santana</sub> | **885** | 11,243 | 8d | +45% | 230 | 1,322 | · | ▄▄▃▄▄▆▃▆▆▅█▇ |
@@ -158,6 +158,7 @@
 | 1 | <a href="https://github.com/pirapira"><img src="https://avatars.githubusercontent.com/u/44281?s=48" width="24" height="24" alt=""></a> [pirapira](https://github.com/pirapira)<br><sub>Yoichi Hirai</sub> | **12,748 <sub>11.5%</sub>** | ▁▁▁▃▇█▃▃▇▆▄▂ |
 | 2 | <a href="https://github.com/Th0rgal"><img src="https://avatars.githubusercontent.com/u/41830259?s=48" width="24" height="24" alt=""></a> [Th0rgal](https://github.com/Th0rgal)<br><sub>Thomas Marchand</sub> | **1,588 <sub>6.8%</sub>** | ▂▄▅▂▂▃▃▄▅▇██ |
 | 3 | <a href="https://github.com/nunomaduro"><img src="https://avatars.githubusercontent.com/u/5457236?s=48" width="24" height="24" alt=""></a> [nunomaduro](https://github.com/nunomaduro) | **110 <sub>1%</sub>** | ▃▄▂▄▇▆▄▃▄▅█▅ |
+| 4 | <a href="https://github.com/daniel3303"><img src="https://avatars.githubusercontent.com/u/36623265?s=48" width="24" height="24" alt=""></a> [daniel3303](https://github.com/daniel3303)<br><sub>Daniel Oliveira</sub> | **32 <sub>0.2%</sub>** | ▁▂▂▂▄█▂▂▂▃▃▃ |
 
 </details>
 

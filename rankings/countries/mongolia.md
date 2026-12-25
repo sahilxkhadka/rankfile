@@ -2,7 +2,7 @@
 
 100 ranked out of 2,585 developers who list Mongolia on GitHub. Entry needs about 20 followers. Updated 2026-12-25.
 
-3 of the 4 people checked so far published commits co-authored with Claude in the past year.
+4 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/sadespresso"><img src="https://avatars.githubusercontent.com/u/51638223?s=48" width="24" height="24" alt=""></a> [sadespresso](https://github.com/sadespresso)<br><sub>Батмэнд Ганбаатар</sub> | **701** | 1,192 | 14d | +202% | 7 | 26 | 23 <sub>1.9%</sub> | ▁▂▂▃▃▄▂▂▅▇█▆ |
 | 3 | <a href="https://github.com/khangaikhuu"><img src="https://avatars.githubusercontent.com/u/1220899?s=48" width="24" height="24" alt=""></a> [khangaikhuu](https://github.com/khangaikhuu) | **689** | 378 | 5d | -37% | 6 | 143 | 2 <sub>0.8%</sub> | ▂▂▂▁▂▅█▃▃▄▄▂ |
 | 4 | <a href="https://github.com/craftzbay"><img src="https://avatars.githubusercontent.com/u/37258996?s=48" width="24" height="24" alt=""></a> [craftzbay](https://github.com/craftzbay)<br><sub>Bayarsaikhan Otgonbayar</sub> | **680** | 2,311 | 19d | +451% | 1 | 67 | 24 <sub>1%</sub> | ▁▁▁▁▂▂▁▁▃▅█▇ |
-| 5 | <a href="https://github.com/themuuln"><img src="https://avatars.githubusercontent.com/u/75017829?s=48" width="24" height="24" alt=""></a> [themuuln](https://github.com/themuuln) | **672** | 1,620 | 370d | +16% | 0 | 41 | · | ▇█▇█▆▆▄▃▆▅▆▄ |
+| 5 | <a href="https://github.com/themuuln"><img src="https://avatars.githubusercontent.com/u/75017829?s=48" width="24" height="24" alt=""></a> [themuuln](https://github.com/themuuln) | **672** | 1,620 | 370d | +16% | 0 | 41 | 9 <sub>0.6%</sub> | ▇█▇█▆▆▄▃▆▅▆▄ |
 | 6 | <a href="https://github.com/ByamB4"><img src="https://avatars.githubusercontent.com/u/43212232?s=48" width="24" height="24" alt=""></a> [ByamB4](https://github.com/ByamB4)<br><sub>Byambadalai Sumiya</sub> | **671** | 125 | 370d | +33% | 1 | 230 | · | ▇█▇▁▁▁▁▁▁▁▂▁ |
 | 7 | <a href="https://github.com/orshih6"><img src="https://avatars.githubusercontent.com/u/34618353?s=48" width="24" height="24" alt=""></a> [orshih6](https://github.com/orshih6)<br><sub>Бат-Орших</sub> | **662** | 1,221 | 75d | +11% | 0 | 38 | · | ▁▁▁▁▁▂▂▅█▄▇▆ |
 | 8 | <a href="https://github.com/zolbooo"><img src="https://avatars.githubusercontent.com/u/33338165?s=48" width="24" height="24" alt=""></a> [zolbooo](https://github.com/zolbooo)<br><sub>Oleg</sub> | **656** | 1,808 | 33d | +339% | 0 | 111 | · | ▁▂▁▁▁▁▁▂▂▂▃█ |
@@ -151,7 +151,8 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/craftzbay"><img src="https://avatars.githubusercontent.com/u/37258996?s=48" width="24" height="24" alt=""></a> [craftzbay](https://github.com/craftzbay)<br><sub>Bayarsaikhan Otgonbayar</sub> | **24 <sub>1%</sub>** | ▁▁▁▁▂▂▁▁▃▅█▇ |
 | 2 | <a href="https://github.com/sadespresso"><img src="https://avatars.githubusercontent.com/u/51638223?s=48" width="24" height="24" alt=""></a> [sadespresso](https://github.com/sadespresso)<br><sub>Батмэнд Ганбаатар</sub> | **23 <sub>1.9%</sub>** | ▁▂▂▃▃▄▂▂▅▇█▆ |
-| 3 | <a href="https://github.com/khangaikhuu"><img src="https://avatars.githubusercontent.com/u/1220899?s=48" width="24" height="24" alt=""></a> [khangaikhuu](https://github.com/khangaikhuu) | **2 <sub>0.8%</sub>** | ▂▂▂▁▂▅█▃▃▄▄▂ |
+| 3 | <a href="https://github.com/themuuln"><img src="https://avatars.githubusercontent.com/u/75017829?s=48" width="24" height="24" alt=""></a> [themuuln](https://github.com/themuuln) | **9 <sub>0.6%</sub>** | ▇█▇█▆▆▄▃▆▅▆▄ |
+| 4 | <a href="https://github.com/khangaikhuu"><img src="https://avatars.githubusercontent.com/u/1220899?s=48" width="24" height="24" alt=""></a> [khangaikhuu](https://github.com/khangaikhuu) | **2 <sub>0.8%</sub>** | ▂▂▂▁▂▅█▃▃▄▄▂ |
 
 </details>
 

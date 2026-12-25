@@ -2,7 +2,7 @@
 
 100 ranked out of 4,975 developers who list Syria on GitHub. Entry needs about 24 followers. Updated 2026-12-25.
 
-2 of the 4 people checked so far published commits co-authored with Claude in the past year.
+3 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/amurru"><img src="https://avatars.githubusercontent.com/u/680105?s=48" width="24" height="24" alt=""></a> [amurru](https://github.com/amurru)<br><sub>Ammar Zerouk</sub> | **734** | 1,258 | 31d | +45% | 0 | 52 | 5 <sub>0.5%</sub> | ▁▄▃▄▄▅▆▃▅▆▅█ |
 | 3 | <a href="https://github.com/AhmadKharfan"><img src="https://avatars.githubusercontent.com/u/181328636?s=48" width="24" height="24" alt=""></a> [AhmadKharfan](https://github.com/AhmadKharfan)<br><sub>Ahmad Kharfan</sub> | **658** | 1,069 | 0d | -57% | 2 | 60 | 0 | ▁▃▄▆▂▄█▇▅▄▄▂ |
 | 4 | <a href="https://github.com/AmmarCodes"><img src="https://avatars.githubusercontent.com/u/351256?s=48" width="24" height="24" alt=""></a> [AmmarCodes](https://github.com/AmmarCodes)<br><sub>Ammar Alakkad</sub> | **638** | 540 | 1d | +65% | 6 | 102 | 0 | ▃█▆█▄▄▁▂▄▄▄▃ |
-| 5 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | · | ▂▂▂▁▂▂▂█▇▅▃▁ |
+| 5 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | 4 <sub>0.7%</sub> | ▂▂▂▁▂▂▂█▇▅▃▁ |
 | 6 | <a href="https://github.com/firasuke"><img src="https://avatars.githubusercontent.com/u/46160727?s=48" width="24" height="24" alt=""></a> [firasuke](https://github.com/firasuke)<br><sub>Firas Khana</sub> | **613** | 1,290 | 4d | +120% | 0 | 223 | · | ▆▅▆█▁▂▁▁▅▅█▂ |
 | 7 | <a href="https://github.com/Makihataima-Ken"><img src="https://avatars.githubusercontent.com/u/153117787?s=48" width="24" height="24" alt=""></a> [Makihataima-Ken](https://github.com/Makihataima-Ken)<br><sub>Ahmad Soud</sub> | **603** | 590 | 6d | +20% | 0 | 113 | · | ▂▂▁▁▂▄▂▄█▅▄▇ |
 | 8 | <a href="https://github.com/zaher"><img src="https://avatars.githubusercontent.com/u/287490?s=48" width="24" height="24" alt=""></a> [zaher](https://github.com/zaher)<br><sub>Zaher Dirkey</sub> | **603** | 1,356 | 0d | +96% | 0 | 96 | · | ▁▂▁▃▄▄▃▃▆▆█▆ |
@@ -151,6 +151,7 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/abdnh"><img src="https://avatars.githubusercontent.com/u/41397710?s=48" width="24" height="24" alt=""></a> [abdnh](https://github.com/abdnh)<br><sub>Abdo</sub> | **10 <sub>0.3%</sub>** | ▅▅▂▄▆▇▄▆▇▆█▃ |
 | 2 | <a href="https://github.com/amurru"><img src="https://avatars.githubusercontent.com/u/680105?s=48" width="24" height="24" alt=""></a> [amurru](https://github.com/amurru)<br><sub>Ammar Zerouk</sub> | **5 <sub>0.5%</sub>** | ▁▄▃▄▄▅▆▃▅▆▅█ |
+| 3 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **4 <sub>0.7%</sub>** | ▂▂▂▁▂▂▂█▇▅▃▁ |
 
 </details>
 

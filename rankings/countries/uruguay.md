@@ -2,7 +2,7 @@
 
 102 ranked out of 12,721 developers who list Uruguay on GitHub. Entry needs about 68 followers. Updated 2026-12-25.
 
-3 of the 3 people checked so far published commits co-authored with Claude in the past year.
+4 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -11,7 +11,7 @@
 | 1 | <a href="https://github.com/daedalus"><img src="https://avatars.githubusercontent.com/u/115175?s=48" width="24" height="24" alt=""></a> [daedalus](https://github.com/daedalus)<br><sub>Darío Clavijo</sub> | **871** | 8,427 | 26d | +58% | 12 | 395 | 10 <sub>0.2%</sub> | ▁▂▃▇▇▆▄▄▅▄▇█ |
 | 2 | <a href="https://github.com/matiaszanolli"><img src="https://avatars.githubusercontent.com/u/2379093?s=48" width="24" height="24" alt=""></a> [matiaszanolli](https://github.com/matiaszanolli)<br><sub>Matias Zanolli</sub> | **863** | 26,196 | 5d | -12% | 2 | 74 | 3,510 <sub>22%</sub> | ▃▄▅▆▃▅▅▆█▆▇▃ |
 | 3 | <a href="https://github.com/dcadenas"><img src="https://avatars.githubusercontent.com/u/18184?s=48" width="24" height="24" alt=""></a> [dcadenas](https://github.com/dcadenas)<br><sub>Daniel Cadenas</sub> | **861** | 6,734 | 187d | -31% | 1,945 | 122 | 9 <sub>0.6%</sub> | ▁▂▃█▄▃▅▇▆▃▅▅ |
-| 4 | <a href="https://github.com/davidmonterocrespo24"><img src="https://avatars.githubusercontent.com/u/47928504?s=48" width="24" height="24" alt=""></a> [davidmonterocrespo24](https://github.com/davidmonterocrespo24)<br><sub>David Montero Crespo</sub> | **846** | 5,148 | 9d | +2% | 0 | 194 | · | ▄▂▄▄▅▆▂▇█▄▆█ |
+| 4 | <a href="https://github.com/davidmonterocrespo24"><img src="https://avatars.githubusercontent.com/u/47928504?s=48" width="24" height="24" alt=""></a> [davidmonterocrespo24](https://github.com/davidmonterocrespo24)<br><sub>David Montero Crespo</sub> | **846** | 5,148 | 9d | +2% | 0 | 194 | unclear | ▄▂▄▄▅▆▂▇█▄▆█ |
 | 5 | <a href="https://github.com/emiliano-go"><img src="https://avatars.githubusercontent.com/u/104856039?s=48" width="24" height="24" alt=""></a> [emiliano-go](https://github.com/emiliano-go)<br><sub>Emiliano G.O.</sub> | **840** | 11,477 | 0d | +53% | 16 | 97 | · | ▂▂▂▃▂▃▃▃▇▅▅█ |
 | 6 | <a href="https://github.com/itaybre"><img src="https://avatars.githubusercontent.com/u/860036?s=48" width="24" height="24" alt=""></a> [itaybre](https://github.com/itaybre)<br><sub>Itay Brenner</sub> | **838** | 1,871 | 5d | +64% | 712 | 140 | · | ▂▄▃▄▃▃▃▄▆▄██ |
 | 7 | <a href="https://github.com/diegomura"><img src="https://avatars.githubusercontent.com/u/5600341?s=48" width="24" height="24" alt=""></a> [diegomura](https://github.com/diegomura)<br><sub>Diego Muracciole</sub> | **815** | 448 | 11d | +49% | 55 | 1,773 | · | ▂▃▂▃▂▅▅▄▃▃█▆ |

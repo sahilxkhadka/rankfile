@@ -2,7 +2,7 @@
 
 100 ranked out of 544 developers who list South Sudan on GitHub. Entry needs about 2 followers. Updated 2026-12-25.
 
-1 of the 4 people checked so far published commits co-authored with Claude in the past year.
+1 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/Agaba-derrick"><img src="https://avatars.githubusercontent.com/u/79217378?s=48" width="24" height="24" alt=""></a> [Agaba-derrick](https://github.com/Agaba-derrick)<br><sub>Agaba Derrick </sub> | **578** | 528 | 0d | +19% | 57 | 34 | 0 | ▂█▅▄▄▄▃▂▄▂▆▃ |
 | 3 | <a href="https://github.com/WANI12"><img src="https://avatars.githubusercontent.com/u/26743344?s=48" width="24" height="24" alt=""></a> [WANI12](https://github.com/WANI12)<br><sub>wani geoffrey</sub> | **531** | 490 | 0d | +2% | 2 | 11 | 0 | ▁▄▄▇██▅▄▅▃▆▅ |
 | 4 | <a href="https://github.com/davelee001"><img src="https://avatars.githubusercontent.com/u/209218865?s=48" width="24" height="24" alt=""></a> [davelee001](https://github.com/davelee001)<br><sub>David Leek</sub> | **490** | 5,796 | 0d | -38% | 0 | 8 | 0 | ▂▃▂▂▁▁▆▆▆█▃▁ |
-| 5 | <a href="https://github.com/puoch1of1"><img src="https://avatars.githubusercontent.com/u/136756243?s=48" width="24" height="24" alt=""></a> [puoch1of1](https://github.com/puoch1of1)<br><sub>Puoch Mabor Makuei </sub> | **463** | 561 | 0d | 0% | 4 | 8 | · | ▂▆█▆▁▁▁▁▁▁▁▁ |
+| 5 | <a href="https://github.com/puoch1of1"><img src="https://avatars.githubusercontent.com/u/136756243?s=48" width="24" height="24" alt=""></a> [puoch1of1](https://github.com/puoch1of1)<br><sub>Puoch Mabor Makuei </sub> | **463** | 561 | 0d | 0% | 4 | 8 | 0 | ▂▆█▆▁▁▁▁▁▁▁▁ |
 | 6 | <a href="https://github.com/Konson22"><img src="https://avatars.githubusercontent.com/u/76453981?s=48" width="24" height="24" alt=""></a> [Konson22](https://github.com/Konson22)<br><sub>Kon Akech</sub> | **456** | 205 | 0d | -41% | 0 | 20 | · | ▂▃▂▃▃▄▅▇█▇▃▂ |
 | 7 | <a href="https://github.com/stephen-morlex"><img src="https://avatars.githubusercontent.com/u/27579780?s=48" width="24" height="24" alt=""></a> [stephen-morlex](https://github.com/stephen-morlex)<br><sub>Stephen Victor</sub> | **408** | 591 | 0d | -15% | 0 | 25 | · | ▁▁▁▁▁▁▁▁█▅▂▂ |
 | 8 | <a href="https://github.com/jameswol-ai"><img src="https://avatars.githubusercontent.com/u/207107002?s=48" width="24" height="24" alt=""></a> [jameswol-ai](https://github.com/jameswol-ai)<br><sub>James Wol</sub> | **402** | 5,210 | 0d | -99% | 0 | 5 | · | ▁▁▁▃▄▂▆█▆▁▁▁ |

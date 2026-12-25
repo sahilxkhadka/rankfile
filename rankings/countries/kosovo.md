@@ -2,7 +2,7 @@
 
 100 ranked out of 2,010 developers who list Kosovo on GitHub. Entry needs about 18 followers. Updated 2026-12-25.
 
-4 of the 5 people checked so far published commits co-authored with Claude in the past year.
+4 of the 6 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/vigan-abd"><img src="https://avatars.githubusercontent.com/u/20401969?s=48" width="24" height="24" alt=""></a> [vigan-abd](https://github.com/vigan-abd)<br><sub>Vigan Abdurrahmani</sub> | **702** | 1,743 | 0d | +30% | 825 | 43 | 1 <sub>0.1%</sub> | ▁▂▃▃▄▃▃▅▅▅█▄ |
 | 3 | <a href="https://github.com/kujtimiihoxha"><img src="https://avatars.githubusercontent.com/u/14311743?s=48" width="24" height="24" alt=""></a> [kujtimiihoxha](https://github.com/kujtimiihoxha)<br><sub>Kujtim Hoxha</sub> | **686** | 251 | 3d | +9% | 50 | 598 | unclear | ▂▂▁▁▂▂▄▄█▅▇▆ |
 | 4 | <a href="https://github.com/gentritabazi"><img src="https://avatars.githubusercontent.com/u/35135482?s=48" width="24" height="24" alt=""></a> [gentritabazi](https://github.com/gentritabazi)<br><sub>Gentrit Abazi</sub> | **647** | 138 | 10d | +73% | 5 | 73 | 0 | ▂▄▄▅▄▅▄▄▅▇█▅ |
-| 5 | <a href="https://github.com/omermaksutii"><img src="https://avatars.githubusercontent.com/u/48365784?s=48" width="24" height="24" alt=""></a> [omermaksutii](https://github.com/omermaksutii)<br><sub>Omer Maksuti</sub> | **641** | 381 | 83d | +362% | 0 | 42 | · | ▁▂▁▁▁▂▂▂▃▅▇█ |
+| 5 | <a href="https://github.com/omermaksutii"><img src="https://avatars.githubusercontent.com/u/48365784?s=48" width="24" height="24" alt=""></a> [omermaksutii](https://github.com/omermaksutii)<br><sub>Omer Maksuti</sub> | **641** | 381 | 83d | +362% | 0 | 42 | 0 | ▁▂▁▁▁▂▂▂▃▅▇█ |
 | 6 | <a href="https://github.com/gashiartim"><img src="https://avatars.githubusercontent.com/u/73635267?s=48" width="24" height="24" alt=""></a> [gashiartim](https://github.com/gashiartim)<br><sub>Artim Gashi</sub> | **625** | 233 | 15d | +154% | 0 | 24 | · | ▂▁▁▂▂▂▃▃▂▁█▇ |
 | 7 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | 4 <sub>0.7%</sub> | ▂▂▂▁▂▂▂█▇▅▃▁ |
 | 8 | <a href="https://github.com/armendu"><img src="https://avatars.githubusercontent.com/u/23643036?s=48" width="24" height="24" alt=""></a> [armendu](https://github.com/armendu)<br><sub>Armend Ukëhaxhaj</sub> | **614** | 407 | 2d | +326% | 0 | 54 | · | ▁▂▁▁▂▂▂▁▂▅█▁ |

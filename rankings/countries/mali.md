@@ -2,7 +2,7 @@
 
 100 ranked out of 823 developers who list Mali on GitHub. Entry needs about 6 followers. Updated 2026-12-25.
 
-1 of the 4 people checked so far published commits co-authored with Claude in the past year.
+2 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/rgaudin"><img src="https://avatars.githubusercontent.com/u/57929?s=48" width="24" height="24" alt=""></a> [rgaudin](https://github.com/rgaudin) | **708** | 1,219 | 0d | +55% | 84 | 131 | 0 | ▄▄▄▆▆█▁▃▆▄▇▅ |
 | 3 | <a href="https://github.com/sudoping01"><img src="https://avatars.githubusercontent.com/u/84201601?s=48" width="24" height="24" alt=""></a> [sudoping01](https://github.com/sudoping01)<br><sub>sed</sub> | **706** | 1,507 | 4d | -25% | 15 | 42 | 0 | ▃▂▂▂▄▅▅▇▆▄▃█ |
 | 4 | <a href="https://github.com/Abbv75"><img src="https://avatars.githubusercontent.com/u/69138625?s=48" width="24" height="24" alt=""></a> [Abbv75](https://github.com/Abbv75)<br><sub>Younouss Boré </sub> | **627** | 439 | 1d | -34% | 0 | 12 | 0 | ▃▆▆█▄▆▅▅▄▄▄▂ |
-| 5 | <a href="https://github.com/MFOF7310"><img src="https://avatars.githubusercontent.com/u/177466279?s=48" width="24" height="24" alt=""></a> [MFOF7310](https://github.com/MFOF7310)<br><sub>MFOFANA</sub> | **624** | 4,723 | 20d | -64% | 0 | 8 | · | ▁▁▅▇▂█▆▄▅▃▂▂ |
+| 5 | <a href="https://github.com/MFOF7310"><img src="https://avatars.githubusercontent.com/u/177466279?s=48" width="24" height="24" alt=""></a> [MFOF7310](https://github.com/MFOF7310)<br><sub>MFOFANA</sub> | **624** | 4,723 | 20d | -64% | 0 | 8 | 136 <sub>3.2%</sub> | ▁▁▅▇▂█▆▄▅▃▂▂ |
 | 6 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | · | ▂▂▂▁▂▂▂█▇▅▃▁ |
 | 7 | <a href="https://github.com/koneke55"><img src="https://avatars.githubusercontent.com/u/139575233?s=48" width="24" height="24" alt=""></a> [koneke55](https://github.com/koneke55)<br><sub>कोनेके</sub> | **542** | 5,947 | 0d | -97% | 2 | 21 | · | ▁▁▁▁▃█▇▂▂▁▁▁ |
 | 8 | <a href="https://github.com/yacouba01"><img src="https://avatars.githubusercontent.com/u/77977689?s=48" width="24" height="24" alt=""></a> [yacouba01](https://github.com/yacouba01)<br><sub>Yacouba Doumbia</sub> | **535** | 50 | 5d | +16% | 0 | 23 | · | ▃▄▃▃▃▃▆▅▅▅█▄ |
@@ -150,6 +150,7 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Dioman-Keita"><img src="https://avatars.githubusercontent.com/u/179656446?s=48" width="24" height="24" alt=""></a> [Dioman-Keita](https://github.com/Dioman-Keita)<br><sub>Dioman Keïta</sub> | **231 <sub>18.2%</sub>** | ▃▅▄▂▅█▄▃▂▃▄▃ |
+| 2 | <a href="https://github.com/MFOF7310"><img src="https://avatars.githubusercontent.com/u/177466279?s=48" width="24" height="24" alt=""></a> [MFOF7310](https://github.com/MFOF7310)<br><sub>MFOFANA</sub> | **136 <sub>3.2%</sub>** | ▁▁▅▇▂█▆▄▅▃▂▂ |
 
 </details>
 

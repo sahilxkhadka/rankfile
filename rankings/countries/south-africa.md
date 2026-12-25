@@ -2,7 +2,7 @@
 
 102 ranked out of 58,789 developers who list South Africa on GitHub. Entry needs about 189 followers. Updated 2026-12-25.
 
-4 of the 4 people checked so far published commits co-authored with Claude in the past year.
+5 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/schalkneethling"><img src="https://avatars.githubusercontent.com/u/10350960?s=48" width="24" height="24" alt=""></a> [schalkneethling](https://github.com/schalkneethling)<br><sub>Schalk Neethling</sub> | **879** | 9,469 | 90d | +100% | 37 | 407 | 2,198 <sub>36.7%</sub> | ▁▁▂▂▂▃▃▄▃▄█▅ |
 | 3 | <a href="https://github.com/peterp"><img src="https://avatars.githubusercontent.com/u/44849?s=48" width="24" height="24" alt=""></a> [peterp](https://github.com/peterp)<br><sub>Peter Pistorius</sub> | **876** | 4,288 | 10d | +86% | 17 | 637 | 176 <sub>7.5%</sub> | ▂▂▆██▇▂▂▄▃▃▅ |
 | 4 | <a href="https://github.com/rebelchris"><img src="https://avatars.githubusercontent.com/u/554874?s=48" width="24" height="24" alt=""></a> [rebelchris](https://github.com/rebelchris)<br><sub>Chris Bongers</sub> | **838** | 1,869 | 3d | +54% | 284 | 891 | 218 <sub>27.1%</sub> | ▃█▅▃▂▂▂▂▄▄▅▂ |
-| 5 | <a href="https://github.com/alexmojaki"><img src="https://avatars.githubusercontent.com/u/3627481?s=48" width="24" height="24" alt=""></a> [alexmojaki](https://github.com/alexmojaki)<br><sub>Alex Hall</sub> | **824** | 1,357 | 0d | +61% | 291 | 961 | · | ▂█▆▂▃▄▂▂▂▂▄▂ |
+| 5 | <a href="https://github.com/alexmojaki"><img src="https://avatars.githubusercontent.com/u/3627481?s=48" width="24" height="24" alt=""></a> [alexmojaki](https://github.com/alexmojaki)<br><sub>Alex Hall</sub> | **824** | 1,357 | 0d | +61% | 291 | 961 | 87 <sub>7%</sub> | ▂█▆▂▃▄▂▂▂▂▄▂ |
 | 6 | <a href="https://github.com/fluffypony"><img src="https://avatars.githubusercontent.com/u/1944293?s=48" width="24" height="24" alt=""></a> [fluffypony](https://github.com/fluffypony)<br><sub>Riccardo Spagni</sub> | **810** | 28,511 | 4d | +279% | 0 | 1,539 | · | ▁▂▂▁▁▁▁▁▄▅█▅ |
 | 7 | <a href="https://github.com/keegancsmith"><img src="https://avatars.githubusercontent.com/u/187831?s=48" width="24" height="24" alt=""></a> [keegancsmith](https://github.com/keegancsmith)<br><sub>Keegan Carruthers-Smith</sub> | **802** | 926 | 5d | +5% | 272 | 334 | · | ▂▃▄▄▄▄▅▅▆▄█▄ |
 | 8 | <a href="https://github.com/tiaanduplessis"><img src="https://avatars.githubusercontent.com/u/18066992?s=48" width="24" height="24" alt=""></a> [tiaanduplessis](https://github.com/tiaanduplessis)<br><sub>Tiaan</sub> | **792** | 849 | 96d | +140% | 1 | 289 | · | ▁▂▂▂▂▃▄▃▃▆█▇ |
@@ -154,7 +154,8 @@
 | 1 | <a href="https://github.com/schalkneethling"><img src="https://avatars.githubusercontent.com/u/10350960?s=48" width="24" height="24" alt=""></a> [schalkneethling](https://github.com/schalkneethling)<br><sub>Schalk Neethling</sub> | **2,198 <sub>36.7%</sub>** | ▁▁▂▂▂▃▃▄▃▄█▅ |
 | 2 | <a href="https://github.com/rebelchris"><img src="https://avatars.githubusercontent.com/u/554874?s=48" width="24" height="24" alt=""></a> [rebelchris](https://github.com/rebelchris)<br><sub>Chris Bongers</sub> | **218 <sub>27.1%</sub>** | ▃█▅▃▂▂▂▂▄▄▅▂ |
 | 3 | <a href="https://github.com/peterp"><img src="https://avatars.githubusercontent.com/u/44849?s=48" width="24" height="24" alt=""></a> [peterp](https://github.com/peterp)<br><sub>Peter Pistorius</sub> | **176 <sub>7.5%</sub>** | ▂▂▆██▇▂▂▄▃▃▅ |
-| 4 | <a href="https://github.com/mattleibow"><img src="https://avatars.githubusercontent.com/u/1096616?s=48" width="24" height="24" alt=""></a> [mattleibow](https://github.com/mattleibow)<br><sub>Matthew Leibowitz</sub> | **9 <sub>0.4%</sub>** | ▁▅▃█▅▅▅▃▅▅█▆ |
+| 4 | <a href="https://github.com/alexmojaki"><img src="https://avatars.githubusercontent.com/u/3627481?s=48" width="24" height="24" alt=""></a> [alexmojaki](https://github.com/alexmojaki)<br><sub>Alex Hall</sub> | **87 <sub>7%</sub>** | ▂█▆▂▃▄▂▂▂▂▄▂ |
+| 5 | <a href="https://github.com/mattleibow"><img src="https://avatars.githubusercontent.com/u/1096616?s=48" width="24" height="24" alt=""></a> [mattleibow](https://github.com/mattleibow)<br><sub>Matthew Leibowitz</sub> | **9 <sub>0.4%</sub>** | ▁▅▃█▅▅▅▃▅▅█▆ |
 
 </details>
 

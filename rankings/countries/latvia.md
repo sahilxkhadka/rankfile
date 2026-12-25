@@ -2,7 +2,7 @@
 
 100 ranked out of 8,205 developers who list Latvia on GitHub. Entry needs about 55 followers. Updated 2026-12-25.
 
-4 of the 4 people checked so far published commits co-authored with Claude in the past year.
+5 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/rabestro"><img src="https://avatars.githubusercontent.com/u/52966251?s=48" width="24" height="24" alt=""></a> [rabestro](https://github.com/rabestro)<br><sub>Jegors Čemisovs</sub> | **850** | 6,078 | 13d | -10% | 40 | 115 | 808 <sub>21.2%</sub> | ▁▁▁▂▃▂▂▃█▄▄▄ |
 | 3 | <a href="https://github.com/kasparsd"><img src="https://avatars.githubusercontent.com/u/169055?s=48" width="24" height="24" alt=""></a> [kasparsd](https://github.com/kasparsd)<br><sub>Kaspars Dambis</sub> | **835** | 2,998 | 5d | +144% | 68 | 301 | 592 <sub>28.6%</sub> | ▂▂▁▂▂▃▂▃▅██▇ |
 | 4 | <a href="https://github.com/ar2rsawseen"><img src="https://avatars.githubusercontent.com/u/399992?s=48" width="24" height="24" alt=""></a> [ar2rsawseen](https://github.com/ar2rsawseen)<br><sub>Arturs Sosins</sub> | **819** | 2,611 | 5d | +45% | 579 | 104 | 819 <sub>43.2%</sub> | ▂▂▂▄▄▅▃▄███▄ |
-| 5 | <a href="https://github.com/yarlson"><img src="https://avatars.githubusercontent.com/u/751584?s=48" width="24" height="24" alt=""></a> [yarlson](https://github.com/yarlson)<br><sub>Yar Kravtsov</sub> | **799** | 2,202 | 20d | +3% | 2 | 70 | · | ▁▂▂█▅▅▄▃▃▅▄▂ |
+| 5 | <a href="https://github.com/yarlson"><img src="https://avatars.githubusercontent.com/u/751584?s=48" width="24" height="24" alt=""></a> [yarlson](https://github.com/yarlson)<br><sub>Yar Kravtsov</sub> | **799** | 2,202 | 20d | +3% | 2 | 70 | 9 <sub>0.6%</sub> | ▁▂▂█▅▅▄▃▃▅▄▂ |
 | 6 | <a href="https://github.com/Marcisbee"><img src="https://avatars.githubusercontent.com/u/16621507?s=48" width="24" height="24" alt=""></a> [Marcisbee](https://github.com/Marcisbee)<br><sub>Marcis Bergmanis</sub> | **756** | 758 | 19d | -32% | 0 | 103 | · | ▁▂▂▁▁▂▄█▅▄▄▄ |
 | 7 | <a href="https://github.com/nezvers"><img src="https://avatars.githubusercontent.com/u/26794315?s=48" width="24" height="24" alt=""></a> [nezvers](https://github.com/nezvers)<br><sub>Agnis Aldiņš "NeZvērs"</sub> | **752** | 3,639 | 31d | +1,982% | 0 | 167 | · | ▁▁▁▁▁▁▁▁▁▁▄█ |
 | 8 | <a href="https://github.com/Vilsol"><img src="https://avatars.githubusercontent.com/u/1759390?s=48" width="24" height="24" alt=""></a> [Vilsol](https://github.com/Vilsol) | **748** | 2,017 | 10d | -24% | 18 | 96 | · | ▁▁▂▃▂▂▃▇█▄▅▅ |
@@ -153,6 +153,7 @@
 | 2 | <a href="https://github.com/ar2rsawseen"><img src="https://avatars.githubusercontent.com/u/399992?s=48" width="24" height="24" alt=""></a> [ar2rsawseen](https://github.com/ar2rsawseen)<br><sub>Arturs Sosins</sub> | **819 <sub>43.2%</sub>** | ▂▂▂▄▄▅▃▄███▄ |
 | 3 | <a href="https://github.com/rabestro"><img src="https://avatars.githubusercontent.com/u/52966251?s=48" width="24" height="24" alt=""></a> [rabestro](https://github.com/rabestro)<br><sub>Jegors Čemisovs</sub> | **808 <sub>21.2%</sub>** | ▁▁▁▂▃▂▂▃█▄▄▄ |
 | 4 | <a href="https://github.com/kasparsd"><img src="https://avatars.githubusercontent.com/u/169055?s=48" width="24" height="24" alt=""></a> [kasparsd](https://github.com/kasparsd)<br><sub>Kaspars Dambis</sub> | **592 <sub>28.6%</sub>** | ▂▂▁▂▂▃▂▃▅██▇ |
+| 5 | <a href="https://github.com/yarlson"><img src="https://avatars.githubusercontent.com/u/751584?s=48" width="24" height="24" alt=""></a> [yarlson](https://github.com/yarlson)<br><sub>Yar Kravtsov</sub> | **9 <sub>0.6%</sub>** | ▁▂▂█▅▅▄▃▃▅▄▂ |
 
 </details>
 

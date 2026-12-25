@@ -2,7 +2,7 @@
 
 100 ranked out of 17,552 developers who list Venezuela on GitHub. Entry needs about 63 followers. Updated 2026-12-25.
 
-1 of the 2 people checked so far published commits co-authored with Claude in the past year.
+3 of the 4 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -10,8 +10,8 @@
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/danestves"><img src="https://avatars.githubusercontent.com/u/31737273?s=48" width="24" height="24" alt=""></a> [danestves](https://github.com/danestves)<br><sub>Daniel Esteves</sub> | **863** | 4,525 | 81d | +22% | 3 | 260 | 88 <sub>2.9%</sub> | ▁▂▂▃▂▃▄█▄▅█▆ |
 | 2 | <a href="https://github.com/kbtale"><img src="https://avatars.githubusercontent.com/u/36908755?s=48" width="24" height="24" alt=""></a> [kbtale](https://github.com/kbtale)<br><sub>Carlos Bolívar</sub> | **835** | 5,531 | 34d | +166% | 153 | 78 | 0 | ▂▃▂▄▆▄▂▂▄▄▄█ |
-| 3 | <a href="https://github.com/LuisAlejandro"><img src="https://avatars.githubusercontent.com/u/324683?s=48" width="24" height="24" alt=""></a> [LuisAlejandro](https://github.com/LuisAlejandro)<br><sub>Luis Alejandro Martínez</sub> | **834** | 4,235 | 76d | -20% | 462 | 138 | · | ▂▂▂▂▂▆▇█▄▂█▆ |
-| 4 | <a href="https://github.com/jesusgraterol"><img src="https://avatars.githubusercontent.com/u/136823357?s=48" width="24" height="24" alt=""></a> [jesusgraterol](https://github.com/jesusgraterol)<br><sub>Jesus Graterol</sub> | **824** | 4,646 | 1d | +156% | 0 | 107 | · | ▁▁▁▂▂▃▂▃▄▅█▅ |
+| 3 | <a href="https://github.com/LuisAlejandro"><img src="https://avatars.githubusercontent.com/u/324683?s=48" width="24" height="24" alt=""></a> [LuisAlejandro](https://github.com/LuisAlejandro)<br><sub>Luis Alejandro Martínez</sub> | **834** | 4,235 | 76d | -20% | 462 | 138 | 2 <sub>0.1%</sub> | ▂▂▂▂▂▆▇█▄▂█▆ |
+| 4 | <a href="https://github.com/jesusgraterol"><img src="https://avatars.githubusercontent.com/u/136823357?s=48" width="24" height="24" alt=""></a> [jesusgraterol](https://github.com/jesusgraterol)<br><sub>Jesus Graterol</sub> | **824** | 4,646 | 1d | +156% | 0 | 107 | 615 <sub>19.6%</sub> | ▁▁▁▂▂▃▂▃▄▅█▅ |
 | 5 | <a href="https://github.com/Samueru-sama"><img src="https://avatars.githubusercontent.com/u/36420837?s=48" width="24" height="24" alt=""></a> [Samueru-sama](https://github.com/Samueru-sama)<br><sub>Samuel</sub> | **823** | 4,675 | 46d | -35% | 70 | 87 | · | ▅█▅▇▄▅▃▄▇▂▄▃ |
 | 6 | <a href="https://github.com/hrodrig"><img src="https://avatars.githubusercontent.com/u/105245?s=48" width="24" height="24" alt=""></a> [hrodrig](https://github.com/hrodrig)<br><sub>Hermes Rodríguez</sub> | **788** | 4,679 | 1d | +70% | 3 | 67 | · | ▂▂▂▂▃▅▄▆▅██▆ |
 | 7 | <a href="https://github.com/jlcarrascof"><img src="https://avatars.githubusercontent.com/u/86327867?s=48" width="24" height="24" alt=""></a> [jlcarrascof](https://github.com/jlcarrascof)<br><sub>Javier Jesus Martínez Fariñas</sub> | **768** | 3,326 | 0d | +127% | 0 | 186 | · | █▇▆▅▃▄▃▄▂█▆▄ |
@@ -149,7 +149,9 @@
 
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/danestves"><img src="https://avatars.githubusercontent.com/u/31737273?s=48" width="24" height="24" alt=""></a> [danestves](https://github.com/danestves)<br><sub>Daniel Esteves</sub> | **88 <sub>2.9%</sub>** | ▁▂▂▃▂▃▄█▄▅█▆ |
+| 1 | <a href="https://github.com/jesusgraterol"><img src="https://avatars.githubusercontent.com/u/136823357?s=48" width="24" height="24" alt=""></a> [jesusgraterol](https://github.com/jesusgraterol)<br><sub>Jesus Graterol</sub> | **615 <sub>19.6%</sub>** | ▁▁▁▂▂▃▂▃▄▅█▅ |
+| 2 | <a href="https://github.com/danestves"><img src="https://avatars.githubusercontent.com/u/31737273?s=48" width="24" height="24" alt=""></a> [danestves](https://github.com/danestves)<br><sub>Daniel Esteves</sub> | **88 <sub>2.9%</sub>** | ▁▂▂▃▂▃▄█▄▅█▆ |
+| 3 | <a href="https://github.com/LuisAlejandro"><img src="https://avatars.githubusercontent.com/u/324683?s=48" width="24" height="24" alt=""></a> [LuisAlejandro](https://github.com/LuisAlejandro)<br><sub>Luis Alejandro Martínez</sub> | **2 <sub>0.1%</sub>** | ▂▂▂▂▂▆▇█▄▂█▆ |
 
 </details>
 

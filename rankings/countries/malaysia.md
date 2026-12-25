@@ -2,7 +2,7 @@
 
 100 ranked out of 37,990 developers who list Malaysia on GitHub. Entry needs about 152 followers. Updated 2026-12-25.
 
-3 of the 4 people checked so far published commits co-authored with Claude in the past year.
+3 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/mkhairi"><img src="https://avatars.githubusercontent.com/u/7901659?s=48" width="24" height="24" alt=""></a> [mkhairi](https://github.com/mkhairi)<br><sub>Khairi Adnan</sub> | **824** | 1,673 | 67d | +130% | 1 | 185 | 70 <sub>8.7%</sub> | ▁▁▁▂▂▃▄▃▄▇█▇ |
 | 3 | <a href="https://github.com/crynobone"><img src="https://avatars.githubusercontent.com/u/172966?s=48" width="24" height="24" alt=""></a> [crynobone](https://github.com/crynobone)<br><sub>Mior Muhammad Zaki</sub> | **811** | 2,320 | 12d | +189% | 81 | 1,793 | 237 <sub>6%</sub> | ▂▃▃▃▂▂▂▂▂▂▂█ |
 | 4 | <a href="https://github.com/zernonia"><img src="https://avatars.githubusercontent.com/u/59365435?s=48" width="24" height="24" alt=""></a> [zernonia](https://github.com/zernonia) | **802** | 1,760 | 5d | +338% | 52 | 961 | 497 <sub>59.5%</sub> | ▁▁▂▃▂▂▂▂▂██▇ |
-| 5 | <a href="https://github.com/data-gov-my"><img src="https://avatars.githubusercontent.com/u/127065101?s=48" width="24" height="24" alt=""></a> [data-gov-my](https://github.com/data-gov-my)<br><sub>data.gov.my</sub> | **799** | 8,588 | 370d | -13% | 11 | 261 | · | ▂█▇▆▅█▇▇▇▆▇▅ |
+| 5 | <a href="https://github.com/data-gov-my"><img src="https://avatars.githubusercontent.com/u/127065101?s=48" width="24" height="24" alt=""></a> [data-gov-my](https://github.com/data-gov-my)<br><sub>data.gov.my</sub> | **799** | 8,588 | 370d | -13% | 11 | 261 | 0 | ▂█▇▆▅█▇▇▇▆▇▅ |
 | 6 | <a href="https://github.com/dnth"><img src="https://avatars.githubusercontent.com/u/6821286?s=48" width="24" height="24" alt=""></a> [dnth](https://github.com/dnth)<br><sub>Dickson Neoh</sub> | **764** | 547 | 167d | +103% | 2 | 292 | · | ▂▃▂▂▂▂▄▃▄▆▆█ |
 | 7 | <a href="https://github.com/Kiyoraka"><img src="https://avatars.githubusercontent.com/u/94098971?s=48" width="24" height="24" alt=""></a> [Kiyoraka](https://github.com/Kiyoraka)<br><sub>Afif Maahi</sub> | **760** | 2,761 | 8d | +56% | 30 | 228 | · | ▃▄▄▃▄▅▄▅▄▄█▅ |
 | 8 | <a href="https://github.com/iqfareez"><img src="https://avatars.githubusercontent.com/u/60868965?s=48" width="24" height="24" alt=""></a> [iqfareez](https://github.com/iqfareez)<br><sub>Fareez Iqmal</sub> | **756** | 1,065 | 1d | +15% | 34 | 154 | · | ▂▅▅▅▃▇▆▄▄▅█▃ |

@@ -2,7 +2,7 @@
 
 104 ranked out of 49,394 developers who list Taiwan on GitHub. Entry needs about 458 followers. Updated 2026-12-25.
 
-3 of the 4 people checked so far published commits co-authored with Claude in the past year.
+4 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/vinta"><img src="https://avatars.githubusercontent.com/u/652070?s=48" width="24" height="24" alt=""></a> [vinta](https://github.com/vinta)<br><sub>Vinta Chen</sub> | **919** | 6,986 | 88d | +44% | 42 | 10,006 | 6,774 <sub>76.7%</sub> | ▂▄▇▇▂▁▃▆█▇██ |
 | 3 | <a href="https://github.com/audreyt"><img src="https://avatars.githubusercontent.com/u/20723?s=48" width="24" height="24" alt=""></a> [audreyt](https://github.com/audreyt)<br><sub>唐鳳</sub> | **914** | 5,384 | 9d | -35% | 17 | 9,012 | 1,650 <sub>33.6%</sub> | ▁▆▆▅▅▅█▄▃▃▃▄ |
 | 4 | <a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=48" width="24" height="24" alt=""></a> [appleboy](https://github.com/appleboy)<br><sub>Bo-Yi Wu</sub> | **912** | 3,505 | 18d | +28% | 133 | 7,594 | 1,174 <sub>34%</sub> | ▃▅▆█▅▇▅▅▆▇█▆ |
-| 5 | <a href="https://github.com/narumiruna"><img src="https://avatars.githubusercontent.com/u/4680567?s=48" width="24" height="24" alt=""></a> [narumiruna](https://github.com/narumiruna)<br><sub>なるみ</sub> | **906** | 26,781 | 198d | +9% | 193 | 603 | · | ▃▂▂▃▅▂▄▅█▅█▅ |
+| 5 | <a href="https://github.com/narumiruna"><img src="https://avatars.githubusercontent.com/u/4680567?s=48" width="24" height="24" alt=""></a> [narumiruna](https://github.com/narumiruna)<br><sub>なるみ</sub> | **906** | 26,781 | 198d | +9% | 193 | 603 | 94 <sub>0.3%</sub> | ▃▂▂▃▅▂▄▅█▅█▅ |
 | 6 | <a href="https://github.com/doggy8088"><img src="https://avatars.githubusercontent.com/u/88981?s=48" width="24" height="24" alt=""></a> [doggy8088](https://github.com/doggy8088)<br><sub>Will 保哥</sub> | **904** | 4,693 | 5d | +136% | 32 | 4,642 | · | ▄▃▄▃▅▄▃▂▄▅█▅ |
 | 7 | <a href="https://github.com/yuaanlin"><img src="https://avatars.githubusercontent.com/u/21105863?s=48" width="24" height="24" alt=""></a> [yuaanlin](https://github.com/yuaanlin)<br><sub>Yuanlin Lin</sub> | **895** | 9,542 | 86d | +529% | 520 | 812 | · | ▁▁▁▁▁▁▁▁▂▂█▄ |
 | 8 | <a href="https://github.com/kane50613"><img src="https://avatars.githubusercontent.com/u/33802653?s=48" width="24" height="24" alt=""></a> [kane50613](https://github.com/kane50613)<br><sub>Kane Wang</sub> | **894** | 5,038 | 20d | +81% | 13 | 526 | · | ▂▂▂▂▂▂▃▅▆█▇█ |
@@ -156,6 +156,7 @@
 | 1 | <a href="https://github.com/vinta"><img src="https://avatars.githubusercontent.com/u/652070?s=48" width="24" height="24" alt=""></a> [vinta](https://github.com/vinta)<br><sub>Vinta Chen</sub> | **6,774 <sub>76.7%</sub>** | ▂▄▇▇▂▁▃▆█▇██ |
 | 2 | <a href="https://github.com/audreyt"><img src="https://avatars.githubusercontent.com/u/20723?s=48" width="24" height="24" alt=""></a> [audreyt](https://github.com/audreyt)<br><sub>唐鳳</sub> | **1,650 <sub>33.6%</sub>** | ▁▆▆▅▅▅█▄▃▃▃▄ |
 | 3 | <a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=48" width="24" height="24" alt=""></a> [appleboy](https://github.com/appleboy)<br><sub>Bo-Yi Wu</sub> | **1,174 <sub>34%</sub>** | ▃▅▆█▅▇▅▅▆▇█▆ |
+| 4 | <a href="https://github.com/narumiruna"><img src="https://avatars.githubusercontent.com/u/4680567?s=48" width="24" height="24" alt=""></a> [narumiruna](https://github.com/narumiruna)<br><sub>なるみ</sub> | **94 <sub>0.3%</sub>** | ▃▂▂▃▅▂▄▅█▅█▅ |
 
 </details>
 

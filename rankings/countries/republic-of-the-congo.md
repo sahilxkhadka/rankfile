@@ -2,7 +2,7 @@
 
 100 ranked out of 518 developers who list Republic of the Congo on GitHub. Entry needs about 3 followers. Updated 2026-12-25.
 
-2 of the 4 people checked so far published commits co-authored with Claude in the past year.
+2 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/chrismoussounda"><img src="https://avatars.githubusercontent.com/u/103597226?s=48" width="24" height="24" alt=""></a> [chrismoussounda](https://github.com/chrismoussounda)<br><sub>Christoffert Moussounda</sub> | **683** | 2,306 | 1d | +194% | 0 | 6 | 0 | ▁▂▂▁▁▂▂▂▃▂█▅ |
 | 3 | <a href="https://github.com/elyseeMB"><img src="https://avatars.githubusercontent.com/u/145755911?s=48" width="24" height="24" alt=""></a> [elyseeMB](https://github.com/elyseeMB)<br><sub>EMM'Elysee</sub> | **680** | 2,154 | 0d | -54% | 44 | 15 | 0 | ▂▅▁▂▅█▅▄▄▂▃▂ |
 | 4 | <a href="https://github.com/josuebrunel"><img src="https://avatars.githubusercontent.com/u/1620640?s=48" width="24" height="24" alt=""></a> [josuebrunel](https://github.com/josuebrunel)<br><sub>Josue Kouka</sub> | **680** | 1,463 | 3d | -14% | 0 | 69 | 12 <sub>1.3%</sub> | ▁▄▁▄▂▁▃▅█▇▄▂ |
-| 5 | <a href="https://github.com/Espoir-Loem"><img src="https://avatars.githubusercontent.com/u/108950035?s=48" width="24" height="24" alt=""></a> [Espoir-Loem](https://github.com/Espoir-Loem)<br><sub>Espoir LOEMBA</sub> | **671** | 7,778 | 4d | +2,381% | 61 | 14 | · | ▁▁▁▁▁▁▁▁▁▂█▃ |
+| 5 | <a href="https://github.com/Espoir-Loem"><img src="https://avatars.githubusercontent.com/u/108950035?s=48" width="24" height="24" alt=""></a> [Espoir-Loem](https://github.com/Espoir-Loem)<br><sub>Espoir LOEMBA</sub> | **671** | 7,778 | 4d | +2,381% | 61 | 14 | 0 | ▁▁▁▁▁▁▁▁▁▂█▃ |
 | 6 | <a href="https://github.com/Shadow8021"><img src="https://avatars.githubusercontent.com/u/116173539?s=48" width="24" height="24" alt=""></a> [Shadow8021](https://github.com/Shadow8021)<br><sub>Red&#95;Sh&#64;dow</sub> | **629** | 1,032 | 1d | -58% | 0 | 204 | · | ▂▄▂▂▂▃▅█▄▃▃▂ |
 | 7 | <a href="https://github.com/lepresk"><img src="https://avatars.githubusercontent.com/u/10780686?s=48" width="24" height="24" alt=""></a> [lepresk](https://github.com/lepresk)<br><sub>Logan CodeMaker</sub> | **626** | 283 | 0d | +240% | 0 | 9 | · | ▂▄▅▃▃▂▃▂▂█▇▄ |
 | 8 | <a href="https://github.com/Alwil17"><img src="https://avatars.githubusercontent.com/u/61506484?s=48" width="24" height="24" alt=""></a> [Alwil17](https://github.com/Alwil17)<br><sub>Jean-Gaël</sub> | **619** | 716 | 0d | -61% | 7 | 25 | · | ▂▂▂▁▂▂▂█▇▅▃▁ |

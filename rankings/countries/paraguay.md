@@ -2,7 +2,7 @@
 
 102 ranked out of 4,784 developers who list Paraguay on GitHub. Entry needs about 39 followers. Updated 2026-12-25.
 
-4 of the 4 people checked so far published commits co-authored with Claude in the past year.
+5 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/skyvanguard"><img src="https://avatars.githubusercontent.com/u/237478962?s=48" width="24" height="24" alt=""></a> [skyvanguard](https://github.com/skyvanguard) | **790** | 3,243 | 16d | +21% | 1 | 189 | 740 <sub>47%</sub> | ▁▂▂▃▂▄▄▆▇▄█▇ |
 | 3 | <a href="https://github.com/zot24"><img src="https://avatars.githubusercontent.com/u/678498?s=48" width="24" height="24" alt=""></a> [zot24](https://github.com/zot24) | **783** | 1,974 | 91d | +65% | 0 | 83 | 582 <sub>56.6%</sub> | ▃▂▂▄▇▅▅▃▅▇▅█ |
 | 4 | <a href="https://github.com/mathiasgrimm"><img src="https://avatars.githubusercontent.com/u/450069?s=48" width="24" height="24" alt=""></a> [mathiasgrimm](https://github.com/mathiasgrimm)<br><sub>Mathias Grimm</sub> | **761** | 1,128 | 16d | +173% | 6 | 94 | 370 <sub>40.9%</sub> | ▁▂▁▁▁▂▂▁▃▃▃█ |
-| 5 | <a href="https://github.com/melizeche"><img src="https://avatars.githubusercontent.com/u/484773?s=48" width="24" height="24" alt=""></a> [melizeche](https://github.com/melizeche)<br><sub>Marcelo Elizeche Landó</sub> | **704** | 1,097 | 1d | +74% | 103 | 390 | · | ▅▇▂▂▄▅▁▃▅▂▆█ |
+| 5 | <a href="https://github.com/melizeche"><img src="https://avatars.githubusercontent.com/u/484773?s=48" width="24" height="24" alt=""></a> [melizeche](https://github.com/melizeche)<br><sub>Marcelo Elizeche Landó</sub> | **704** | 1,097 | 1d | +74% | 103 | 390 | 6 <sub>0.4%</sub> | ▅▇▂▂▄▅▁▃▅▂▆█ |
 | 6 | <a href="https://github.com/cmelgarejo"><img src="https://avatars.githubusercontent.com/u/2163649?s=48" width="24" height="24" alt=""></a> [cmelgarejo](https://github.com/cmelgarejo)<br><sub>Christian Melgarejo</sub> | **680** | 376 | 152d | +88% | 2 | 86 | · | ▂▃▄▃▃▃▄▄▅██▆ |
 | 7 | <a href="https://github.com/nemesiscodex"><img src="https://avatars.githubusercontent.com/u/3976562?s=48" width="24" height="24" alt=""></a> [nemesiscodex](https://github.com/nemesiscodex)<br><sub>Julio Daniel Reyes</sub> | **677** | 420 | 82d | +332% | 2 | 208 | · | ▂▂▂▂▂▁▂▂▂▃█▆ |
 | 8 | <a href="https://github.com/kiquetal"><img src="https://avatars.githubusercontent.com/u/5652772?s=48" width="24" height="24" alt=""></a> [kiquetal](https://github.com/kiquetal)<br><sub>Enrique&#92;m&#47;Talavera</sub> | **657** | 3,549 | 363d | +43% | 0 | 59 | · | ▂▃▃▃▃▄▂▄▇▃█▆ |
@@ -155,6 +155,7 @@
 | 2 | <a href="https://github.com/zot24"><img src="https://avatars.githubusercontent.com/u/678498?s=48" width="24" height="24" alt=""></a> [zot24](https://github.com/zot24) | **582 <sub>56.6%</sub>** | ▃▂▂▄▇▅▅▃▅▇▅█ |
 | 3 | <a href="https://github.com/mathiasgrimm"><img src="https://avatars.githubusercontent.com/u/450069?s=48" width="24" height="24" alt=""></a> [mathiasgrimm](https://github.com/mathiasgrimm)<br><sub>Mathias Grimm</sub> | **370 <sub>40.9%</sub>** | ▁▂▁▁▁▂▂▁▃▃▃█ |
 | 4 | <a href="https://github.com/matiasinsaurralde"><img src="https://avatars.githubusercontent.com/u/20110?s=48" width="24" height="24" alt=""></a> [matiasinsaurralde](https://github.com/matiasinsaurralde)<br><sub>Matías Insaurralde</sub> | **8 <sub>1.6%</sub>** | ▃▅▆▇▅██▇█▅█▃ |
+| 5 | <a href="https://github.com/melizeche"><img src="https://avatars.githubusercontent.com/u/484773?s=48" width="24" height="24" alt=""></a> [melizeche](https://github.com/melizeche)<br><sub>Marcelo Elizeche Landó</sub> | **6 <sub>0.4%</sub>** | ▅▇▂▂▄▅▁▃▅▂▆█ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 100 ranked out of 11,114 developers who list Uganda on GitHub. Entry needs about 77 followers. Updated 2026-12-25.
 
-2 of the 4 people checked so far published commits co-authored with Claude in the past year.
+3 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/has2k1"><img src="https://avatars.githubusercontent.com/u/780341?s=48" width="24" height="24" alt=""></a> [has2k1](https://github.com/has2k1)<br><sub>Hassan Kibirige</sub> | **815** | 2,847 | 0d | +64% | 9 | 304 | 0 | ▁▂▂▁▂▂▃▃▄▃█▃ |
 | 3 | <a href="https://github.com/PerezChris99"><img src="https://avatars.githubusercontent.com/u/48088622?s=48" width="24" height="24" alt=""></a> [PerezChris99](https://github.com/PerezChris99)<br><sub>Perez Chris</sub> | **775** | 3,374 | 2d | +573% | 42 | 204 | 0 | ▁▁▁▂▂▂▁▁▃█▅▆ |
 | 4 | <a href="https://github.com/jabahum"><img src="https://avatars.githubusercontent.com/u/24471994?s=48" width="24" height="24" alt=""></a> [jabahum](https://github.com/jabahum)<br><sub>Jabar Jeremy</sub> | **763** | 2,883 | 5d | +293% | 98 | 84 | 127 <sub>6.8%</sub> | ▁▂▂▁▁▂▂▂▂▃▇█ |
-| 5 | <a href="https://github.com/mozzy11"><img src="https://avatars.githubusercontent.com/u/29783151?s=48" width="24" height="24" alt=""></a> [mozzy11](https://github.com/mozzy11)<br><sub>Mutesasira Moses</sub> | **746** | 2,973 | 12d | +231% | 881 | 97 | · | ▁▂▂▂▂▂▂▂▃▄██ |
+| 5 | <a href="https://github.com/mozzy11"><img src="https://avatars.githubusercontent.com/u/29783151?s=48" width="24" height="24" alt=""></a> [mozzy11](https://github.com/mozzy11)<br><sub>Mutesasira Moses</sub> | **746** | 2,973 | 12d | +231% | 881 | 97 | 189 <sub>11.6%</sub> | ▁▂▂▂▂▂▂▂▃▄██ |
 | 6 | <a href="https://github.com/KubanjaElijahEldred"><img src="https://avatars.githubusercontent.com/u/185238919?s=48" width="24" height="24" alt=""></a> [KubanjaElijahEldred](https://github.com/KubanjaElijahEldred)<br><sub>KUBANJA ELIJAH ELDRED</sub> | **742** | 778 | 1d | -32% | 1 | 322 | · | ▁▂▂▁▂▃█▆▃▅▅▂ |
 | 7 | <a href="https://github.com/HassanBahati"><img src="https://avatars.githubusercontent.com/u/65954740?s=48" width="24" height="24" alt=""></a> [HassanBahati](https://github.com/HassanBahati)<br><sub>Hassan Bahati</sub> | **719** | 750 | 0d | -12% | 78 | 158 | · | ▄█▅▇▅▅▅▅▆▆▅▄ |
 | 8 | <a href="https://github.com/kallyas"><img src="https://avatars.githubusercontent.com/u/60466044?s=48" width="24" height="24" alt=""></a> [kallyas](https://github.com/kallyas)<br><sub>Iden</sub> | **707** | 1,270 | 4d | +33% | 0 | 183 | · | ▃█▆▇█▄▅▂▄▄▅▆ |
@@ -150,7 +150,8 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/MUKE-coder"><img src="https://avatars.githubusercontent.com/u/64189841?s=48" width="24" height="24" alt=""></a> [MUKE-coder](https://github.com/MUKE-coder)<br><sub>MUKE JOHNBAPTIST</sub> | **454 <sub>10.8%</sub>** | ▂▃▅▆▆▇▅▅▇▄█▅ |
-| 2 | <a href="https://github.com/jabahum"><img src="https://avatars.githubusercontent.com/u/24471994?s=48" width="24" height="24" alt=""></a> [jabahum](https://github.com/jabahum)<br><sub>Jabar Jeremy</sub> | **127 <sub>6.8%</sub>** | ▁▂▂▁▁▂▂▂▂▃▇█ |
+| 2 | <a href="https://github.com/mozzy11"><img src="https://avatars.githubusercontent.com/u/29783151?s=48" width="24" height="24" alt=""></a> [mozzy11](https://github.com/mozzy11)<br><sub>Mutesasira Moses</sub> | **189 <sub>11.6%</sub>** | ▁▂▂▂▂▂▂▂▃▄██ |
+| 3 | <a href="https://github.com/jabahum"><img src="https://avatars.githubusercontent.com/u/24471994?s=48" width="24" height="24" alt=""></a> [jabahum](https://github.com/jabahum)<br><sub>Jabar Jeremy</sub> | **127 <sub>6.8%</sub>** | ▁▂▂▁▁▂▂▂▂▃▇█ |
 
 </details>
 

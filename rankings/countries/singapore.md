@@ -2,7 +2,7 @@
 
 102 ranked out of 56,591 developers who list Singapore on GitHub. Entry needs about 748 followers. Updated 2026-12-25.
 
-4 of the 4 people checked so far published commits co-authored with Claude in the past year.
+5 of the 5 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -12,7 +12,7 @@
 | 2 | <a href="https://github.com/karlseguin"><img src="https://avatars.githubusercontent.com/u/206480?s=48" width="24" height="24" alt=""></a> [karlseguin](https://github.com/karlseguin)<br><sub>Karl Seguin</sub> | **937** | 7,691 | 96d | +69% | 421 | 2,615 | unclear | ▃▄▄▄▃▄▄▄▆▇█▆ |
 | 3 | <a href="https://github.com/Brooooooklyn"><img src="https://avatars.githubusercontent.com/u/3468483?s=48" width="24" height="24" alt=""></a> [Brooooooklyn](https://github.com/Brooooooklyn)<br><sub>LongYinan</sub> | **933** | 6,183 | 87d | +123% | 611 | 5,136 | 2,166 <sub>56.3%</sub> | ▂▃▄▅▅▄▄▃▄█▆▆ |
 | 4 | <a href="https://github.com/fengmk2"><img src="https://avatars.githubusercontent.com/u/156269?s=48" width="24" height="24" alt=""></a> [fengmk2](https://github.com/fengmk2)<br><sub>MK &#40;fengmk2&#41;</sub> | **930** | 9,504 | 25d | +88% | 2,076 | 8,423 | 196 <sub>6.9%</sub> | ▃▂▄▃▃▄▃▃▅▅▅█ |
-| 5 | <a href="https://github.com/NanmiCoder"><img src="https://avatars.githubusercontent.com/u/47178017?s=48" width="24" height="24" alt=""></a> [NanmiCoder](https://github.com/NanmiCoder)<br><sub>程序员阿江-Relakkes</sub> | **924** | 5,387 | 187d | +56% | 49 | 3,361 | · | ▂▂▂▅▅▃▅▄▄▅█▄ |
+| 5 | <a href="https://github.com/NanmiCoder"><img src="https://avatars.githubusercontent.com/u/47178017?s=48" width="24" height="24" alt=""></a> [NanmiCoder](https://github.com/NanmiCoder)<br><sub>程序员阿江-Relakkes</sub> | **924** | 5,387 | 187d | +56% | 49 | 3,361 | unclear | ▂▂▂▅▅▃▅▄▄▅█▄ |
 | 6 | <a href="https://github.com/DIYgod"><img src="https://avatars.githubusercontent.com/u/8266075?s=48" width="24" height="24" alt=""></a> [DIYgod](https://github.com/DIYgod) | **923** | 5,314 | 54d | +1,161% | 30 | 16,168 | · | ▂▃▂▂▂▁▁▁▂█▆▇ |
 | 7 | <a href="https://github.com/JamesNK"><img src="https://avatars.githubusercontent.com/u/303201?s=48" width="24" height="24" alt=""></a> [JamesNK](https://github.com/JamesNK)<br><sub>James Newton-King</sub> | **922** | 3,104 | 12d | +33% | 1,229 | 4,737 | · | ▅▅▇█▇█▃▅▆▅▇▆ |
 | 8 | <a href="https://github.com/Boshen"><img src="https://avatars.githubusercontent.com/u/1430279?s=48" width="24" height="24" alt=""></a> [Boshen](https://github.com/Boshen) | **917** | 9,188 | 9d | -23% | 102 | 2,311 | · | ▃▅▆▆▄▆█▄▂▄▄▃ |
