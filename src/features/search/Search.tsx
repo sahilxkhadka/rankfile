@@ -1,0 +1,92 @@
+'use client';
+import { useRouter } from 'next/navigation';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { Face } from '@/components/Face';
+import { Flag } from '@/components/Flag';
+import { Link } from '@/components/Link';
+import { Button } from '@/components/ui/button';
+import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from '@/components/ui/command';
+import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
+import { Drawer, DrawerContent, DrawerTitle } from '@/components/ui/drawer';
+import { useHomeCountry } from '@/lib/home-country';
+import { loadSearch } from '@/lib/load';
+import { usePhone } from '@/lib/media';
+import { holdPage } from '@/lib/smooth';
+import type { SearchIndex } from '@/lib/types';
+import { recents, remember, type Recent } from './recent';
+
+type Props = { open: boolean; onClose: () => void; /** "country/login" of whoever was picked. */ onPick?: (id: string) => void };
+
+/** Finds a developer or a country. With `onPick` it only offers developers and hands the choice back. */
+export function Search({ open, onClose, onPick }: Props) {
+  const phone = usePhone();
+  const input = useRef<HTMLInputElement>(null);
+  const title = onPick ? 'Pick a developer' : 'Find a developer or country';
+  useEffect(() => (open ? holdPage() : undefined), [open]);
+  const body = <Finder input={input} onClose={onClose} onPick={onPick} />;
+  const change = (next: boolean) => { if (!next) onClose(); };
+  return phone ? (
+    <Drawer open={open} onOpenChange={change}><DrawerContent className="h-[calc(100dvh-3.5rem)]" initialFocus={input}><DrawerTitle className="sr-only">{title}</DrawerTitle>{body}</DrawerContent></Drawer>
+  ) : (
+    <Dialog open={open} onOpenChange={change}><DialogContent initialFocus={input}><DialogTitle className="sr-only">{title}</DialogTitle>{body}</DialogContent></Dialog>
+  );
+}
+
+const NONE: SearchIndex = { countries: [], people: [] };
+
+function Finder({ input, onClose, onPick }: Omit<Props, 'open'> & { input: React.RefObject<HTMLInputElement | null> }) {
+  const [index, setIndex] = useState<SearchIndex | null>(null);
+  const [failed, setFailed] = useState(false);
+  const [text, setText] = useState('');
+  const [recent] = useState(recents);
+  const router = useRouter();
+  const q = text.trim().toLowerCase().replace(/^@/, '');
+  useEffect(() => { loadSearch().then(setIndex, () => setFailed(true)); }, []);
+
+  const { countries, people } = index ?? NONE;
+  const places = useMemo(() => countries.map(([slug, name, iso, ranked, developers]) => ({ slug, name, iso, ranked, developers })), [countries]);
+  const home = useHomeCountry(places);
+
+  const foundPeople = useMemo<Recent[]>(() => (q || onPick ? people : [])
+    .filter(([login, name]) => login.toLowerCase().includes(q) || name.toLowerCase().includes(q))
+    .sort((a, b) => Number(b[0].toLowerCase().startsWith(q)) - Number(a[0].toLowerCase().startsWith(q)))
+    .slice(0, 20)
+    .map(([login, name, at, id]) => ({ key: login, to: `/dev/${places[at].slug}/${login}`, title: login, note: [name, places[at].name].filter(Boolean).join(', '), id })), [q, people, places, onPick]);
+  const foundPlaces = useMemo<Recent[]>(() => {
+    if (onPick) return [];
+    const known = q ? places.filter((c) => c.name.toLowerCase().includes(q)) : [...places].sort((a, b) => Number(b === home) - Number(a === home) || b.developers - a.developers);
+    return known.slice(0, q ? 4 : 6).map((c) => ({ key: c.slug, to: `/country/${c.slug}`, title: c.name, note: `${c.ranked} ranked`, iso: c.iso }));
+  }, [q, places, home, onPick]);
+
+  const pick = (hit: Recent) => {
+    onClose();
+    if (onPick) return onPick(hit.to.replace('/dev/', ''));
+    remember(hit);
+    router.push(hit.to);
+  };
+  const group = (heading: string, hits: Recent[]) => hits.length > 0 && (
+    <CommandGroup heading={heading}>
+      {hits.map((hit) => (
+        <CommandItem key={hit.key} value={`${heading} ${hit.key}`} onSelect={() => pick(hit)}>
+          {hit.id ? <Face id={hit.id} login={hit.title} size={36} /> : <Flag iso={hit.iso!} className="w-9 text-center text-2xl" />}
+          <span className="grid min-w-0 leading-tight"><b className="truncate">{hit.title}</b><span className="truncate text-[0.92rem] text-muted-foreground group-active/command-item:text-inherit pointer-fine:group-data-selected/command-item:text-inherit">{hit.note}</span></span>
+        </CommandItem>
+      ))}
+    </CommandGroup>
+  );
+
+  return (
+    <Command shouldFilter={false} loop label="Search">
+      <CommandInput ref={input} value={text} onValueChange={setText} placeholder={onPick ? 'GitHub username' : 'Username or country'} autoCapitalize="none" enterKeyHint="go">
+        <Button variant="ghost" size="sm" onClick={onClose}>Close</Button>
+      </CommandInput>
+      <CommandList className="max-md:max-h-none max-md:flex-1">
+        {!q && !onPick && group('Recent', recent)}
+        {group(q ? 'Countries' : 'Popular countries', foundPlaces)}
+        {group('Developers', foundPeople)}
+        {failed ? <CommandEmpty>Search didn't load. Close this and try again.</CommandEmpty>
+          : index && q && <CommandEmpty>No one ranked matches “{text}”. Rankings start from each country's most-followed developers. <Link href="/how#join" onClick={onClose}>You can add yourself</Link>.</CommandEmpty>}
+      </CommandList>
+    </Command>
+  );
+}

@@ -1,0 +1,124 @@
+@layer components {
+  /* Wander GitRank borrows from airports: signage type and colour, a flap board, passports and seats. */
+  :root {
+    --yellow: #ffc61a;
+    --ink: #0f1c24;
+    --clay: #d4603a;
+    --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+    --gutter: clamp(18px, 5vw, 80px);
+    --bar: 66px;
+    font-family: var(--font-latin, 'Overpass Variable'), 'Overpass Variable', 'Helvetica Neue', Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+  :root, [data-theme='day'] {
+    color-scheme: light;
+    --sky: #f7f8f6; --paper: #f7f8f6; --card: #e5ebec; --text: #0f1c24; --soft: #4b5b64; --line: #c3ced2;
+    --lift: #ffffff; --stage: #ffc61a; --on-stage: #0f1c24;
+    --signal-ink: #b87f00; --clay-text: #a8431f; --up: #0b7257; --down: #a8431f;
+    --board: #0f1c24; --flap: #1c2d38;
+  }
+  :root:is([data-theme='night'], [data-theme='dark']) {
+    color-scheme: dark;
+    --sky: #0c1820; --paper: #11212b; --card: #182c38; --text: #eaf1f4; --soft: #9fb3be; --line: #2b4250;
+    --lift: #182c38; --stage: #0c1820; --on-stage: #ffc61a;
+    --signal-ink: #ffc61a; --clay-text: #f08a63; --up: #4fcfa7; --down: #f08a63;
+    --board: #071016; --flap: #14232d;
+  }
+  * { -webkit-tap-highlight-color: transparent; }
+  html { background: var(--sky); color: var(--text); scrollbar-color: var(--soft) transparent; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { position: relative; overflow-x: clip; min-height: 100dvh; }
+  a { color: inherit; text-decoration: underline; text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+  button { cursor: pointer; }
+  a, button { touch-action: manipulation; }
+  h1, h2, h3 { font-weight: 900; line-height: 0.95; letter-spacing: -0.035em; text-wrap: balance; }
+  :focus-visible { outline: 3px solid var(--signal-ink); outline-offset: 3px; border-radius: 6px; }
+  #content:focus { outline: none; }
+  /* A new page fades in. On a phone it slides: from the right when going deeper, from the left when coming back. */
+  #content[data-from] { animation: arrive 0.3s var(--ease) backwards; }
+  @keyframes arrive { from { opacity: 0; translate: var(--from, 0) 0; } }
+  /* First-screen entrances. They are plain CSS, so they play before any script arrives. `--i` is the place in line. */
+  @keyframes rise { from { opacity: 0; translate: 0 22px; } }
+  @keyframes grow { from { scale: 1 0; } }
+  .sr, .skip:not(:focus) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .skip:focus { position: fixed; z-index: 60; top: 12px; left: 12px; padding: 10px 16px; background: var(--yellow); color: var(--ink); border-radius: 8px; }
+  .flag { font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif; font-weight: 400; letter-spacing: 0; }
+
+  .face { position: relative; display: inline-grid; place-items: center; flex: none; border-radius: 50%; overflow: hidden; background: var(--yellow); color: var(--ink); font-weight: 800; line-height: 1; }
+  .face::before { content: attr(data-letter); }
+  .face img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  /* Every button. Overpass sits high in its line, so text gets a little space above it and icons give that space back. */
+  .btn { @apply inline-flex shrink-0 cursor-pointer touch-manipulation items-center justify-center gap-2 rounded-xl border-2 border-transparent pt-[0.16em] font-extrabold whitespace-nowrap no-underline select-none transition-[translate,scale,box-shadow,background-color,border-color,color] duration-250 ease-(--ease) active:scale-[0.97] disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:-mt-[0.16em] [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-5; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+
+  /* Navigation */
+  .nav { position: sticky; z-index: 30; top: 0; display: flex; align-items: center; gap: 22px; height: var(--bar); padding: 0 var(--gutter); background: var(--sky); border-bottom: 1px solid var(--line); }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 900; text-decoration: none; letter-spacing: -0.02em; white-space: nowrap; }
+  .brand span, .nav nav a { padding-top: 0.16em; }
+  .nav nav { display: flex; align-self: stretch; gap: 4px; margin-right: auto; }
+  .nav nav a { position: relative; display: flex; align-items: center; padding-inline: 12px; text-decoration: none; font-weight: 600; color: var(--soft); transition: color 0.2s; }
+  .nav nav a.active { color: var(--text); }
+  @media (hover: hover) {
+    .nav nav a:hover { color: var(--text); }
+  }
+  .here { position: absolute; left: 12px; right: 12px; bottom: -1px; height: 4px; background: var(--yellow); }
+  kbd { margin-left: auto; padding: 2px 8px 0; border-radius: 5px; background: var(--sky); color: var(--soft); font: inherit; font-size: 0.85rem; }
+  .tabs, .appbar { display: none; }
+  .crumbs { display: flex; flex-wrap: wrap; gap: 4px 9px; font-size: 0.95rem; }
+  .crumbs a { padding-block: 4px; }
+  .crumbs span { padding-block: 4px; opacity: 0.75; }
+
+  /* Sections */
+  .band { padding: clamp(60px, 8vw, 120px) var(--gutter) 0; overflow-x: clip; }
+  .lead { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px 60px; margin-bottom: clamp(22px, 3vw, 40px); }
+  .lead h2 { font-size: clamp(2.1rem, 5vw, 4.2rem); letter-spacing: -0.045em; }
+  .lead p { max-width: 32em; font-size: 1.1rem; color: var(--soft); }
+  .lead p b { color: var(--clay-text); }
+  .lens-note { margin: 12px 0 26px; color: var(--soft); }
+
+  /* Footer */
+  .footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 40px; padding: 30px var(--gutter) 36px; color: var(--soft); font-size: 0.92rem; }
+  .footer a { margin-right: 18px; }
+
+  /* Inner pages */
+  .page { min-height: 80vh; padding: 44px var(--gutter) 90px; }
+  .page.flush { min-height: 0; padding-top: 14px; }
+  .page > h1 { margin-bottom: 18px; font-size: clamp(2.5rem, 6vw, 4.8rem); letter-spacing: -0.05em; }
+  .notice .actions { grid-template-columns: 1fr; }
+  .notice p { max-width: 36em; margin-bottom: 24px; font-size: 1.1rem; }
+  @media (max-width: 1080px) {
+    .nav kbd { display: none; }
+  }
+  @media (max-width: 860px) {
+    :root { --bar: 56px; }
+    body { padding-bottom: calc(66px + env(safe-area-inset-bottom)); }
+    .nav > nav, .crumbs { display: none; }
+    .nav { justify-content: space-between; height: calc(var(--bar) + env(safe-area-inset-top)); padding-top: env(safe-area-inset-top); }
+    .nav:has(.appbar) { padding-left: 6px; }
+    .nav:has(.appbar) .brand { display: none; }
+    .appbar { display: flex; align-items: center; min-width: 0; }
+    .here-name { min-width: 0; padding: 3px 8px 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 1.15rem; font-weight: 800; letter-spacing: -0.02em; opacity: 0; transform: translateY(8px); transition: opacity 0.2s, transform 0.3s var(--ease); }
+    .here-name[data-shown='true'] { opacity: 1; transform: none; }
+    #content[data-from='left'] { --from: -28px; }
+    #content[data-from='right'] { --from: 28px; }
+    .tabs :is(a, button):active span { scale: 0.88; }
+    .tabs span { transition: scale 0.2s var(--ease); }
+    .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .actions > :first-child:not(:nth-last-child(2)) { grid-column: 1 / -1; }
+    html { scroll-padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+    .tabs { position: fixed; z-index: 30; inset: auto 0 0; display: grid; grid-template-columns: repeat(4, 1fr); padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); background: var(--lift); border-top: 1px solid var(--line); }
+    .tabs :is(a, button) { display: grid; justify-items: center; gap: 1px; padding: 2px 0; border: 0; background: none; color: var(--soft); font-size: 0.76rem; font-weight: 600; text-decoration: none; }
+    .tabs .active { color: var(--text); }
+    .tabs span { position: relative; display: grid; place-items: center; width: 56px; height: 30px; }
+    .tabs i { position: absolute; inset: 0; border-radius: 99px; background: var(--yellow); }
+    .tabs svg { position: relative; }
+    .tabs .active svg { color: var(--ink); }
+  }
+  @media (max-width: 760px) {
+    .page { padding-top: 24px; }
+    .lead h2 { font-size: 2.1rem; }
+  }
+  @media (max-width: 359px) { .actions { grid-template-columns: 1fr; } }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; } }
+}

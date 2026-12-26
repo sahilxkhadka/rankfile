@@ -4,9 +4,10 @@ You need Node 22 or newer.
 
 ```sh
 npm install
-npm run dev     # the website, with the rankings in data/
-npm test        # the ranking maths
-npm run build   # type check and production build
+npm run dev        # the website, with the rankings in data/
+npm test           # the ranking maths
+npm run typecheck  # types
+npm run build      # every page as a plain file, in out/ (about two minutes)
 ```
 
 ## Where things are
@@ -17,11 +18,25 @@ npm run build   # type check and production build
 | `scripts/collect.mjs` | Reads GitHub and writes `data/countries` |
 | `scripts/lib/metrics.mjs` | The score, streaks and rankings, shared with the website |
 | `scripts/render.mjs` | Writes `rankings/` and the tables in the README |
-| `scripts/site-data.mjs` | Prepares the website's data at build time |
-| `src/` | The website |
+| `src/app/` | The website's addresses ([Next.js](https://nextjs.org) App Router). Each page picks its data and features and does little else |
+| `src/server/` | Reads `data/` at build time. Nothing here reaches the browser |
+| `src/features/` | One folder per part of the site: home, rankings, profile, compare, search and the shell around them |
+| `src/components/` | Pieces that more than one feature uses |
 | `src/components/ui/` | [shadcn/ui](https://ui.shadcn.com) components (Base UI version) in the site's colours |
+| `src/styles/` | One stylesheet per feature, loaded only by the pages that use it |
 
 `data/`, `rankings/` and the README's tables are generated. Change the scripts, not the files.
+
+## How the website is built
+
+There is no server. `npm run build` writes every country and developer as its own HTML page, so search engines can read them and any static host can serve them. Two variables tell the build where it will live:
+
+| Variable | Example | Needed when |
+|:--|:--|:--|
+| `SITE_URL` | `https://you.github.io/wander-gitrank` | Always, for the sitemap and link previews |
+| `BASE_PATH` | `/wander-gitrank` | The site is served from a folder |
+
+GitHub Pages allows 1 GB, and developer pages are most of it, so check `du -sh out` after adding to them.
 
 ## Refreshing one country
 
@@ -34,4 +49,4 @@ A token without any scopes is enough.
 
 ## Adding a ranking
 
-Add an entry to `LENSES` in `scripts/lib/metrics.mjs` and a sentence to `LENS_NOTES` in `src/lib/metrics.ts`. The website, the Markdown and the README pick it up.
+Add an entry to `LENSES` in `scripts/lib/metrics.mjs` and a sentence to `LENS_NOTES` in `src/lib/lenses.ts`. The website, the Markdown and the README pick it up.

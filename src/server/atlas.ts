@@ -1,0 +1,94 @@
+import 'server-only';
+import { LENSES, claudeCommits, cityBoards, rankBy, type Row, type User } from '@pipeline/metrics.mjs';
+import { loadAll, uniqueUsers, type StoredCountry } from '@pipeline/store.mjs';
+import type { City, Country, SearchIndex } from '@/lib/types';
+
+// The only place that reads the collected data. Pages, data files and badges all ask here.
+// Everything is worked out once per build worker and kept, because thousands of pages share it.
+const once = <T,>(make: () => T) => {
+  let made: { value: T } | undefined;
+  return () => (made ??= { value: make() }).value;
+};
+const perCountry = <T,>(make: (stored: StoredCountry) => T) => {
+  const made = new Map<string, T>();
+  return (stored: StoredCountry) => {
+    if (!made.has(stored.slug)) made.set(stored.slug, make(stored));
+    return made.get(stored.slug)!;
+  };
+};
+
+const stored = once(() => new Map(loadAll().map((c) => [c.slug, c])));
+const people = once(() => uniqueUsers([...stored().values()]));
+const worldPlaces = once(() => new Map(rankBy(people(), LENSES[0]).map((u, i) => [u.login, i + 1])));
+
+const slim = (u: User, country = u.country): Row => ({
+  login: u.login, id: u.id, name: u.name, country, location: u.location, language: u.language,
+  weeks: u.weeks, activeDays: u.activeDays, streak: u.streak, momentum: u.momentum, contributions: u.contributions, commits: u.commits,
+  reviews: u.reviews, stars: u.stars, followers: u.followers, score: u.score,
+  claude: u.claude && { commits: u.claude.commits, total: u.claude.total }, before: u.before,
+});
+
+/** Every covered country, by name. */
+export const countries = once((): Country[] => [...stored().values()].map((c) => {
+  const checked = c.users.filter((u) => u.claude);
+  return {
+    slug: c.slug, name: c.name, iso: c.iso, region: c.region, developers: c.developers, ranked: c.users.length,
+    checked: checked.length, withClaude: checked.filter((u) => claudeCommits(u) > 0).length,
+  };
+}).sort((a, b) => a.name.localeCompare(b.name)));
+
+export const totals = once(() => ({
+  people: people().length,
+  countries: stored().size,
+  updatedAt: [...stored().values()].map((c) => c.updatedAt).sort().at(-1) ?? new Date(0).toISOString(),
+}));
+
+/** The top 200 in the world for one way of ranking. */
+export const worldBoard = (key: string) => rankBy(people(), LENSES.find((lens) => lens.key === key)!).slice(0, 200).map((u) => slim(u));
+
+export const rowsOf = (slug: string) => stored().get(slug)?.users.map((u) => slim(u, slug)) ?? [];
+
+export function countryPage(slug: string) {
+  const c = stored().get(slug);
+  const country = countries().find((entry) => entry.slug === slug);
+  if (!c || !country) return undefined;
+  const cities: City[] = cityBoards(c.users, c.cities).slice(0, 12);
+  return { country, cities, rows: rowsOf(slug), entryFollowers: c.entryFollowers, updatedAt: c.updatedAt };
+}
+
+const standings = perCountry((c) => LENSES.map((lens) => {
+  const list = rankBy(c.users, lens);
+  return { lens, of: list.length, places: new Map(list.map((u, i) => [u.login, i + 1])) };
+}));
+
+const neighbour = (u?: User) => u && { login: u.login, id: u.id, score: u.score };
+
+export type Profile = NonNullable<ReturnType<typeof profile>>;
+export function profile(slug: string, login: string) {
+  const c = stored().get(slug);
+  const at = c?.users.findIndex((u) => u.login === login) ?? -1;
+  if (!c || at < 0) return undefined;
+  const user = c.users[at];
+  return {
+    user, rank: at + 1, world: worldPlaces().get(login)!, updatedAt: c.updatedAt,
+    country: { slug, name: c.name, iso: c.iso },
+    above: neighbour(c.users[at - 1]),
+    below: neighbour(c.users[at + 1]),
+    /** Their place in every ranking but Overall, where they have one. */
+    ranks: standings(c).slice(1).flatMap(({ lens, of, places }) => {
+      const place = places.get(login);
+      return place ? [{ key: lens.key, place, of }] : [];
+    }),
+  };
+}
+
+export const everyone = once(() => [...stored().values()].flatMap((c) => c.users.map((u, i) => ({ country: c.slug, name: c.name, user: u, rank: i + 1 }))));
+
+/** What search needs, as short rows: people name their country by its position in the list. */
+export const searchIndex = once((): SearchIndex => {
+  const at = new Map(countries().map((c, i) => [c.slug, i]));
+  return {
+    countries: countries().map((c) => [c.slug, c.name, c.iso, c.ranked, c.developers]),
+    people: people().map((u) => [u.login, u.name === u.login ? '' : u.name, at.get(u.country)!, u.id]),
+  };
+});
