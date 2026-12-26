@@ -3,10 +3,10 @@ import type { Row } from '@pipeline/metrics.mjs';
 import { claudeCommits, claudeShare } from '@pipeline/metrics.mjs';
 import { Scene } from '@/components/Scene';
 import { Board } from '@/features/home/Board';
-import { Cabin, type Seat } from '@/features/home/Cabin';
+import { Graph, type Square } from '@/features/home/Graph';
 import { Quick } from '@/features/home/Quick';
 import { SearchButton } from '@/features/search/SearchButton';
-import { num, plural } from '@/lib/format';
+import { num } from '@/lib/format';
 import { countries, totals, worldBoard } from '@/server/atlas';
 import { StructuredData, at } from '@/lib/site';
 import { describe } from '@/server/seo';
@@ -15,8 +15,11 @@ import '@/styles/home.css';
 const DESCRIPTION = `See where you rank on GitHub: ${num(totals().people)} developers in ${totals().countries} countries, ranked by steady work, streaks and commits with Claude.`;
 export const metadata = { ...describe({ title: 'Where do you rank on GitHub?', description: DESCRIPTION, path: '/' }), title: { absolute: 'Wander GitRank: where do you rank on GitHub?' } };
 
+/** A year of weeks on a big screen. A phone shows fewer, big enough to tap (see `.squares`). */
+const SQUARES = { wide: 53 * 7, narrow: 12 * 7 };
+
 export default function Home() {
-  const world = worldBoard('score');
+  const world = worldBoard('score', SQUARES.wide);
   const places = countries().map(({ slug, name, iso }) => ({ slug, name, iso }));
   const biggest = [...countries()].sort((a, b) => b.developers - a.developers).slice(0, 5).map((c) => c.slug);
   return (
@@ -32,14 +35,13 @@ export default function Home() {
         <h2 className="sr">Top ten</h2>
         <Board places={places} world={world.slice(0, 10).map((u) => ({ login: u.login, country: u.country!, score: u.score }))} />
       </Scene>
-      <Scene play="board" className="band cabin">
+      <Scene play="commit" className="band coders">
         <div className="lead">
           <h2>Who codes with Claude?</h2>
-          {/* A phone shows a third of the plane, so its seats are big enough to tap. */}
-          <Count top={world.slice(0, 180)} className="only-wide" />
-          <Count top={world.slice(0, 60)} className="only-narrow" />
+          <Count top={world} className="only-wide" />
+          <Count top={world.slice(0, SQUARES.narrow)} className="only-narrow" />
         </div>
-        <Cabin seats={world.slice(0, 180).map(seat)} />
+        <Graph squares={world.map(square)} />
       </Scene>
     </main>
   );
@@ -47,12 +49,7 @@ export default function Home() {
 
 function Count({ top, className }: { top: Row[]; className: string }) {
   const [checked, lit] = [top.filter((u) => u.claude).length, top.filter(claudeCommits).length];
-  return <p className={className}>Each seat is one of the world's top {top.length} developers. <b>{lit} of the {checked}</b> checked so far published a commit with Claude this year.</p>;
+  return <p className={className}>Each square is one of the world's top {top.length} developers. <b>{lit} of the {checked}</b> checked so far published a commit with Claude this year.</p>;
 }
 
-function seat(u: Row): Seat {
-  const [count, share] = [claudeCommits(u), claudeShare(u)];
-  const note = !u.claude ? 'Not checked yet' : !count ? 'No public commits with Claude this year'
-    : share === null ? 'Uses Claude, count unclear' : `${plural(count, 'commit')} with Claude, ${share}% of the total`;
-  return { login: u.login, id: u.id, country: u.country!, fill: count ? Math.round(25 + (share ?? 0) * 0.75) : 0, note };
-}
+const square = (u: Row): Square => ({ login: u.login, id: u.id, country: u.country!, commits: u.claude ? claudeCommits(u) : null, share: claudeShare(u) });

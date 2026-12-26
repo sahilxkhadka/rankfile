@@ -1,5 +1,5 @@
 @layer components {
-  /* Wander GitRank borrows from airports: signage type, a flap board, passports and seats. Its colours are in themes.css. */
+  /* Wander GitRank borrows from airports (signage type, a flap board, passports) and from GitHub (its colours, a contribution graph). Its colours are in themes.css. */
   :root {
     --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
     --gutter: clamp(18px, 5vw, 80px);

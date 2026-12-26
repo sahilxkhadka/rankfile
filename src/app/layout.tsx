@@ -24,12 +24,12 @@ export const metadata: Metadata = {
 };
 export const viewport: Viewport = {
   width: 'device-width', initialScale: 1, viewportFit: 'cover', interactiveWidget: 'resizes-content',
-  themeColor: [{ media: '(prefers-color-scheme: light)', color: '#f7f8f6' }, { media: '(prefers-color-scheme: dark)', color: '#0c1820' }],
+  themeColor: [{ media: '(prefers-color-scheme: light)', color: '#ffffff' }, { media: '(prefers-color-scheme: dark)', color: '#0d1117' }],
 };
 
 export default function Layout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" data-look="airport" data-theme="day" data-scroll-behavior="smooth" className={overpass.variable} suppressHydrationWarning>
+    <html lang="en" data-look="github" data-theme="day" data-scroll-behavior="smooth" className={overpass.variable} suppressHydrationWarning>
       <head><script dangerouslySetInnerHTML={{ __html: DRESS }} /></head>
       <body><Shell>{children}<Footer updatedAt={totals().updatedAt} /></Shell></body>
     </html>

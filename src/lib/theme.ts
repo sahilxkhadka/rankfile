@@ -23,4 +23,4 @@ export function onChange(run: () => void) {
 }
 
 /** Runs in the page's head, before the first paint, so nobody sees a flash of the wrong colours. */
-export const DRESS = `try{const d=document.documentElement.dataset,s=localStorage;d.look=s.getItem('look')||'airport';d.theme=s.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'night':'day')}catch{}`;
+export const DRESS = `try{const d=document.documentElement.dataset,s=localStorage;d.look=s.getItem('look')||'github';d.theme=s.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'night':'day')}catch{}`;

@@ -25,13 +25,13 @@ export const Points = ({ user: u }: { user: User }) => (
   </Seen>
 );
 
-/** How much of their public work names Claude. A hundred seats, one for each percent. */
+/** How much of their public work names Claude. A hundred squares, one for each percent. */
 export function WithClaude({ user: u }: { user: User }) {
   const [count, share] = [claudeCommits(u), claudeShare(u)];
   const lit = share ? Math.max(1, Math.round(share)) : 0;
   const note = !count ? 'No public commits this year name Claude as co-author.'
     : share === null ? 'They ship public commits with Claude, but their work is copied into so many repositories that a count would mislead.'
-      : `${num(count)} public commit${count === 1 ? '' : 's'} this year name${count === 1 ? 's' : ''} Claude as co-author. Each seat is 1% of the commits GitHub search finds.`;
+      : `${num(count)} public commit${count === 1 ? '' : 's'} this year name${count === 1 ? 's' : ''} Claude as co-author. Each square is 1% of the commits GitHub search finds.`;
   return (
     <Seen className="with-claude">
       <h2>Written with Claude</h2>

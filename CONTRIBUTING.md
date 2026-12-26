@@ -29,7 +29,7 @@ npm run build      # every page as a plain file, in out/ (about two minutes)
 
 ## Colours
 
-There are two looks, airport and GitHub, each in light and dark. They are four blocks of named colours in `src/styles/themes.css`, and nothing else in the site names a colour. To add a look, copy a pair of blocks and offer it in `src/features/shell/Theme.tsx`.
+There are two looks, GitHub (the default) and airport, each in light and dark. They are four blocks of named colours in `src/styles/themes.css`, and nothing else in the site names a colour. To add a look, copy a pair of blocks and offer it in `src/features/shell/Theme.tsx`.
 
 ## How the website is built
 

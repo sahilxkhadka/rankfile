@@ -11,6 +11,8 @@
     --signal: #ffc61a; --on-signal: #0f1c24; --signal-ink: #b87f00; --mark: var(--signal);
     /* Claude's numbers, and better or worse. */
     --clay: #d4603a; --clay-text: #a8431f; --clay-deep: #b9481f; --up: #0b7257; --down: #a8431f;
+    /* Someone's share of commits with Claude in five shades, from none up. */
+    --heat-0: #e5ebec; --heat-1: #f6cdbb; --heat-2: #ea9a79; --heat-3: #d4603a; --heat-4: #8f3413;
     /* The first screen and its search field. */
     --stage: #ffc61a; --on-stage: #0f1c24; --stage-line: transparent;
     --field: #ffffff; --on-field: #4b5b64; --field-line: transparent; --go: #0f1c24; --on-go: #ffffff;
@@ -28,6 +30,7 @@
     color-scheme: dark;
     --sky: #0c1820; --card: #182c38; --lift: #182c38; --text: #eaf1f4; --soft: #9fb3be; --line: #2b4250;
     --signal-ink: #ffc61a; --clay-text: #f08a63; --up: #4fcfa7; --down: #f08a63;
+    --heat-0: #20343f; --heat-1: #5c2f22; --heat-2: #96452a; --heat-3: #d4603a; --heat-4: #ffb594;
     --stage: #0c1820; --on-stage: #ffc61a; --board: #071016; --flap: #14232d;
   }
 
@@ -36,6 +39,7 @@
     --sky: #ffffff; --card: #eff2f5; --lift: #ffffff; --text: #1f2328; --soft: #59636e; --line: #d1d9e0;
     --signal: #1f883d; --on-signal: #ffffff; --signal-ink: #0969da; --mark: #fd8c73;
     --clay: #bc4c00; --clay-text: #bc4c00; --clay-deep: #bc4c00; --up: #1a7f37; --down: #d1242f;
+    --heat-0: #eff2f5; --heat-1: #fecfaa; --heat-2: #f68c41; --heat-3: #b8500f; --heat-4: #70300f;
     --stage: #f6f8fa; --on-stage: #1f2328; --stage-line: #d1d9e0;
     --on-field: #59636e; --field-line: #d1d9e0; --go: #1f883d;
     --board: #25292e; --on-board: #f0f6fc; --board-soft: #9198a1; --flap: #3d444d; --slit: #1f2328;
@@ -49,6 +53,7 @@
     --sky: #0d1117; --card: #212830; --lift: #151b23; --text: #f0f6fc; --soft: #9198a1; --line: #3d444d;
     --signal: #238636; --signal-ink: #4493f8; --mark: #f78166;
     --clay: #db6d28; --clay-text: #db6d28; --clay-deep: #9b4215; --up: #3fb950; --down: #f85149;
+    --heat-0: #212830; --heat-1: #632f0d; --heat-2: #984b10; --heat-3: #ed8326; --heat-4: #fac68f;
     --stage: #0d1117; --on-stage: #f0f6fc; --stage-line: #3d444d;
     --field: #151b23; --on-field: #9198a1; --field-line: #3d444d; --go: #238636;
     --board: #010409; --flap: #212830; --slit: #010409; --dusk: #010409; --dusk-mark: #3fb950;

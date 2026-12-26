@@ -43,8 +43,8 @@ export const totals = once(() => ({
   updatedAt: [...stored().values()].map((c) => c.updatedAt).sort().at(-1) ?? new Date(0).toISOString(),
 }));
 
-/** The top 200 in the world for one way of ranking. */
-export const worldBoard = (key: string) => rankBy(people(), LENSES.find((lens) => lens.key === key)!).slice(0, 200).map((u) => slim(u));
+/** The top of the world for one way of ranking. */
+export const worldBoard = (key: string, count = 200) => rankBy(people(), LENSES.find((lens) => lens.key === key)!).slice(0, count).map((u) => slim(u));
 
 export const rowsOf = (slug: string) => stored().get(slug)?.users.map((u) => slim(u, slug)) ?? [];
 

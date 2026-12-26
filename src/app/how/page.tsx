@@ -22,7 +22,7 @@ export default function How() {
       <p>The Overall ranking uses a score out of 1,000, made of five parts. Counting contributions alone would put accounts that post hundreds of automated commits a day on top, so no single part can carry someone there.</p>
       <ul className="weights">{SCORE_PARTS.map((p) => <li key={p.key} style={{ flexGrow: p.weight }}><b>{p.weight}</b><span>{p.label}</span></li>)}</ul>
       <dl>{SCORE_PARTS.map((p) => <div key={p.key}><dt>{p.label}</dt><dd>{HOW[p.key]}</dd></div>)}</dl>
-      <h2>Commits with Claude</h2>
+      <h2 id="claude">Commits with Claude</h2>
       <p>Claude Code signs the commits it helps write with a co-author line. We count a person's public commits from the past year that carry it, and divide by all their public commits in the same search. It's a fact about how someone works, so it never adds to or takes away from the score.</p>
       <p>GitHub's commit search also finds copies of a commit in other people's repositories. So the count never goes above the person's own commits, and we mark it unclear and leave it off the Claude ranking when copies outnumber them five to one.</p>
       <p>The count misses private work, commits where the line was removed, and code from Claude that was committed by hand.</p>

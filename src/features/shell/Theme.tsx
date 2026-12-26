@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import { tint, wear, wearing, type Part } from '@/lib/theme';
 
 const flip = (part: Part, one: string, other: string) => () => wear(part, wearing(part) === other ? one : other);
-const LOOK = 'Switch between airport and GitHub colors';
+const LOOK = 'Switch between GitHub and airport colors';
 const TIME = 'Switch between light and dark';
 
 /** Two switches: whose colours, and light or dark. */
