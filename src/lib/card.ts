@@ -1,4 +1,5 @@
-import { avatar, num, type Country, type User } from './data';
+import { avatar, inside, num, type Country, type User } from './data';
+import { ribbon, rosette } from './guilloche';
 import { claudeShare, streakDays, type Stamp } from './metrics';
 
 const INK = '#0f1c24';
@@ -12,44 +13,72 @@ const picture = (url: string) => new Promise<HTMLImageElement | null>((resolve) 
   img.src = url;
 });
 
-/** Draws the share card, 1200 by 630, the size link previews use. */
+/** Draws the share card, 1200 by 630, the size link previews use: the same open passport as the page. */
 export async function drawCard(u: User, rank: number, country: Country, marks: Stamp[]) {
   // A font that fails to load isn't worth losing the card over: the browser's own steps in.
   await document.fonts.load('900 40px "Overpass Variable"', `${u.name ?? ''}${u.login}`).catch(() => []);
   const canvas = document.createElement('canvas');
   canvas.width = 1200; canvas.height = 630;
   const g = canvas.getContext('2d')!;
-  const font = (weight: number, size: number) => { g.font = `${weight} ${size}px "Overpass Variable", sans-serif`; };
+  const font = (weight: number, size: number) => { g.font = `${weight} ${size}px "Overpass Variable", sans-serif`; g.letterSpacing = weight === 900 ? `${size * -0.045}px` : '0px'; };
   const fit = (text: string, weight: number, size: number, width: number) => { do font(weight, size--); while (g.measureText(text).width > width && size > 18); };
-  g.fillStyle = YELLOW; g.fillRect(0, 0, 1200, 630);
-  g.fillStyle = INK; g.beginPath(); g.roundRect(760, 40, 400, 550, 28); g.fill();
+  const fade = (x0: number, y0: number, x1: number, y1: number, ...stops: string[]) => { const f = g.createLinearGradient(x0, y0, x1, y1); stops.forEach((c, i) => f.addColorStop(i / (stops.length - 1), c)); return f; };
+  const page = (x: number, corners: number[], paint: () => void) => { g.save(); g.beginPath(); g.roundRect(x, 38, 562, 554, corners); g.clip(); paint(); g.restore(); };
 
-  const img = await picture(avatar(u.id, 280));
-  g.save(); g.beginPath(); g.arc(130, 130, 80, 0, 7); g.fillStyle = INK; g.fill(); g.clip();
-  if (img) g.drawImage(img, 50, 50, 160, 160);
-  g.restore();
-  if (!img) { g.fillStyle = YELLOW; font(900, 90); g.textAlign = 'center'; g.fillText(u.login[0].toUpperCase(), 130, 162); g.textAlign = 'left'; }
-  g.fillStyle = INK;
-  fit(u.name, 900, 44, 480); g.fillText(u.name, 236, 126);
-  fit(`@${u.login}`, 500, 28, 480); g.fillText(`@${u.login}`, 236, 168);
-  font(900, 190); g.fillText(`#${rank}`, 40, 410);
-  fit(`in ${country.name}`, 700, 46, 660); g.fillText(`in ${country.name}`, 50, 470);
-  const line = [`Score ${u.score}`, marks[0]?.title, claudeShare(u) ? `${claudeShare(u)}% with Claude` : ''].filter(Boolean).join('   ');
-  fit(line, 600, 28, 660); g.fillText(line, 50, 522);
-  font(500, 22); g.fillText('Wander GitRank', 50, 582);
+  g.fillStyle = fade(0, 0, 900, 630, '#29495a', INK); g.fillRect(0, 0, 1200, 630);
+  g.save(); g.shadowColor = 'rgb(0 0 0 / 0.6)'; g.shadowBlur = 40; g.shadowOffsetY = 18;
+  g.fillStyle = '#1f3b49'; g.beginPath(); g.roundRect(28, 28, 1144, 574, 28); g.fill(); g.restore();
 
-  g.translate(960, 300);
-  const max = Math.max(...u.weeks, 1);
-  g.lineWidth = 7; g.lineCap = 'round';
-  u.weeks.forEach((n, i) => {
-    g.save(); g.rotate(((i + 1) / u.weeks.length) * Math.PI * 2);
-    g.strokeStyle = n === max ? YELLOW : '#dbe6ec';
-    g.beginPath(); g.moveTo(0, -88); g.lineTo(0, -90 - 80 * Math.sqrt(n / max)); g.stroke(); g.restore();
+  page(38, [20, 0, 0, 20], () => {
+    g.fillStyle = fade(38, 38, 600, 592, '#ffffff', '#fff6d8'); g.fillRect(38, 38, 562, 554);
+    g.save(); g.translate(38, 38); g.lineWidth = 0.9; g.strokeStyle = YELLOW; g.globalAlpha = 0.5;
+    ribbon(g, u.weeks, { width: 562, middle: 180, depth: 130 }); g.restore();
+    g.fillStyle = fade(530, 0, 600, 0, 'rgb(60 40 0 / 0)', 'rgb(60 40 0 / 0.2)'); g.fillRect(530, 38, 70, 554);
   });
-  g.textAlign = 'center'; g.fillStyle = '#fff'; font(900, 42); g.fillText(num(u.contributions), 0, 8);
-  g.fillStyle = '#dbe6ec'; font(500, 20); g.fillText(u.private > 0 ? 'public this year' : 'this year', 0, 34);
-  if (u.private > 0) { font(500, 17); g.fillText(`${num(u.private)} private`, 0, 58); }
-  font(500, 24); g.fillText(`${u.activeDays} active days, ${streakDays(u.streak)}-day streak`, 0, 245);
+  page(600, [0, 20, 20, 0], () => {
+    g.fillStyle = fade(600, 38, 1162, 592, '#ffb800', '#ffcb33', '#ffd75c'); g.fillRect(600, 38, 562, 554);
+    g.fillStyle = fade(600, 0, 670, 0, 'rgb(90 50 0 / 0.3)', 'rgb(90 50 0 / 0)'); g.fillRect(600, 38, 70, 554);
+  });
+
+  const img = await picture(avatar(u.id, 400));
+  g.fillStyle = '#fff'; g.beginPath(); g.roundRect(66, 70, 172, 212, 14); g.fill();
+  g.save(); g.beginPath(); g.roundRect(73, 77, 158, 198, 9); g.fillStyle = YELLOW; g.fill(); g.clip();
+  if (img) { const side = 198; g.drawImage(img, 152 - side / 2, 77, side, side); }
+  g.restore();
+  g.fillStyle = INK;
+  if (!img) { font(900, 100); g.textAlign = 'center'; g.fillText(u.login[0].toUpperCase(), 152, 212); g.textAlign = 'left'; }
+  fit(u.name, 900, 46, 310); g.fillText(u.name, 262, 122);
+  fit(`@${u.login}`, 600, 24, 310); g.fillText(`@${u.login}`, 262, 156);
+  fit(`#${rank}`, 900, 130, 310); g.fillText(`#${rank}`, 256, 268);
+  fit(inside(country.name), 700, 34, 500); g.fillText(inside(country.name), 68, 338);
+  g.fillRect(68, 362, 504, 2);
+  const facts: [string, string][] = [['Overall score', num(u.score)], ['In the world', u.world ? `#${num(u.world)}` : ''], ['Active days', num(u.activeDays)], ['Longest streak', `${streakDays(u.longestStreak)} days`], ['Mostly writes', u.language ?? ''], ['With Claude', claudeShare(u) ? `${claudeShare(u)}%` : '']];
+  facts.filter(([, value]) => value).forEach(([label, value], i) => {
+    const [x, y] = [68 + (i % 3) * 172, 398 + Math.floor(i / 3) * 70];
+    g.fillStyle = '#55616a'; font(500, 17); g.fillText(label, x, y);
+    g.fillStyle = INK; fit(value, 800, 25, 160); g.fillText(value, x, y + 29);
+  });
+  g.fillStyle = INK; font(800, 21); g.fillText('Wander GitRank', 68, 560);
+
+  g.save(); g.translate(881, 315); g.strokeStyle = INK; g.lineWidth = 0.9; g.globalAlpha = 0.75;
+  rosette(g, u.weeks, { inner: 112, outer: 262 });
+  g.globalAlpha = 1; g.textAlign = 'center'; g.fillStyle = INK;
+  fit(num(u.contributions), 900, 58, 190); g.fillText(num(u.contributions), 0, 6);
+  font(600, 20); g.fillText('public contributions', 0, 38);
+  if (u.private > 0) g.fillText(`and ${num(u.private)} private`, 0, 63);
+  g.restore();
+
+  marks.slice(0, 3).forEach((mark, i) => {
+    const [x, y, turn] = [[1048, 96, 0.14], [722, 540, -0.1], [1040, 540, 0.08]][i];
+    g.save(); g.translate(x, y); g.rotate(turn); g.textAlign = 'center';
+    font(900, 21); const wide = g.measureText(mark.title).width; font(600, 15);
+    const width = Math.max(wide, g.measureText(mark.note).width) + 34;
+    g.beginPath(); g.roundRect(-width / 2, -30, width, 62, i === 1 ? 31 : 10);
+    g.fillStyle = 'rgb(255 203 51 / 0.92)'; g.fill();
+    g.strokeStyle = g.fillStyle = mark.key === 'claude' ? '#96350f' : '#23323c'; g.lineWidth = 3; g.stroke();
+    font(900, 21); g.fillText(mark.title, 0, -1); font(600, 15); g.fillText(mark.note, 0, 20);
+    g.restore();
+  });
 
   const blob = await new Promise<Blob>((resolve, reject) => canvas.toBlob((b) => (b ? resolve(b) : reject(new Error('No image'))), 'image/png'));
   return new File([blob], `${u.login}-wander-gitrank.png`, { type: 'image/png' });

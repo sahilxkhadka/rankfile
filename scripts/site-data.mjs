@@ -34,9 +34,11 @@ for (const lens of LENSES) {
     return pool.get(user.login).index;
   });
 }
+// Everyone's place among all ranked developers, shown in their passport.
+const world = new Map(rankBy([...people], LENSES[0]).map((user, i) => [user.login, i + 1]));
 out('world.json', { users: [...pool.values()].map((p) => p.user), boards });
 out('search.json', people.map((u) => [u.login, u.name === u.login ? '' : u.name, u.country, u.id]));
-for (const c of all) out(`countries/${c.slug}.json`, { slug: c.slug, updatedAt: c.updatedAt, developers: c.developers, entryFollowers: c.entryFollowers, cities: cityBoards(c.users, c.cities).slice(0, 12), users: c.users });
+for (const c of all) out(`countries/${c.slug}.json`, { slug: c.slug, updatedAt: c.updatedAt, developers: c.developers, entryFollowers: c.entryFollowers, cities: cityBoards(c.users, c.cities).slice(0, 12), users: c.users.map((u) => ({ ...u, world: world.get(u.login) })) });
 
 // README badges: badge/<login>.svg
 for (const c of all) {

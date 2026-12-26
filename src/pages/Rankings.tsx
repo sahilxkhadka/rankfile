@@ -9,7 +9,7 @@ import { LensTabs, nextLens } from '../components/LensTabs';
 import { Picker } from '../components/Picker';
 import { RankTable } from '../components/RankTable';
 import { Weekdays } from '../components/Year';
-import { claudeUse, compact, flag, num, useCountry, useData, useIndex, type Country, type CountryFile, type User, type World as WorldFile } from '../lib/data';
+import { claudeUse, compact, flag, inside, num, useCountry, useData, useIndex, type Country, type CountryFile, type User, type World as WorldFile } from '../lib/data';
 import { LENS_NOTES, lensOf, livesIn, rankBy, type Lens } from '../lib/metrics';
 import { useKept, usePage } from '../lib/page';
 import { useSwipe } from '../lib/swipe';
@@ -68,7 +68,7 @@ function Local({ country }: { country: Country }) {
   return (
     <main>
       <Header title={country.name} country={country} facts={[['Developers', compact(file.developers)], ['Ranked', String(file.users.length)], ['Followers to get in', num(file.entryFollowers)]]} />
-      <Ranking lens={lens} rank={(key) => set('by', key)} ranked={ranked} shown={ranked} find={`Find someone in ${country.name}`} country={country.slug} moves={!city}>
+      <Ranking lens={lens} rank={(key) => set('by', key)} ranked={ranked} shown={ranked} find={`Find someone ${inside(country.name)}`} country={country.slug} moves={!city}>
         {file.cities.length > 0 && <Picker label="City" value={city} onChange={(value) => set('city', value)} options={[{ value: '', label: 'Every city' }, ...file.cities.map((c) => ({ value: c.name, label: c.name, note: String(c.count) }))]} />}
       </Ranking>
       <About country={country} file={file} />

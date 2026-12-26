@@ -1,7 +1,7 @@
 import { useMemo, useState, useTransition } from 'react';
 import { Link } from 'react-router';
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
-import { flag, load, useData, useIndex, type Country, type CountryFile, type User, type World } from '../lib/data';
+import { flag, inside, load, useData, useIndex, type Country, type CountryFile, type User, type World } from '../lib/data';
 import { useMedia } from '../lib/media';
 import { LENSES, rankBy, show } from '../lib/metrics';
 import { Flap } from './Flap';
@@ -33,7 +33,7 @@ function Global() {
 function Local({ country }: { country: Country }) {
   const { users } = useData<CountryFile>(`countries/${country.slug}`);
   const top = useMemo(() => rankBy([...users], OVERALL).slice(0, 10).map((u) => ({ ...u, country: country.slug })), [users, country]);
-  return <><Rows users={top} /><Link className="full" to={`/country/${country.slug}`}>See everyone in {country.name}</Link></>;
+  return <><Rows users={top} /><Link className="full" to={`/country/${country.slug}`}>See everyone {inside(country.name)}</Link></>;
 }
 
 function Rows({ users }: { users: User[] }) {

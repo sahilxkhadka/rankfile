@@ -9,7 +9,7 @@ GitHub developers in 150 countries, ranked by how they work.
 
 <img src="docs/images/home.jpg" alt="The Wander GitRank home page: a search box under the headline Where do you rank on GitHub, beside a split-flap board of the top ten" width="100%">
 
-<img src="docs/images/country.jpg" alt="Nepal's ranking, with tabs for each way to rank and a picker to change country" width="32%"> <img src="docs/images/cabin.jpg" alt="A plane cabin where fuller seats mean more commits written with Claude" width="32%"> <img src="docs/images/passport.jpg" alt="A developer passport with a year ring, rank and stamps" width="32%">
+<img src="docs/images/country.jpg" alt="Nepal's ranking, with tabs for each way to rank and a picker to change country" width="32%"> <img src="docs/images/cabin.jpg" alt="A plane cabin where fuller seats mean more commits written with Claude" width="32%"> <img src="docs/images/passport.jpg" alt="An open passport with a developer's photo, rank and a pattern drawn from their year" width="32%">
 
 </div>
 
@@ -18,7 +18,7 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 - **Seven rankings**: overall, contributions, commits with Claude, streak, rising, code reviews and followers.
 - **Country and city rankings**, all readable right here as Markdown.
 - **Anyone can join**: add your username to [`config/guests.json`](config/guests.json), no following needed.
-- **Passports**: a page per developer with their year, stamps, a share card and a README badge.
+- **Passports**: a page per developer. The pattern in each one is drawn from that person's own year. Comes with a picture to share and a README badge.
 - **Compare**: any two developers, side by side.
 - **A website that's quick to browse**: search for anyone, start from your own country, and watch a split-flap board and a plane cabin fill up.
 - **At home on a phone**: bottom sheets, swipes between rankings, the phone's own share menu, and an icon on your home screen if you want one.

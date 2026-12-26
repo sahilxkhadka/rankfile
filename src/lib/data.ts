@@ -6,7 +6,7 @@ export type User = {
   followers: number; contributions: number; private: number; commits: number; prs: number; reviews: number; issues: number;
   stars: number; topRepo: { name: string; stars: number } | null; language: string | null;
   weeks: number[]; weekdays: number[]; activeDays: number; streak: number; longestStreak: number; momentum: number;
-  score: number; claude?: Claude; before?: number | null; guest?: boolean;
+  score: number; claude?: Claude; before?: number | null; guest?: boolean; world?: number;
 };
 export type Country = {
   slug: string; name: string; iso: string; region: string; developers: number; ranked: number;
@@ -41,3 +41,6 @@ export const signed = (value: number) => `${value > 0 ? '+' : ''}${num(value)}%`
 export const avatar = (id: number, size = 96) => `https://avatars.githubusercontent.com/u/${id}?s=${size}`;
 /** A percentage once enough people are checked to mean something, plain counts before that. */
 export const claudeUse = (c: Country) => (c.checked >= 30 ? `${Math.round((c.withClaude / c.checked) * 100)}%` : c.checked ? `${c.withClaude} of ${c.checked}` : 'Soon');
+
+/** A country's name as it reads in a sentence: "in the Netherlands", but "in Nepal". */
+export const inside = (name: string) => `in ${/^(United |Netherlands|Philippines|Bahamas|Gambia|Maldives|Central African|Dominican|Democratic|DR |Republic|Comoros|Seychelles|Solomon|Marshall)/.test(name) ? 'the ' : ''}${name}`;
