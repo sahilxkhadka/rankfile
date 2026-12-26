@@ -4,9 +4,9 @@
 
 10 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/mitsuhiko"><img src="https://avatars.githubusercontent.com/u/7396?s=48" width="24" height="24" alt=""></a> [mitsuhiko](https://github.com/mitsuhiko)<br><sub>Armin Ronacher</sub> | **941** | 10,335 | 365+d | +3% | 30 | 26,955 | unclear | ▂▂▂▂▂▂▂▂▂▃█▂ |
 | 2 | <a href="https://github.com/nefarius"><img src="https://avatars.githubusercontent.com/u/286631?s=48" width="24" height="24" alt=""></a> [nefarius](https://github.com/nefarius)<br><sub>Benjamin Höglinger-Stelzer</sub> | **925** | 7,326 | 26d | +26% | 1 | 1,654 | 0 | ▁▂▂▂▂▂▂▂▅▃█▄ |
@@ -107,9 +107,9 @@
 | 97 | <a href="https://github.com/rheinwein"><img src="https://avatars.githubusercontent.com/u/775634?s=48" width="24" height="24" alt=""></a> [rheinwein](https://github.com/rheinwein)<br><sub>Laura Tacho</sub> | **118** | 0 | 0d | 0% | 0 | 389 | · | █▆▁▁▁▁▁▁▁▁▁▁ |
 | 98 | <a href="https://github.com/AVINOCICO"><img src="https://avatars.githubusercontent.com/u/38303682?s=48" width="24" height="24" alt=""></a> [AVINOCICO](https://github.com/AVINOCICO)<br><sub>AVINOC</sub> | **86** | 0 | 0d | 0% | 0 | 510 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -143,9 +143,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/odrobnik"><img src="https://avatars.githubusercontent.com/u/333270?s=48" width="24" height="24" alt=""></a> [odrobnik](https://github.com/odrobnik)<br><sub>Oliver Drobnik</sub> | **1,898 <sub>51.9%</sub>** | ▂▄▄▃▅▅▂▂▄▄█▇ |
 | 2 | <a href="https://github.com/martinus"><img src="https://avatars.githubusercontent.com/u/14386?s=48" width="24" height="24" alt=""></a> [martinus](https://github.com/martinus)<br><sub>Martin Leitner-Ankerl</sub> | **1,159 <sub>30.2%</sub>** | ▁▁▂▁▁▁▄▅▆█▇▄ |
@@ -159,9 +159,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mitsuhiko"><img src="https://avatars.githubusercontent.com/u/7396?s=48" width="24" height="24" alt=""></a> [mitsuhiko](https://github.com/mitsuhiko)<br><sub>Armin Ronacher</sub> | **365+d** | ▂▂▂▂▂▂▂▂▂▃█▂ |
 | 2 | <a href="https://github.com/norbusan"><img src="https://avatars.githubusercontent.com/u/1735589?s=48" width="24" height="24" alt=""></a> [norbusan](https://github.com/norbusan)<br><sub>Norbert Preining</sub> | **365+d** | ▃▅▄▅▄▆▄▄▆███ |
@@ -191,9 +191,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/weigert"><img src="https://avatars.githubusercontent.com/u/6532707?s=48" width="24" height="24" alt=""></a> [weigert](https://github.com/weigert)<br><sub>Nick McDonald</sub> | **+219%** | ▃▅▄▁▃▂▂▂▄█▇▃ |
 | 2 | <a href="https://github.com/peacekeeper"><img src="https://avatars.githubusercontent.com/u/290941?s=48" width="24" height="24" alt=""></a> [peacekeeper](https://github.com/peacekeeper)<br><sub>Markus Sabadello</sub> | **+177%** | ▂▅▅▇█▃▂▂▂▇▆▃ |
@@ -223,9 +223,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/akoeplinger"><img src="https://avatars.githubusercontent.com/u/1376924?s=48" width="24" height="24" alt=""></a> [akoeplinger](https://github.com/akoeplinger)<br><sub>Alexander Köplinger</sub> | **3,690** | ▂▅▆▅▃▄▅▆▆▄█▆ |
 | 2 | <a href="https://github.com/TkDodo"><img src="https://avatars.githubusercontent.com/u/1021430?s=48" width="24" height="24" alt=""></a> [TkDodo](https://github.com/TkDodo)<br><sub>Dominik Dorfmeister 🔮</sub> | **1,179** | ▄▆▇█▅▄▄▆▇▇█▆ |
@@ -291,7 +291,7 @@
 
 <details><summary>Vienna (55)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mrousavy"><img src="https://avatars.githubusercontent.com/u/15199031?s=48" width="24" height="24" alt=""></a> [mrousavy](https://github.com/mrousavy)<br><sub>Marc Rousavy</sub> | **911** | ▁▂▂▂▁▂▁▂▃▃▇█ |
 | 2 | <a href="https://github.com/TkDodo"><img src="https://avatars.githubusercontent.com/u/1021430?s=48" width="24" height="24" alt=""></a> [TkDodo](https://github.com/TkDodo)<br><sub>Dominik Dorfmeister 🔮</sub> | **892** | ▄▆▇█▅▄▄▆▇▇█▆ |
@@ -323,7 +323,7 @@
 
 <details><summary>Linz (8)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mikepenz"><img src="https://avatars.githubusercontent.com/u/1476232?s=48" width="24" height="24" alt=""></a> [mikepenz](https://github.com/mikepenz)<br><sub>Mike Penz</sub> | **903** | ▁▂▂▄▃▃▃▄▅█▅▃ |
 | 2 | <a href="https://github.com/martinus"><img src="https://avatars.githubusercontent.com/u/14386?s=48" width="24" height="24" alt=""></a> [martinus](https://github.com/martinus)<br><sub>Martin Leitner-Ankerl</sub> | **899** | ▁▁▂▁▁▁▄▅▆█▇▄ |
@@ -338,7 +338,7 @@
 
 <details><summary>Graz (7)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/clason"><img src="https://avatars.githubusercontent.com/u/2361214?s=48" width="24" height="24" alt=""></a> [clason](https://github.com/clason)<br><sub>Christian Clason</sub> | **808** | ▃▃▅▄▂▂▃▃▄▃▅█ |
 | 2 | <a href="https://github.com/giulioz"><img src="https://avatars.githubusercontent.com/u/1353142?s=48" width="24" height="24" alt=""></a> [giulioz](https://github.com/giulioz)<br><sub>Giulio Zausa</sub> | **636** | ▁▂▂▃▂▂▁▂▅█▄▃ |
@@ -352,7 +352,7 @@
 
 <details><summary>Innsbruck (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jrief"><img src="https://avatars.githubusercontent.com/u/1132472?s=48" width="24" height="24" alt=""></a> [jrief](https://github.com/jrief)<br><sub>Jacob Rief</sub> | **471** | █▃▃▃▁▂▁▁▄▄▅▂ |
 | 2 | <a href="https://github.com/ammaralkhatib"><img src="https://avatars.githubusercontent.com/u/17498503?s=48" width="24" height="24" alt=""></a> [ammaralkhatib](https://github.com/ammaralkhatib)<br><sub>Ammar</sub> | **415** | ▁▁▁▁▁▁▁▁▆▆▆█ |

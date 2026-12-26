@@ -4,9 +4,9 @@
 
 8 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/tortuvshin"><img src="https://avatars.githubusercontent.com/u/9257227?s=48" width="24" height="24" alt=""></a> [tortuvshin](https://github.com/tortuvshin)<br><sub>Turtuvshin Byambaa</sub> | **863** | 3,353 | 46d | +19% | 40 | 1,660 | 0 | ▁██▅▂▃▂▂▆▅▄▃ |
 | 2 | <a href="https://github.com/sadespresso"><img src="https://avatars.githubusercontent.com/u/51638223?s=48" width="24" height="24" alt=""></a> [sadespresso](https://github.com/sadespresso)<br><sub>Батмэнд Ганбаатар</sub> | **701** | 1,192 | 14d | +9% | 7 | 26 | 23 <sub>1.9%</sub> | ▁▂▂▃▃▄▂▂▅▇█▆ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/buya13"><img src="https://avatars.githubusercontent.com/u/359338?s=48" width="24" height="24" alt=""></a> [buya13](https://github.com/buya13)<br><sub>Buyandalai</sub> | **42** | 0 | 0d | 0% | 0 | 20 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/Oyunaa"><img src="https://avatars.githubusercontent.com/u/17977437?s=48" width="24" height="24" alt=""></a> [Oyunaa](https://github.com/Oyunaa)<br><sub>Oyunjargal</sub> | **42** | 0 | 0d | 0% | 0 | 20 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/zolbooo"><img src="https://avatars.githubusercontent.com/u/33338165?s=48" width="24" height="24" alt=""></a> [zolbooo](https://github.com/zolbooo)<br><sub>Oleg</sub> | **1,621 <sub>82.4%</sub>** | ▁▂▁▁▁▁▁▂▂▂▃█ |
 | 2 | <a href="https://github.com/orshih6"><img src="https://avatars.githubusercontent.com/u/34618353?s=48" width="24" height="24" alt=""></a> [orshih6](https://github.com/orshih6)<br><sub>Бат-Орших</sub> | **228 <sub>27.3%</sub>** | ▁▁▁▁▁▂▂▅█▄▇▆ |
@@ -160,9 +160,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/themuuln"><img src="https://avatars.githubusercontent.com/u/75017829?s=48" width="24" height="24" alt=""></a> [themuuln](https://github.com/themuuln) | **365+d** | ▇█▇█▆▆▄▃▆▅▆▄ |
 | 2 | <a href="https://github.com/ByamB4"><img src="https://avatars.githubusercontent.com/u/43212232?s=48" width="24" height="24" alt=""></a> [ByamB4](https://github.com/ByamB4)<br><sub>Byambadalai Sumiya</sub> | **365+d** | ▇█▇▁▁▁▁▁▁▁▂▁ |
@@ -192,9 +192,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/shinebayar-g"><img src="https://avatars.githubusercontent.com/u/3091558?s=48" width="24" height="24" alt=""></a> [shinebayar-g](https://github.com/shinebayar-g)<br><sub>Shinebayar G</sub> | **+283%** | ▁▂▂▁▁▁▁▁▂▃█▄ |
 | 2 | <a href="https://github.com/barsboldb"><img src="https://avatars.githubusercontent.com/u/113093171?s=48" width="24" height="24" alt=""></a> [barsboldb](https://github.com/barsboldb)<br><sub>Barsbold Bayar-Erdene</sub> | **+250%** | ▂▂▂▂▁▃▂▁▃▆█▅ |
@@ -215,9 +215,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/shinebayar-g"><img src="https://avatars.githubusercontent.com/u/3091558?s=48" width="24" height="24" alt=""></a> [shinebayar-g](https://github.com/shinebayar-g)<br><sub>Shinebayar G</sub> | **50** | ▁▂▂▁▁▁▁▁▂▃█▄ |
 | 2 | <a href="https://github.com/tortuvshin"><img src="https://avatars.githubusercontent.com/u/9257227?s=48" width="24" height="24" alt=""></a> [tortuvshin](https://github.com/tortuvshin)<br><sub>Turtuvshin Byambaa</sub> | **40** | ▁██▅▂▃▂▂▆▅▄▃ |
@@ -277,7 +277,7 @@
 
 <details><summary>Ulaanbaatar (63)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/sadespresso"><img src="https://avatars.githubusercontent.com/u/51638223?s=48" width="24" height="24" alt=""></a> [sadespresso](https://github.com/sadespresso)<br><sub>Батмэнд Ганбаатар</sub> | **701** | ▁▂▂▃▃▄▂▂▅▇█▆ |
 | 2 | <a href="https://github.com/khangaikhuu"><img src="https://avatars.githubusercontent.com/u/1220899?s=48" width="24" height="24" alt=""></a> [khangaikhuu](https://github.com/khangaikhuu) | **689** | ▂▂▂▁▂▅█▃▃▄▄▂ |

@@ -4,9 +4,9 @@
 
 9 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/Qard"><img src="https://avatars.githubusercontent.com/u/205482?s=48" width="24" height="24" alt=""></a> [Qard](https://github.com/Qard)<br><sub>Stephen Belanger</sub> | **900** | 10,925 | 61d | +11% | 476 | 524 | 2,627 <sub>32.9%</sub> | ▁▁▁▁▁▂▁▁▁▁▄█ |
 | 2 | <a href="https://github.com/lxsmnsyc"><img src="https://avatars.githubusercontent.com/u/4783372?s=48" width="24" height="24" alt=""></a> [lxsmnsyc](https://github.com/lxsmnsyc)<br><sub>Alexis H. Munsayac</sub> | **893** | 15,823 | 131d | +56% | 485 | 623 | 9,324 <sub>66.4%</sub> | ▁▁▁▁▁▁▁▁▂▃█▃ |
@@ -111,9 +111,9 @@
 | 101 | <a href="https://github.com/yapsharlene"><img src="https://avatars.githubusercontent.com/u/71448190?s=48" width="24" height="24" alt=""></a> [yapsharlene](https://github.com/yapsharlene)<br><sub>Sharlene Yap</sub> | **106** | 0 | 0d | -37% | 0 | 496 | · | ▁▁▁▁▁▁█▇▁▁▁▁ |
 | 102 | <a href="https://github.com/Hajjimeee"><img src="https://avatars.githubusercontent.com/u/114459775?s=48" width="24" height="24" alt=""></a> [Hajjimeee](https://github.com/Hajjimeee) | **94** | 0 | 0d | 0% | 0 | 308 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -147,9 +147,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/lxsmnsyc"><img src="https://avatars.githubusercontent.com/u/4783372?s=48" width="24" height="24" alt=""></a> [lxsmnsyc](https://github.com/lxsmnsyc)<br><sub>Alexis H. Munsayac</sub> | **9,324 <sub>66.4%</sub>** | ▁▁▁▁▁▁▁▁▂▃█▃ |
 | 2 | <a href="https://github.com/jasperblues"><img src="https://avatars.githubusercontent.com/u/430321?s=48" width="24" height="24" alt=""></a> [jasperblues](https://github.com/jasperblues)<br><sub>Jasper Blues</sub> | **2,865 <sub>37.1%</sub>** | ▁▁▁▁▁▁▁▁▁▂▅█ |
@@ -163,9 +163,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/lucifron28"><img src="https://avatars.githubusercontent.com/u/151751739?s=48" width="24" height="24" alt=""></a> [lucifron28](https://github.com/lucifron28)<br><sub>Ron Vincent Cada</sub> | **365+d** | ▁▁▁▃▃▅▆▇▂▆█▄ |
 | 2 | <a href="https://github.com/worksinshadow"><img src="https://avatars.githubusercontent.com/u/46703268?s=48" width="24" height="24" alt=""></a> [worksinshadow](https://github.com/worksinshadow)<br><sub>あゆみ</sub> | **365+d** | ▆█▆▄▄▄▄▄▄▃▄▃ |
@@ -195,9 +195,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/AnimMouse"><img src="https://avatars.githubusercontent.com/u/40349541?s=48" width="24" height="24" alt=""></a> [AnimMouse](https://github.com/AnimMouse)<br><sub>Anim Mouse</sub> | **+318%** | ▁▁▁▁▁▁▁▁▂▄█▇ |
 | 2 | <a href="https://github.com/jasperblues"><img src="https://avatars.githubusercontent.com/u/430321?s=48" width="24" height="24" alt=""></a> [jasperblues](https://github.com/jasperblues)<br><sub>Jasper Blues</sub> | **+267%** | ▁▁▁▁▁▁▁▁▁▂▅█ |
@@ -227,9 +227,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/carlocab"><img src="https://avatars.githubusercontent.com/u/30379873?s=48" width="24" height="24" alt=""></a> [carlocab](https://github.com/carlocab)<br><sub>Carlo Cabrera</sub> | **1,239** | ▁▂▃▂▂▃▃▃▃▃█▂ |
 | 2 | <a href="https://github.com/lxsmnsyc"><img src="https://avatars.githubusercontent.com/u/4783372?s=48" width="24" height="24" alt=""></a> [lxsmnsyc](https://github.com/lxsmnsyc)<br><sub>Alexis H. Munsayac</sub> | **485** | ▁▁▁▁▁▁▁▁▂▃█▃ |
@@ -295,7 +295,7 @@
 
 <details><summary>Manila (16)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Qard"><img src="https://avatars.githubusercontent.com/u/205482?s=48" width="24" height="24" alt=""></a> [Qard](https://github.com/Qard)<br><sub>Stephen Belanger</sub> | **900** | ▁▁▁▁▁▂▁▁▁▁▄█ |
 | 2 | <a href="https://github.com/jofftiquez"><img src="https://avatars.githubusercontent.com/u/8638243?s=48" width="24" height="24" alt=""></a> [jofftiquez](https://github.com/jofftiquez)<br><sub>Joff Tiquez</sub> | **866** | ▁▃▃▅▃▆▃▄▃▆█▂ |
@@ -318,7 +318,7 @@
 
 <details><summary>Cebu (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/joebertcerezo"><img src="https://avatars.githubusercontent.com/u/104471296?s=48" width="24" height="24" alt=""></a> [joebertcerezo](https://github.com/joebertcerezo)<br><sub>Joebert Cerezo</sub> | **659** | ▆█▅▅▅▅▄▅▆▄▄▅ |
 | 2 | <a href="https://github.com/ZenXen7"><img src="https://avatars.githubusercontent.com/u/119471599?s=48" width="24" height="24" alt=""></a> [ZenXen7](https://github.com/ZenXen7)<br><sub>KC</sub> | **483** | ▃▇▅██▇▅▅▅▅▄▂ |

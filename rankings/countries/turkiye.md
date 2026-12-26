@@ -4,9 +4,9 @@
 
 9 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/buger"><img src="https://avatars.githubusercontent.com/u/14009?s=48" width="24" height="24" alt=""></a> [buger](https://github.com/buger)<br><sub>Leonid Bugaev</sub> | **919** | 3,800 | 216d | 0% | 26 | 3,608 | 720 <sub>33.9%</sub> | ▁▂▂▃▂▃▄▂▆██▂ |
 | 2 | <a href="https://github.com/f"><img src="https://avatars.githubusercontent.com/u/196477?s=48" width="24" height="24" alt=""></a> [f](https://github.com/f)<br><sub>Fatih Kadir Akın</sub> | **909** | 3,685 | 12d | +101% | 33 | 12,050 | unclear | ▃▂▃▂▂▂▂▂▂▃█▂ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/goktugkayra"><img src="https://avatars.githubusercontent.com/u/138980943?s=48" width="24" height="24" alt=""></a> [goktugkayra](https://github.com/goktugkayra)<br><sub>Goktug</sub> | **111** | 0 | 0d | 0% | 0 | 931 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/yekoroglu27"><img src="https://avatars.githubusercontent.com/u/85195397?s=48" width="24" height="24" alt=""></a> [yekoroglu27](https://github.com/yekoroglu27)<br><sub>Yunus Emre KÖROĞLU</sub> | **95** | 0 | 0d | 0% | 0 | 951 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/cobanov"><img src="https://avatars.githubusercontent.com/u/29142615?s=48" width="24" height="24" alt=""></a> [cobanov](https://github.com/cobanov)<br><sub>Mert Cobanov</sub> | **1,654 <sub>51.1%</sub>** | ▁▁▁▂▃▃▂▃▅▄▇█ |
 | 2 | <a href="https://github.com/buger"><img src="https://avatars.githubusercontent.com/u/14009?s=48" width="24" height="24" alt=""></a> [buger](https://github.com/buger)<br><sub>Leonid Bugaev</sub> | **720 <sub>33.9%</sub>** | ▁▂▂▃▂▃▄▂▆██▂ |
@@ -159,9 +159,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/sdogruyol"><img src="https://avatars.githubusercontent.com/u/990485?s=48" width="24" height="24" alt=""></a> [sdogruyol](https://github.com/sdogruyol)<br><sub>Serdar Dogruyol - Sedo セド</sub> | **365+d** | ▁▂▁▂▁▁▂▃▄▅▄█ |
 | 2 | <a href="https://github.com/onuralpszr"><img src="https://avatars.githubusercontent.com/u/1688848?s=48" width="24" height="24" alt=""></a> [onuralpszr](https://github.com/onuralpszr)<br><sub>Onuralp SEZER</sub> | **365+d** | ▁▂▂▂▂▂▂▂▅▇█▇ |
@@ -191,9 +191,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/eser"><img src="https://avatars.githubusercontent.com/u/866558?s=48" width="24" height="24" alt=""></a> [eser](https://github.com/eser)<br><sub>Eser Ozvataf</sub> | **+389%** | ▁▂▂▂▁▁▁▁▁▃▃█ |
 | 2 | <a href="https://github.com/necatiergin"><img src="https://avatars.githubusercontent.com/u/46518309?s=48" width="24" height="24" alt=""></a> [necatiergin](https://github.com/necatiergin)<br><sub>Necati Ergin</sub> | **+245%** | ▃▃▁▁▁▁▂▂▂▃█▄ |
@@ -223,9 +223,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/onuralpszr"><img src="https://avatars.githubusercontent.com/u/1688848?s=48" width="24" height="24" alt=""></a> [onuralpszr](https://github.com/onuralpszr)<br><sub>Onuralp SEZER</sub> | **541** | ▁▂▂▂▂▂▂▂▅▇█▇ |
 | 2 | <a href="https://github.com/ardatan"><img src="https://avatars.githubusercontent.com/u/20847995?s=48" width="24" height="24" alt=""></a> [ardatan](https://github.com/ardatan)<br><sub>Arda TANRIKULU</sub> | **392** | ▃▅█▅▅▂▂▄▃▄▆█ |
@@ -291,7 +291,7 @@
 
 <details><summary>Istanbul (51)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/buger"><img src="https://avatars.githubusercontent.com/u/14009?s=48" width="24" height="24" alt=""></a> [buger](https://github.com/buger)<br><sub>Leonid Bugaev</sub> | **919** | ▁▂▂▃▂▃▄▂▆██▂ |
 | 2 | <a href="https://github.com/f"><img src="https://avatars.githubusercontent.com/u/196477?s=48" width="24" height="24" alt=""></a> [f](https://github.com/f)<br><sub>Fatih Kadir Akın</sub> | **909** | ▃▂▃▂▂▂▂▂▂▃█▂ |
@@ -323,7 +323,7 @@
 
 <details><summary>Ankara (13)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/fcakyon"><img src="https://avatars.githubusercontent.com/u/34196005?s=48" width="24" height="24" alt=""></a> [fcakyon](https://github.com/fcakyon)<br><sub>fatih akyon</sub> | **861** | ▁▂▂▂▂▂▂▃▄▃█▇ |
 | 2 | <a href="https://github.com/bahattinyunus"><img src="https://avatars.githubusercontent.com/u/83650878?s=48" width="24" height="24" alt=""></a> [bahattinyunus](https://github.com/bahattinyunus)<br><sub>Bahattin Yunus ÇETİN</sub> | **819** | ▂▁▁▂▂▁▁▁▁▁▁█ |
@@ -343,7 +343,7 @@
 
 <details><summary>Izmir (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ardatan"><img src="https://avatars.githubusercontent.com/u/20847995?s=48" width="24" height="24" alt=""></a> [ardatan](https://github.com/ardatan)<br><sub>Arda TANRIKULU</sub> | **890** | ▃▅█▅▅▂▂▄▃▄▆█ |
 | 2 | <a href="https://github.com/alpcanaydin"><img src="https://avatars.githubusercontent.com/u/1801024?s=48" width="24" height="24" alt=""></a> [alpcanaydin](https://github.com/alpcanaydin)<br><sub>Alpcan Aydın</sub> | **736** | ▁▁▁▁▁▁▂▅▇▄█▆ |
@@ -354,7 +354,7 @@
 
 <details><summary>Samsun (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/onuralpszr"><img src="https://avatars.githubusercontent.com/u/1688848?s=48" width="24" height="24" alt=""></a> [onuralpszr](https://github.com/onuralpszr)<br><sub>Onuralp SEZER</sub> | **876** | ▁▂▂▂▂▂▂▂▅▇█▇ |
 | 2 | <a href="https://github.com/zcomert"><img src="https://avatars.githubusercontent.com/u/74465715?s=48" width="24" height="24" alt=""></a> [zcomert](https://github.com/zcomert)<br><sub>Zafer CÖMERT</sub> | **579** | ▅▃▂▃▂█▂▃▄▄▅▃ |

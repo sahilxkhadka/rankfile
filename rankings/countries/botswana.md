@@ -4,9 +4,9 @@
 
 6 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/darula-hpp"><img src="https://avatars.githubusercontent.com/u/24443769?s=48" width="24" height="24" alt=""></a> [darula-hpp](https://github.com/darula-hpp)<br><sub>Olebogeng Mbedzi</sub> | **762** | 1,145 | 5d | -49% | 4 | 88 | 0 | ▂▇▃█▆▂▆▆▃▂▃▄ |
 | 2 | <a href="https://github.com/mwmiller"><img src="https://avatars.githubusercontent.com/u/6280000?s=48" width="24" height="24" alt=""></a> [mwmiller](https://github.com/mwmiller)<br><sub>Matt Miller</sub> | **600** | 1,654 | 6d | +16% | 0 | 47 | 2 <sub>0.1%</sub> | ██▃▁▁▁▄▆▅▆▅▄ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/ethamage"><img src="https://avatars.githubusercontent.com/u/35776549?s=48" width="24" height="24" alt=""></a> [ethamage](https://github.com/ethamage)<br><sub>Edmond Thamage</sub> | **32** | 0 | 0d | 0% | 0 | 9 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/Mogae"><img src="https://avatars.githubusercontent.com/u/28926775?s=48" width="24" height="24" alt=""></a> [Mogae](https://github.com/Mogae)<br><sub>MOGAE FORAGA</sub> | **32** | 0 | 0d | 0% | 0 | 9 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Batoli19"><img src="https://avatars.githubusercontent.com/u/166249151?s=48" width="24" height="24" alt=""></a> [Batoli19](https://github.com/Batoli19)<br><sub>future</sub> | **103 <sub>17.4%</sub>** | ▁▁▁▁▂▂▂▁▂▂▄█ |
 | 2 | <a href="https://github.com/mrdiin"><img src="https://avatars.githubusercontent.com/u/57068426?s=48" width="24" height="24" alt=""></a> [mrdiin](https://github.com/mrdiin)<br><sub>Botshelo Brandon Tidimalo</sub> | **8 <sub>5.4%</sub>** | ▂▂▂▂▁▄▄▆█▂▅▁ |
@@ -158,9 +158,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/BakangMonei"><img src="https://avatars.githubusercontent.com/u/78691569?s=48" width="24" height="24" alt=""></a> [BakangMonei](https://github.com/BakangMonei)<br><sub>Monei Bakang</sub> | **365+d** | ▇█▆▇▆▄▃▂▃▃▄▃ |
 | 2 | <a href="https://github.com/kalungia"><img src="https://avatars.githubusercontent.com/u/85731451?s=48" width="24" height="24" alt=""></a> [kalungia](https://github.com/kalungia)<br><sub>Abraham Kalungi</sub> | **36d** | ▂▂▄▄▄▃▃▃▅▃▄█ |
@@ -176,9 +176,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Goitseone-Themba"><img src="https://avatars.githubusercontent.com/u/97857682?s=48" width="24" height="24" alt=""></a> [Goitseone-Themba](https://github.com/Goitseone-Themba)<br><sub>ISOTOPE &#124; THEMBA</sub> | **+85%** | ▂▃▃▅▂▆▃▄▅▇██ |
 | 2 | <a href="https://github.com/Batoli19"><img src="https://avatars.githubusercontent.com/u/166249151?s=48" width="24" height="24" alt=""></a> [Batoli19](https://github.com/Batoli19)<br><sub>future</sub> | **+72%** | ▁▁▁▁▂▂▂▁▂▂▄█ |
@@ -192,9 +192,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/lesley-cyborg"><img src="https://avatars.githubusercontent.com/u/122064840?s=48" width="24" height="24" alt=""></a> [lesley-cyborg](https://github.com/lesley-cyborg)<br><sub>Kagiso Lesley Setilo</sub> | **6** | ▁▁▁▁▁▁▁▁▂▁▅█ |
 | 2 | <a href="https://github.com/WyvernPirate"><img src="https://avatars.githubusercontent.com/u/164012202?s=48" width="24" height="24" alt=""></a> [WyvernPirate](https://github.com/WyvernPirate)<br><sub>Phemelo Moloi</sub> | **5** | ▁▂▄▅▂▃▂▆▅▃█▂ |
@@ -243,7 +243,7 @@
 
 <details><summary>Gaborone (61)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/darula-hpp"><img src="https://avatars.githubusercontent.com/u/24443769?s=48" width="24" height="24" alt=""></a> [darula-hpp](https://github.com/darula-hpp)<br><sub>Olebogeng Mbedzi</sub> | **762** | ▂▇▃█▆▂▆▆▃▂▃▄ |
 | 2 | <a href="https://github.com/mwmiller"><img src="https://avatars.githubusercontent.com/u/6280000?s=48" width="24" height="24" alt=""></a> [mwmiller](https://github.com/mwmiller)<br><sub>Matt Miller</sub> | **600** | ██▃▁▁▁▄▆▅▆▅▄ |

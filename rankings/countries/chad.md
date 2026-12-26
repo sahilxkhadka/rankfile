@@ -4,9 +4,9 @@
 
 2 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/adoumouangnamouemmanuel"><img src="https://avatars.githubusercontent.com/u/125479958?s=48" width="24" height="24" alt=""></a> [adoumouangnamouemmanuel](https://github.com/adoumouangnamouemmanuel)<br><sub>Emmanuel Adoum</sub> | **527** | 2,155 | 0d | +18% | 1 | 28 | 73 <sub>3.5%</sub> | ▁▁▂▁▁▁▆▅▂▃█▅ |
 | 2 | <a href="https://github.com/Sanusihassan"><img src="https://avatars.githubusercontent.com/u/60857931?s=48" width="24" height="24" alt=""></a> [Sanusihassan](https://github.com/Sanusihassan)<br><sub>Sanusi Hassan</sub> | **502** | 258 | 0d | +44% | 0 | 6 | 0 | ▅█▃▆▄▆▅▂▄▃▅▅ |
@@ -108,9 +108,9 @@
 | 98 | <a href="https://github.com/wardougou-cloud"><img src="https://avatars.githubusercontent.com/u/60442639?s=48" width="24" height="24" alt=""></a> [wardougou-cloud](https://github.com/wardougou-cloud)<br><sub>WARDOUGOU</sub> | **19** | 0 | 0d | 0% | 0 | 3 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 99 | <a href="https://github.com/youssoufgao"><img src="https://avatars.githubusercontent.com/u/37306924?s=48" width="24" height="24" alt=""></a> [youssoufgao](https://github.com/youssoufgao)<br><sub>Youssouf Saleh Gao</sub> | **19** | 0 | 0d | 0% | 0 | 3 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -144,18 +144,18 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/adoumouangnamouemmanuel"><img src="https://avatars.githubusercontent.com/u/125479958?s=48" width="24" height="24" alt=""></a> [adoumouangnamouemmanuel](https://github.com/adoumouangnamouemmanuel)<br><sub>Emmanuel Adoum</sub> | **73 <sub>3.5%</sub>** | ▁▁▂▁▁▁▆▅▂▃█▅ |
 | 2 | <a href="https://github.com/Mbaigo"><img src="https://avatars.githubusercontent.com/u/16645019?s=48" width="24" height="24" alt=""></a> [Mbaigo](https://github.com/Mbaigo)<br><sub>Evrard</sub> | **10 <sub>12.7%</sub>** | ▃▁▂█▂▂▄▂▁▂▄▁ |
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Helionux"><img src="https://avatars.githubusercontent.com/u/161780751?s=48" width="24" height="24" alt=""></a> [Helionux](https://github.com/Helionux)<br><sub>Deoule-Allah Madjitoloum Heliodore</sub> | **7d** | ▃▇▄█▆█▇▁▁▁▆▅ |
 | 2 | <a href="https://github.com/mittb1g"><img src="https://avatars.githubusercontent.com/u/67843213?s=48" width="24" height="24" alt=""></a> [mittb1g](https://github.com/mittb1g) | **2d** | ▁▁▁▁▁▁▁▁▃▂▁█ |
@@ -164,18 +164,18 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Sanusihassan"><img src="https://avatars.githubusercontent.com/u/60857931?s=48" width="24" height="24" alt=""></a> [Sanusihassan](https://github.com/Sanusihassan)<br><sub>Sanusi Hassan</sub> | **+44%** | ▅█▃▆▄▆▅▂▄▃▅▅ |
 | 2 | <a href="https://github.com/adoumouangnamouemmanuel"><img src="https://avatars.githubusercontent.com/u/125479958?s=48" width="24" height="24" alt=""></a> [adoumouangnamouemmanuel](https://github.com/adoumouangnamouemmanuel)<br><sub>Emmanuel Adoum</sub> | **+18%** | ▁▁▂▁▁▁▆▅▂▃█▅ |
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/MAHAMAT-AHMAT"><img src="https://avatars.githubusercontent.com/u/132169638?s=48" width="24" height="24" alt=""></a> [MAHAMAT-AHMAT](https://github.com/MAHAMAT-AHMAT)<br><sub>Abou Zenab</sub> | **3** | ▆▁▇▁▁█▁▁▁▁▁▁ |
 | 2 | <a href="https://github.com/adoumouangnamouemmanuel"><img src="https://avatars.githubusercontent.com/u/125479958?s=48" width="24" height="24" alt=""></a> [adoumouangnamouemmanuel](https://github.com/adoumouangnamouemmanuel)<br><sub>Emmanuel Adoum</sub> | **1** | ▁▁▂▁▁▁▆▅▂▃█▅ |
@@ -220,7 +220,7 @@
 
 <details><summary>N'djamena (35)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Abdelkerim516"><img src="https://avatars.githubusercontent.com/u/165716982?s=48" width="24" height="24" alt=""></a> [Abdelkerim516](https://github.com/Abdelkerim516)<br><sub>ABDEL&#95;ABBO</sub> | **277** | ▅█▃▃▆▂▁▅▅▁▆▂ |
 | 2 | <a href="https://github.com/BenjosMB235"><img src="https://avatars.githubusercontent.com/u/166937143?s=48" width="24" height="24" alt=""></a> [BenjosMB235](https://github.com/BenjosMB235)<br><sub>MBAIRAM BENJAMIN BEASSOUM</sub> | **244** | ▁▁▆█▃▁▁▂▁▁▁▁ |

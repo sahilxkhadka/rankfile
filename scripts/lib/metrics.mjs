@@ -5,7 +5,7 @@ const clamp01 = (n) => Math.max(0, Math.min(1, n));
 /** Log scale: the 10th commit matters far more than the 10,010th. */
 const logScale = (value, ceiling) => clamp01(Math.log10(1 + Math.max(0, value)) / Math.log10(1 + ceiling));
 
-/** Weights and ceilings of the Wander Score. Shown on the site, so keep it readable. */
+/** Weights and ceilings of the overall score. Shown on the site, so keep it readable. */
 export const SCORE_PARTS = [
   { key: 'consistency', weight: 300, ceiling: 260, label: 'Consistency', of: (u) => clamp01(u.activeDays / 260) },
   { key: 'volume', weight: 250, ceiling: 10000, label: 'Volume', of: (u) => logScale(u.contributions, 10000) },
@@ -136,15 +136,15 @@ export function claudeShare(user) {
   return Math.min(100, Math.round((claude.commits / claude.total) * 1000) / 10);
 }
 
-/** The boards. `keep` drops people the board says nothing about. */
+/** The rankings: a title for the tab and a heading for the number. `keep` drops people the board says nothing about. */
 export const LENSES = [
-  { key: 'score', title: 'Wander Score', unit: '', value: (u) => u.score },
-  { key: 'contributions', title: 'Contributions', unit: '', value: (u) => u.contributions },
-  { key: 'claude', title: 'Claude co-pilots', unit: '', value: claudeCommits, keep: (u) => (claudeShare(u) ?? 0) > 0 },
-  { key: 'streak', title: 'Current streak', unit: 'd', value: (u) => u.streak, keep: (u) => u.streak > 0 },
-  { key: 'momentum', title: 'Momentum', unit: '%', value: (u) => u.momentum, keep: (u) => u.momentum > 0 && u.contributions >= 100 && quarter(u.weeks, 1) >= 100 },
-  { key: 'reviews', title: 'Code reviews', unit: '', value: (u) => u.reviews, keep: (u) => u.reviews > 0 },
-  { key: 'followers', title: 'Followers', unit: '', value: (u) => u.followers },
+  { key: 'score', title: 'Overall', column: 'Score', unit: '', value: (u) => u.score },
+  { key: 'contributions', title: 'Contributions', column: 'Contributions', unit: '', value: (u) => u.contributions },
+  { key: 'claude', title: 'With Claude', column: 'Commits with Claude', unit: '', value: claudeCommits, keep: (u) => (claudeShare(u) ?? 0) > 0 },
+  { key: 'streak', title: 'Streak', column: 'Streak', unit: 'd', value: (u) => u.streak, keep: (u) => u.streak > 0 },
+  { key: 'momentum', title: 'Rising', column: 'Change', unit: '%', value: (u) => u.momentum, keep: (u) => u.momentum > 0 && u.contributions >= 100 && quarter(u.weeks, 1) >= 100 },
+  { key: 'reviews', title: 'Reviews', column: 'Reviews', unit: '', value: (u) => u.reviews, keep: (u) => u.reviews > 0 },
+  { key: 'followers', title: 'Followers', column: 'Followers', unit: '', value: (u) => u.followers },
 ];
 
 export function rankBy(users, lens) {

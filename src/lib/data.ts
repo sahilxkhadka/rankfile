@@ -9,15 +9,14 @@ export type User = {
   score: number; claude?: Claude; before?: number | null; guest?: boolean;
 };
 export type Country = {
-  slug: string; name: string; iso: string; region: string; lat: number; lng: number; developers: number; ranked: number;
+  slug: string; name: string; iso: string; region: string; developers: number; ranked: number;
   entryFollowers: number; checked: number; withClaude: number; average: number;
-  top: Pick<User, 'login' | 'id' | 'name' | 'score' | 'weeks'>;
+  top: Pick<User, 'login' | 'id' | 'score'>[];
 };
 export type Index = { updatedAt: string | null; people: number; checked: number; withClaude: number; countries: Country[] };
 export type World = { users: User[]; boards: Record<string, number[]> };
 export type CountryFile = { slug: string; updatedAt: string; developers: number; entryFollowers: number; cities: { name: string; count: number }[]; users: User[] };
 export type SearchRow = [login: string, name: string, country: string, id: number];
-export type Land = { slugs: string[]; dots: number[] };
 
 const cache = new Map<string, Promise<unknown>>();
 export function load<T>(path: string): Promise<T> {

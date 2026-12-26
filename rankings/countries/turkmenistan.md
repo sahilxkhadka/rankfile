@@ -4,9 +4,9 @@
 
 4 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/Kemalstudio"><img src="https://avatars.githubusercontent.com/u/175585453?s=48" width="24" height="24" alt=""></a> [Kemalstudio](https://github.com/Kemalstudio)<br><sub>Kemal Atayev</sub> | **716** | 12,839 | 0d | -17% | 0 | 251 | 17 <sub>0.3%</sub> | ▂▂▁▂▂▂▂▂▂█▂▁ |
 | 2 | <a href="https://github.com/Shatlyk1011"><img src="https://avatars.githubusercontent.com/u/90685859?s=48" width="24" height="24" alt=""></a> [Shatlyk1011](https://github.com/Shatlyk1011)<br><sub>Shatlyk</sub> | **692** | 1,349 | 36d | +64% | 0 | 63 | 0 | ▃▆▃▄▄▆▅▃▂██▅ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/mak0sh"><img src="https://avatars.githubusercontent.com/u/45581802?s=48" width="24" height="24" alt=""></a> [mak0sh](https://github.com/mak0sh)<br><sub>Maksat Orazsahedow</sub> | **38** | 0 | 0d | 0% | 0 | 15 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/Muhammetnur22"><img src="https://avatars.githubusercontent.com/u/80755692?s=48" width="24" height="24" alt=""></a> [Muhammetnur22](https://github.com/Muhammetnur22) | **38** | 0 | 0d | 0% | 0 | 14 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/bridgecoresystems-cmd"><img src="https://avatars.githubusercontent.com/u/236211990?s=48" width="24" height="24" alt=""></a> [bridgecoresystems-cmd](https://github.com/bridgecoresystems-cmd)<br><sub>BridgeCore SYSTEMS</sub> | **64 <sub>66%</sub>** | ▁▁▁▂▃▅█▅▅▅▅▃ |
 | 2 | <a href="https://github.com/agamyratchariyev"><img src="https://avatars.githubusercontent.com/u/65080855?s=48" width="24" height="24" alt=""></a> [agamyratchariyev](https://github.com/agamyratchariyev)<br><sub>Agamyrat</sub> | **34 <sub>33.3%</sub>** | ▄█▄▇▄▅▄▅▆▅▆▄ |
@@ -156,9 +156,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/atageldi194229"><img src="https://avatars.githubusercontent.com/u/75357565?s=48" width="24" height="24" alt=""></a> [atageldi194229](https://github.com/atageldi194229)<br><sub>Atageldi</sub> | **365+d** | ▇█▇█▇█▇▇█▇█▆ |
 | 2 | <a href="https://github.com/bridgecoresystems-cmd"><img src="https://avatars.githubusercontent.com/u/236211990?s=48" width="24" height="24" alt=""></a> [bridgecoresystems-cmd](https://github.com/bridgecoresystems-cmd)<br><sub>BridgeCore SYSTEMS</sub> | **187d** | ▁▁▁▂▃▅█▅▅▅▅▃ |
@@ -188,9 +188,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/orazchollaev"><img src="https://avatars.githubusercontent.com/u/163140593?s=48" width="24" height="24" alt=""></a> [orazchollaev](https://github.com/orazchollaev)<br><sub>Oraznyýaz Çollaýew</sub> | **+289%** | ▁▂▂▁▂▁▁▁▄▅█▃ |
 | 2 | <a href="https://github.com/mekanbaymyradov"><img src="https://avatars.githubusercontent.com/u/179567000?s=48" width="24" height="24" alt=""></a> [mekanbaymyradov](https://github.com/mekanbaymyradov)<br><sub>Mekan Baymyradov</sub> | **+151%** | ▁▁▁▁▁▁▂▁▄▆█▁ |
@@ -203,9 +203,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/hypergadam"><img src="https://avatars.githubusercontent.com/u/165657997?s=48" width="24" height="24" alt=""></a> [hypergadam](https://github.com/hypergadam)<br><sub>Gadam Jumayev</sub> | **7** | ▅▃▅▆▂▆▁▂▅▃█▆ |
 | 2 | <a href="https://github.com/erknvl"><img src="https://avatars.githubusercontent.com/u/7822696?s=48" width="24" height="24" alt=""></a> [erknvl](https://github.com/erknvl)<br><sub>Erkin Ovlyagulyyev</sub> | **2** | ▃▃▄▅▃▂▃▄▄▃▄█ |

@@ -4,9 +4,9 @@
 
 5 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/iib0011"><img src="https://avatars.githubusercontent.com/u/58892076?s=48" width="24" height="24" alt=""></a> [iib0011](https://github.com/iib0011)<br><sub>Ibrahima G. Coulibaly</sub> | **787** | 1,888 | 2d | -72% | 35 | 120 | 0 | ▆█▇▅▄▄▃▇▄▁▁▂ |
 | 2 | <a href="https://github.com/elias-ba"><img src="https://avatars.githubusercontent.com/u/86059666?s=48" width="24" height="24" alt=""></a> [elias-ba](https://github.com/elias-ba)<br><sub>Elias Waly Ba</sub> | **775** | 758 | 5d | -27% | 99 | 237 | 0 | ▂▂▂▁▂█▆▃▄▅▃▅ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/aliounedia"><img src="https://avatars.githubusercontent.com/u/198002?s=48" width="24" height="24" alt=""></a> [aliounedia](https://github.com/aliounedia) | **65** | 0 | 0d | 0% | 0 | 50 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/sashabab"><img src="https://avatars.githubusercontent.com/u/112633554?s=48" width="24" height="24" alt=""></a> [sashabab](https://github.com/sashabab)<br><sub>Sasha Achille</sub> | **58** | 0 | 0d | 0% | 0 | 63 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/dofbi"><img src="https://avatars.githubusercontent.com/u/84446?s=48" width="24" height="24" alt=""></a> [dofbi](https://github.com/dofbi)<br><sub>dofbi.eth</sub> | **102 <sub>25.6%</sub>** | ▁▂▂▂▂█▄▃▄▃▄▆ |
 | 2 | <a href="https://github.com/LordPhenixDeNetra"><img src="https://avatars.githubusercontent.com/u/69590712?s=48" width="24" height="24" alt=""></a> [LordPhenixDeNetra](https://github.com/LordPhenixDeNetra)<br><sub>MOUSSA THIOR</sub> | **7 <sub>0.6%</sub>** | ▂▂▃▃▃▂▂▃▃▄█▂ |
@@ -157,9 +157,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Denver-sn"><img src="https://avatars.githubusercontent.com/u/50638006?s=48" width="24" height="24" alt=""></a> [Denver-sn](https://github.com/Denver-sn)<br><sub>DℰℕVℰℛ</sub> | **89d** | ▂▃▂▃▃▃▂▃▄▅▇█ |
 | 2 | <a href="https://github.com/tamsir"><img src="https://avatars.githubusercontent.com/u/13514?s=48" width="24" height="24" alt=""></a> [tamsir](https://github.com/tamsir)<br><sub>Tamsir SENE</sub> | **50d** | ▁▂▃▃▃▄▄▃▃▃▆█ |
@@ -189,9 +189,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mouhamedsylla"><img src="https://avatars.githubusercontent.com/u/84444144?s=48" width="24" height="24" alt=""></a> [mouhamedsylla](https://github.com/mouhamedsylla)<br><sub>Mouhamed Sylla</sub> | **+172%** | ▁▁▂▃▁▃▃▁▃█▅▃ |
 | 2 | <a href="https://github.com/tonux"><img src="https://avatars.githubusercontent.com/u/882254?s=48" width="24" height="24" alt=""></a> [tonux](https://github.com/tonux)<br><sub>Tonux SAMB</sub> | **+150%** | ▄▇▇▇▅▂▃▃▆██▇ |
@@ -209,9 +209,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/elias-ba"><img src="https://avatars.githubusercontent.com/u/86059666?s=48" width="24" height="24" alt=""></a> [elias-ba](https://github.com/elias-ba)<br><sub>Elias Waly Ba</sub> | **99** | ▂▂▂▁▂█▆▃▄▅▃▅ |
 | 2 | <a href="https://github.com/iib0011"><img src="https://avatars.githubusercontent.com/u/58892076?s=48" width="24" height="24" alt=""></a> [iib0011](https://github.com/iib0011)<br><sub>Ibrahima G. Coulibaly</sub> | **35** | ▆█▇▅▄▄▃▇▄▁▁▂ |
@@ -265,7 +265,7 @@
 
 <details><summary>Dakar (75)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/elias-ba"><img src="https://avatars.githubusercontent.com/u/86059666?s=48" width="24" height="24" alt=""></a> [elias-ba](https://github.com/elias-ba)<br><sub>Elias Waly Ba</sub> | **775** | ▂▂▂▁▂█▆▃▄▅▃▅ |
 | 2 | <a href="https://github.com/LordPhenixDeNetra"><img src="https://avatars.githubusercontent.com/u/69590712?s=48" width="24" height="24" alt=""></a> [LordPhenixDeNetra](https://github.com/LordPhenixDeNetra)<br><sub>MOUSSA THIOR</sub> | **729** | ▂▂▃▃▃▂▂▃▃▄█▂ |

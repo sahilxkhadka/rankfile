@@ -4,9 +4,9 @@
 
 5 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/albizures"><img src="https://avatars.githubusercontent.com/u/6843073?s=48" width="24" height="24" alt=""></a> [albizures](https://github.com/albizures)<br><sub>Jose Albizures</sub> | **752** | 1,143 | 26d | +22% | 0 | 55 | 223 <sub>32.5%</sub> | ▂▂▂▂▂▂▃▃▄▅██ |
 | 2 | <a href="https://github.com/oschrenk"><img src="https://avatars.githubusercontent.com/u/52898?s=48" width="24" height="24" alt=""></a> [oschrenk](https://github.com/oschrenk)<br><sub>Oliver Schrenk</sub> | **739** | 2,432 | 0d | +2% | 4 | 60 | 0 | ▁▂▁▂▂▂▂▃█▃▂▂ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/itrjwyss"><img src="https://avatars.githubusercontent.com/u/10361746?s=48" width="24" height="24" alt=""></a> [itrjwyss](https://github.com/itrjwyss)<br><sub>Mercedes Wyss</sub> | **62** | 0 | 0d | 0% | 0 | 89 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/yosefmarr"><img src="https://avatars.githubusercontent.com/u/13703276?s=48" width="24" height="24" alt=""></a> [yosefmarr](https://github.com/yosefmarr)<br><sub>Yosef Maldonado</sub> | **61** | 0 | 0d | 0% | 0 | 78 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/albizures"><img src="https://avatars.githubusercontent.com/u/6843073?s=48" width="24" height="24" alt=""></a> [albizures](https://github.com/albizures)<br><sub>Jose Albizures</sub> | **223 <sub>32.5%</sub>** | ▂▂▂▂▂▂▃▃▄▅██ |
 | 2 | <a href="https://github.com/ykro"><img src="https://avatars.githubusercontent.com/u/398169?s=48" width="24" height="24" alt=""></a> [ykro](https://github.com/ykro)<br><sub>Adrián Catalán</sub> | **109 <sub>7.3%</sub>** | ▂▂▂▂▂▁▁▁▂▇█▃ |
@@ -157,9 +157,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/yoelfme"><img src="https://avatars.githubusercontent.com/u/4493680?s=48" width="24" height="24" alt=""></a> [yoelfme](https://github.com/yoelfme)<br><sub>Yoel</sub> | **227d** | ▁▁▁▁▁▁▁▂▂▅█▂ |
 | 2 | <a href="https://github.com/josealvarez97"><img src="https://avatars.githubusercontent.com/u/21250471?s=48" width="24" height="24" alt=""></a> [josealvarez97](https://github.com/josealvarez97)<br><sub>José A. Alvarez Cabrera</sub> | **66d** | ▃▁▂▂▃▄▅▂▃▃█▆ |
@@ -188,9 +188,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ykro"><img src="https://avatars.githubusercontent.com/u/398169?s=48" width="24" height="24" alt=""></a> [ykro](https://github.com/ykro)<br><sub>Adrián Catalán</sub> | **+665%** | ▂▂▂▂▂▁▁▁▂▇█▃ |
 | 2 | <a href="https://github.com/fjbatresv"><img src="https://avatars.githubusercontent.com/u/7740766?s=48" width="24" height="24" alt=""></a> [fjbatresv](https://github.com/fjbatresv)<br><sub>Javier Batres</sub> | **+277%** | ▃▂▂▂▂▂▂▁▂▃█▂ |
@@ -211,9 +211,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Guerra24"><img src="https://avatars.githubusercontent.com/u/9023392?s=48" width="24" height="24" alt=""></a> [Guerra24](https://github.com/Guerra24)<br><sub>Lili</sub> | **22** | ▂▁▃▅█▆▄▅▇▇▆▃ |
 | 2 | <a href="https://github.com/fjbatresv"><img src="https://avatars.githubusercontent.com/u/7740766?s=48" width="24" height="24" alt=""></a> [fjbatresv](https://github.com/fjbatresv)<br><sub>Javier Batres</sub> | **9** | ▃▂▂▂▂▂▂▁▂▃█▂ |
@@ -268,7 +268,7 @@
 
 <details><summary>Quetzaltenango (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/elmergustavo"><img src="https://avatars.githubusercontent.com/u/42653934?s=48" width="24" height="24" alt=""></a> [elmergustavo](https://github.com/elmergustavo)<br><sub>Gustavo &#40;tavcode&#41; </sub> | **555** | ▁▂▂▂▂▃▁▂▃▅█▆ |
 | 2 | <a href="https://github.com/taro-0"><img src="https://avatars.githubusercontent.com/u/5248306?s=48" width="24" height="24" alt=""></a> [taro-0](https://github.com/taro-0)<br><sub>Estuardo Díaz</sub> | **456** | ▁▆▄▆█▄▅▆▆▅▄▂ |

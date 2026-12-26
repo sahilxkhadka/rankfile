@@ -4,9 +4,9 @@
 
 9 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/mattleibow"><img src="https://avatars.githubusercontent.com/u/1096616?s=48" width="24" height="24" alt=""></a> [mattleibow](https://github.com/mattleibow)<br><sub>Matthew Leibowitz</sub> | **886** | 4,645 | 0d | +17% | 142 | 1,113 | 9 <sub>0.4%</sub> | ▁▅▃█▅▅▅▃▅▅█▆ |
 | 2 | <a href="https://github.com/schalkneethling"><img src="https://avatars.githubusercontent.com/u/10350960?s=48" width="24" height="24" alt=""></a> [schalkneethling](https://github.com/schalkneethling)<br><sub>Schalk Neethling</sub> | **879** | 9,469 | 90d | 0% | 37 | 407 | 2,198 <sub>36.7%</sub> | ▁▁▂▂▂▃▃▄▃▄█▅ |
@@ -110,9 +110,9 @@
 | 100 | <a href="https://github.com/ontiyonke"><img src="https://avatars.githubusercontent.com/u/980756?s=48" width="24" height="24" alt=""></a> [ontiyonke](https://github.com/ontiyonke)<br><sub>Olwethu Ntiyonke</sub> | **91** | 0 | 0d | 0% | 0 | 235 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 101 | <a href="https://github.com/ChappyInnova"><img src="https://avatars.githubusercontent.com/u/117151443?s=48" width="24" height="24" alt=""></a> [ChappyInnova](https://github.com/ChappyInnova)<br><sub>Chappy Strydom</sub> | **80** | 0 | 0d | 0% | 0 | 310 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -146,9 +146,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/schalkneethling"><img src="https://avatars.githubusercontent.com/u/10350960?s=48" width="24" height="24" alt=""></a> [schalkneethling](https://github.com/schalkneethling)<br><sub>Schalk Neethling</sub> | **2,198 <sub>36.7%</sub>** | ▁▁▂▂▂▃▃▄▃▄█▅ |
 | 2 | <a href="https://github.com/BioGeek"><img src="https://avatars.githubusercontent.com/u/59344?s=48" width="24" height="24" alt=""></a> [BioGeek](https://github.com/BioGeek)<br><sub>Jeroen Van Goey</sub> | **1,068 <sub>63.5%</sub>** | ▁▁▁▁▁▂▁▂▂▃█▄ |
@@ -161,9 +161,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/limbopro"><img src="https://avatars.githubusercontent.com/u/53378607?s=48" width="24" height="24" alt=""></a> [limbopro](https://github.com/limbopro)<br><sub>毒奶博主  🌈🌝🐳🏳️‍🌈</sub> | **365+d** | ▇█▇█▆█▆▇▇▆█▆ |
 | 2 | <a href="https://github.com/iiwiiInsider"><img src="https://avatars.githubusercontent.com/u/163913868?s=48" width="24" height="24" alt=""></a> [iiwiiInsider](https://github.com/iiwiiInsider)<br><sub>Kyle Darrell Blackburn</sub> | **119d** | ▁▁▁▁▁▄▄▅▄█▇▇ |
@@ -193,9 +193,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/leonvanzyl"><img src="https://avatars.githubusercontent.com/u/78896180?s=48" width="24" height="24" alt=""></a> [leonvanzyl](https://github.com/leonvanzyl)<br><sub>Leon van Zyl</sub> | **+399%** | ▁▂▁▂▁▁▁▁▁▄█▂ |
 | 2 | <a href="https://github.com/Anri-Lombard"><img src="https://avatars.githubusercontent.com/u/76818211?s=48" width="24" height="24" alt=""></a> [Anri-Lombard](https://github.com/Anri-Lombard)<br><sub>Anri Lombard</sub> | **+119%** | ▂▁▁▁▂▁▂▂▂█▅▃ |
@@ -225,9 +225,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jasonsaayman"><img src="https://avatars.githubusercontent.com/u/4814473?s=48" width="24" height="24" alt=""></a> [jasonsaayman](https://github.com/jasonsaayman)<br><sub>Jay</sub> | **318** | ▂▄▄██▅▃▂▂▃▅▂ |
 | 2 | <a href="https://github.com/alexmojaki"><img src="https://avatars.githubusercontent.com/u/3627481?s=48" width="24" height="24" alt=""></a> [alexmojaki](https://github.com/alexmojaki)<br><sub>Alex Hall</sub> | **291** | ▂█▆▂▃▄▂▂▂▂▄▂ |
@@ -293,7 +293,7 @@
 
 <details><summary>Cape Town (31)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mattleibow"><img src="https://avatars.githubusercontent.com/u/1096616?s=48" width="24" height="24" alt=""></a> [mattleibow](https://github.com/mattleibow)<br><sub>Matthew Leibowitz</sub> | **886** | ▁▅▃█▅▅▅▃▅▅█▆ |
 | 2 | <a href="https://github.com/rebelchris"><img src="https://avatars.githubusercontent.com/u/554874?s=48" width="24" height="24" alt=""></a> [rebelchris](https://github.com/rebelchris)<br><sub>Chris Bongers</sub> | **838** | ▃█▅▃▂▂▂▂▄▄▅▂ |
@@ -325,7 +325,7 @@
 
 <details><summary>Johannesburg (15)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/roryp"><img src="https://avatars.githubusercontent.com/u/6388864?s=48" width="24" height="24" alt=""></a> [roryp](https://github.com/roryp)<br><sub>Rory Preddy</sub> | **778** | ▆▆▇█▅▆▅▂▃▄▇▅ |
 | 2 | <a href="https://github.com/Raphasha27"><img src="https://avatars.githubusercontent.com/u/220842167?s=48" width="24" height="24" alt=""></a> [Raphasha27](https://github.com/Raphasha27)<br><sub>Koketso Raphasha</sub> | **734** | ▂▅▃█▆▆▄▇▆▂▁▁ |
@@ -347,7 +347,7 @@
 
 <details><summary>Pretoria (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/schalkneethling"><img src="https://avatars.githubusercontent.com/u/10350960?s=48" width="24" height="24" alt=""></a> [schalkneethling](https://github.com/schalkneethling)<br><sub>Schalk Neethling</sub> | **879** | ▁▁▂▂▂▃▃▄▃▄█▅ |
 | 2 | <a href="https://github.com/jackson951"><img src="https://avatars.githubusercontent.com/u/127627309?s=48" width="24" height="24" alt=""></a> [jackson951](https://github.com/jackson951)<br><sub>Jackson Khuto</sub> | **435** | ▃▂▁▂▁▁▃▁▁█▁▁ |

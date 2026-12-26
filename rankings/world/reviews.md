@@ -1,10 +1,10 @@
-# 🌍 World: Code reviews
+# 🌍 World rankings: Reviews
 
-[Wander Score](score.md) · [Contributions](contributions.md) · [Claude co-pilots](claude.md) · [Current streak](streak.md) · [Momentum](momentum.md) · **Code reviews** · [Followers](followers.md)
+[Overall](score.md) · [Contributions](contributions.md) · [With Claude](claude.md) · [Streak](streak.md) · [Rising](momentum.md) · **Reviews** · [Followers](followers.md)
 
 Top 100 of 15,002 ranked developers in 150 countries.
 
-| # | Developer | Country | Code reviews | Year |
+| # | Developer | Country | Reviews | Year |
 |--:|:--|:--|--:|:--|
 | 1 | <a href="https://github.com/yegor256"><img src="https://avatars.githubusercontent.com/u/526301?s=48" width="24" height="24" alt=""></a> [yegor256](https://github.com/yegor256)<br><sub>Yegor Bugayenko</sub> | 🇨🇳 [China](../countries/china.md) | **9,594** | ▃▄▃▃▃▃▃▄▄▄█▅ |
 | 2 | <a href="https://github.com/frenck"><img src="https://avatars.githubusercontent.com/u/195327?s=48" width="24" height="24" alt=""></a> [frenck](https://github.com/frenck)<br><sub>Franck Nijhof</sub> | 🇳🇱 [Netherlands](../countries/netherlands.md) | **9,543** | ▂▂▂▂▂▄▃▂▃█▄▅ |

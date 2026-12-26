@@ -4,9 +4,9 @@
 
 13 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/Leonxlnx"><img src="https://avatars.githubusercontent.com/u/219127460?s=48" width="24" height="24" alt=""></a> [Leonxlnx](https://github.com/Leonxlnx)<br><sub>Leon Lin</sub> | **966** | 16,682 | 106d | +19% | 4 | 4,237 | 13,946 <sub>47%</sub> | ▁▂▁▂▄▃▂▄▂▃▅█ |
 | 2 | <a href="https://github.com/alexeygrigorev"><img src="https://avatars.githubusercontent.com/u/875246?s=48" width="24" height="24" alt=""></a> [alexeygrigorev](https://github.com/alexeygrigorev)<br><sub>Alexey Grigorev</sub> | **962** | 51,316 | 334d | 0% | 9 | 6,484 | 1,476 <sub>2.7%</sub> | ▁▂▂▃▃▄▄▃█▇▆▅ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/mxmnk"><img src="https://avatars.githubusercontent.com/u/46030850?s=48" width="24" height="24" alt=""></a> [mxmnk](https://github.com/mxmnk)<br><sub>Jerzy</sub> | **180** | 0 | 0d | 0% | 0 | 6,421 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/qpeckin"><img src="https://avatars.githubusercontent.com/u/64363113?s=48" width="24" height="24" alt=""></a> [qpeckin](https://github.com/qpeckin) | **160** | 0 | 0d | 0% | 0 | 4,169 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Leonxlnx"><img src="https://avatars.githubusercontent.com/u/219127460?s=48" width="24" height="24" alt=""></a> [Leonxlnx](https://github.com/Leonxlnx)<br><sub>Leon Lin</sub> | **13,946 <sub>47%</sub>** | ▁▂▁▂▄▃▂▄▂▃▅█ |
 | 2 | <a href="https://github.com/phil-opp"><img src="https://avatars.githubusercontent.com/u/1131315?s=48" width="24" height="24" alt=""></a> [phil-opp](https://github.com/phil-opp)<br><sub>Philipp Oppermann</sub> | **1,943 <sub>62.6%</sub>** | ▂▂▂▂▁▃▄▅▄▃██ |
@@ -163,9 +163,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/horsicq"><img src="https://avatars.githubusercontent.com/u/7762949?s=48" width="24" height="24" alt=""></a> [horsicq](https://github.com/horsicq)<br><sub>Hors</sub> | **365+d** | ▆▄▅█▆▃▃▄▄▃▄▇ |
 | 2 | <a href="https://github.com/nschloe"><img src="https://avatars.githubusercontent.com/u/181628?s=48" width="24" height="24" alt=""></a> [nschloe](https://github.com/nschloe)<br><sub>Nico Schlömer</sub> | **365+d** | ▄▄▅▆▆▇▄▃▆▇█▄ |
@@ -195,9 +195,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Neo23x0"><img src="https://avatars.githubusercontent.com/u/2851492?s=48" width="24" height="24" alt=""></a> [Neo23x0](https://github.com/Neo23x0)<br><sub>Florian Roth</sub> | **+559%** | ▂▂▁▁▃▁▁▂▁▆█▃ |
 | 2 | <a href="https://github.com/tonsky"><img src="https://avatars.githubusercontent.com/u/285292?s=48" width="24" height="24" alt=""></a> [tonsky](https://github.com/tonsky)<br><sub>Nikita Prokopov</sub> | **+280%** | ▂▃▁▁▁▂▂▁▂▄▄█ |
@@ -227,9 +227,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/nikic"><img src="https://avatars.githubusercontent.com/u/216080?s=48" width="24" height="24" alt=""></a> [nikic](https://github.com/nikic)<br><sub>Nikita Popov</sub> | **2,499** | ▄▆▄▄▄▆▅▂▆▆█▇ |
 | 2 | <a href="https://github.com/codebytere"><img src="https://avatars.githubusercontent.com/u/2036040?s=48" width="24" height="24" alt=""></a> [codebytere](https://github.com/codebytere)<br><sub>Shelley Vohr</sub> | **1,200** | ▂▅▄▇▂▁▁▄█▂▁▁ |
@@ -295,7 +295,7 @@
 
 <details><summary>Berlin (45)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/alexeygrigorev"><img src="https://avatars.githubusercontent.com/u/875246?s=48" width="24" height="24" alt=""></a> [alexeygrigorev](https://github.com/alexeygrigorev)<br><sub>Alexey Grigorev</sub> | **962** | ▁▂▂▃▃▄▄▃█▇▆▅ |
 | 2 | <a href="https://github.com/schacon"><img src="https://avatars.githubusercontent.com/u/70?s=48" width="24" height="24" alt=""></a> [schacon](https://github.com/schacon)<br><sub>Scott Chacon</sub> | **961** | ▂▂▁█▂▄▁▂▂█▇▂ |
@@ -327,7 +327,7 @@
 
 <details><summary>Munich (8)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Leonxlnx"><img src="https://avatars.githubusercontent.com/u/219127460?s=48" width="24" height="24" alt=""></a> [Leonxlnx](https://github.com/Leonxlnx)<br><sub>Leon Lin</sub> | **966** | ▁▂▁▂▄▃▂▄▂▃▅█ |
 | 2 | <a href="https://github.com/changkun"><img src="https://avatars.githubusercontent.com/u/5498964?s=48" width="24" height="24" alt=""></a> [changkun](https://github.com/changkun)<br><sub>Changkun Ou</sub> | **938** | ▁▁▂▂▂▅▄▃█▇▆▅ |
@@ -342,7 +342,7 @@
 
 <details><summary>Hamburg (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/gunnarmorling"><img src="https://avatars.githubusercontent.com/u/28612?s=48" width="24" height="24" alt=""></a> [gunnarmorling](https://github.com/gunnarmorling)<br><sub>Gunnar Morling</sub> | **924** | ▂▂▃▄▃▄▃▃██▇█ |
 | 2 | <a href="https://github.com/CelaDaniel"><img src="https://avatars.githubusercontent.com/u/13622306?s=48" width="24" height="24" alt=""></a> [CelaDaniel](https://github.com/CelaDaniel)<br><sub>Daniel Cela</sub> | **547** | ▄█▄▇▄▄▃▂▃▃▄▃ |

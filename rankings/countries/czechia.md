@@ -4,9 +4,9 @@
 
 9 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/Borda"><img src="https://avatars.githubusercontent.com/u/6035284?s=48" width="24" height="24" alt=""></a> [Borda](https://github.com/Borda)<br><sub>Jirka Borovec</sub> | **926** | 11,822 | 48d | 0% | 2,328 | 4,106 | 3,242 <sub>29.6%</sub> | ▂█▇▆▄▅▅▇▇▅▇█ |
 | 2 | <a href="https://github.com/Kobzol"><img src="https://avatars.githubusercontent.com/u/4539057?s=48" width="24" height="24" alt=""></a> [Kobzol](https://github.com/Kobzol)<br><sub>Jakub Beránek</sub> | **918** | 6,678 | 25d | +6% | 880 | 1,149 | 0 | ██▃▃▂▄▅▇█▇▇▅ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/samvasko"><img src="https://avatars.githubusercontent.com/u/2674600?s=48" width="24" height="24" alt=""></a> [samvasko](https://github.com/samvasko)<br><sub>Samuel Vasko</sub> | **124** | 0 | 0d | 0% | 0 | 375 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/nadlabak"><img src="https://avatars.githubusercontent.com/u/317521?s=48" width="24" height="24" alt=""></a> [nadlabak](https://github.com/nadlabak)<br><sub>Pavel</sub> | **122** | 0 | 0d | 0% | 0 | 333 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Borda"><img src="https://avatars.githubusercontent.com/u/6035284?s=48" width="24" height="24" alt=""></a> [Borda](https://github.com/Borda)<br><sub>Jirka Borovec</sub> | **3,242 <sub>29.6%</sub>** | ▂█▇▆▄▅▅▇▇▅▇█ |
 | 2 | <a href="https://github.com/kvaps"><img src="https://avatars.githubusercontent.com/u/7556217?s=48" width="24" height="24" alt=""></a> [kvaps](https://github.com/kvaps)<br><sub>Andrei Kvapil</sub> | **3,026 <sub>37.2%</sub>** | ▅▇▄▄▇▆█▅▆▄█▇ |
@@ -160,9 +160,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/TomasVotruba"><img src="https://avatars.githubusercontent.com/u/924196?s=48" width="24" height="24" alt=""></a> [TomasVotruba](https://github.com/TomasVotruba)<br><sub>Tomas Votruba</sub> | **365+d** | ▁▁▁▁▁▂▂▃▃▃▃█ |
 | 2 | <a href="https://github.com/scholzj"><img src="https://avatars.githubusercontent.com/u/5658439?s=48" width="24" height="24" alt=""></a> [scholzj](https://github.com/scholzj)<br><sub>Jakub Scholz</sub> | **365+d** | ▅▆▇▇▅█▆▅▆▆▇▆ |
@@ -192,9 +192,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/omonimus1"><img src="https://avatars.githubusercontent.com/u/23085146?s=48" width="24" height="24" alt=""></a> [omonimus1](https://github.com/omonimus1)<br><sub>Davide Pollicino</sub> | **+519%** | ▅▂▃▁▃▂▁▁▃▅▄█ |
 | 2 | <a href="https://github.com/MilosKozak"><img src="https://avatars.githubusercontent.com/u/11146458?s=48" width="24" height="24" alt=""></a> [MilosKozak](https://github.com/MilosKozak)<br><sub>Milos Kozak</sub> | **+262%** | ▃▁▂▂▁▁▁▁▁▃█▃ |
@@ -224,9 +224,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Borda"><img src="https://avatars.githubusercontent.com/u/6035284?s=48" width="24" height="24" alt=""></a> [Borda](https://github.com/Borda)<br><sub>Jirka Borovec</sub> | **2,328** | ▂█▇▆▄▅▅▇▇▅▇█ |
 | 2 | <a href="https://github.com/B4nan"><img src="https://avatars.githubusercontent.com/u/615580?s=48" width="24" height="24" alt=""></a> [B4nan](https://github.com/B4nan)<br><sub>Martin Adámek</sub> | **1,737** | ▂▄▄▅▅▄▂▅▄▄█▄ |
@@ -292,7 +292,7 @@
 
 <details><summary>Prague (59)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Borda"><img src="https://avatars.githubusercontent.com/u/6035284?s=48" width="24" height="24" alt=""></a> [Borda](https://github.com/Borda)<br><sub>Jirka Borovec</sub> | **926** | ▂█▇▆▄▅▅▇▇▅▇█ |
 | 2 | <a href="https://github.com/TomasVotruba"><img src="https://avatars.githubusercontent.com/u/924196?s=48" width="24" height="24" alt=""></a> [TomasVotruba](https://github.com/TomasVotruba)<br><sub>Tomas Votruba</sub> | **918** | ▁▁▁▁▁▂▂▃▃▃▃█ |
@@ -324,7 +324,7 @@
 
 <details><summary>Brno (13)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/webknjaz"><img src="https://avatars.githubusercontent.com/u/578543?s=48" width="24" height="24" alt=""></a> [webknjaz](https://github.com/webknjaz)<br><sub>🇺🇦 Sviatoslav Sydorenko &#40;Святослав Сидоренко&#41;</sub> | **854** | ▁▃▃▂▂▃▂▄▃▄█▂ |
 | 2 | <a href="https://github.com/q66"><img src="https://avatars.githubusercontent.com/u/222373?s=48" width="24" height="24" alt=""></a> [q66](https://github.com/q66)<br><sub>nina</sub> | **782** | ▂▂▂▂▄▃▄▂▄▃▅█ |

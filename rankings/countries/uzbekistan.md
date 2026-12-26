@@ -4,9 +4,9 @@
 
 8 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/professorDeveloper"><img src="https://avatars.githubusercontent.com/u/108933534?s=48" width="24" height="24" alt=""></a> [professorDeveloper](https://github.com/professorDeveloper)<br><sub>Azamov X</sub> | **758** | 1,050 | 67d | -12% | 4 | 244 | 42 <sub>3.9%</sub> | ▁▁▁▂▅▄▄▅█▂▅▅ |
 | 2 | <a href="https://github.com/smixs"><img src="https://avatars.githubusercontent.com/u/32239508?s=48" width="24" height="24" alt=""></a> [smixs](https://github.com/smixs)<br><sub>serge shima</sub> | **757** | 5,676 | 0d | +5% | 9 | 358 | 204 <sub>1.3%</sub> | ▁▁▁▁▁▃▃█▆▆▄▄ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/azizbek747nayimov"><img src="https://avatars.githubusercontent.com/u/232435746?s=48" width="24" height="24" alt=""></a> [azizbek747nayimov](https://github.com/azizbek747nayimov)<br><sub>Azizbek Nayimov</sub> | **82** | 0 | 0d | 0% | 0 | 143 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/Mrprogrammer201"><img src="https://avatars.githubusercontent.com/u/158126630?s=48" width="24" height="24" alt=""></a> [Mrprogrammer201](https://github.com/Mrprogrammer201)<br><sub>Samvel Mirzoyants</sub> | **72** | 0 | 0d | 0% | 0 | 178 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/azamjonbro"><img src="https://avatars.githubusercontent.com/u/110798985?s=48" width="24" height="24" alt=""></a> [azamjonbro](https://github.com/azamjonbro)<br><sub>Azamjon Abdullayev</sub> | **351 <sub>23.1%</sub>** | ▂▂▁▃▁▂▅▄█▁▁▁ |
 | 2 | <a href="https://github.com/smixs"><img src="https://avatars.githubusercontent.com/u/32239508?s=48" width="24" height="24" alt=""></a> [smixs](https://github.com/smixs)<br><sub>serge shima</sub> | **204 <sub>1.3%</sub>** | ▁▁▁▁▁▃▃█▆▆▄▄ |
@@ -160,9 +160,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ibragimov-owner"><img src="https://avatars.githubusercontent.com/u/233426522?s=48" width="24" height="24" alt=""></a> [ibragimov-owner](https://github.com/ibragimov-owner)<br><sub>Ibragimov Muhammadali</sub> | **365+d** | ▅▆▅█▇█▇▇█▇█▆ |
 | 2 | <a href="https://github.com/professorDeveloper"><img src="https://avatars.githubusercontent.com/u/108933534?s=48" width="24" height="24" alt=""></a> [professorDeveloper](https://github.com/professorDeveloper)<br><sub>Azamov X</sub> | **67d** | ▁▁▁▂▅▄▄▅█▂▅▅ |
@@ -192,9 +192,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ismoilovdevml"><img src="https://avatars.githubusercontent.com/u/107093598?s=48" width="24" height="24" alt=""></a> [ismoilovdevml](https://github.com/ismoilovdevml)<br><sub>Otabek Ismoilov</sub> | **+119%** | ▁▂▁▁▁▁▂▃▄▂█▅ |
 | 2 | <a href="https://github.com/Rashidov21"><img src="https://avatars.githubusercontent.com/u/60424017?s=48" width="24" height="24" alt=""></a> [Rashidov21](https://github.com/Rashidov21)<br><sub>Abdurakhmon Rashidov</sub> | **+66%** | ▂▆▄▅▃▄▄▄▃▄▇█ |
@@ -205,9 +205,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/vyacheslavhere"><img src="https://avatars.githubusercontent.com/u/91011801?s=48" width="24" height="24" alt=""></a> [vyacheslavhere](https://github.com/vyacheslavhere)<br><sub>Vyacheslav</sub> | **17** | ▃█▄▂▂▂▂▁▂▁▁▂ |
 | 2 | <a href="https://github.com/rustamwin"><img src="https://avatars.githubusercontent.com/u/16498265?s=48" width="24" height="24" alt=""></a> [rustamwin](https://github.com/rustamwin)<br><sub>Rustam Mamadaminov</sub> | **17** | ▃█▂▂▄▅▁▁▁▁▂▁ |
@@ -259,7 +259,7 @@
 
 <details><summary>Tashkent (43)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/professorDeveloper"><img src="https://avatars.githubusercontent.com/u/108933534?s=48" width="24" height="24" alt=""></a> [professorDeveloper](https://github.com/professorDeveloper)<br><sub>Azamov X</sub> | **758** | ▁▁▁▂▅▄▄▅█▂▅▅ |
 | 2 | <a href="https://github.com/smixs"><img src="https://avatars.githubusercontent.com/u/32239508?s=48" width="24" height="24" alt=""></a> [smixs](https://github.com/smixs)<br><sub>serge shima</sub> | **757** | ▁▁▁▁▁▃▃█▆▆▄▄ |
@@ -291,7 +291,7 @@
 
 <details><summary>Namangan (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/azamjonbro"><img src="https://avatars.githubusercontent.com/u/110798985?s=48" width="24" height="24" alt=""></a> [azamjonbro](https://github.com/azamjonbro)<br><sub>Azamjon Abdullayev</sub> | **614** | ▂▂▁▃▁▂▅▄█▁▁▁ |
 | 2 | <a href="https://github.com/boburmirzo-brm"><img src="https://avatars.githubusercontent.com/u/85029635?s=48" width="24" height="24" alt=""></a> [boburmirzo-brm](https://github.com/boburmirzo-brm)<br><sub>Boburmirzo</sub> | **184** | ▁▁▁▁▁▁▁▁▁▂█▅ |
@@ -301,7 +301,7 @@
 
 <details><summary>Samarkand (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/AlisherXujanov"><img src="https://avatars.githubusercontent.com/u/73461632?s=48" width="24" height="24" alt=""></a> [AlisherXujanov](https://github.com/AlisherXujanov) | **532** | ▁▂▁▂▁▁▂▄▆▇█▆ |
 | 2 | <a href="https://github.com/KhasanMeliev"><img src="https://avatars.githubusercontent.com/u/84866392?s=48" width="24" height="24" alt=""></a> [KhasanMeliev](https://github.com/KhasanMeliev)<br><sub>Khasan Meliev</sub> | **302** | ▃█▁▁▁▁▁▁▁▁▁▁ |

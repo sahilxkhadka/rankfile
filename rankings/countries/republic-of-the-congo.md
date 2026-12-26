@@ -4,9 +4,9 @@
 
 4 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/bruxx-6243"><img src="https://avatars.githubusercontent.com/u/81830567?s=48" width="24" height="24" alt=""></a> [bruxx-6243](https://github.com/bruxx-6243)<br><sub>Fariol Blondeau</sub> | **813** | 9,894 | 5d | +4% | 2 | 18 | 97 <sub>1.9%</sub> | ▂▅▄▄▄▃▃▅▄▅█▃ |
 | 2 | <a href="https://github.com/chrismoussounda"><img src="https://avatars.githubusercontent.com/u/103597226?s=48" width="24" height="24" alt=""></a> [chrismoussounda](https://github.com/chrismoussounda)<br><sub>Christoffert Moussounda</sub> | **683** | 2,306 | 1d | +4% | 0 | 6 | 0 | ▁▂▂▁▁▂▂▂▃▂█▅ |
@@ -107,9 +107,9 @@
 | 97 | <a href="https://github.com/LGOTENI"><img src="https://avatars.githubusercontent.com/u/58897447?s=48" width="24" height="24" alt=""></a> [LGOTENI](https://github.com/LGOTENI)<br><sub>GOTENI LEVI CHRIST</sub> | **19** | 0 | 0d | 0% | 0 | 3 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 98 | <a href="https://github.com/madzoufrancel"><img src="https://avatars.githubusercontent.com/u/11512725?s=48" width="24" height="24" alt=""></a> [madzoufrancel](https://github.com/madzoufrancel)<br><sub>Francel MADZOU</sub> | **19** | 0 | 0d | 0% | 0 | 3 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -143,9 +143,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/bruxx-6243"><img src="https://avatars.githubusercontent.com/u/81830567?s=48" width="24" height="24" alt=""></a> [bruxx-6243](https://github.com/bruxx-6243)<br><sub>Fariol Blondeau</sub> | **97 <sub>1.9%</sub>** | ▂▅▄▄▄▃▃▅▄▅█▃ |
 | 2 | <a href="https://github.com/josuebrunel"><img src="https://avatars.githubusercontent.com/u/1620640?s=48" width="24" height="24" alt=""></a> [josuebrunel](https://github.com/josuebrunel)<br><sub>Josue Kouka</sub> | **12 <sub>1.3%</sub>** | ▁▄▁▄▂▁▃▅█▇▄▂ |
@@ -154,9 +154,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/sancty007"><img src="https://avatars.githubusercontent.com/u/118308514?s=48" width="24" height="24" alt=""></a> [sancty007](https://github.com/sancty007)<br><sub>sanctifier Yaw-Mensah</sub> | **348d** | ▂▂▂▂▂▃▃▂▃▄█▅ |
 | 2 | <a href="https://github.com/Rajivhost"><img src="https://avatars.githubusercontent.com/u/3539984?s=48" width="24" height="24" alt=""></a> [Rajivhost](https://github.com/Rajivhost)<br><sub>Rajiv Mounguengue</sub> | **58d** | ▁▁▁▂▁▁▂▂▂▆▇█ |
@@ -182,9 +182,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Espoir-Loem"><img src="https://avatars.githubusercontent.com/u/108950035?s=48" width="24" height="24" alt=""></a> [Espoir-Loem](https://github.com/Espoir-Loem)<br><sub>Espoir LOEMBA</sub> | **+313%** | ▁▁▁▁▁▁▁▁▁▂█▃ |
 | 2 | <a href="https://github.com/Flammeduciel"><img src="https://avatars.githubusercontent.com/u/187904627?s=48" width="24" height="24" alt=""></a> [Flammeduciel](https://github.com/Flammeduciel)<br><sub>Flamme Du Ciel WASS</sub> | **+94%** | ▁▁▁▁▁▁▁▂█▆█▆ |
@@ -197,9 +197,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Espoir-Loem"><img src="https://avatars.githubusercontent.com/u/108950035?s=48" width="24" height="24" alt=""></a> [Espoir-Loem](https://github.com/Espoir-Loem)<br><sub>Espoir LOEMBA</sub> | **61** | ▁▁▁▁▁▁▁▁▁▂█▃ |
 | 2 | <a href="https://github.com/elyseeMB"><img src="https://avatars.githubusercontent.com/u/145755911?s=48" width="24" height="24" alt=""></a> [elyseeMB](https://github.com/elyseeMB)<br><sub>EMM'Elysee</sub> | **44** | ▂▅▁▂▅█▅▄▄▂▃▂ |
@@ -255,7 +255,7 @@
 
 <details><summary>Brazzaville (78)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/bruxx-6243"><img src="https://avatars.githubusercontent.com/u/81830567?s=48" width="24" height="24" alt=""></a> [bruxx-6243](https://github.com/bruxx-6243)<br><sub>Fariol Blondeau</sub> | **813** | ▂▅▄▄▄▃▃▅▄▅█▃ |
 | 2 | <a href="https://github.com/chrismoussounda"><img src="https://avatars.githubusercontent.com/u/103597226?s=48" width="24" height="24" alt=""></a> [chrismoussounda](https://github.com/chrismoussounda)<br><sub>Christoffert Moussounda</sub> | **683** | ▁▂▂▁▁▂▂▂▃▂█▅ |
@@ -287,7 +287,7 @@
 
 <details><summary>Pointe Noire (21)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/josuebrunel"><img src="https://avatars.githubusercontent.com/u/1620640?s=48" width="24" height="24" alt=""></a> [josuebrunel](https://github.com/josuebrunel)<br><sub>Josue Kouka</sub> | **680** | ▁▄▁▄▂▁▃▅█▇▄▂ |
 | 2 | <a href="https://github.com/louzolo123"><img src="https://avatars.githubusercontent.com/u/156509693?s=48" width="24" height="24" alt=""></a> [louzolo123](https://github.com/louzolo123)<br><sub>Thanos</sub> | **461** | ▂▂▂▂▄█▆▆▄▄▅▂ |

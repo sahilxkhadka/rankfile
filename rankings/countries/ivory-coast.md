@@ -4,9 +4,9 @@
 
 5 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/jhouedanou"><img src="https://avatars.githubusercontent.com/u/1837389?s=48" width="24" height="24" alt=""></a> [jhouedanou](https://github.com/jhouedanou)<br><sub>Jean Luc Houedanou</sub> | **763** | 3,435 | 5d | +87% | 21 | 30 | 712 <sub>26.3%</sub> | ▄▇▃▅▅▆▃▃▄██▇ |
 | 2 | <a href="https://github.com/papac"><img src="https://avatars.githubusercontent.com/u/9353811?s=48" width="24" height="24" alt=""></a> [papac](https://github.com/papac)<br><sub>Franck DAKIA</sub> | **723** | 877 | 8d | -9% | 1 | 141 | 42 <sub>6.1%</sub> | ▂▂▃▃▄█▃▄▃█▃▅ |
@@ -110,9 +110,9 @@
 | 100 | <a href="https://github.com/sylvestreseni"><img src="https://avatars.githubusercontent.com/u/10410330?s=48" width="24" height="24" alt=""></a> [sylvestreseni](https://github.com/sylvestreseni) | **46** | 0 | 0d | 0% | 0 | 26 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 101 | <a href="https://github.com/Nevrit"><img src="https://avatars.githubusercontent.com/u/72528877?s=48" width="24" height="24" alt=""></a> [Nevrit](https://github.com/Nevrit)<br><sub>NevGhost</sub> | **43** | 0 | 0d | 0% | 0 | 21 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -146,9 +146,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jhouedanou"><img src="https://avatars.githubusercontent.com/u/1837389?s=48" width="24" height="24" alt=""></a> [jhouedanou](https://github.com/jhouedanou)<br><sub>Jean Luc Houedanou</sub> | **712 <sub>26.3%</sub>** | ▄▇▃▅▅▆▃▃▄██▇ |
 | 2 | <a href="https://github.com/devakone"><img src="https://avatars.githubusercontent.com/u/582061?s=48" width="24" height="24" alt=""></a> [devakone](https://github.com/devakone)<br><sub>Abou Koné</sub> | **89 <sub>26.5%</sub>** | ▄▅▆█▄▆▆▄▃▁▁▁ |
@@ -158,9 +158,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/kone-issa"><img src="https://avatars.githubusercontent.com/u/167043658?s=48" width="24" height="24" alt=""></a> [kone-issa](https://github.com/kone-issa)<br><sub>Kone Issa</sub> | **52d** | ▃▂▂▂▂▂▂▃▄▂█▇ |
 | 2 | <a href="https://github.com/codecaiine"><img src="https://avatars.githubusercontent.com/u/6615394?s=48" width="24" height="24" alt=""></a> [codecaiine](https://github.com/codecaiine)<br><sub>Yannick-Noël AKA</sub> | **50d** | ▄▅▄▅▂█▆▅▇▆▆▇ |
@@ -190,9 +190,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/houssenedao"><img src="https://avatars.githubusercontent.com/u/16049399?s=48" width="24" height="24" alt=""></a> [houssenedao](https://github.com/houssenedao)<br><sub>Houssene Dao</sub> | **+586%** | ▁▁▁▁▁▁▁▁▂▃▂█ |
 | 2 | <a href="https://github.com/raucheacho"><img src="https://avatars.githubusercontent.com/u/19928343?s=48" width="24" height="24" alt=""></a> [raucheacho](https://github.com/raucheacho)<br><sub>Rauche Acho</sub> | **+178%** | ▂▂▃▁▁▂▂▄▂▂█▆ |
@@ -214,9 +214,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/houssenedao"><img src="https://avatars.githubusercontent.com/u/16049399?s=48" width="24" height="24" alt=""></a> [houssenedao](https://github.com/houssenedao)<br><sub>Houssene Dao</sub> | **141** | ▁▁▁▁▁▁▁▁▂▃▂█ |
 | 2 | <a href="https://github.com/daohassane"><img src="https://avatars.githubusercontent.com/u/20245644?s=48" width="24" height="24" alt=""></a> [daohassane](https://github.com/daohassane)<br><sub>Hassane Dao</sub> | **133** | ▁▁▁▁▁▁▁▁▁▁▁█ |
@@ -275,7 +275,7 @@
 
 <details><summary>Abidjan (88)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jhouedanou"><img src="https://avatars.githubusercontent.com/u/1837389?s=48" width="24" height="24" alt=""></a> [jhouedanou](https://github.com/jhouedanou)<br><sub>Jean Luc Houedanou</sub> | **763** | ▄▇▃▅▅▆▃▃▄██▇ |
 | 2 | <a href="https://github.com/papac"><img src="https://avatars.githubusercontent.com/u/9353811?s=48" width="24" height="24" alt=""></a> [papac](https://github.com/papac)<br><sub>Franck DAKIA</sub> | **723** | ▂▂▃▃▄█▃▄▃█▃▅ |

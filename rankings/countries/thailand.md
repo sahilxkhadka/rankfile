@@ -4,9 +4,9 @@
 
 9 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/heypoom"><img src="https://avatars.githubusercontent.com/u/4714175?s=48" width="24" height="24" alt=""></a> [heypoom](https://github.com/heypoom)<br><sub>Phoomparin Mano</sub> | **891** | 6,466 | 1d | -8% | 628 | 863 | 343 <sub>6.2%</sub> | ▅█▄▄▃▃▂▃▄▂▅▃ |
 | 2 | <a href="https://github.com/dtinth"><img src="https://avatars.githubusercontent.com/u/193136?s=48" width="24" height="24" alt=""></a> [dtinth](https://github.com/dtinth)<br><sub>Thai Pangsakulyanont</sub> | **873** | 3,847 | 365+d | +1% | 60 | 2,158 | 766 <sub>25.5%</sub> | ▂▂▃▃▃▃▃▂▅▄▆█ |
@@ -111,9 +111,9 @@
 | 101 | <a href="https://github.com/codemobiles"><img src="https://avatars.githubusercontent.com/u/270259?s=48" width="24" height="24" alt=""></a> [codemobiles](https://github.com/codemobiles)<br><sub>CodeMobiles</sub> | **119** | 0 | 0d | 0% | 0 | 275 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 102 | <a href="https://github.com/DedSecCyber"><img src="https://avatars.githubusercontent.com/u/37942979?s=48" width="24" height="24" alt=""></a> [DedSecCyber](https://github.com/DedSecCyber)<br><sub>Thitigorn Pumma</sub> | **114** | 0 | 0d | 0% | 0 | 247 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -147,9 +147,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/nazt"><img src="https://avatars.githubusercontent.com/u/89108?s=48" width="24" height="24" alt=""></a> [nazt](https://github.com/nazt)<br><sub>Nat</sub> | **10,243 <sub>59.1%</sub>** | ▃▄▅▅▅█▆▆▆▃▄█ |
 | 2 | <a href="https://github.com/katopz"><img src="https://avatars.githubusercontent.com/u/97060?s=48" width="24" height="24" alt=""></a> [katopz](https://github.com/katopz)<br><sub>Todsaporn Banjerdkit</sub> | **2,155 <sub>7.5%</sub>** | ▁▂▁▁▂▃▃▄▆▄██ |
@@ -162,9 +162,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/dtinth"><img src="https://avatars.githubusercontent.com/u/193136?s=48" width="24" height="24" alt=""></a> [dtinth](https://github.com/dtinth)<br><sub>Thai Pangsakulyanont</sub> | **365+d** | ▂▂▃▃▃▃▃▂▅▄▆█ |
 | 2 | <a href="https://github.com/nazt"><img src="https://avatars.githubusercontent.com/u/89108?s=48" width="24" height="24" alt=""></a> [nazt](https://github.com/nazt)<br><sub>Nat</sub> | **365+d** | ▃▄▅▅▅█▆▆▆▃▄█ |
@@ -194,9 +194,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Nacnano"><img src="https://avatars.githubusercontent.com/u/59221274?s=48" width="24" height="24" alt=""></a> [Nacnano](https://github.com/Nacnano)<br><sub>Chotpisit Adunsehawat</sub> | **+308%** | ▁▁▁▁▁▁▁▁▂▃█▄ |
 | 2 | <a href="https://github.com/bflatastic"><img src="https://avatars.githubusercontent.com/u/46063141?s=48" width="24" height="24" alt=""></a> [bflatastic](https://github.com/bflatastic)<br><sub>BFlat</sub> | **+225%** | ▁▁▁▁▁▁▁▁▁▆█▄ |
@@ -226,9 +226,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/heypoom"><img src="https://avatars.githubusercontent.com/u/4714175?s=48" width="24" height="24" alt=""></a> [heypoom](https://github.com/heypoom)<br><sub>Phoomparin Mano</sub> | **628** | ▅█▄▄▃▃▂▃▄▂▅▃ |
 | 2 | <a href="https://github.com/bflatastic"><img src="https://avatars.githubusercontent.com/u/46063141?s=48" width="24" height="24" alt=""></a> [bflatastic](https://github.com/bflatastic)<br><sub>BFlat</sub> | **281** | ▁▁▁▁▁▁▁▁▁▆█▄ |
@@ -294,7 +294,7 @@
 
 <details><summary>Bangkok (59)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/heypoom"><img src="https://avatars.githubusercontent.com/u/4714175?s=48" width="24" height="24" alt=""></a> [heypoom](https://github.com/heypoom)<br><sub>Phoomparin Mano</sub> | **891** | ▅█▄▄▃▃▂▃▄▂▅▃ |
 | 2 | <a href="https://github.com/dtinth"><img src="https://avatars.githubusercontent.com/u/193136?s=48" width="24" height="24" alt=""></a> [dtinth](https://github.com/dtinth)<br><sub>Thai Pangsakulyanont</sub> | **873** | ▂▂▃▃▃▃▃▂▅▄▆█ |
@@ -326,7 +326,7 @@
 
 <details><summary>Chiang Mai (12)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/nazt"><img src="https://avatars.githubusercontent.com/u/89108?s=48" width="24" height="24" alt=""></a> [nazt](https://github.com/nazt)<br><sub>Nat</sub> | **866** | ▃▄▅▅▅█▆▆▆▃▄█ |
 | 2 | <a href="https://github.com/Aethersailor"><img src="https://avatars.githubusercontent.com/u/22260104?s=48" width="24" height="24" alt=""></a> [Aethersailor](https://github.com/Aethersailor) | **845** | ▄█▅▇▂▁▂▄▃▄▃▃ |

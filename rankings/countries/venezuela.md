@@ -4,9 +4,9 @@
 
 6 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/danestves"><img src="https://avatars.githubusercontent.com/u/31737273?s=48" width="24" height="24" alt=""></a> [danestves](https://github.com/danestves)<br><sub>Daniel Esteves</sub> | **863** | 4,525 | 81d | +23% | 3 | 260 | 88 <sub>2.9%</sub> | ▁▂▂▃▂▃▄█▄▅█▆ |
 | 2 | <a href="https://github.com/kbtale"><img src="https://avatars.githubusercontent.com/u/36908755?s=48" width="24" height="24" alt=""></a> [kbtale](https://github.com/kbtale)<br><sub>Carlos Bolívar</sub> | **835** | 5,531 | 34d | +74% | 153 | 78 | 0 | ▂▃▂▄▆▄▂▂▄▄▄█ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/0x4171341"><img src="https://avatars.githubusercontent.com/u/3232654?s=48" width="24" height="24" alt=""></a> [0x4171341](https://github.com/0x4171341) | **86** | 0 | 0d | 0% | 0 | 87 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/Pioxscorpio"><img src="https://avatars.githubusercontent.com/u/37488041?s=48" width="24" height="24" alt=""></a> [Pioxscorpio](https://github.com/Pioxscorpio)<br><sub>José Valerio</sub> | **72** | 0 | 0d | 0% | 0 | 87 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jesusgraterol"><img src="https://avatars.githubusercontent.com/u/136823357?s=48" width="24" height="24" alt=""></a> [jesusgraterol](https://github.com/jesusgraterol)<br><sub>Jesus Graterol</sub> | **615 <sub>19.6%</sub>** | ▁▁▁▂▂▃▂▃▄▅█▅ |
 | 2 | <a href="https://github.com/jlcarrascof"><img src="https://avatars.githubusercontent.com/u/86327867?s=48" width="24" height="24" alt=""></a> [jlcarrascof](https://github.com/jlcarrascof)<br><sub>Javier Jesus Martínez Fariñas</sub> | **273 <sub>9.3%</sub>** | █▇▆▅▃▄▃▄▂█▆▄ |
@@ -158,9 +158,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/accessmodifier364"><img src="https://avatars.githubusercontent.com/u/76869296?s=48" width="24" height="24" alt=""></a> [accessmodifier364](https://github.com/accessmodifier364) | **365+d** | ▄█▅▄▃▅▅▅▆▆█▄ |
 | 2 | <a href="https://github.com/AlexR1712"><img src="https://avatars.githubusercontent.com/u/8460736?s=48" width="24" height="24" alt=""></a> [AlexR1712](https://github.com/AlexR1712)<br><sub>Alexander J. Rodriguez D.</sub> | **90d** | ▁▁▁▂▂▁▂▁▄█▃▅ |
@@ -190,9 +190,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/marsidev"><img src="https://avatars.githubusercontent.com/u/56328053?s=48" width="24" height="24" alt=""></a> [marsidev](https://github.com/marsidev)<br><sub>Luis Marsiglia</sub> | **+228%** | ▁▂▁▂▁▃▃▂▂▅█▄ |
 | 2 | <a href="https://github.com/bl4tcz"><img src="https://avatars.githubusercontent.com/u/90587911?s=48" width="24" height="24" alt=""></a> [bl4tcz](https://github.com/bl4tcz)<br><sub>Bryant Caballero</sub> | **+148%** | ▁▁▁▁▁▁▁▁▁█▂▁ |
@@ -214,9 +214,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/LuisAlejandro"><img src="https://avatars.githubusercontent.com/u/324683?s=48" width="24" height="24" alt=""></a> [LuisAlejandro](https://github.com/LuisAlejandro)<br><sub>Luis Alejandro Martínez</sub> | **462** | ▂▂▂▂▂▆▇█▄▂█▆ |
 | 2 | <a href="https://github.com/kbtale"><img src="https://avatars.githubusercontent.com/u/36908755?s=48" width="24" height="24" alt=""></a> [kbtale](https://github.com/kbtale)<br><sub>Carlos Bolívar</sub> | **153** | ▂▃▂▄▆▄▂▂▄▄▄█ |
@@ -279,7 +279,7 @@
 
 <details><summary>Caracas (19)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/hrodrig"><img src="https://avatars.githubusercontent.com/u/105245?s=48" width="24" height="24" alt=""></a> [hrodrig](https://github.com/hrodrig)<br><sub>Hermes Rodríguez</sub> | **788** | ▂▂▂▂▃▅▄▆▅██▆ |
 | 2 | <a href="https://github.com/ShonnyAIO"><img src="https://avatars.githubusercontent.com/u/59207255?s=48" width="24" height="24" alt=""></a> [ShonnyAIO](https://github.com/ShonnyAIO)<br><sub>Jonathan Torres</sub> | **594** | ▄▇▄▆▃▅█▆▄▄▄▃ |
@@ -305,7 +305,7 @@
 
 <details><summary>Maracaibo (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/rockcesar"><img src="https://avatars.githubusercontent.com/u/5984401?s=48" width="24" height="24" alt=""></a> [rockcesar](https://github.com/rockcesar)<br><sub>César Cordero Rodríguez</sub> | **649** | ▄█▇▃▅▆▆▄▃▄▄▂ |
 | 2 | <a href="https://github.com/rich-97"><img src="https://avatars.githubusercontent.com/u/19614614?s=48" width="24" height="24" alt=""></a> [rich-97](https://github.com/rich-97)<br><sub>Ricardo Moreno</sub> | **534** | ▂▃▂█▆▃▂▂▃▂▂▃ |

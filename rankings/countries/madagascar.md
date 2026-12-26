@@ -4,9 +4,9 @@
 
 4 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/tsirysndr"><img src="https://avatars.githubusercontent.com/u/15877106?s=48" width="24" height="24" alt=""></a> [tsirysndr](https://github.com/tsirysndr)<br><sub>Tsiry Sandratraina</sub> | **846** | 8,613 | 7d | -11% | 19 | 615 | 87 <sub>1%</sub> | ▂▂▃▄▂▃▄▇▅▆█▂ |
 | 2 | <a href="https://github.com/josoavj"><img src="https://avatars.githubusercontent.com/u/76913187?s=48" width="24" height="24" alt=""></a> [josoavj](https://github.com/josoavj)<br><sub>Josoa Vonjiniaina</sub> | **816** | 8,712 | 6d | +2% | 10 | 53 | 0 | ▃▃▃▃▃▃▄▃▄▄██ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/Nandrianina8888"><img src="https://avatars.githubusercontent.com/u/71405050?s=48" width="24" height="24" alt=""></a> [Nandrianina8888](https://github.com/Nandrianina8888)<br><sub>Nandrianina Margaux</sub> | **58** | 0 | 0d | 0% | 0 | 67 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/volasoarv"><img src="https://avatars.githubusercontent.com/u/167739552?s=48" width="24" height="24" alt=""></a> [volasoarv](https://github.com/volasoarv)<br><sub>Volasoa RAZAFIMAHONONA </sub> | **54** | 0 | 0d | 0% | 0 | 47 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/GasyCoder"><img src="https://avatars.githubusercontent.com/u/34341565?s=48" width="24" height="24" alt=""></a> [GasyCoder](https://github.com/GasyCoder)<br><sub>BEZARA Florent</sub> | **109 <sub>6%</sub>** | ▂▂▂▁▁▁▂▂▁█▃▃ |
 | 2 | <a href="https://github.com/tsirysndr"><img src="https://avatars.githubusercontent.com/u/15877106?s=48" width="24" height="24" alt=""></a> [tsirysndr](https://github.com/tsirysndr)<br><sub>Tsiry Sandratraina</sub> | **87 <sub>1%</sub>** | ▂▂▃▄▂▃▄▇▅▆█▂ |
@@ -156,9 +156,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/GhosTHaise"><img src="https://avatars.githubusercontent.com/u/68249758?s=48" width="24" height="24" alt=""></a> [GhosTHaise](https://github.com/GhosTHaise)<br><sub>Fitiavana Sambatra</sub> | **365+d** | ▁▁▁▁▁▁▂▂▄▃▆█ |
 | 2 | <a href="https://github.com/mgcodeur"><img src="https://avatars.githubusercontent.com/u/91603608?s=48" width="24" height="24" alt=""></a> [mgcodeur](https://github.com/mgcodeur)<br><sub>Jimmy Raphaël &#40;Iharena&#41;</sub> | **365+d** | █▇▆▇▄▃▄▅▄▃▄▃ |
@@ -188,9 +188,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/N1A1voIt"><img src="https://avatars.githubusercontent.com/u/120253454?s=48" width="24" height="24" alt=""></a> [N1A1voIt](https://github.com/N1A1voIt)<br><sub>RANDRIANARISOA Ny Avohasina Mampandry</sub> | **+209%** | ▁▁▄▁▁▃▁▁▃▃▅█ |
 | 2 | <a href="https://github.com/yunisuthn"><img src="https://avatars.githubusercontent.com/u/47241138?s=48" width="24" height="24" alt=""></a> [yunisuthn](https://github.com/yunisuthn)<br><sub>Onisoa Tahina</sub> | **+118%** | ▁▂▃▃▃▃▂▂▅▅▇█ |
@@ -218,9 +218,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Mathieu-bot"><img src="https://avatars.githubusercontent.com/u/199898191?s=48" width="24" height="24" alt=""></a> [Mathieu-bot](https://github.com/Mathieu-bot)<br><sub>Tafita Mathieu</sub> | **217** | ▂▃▂▄▃▃▃▂▃▂▇█ |
 | 2 | <a href="https://github.com/rhahao"><img src="https://avatars.githubusercontent.com/u/26148770?s=48" width="24" height="24" alt=""></a> [rhahao](https://github.com/rhahao)<br><sub>Rasamoelina, Haja Onjatiana</sub> | **77** | ▂▃▁▁▁▂▁▁█▁▁▁ |
@@ -283,7 +283,7 @@
 
 <details><summary>Antananarivo (47)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/tsirysndr"><img src="https://avatars.githubusercontent.com/u/15877106?s=48" width="24" height="24" alt=""></a> [tsirysndr](https://github.com/tsirysndr)<br><sub>Tsiry Sandratraina</sub> | **846** | ▂▂▃▄▂▃▄▇▅▆█▂ |
 | 2 | <a href="https://github.com/josoavj"><img src="https://avatars.githubusercontent.com/u/76913187?s=48" width="24" height="24" alt=""></a> [josoavj](https://github.com/josoavj)<br><sub>Josoa Vonjiniaina</sub> | **816** | ▃▃▃▃▃▃▄▃▄▄██ |
@@ -315,7 +315,7 @@
 
 <details><summary>Fianarantsoa (7)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/krishna2206"><img src="https://avatars.githubusercontent.com/u/86867653?s=48" width="24" height="24" alt=""></a> [krishna2206](https://github.com/krishna2206)<br><sub>ANHY Krishna Narayana Fitiavana</sub> | **608** | ▁▁▁▁▃▃▃▆█▄█▄ |
 | 2 | <a href="https://github.com/Nandrianinaraobelina"><img src="https://avatars.githubusercontent.com/u/196411582?s=48" width="24" height="24" alt=""></a> [Nandrianinaraobelina](https://github.com/Nandrianinaraobelina)<br><sub>&#64;Nandrianina</sub> | **587** | ▁▁▁▁▁▁▂▂█▂▂▂ |
@@ -329,7 +329,7 @@
 
 <details><summary>Toamasina (6)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/gaetan1903"><img src="https://avatars.githubusercontent.com/u/43904633?s=48" width="24" height="24" alt=""></a> [gaetan1903](https://github.com/gaetan1903)<br><sub>Gaetan Jonathan BAKARY</sub> | **469** | ▁▃█▄▆▁▃▂▄▁▁▁ |
 | 2 | <a href="https://github.com/Jordio-Dio"><img src="https://avatars.githubusercontent.com/u/211020219?s=48" width="24" height="24" alt=""></a> [Jordio-Dio](https://github.com/Jordio-Dio)<br><sub>Jean Diolin RAZAFIMAHATRATRA</sub> | **358** | ▁▁▁▁▂▅▂█▇▄▂▁ |

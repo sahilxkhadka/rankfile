@@ -4,9 +4,9 @@
 
 6 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/NdekoCode"><img src="https://avatars.githubusercontent.com/u/85836702?s=48" width="24" height="24" alt=""></a> [NdekoCode](https://github.com/NdekoCode)<br><sub>Arick B</sub> | **853** | 6,905 | 5d | +72% | 25 | 294 | 129 <sub>1.9%</sub> | ▁▁▁▁▁▁▂▁▁▂█▄ |
 | 2 | <a href="https://github.com/CREDO23"><img src="https://avatars.githubusercontent.com/u/103337221?s=48" width="24" height="24" alt=""></a> [CREDO23](https://github.com/CREDO23)<br><sub>Thierry CH.</sub> | **787** | 3,670 | 4d | -4% | 55 | 158 | 142 <sub>1.2%</sub> | ▃▃▂▄▃▅▃▃▄▃█▅ |
@@ -113,9 +113,9 @@
 | 103 | <a href="https://github.com/Arou355"><img src="https://avatars.githubusercontent.com/u/92853219?s=48" width="24" height="24" alt=""></a> [Arou355](https://github.com/Arou355)<br><sub>Isaac Arou Mayol</sub> | **82** | 0 | 0d | 0% | 0 | 85 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 104 | <a href="https://github.com/josue12554"><img src="https://avatars.githubusercontent.com/u/196142180?s=48" width="24" height="24" alt=""></a> [josue12554](https://github.com/josue12554)<br><sub>TWAHIRWA Josue</sub> | **68** | 0 | 0d | 0% | 0 | 131 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -149,9 +149,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/CREDO23"><img src="https://avatars.githubusercontent.com/u/103337221?s=48" width="24" height="24" alt=""></a> [CREDO23](https://github.com/CREDO23)<br><sub>Thierry CH.</sub> | **142 <sub>1.2%</sub>** | ▃▃▂▄▃▅▃▃▄▃█▅ |
 | 2 | <a href="https://github.com/NdekoCode"><img src="https://avatars.githubusercontent.com/u/85836702?s=48" width="24" height="24" alt=""></a> [NdekoCode](https://github.com/NdekoCode)<br><sub>Arick B</sub> | **129 <sub>1.9%</sub>** | ▁▁▁▁▁▁▂▁▁▂█▄ |
@@ -162,9 +162,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Nsoro-Allan"><img src="https://avatars.githubusercontent.com/u/135638821?s=48" width="24" height="24" alt=""></a> [Nsoro-Allan](https://github.com/Nsoro-Allan)<br><sub>Nsoro Allan</sub> | **242d** | ▄▅▄▅▃▆▅▅▃▃▄█ |
 | 2 | <a href="https://github.com/uwenayoallain"><img src="https://avatars.githubusercontent.com/u/66881609?s=48" width="24" height="24" alt=""></a> [uwenayoallain](https://github.com/uwenayoallain)<br><sub>Alain Pacifique UWENAYO</sub> | **47d** | ▁▁▂▂▁▂▃▄▄▄█▇ |
@@ -194,9 +194,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Goal651"><img src="https://avatars.githubusercontent.com/u/151470917?s=48" width="24" height="24" alt=""></a> [Goal651](https://github.com/Goal651)<br><sub> Wilson Goal BUGIRI</sub> | **+168%** | ▇█▇▇▄▇▂▂▁▂▅▅ |
 | 2 | <a href="https://github.com/kkipngenokoech"><img src="https://avatars.githubusercontent.com/u/84391547?s=48" width="24" height="24" alt=""></a> [kkipngenokoech](https://github.com/kkipngenokoech) | **+106%** | ▂▂▂█▂▁▂▁▂▂▃▁ |
@@ -221,9 +221,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/musayann"><img src="https://avatars.githubusercontent.com/u/29999003?s=48" width="24" height="24" alt=""></a> [musayann](https://github.com/musayann)<br><sub>Yannick Musafiri</sub> | **102** | ▃▄█▇▄▄▃▂▄▅▅▃ |
 | 2 | <a href="https://github.com/CREDO23"><img src="https://avatars.githubusercontent.com/u/103337221?s=48" width="24" height="24" alt=""></a> [CREDO23](https://github.com/CREDO23)<br><sub>Thierry CH.</sub> | **55** | ▃▃▂▄▃▅▃▃▄▃█▅ |
@@ -289,7 +289,7 @@
 
 <details><summary>Kigali (77)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/NdekoCode"><img src="https://avatars.githubusercontent.com/u/85836702?s=48" width="24" height="24" alt=""></a> [NdekoCode](https://github.com/NdekoCode)<br><sub>Arick B</sub> | **853** | ▁▁▁▁▁▁▂▁▁▂█▄ |
 | 2 | <a href="https://github.com/AlineHub-tech"><img src="https://avatars.githubusercontent.com/u/218368977?s=48" width="24" height="24" alt=""></a> [AlineHub-tech](https://github.com/AlineHub-tech)<br><sub>Umugwaneza Aline</sub> | **775** | ▂▄▇▇▄█▅▆▄▂▂▁ |
@@ -321,7 +321,7 @@
 
 <details><summary>Kicukiro (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mugisha12john"><img src="https://avatars.githubusercontent.com/u/167216174?s=48" width="24" height="24" alt=""></a> [mugisha12john](https://github.com/mugisha12john)<br><sub>Jean Baptiste Mugisha</sub> | **616** | ▃█▆▇▅▅▄▄▃▃▃▂ |
 | 2 | <a href="https://github.com/amazi2"><img src="https://avatars.githubusercontent.com/u/126761299?s=48" width="24" height="24" alt=""></a> [amazi2](https://github.com/amazi2)<br><sub>NIYONSABA Alice</sub> | **133** | ▁█▃▁▁▁▁▁▁▁▁▁ |

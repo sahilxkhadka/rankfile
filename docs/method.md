@@ -6,7 +6,9 @@ Everything comes from GitHub's public API and covers the past year.
 2. Read each person's contribution calendar, reviews, pull requests, followers and repositories.
 3. Rank them.
 
-## The Wander Score
+## The overall score
+
+The Overall ranking uses a score out of 1,000, made of five parts.
 
 | Part | Points | Full marks at |
 |:--|--:|:--|
@@ -16,21 +18,21 @@ Everything comes from GitHub's public API and covers the past year.
 | Reach | 150 | 50,000 followers, log scale |
 | Craft | 100 | 50,000 stars on their ten most-starred repositories, log scale |
 
-Volume alone can earn 250 points at most, so automated commits can't carry an account to the top. The code is in [`scripts/lib/metrics.mjs`](../scripts/lib/metrics.mjs), and the website uses the same file.
+Counting contributions alone would put accounts that post hundreds of automated commits a day on top. Volume earns 250 points at most, so it can't carry an account there. The code is in [`scripts/lib/metrics.mjs`](../scripts/lib/metrics.mjs), and the website uses the same file.
 
 ## Commits with Claude
 
 Claude Code adds a co-author line to commits it helps write. We search each person's public commits from the past year for that line (`noreply@anthropic.com`), and divide by all their public commits in the same search. It never changes the score.
 
-GitHub's commit search also finds copies of a commit in other people's repositories. So the count never goes above the person's own commits, and it is marked unclear and left off the Claude board when copies outnumber them five to one.
+GitHub's commit search also finds copies of a commit in other people's repositories. So the count never goes above the person's own commits, and it is marked unclear and left off the With Claude ranking when copies outnumber them five to one.
 
 It misses private work, commits where the line was removed, and code from Claude that was committed by hand.
 
 The search allows 30 requests a minute, so each refresh checks as many people as it can, top ranks first. A dot in a table means "not checked yet".
 
-## Momentum and streaks
+## Rising and streaks
 
-Momentum compares the last 13 full weeks with the 13 before: `(recent - before) / (before + 50)`. The 50 keeps a jump from 1 to 10 from reading as 900%. Each week counts up to 100 contributions, so a script that commits in bulk can't fake a surge. The momentum board lists people with at least 100 in the earlier 13 weeks. A current streak survives an empty today, because today isn't over yet. GitHub shows one year, so the longest streak we can see is "365+".
+The Rising ranking compares the last 13 full weeks with the 13 before: `(recent - before) / (before + 50)`. The 50 keeps a jump from 1 to 10 from reading as 900%. Each week counts up to 100 contributions, so a script that commits in bulk can't fake a surge. The ranking lists people with at least 100 in the earlier 13 weeks. A current streak survives an empty today, because today isn't over yet. GitHub shows one year, so the longest streak we can see is "365+".
 
 ## What this can't see
 

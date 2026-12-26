@@ -4,9 +4,9 @@
 
 8 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/alanhamlett"><img src="https://avatars.githubusercontent.com/u/522344?s=48" width="24" height="24" alt=""></a> [alanhamlett](https://github.com/alanhamlett)<br><sub>Alan Hamlett</sub> | **841** | 1,252 | 1d | -33% | 40 | 5,139 | 0 | ▃▃▃▇█▅▄▃▄▃▂▂ |
 | 2 | <a href="https://github.com/kaioken"><img src="https://avatars.githubusercontent.com/u/118385?s=48" width="24" height="24" alt=""></a> [kaioken](https://github.com/kaioken)<br><sub>Max Castro</sub> | **818** | 11,841 | 327d | 0% | 1,012 | 84 | 438 <sub>5.6%</sub> | ▅▆▅▆▅▆▄▅▅▅▆█ |
@@ -108,9 +108,9 @@
 | 98 | <a href="https://github.com/ADelRosarioH"><img src="https://avatars.githubusercontent.com/u/3265130?s=48" width="24" height="24" alt=""></a> [ADelRosarioH](https://github.com/ADelRosarioH)<br><sub>Anthony Del Rosario</sub> | **78** | 0 | 0d | 0% | 0 | 57 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 99 | <a href="https://github.com/mendezcode"><img src="https://avatars.githubusercontent.com/u/5881557?s=48" width="24" height="24" alt=""></a> [mendezcode](https://github.com/mendezcode)<br><sub>Ernesto Méndez</sub> | **56** | 0 | 0d | 0% | 0 | 54 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -144,9 +144,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/peopleworks"><img src="https://avatars.githubusercontent.com/u/13633911?s=48" width="24" height="24" alt=""></a> [peopleworks](https://github.com/peopleworks)<br><sub>Pedro Hernández</sub> | **967 <sub>64.6%</sub>** | ▁▁▂▂▂▃▂▄▆▅▇█ |
 | 2 | <a href="https://github.com/kaioken"><img src="https://avatars.githubusercontent.com/u/118385?s=48" width="24" height="24" alt=""></a> [kaioken](https://github.com/kaioken)<br><sub>Max Castro</sub> | **438 <sub>5.6%</sub>** | ▅▆▅▆▅▆▄▅▅▅▆█ |
@@ -159,9 +159,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ming-tsai"><img src="https://avatars.githubusercontent.com/u/37890026?s=48" width="24" height="24" alt=""></a> [ming-tsai](https://github.com/ming-tsai)<br><sub>Ming Tsai</sub> | **365+d** | ▂▂▂▂▂▂▂▂▂▂▃█ |
 | 2 | <a href="https://github.com/kaioken"><img src="https://avatars.githubusercontent.com/u/118385?s=48" width="24" height="24" alt=""></a> [kaioken](https://github.com/kaioken)<br><sub>Max Castro</sub> | **327d** | ▅▆▅▆▅▆▄▅▅▅▆█ |
@@ -191,9 +191,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/kengru"><img src="https://avatars.githubusercontent.com/u/6900527?s=48" width="24" height="24" alt=""></a> [kengru](https://github.com/kengru)<br><sub>Kendry Grullón</sub> | **+278%** | ▁▁▁▁▁▂▁▂▁▁▄█ |
 | 2 | <a href="https://github.com/sgermosen"><img src="https://avatars.githubusercontent.com/u/23745678?s=48" width="24" height="24" alt=""></a> [sgermosen](https://github.com/sgermosen)<br><sub>Starling Germosen</sub> | **+107%** | ▁▂▂▂▁▂▂▂▂▂█▆ |
@@ -215,9 +215,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/kaioken"><img src="https://avatars.githubusercontent.com/u/118385?s=48" width="24" height="24" alt=""></a> [kaioken](https://github.com/kaioken)<br><sub>Max Castro</sub> | **1,012** | ▅▆▅▆▅▆▄▅▅▅▆█ |
 | 2 | <a href="https://github.com/xeno097"><img src="https://avatars.githubusercontent.com/u/42520800?s=48" width="24" height="24" alt=""></a> [xeno097](https://github.com/xeno097) | **573** | ▃▅▅▆▃▃▃▄█▃▄▄ |
@@ -278,7 +278,7 @@
 
 <details><summary>Santo Domingo (24)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jesusantguerrero"><img src="https://avatars.githubusercontent.com/u/17421742?s=48" width="24" height="24" alt=""></a> [jesusantguerrero](https://github.com/jesusantguerrero)<br><sub>Jesus Guerrero Álvarez </sub> | **800** | ▁▂▂▃▂▂▂▂▂▄▄█ |
 | 2 | <a href="https://github.com/xeno097"><img src="https://avatars.githubusercontent.com/u/42520800?s=48" width="24" height="24" alt=""></a> [xeno097](https://github.com/xeno097) | **734** | ▃▅▅▆▃▃▃▄█▃▄▄ |

@@ -4,9 +4,9 @@
 
 7 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/OussamaTeyib"><img src="https://avatars.githubusercontent.com/u/103289000?s=48" width="24" height="24" alt=""></a> [OussamaTeyib](https://github.com/OussamaTeyib)<br><sub>Oussama Teyib</sub> | **736** | 1,243 | 25d | -76% | 105 | 17 | 0 | ▃▂▂▆██▆▄▂▁▂▇ |
 | 2 | <a href="https://github.com/ahmed-abdat"><img src="https://avatars.githubusercontent.com/u/102254583?s=48" width="24" height="24" alt=""></a> [ahmed-abdat](https://github.com/ahmed-abdat)<br><sub>Ahmed Abdellahi Abdat</sub> | **654** | 1,262 | 40d | +8% | 0 | 33 | 3 <sub>0.3%</sub> | ▁▁▁▁▂▂▂▂▃▅█▆ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/brahimjid"><img src="https://avatars.githubusercontent.com/u/51297701?s=48" width="24" height="24" alt=""></a> [brahimjid](https://github.com/brahimjid)<br><sub>brahim</sub> | **30** | 0 | 0d | 0% | 0 | 8 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/advencedbizconsulting-abc"><img src="https://avatars.githubusercontent.com/u/116265161?s=48" width="24" height="24" alt=""></a> [advencedbizconsulting-abc](https://github.com/advencedbizconsulting-abc)<br><sub>Advenced Biz Consulting &#40;ABC&#41;</sub> | **27** | 0 | 0d | 0% | 0 | 6 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Th3-attacker"><img src="https://avatars.githubusercontent.com/u/47328817?s=48" width="24" height="24" alt=""></a> [Th3-attacker](https://github.com/Th3-attacker)<br><sub>Elhadj Malick Ndiaye</sub> | **348 <sub>30.7%</sub>** | ▁▁▁▁▁▁▁▄▁▄█▁ |
 | 2 | <a href="https://github.com/Hashimi01"><img src="https://avatars.githubusercontent.com/u/175608995?s=48" width="24" height="24" alt=""></a> [Hashimi01](https://github.com/Hashimi01)<br><sub>Hashimi El Hashimi</sub> | **179 <sub>55.2%</sub>** | ▃█▅▅▃▆▅▃▂▃▅▂ |
@@ -159,9 +159,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/medsabbar"><img src="https://avatars.githubusercontent.com/u/69307808?s=48" width="24" height="24" alt=""></a> [medsabbar](https://github.com/medsabbar)<br><sub>Mohamed Sabbar</sub> | **118d** | ▁▁▁▂▁▂▂▂▂▄█▇ |
 | 2 | <a href="https://github.com/memehoueibib"><img src="https://avatars.githubusercontent.com/u/38425746?s=48" width="24" height="24" alt=""></a> [memehoueibib](https://github.com/memehoueibib)<br><sub>Meme Houeibib</sub> | **82d** | ▁▁▃▆▁▄▄▂▃▃█▂ |
@@ -191,9 +191,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/LhacenMed"><img src="https://avatars.githubusercontent.com/u/134001661?s=48" width="24" height="24" alt=""></a> [LhacenMed](https://github.com/LhacenMed)<br><sub>Lhacen Med</sub> | **+157%** | ▁▁▁▃▂▂▁▃█▅▆▅ |
 | 2 | <a href="https://github.com/FOFANA12"><img src="https://avatars.githubusercontent.com/u/31351331?s=48" width="24" height="24" alt=""></a> [FOFANA12](https://github.com/FOFANA12)<br><sub>FOFANA BAKARY</sub> | **+95%** | ▃▂▁▃▂▄▂▂▂█▃▂ |
@@ -206,9 +206,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/OussamaTeyib"><img src="https://avatars.githubusercontent.com/u/103289000?s=48" width="24" height="24" alt=""></a> [OussamaTeyib](https://github.com/OussamaTeyib)<br><sub>Oussama Teyib</sub> | **105** | ▃▂▂▆██▆▄▂▁▂▇ |
 | 2 | <a href="https://github.com/FOFANA12"><img src="https://avatars.githubusercontent.com/u/31351331?s=48" width="24" height="24" alt=""></a> [FOFANA12](https://github.com/FOFANA12)<br><sub>FOFANA BAKARY</sub> | **2** | ▃▂▁▃▂▄▂▂▂█▃▂ |
@@ -255,7 +255,7 @@
 
 <details><summary>Nouakchott (61)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/OussamaTeyib"><img src="https://avatars.githubusercontent.com/u/103289000?s=48" width="24" height="24" alt=""></a> [OussamaTeyib](https://github.com/OussamaTeyib)<br><sub>Oussama Teyib</sub> | **736** | ▃▂▂▆██▆▄▂▁▂▇ |
 | 2 | <a href="https://github.com/ahmed-abdat"><img src="https://avatars.githubusercontent.com/u/102254583?s=48" width="24" height="24" alt=""></a> [ahmed-abdat](https://github.com/ahmed-abdat)<br><sub>Ahmed Abdellahi Abdat</sub> | **654** | ▁▁▁▁▂▂▂▂▃▅█▆ |

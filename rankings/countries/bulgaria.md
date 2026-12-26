@@ -4,9 +4,9 @@
 
 9 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/ggerganov"><img src="https://avatars.githubusercontent.com/u/1991296?s=48" width="24" height="24" alt=""></a> [ggerganov](https://github.com/ggerganov)<br><sub>Georgi Gerganov</sub> | **964** | 5,076 | 2d | +20% | 1,765 | 21,845 | unclear | ▄▇▆▆▅▇▄▇█▇▇▅ |
 | 2 | <a href="https://github.com/bbatsov"><img src="https://avatars.githubusercontent.com/u/103882?s=48" width="24" height="24" alt=""></a> [bbatsov](https://github.com/bbatsov)<br><sub>Bozhidar Batsov</sub> | **958** | 9,888 | 6d | -5% | 218 | 4,832 | 10 <sub>0.1%</sub> | ▁▄▅▄▃▆█▄▃▅▇▄ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/danovska01"><img src="https://avatars.githubusercontent.com/u/89780260?s=48" width="24" height="24" alt=""></a> [danovska01](https://github.com/danovska01) | **103** | 0 | 0d | 0% | 0 | 227 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/ivan-karaivanov"><img src="https://avatars.githubusercontent.com/u/121175066?s=48" width="24" height="24" alt=""></a> [ivan-karaivanov](https://github.com/ivan-karaivanov)<br><sub>Ivan Karaivanov</sub> | **93** | 0 | 0d | 0% | 0 | 241 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/zah"><img src="https://avatars.githubusercontent.com/u/175462?s=48" width="24" height="24" alt=""></a> [zah](https://github.com/zah) | **9,328 <sub>42.9%</sub>** | ▁▂▁▃▃▄▃▃▅▆█▇ |
 | 2 | <a href="https://github.com/spantaleev"><img src="https://avatars.githubusercontent.com/u/388669?s=48" width="24" height="24" alt=""></a> [spantaleev](https://github.com/spantaleev)<br><sub>Slavi Pantaleev</sub> | **6,321 <sub>69.9%</sub>** | ▁▄▅▅▃▂▂▄█▆▆▆ |
@@ -160,9 +160,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/presmihaylov"><img src="https://avatars.githubusercontent.com/u/7642330?s=48" width="24" height="24" alt=""></a> [presmihaylov](https://github.com/presmihaylov)<br><sub>Pres Mihaylov</sub> | **365+d** | ▄▅▃▃▂▄▂▃▇▅▇█ |
 | 2 | <a href="https://github.com/zah"><img src="https://avatars.githubusercontent.com/u/175462?s=48" width="24" height="24" alt=""></a> [zah](https://github.com/zah) | **139d** | ▁▂▁▃▃▄▃▃▅▆█▇ |
@@ -192,9 +192,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/angelovstanton"><img src="https://avatars.githubusercontent.com/u/7361065?s=48" width="24" height="24" alt=""></a> [angelovstanton](https://github.com/angelovstanton)<br><sub>Anton Stanislavov Angelov</sub> | **+254%** | ▁▁▂▃▁▂▂▁▁▂▅█ |
 | 2 | <a href="https://github.com/uixmat"><img src="https://avatars.githubusercontent.com/u/4294822?s=48" width="24" height="24" alt=""></a> [uixmat](https://github.com/uixmat)<br><sub>Matt</sub> | **+209%** | ▃▄▃▁▂▅▁▂▂▅▅█ |
@@ -224,9 +224,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ggerganov"><img src="https://avatars.githubusercontent.com/u/1991296?s=48" width="24" height="24" alt=""></a> [ggerganov](https://github.com/ggerganov)<br><sub>Georgi Gerganov</sub> | **1,765** | ▄▇▆▆▅▇▄▇█▇▇▅ |
 | 2 | <a href="https://github.com/ikawrakow"><img src="https://avatars.githubusercontent.com/u/48489457?s=48" width="24" height="24" alt=""></a> [ikawrakow](https://github.com/ikawrakow)<br><sub>Kawrakow</sub> | **833** | ▄▅▆▅▅▆▄▅▅▆█▇ |
@@ -292,7 +292,7 @@
 
 <details><summary>Sofia (60)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ggerganov"><img src="https://avatars.githubusercontent.com/u/1991296?s=48" width="24" height="24" alt=""></a> [ggerganov](https://github.com/ggerganov)<br><sub>Georgi Gerganov</sub> | **964** | ▄▇▆▆▅▇▄▇█▇▇▅ |
 | 2 | <a href="https://github.com/bobbyiliev"><img src="https://avatars.githubusercontent.com/u/21223421?s=48" width="24" height="24" alt=""></a> [bobbyiliev](https://github.com/bobbyiliev)<br><sub>Bobby Iliev</sub> | **899** | ▅▆█▃▃▂▃▂▄▃▆▆ |
@@ -324,7 +324,7 @@
 
 <details><summary>Varna (7)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/braboj"><img src="https://avatars.githubusercontent.com/u/66906831?s=48" width="24" height="24" alt=""></a> [braboj](https://github.com/braboj)<br><sub>Branimir Georgiev</sub> | **812** | ▁▁▂▄▆▇▅▃█▃▃▁ |
 | 2 | <a href="https://github.com/tyxla"><img src="https://avatars.githubusercontent.com/u/8436925?s=48" width="24" height="24" alt=""></a> [tyxla](https://github.com/tyxla)<br><sub>Marin Atanasov</sub> | **716** | ▂▃▃▄▇▇█▆▄▃▁▁ |
@@ -338,7 +338,7 @@
 
 <details><summary>Plovdiv (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/radi-cho"><img src="https://avatars.githubusercontent.com/u/12954909?s=48" width="24" height="24" alt=""></a> [radi-cho](https://github.com/radi-cho)<br><sub>Radi Cho</sub> | **384** | ▁█▁▃▃▁▁▁▁▁▁▁ |
 | 2 | <a href="https://github.com/vakata"><img src="https://avatars.githubusercontent.com/u/146052?s=48" width="24" height="24" alt=""></a> [vakata](https://github.com/vakata)<br><sub>Ivan Bozhanov</sub> | **379** | ▁▁▁▂▁▁▁▆█▃▃▂ |

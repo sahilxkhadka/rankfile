@@ -4,9 +4,9 @@
 
 12 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/Kikobeats"><img src="https://avatars.githubusercontent.com/u/2096101?s=48" width="24" height="24" alt=""></a> [Kikobeats](https://github.com/Kikobeats)<br><sub>Jose Francisco 'Kiko' Verdú Gambín</sub> | **934** | 9,410 | 118d | +1% | 45 | 1,749 | 1,344 <sub>19.8%</sub> | ▂▃▃▄▃▃▃▄▄▃▅█ |
 | 2 | <a href="https://github.com/noahgift"><img src="https://avatars.githubusercontent.com/u/58792?s=48" width="24" height="24" alt=""></a> [noahgift](https://github.com/noahgift)<br><sub>Noah Gift</sub> | **933** | 48,594 | 139d | +29% | 939 | 3,416 | 22,952 <sub>84.4%</sub> | ▃▇█▄▃▃▁▂▄▄▇▅ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/sergiss"><img src="https://avatars.githubusercontent.com/u/2095915?s=48" width="24" height="24" alt=""></a> [sergiss](https://github.com/sergiss)<br><sub>Sergio Soriano</sub> | **151** | 0 | 0d | +2% | 0 | 1,109 | · | ▁▁▁▁▁▁▁▁▁▁▃█ |
 | 100 | <a href="https://github.com/jk4freedom"><img src="https://avatars.githubusercontent.com/u/36407826?s=48" width="24" height="24" alt=""></a> [jk4freedom](https://github.com/jk4freedom)<br><sub>JK</sub> | **137** | 0 | 0d | 0% | 0 | 2,022 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/noahgift"><img src="https://avatars.githubusercontent.com/u/58792?s=48" width="24" height="24" alt=""></a> [noahgift](https://github.com/noahgift)<br><sub>Noah Gift</sub> | **22,952 <sub>84.4%</sub>** | ▃▇█▄▃▃▁▂▄▄▇▅ |
 | 2 | <a href="https://github.com/vfarcic"><img src="https://avatars.githubusercontent.com/u/5716227?s=48" width="24" height="24" alt=""></a> [vfarcic](https://github.com/vfarcic)<br><sub>Viktor Farcic</sub> | **4,051 <sub>70.7%</sub>** | ▃▃▃▄▂▆▂▇█▇▇▄ |
@@ -162,9 +162,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/1995parham"><img src="https://avatars.githubusercontent.com/u/8181240?s=48" width="24" height="24" alt=""></a> [1995parham](https://github.com/1995parham)<br><sub>Parham Alvani</sub> | **365+d** | ▂▃▂▂▂▃▃▄▄▆█▆ |
 | 2 | <a href="https://github.com/gaborcsardi"><img src="https://avatars.githubusercontent.com/u/660288?s=48" width="24" height="24" alt=""></a> [gaborcsardi](https://github.com/gaborcsardi)<br><sub>Gábor Csárdi</sub> | **365+d** | ▄▇▇▆▄█▇▆▇▅▆▄ |
@@ -194,9 +194,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/spite"><img src="https://avatars.githubusercontent.com/u/731885?s=48" width="24" height="24" alt=""></a> [spite](https://github.com/spite)<br><sub>Jaume Sanchez</sub> | **+244%** | ▄▄▂▂▁▁▁▂▂▄█▄ |
 | 2 | <a href="https://github.com/VadimNotJustDev"><img src="https://avatars.githubusercontent.com/u/16936043?s=48" width="24" height="24" alt=""></a> [VadimNotJustDev](https://github.com/VadimNotJustDev)<br><sub>Vadim Savin</sub> | **+173%** | ▁▄▂▄▃▃▂▁▃▂█▅ |
@@ -226,9 +226,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/santifer"><img src="https://avatars.githubusercontent.com/u/256850418?s=48" width="24" height="24" alt=""></a> [santifer](https://github.com/santifer)<br><sub>Santiago Fernández de Valderrama Aparicio</sub> | **3,870** | ▁▁▁▂▂▂▃▂▆▅█▅ |
 | 2 | <a href="https://github.com/UlisesGascon"><img src="https://avatars.githubusercontent.com/u/5110813?s=48" width="24" height="24" alt=""></a> [UlisesGascon](https://github.com/UlisesGascon)<br><sub>Ulises Gascón</sub> | **945** | ▂▃▄█▄▆▄▃▆▅▇▃ |
@@ -294,7 +294,7 @@
 
 <details><summary>Barcelona (34)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/vfarcic"><img src="https://avatars.githubusercontent.com/u/5716227?s=48" width="24" height="24" alt=""></a> [vfarcic](https://github.com/vfarcic)<br><sub>Viktor Farcic</sub> | **927** | ▃▃▃▄▂▆▂▇█▇▇▄ |
 | 2 | <a href="https://github.com/ai"><img src="https://avatars.githubusercontent.com/u/19343?s=48" width="24" height="24" alt=""></a> [ai](https://github.com/ai)<br><sub>Andrey Sitnik</sub> | **921** | ▂▃▄▅▂▃▆▅█▆█▇ |
@@ -326,7 +326,7 @@
 
 <details><summary>Madrid (17)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ngosang"><img src="https://avatars.githubusercontent.com/u/10577978?s=48" width="24" height="24" alt=""></a> [ngosang](https://github.com/ngosang)<br><sub>Diego Heras</sub> | **882** | ▂▂▂▂▂█▃▃▅▃▃▂ |
 | 2 | <a href="https://github.com/UlisesGascon"><img src="https://avatars.githubusercontent.com/u/5110813?s=48" width="24" height="24" alt=""></a> [UlisesGascon](https://github.com/UlisesGascon)<br><sub>Ulises Gascón</sub> | **863** | ▂▃▄█▄▆▄▃▆▅▇▃ |
@@ -350,7 +350,7 @@
 
 <details><summary>Valencia (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/leonardomso"><img src="https://avatars.githubusercontent.com/u/8030067?s=48" width="24" height="24" alt=""></a> [leonardomso](https://github.com/leonardomso)<br><sub>Leonardo Maldonado</sub> | **926** | ▂▂▄▄▄▄▃▄▇▆█▄ |
 | 2 | <a href="https://github.com/PabloMK7"><img src="https://avatars.githubusercontent.com/u/10946643?s=48" width="24" height="24" alt=""></a> [PabloMK7](https://github.com/PabloMK7) | **785** | ▅▆▆▅▃▆▅▄▃▇█▇ |

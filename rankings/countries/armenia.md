@@ -4,9 +4,9 @@
 
 9 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/dannote"><img src="https://avatars.githubusercontent.com/u/2206583?s=48" width="24" height="24" alt=""></a> [dannote](https://github.com/dannote)<br><sub>Danila Poyarkov</sub> | **901** | 21,370 | 97d | 0% | 115 | 426 | 1 | ▁▂▆▄█▇▄▃▄▅▅▄ |
 | 2 | <a href="https://github.com/ashvardanian"><img src="https://avatars.githubusercontent.com/u/1983160?s=48" width="24" height="24" alt=""></a> [ashvardanian](https://github.com/ashvardanian)<br><sub>Ash Vardanian</sub> | **856** | 7,515 | 3d | +1% | 13 | 1,479 | 0 | ▃▃▄█▇▃▅▇▄▆▇▆ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/HenrikKarapetyan"><img src="https://avatars.githubusercontent.com/u/6862455?s=48" width="24" height="24" alt=""></a> [HenrikKarapetyan](https://github.com/HenrikKarapetyan)<br><sub>Henrik  Karapetyan</sub> | **72** | 0 | 0d | 0% | 0 | 85 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/garnikharutyunian"><img src="https://avatars.githubusercontent.com/u/113852795?s=48" width="24" height="24" alt=""></a> [garnikharutyunian](https://github.com/garnikharutyunian)<br><sub>Garnik Harutyunyan</sub> | **63** | 0 | 0d | 0% | 0 | 95 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ivbeg"><img src="https://avatars.githubusercontent.com/u/203209?s=48" width="24" height="24" alt=""></a> [ivbeg](https://github.com/ivbeg)<br><sub>Ivan Begtin</sub> | **2,095 <sub>50%</sub>** | ▁▁▁▁▁▁▁▁▁▃█▅ |
 | 2 | <a href="https://github.com/risenxxx"><img src="https://avatars.githubusercontent.com/u/35740512?s=48" width="24" height="24" alt=""></a> [risenxxx](https://github.com/risenxxx)<br><sub>Evgenii Zakharov</sub> | **1,591 <sub>73.8%</sub>** | ▁▁▁▁▁▁▁▁▄▃▅█ |
@@ -160,9 +160,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ArtyomVancyan"><img src="https://avatars.githubusercontent.com/u/44609997?s=48" width="24" height="24" alt=""></a> [ArtyomVancyan](https://github.com/ArtyomVancyan)<br><sub>Artyom Vancyan</sub> | **192d** | ▁▂▃▂▂▂▂▂▂█▅▂ |
 | 2 | <a href="https://github.com/olsh"><img src="https://avatars.githubusercontent.com/u/3613592?s=48" width="24" height="24" alt=""></a> [olsh](https://github.com/olsh)<br><sub>Oleg Shevchenko</sub> | **171d** | ▂▂▂▅▃▃▄▄▆▆██ |
@@ -192,9 +192,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/isnifer"><img src="https://avatars.githubusercontent.com/u/1788245?s=48" width="24" height="24" alt=""></a> [isnifer](https://github.com/isnifer)<br><sub>Anton Kuznetsov</sub> | **+363%** | ▁▃▃▃▃▁▁▁▁▃▆█ |
 | 2 | <a href="https://github.com/ivbeg"><img src="https://avatars.githubusercontent.com/u/203209?s=48" width="24" height="24" alt=""></a> [ivbeg](https://github.com/ivbeg)<br><sub>Ivan Begtin</sub> | **+302%** | ▁▁▁▁▁▁▁▁▁▃█▅ |
@@ -224,9 +224,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/i582"><img src="https://avatars.githubusercontent.com/u/51853996?s=48" width="24" height="24" alt=""></a> [i582](https://github.com/i582)<br><sub>Petr Makhnev</sub> | **415** | ▆▅▇██▇▄▆▅▃▃▂ |
 | 2 | <a href="https://github.com/mfvanek"><img src="https://avatars.githubusercontent.com/u/37612014?s=48" width="24" height="24" alt=""></a> [mfvanek](https://github.com/mfvanek)<br><sub>Ivan Vakhrushev</sub> | **405** | ▂▅▂▄▄▄▃▃▃▄█▄ |
@@ -292,7 +292,7 @@
 
 <details><summary>Yerevan (69)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ashvardanian"><img src="https://avatars.githubusercontent.com/u/1983160?s=48" width="24" height="24" alt=""></a> [ashvardanian](https://github.com/ashvardanian)<br><sub>Ash Vardanian</sub> | **856** | ▃▃▄█▇▃▅▇▄▆▇▆ |
 | 2 | <a href="https://github.com/i582"><img src="https://avatars.githubusercontent.com/u/51853996?s=48" width="24" height="24" alt=""></a> [i582](https://github.com/i582)<br><sub>Petr Makhnev</sub> | **852** | ▆▅▇██▇▄▆▅▃▃▂ |

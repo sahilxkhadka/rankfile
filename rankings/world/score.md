@@ -1,10 +1,10 @@
-# 🌍 World: Wander Score
+# 🌍 World rankings: Overall
 
-**Wander Score** · [Contributions](contributions.md) · [Claude co-pilots](claude.md) · [Current streak](streak.md) · [Momentum](momentum.md) · [Code reviews](reviews.md) · [Followers](followers.md)
+**Overall** · [Contributions](contributions.md) · [With Claude](claude.md) · [Streak](streak.md) · [Rising](momentum.md) · [Reviews](reviews.md) · [Followers](followers.md)
 
 Top 100 of 15,002 ranked developers in 150 countries.
 
-| # | Developer | Country | Wander Score | Year |
+| # | Developer | Country | Score | Year |
 |--:|:--|:--|--:|:--|
 | 1 | <a href="https://github.com/steipete"><img src="https://avatars.githubusercontent.com/u/58493?s=48" width="24" height="24" alt=""></a> [steipete](https://github.com/steipete)<br><sub>Peter Steinberger</sub> | 🇬🇧 [United Kingdom](../countries/united-kingdom.md) | **1,000** | ▅▄▄▇█▄▅▄█▅▂▁ |
 | 2 | <a href="https://github.com/kentcdodds"><img src="https://avatars.githubusercontent.com/u/1500684?s=48" width="24" height="24" alt=""></a> [kentcdodds](https://github.com/kentcdodds)<br><sub>Kent C. Dodds</sub> | 🇺🇸 [United States](../countries/united-states.md) | **990** | ▃▅▃▃▂▃▄▇▆█▆▄ |

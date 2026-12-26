@@ -4,9 +4,9 @@
 
 9 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/b-rodrigues"><img src="https://avatars.githubusercontent.com/u/2998834?s=48" width="24" height="24" alt=""></a> [b-rodrigues](https://github.com/b-rodrigues)<br><sub>Bruno Rodrigues</sub> | **860** | 7,613 | 99d | +9% | 23 | 470 | 0 | ▃▇▇▆█▆▄▇▇▆▆▇ |
 | 2 | <a href="https://github.com/fmind"><img src="https://avatars.githubusercontent.com/u/3929438?s=48" width="24" height="24" alt=""></a> [fmind](https://github.com/fmind)<br><sub>Médéric Hurier &#40;Fmind&#41;</sub> | **834** | 4,551 | 71d | +18% | 1 | 313 | 3 <sub>0.1%</sub> | ▁▁▁▁▁▁▅▃▅█▄▃ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/DinhNguyenCherry"><img src="https://avatars.githubusercontent.com/u/45755294?s=48" width="24" height="24" alt=""></a> [DinhNguyenCherry](https://github.com/DinhNguyenCherry)<br><sub>Van-Dinh NGUYEN</sub> | **94** | 0 | 0d | 0% | 0 | 65 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/lrhel"><img src="https://avatars.githubusercontent.com/u/20042211?s=48" width="24" height="24" alt=""></a> [lrhel](https://github.com/lrhel) | **79** | 0 | 0d | 0% | 0 | 58 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/exhuma"><img src="https://avatars.githubusercontent.com/u/65717?s=48" width="24" height="24" alt=""></a> [exhuma](https://github.com/exhuma)<br><sub>Michel Albert</sub> | **978 <sub>66.9%</sub>** | ▃▂▃▄▂▃▅▄▅█▇▇ |
 | 2 | <a href="https://github.com/barnumbirr"><img src="https://avatars.githubusercontent.com/u/2029239?s=48" width="24" height="24" alt=""></a> [barnumbirr](https://github.com/barnumbirr)<br><sub>Martin Simon</sub> | **296 <sub>14.9%</sub>** | ▁▂▃▅▁▂▂▆█▆▆▇ |
@@ -161,9 +161,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Sn0wAlice"><img src="https://avatars.githubusercontent.com/u/38856824?s=48" width="24" height="24" alt=""></a> [Sn0wAlice](https://github.com/Sn0wAlice)<br><sub>Alice Snow</sub> | **101d** | ▂▂▃▃▂▂▃▃▄▇██ |
 | 2 | <a href="https://github.com/b-rodrigues"><img src="https://avatars.githubusercontent.com/u/2998834?s=48" width="24" height="24" alt=""></a> [b-rodrigues](https://github.com/b-rodrigues)<br><sub>Bruno Rodrigues</sub> | **99d** | ▃▇▇▆█▆▄▇▇▆▆▇ |
@@ -193,9 +193,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/tinesoft"><img src="https://avatars.githubusercontent.com/u/4053092?s=48" width="24" height="24" alt=""></a> [tinesoft](https://github.com/tinesoft)<br><sub>Tine Kondo</sub> | **+267%** | ▁▁▁▁▁▁▂▃▃▅▇█ |
 | 2 | <a href="https://github.com/ywelsch"><img src="https://avatars.githubusercontent.com/u/3718355?s=48" width="24" height="24" alt=""></a> [ywelsch](https://github.com/ywelsch)<br><sub>Yannick Welsch</sub> | **+213%** | ▃▄▃▂▃▂▂▂▃▄█▅ |
@@ -225,9 +225,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/bwoebi"><img src="https://avatars.githubusercontent.com/u/3154871?s=48" width="24" height="24" alt=""></a> [bwoebi](https://github.com/bwoebi)<br><sub>Bob Weinand</sub> | **516** | ▃▃▃▇▅▇▅▅█▇█▁ |
 | 2 | <a href="https://github.com/hameerabbasi"><img src="https://avatars.githubusercontent.com/u/2190658?s=48" width="24" height="24" alt=""></a> [hameerabbasi](https://github.com/hameerabbasi)<br><sub>Hameer Abbasi</sub> | **285** | ▂▃▃▂▁▄▆▅▃▅█▄ |

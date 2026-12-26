@@ -4,9 +4,9 @@
 
 10 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/shm379"><img src="https://avatars.githubusercontent.com/u/17412223?s=48" width="24" height="24" alt=""></a> [shm379](https://github.com/shm379)<br><sub>Hussein</sub> | **762** | 2,039 | 160d | 0% | 0 | 97 | 287 <sub>18.5%</sub> | ▁▁▁▂▁▃▃▄▆▄█▆ |
 | 2 | <a href="https://github.com/sanjeed5"><img src="https://avatars.githubusercontent.com/u/40694326?s=48" width="24" height="24" alt=""></a> [sanjeed5](https://github.com/sanjeed5)<br><sub>Sanjeed</sub> | **744** | 496 | 61d | -6% | 14 | 133 | 13 <sub>3.6%</sub> | ▂▂▂▂▂▂▄▅▄▃█▇ |
@@ -106,9 +106,9 @@
 | 96 | <a href="https://github.com/AISHAALZADJALIA"><img src="https://avatars.githubusercontent.com/u/161980155?s=48" width="24" height="24" alt=""></a> [AISHAALZADJALIA](https://github.com/AISHAALZADJALIA)<br><sub>Aisha Al-Zadjali</sub> | **46** | 0 | 0d | 0% | 0 | 26 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 97 | <a href="https://github.com/anood"><img src="https://avatars.githubusercontent.com/u/6767846?s=48" width="24" height="24" alt=""></a> [anood](https://github.com/anood)<br><sub>Anood ALmuharbi</sub> | **44** | 0 | 0d | 0% | 0 | 23 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -142,9 +142,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/shm379"><img src="https://avatars.githubusercontent.com/u/17412223?s=48" width="24" height="24" alt=""></a> [shm379](https://github.com/shm379)<br><sub>Hussein</sub> | **287 <sub>18.5%</sub>** | ▁▁▁▂▁▃▃▄▆▄█▆ |
 | 2 | <a href="https://github.com/truthofmatthew"><img src="https://avatars.githubusercontent.com/u/3770570?s=48" width="24" height="24" alt=""></a> [truthofmatthew](https://github.com/truthofmatthew)<br><sub>Matthew Truth</sub> | **245 <sub>84.5%</sub>** | ▁▁▁▁▃▅█▇▁▂▂▁ |
@@ -157,9 +157,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ashrafjr-n"><img src="https://avatars.githubusercontent.com/u/250116877?s=48" width="24" height="24" alt=""></a> [ashrafjr-n](https://github.com/ashrafjr-n)<br><sub>ASHRAF AL-JARABEAH</sub> | **188d** | ▁▁▁▁▁▁▂▂███▅ |
 | 2 | <a href="https://github.com/shm379"><img src="https://avatars.githubusercontent.com/u/17412223?s=48" width="24" height="24" alt=""></a> [shm379](https://github.com/shm379)<br><sub>Hussein</sub> | **160d** | ▁▁▁▂▁▃▃▄▆▄█▆ |
@@ -189,9 +189,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/CodelineAtyab"><img src="https://avatars.githubusercontent.com/u/119934383?s=48" width="24" height="24" alt=""></a> [CodelineAtyab](https://github.com/CodelineAtyab)<br><sub>Syed Atyab Hussain</sub> | **+191%** | ▂▂▂▃▃▄▂▂▂▇█▅ |
 | 2 | <a href="https://github.com/albaraa-prog"><img src="https://avatars.githubusercontent.com/u/82664219?s=48" width="24" height="24" alt=""></a> [albaraa-prog](https://github.com/albaraa-prog)<br><sub>Al Baraa</sub> | **+115%** | ▂▂▂▂▂▂▂▂▃▃█▃ |
@@ -207,9 +207,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/CodelineAtyab"><img src="https://avatars.githubusercontent.com/u/119934383?s=48" width="24" height="24" alt=""></a> [CodelineAtyab](https://github.com/CodelineAtyab)<br><sub>Syed Atyab Hussain</sub> | **603** | ▂▂▂▃▃▄▂▂▂▇█▅ |
 | 2 | <a href="https://github.com/shihabal3amri"><img src="https://avatars.githubusercontent.com/u/42039842?s=48" width="24" height="24" alt=""></a> [shihabal3amri](https://github.com/shihabal3amri)<br><sub>Shihab</sub> | **239** | ▁▁▁▁▁▁▁▁▁█▄▃ |
@@ -269,7 +269,7 @@
 
 <details><summary>Muscat (50)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/shm379"><img src="https://avatars.githubusercontent.com/u/17412223?s=48" width="24" height="24" alt=""></a> [shm379](https://github.com/shm379)<br><sub>Hussein</sub> | **762** | ▁▁▁▂▁▃▃▄▆▄█▆ |
 | 2 | <a href="https://github.com/CodelineAtyab"><img src="https://avatars.githubusercontent.com/u/119934383?s=48" width="24" height="24" alt=""></a> [CodelineAtyab](https://github.com/CodelineAtyab)<br><sub>Syed Atyab Hussain</sub> | **703** | ▂▂▂▃▃▄▂▂▂▇█▅ |

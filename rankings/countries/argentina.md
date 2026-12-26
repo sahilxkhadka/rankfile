@@ -4,9 +4,9 @@
 
 15 of the 20 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/Railly"><img src="https://avatars.githubusercontent.com/u/51397083?s=48" width="24" height="24" alt=""></a> [Railly](https://github.com/Railly)<br><sub>Railly Hugo</sub> | **908** | 9,937 | 64d | +6% | 488 | 506 | 162 <sub>1.6%</sub> | ▂▃▃▅▄▂▄▆▃▇█▅ |
 | 2 | <a href="https://github.com/unbalancedparentheses"><img src="https://avatars.githubusercontent.com/u/569014?s=48" width="24" height="24" alt=""></a> [unbalancedparentheses](https://github.com/unbalancedparentheses)<br><sub>Federico Carrone</sub> | **900** | 27,863 | 77d | +6% | 48 | 549 | 436 <sub>1.7%</sub> | ▁▁▃▂▁▂▂▂▁▄█▄ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/alanrios21"><img src="https://avatars.githubusercontent.com/u/58795417?s=48" width="24" height="24" alt=""></a> [alanrios21](https://github.com/alanrios21)<br><sub>Alan Rios</sub> | **116** | 0 | 0d | 0% | 0 | 442 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/carolinabentresca"><img src="https://avatars.githubusercontent.com/u/88462536?s=48" width="24" height="24" alt=""></a> [carolinabentresca](https://github.com/carolinabentresca)<br><sub>Carolina Bentresca</sub> | **98** | 0 | 0d | 0% | 0 | 1,154 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/atralice"><img src="https://avatars.githubusercontent.com/u/2078339?s=48" width="24" height="24" alt=""></a> [atralice](https://github.com/atralice)<br><sub>Antonio Tralice</sub> | **740 <sub>73.4%</sub>** | ▂▃▂▂▁▂▂▃▃█▆▆ |
 | 2 | <a href="https://github.com/lucperkins"><img src="https://avatars.githubusercontent.com/u/1523104?s=48" width="24" height="24" alt=""></a> [lucperkins](https://github.com/lucperkins)<br><sub>Luc Perkins</sub> | **542 <sub>31.8%</sub>** | ▂▂▃▆▆▃▁▂▄▁▄█ |
@@ -167,9 +167,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jpromanonet"><img src="https://avatars.githubusercontent.com/u/35672464?s=48" width="24" height="24" alt=""></a> [jpromanonet](https://github.com/jpromanonet)<br><sub>Juan P. Romano</sub> | **365+d** | ▇█▇▇▅▁▂▁▁▂▆▁ |
 | 2 | <a href="https://github.com/flesler"><img src="https://avatars.githubusercontent.com/u/38258?s=48" width="24" height="24" alt=""></a> [flesler](https://github.com/flesler)<br><sub>Ariel Flesler</sub> | **298d** | ▂▆▆▇▄▇▆██▅▇█ |
@@ -199,9 +199,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/goncy"><img src="https://avatars.githubusercontent.com/u/6494462?s=48" width="24" height="24" alt=""></a> [goncy](https://github.com/goncy)<br><sub>Gonzalo Pozzo</sub> | **+196%** | ▁▂▂▂▁▁▁▁▂▃█▃ |
 | 2 | <a href="https://github.com/MarianoVilla"><img src="https://avatars.githubusercontent.com/u/44660612?s=48" width="24" height="24" alt=""></a> [MarianoVilla](https://github.com/MarianoVilla)<br><sub>Mariano Villa</sub> | **+146%** | ▁▁▁▁▁▂▃▂▂██▃ |
@@ -227,9 +227,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Railly"><img src="https://avatars.githubusercontent.com/u/51397083?s=48" width="24" height="24" alt=""></a> [Railly](https://github.com/Railly)<br><sub>Railly Hugo</sub> | **488** | ▂▃▃▅▄▂▄▆▃▇█▅ |
 | 2 | <a href="https://github.com/asterite"><img src="https://avatars.githubusercontent.com/u/209371?s=48" width="24" height="24" alt=""></a> [asterite](https://github.com/asterite)<br><sub>Ary Borenszweig</sub> | **477** | ▄▆▄▅▆█▃▃▃▃▃▁ |
@@ -295,7 +295,7 @@
 
 <details><summary>Buenos Aires (53)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/unbalancedparentheses"><img src="https://avatars.githubusercontent.com/u/569014?s=48" width="24" height="24" alt=""></a> [unbalancedparentheses](https://github.com/unbalancedparentheses)<br><sub>Federico Carrone</sub> | **900** | ▁▁▃▂▁▂▂▂▁▄█▄ |
 | 2 | <a href="https://github.com/kzu"><img src="https://avatars.githubusercontent.com/u/169707?s=48" width="24" height="24" alt=""></a> [kzu](https://github.com/kzu)<br><sub>Daniel Cazzulino</sub> | **865** | ▃▂▃▄▃▃▄▃▃▅▅█ |
@@ -327,7 +327,7 @@
 
 <details><summary>Cordoba (6)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/asterite"><img src="https://avatars.githubusercontent.com/u/209371?s=48" width="24" height="24" alt=""></a> [asterite](https://github.com/asterite)<br><sub>Ary Borenszweig</sub> | **788** | ▄▆▄▅▆█▃▃▃▃▃▁ |
 | 2 | <a href="https://github.com/gastsail"><img src="https://avatars.githubusercontent.com/u/24615408?s=48" width="24" height="24" alt=""></a> [gastsail](https://github.com/gastsail)<br><sub>Gastón Saillén</sub> | **428** | ▁▁▁▁▁▂▂▁▁▅█▅ |
@@ -340,7 +340,7 @@
 
 <details><summary>Mendoza (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/pablokbs"><img src="https://avatars.githubusercontent.com/u/4028336?s=48" width="24" height="24" alt=""></a> [pablokbs](https://github.com/pablokbs)<br><sub>Pablo Fredrikson</sub> | **657** | ▁▂▂▁▁▂▂▄▅▄▄█ |
 | 2 | <a href="https://github.com/gerMdz"><img src="https://avatars.githubusercontent.com/u/59092100?s=48" width="24" height="24" alt=""></a> [gerMdz](https://github.com/gerMdz) | **530** | ▁▂▂▅▁▂▁▆▄▂█▃ |

@@ -4,9 +4,9 @@
 
 6 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/matiasinsaurralde"><img src="https://avatars.githubusercontent.com/u/20110?s=48" width="24" height="24" alt=""></a> [matiasinsaurralde](https://github.com/matiasinsaurralde)<br><sub>Matías Insaurralde</sub> | **844** | 1,043 | 4d | -32% | 166 | 2,062 | 8 <sub>1.6%</sub> | ▃▅▆▇▅██▇█▅█▃ |
 | 2 | <a href="https://github.com/skyvanguard"><img src="https://avatars.githubusercontent.com/u/237478962?s=48" width="24" height="24" alt=""></a> [skyvanguard](https://github.com/skyvanguard) | **790** | 3,243 | 16d | +5% | 1 | 189 | 740 <sub>47%</sub> | ▁▂▂▃▂▄▄▆▇▄█▇ |
@@ -111,9 +111,9 @@
 | 101 | <a href="https://github.com/Shinta"><img src="https://avatars.githubusercontent.com/u/595468?s=48" width="24" height="24" alt=""></a> [Shinta](https://github.com/Shinta)<br><sub>Augusto Ruibal</sub> | **58** | 0 | 0d | 0% | 0 | 41 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 102 | <a href="https://github.com/the-dark-soldier"><img src="https://avatars.githubusercontent.com/u/28790924?s=48" width="24" height="24" alt=""></a> [the-dark-soldier](https://github.com/the-dark-soldier)<br><sub>darksoldier</sub> | **57** | 0 | 0d | 0% | 0 | 58 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -147,9 +147,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/skyvanguard"><img src="https://avatars.githubusercontent.com/u/237478962?s=48" width="24" height="24" alt=""></a> [skyvanguard](https://github.com/skyvanguard) | **740 <sub>47%</sub>** | ▁▂▂▃▂▄▄▆▇▄█▇ |
 | 2 | <a href="https://github.com/zot24"><img src="https://avatars.githubusercontent.com/u/678498?s=48" width="24" height="24" alt=""></a> [zot24](https://github.com/zot24) | **582 <sub>56.6%</sub>** | ▃▂▂▄▇▅▅▃▅▇▅█ |
@@ -160,9 +160,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/kiquetal"><img src="https://avatars.githubusercontent.com/u/5652772?s=48" width="24" height="24" alt=""></a> [kiquetal](https://github.com/kiquetal)<br><sub>Enrique&#92;m&#47;Talavera</sub> | **363d** | ▂▃▃▃▃▄▂▄▇▃█▆ |
 | 2 | <a href="https://github.com/cmelgarejo"><img src="https://avatars.githubusercontent.com/u/2163649?s=48" width="24" height="24" alt=""></a> [cmelgarejo](https://github.com/cmelgarejo)<br><sub>Christian Melgarejo</sub> | **152d** | ▂▃▄▃▃▃▄▄▅██▆ |
@@ -192,9 +192,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/garyservin"><img src="https://avatars.githubusercontent.com/u/475165?s=48" width="24" height="24" alt=""></a> [garyservin](https://github.com/garyservin)<br><sub>Gary Servin</sub> | **+105%** | ▂▂▇▃▃▄▂▃▄▄█▂ |
 | 2 | <a href="https://github.com/nemesiscodex"><img src="https://avatars.githubusercontent.com/u/3976562?s=48" width="24" height="24" alt=""></a> [nemesiscodex](https://github.com/nemesiscodex)<br><sub>Julio Daniel Reyes</sub> | **+60%** | ▂▂▂▂▂▁▂▂▂▃█▆ |
@@ -214,9 +214,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/matiasinsaurralde"><img src="https://avatars.githubusercontent.com/u/20110?s=48" width="24" height="24" alt=""></a> [matiasinsaurralde](https://github.com/matiasinsaurralde)<br><sub>Matías Insaurralde</sub> | **166** | ▃▅▆▇▅██▇█▅█▃ |
 | 2 | <a href="https://github.com/tchx84"><img src="https://avatars.githubusercontent.com/u/481418?s=48" width="24" height="24" alt=""></a> [tchx84](https://github.com/tchx84)<br><sub>Martin Abente Lahaye</sub> | **105** | ▃▇██▅▂▁▂▄▃▄▄ |
@@ -278,7 +278,7 @@
 
 <details><summary>Asunción (37)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/zot24"><img src="https://avatars.githubusercontent.com/u/678498?s=48" width="24" height="24" alt=""></a> [zot24](https://github.com/zot24) | **783** | ▃▂▂▄▇▅▅▃▅▇▅█ |
 | 2 | <a href="https://github.com/mathiasgrimm"><img src="https://avatars.githubusercontent.com/u/450069?s=48" width="24" height="24" alt=""></a> [mathiasgrimm](https://github.com/mathiasgrimm)<br><sub>Mathias Grimm</sub> | **761** | ▁▂▁▁▁▂▂▁▃▃▃█ |

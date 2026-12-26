@@ -4,9 +4,9 @@
 
 12 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/jkomyno"><img src="https://avatars.githubusercontent.com/u/12381818?s=48" width="24" height="24" alt=""></a> [jkomyno](https://github.com/jkomyno)<br><sub>Alberto Schiabel</sub> | **882** | 7,516 | 68d | 0% | 627 | 409 | 22 <sub>0.3%</sub> | ▂▃▃▁▁▃▄▅▄▃█▆ |
 | 2 | <a href="https://github.com/roxblnfk"><img src="https://avatars.githubusercontent.com/u/4152481?s=48" width="24" height="24" alt=""></a> [roxblnfk](https://github.com/roxblnfk)<br><sub>Aleksei Gagarin</sub> | **862** | 7,787 | 125d | +10% | 442 | 161 | 2,813 <sub>61.9%</sub> | ▂▁▂▁▂▂▃▂▃▇██ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/marceloaguilera94"><img src="https://avatars.githubusercontent.com/u/171356196?s=48" width="24" height="24" alt=""></a> [marceloaguilera94](https://github.com/marceloaguilera94)<br><sub>Marcelo Aguilera</sub> | **88** | 0 | 0d | 0% | 0 | 226 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/MakaBezhuashvili"><img src="https://avatars.githubusercontent.com/u/115368313?s=48" width="24" height="24" alt=""></a> [MakaBezhuashvili](https://github.com/MakaBezhuashvili)<br><sub>Maka </sub> | **82** | 0 | 0d | 0% | 0 | 103 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/thedavidmeister"><img src="https://avatars.githubusercontent.com/u/629710?s=48" width="24" height="24" alt=""></a> [thedavidmeister](https://github.com/thedavidmeister)<br><sub>David Meister</sub> | **11,471 <sub>63.2%</sub>** | ▁▂▂▂▃▄▄▅▄▄█▄ |
 | 2 | <a href="https://github.com/roxblnfk"><img src="https://avatars.githubusercontent.com/u/4152481?s=48" width="24" height="24" alt=""></a> [roxblnfk](https://github.com/roxblnfk)<br><sub>Aleksei Gagarin</sub> | **2,813 <sub>61.9%</sub>** | ▂▁▂▁▂▂▃▂▃▇██ |
@@ -164,9 +164,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/zmievsa"><img src="https://avatars.githubusercontent.com/u/17561586?s=48" width="24" height="24" alt=""></a> [zmievsa](https://github.com/zmievsa)<br><sub>Stanislav Zmiev</sub> | **166d** | ▁▁▁▁▁▁▂▂▂▄▆█ |
 | 2 | <a href="https://github.com/georgegach"><img src="https://avatars.githubusercontent.com/u/5983539?s=48" width="24" height="24" alt=""></a> [georgegach](https://github.com/georgegach)<br><sub>Giorgi Gachechiladze</sub> | **127d** | ▁▁▁▁▂▂▃▂▄▇█▆ |
@@ -196,9 +196,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/akalongman"><img src="https://avatars.githubusercontent.com/u/423050?s=48" width="24" height="24" alt=""></a> [akalongman](https://github.com/akalongman)<br><sub>Avtandil Kikabidze</sub> | **+184%** | ▁▁▁▁▁▁▁▁▃▅█▃ |
 | 2 | <a href="https://github.com/ABGEO"><img src="https://avatars.githubusercontent.com/u/19558543?s=48" width="24" height="24" alt=""></a> [ABGEO](https://github.com/ABGEO)<br><sub>Temuri Takalandze</sub> | **+180%** | ▁▂▂▂▂▂▂▃▃▆▆█ |
@@ -224,9 +224,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Mamaduka"><img src="https://avatars.githubusercontent.com/u/240569?s=48" width="24" height="24" alt=""></a> [Mamaduka](https://github.com/Mamaduka)<br><sub>George Mamadashvili</sub> | **1,026** | ▃█▆▆▅▇▇▆▅▃▆▃ |
 | 2 | <a href="https://github.com/jkomyno"><img src="https://avatars.githubusercontent.com/u/12381818?s=48" width="24" height="24" alt=""></a> [jkomyno](https://github.com/jkomyno)<br><sub>Alberto Schiabel</sub> | **627** | ▂▃▃▁▁▃▄▅▄▃█▆ |
@@ -292,7 +292,7 @@
 
 <details><summary>Tbilisi (87)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jkomyno"><img src="https://avatars.githubusercontent.com/u/12381818?s=48" width="24" height="24" alt=""></a> [jkomyno](https://github.com/jkomyno)<br><sub>Alberto Schiabel</sub> | **882** | ▂▃▃▁▁▃▄▅▄▃█▆ |
 | 2 | <a href="https://github.com/thedavidmeister"><img src="https://avatars.githubusercontent.com/u/629710?s=48" width="24" height="24" alt=""></a> [thedavidmeister](https://github.com/thedavidmeister)<br><sub>David Meister</sub> | **859** | ▁▂▂▂▃▄▄▅▄▄█▄ |
@@ -324,7 +324,7 @@
 
 <details><summary>Batumi (10)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/roxblnfk"><img src="https://avatars.githubusercontent.com/u/4152481?s=48" width="24" height="24" alt=""></a> [roxblnfk](https://github.com/roxblnfk)<br><sub>Aleksei Gagarin</sub> | **862** | ▂▁▂▁▂▂▃▂▃▇██ |
 | 2 | <a href="https://github.com/Komzpa"><img src="https://avatars.githubusercontent.com/u/810638?s=48" width="24" height="24" alt=""></a> [Komzpa](https://github.com/Komzpa)<br><sub>Darafei Praliaskouski</sub> | **857** | ▁▁▁▂▄▇▇▄▃▄▄█ |

@@ -4,9 +4,9 @@
 
 7 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/AleksaMCode"><img src="https://avatars.githubusercontent.com/u/23129943?s=48" width="24" height="24" alt=""></a> [AleksaMCode](https://github.com/AleksaMCode)<br><sub>Aleksa Majkić</sub> | **824** | 2,689 | 9d | +79% | 76 | 106 | 2 <sub>0.1%</sub> | ▄▃▃▃▃▃▃▂▁▂█▇ |
 | 2 | <a href="https://github.com/sake92"><img src="https://avatars.githubusercontent.com/u/12010694?s=48" width="24" height="24" alt=""></a> [sake92](https://github.com/sake92)<br><sub>Sakib Hadžiavdić</sub> | **809** | 4,544 | 6d | +18% | 7 | 120 | 635 <sub>17.6%</sub> | ▂▂▃▄▅▆▃▄▆▄▇█ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/dragancajic"><img src="https://avatars.githubusercontent.com/u/24639417?s=48" width="24" height="24" alt=""></a> [dragancajic](https://github.com/dragancajic)<br><sub>Драган Ћајић</sub> | **58** | 0 | 0d | 0% | 0 | 34 | · | █▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/harunsel"><img src="https://avatars.githubusercontent.com/u/25642871?s=48" width="24" height="24" alt=""></a> [harunsel](https://github.com/harunsel)<br><sub>Harun</sub> | **56** | 0 | 0d | 0% | 0 | 55 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/xiprox"><img src="https://avatars.githubusercontent.com/u/2550945?s=48" width="24" height="24" alt=""></a> [xiprox](https://github.com/xiprox)<br><sub>İhsan Işık</sub> | **2,013 <sub>98.5%</sub>** | ▁▂▃▂▂▂▁▂▃▆██ |
 | 2 | <a href="https://github.com/sake92"><img src="https://avatars.githubusercontent.com/u/12010694?s=48" width="24" height="24" alt=""></a> [sake92](https://github.com/sake92)<br><sub>Sakib Hadžiavdić</sub> | **635 <sub>17.6%</sub>** | ▂▂▃▄▅▆▃▄▆▄▇█ |
@@ -159,9 +159,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mstijak"><img src="https://avatars.githubusercontent.com/u/433394?s=48" width="24" height="24" alt=""></a> [mstijak](https://github.com/mstijak)<br><sub>Marko Stijak</sub> | **154d** | ▁▂▁▂▂▂▁▄█▅▆▅ |
 | 2 | <a href="https://github.com/muhamed-didovic"><img src="https://avatars.githubusercontent.com/u/3872717?s=48" width="24" height="24" alt=""></a> [muhamed-didovic](https://github.com/muhamed-didovic)<br><sub>Muhamed</sub> | **141d** | ▁▁▁▁▁▁▁▁▆▇█▂ |
@@ -191,9 +191,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Sulejman"><img src="https://avatars.githubusercontent.com/u/3107367?s=48" width="24" height="24" alt=""></a> [Sulejman](https://github.com/Sulejman)<br><sub>Sulejman Sarajlija</sub> | **+148%** | ▁▂▂▁▂▂▁▂▇█▃▄ |
 | 2 | <a href="https://github.com/xiprox"><img src="https://avatars.githubusercontent.com/u/2550945?s=48" width="24" height="24" alt=""></a> [xiprox](https://github.com/xiprox)<br><sub>İhsan Işık</sub> | **+134%** | ▁▂▃▂▂▂▁▂▃▆██ |
@@ -214,9 +214,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/enisdenjo"><img src="https://avatars.githubusercontent.com/u/11807600?s=48" width="24" height="24" alt=""></a> [enisdenjo](https://github.com/enisdenjo)<br><sub>Denis Badurina</sub> | **413** | ▂▃▃▅▂▄▃▃▄▄▇█ |
 | 2 | <a href="https://github.com/Arqu"><img src="https://avatars.githubusercontent.com/u/1760977?s=48" width="24" height="24" alt=""></a> [Arqu](https://github.com/Arqu)<br><sub>Asmir Avdicevic</sub> | **105** | ▂█▆▇▃▄▃▄▂▃▃▂ |
@@ -279,7 +279,7 @@
 
 <details><summary>Sarajevo (57)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/sake92"><img src="https://avatars.githubusercontent.com/u/12010694?s=48" width="24" height="24" alt=""></a> [sake92](https://github.com/sake92)<br><sub>Sakib Hadžiavdić</sub> | **809** | ▂▂▃▄▅▆▃▄▆▄▇█ |
 | 2 | <a href="https://github.com/enisdenjo"><img src="https://avatars.githubusercontent.com/u/11807600?s=48" width="24" height="24" alt=""></a> [enisdenjo](https://github.com/enisdenjo)<br><sub>Denis Badurina</sub> | **781** | ▂▃▃▅▂▄▃▃▄▄▇█ |
@@ -311,7 +311,7 @@
 
 <details><summary>Banja Luka (17)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/AleksaMCode"><img src="https://avatars.githubusercontent.com/u/23129943?s=48" width="24" height="24" alt=""></a> [AleksaMCode](https://github.com/AleksaMCode)<br><sub>Aleksa Majkić</sub> | **824** | ▄▃▃▃▃▃▃▂▁▂█▇ |
 | 2 | <a href="https://github.com/goran1010"><img src="https://avatars.githubusercontent.com/u/25707370?s=48" width="24" height="24" alt=""></a> [goran1010](https://github.com/goran1010)<br><sub>Goran Jović</sub> | **724** | ▂▃▄▄▃▃▂▂▅▂▅█ |
@@ -335,7 +335,7 @@
 
 <details><summary>Mostar (11)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/asapMaki"><img src="https://avatars.githubusercontent.com/u/30200380?s=48" width="24" height="24" alt=""></a> [asapMaki](https://github.com/asapMaki)<br><sub>Mahir Kadić</sub> | **445** | ▁▁▂▁▂▁▁▃▇▅▇█ |
 | 2 | <a href="https://github.com/fleks-dev"><img src="https://avatars.githubusercontent.com/u/92712935?s=48" width="24" height="24" alt=""></a> [fleks-dev](https://github.com/fleks-dev)<br><sub>Darko Riđić</sub> | **429** | ▁▁▁▁▁▁▁▂▅▄▇█ |
@@ -353,7 +353,7 @@
 
 <details><summary>Tuzla (7)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/crux-coder"><img src="https://avatars.githubusercontent.com/u/25624053?s=48" width="24" height="24" alt=""></a> [crux-coder](https://github.com/crux-coder)<br><sub>Jasmin Mustafic</sub> | **476** | ▁▃▂▂▂▂▂▂▃▃▄█ |
 | 2 | <a href="https://github.com/osmanhadzic"><img src="https://avatars.githubusercontent.com/u/33448743?s=48" width="24" height="24" alt=""></a> [osmanhadzic](https://github.com/osmanhadzic)<br><sub>Osman</sub> | **452** | ▂▃▂▂▃▂▂▁▇█▂▄ |
@@ -367,7 +367,7 @@
 
 <details><summary>Zenica (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/BenjaminMahmic"><img src="https://avatars.githubusercontent.com/u/89051381?s=48" width="24" height="24" alt=""></a> [BenjaminMahmic](https://github.com/BenjaminMahmic)<br><sub>Benjamin Mahmić</sub> | **433** | ▂▂▂▆▂▃▂▅▄▇▆█ |
 | 2 | <a href="https://github.com/bambooch"><img src="https://avatars.githubusercontent.com/u/22875244?s=48" width="24" height="24" alt=""></a> [bambooch](https://github.com/bambooch)<br><sub>Amar Čerim</sub> | **322** | ▂▁▆█▅▅▁▁▁▁▁▁ |

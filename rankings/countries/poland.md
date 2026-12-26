@@ -4,9 +4,9 @@
 
 11 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/josevalim"><img src="https://avatars.githubusercontent.com/u/9582?s=48" width="24" height="24" alt=""></a> [josevalim](https://github.com/josevalim)<br><sub>José Valim</sub> | **937** | 5,455 | 95d | +28% | 657 | 16,453 | 6 <sub>0.2%</sub> | ▃▃▃▃▃▃▂▃▂▅█▇ |
 | 2 | <a href="https://github.com/thymikee"><img src="https://avatars.githubusercontent.com/u/5106466?s=48" width="24" height="24" alt=""></a> [thymikee](https://github.com/thymikee)<br><sub>Michał Pierzchała</sub> | **912** | 15,603 | 117d | 0% | 317 | 1,237 | 947 <sub>13%</sub> | ▁▃▃▄▄▅▅▆▇█▆▄ |
@@ -113,9 +113,9 @@
 | 103 | <a href="https://github.com/jeznacki"><img src="https://avatars.githubusercontent.com/u/1217723?s=48" width="24" height="24" alt=""></a> [jeznacki](https://github.com/jeznacki)<br><sub>Jacek</sub> | **133** | 0 | 0d | 0% | 0 | 621 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 104 | <a href="https://github.com/jarek-pacocha"><img src="https://avatars.githubusercontent.com/u/89355282?s=48" width="24" height="24" alt=""></a> [jarek-pacocha](https://github.com/jarek-pacocha)<br><sub>Jarek Pacocha</sub> | **115** | 0 | 0d | 0% | 0 | 956 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -149,9 +149,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/potiuk"><img src="https://avatars.githubusercontent.com/u/595491?s=48" width="24" height="24" alt=""></a> [potiuk](https://github.com/potiuk)<br><sub>Jarek Potiuk</sub> | **1,286 <sub>8.5%</sub>** | ▂▂▃▅▅▅▅▄▆▅▆█ |
 | 2 | <a href="https://github.com/thymikee"><img src="https://avatars.githubusercontent.com/u/5106466?s=48" width="24" height="24" alt=""></a> [thymikee](https://github.com/thymikee)<br><sub>Michał Pierzchała</sub> | **947 <sub>13%</sub>** | ▁▃▃▄▄▅▅▆▇█▆▄ |
@@ -165,9 +165,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/thymikee"><img src="https://avatars.githubusercontent.com/u/5106466?s=48" width="24" height="24" alt=""></a> [thymikee](https://github.com/thymikee)<br><sub>Michał Pierzchała</sub> | **117d** | ▁▃▃▄▄▅▅▆▇█▆▄ |
 | 2 | <a href="https://github.com/josevalim"><img src="https://avatars.githubusercontent.com/u/9582?s=48" width="24" height="24" alt=""></a> [josevalim](https://github.com/josevalim)<br><sub>José Valim</sub> | **95d** | ▃▃▃▃▃▃▂▃▂▅█▇ |
@@ -197,9 +197,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/qarmin"><img src="https://avatars.githubusercontent.com/u/41945903?s=48" width="24" height="24" alt=""></a> [qarmin](https://github.com/qarmin)<br><sub>Rafał Mikrut</sub> | **+424%** | ▁▂▁▁▁▁▁▁▁▃█▃ |
 | 2 | <a href="https://github.com/yarolegovich"><img src="https://avatars.githubusercontent.com/u/9644546?s=48" width="24" height="24" alt=""></a> [yarolegovich](https://github.com/yarolegovich)<br><sub>Yaroslav</sub> | **+261%** | ▁▁▁▁▁▁▁▁▂▂█▄ |
@@ -229,9 +229,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/potiuk"><img src="https://avatars.githubusercontent.com/u/595491?s=48" width="24" height="24" alt=""></a> [potiuk](https://github.com/potiuk)<br><sub>Jarek Potiuk</sub> | **4,091** | ▂▂▃▅▅▅▅▄▆▅▆█ |
 | 2 | <a href="https://github.com/bartlomieju"><img src="https://avatars.githubusercontent.com/u/13602871?s=48" width="24" height="24" alt=""></a> [bartlomieju](https://github.com/bartlomieju)<br><sub>Bartek Iwańczuk</sub> | **1,696** | ▁▃▆▆▆█▅▄▃▁▂▂ |
@@ -297,7 +297,7 @@
 
 <details><summary>Warsaw (36)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/bartlomieju"><img src="https://avatars.githubusercontent.com/u/13602871?s=48" width="24" height="24" alt=""></a> [bartlomieju](https://github.com/bartlomieju)<br><sub>Bartek Iwańczuk</sub> | **891** | ▁▃▆▆▆█▅▄▃▁▂▂ |
 | 2 | <a href="https://github.com/potiuk"><img src="https://avatars.githubusercontent.com/u/595491?s=48" width="24" height="24" alt=""></a> [potiuk](https://github.com/potiuk)<br><sub>Jarek Potiuk</sub> | **875** | ▂▂▃▅▅▅▅▄▆▅▆█ |
@@ -329,7 +329,7 @@
 
 <details><summary>Krakow (11)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/josevalim"><img src="https://avatars.githubusercontent.com/u/9582?s=48" width="24" height="24" alt=""></a> [josevalim](https://github.com/josevalim)<br><sub>José Valim</sub> | **937** | ▃▃▃▃▃▃▂▃▂▅█▇ |
 | 2 | <a href="https://github.com/thymikee"><img src="https://avatars.githubusercontent.com/u/5106466?s=48" width="24" height="24" alt=""></a> [thymikee](https://github.com/thymikee)<br><sub>Michał Pierzchała</sub> | **912** | ▁▃▃▄▄▅▅▆▇█▆▄ |
@@ -347,7 +347,7 @@
 
 <details><summary>Wroclaw (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/thymikee"><img src="https://avatars.githubusercontent.com/u/5106466?s=48" width="24" height="24" alt=""></a> [thymikee](https://github.com/thymikee)<br><sub>Michał Pierzchała</sub> | **912** | ▁▃▃▄▄▅▅▆▇█▆▄ |
 | 2 | <a href="https://github.com/mmstick"><img src="https://avatars.githubusercontent.com/u/4143535?s=48" width="24" height="24" alt=""></a> [mmstick](https://github.com/mmstick)<br><sub>Michael Murphy</sub> | **881** | ▄▄▄▆▆▆▅▅█▇█▇ |
@@ -359,7 +359,7 @@
 
 <details><summary>Gdansk (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/kitze"><img src="https://avatars.githubusercontent.com/u/1160594?s=48" width="24" height="24" alt=""></a> [kitze](https://github.com/kitze)<br><sub>kitze 🚀</sub> | **832** | ▁▁▁▁▂▁▂▂▄▆▄█ |
 | 2 | <a href="https://github.com/adamsitnik"><img src="https://avatars.githubusercontent.com/u/6011991?s=48" width="24" height="24" alt=""></a> [adamsitnik](https://github.com/adamsitnik)<br><sub>Adam Sitnik</sub> | **807** | ▄█▃▅▂▃▆▃▃▃▄▃ |
@@ -370,7 +370,7 @@
 
 <details><summary>Lodz (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Krzysztof-Cieslak"><img src="https://avatars.githubusercontent.com/u/5427083?s=48" width="24" height="24" alt=""></a> [Krzysztof-Cieslak](https://github.com/Krzysztof-Cieslak)<br><sub>Krzysztof Cieślak</sub> | **827** | ▁▁▁▁▁▅▁▂▂█▇▇ |
 | 2 | <a href="https://github.com/MarcinusX"><img src="https://avatars.githubusercontent.com/u/16286046?s=48" width="24" height="24" alt=""></a> [MarcinusX](https://github.com/MarcinusX)<br><sub>Marcin Szałek</sub> | **708** | ▁▂▁▂▁▂█▂▂▂▃▂ |
@@ -380,7 +380,7 @@
 
 <details><summary>Poznan (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ambv"><img src="https://avatars.githubusercontent.com/u/55281?s=48" width="24" height="24" alt=""></a> [ambv](https://github.com/ambv)<br><sub>Łukasz Langa</sub> | **742** | █▃▂▃▂▂▂▂▄▄▃▁ |
 | 2 | <a href="https://github.com/mmalecki"><img src="https://avatars.githubusercontent.com/u/692459?s=48" width="24" height="24" alt=""></a> [mmalecki](https://github.com/mmalecki)<br><sub>Maciej Małecki</sub> | **712** | ▁▁▁▁▁▂▁▁▃▃▂█ |

@@ -4,9 +4,9 @@
 
 16 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=48" width="24" height="24" alt=""></a> [akitaonrails](https://github.com/akitaonrails)<br><sub>Fabio Akita</sub> | **968** | 14,845 | 137d | +2% | 165 | 23,821 | 12,188 <sub>37.2%</sub> | ▁▂▂▂▂▂▃▃▅▇█▃ |
 | 2 | <a href="https://github.com/avelino"><img src="https://avatars.githubusercontent.com/u/31996?s=48" width="24" height="24" alt=""></a> [avelino](https://github.com/avelino)<br><sub>Avelino</sub> | **945** | 3,575 | 361d | +4% | 364 | 6,874 | 24 <sub>1.2%</sub> | ▂▃▃▃▂▄▃▄▃▅██ |
@@ -113,9 +113,9 @@
 | 103 | <a href="https://github.com/desecsecurity"><img src="https://avatars.githubusercontent.com/u/34352889?s=48" width="24" height="24" alt=""></a> [desecsecurity](https://github.com/desecsecurity)<br><sub>Desec Security</sub> | **148** | 0 | 0d | 0% | 0 | 2,073 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 104 | <a href="https://github.com/aclaraamorim"><img src="https://avatars.githubusercontent.com/u/90643927?s=48" width="24" height="24" alt=""></a> [aclaraamorim](https://github.com/aclaraamorim)<br><sub>clara amorim</sub> | **108** | 0 | 0d | 0% | 0 | 2,448 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -149,9 +149,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jeffersongoncalves"><img src="https://avatars.githubusercontent.com/u/411493?s=48" width="24" height="24" alt=""></a> [jeffersongoncalves](https://github.com/jeffersongoncalves)<br><sub>Jefferson Gonçalves</sub> | **12,349 <sub>46.3%</sub>** | ▂▂▃▃▂▂▂▂█▄▆▇ |
 | 2 | <a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=48" width="24" height="24" alt=""></a> [akitaonrails](https://github.com/akitaonrails)<br><sub>Fabio Akita</sub> | **12,188 <sub>37.2%</sub>** | ▁▂▂▂▂▂▃▃▅▇█▃ |
@@ -169,9 +169,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/caarlos0"><img src="https://avatars.githubusercontent.com/u/245435?s=48" width="24" height="24" alt=""></a> [caarlos0](https://github.com/caarlos0)<br><sub>Carlos Alexandro Becker</sub> | **365+d** | ▂▃▂▄▂▃▃▃▆▃█▆ |
 | 2 | <a href="https://github.com/argentinaluiz"><img src="https://avatars.githubusercontent.com/u/4926329?s=48" width="24" height="24" alt=""></a> [argentinaluiz](https://github.com/argentinaluiz)<br><sub>Luiz Carlos</sub> | **365+d** | ▁▂▂▂▂▂▂▃▃▇█▃ |
@@ -201,9 +201,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/LauraBeatris"><img src="https://avatars.githubusercontent.com/u/48022589?s=48" width="24" height="24" alt=""></a> [LauraBeatris](https://github.com/LauraBeatris)<br><sub>Laura Beatris</sub> | **+448%** | ▁▂▂▂▂▂▂▁▂▅█▆ |
 | 2 | <a href="https://github.com/otaviossousa"><img src="https://avatars.githubusercontent.com/u/130789571?s=48" width="24" height="24" alt=""></a> [otaviossousa](https://github.com/otaviossousa)<br><sub>Otavio Sousa</sub> | **+222%** | ▁▁▁▁▁▁▁▁▃▃▃█ |
@@ -233,9 +233,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/caarlos0"><img src="https://avatars.githubusercontent.com/u/245435?s=48" width="24" height="24" alt=""></a> [caarlos0](https://github.com/caarlos0)<br><sub>Carlos Alexandro Becker</sub> | **646** | ▂▃▂▄▂▃▃▃▆▃█▆ |
 | 2 | <a href="https://github.com/avelino"><img src="https://avatars.githubusercontent.com/u/31996?s=48" width="24" height="24" alt=""></a> [avelino](https://github.com/avelino)<br><sub>Avelino</sub> | **364** | ▂▃▃▃▂▄▃▄▃▅██ |
@@ -301,7 +301,7 @@
 
 <details><summary>São Paulo (32)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/diegosouzapw"><img src="https://avatars.githubusercontent.com/u/8016841?s=48" width="24" height="24" alt=""></a> [diegosouzapw](https://github.com/diegosouzapw)<br><sub>Diego Rodrigues de Sa e Souza</sub> | **924** | ▁▁▂▂▂▃▃▃▃▃█▆ |
 | 2 | <a href="https://github.com/birobirobiro"><img src="https://avatars.githubusercontent.com/u/22185823?s=48" width="24" height="24" alt=""></a> [birobirobiro](https://github.com/birobirobiro)<br><sub>João Inácio Neto</sub> | **812** | ▂▃▃▄▅▆▃▃█▃▅▃ |
@@ -333,7 +333,7 @@
 
 <details><summary>Rio de Janeiro (9)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/tomast1337"><img src="https://avatars.githubusercontent.com/u/15125899?s=48" width="24" height="24" alt=""></a> [tomast1337](https://github.com/tomast1337)<br><sub>Nicolas Vyčas Nery </sub> | **893** | ▁▁▂▁▁▂▂▂▂▆█▃ |
 | 2 | <a href="https://github.com/glaucia86"><img src="https://avatars.githubusercontent.com/u/1631477?s=48" width="24" height="24" alt=""></a> [glaucia86](https://github.com/glaucia86)<br><sub>Glaucia Lemos</sub> | **778** | ▁▅▄▂▂▁▂▅▁█▇▄ |
@@ -349,7 +349,7 @@
 
 <details><summary>Florianópolis (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/pedronauck"><img src="https://avatars.githubusercontent.com/u/2029172?s=48" width="24" height="24" alt=""></a> [pedronauck](https://github.com/pedronauck)<br><sub>Pedro Nauck</sub> | **936** | ▁▂▂▂▂▂▂▂▂▃▇█ |
 | 2 | <a href="https://github.com/LauraBeatris"><img src="https://avatars.githubusercontent.com/u/48022589?s=48" width="24" height="24" alt=""></a> [LauraBeatris](https://github.com/LauraBeatris)<br><sub>Laura Beatris</sub> | **794** | ▁▂▂▂▂▂▂▁▂▅█▆ |

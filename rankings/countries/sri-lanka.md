@@ -4,9 +4,9 @@
 
 8 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/sameerasw"><img src="https://avatars.githubusercontent.com/u/68902530?s=48" width="24" height="24" alt=""></a> [sameerasw](https://github.com/sameerasw)<br><sub>sameerasw.com</sub> | **930** | 14,575 | 360d | +5% | 326 | 1,169 | 3 | ▅▆▅▆▇▄▇▄▆▄▄█ |
 | 2 | <a href="https://github.com/ravindu644"><img src="https://avatars.githubusercontent.com/u/126038496?s=48" width="24" height="24" alt=""></a> [ravindu644](https://github.com/ravindu644)<br><sub>Ravindu Deshan</sub> | **858** | 4,654 | 17d | +57% | 158 | 557 | 821 <sub>8.6%</sub> | ▂▂▃▃▃▃▂▃▄▆█▆ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/amcareem"><img src="https://avatars.githubusercontent.com/u/68745704?s=48" width="24" height="24" alt=""></a> [amcareem](https://github.com/amcareem)<br><sub>Ahamed Careem</sub> | **105** | 0 | 0d | 0% | 0 | 284 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/dinistan"><img src="https://avatars.githubusercontent.com/u/157032474?s=48" width="24" height="24" alt=""></a> [dinistan](https://github.com/dinistan)<br><sub>Dinistan Mangalathas</sub> | **91** | 0 | 0d | 0% | 0 | 237 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ravindu644"><img src="https://avatars.githubusercontent.com/u/126038496?s=48" width="24" height="24" alt=""></a> [ravindu644](https://github.com/ravindu644)<br><sub>Ravindu Deshan</sub> | **821 <sub>8.6%</sub>** | ▂▂▃▃▃▃▂▃▄▆█▆ |
 | 2 | <a href="https://github.com/arunoda"><img src="https://avatars.githubusercontent.com/u/50838?s=48" width="24" height="24" alt=""></a> [arunoda](https://github.com/arunoda)<br><sub>Arunoda Susiripala</sub> | **558 <sub>18.3%</sub>** | ▂▃▃▃▂▃▁▃▃▃▄█ |
@@ -159,9 +159,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/nuuuwan"><img src="https://avatars.githubusercontent.com/u/1114457?s=48" width="24" height="24" alt=""></a> [nuuuwan](https://github.com/nuuuwan)<br><sub>Nuwan I. Senaratna</sub> | **365+d** | █▇▆▆▄▅▅▅▆▅▅▄ |
 | 2 | <a href="https://github.com/sameerasw"><img src="https://avatars.githubusercontent.com/u/68902530?s=48" width="24" height="24" alt=""></a> [sameerasw](https://github.com/sameerasw)<br><sub>sameerasw.com</sub> | **360d** | ▅▆▅▆▇▄▇▄▆▄▄█ |
@@ -191,9 +191,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ChanithaAbey"><img src="https://avatars.githubusercontent.com/u/88194333?s=48" width="24" height="24" alt=""></a> [ChanithaAbey](https://github.com/ChanithaAbey)<br><sub>Chanitha Abeygunawardena </sub> | **+192%** | ▁▂▁▂▃▂▁▂▂▂▄█ |
 | 2 | <a href="https://github.com/nawodyaishan"><img src="https://avatars.githubusercontent.com/u/50957846?s=48" width="24" height="24" alt=""></a> [nawodyaishan](https://github.com/nawodyaishan)<br><sub>Nawodya Ishan</sub> | **+178%** | ▁▄▂▁█▂▁▂▂▄▆▁ |
@@ -219,9 +219,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/NipunaRanasinghe"><img src="https://avatars.githubusercontent.com/u/29032600?s=48" width="24" height="24" alt=""></a> [NipunaRanasinghe](https://github.com/NipunaRanasinghe)<br><sub>Nipuna Ranasinghe</sub> | **986** | ▂▂▂▃▃▃▃▄▅▄▇█ |
 | 2 | <a href="https://github.com/sameerasw"><img src="https://avatars.githubusercontent.com/u/68902530?s=48" width="24" height="24" alt=""></a> [sameerasw](https://github.com/sameerasw)<br><sub>sameerasw.com</sub> | **326** | ▅▆▅▆▇▄▇▄▆▄▄█ |
@@ -287,7 +287,7 @@
 
 <details><summary>Colombo (34)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/NipunaRanasinghe"><img src="https://avatars.githubusercontent.com/u/29032600?s=48" width="24" height="24" alt=""></a> [NipunaRanasinghe](https://github.com/NipunaRanasinghe)<br><sub>Nipuna Ranasinghe</sub> | **847** | ▂▂▂▃▃▃▃▄▅▄▇█ |
 | 2 | <a href="https://github.com/arunoda"><img src="https://avatars.githubusercontent.com/u/50838?s=48" width="24" height="24" alt=""></a> [arunoda](https://github.com/arunoda)<br><sub>Arunoda Susiripala</sub> | **763** | ▂▃▃▃▂▃▁▃▃▃▄█ |
@@ -319,7 +319,7 @@
 
 <details><summary>Galle (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Scar1109"><img src="https://avatars.githubusercontent.com/u/107169175?s=48" width="24" height="24" alt=""></a> [Scar1109](https://github.com/Scar1109)<br><sub>Kaveen Dinethma</sub> | **403** | █▂▆▄▄▁▂▁▁▁▁▁ |
 | 2 | <a href="https://github.com/oshadaera68"><img src="https://avatars.githubusercontent.com/u/90706926?s=48" width="24" height="24" alt=""></a> [oshadaera68](https://github.com/oshadaera68)<br><sub>Oshada Eranga</sub> | **281** | █▃▂▂▁▁▁▁▂▂▂▂ |

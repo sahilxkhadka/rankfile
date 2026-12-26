@@ -4,9 +4,9 @@
 
 6 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/sudomarc"><img src="https://avatars.githubusercontent.com/u/177128114?s=48" width="24" height="24" alt=""></a> [sudomarc](https://github.com/sudomarc)<br><sub>marco&#95;</sub> | **673** | 3,471 | 17d | +106% | 23 | 14 | 100 <sub>3.1%</sub> | ▁▁▁▁▁▁▂▂▅▅▇█ |
 | 2 | <a href="https://github.com/SouleymaneSy7"><img src="https://avatars.githubusercontent.com/u/110754587?s=48" width="24" height="24" alt=""></a> [SouleymaneSy7](https://github.com/SouleymaneSy7)<br><sub>Souleymane Sy</sub> | **624** | 2,041 | 0d | -70% | 0 | 468 | 0 | ▂▅▆▅█▅▆▄▃▃▁▁ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/ibrahim-dalein1003"><img src="https://avatars.githubusercontent.com/u/196429187?s=48" width="24" height="24" alt=""></a> [ibrahim-dalein1003](https://github.com/ibrahim-dalein1003)<br><sub>Ibrahima Dalein Diallo</sub> | **15** | 0 | 0d | 0% | 0 | 2 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/KRAaToS"><img src="https://avatars.githubusercontent.com/u/77902480?s=48" width="24" height="24" alt=""></a> [KRAaToS](https://github.com/KRAaToS)<br><sub>Souleymane Sy</sub> | **15** | 0 | 0d | 0% | 0 | 2 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Cecedjibrilpricemou"><img src="https://avatars.githubusercontent.com/u/133204841?s=48" width="24" height="24" alt=""></a> [Cecedjibrilpricemou](https://github.com/Cecedjibrilpricemou)<br><sub>Pricemou Cece Djibril</sub> | **217 <sub>22.3%</sub>** | ▁▁▁▁▁▁▁▁▁▁▁█ |
 | 2 | <a href="https://github.com/sudomarc"><img src="https://avatars.githubusercontent.com/u/177128114?s=48" width="24" height="24" alt=""></a> [sudomarc](https://github.com/sudomarc)<br><sub>marco&#95;</sub> | **100 <sub>3.1%</sub>** | ▁▁▁▁▁▁▂▂▅▅▇█ |
@@ -158,9 +158,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/hadpro24"><img src="https://avatars.githubusercontent.com/u/36333565?s=48" width="24" height="24" alt=""></a> [hadpro24](https://github.com/hadpro24)<br><sub>Harouna Diallo</sub> | **46d** | ▂▂▂▂▂▂▁▃▆▃▇█ |
 | 2 | <a href="https://github.com/Adbrim"><img src="https://avatars.githubusercontent.com/u/73570648?s=48" width="24" height="24" alt=""></a> [Adbrim](https://github.com/Adbrim)<br><sub>Alhassane Bah</sub> | **19d** | ▁▁▁▁▁▁▄▂█▆▃▆ |
@@ -185,18 +185,18 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/sudomarc"><img src="https://avatars.githubusercontent.com/u/177128114?s=48" width="24" height="24" alt=""></a> [sudomarc](https://github.com/sudomarc)<br><sub>marco&#95;</sub> | **+106%** | ▁▁▁▁▁▁▂▂▅▅▇█ |
 | 2 | <a href="https://github.com/GYOM15"><img src="https://avatars.githubusercontent.com/u/116668599?s=48" width="24" height="24" alt=""></a> [GYOM15](https://github.com/GYOM15)<br><sub>Guy Olivier Millimouno</sub> | **+19%** | ▁▁▁▁▁▂▁▁▃▄█▅ |
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/sudomarc"><img src="https://avatars.githubusercontent.com/u/177128114?s=48" width="24" height="24" alt=""></a> [sudomarc](https://github.com/sudomarc)<br><sub>marco&#95;</sub> | **23** | ▁▁▁▁▁▁▂▂▅▅▇█ |
 | 2 | <a href="https://github.com/hadpro24"><img src="https://avatars.githubusercontent.com/u/36333565?s=48" width="24" height="24" alt=""></a> [hadpro24](https://github.com/hadpro24)<br><sub>Harouna Diallo</sub> | **4** | ▂▂▂▂▂▂▁▃▆▃▇█ |
@@ -239,7 +239,7 @@
 
 <details><summary>Conakry (100)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/sudomarc"><img src="https://avatars.githubusercontent.com/u/177128114?s=48" width="24" height="24" alt=""></a> [sudomarc](https://github.com/sudomarc)<br><sub>marco&#95;</sub> | **673** | ▁▁▁▁▁▁▂▂▅▅▇█ |
 | 2 | <a href="https://github.com/SouleymaneSy7"><img src="https://avatars.githubusercontent.com/u/110754587?s=48" width="24" height="24" alt=""></a> [SouleymaneSy7](https://github.com/SouleymaneSy7)<br><sub>Souleymane Sy</sub> | **624** | ▂▅▆▅█▅▆▄▃▃▁▁ |

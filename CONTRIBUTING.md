@@ -13,9 +13,9 @@ npm run build   # type check and production build
 
 | Path | What it holds |
 |:--|:--|
-| `config/countries.json` | Countries, their search terms and city boards |
+| `config/countries.json` | Countries, their search terms and cities |
 | `scripts/collect.mjs` | Reads GitHub and writes `data/countries` |
-| `scripts/lib/metrics.mjs` | The score, streaks, momentum and boards, shared with the website |
+| `scripts/lib/metrics.mjs` | The score, streaks and rankings, shared with the website |
 | `scripts/render.mjs` | Writes `rankings/` and the tables in the README |
 | `scripts/site-data.mjs` | Prepares the website's data at build time |
 | `src/` | The website |
@@ -31,6 +31,6 @@ npm run render
 
 A token without any scopes is enough.
 
-## Adding a board
+## Adding a ranking
 
 Add an entry to `LENSES` in `scripts/lib/metrics.mjs` and a sentence to `LENS_NOTES` in `src/lib/metrics.ts`. The website, the Markdown and the README pick it up.

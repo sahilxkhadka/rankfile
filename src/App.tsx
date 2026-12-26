@@ -13,12 +13,12 @@ import { scroller } from './lib/scroll';
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
-const Board = lazy(() => import('./pages/Board'));
+const Rankings = lazy(() => import('./pages/Rankings'));
 const Countries = lazy(() => import('./pages/Countries'));
 const CountryPage = lazy(() => import('./pages/CountryPage'));
-const Passport = lazy(() => import('./pages/Passport'));
-const Duel = lazy(() => import('./pages/Duel'));
-const Method = lazy(() => import('./pages/Method'));
+const Developer = lazy(() => import('./pages/Developer'));
+const Compare = lazy(() => import('./pages/Compare'));
+const How = lazy(() => import('./pages/How'));
 
 class Catch extends Component<{ children: ReactNode }, { error: Error | null }> {
   state = { error: null as Error | null };
@@ -73,13 +73,13 @@ export function App() {
           <motion.div id="content" tabIndex={-1} key={pathname} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.35 }}>
             <Routes>
               <Route path="/" element={<Home onSearch={() => setSearching(true)} />} />
-              <Route path="/board" element={<Board />} />
+              <Route path="/rankings" element={<Rankings />} />
               <Route path="/countries" element={<Countries />} />
               <Route path="/country/:slug" element={<CountryPage />} />
-              <Route path="/dev/:country/:login" element={<Passport />} />
-              <Route path="/duel" element={<Duel />} />
-              <Route path="/method" element={<Method />} />
-              <Route path="*" element={<main className="page notice"><h1>Nothing lands here</h1><p>That address doesn't match a page. <a href="#/board">Open the board</a> instead.</p></main>} />
+              <Route path="/dev/:country/:login" element={<Developer />} />
+              <Route path="/compare" element={<Compare />} />
+              <Route path="/how" element={<How />} />
+              <Route path="*" element={<main className="page notice"><h1>Page not found</h1><p>That address doesn't match a page. <a href="#/">Go to the home page</a> or <a href="#/rankings">see the rankings</a>.</p></main>} />
             </Routes>
             <Footer />
           </motion.div>

@@ -4,9 +4,9 @@
 
 9 of the 19 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/koladev32"><img src="https://avatars.githubusercontent.com/u/32314456?s=48" width="24" height="24" alt=""></a> [koladev32](https://github.com/koladev32)<br><sub>Mangabo  Kolawole</sub> | **755** | 656 | 88d | +23% | 6 | 239 | 35 <sub>8.9%</sub> | ▁▁▁▁▁▁▁▂▁▃█▅ |
 | 2 | <a href="https://github.com/7Bhil"><img src="https://avatars.githubusercontent.com/u/187159523?s=48" width="24" height="24" alt=""></a> [7Bhil](https://github.com/7Bhil)<br><sub>Bhilal. Chitou</sub> | **740** | 2,377 | 2d | +81% | 22 | 32 | 0 | ▂▄▃▄▃▂▂▃█▅▅▇ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/Sandrine123"><img src="https://avatars.githubusercontent.com/u/15789037?s=48" width="24" height="24" alt=""></a> [Sandrine123](https://github.com/Sandrine123)<br><sub>Sandrine Aholou</sub> | **47** | 0 | 0d | 0% | 0 | 29 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/chyychyy"><img src="https://avatars.githubusercontent.com/u/36408053?s=48" width="24" height="24" alt=""></a> [chyychyy](https://github.com/chyychyy)<br><sub>Chioma</sub> | **46** | 0 | 0d | 0% | 0 | 26 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/wilfriedago"><img src="https://avatars.githubusercontent.com/u/68906789?s=48" width="24" height="24" alt=""></a> [wilfriedago](https://github.com/wilfriedago)<br><sub>Wilfried AGO</sub> | **265 <sub>38.1%</sub>** | ▁▃▂▂▁▄▆▄▄▂█▃ |
 | 2 | <a href="https://github.com/yamdev07"><img src="https://avatars.githubusercontent.com/u/155230968?s=48" width="24" height="24" alt=""></a> [yamdev07](https://github.com/yamdev07)<br><sub>Yoann yamd</sub> | **47 <sub>2.4%</sub>** | ▂▄▃▄▃█▇▇▅▄▅▄ |
@@ -161,9 +161,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/tcisse"><img src="https://avatars.githubusercontent.com/u/97899569?s=48" width="24" height="24" alt=""></a> [tcisse](https://github.com/tcisse)<br><sub>AMIDOU Cissé</sub> | **118d** | ▁▂▁▂▂▃▂▄▅█▆▇ |
 | 2 | <a href="https://github.com/koladev32"><img src="https://avatars.githubusercontent.com/u/32314456?s=48" width="24" height="24" alt=""></a> [koladev32](https://github.com/koladev32)<br><sub>Mangabo  Kolawole</sub> | **88d** | ▁▁▁▁▁▁▁▂▁▃█▅ |
@@ -193,9 +193,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/NemesisX1"><img src="https://avatars.githubusercontent.com/u/55746329?s=48" width="24" height="24" alt=""></a> [NemesisX1](https://github.com/NemesisX1)<br><sub>Elikem Medehou</sub> | **+364%** | ▁▁▁▁▁▁▁▁▁█▄▃ |
 | 2 | <a href="https://github.com/ChafikHadjAbdouRazack"><img src="https://avatars.githubusercontent.com/u/24951221?s=48" width="24" height="24" alt=""></a> [ChafikHadjAbdouRazack](https://github.com/ChafikHadjAbdouRazack)<br><sub>Chafik HADJ ABDOU RAZACK</sub> | **+207%** | ▃▆▅▅▁▂▂▁▂▂▃█ |
@@ -214,9 +214,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/lucidforge-dev"><img src="https://avatars.githubusercontent.com/u/239892604?s=48" width="24" height="24" alt=""></a> [lucidforge-dev](https://github.com/lucidforge-dev)<br><sub>LucidForge Africa</sub> | **151** | ▁▁▁▁▁▁▁▁▂▁█▄ |
 | 2 | <a href="https://github.com/tigamadou"><img src="https://avatars.githubusercontent.com/u/9143650?s=48" width="24" height="24" alt=""></a> [tigamadou](https://github.com/tigamadou)<br><sub>Amadou IBRAHIM</sub> | **150** | ▁▁▁▁▁▁▂▁▁▂▅█ |
@@ -277,7 +277,7 @@
 
 <details><summary>Cotonou (62)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/koladev32"><img src="https://avatars.githubusercontent.com/u/32314456?s=48" width="24" height="24" alt=""></a> [koladev32](https://github.com/koladev32)<br><sub>Mangabo  Kolawole</sub> | **755** | ▁▁▁▁▁▁▁▂▁▃█▅ |
 | 2 | <a href="https://github.com/1i0ne1"><img src="https://avatars.githubusercontent.com/u/71542962?s=48" width="24" height="24" alt=""></a> [1i0ne1](https://github.com/1i0ne1)<br><sub>Lionel SISSO</sub> | **735** | ▁▂▄▄▂▄▃█▆▂▂▂ |
@@ -309,7 +309,7 @@
 
 <details><summary>Abomey (7)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/prince0xdev"><img src="https://avatars.githubusercontent.com/u/180169415?s=48" width="24" height="24" alt=""></a> [prince0xdev](https://github.com/prince0xdev)<br><sub>Ekpinse Prince</sub> | **482** | ▁▁▁▁▁▁▁▁▁▂█▇ |
 | 2 | <a href="https://github.com/Charlot-DEDJINOU"><img src="https://avatars.githubusercontent.com/u/110141632?s=48" width="24" height="24" alt=""></a> [Charlot-DEDJINOU](https://github.com/Charlot-DEDJINOU)<br><sub>Charlot DEDJINOU</sub> | **472** | ▁▃▂▄▂▅▅█▆▄▅▁ |
@@ -323,7 +323,7 @@
 
 <details><summary>Porto-Novo (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/7Bhil"><img src="https://avatars.githubusercontent.com/u/187159523?s=48" width="24" height="24" alt=""></a> [7Bhil](https://github.com/7Bhil)<br><sub>Bhilal. Chitou</sub> | **740** | ▂▄▃▄▃▂▂▃█▅▅▇ |
 | 2 | <a href="https://github.com/Delkatonne"><img src="https://avatars.githubusercontent.com/u/198366227?s=48" width="24" height="24" alt=""></a> [Delkatonne](https://github.com/Delkatonne) | **293** | ▁▁▁▃▇▆▇▂▂▁▇█ |

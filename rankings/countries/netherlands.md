@@ -4,9 +4,9 @@
 
 13 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/frenck"><img src="https://avatars.githubusercontent.com/u/195327?s=48" width="24" height="24" alt=""></a> [frenck](https://github.com/frenck)<br><sub>Franck Nijhof</sub> | **958** | 19,847 | 33d | +11% | 9,543 | 5,286 | unclear | ▂▂▂▂▂▄▃▂▃█▄▅ |
 | 2 | <a href="https://github.com/pi0"><img src="https://avatars.githubusercontent.com/u/5158436?s=48" width="24" height="24" alt=""></a> [pi0](https://github.com/pi0)<br><sub>Pooya Parsa</sub> | **930** | 6,925 | 47d | +4% | 1,477 | 5,365 | 488 <sub>3.6%</sub> | ▃▆▇▅▃▂▅██▅▆▇ |
@@ -117,9 +117,9 @@
 | 107 | <a href="https://github.com/TeunvandenBroek"><img src="https://avatars.githubusercontent.com/u/56429919?s=48" width="24" height="24" alt=""></a> [TeunvandenBroek](https://github.com/TeunvandenBroek)<br><sub>Teun van den Broek</sub> | **121** | 0 | 0d | 0% | 0 | 1,105 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 108 | <a href="https://github.com/kzidane"><img src="https://avatars.githubusercontent.com/u/7230211?s=48" width="24" height="24" alt=""></a> [kzidane](https://github.com/kzidane)<br><sub>Kareem Zidane</sub> | **111** | 0 | 0d | +4% | 0 | 1,939 | · | ▁▁▅▁█▁▁▁▁▁▅▅ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -153,9 +153,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/alexey-milovidov"><img src="https://avatars.githubusercontent.com/u/18581488?s=48" width="24" height="24" alt=""></a> [alexey-milovidov](https://github.com/alexey-milovidov)<br><sub>Alexey Milovidov</sub> | **15,356 <sub>25.9%</sub>** | ▁▃▃▄▅▄▆██▇▆▇ |
 | 2 | <a href="https://github.com/koaning"><img src="https://avatars.githubusercontent.com/u/1019791?s=48" width="24" height="24" alt=""></a> [koaning](https://github.com/koaning)<br><sub>vincent d warmerdam </sub> | **654 <sub>53.8%</sub>** | ▃▃▃▃▃▃▄▂▂▃▄█ |
@@ -168,9 +168,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/alexey-milovidov"><img src="https://avatars.githubusercontent.com/u/18581488?s=48" width="24" height="24" alt=""></a> [alexey-milovidov](https://github.com/alexey-milovidov)<br><sub>Alexey Milovidov</sub> | **247d** | ▁▃▃▄▅▄▆██▇▆▇ |
 | 2 | <a href="https://github.com/medvednikov"><img src="https://avatars.githubusercontent.com/u/687996?s=48" width="24" height="24" alt=""></a> [medvednikov](https://github.com/medvednikov)<br><sub>Alexander Medvednikov</sub> | **216d** | ▁▁▁▂▁▁▁▁▃▅██ |
@@ -200,9 +200,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/barryvdh"><img src="https://avatars.githubusercontent.com/u/973269?s=48" width="24" height="24" alt=""></a> [barryvdh](https://github.com/barryvdh)<br><sub>Barry vd. Heuvel</sub> | **+236%** | ▆▃▂▂▁▁▁▁▂▁█▄ |
 | 2 | <a href="https://github.com/mattgperry"><img src="https://avatars.githubusercontent.com/u/7850794?s=48" width="24" height="24" alt=""></a> [mattgperry](https://github.com/mattgperry)<br><sub>Matt Perry</sub> | **+223%** | ▄▆▆▁▃▃▁▂▄█▇▃ |
@@ -232,9 +232,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/frenck"><img src="https://avatars.githubusercontent.com/u/195327?s=48" width="24" height="24" alt=""></a> [frenck](https://github.com/frenck)<br><sub>Franck Nijhof</sub> | **9,543** | ▂▂▂▂▂▄▃▂▃█▄▅ |
 | 2 | <a href="https://github.com/alexey-milovidov"><img src="https://avatars.githubusercontent.com/u/18581488?s=48" width="24" height="24" alt=""></a> [alexey-milovidov](https://github.com/alexey-milovidov)<br><sub>Alexey Milovidov</sub> | **6,875** | ▁▃▃▄▅▄▆██▇▆▇ |
@@ -300,7 +300,7 @@
 
 <details><summary>Amsterdam (43)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/soxoj"><img src="https://avatars.githubusercontent.com/u/31013580?s=48" width="24" height="24" alt=""></a> [soxoj](https://github.com/soxoj)<br><sub>Soxoj</sub> | **903** | ▁▁▁▂▂▂▁▂▃▄█▆ |
 | 2 | <a href="https://github.com/saghul"><img src="https://avatars.githubusercontent.com/u/317464?s=48" width="24" height="24" alt=""></a> [saghul](https://github.com/saghul)<br><sub>Saúl Ibarra Corretgé</sub> | **896** | ▂▅▆▅▂▅▃█▇▆▅▃ |
@@ -332,7 +332,7 @@
 
 <details><summary>Utrecht (8)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/webpro"><img src="https://avatars.githubusercontent.com/u/456426?s=48" width="24" height="24" alt=""></a> [webpro](https://github.com/webpro)<br><sub>Lars Kappert</sub> | **901** | ▄▃▄▃▄▅▅▃▅▄█▅ |
 | 2 | <a href="https://github.com/jeroen"><img src="https://avatars.githubusercontent.com/u/216319?s=48" width="24" height="24" alt=""></a> [jeroen](https://github.com/jeroen)<br><sub>Jeroen Ooms</sub> | **885** | ▆▂▂▃▂█▂▂▂▂▃▂ |

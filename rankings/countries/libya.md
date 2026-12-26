@@ -4,9 +4,9 @@
 
 8 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/mohn93"><img src="https://avatars.githubusercontent.com/u/11969733?s=48" width="24" height="24" alt=""></a> [mohn93](https://github.com/mohn93)<br><sub>Mohaned Benmesken</sub> | **789** | 2,835 | 125d | +4% | 4 | 60 | 60 <sub>2.4%</sub> | ▁▃▂▃▄▅▂▃▅▇█▆ |
 | 2 | <a href="https://github.com/sulimanbenhalim"><img src="https://avatars.githubusercontent.com/u/44615499?s=48" width="24" height="24" alt=""></a> [sulimanbenhalim](https://github.com/sulimanbenhalim)<br><sub>Suliman Benhalim</sub> | **760** | 3,063 | 8d | +37% | 0 | 24 | 12 <sub>0.5%</sub> | ▂▃▄▃▃▂▂▇▇██▄ |
@@ -108,9 +108,9 @@
 | 98 | <a href="https://github.com/KrayemLy"><img src="https://avatars.githubusercontent.com/u/231522?s=48" width="24" height="24" alt=""></a> [KrayemLy](https://github.com/KrayemLy)<br><sub>Mohamed Krayem</sub> | **48** | 0 | 0d | 0% | 0 | 32 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 99 | <a href="https://github.com/ayoub-lwela"><img src="https://avatars.githubusercontent.com/u/36998905?s=48" width="24" height="24" alt=""></a> [ayoub-lwela](https://github.com/ayoub-lwela)<br><sub>Ayoub lwela</sub> | **45** | 0 | 0d | 0% | 0 | 25 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -144,9 +144,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/OthmanHaba"><img src="https://avatars.githubusercontent.com/u/124089971?s=48" width="24" height="24" alt=""></a> [OthmanHaba](https://github.com/OthmanHaba)<br><sub> Othman Haba  &#40;ง'̀-'́&#41;ง    </sub> | **597 <sub>48.8%</sub>** | ▂▃▄▅▃▃▂▃▅█▂▁ |
 | 2 | <a href="https://github.com/Nick-800"><img src="https://avatars.githubusercontent.com/u/114080498?s=48" width="24" height="24" alt=""></a> [Nick-800](https://github.com/Nick-800)<br><sub>Sohaib Kamash</sub> | **469 <sub>50.9%</sub>** | ▁▂▂▂▃▃▂▂▂▅█▇ |
@@ -159,9 +159,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/badriyahaddad"><img src="https://avatars.githubusercontent.com/u/92321855?s=48" width="24" height="24" alt=""></a> [badriyahaddad](https://github.com/badriyahaddad)<br><sub>Badriya Haddad</sub> | **365+d** | ▆▇▅█▅▇▃▄▄▅▆▅ |
 | 2 | <a href="https://github.com/almontasser"><img src="https://avatars.githubusercontent.com/u/19656179?s=48" width="24" height="24" alt=""></a> [almontasser](https://github.com/almontasser)<br><sub>Mahmoud Almontasser</sub> | **158d** | ▂▂▂▃▂▄▂▅▄▆▄█ |
@@ -191,9 +191,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/asonni"><img src="https://avatars.githubusercontent.com/u/11818560?s=48" width="24" height="24" alt=""></a> [asonni](https://github.com/asonni)<br><sub>Aladdin Sonni</sub> | **+430%** | ▁▁▁▁▁▂▁▁▁▂▆█ |
 | 2 | <a href="https://github.com/mosabsomaer"><img src="https://avatars.githubusercontent.com/u/50563652?s=48" width="24" height="24" alt=""></a> [mosabsomaer](https://github.com/mosabsomaer) | **+116%** | ▂▂▄▃▂▂▂▂▆▇█▆ |
@@ -213,9 +213,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/khengari77"><img src="https://avatars.githubusercontent.com/u/56775117?s=48" width="24" height="24" alt=""></a> [khengari77](https://github.com/khengari77)<br><sub>Abdulrahman Khengari</sub> | **17** | ▁▁▁▁▁▁▁▁▁▁█▅ |
 | 2 | <a href="https://github.com/Monther-bug"><img src="https://avatars.githubusercontent.com/u/159758834?s=48" width="24" height="24" alt=""></a> [Monther-bug](https://github.com/Monther-bug)<br><sub>Monther</sub> | **7** | ▆▄▆▇▇▄▅█▂▇▆▄ |
@@ -270,7 +270,7 @@
 
 <details><summary>Tripoli (35)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/OthmanHaba"><img src="https://avatars.githubusercontent.com/u/124089971?s=48" width="24" height="24" alt=""></a> [OthmanHaba](https://github.com/OthmanHaba)<br><sub> Othman Haba  &#40;ง'̀-'́&#41;ง    </sub> | **695** | ▂▃▄▅▃▃▂▃▅█▂▁ |
 | 2 | <a href="https://github.com/alti3"><img src="https://avatars.githubusercontent.com/u/2446317?s=48" width="24" height="24" alt=""></a> [alti3](https://github.com/alti3)<br><sub>Altaher Emhemed</sub> | **625** | ▃▂▃▃▃▄▃▃▃▂▄█ |
@@ -302,7 +302,7 @@
 
 <details><summary>Benghazi (14)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/badriyahaddad"><img src="https://avatars.githubusercontent.com/u/92321855?s=48" width="24" height="24" alt=""></a> [badriyahaddad](https://github.com/badriyahaddad)<br><sub>Badriya Haddad</sub> | **482** | ▆▇▅█▅▇▃▄▄▅▆▅ |
 | 2 | <a href="https://github.com/hamedelasma"><img src="https://avatars.githubusercontent.com/u/35032996?s=48" width="24" height="24" alt=""></a> [hamedelasma](https://github.com/hamedelasma)<br><sub>Hamed EL-Asmaa</sub> | **472** | ▂▃▅▃▂▅▅▄▂▃█▂ |

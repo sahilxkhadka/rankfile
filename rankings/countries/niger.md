@@ -4,9 +4,9 @@
 
 3 of the 18 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/Yacine-ai-tech"><img src="https://avatars.githubusercontent.com/u/146183381?s=48" width="24" height="24" alt=""></a> [Yacine-ai-tech](https://github.com/Yacine-ai-tech)<br><sub>Seybou Siddo Yacine</sub> | **750** | 7,060 | 80d | -4% | 41 | 5 | 0 | ▁▁▂▂▂▄▃▅▅▆█▂ |
 | 2 | <a href="https://github.com/mayouni"><img src="https://avatars.githubusercontent.com/u/66162229?s=48" width="24" height="24" alt=""></a> [mayouni](https://github.com/mayouni)<br><sub>Mansour Ayouni</sub> | **688** | 8,963 | 12d | -4% | 0 | 13 | 6,971 <sub>89.5%</sub> | ▁▁▁▃▄▅▄█▇▆▇▅ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/AbdoulRDaddy"><img src="https://avatars.githubusercontent.com/u/98594433?s=48" width="24" height="24" alt=""></a> [AbdoulRDaddy](https://github.com/AbdoulRDaddy)<br><sub>AbdoulRachidDady</sub> | **25** | 0 | 0d | 0% | 0 | 5 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/Hafmas09"><img src="https://avatars.githubusercontent.com/u/120297130?s=48" width="24" height="24" alt=""></a> [Hafmas09](https://github.com/Hafmas09)<br><sub>Hafsat Abdulsalam</sub> | **25** | 0 | 0d | 0% | 0 | 5 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mayouni"><img src="https://avatars.githubusercontent.com/u/66162229?s=48" width="24" height="24" alt=""></a> [mayouni](https://github.com/mayouni)<br><sub>Mansour Ayouni</sub> | **6,971 <sub>89.5%</sub>** | ▁▁▁▃▄▅▄█▇▆▇▅ |
 | 2 | <a href="https://github.com/kidasniger"><img src="https://avatars.githubusercontent.com/u/321551555?s=48" width="24" height="24" alt=""></a> [kidasniger](https://github.com/kidasniger)<br><sub>Aboubacar Sidik Moussa Garba</sub> | **68 <sub>3.6%</sub>** | ▁▁▁▁▁▁▁▁█▅█▂ |
@@ -155,9 +155,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/petrozavodsky"><img src="https://avatars.githubusercontent.com/u/2689829?s=48" width="24" height="24" alt=""></a> [petrozavodsky](https://github.com/petrozavodsky)<br><sub>Vladimir Petrozavodsky</sub> | **365+d** | ▃▅▃▄▂▃▃▄▇▄█▂ |
 | 2 | <a href="https://github.com/Yacine-ai-tech"><img src="https://avatars.githubusercontent.com/u/146183381?s=48" width="24" height="24" alt=""></a> [Yacine-ai-tech](https://github.com/Yacine-ai-tech)<br><sub>Seybou Siddo Yacine</sub> | **80d** | ▁▁▂▂▂▄▃▅▅▆█▂ |
@@ -178,9 +178,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/kidasniger"><img src="https://avatars.githubusercontent.com/u/321551555?s=48" width="24" height="24" alt=""></a> [kidasniger](https://github.com/kidasniger)<br><sub>Aboubacar Sidik Moussa Garba</sub> | **+382%** | ▁▁▁▁▁▁▁▁█▅█▂ |
 | 2 | <a href="https://github.com/CSampebgo333"><img src="https://avatars.githubusercontent.com/u/125475124?s=48" width="24" height="24" alt=""></a> [CSampebgo333](https://github.com/CSampebgo333)<br><sub>Clément Sampebgo</sub> | **+346%** | ▁▁▁▁▁▁▁▂▁▃█▄ |
@@ -192,9 +192,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Yacine-ai-tech"><img src="https://avatars.githubusercontent.com/u/146183381?s=48" width="24" height="24" alt=""></a> [Yacine-ai-tech](https://github.com/Yacine-ai-tech)<br><sub>Seybou Siddo Yacine</sub> | **41** | ▁▁▂▂▂▄▃▅▅▆█▂ |
 | 2 | <a href="https://github.com/Transega"><img src="https://avatars.githubusercontent.com/u/66330859?s=48" width="24" height="24" alt=""></a> [Transega](https://github.com/Transega)<br><sub>Collins Asega Amadala </sub> | **26** | ▁▃▃█▄▅▂▅█▃▅▃ |
@@ -243,7 +243,7 @@
 
 <details><summary>Niamey (41)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Yacine-ai-tech"><img src="https://avatars.githubusercontent.com/u/146183381?s=48" width="24" height="24" alt=""></a> [Yacine-ai-tech](https://github.com/Yacine-ai-tech)<br><sub>Seybou Siddo Yacine</sub> | **750** | ▁▁▂▂▂▄▃▅▅▆█▂ |
 | 2 | <a href="https://github.com/akaletekoffilevis"><img src="https://avatars.githubusercontent.com/u/194287490?s=48" width="24" height="24" alt=""></a> [akaletekoffilevis](https://github.com/akaletekoffilevis) | **622** | ▂▄▂▁▃█▆▅▅▅▃▅ |

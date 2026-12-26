@@ -4,9 +4,9 @@
 
 10 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/iamngoni"><img src="https://avatars.githubusercontent.com/u/38191932?s=48" width="24" height="24" alt=""></a> [iamngoni](https://github.com/iamngoni)<br><sub>Ngonidzashe Mangudya</sub> | **840** | 4,916 | 5d | +10% | 7 | 233 | 227 <sub>5.6%</sub> | ▄▃▃▃▂▃▃▃▅▆█▄ |
 | 2 | <a href="https://github.com/PraiseTechzw"><img src="https://avatars.githubusercontent.com/u/156639155?s=48" width="24" height="24" alt=""></a> [PraiseTechzw](https://github.com/PraiseTechzw)<br><sub>Praise Masunga</sub> | **780** | 3,524 | 1d | +25% | 11 | 45 | 2 <sub>0.1%</sub> | ▃█▄▆▃▂▂▃▄▅▆▃ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/Bshata"><img src="https://avatars.githubusercontent.com/u/98946100?s=48" width="24" height="24" alt=""></a> [Bshata](https://github.com/Bshata)<br><sub>Brian Shata</sub> | **56** | 0 | 0d | 0% | 0 | 57 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/devmelo7"><img src="https://avatars.githubusercontent.com/u/164941288?s=48" width="24" height="24" alt=""></a> [devmelo7](https://github.com/devmelo7)<br><sub>Armel </sub> | **53** | 0 | 0d | 0% | 0 | 46 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/codewithkin"><img src="https://avatars.githubusercontent.com/u/125105023?s=48" width="24" height="24" alt=""></a> [codewithkin](https://github.com/codewithkin)<br><sub>Kin Leon Zinzombe</sub> | **1,317 <sub>13.4%</sub>** | █▅▄▃▆▇▄▅█▆▂▁ |
 | 2 | <a href="https://github.com/tate2301"><img src="https://avatars.githubusercontent.com/u/16937098?s=48" width="24" height="24" alt=""></a> [tate2301](https://github.com/tate2301)<br><sub>Atipamara</sub> | **701 <sub>28.3%</sub>** | ▂▃▅▅▃▃▂▄█▇▂▃ |
@@ -162,9 +162,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/zinyando"><img src="https://avatars.githubusercontent.com/u/806774?s=48" width="24" height="24" alt=""></a> [zinyando](https://github.com/zinyando)<br><sub>Lennex Zinyando</sub> | **17d** | ▂▆▇███▃▁▁▂▄▅ |
 | 2 | <a href="https://github.com/phoscoder"><img src="https://avatars.githubusercontent.com/u/42911769?s=48" width="24" height="24" alt=""></a> [phoscoder](https://github.com/phoscoder)<br><sub>Victor Phos</sub> | **13d** | ▄▄▂▃▂▄▄▄▇██▆ |
@@ -194,9 +194,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/DonnC"><img src="https://avatars.githubusercontent.com/u/47761288?s=48" width="24" height="24" alt=""></a> [DonnC](https://github.com/DonnC)<br><sub>Donald Chinhuru</sub> | **+438%** | ▁▂▃▂▂▂▂▁▁▂█▅ |
 | 2 | <a href="https://github.com/ShannonT20"><img src="https://avatars.githubusercontent.com/u/76250328?s=48" width="24" height="24" alt=""></a> [ShannonT20](https://github.com/ShannonT20)<br><sub>Shannon Tafadzwa Sikadi</sub> | **+248%** | ▁▂▂▁▁▁▁▁▃▄█▃ |
@@ -218,9 +218,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/KumaloWilson"><img src="https://avatars.githubusercontent.com/u/121590986?s=48" width="24" height="24" alt=""></a> [KumaloWilson](https://github.com/KumaloWilson)<br><sub>Wilson Kumalo</sub> | **245** | ▆▅▄▄█▄▃▃▂▂▇▃ |
 | 2 | <a href="https://github.com/sehmaluva"><img src="https://avatars.githubusercontent.com/u/136622726?s=48" width="24" height="24" alt=""></a> [sehmaluva](https://github.com/sehmaluva)<br><sub>Malvin T. Machingura</sub> | **189** | ▃▅▅█▄▅▃▃▅▅▆▄ |
@@ -273,7 +273,7 @@
 
 <details><summary>Harare (55)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/iamngoni"><img src="https://avatars.githubusercontent.com/u/38191932?s=48" width="24" height="24" alt=""></a> [iamngoni](https://github.com/iamngoni)<br><sub>Ngonidzashe Mangudya</sub> | **840** | ▄▃▃▃▂▃▃▃▅▆█▄ |
 | 2 | <a href="https://github.com/zinyando"><img src="https://avatars.githubusercontent.com/u/806774?s=48" width="24" height="24" alt=""></a> [zinyando](https://github.com/zinyando)<br><sub>Lennex Zinyando</sub> | **775** | ▂▆▇███▃▁▁▂▄▅ |
@@ -305,7 +305,7 @@
 
 <details><summary>Bulawayo (10)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/KumaloWilson"><img src="https://avatars.githubusercontent.com/u/121590986?s=48" width="24" height="24" alt=""></a> [KumaloWilson](https://github.com/KumaloWilson)<br><sub>Wilson Kumalo</sub> | **763** | ▆▅▄▄█▄▃▃▂▂▇▃ |
 | 2 | <a href="https://github.com/tonderaikawere"><img src="https://avatars.githubusercontent.com/u/176799652?s=48" width="24" height="24" alt=""></a> [tonderaikawere](https://github.com/tonderaikawere)<br><sub>Tonderai Kawere</sub> | **586** | ▁▁▁▁▁▂▅█▂▂▂▁ |

@@ -4,9 +4,9 @@
 
 10 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/FZambia"><img src="https://avatars.githubusercontent.com/u/1196565?s=48" width="24" height="24" alt=""></a> [FZambia](https://github.com/FZambia)<br><sub>Alexander Emelin</sub> | **842** | 2,460 | 9d | +19% | 8 | 474 | 25 <sub>1%</sub> | ▂▁▂▁▂▃▃▃█▇█▄ |
 | 2 | <a href="https://github.com/zloirock"><img src="https://avatars.githubusercontent.com/u/2213682?s=48" width="24" height="24" alt=""></a> [zloirock](https://github.com/zloirock)<br><sub>Denis Pushkarev</sub> | **840** | 1,658 | 25d | +423% | 62 | 7,522 | 2 <sub>0.1%</sub> | ▂▄▃▂▁▁▂▂▁▂▇█ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/jzuken"><img src="https://avatars.githubusercontent.com/u/705678?s=48" width="24" height="24" alt=""></a> [jzuken](https://github.com/jzuken)<br><sub>Timofey Bryksin</sub> | **74** | 0 | 0d | +134% | 0 | 80 | · | ▁▁▁▁▁▁▁▁▁▁█▂ |
 | 100 | <a href="https://github.com/asan"><img src="https://avatars.githubusercontent.com/u/154874?s=48" width="24" height="24" alt=""></a> [asan](https://github.com/asan)<br><sub>discopalevo</sub> | **64** | 0 | 0d | 0% | 0 | 103 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/chromealex"><img src="https://avatars.githubusercontent.com/u/5654506?s=48" width="24" height="24" alt=""></a> [chromealex](https://github.com/chromealex)<br><sub>Alex Silaev</sub> | **2,925 <sub>14.6%</sub>** | ▁▁▁▁▁▁▁▁▁▁█▄ |
 | 2 | <a href="https://github.com/ei-grad"><img src="https://avatars.githubusercontent.com/u/78607?s=48" width="24" height="24" alt=""></a> [ei-grad](https://github.com/ei-grad)<br><sub>Andrew Grigorev</sub> | **290 <sub>23.8%</sub>** | ▁▁▂▃█▄▄▆▂▂▂▅ |
@@ -161,9 +161,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/asimcanyagiz"><img src="https://avatars.githubusercontent.com/u/89473605?s=48" width="24" height="24" alt=""></a> [asimcanyagiz](https://github.com/asimcanyagiz)<br><sub>Asım Can Yağız</sub> | **138d** | ▁▁▃▃▆▆▃▃▅▇██ |
 | 2 | <a href="https://github.com/krinkin"><img src="https://avatars.githubusercontent.com/u/628699?s=48" width="24" height="24" alt=""></a> [krinkin](https://github.com/krinkin)<br><sub>Kirill Krinkin</sub> | **138d** | ▁▂▆▃▇█▃▃▅▃▄▄ |
@@ -193,9 +193,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/zloirock"><img src="https://avatars.githubusercontent.com/u/2213682?s=48" width="24" height="24" alt=""></a> [zloirock](https://github.com/zloirock)<br><sub>Denis Pushkarev</sub> | **+423%** | ▂▄▃▂▁▁▂▂▁▂▇█ |
 | 2 | <a href="https://github.com/fogrew"><img src="https://avatars.githubusercontent.com/u/484159?s=48" width="24" height="24" alt=""></a> [fogrew](https://github.com/fogrew)<br><sub>Andrew Gurylev</sub> | **+248%** | ▁▁▁▁▁▁▁▁▃▆█▃ |
@@ -222,9 +222,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/andrewtelnov"><img src="https://avatars.githubusercontent.com/u/5655108?s=48" width="24" height="24" alt=""></a> [andrewtelnov](https://github.com/andrewtelnov)<br><sub>Andrew</sub> | **371** | ▂▂▃▅▃▃▃▂▄▅█▆ |
 | 2 | <a href="https://github.com/demiurg906"><img src="https://avatars.githubusercontent.com/u/14974409?s=48" width="24" height="24" alt=""></a> [demiurg906](https://github.com/demiurg906)<br><sub>Dmitriy Novozhilov</sub> | **371** | ▂▄▃▇▃▇█▅▅▁█▄ |
@@ -290,7 +290,7 @@
 
 <details><summary>Limassol (27)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/FZambia"><img src="https://avatars.githubusercontent.com/u/1196565?s=48" width="24" height="24" alt=""></a> [FZambia](https://github.com/FZambia)<br><sub>Alexander Emelin</sub> | **842** | ▂▁▂▁▂▃▃▃█▇█▄ |
 | 2 | <a href="https://github.com/lisachenko"><img src="https://avatars.githubusercontent.com/u/640114?s=48" width="24" height="24" alt=""></a> [lisachenko](https://github.com/lisachenko)<br><sub>Alexander Lisachenko</sub> | **759** | ▂▁▁▃▂▂▁█▅▃▅▁ |
@@ -322,7 +322,7 @@
 
 <details><summary>Paphos (9)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/chromealex"><img src="https://avatars.githubusercontent.com/u/5654506?s=48" width="24" height="24" alt=""></a> [chromealex](https://github.com/chromealex)<br><sub>Alex Silaev</sub> | **776** | ▁▁▁▁▁▁▁▁▁▁█▄ |
 | 2 | <a href="https://github.com/framp"><img src="https://avatars.githubusercontent.com/u/611109?s=48" width="24" height="24" alt=""></a> [framp](https://github.com/framp)<br><sub>Federico Rampazzo</sub> | **633** | ▂▄▃▄▃▃▂▄▅▆█▂ |
@@ -338,7 +338,7 @@
 
 <details><summary>Nicosia (7)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/sakno"><img src="https://avatars.githubusercontent.com/u/1043452?s=48" width="24" height="24" alt=""></a> [sakno](https://github.com/sakno)<br><sub>Roman Sakno</sub> | **762** | ▅▅▃▂▄▂▄▄▄▄█▆ |
 | 2 | <a href="https://github.com/NicosNicolaou16"><img src="https://avatars.githubusercontent.com/u/59845938?s=48" width="24" height="24" alt=""></a> [NicosNicolaou16](https://github.com/NicosNicolaou16)<br><sub>Nicos Nicolaou</sub> | **732** | ▇▆▅▆▆▇▇▆█▇█▆ |

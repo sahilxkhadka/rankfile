@@ -4,9 +4,9 @@
 
 14 of the 18 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/adamchainz"><img src="https://avatars.githubusercontent.com/u/857609?s=48" width="24" height="24" alt=""></a> [adamchainz](https://github.com/adamchainz)<br><sub>Adam Johnson</sub> | **927** | 3,840 | 70d | +1% | 30 | 3,987 | 1 | ▃▄▄▆▃▅▅▇▆▅▆█ |
 | 2 | <a href="https://github.com/Th0rgal"><img src="https://avatars.githubusercontent.com/u/41830259?s=48" width="24" height="24" alt=""></a> [Th0rgal](https://github.com/Th0rgal)<br><sub>Thomas Marchand</sub> | **920** | 32,753 | 222d | 0% | 191 | 684 | 1,588 <sub>6.8%</sub> | ▂▄▅▂▂▃▃▄▅▇██ |
@@ -109,9 +109,9 @@
 | 99 <sub>▼5</sub> | <a href="https://github.com/EDGI9"><img src="https://avatars.githubusercontent.com/u/24766085?s=48" width="24" height="24" alt=""></a> [EDGI9](https://github.com/EDGI9)<br><sub>Edgar Dias</sub> | **116** | 0 | 0d | 0% | 0 | 554 | · | ▁█▃▁▁▁▁▁▁▁▁▆ |
 | 100 <sub>new</sub> | <a href="https://github.com/promag"><img src="https://avatars.githubusercontent.com/u/3534524?s=48" width="24" height="24" alt=""></a> [promag](https://github.com/promag)<br><sub>João Barbosa</sub> | **85** | 0 | 0d | 0% | 0 | 448 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/pirapira"><img src="https://avatars.githubusercontent.com/u/44281?s=48" width="24" height="24" alt=""></a> [pirapira](https://github.com/pirapira)<br><sub>Yoichi Hirai</sub> | **12,748 <sub>11.5%</sub>** | ▁▁▁▃▇█▃▃▇▆▄▂ |
 | 2 | <a href="https://github.com/Th0rgal"><img src="https://avatars.githubusercontent.com/u/41830259?s=48" width="24" height="24" alt=""></a> [Th0rgal](https://github.com/Th0rgal)<br><sub>Thomas Marchand</sub> | **1,588 <sub>6.8%</sub>** | ▂▄▅▂▂▃▃▄▅▇██ |
@@ -162,9 +162,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/daniel3303"><img src="https://avatars.githubusercontent.com/u/36623265?s=48" width="24" height="24" alt=""></a> [daniel3303](https://github.com/daniel3303)<br><sub>Daniel Oliveira</sub> | **365+d** | ▁▂▂▂▄█▂▂▂▃▃▃ |
 | 2 | <a href="https://github.com/nelsonic"><img src="https://avatars.githubusercontent.com/u/194400?s=48" width="24" height="24" alt=""></a> [nelsonic](https://github.com/nelsonic)<br><sub>Nelson</sub> | **365+d** | ▂█▅▅▄▅▆▅▆▃▅▆ |
@@ -194,9 +194,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/guithepc"><img src="https://avatars.githubusercontent.com/u/77997696?s=48" width="24" height="24" alt=""></a> [guithepc](https://github.com/guithepc)<br><sub>Guilherme Pessoa</sub> | **+241%** | ▂▂▂▂▂▁▁▂▂▄█▃ |
 | 2 | <a href="https://github.com/FanJups"><img src="https://avatars.githubusercontent.com/u/25267726?s=48" width="24" height="24" alt=""></a> [FanJups](https://github.com/FanJups)<br><sub>Fanon Jupkwo</sub> | **+234%** | ▁▁▁▁▁▁▁▃▂▃█▆ |
@@ -223,9 +223,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/nelsonic"><img src="https://avatars.githubusercontent.com/u/194400?s=48" width="24" height="24" alt=""></a> [nelsonic](https://github.com/nelsonic)<br><sub>Nelson</sub> | **1,880** | ▂█▅▅▄▅▆▅▆▃▅▆ |
 | 2 | <a href="https://github.com/DiogoRibeiro7"><img src="https://avatars.githubusercontent.com/u/15965640?s=48" width="24" height="24" alt=""></a> [DiogoRibeiro7](https://github.com/DiogoRibeiro7)<br><sub>Diogo Ribeiro</sub> | **875** | ▁▁▂▂▁▂▂▂█▄▄▄ |
@@ -291,7 +291,7 @@
 
 <details><summary>Lisbon (32)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/adamchainz"><img src="https://avatars.githubusercontent.com/u/857609?s=48" width="24" height="24" alt=""></a> [adamchainz](https://github.com/adamchainz)<br><sub>Adam Johnson</sub> | **927** | ▃▄▄▆▃▅▅▇▆▅▆█ |
 | 2 | <a href="https://github.com/Th0rgal"><img src="https://avatars.githubusercontent.com/u/41830259?s=48" width="24" height="24" alt=""></a> [Th0rgal](https://github.com/Th0rgal)<br><sub>Thomas Marchand</sub> | **920** | ▂▄▅▂▂▃▃▄▅▇██ |
@@ -323,7 +323,7 @@
 
 <details><summary>Porto (13)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Correia-jpv"><img src="https://avatars.githubusercontent.com/u/16155781?s=48" width="24" height="24" alt=""></a> [Correia-jpv](https://github.com/Correia-jpv)<br><sub>João Correia</sub> | **771** | ▅▆▅▆▅▆▅▄▅▅█▄ |
 | 2 | <a href="https://github.com/satazor"><img src="https://avatars.githubusercontent.com/u/1017236?s=48" width="24" height="24" alt=""></a> [satazor](https://github.com/satazor)<br><sub>André Cruz</sub> | **688** | ▁▂▂▂▁▁▂▂▂▃█▅ |

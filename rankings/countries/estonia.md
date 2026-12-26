@@ -4,9 +4,9 @@
 
 10 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=48" width="24" height="24" alt=""></a> [ersinkoc](https://github.com/ersinkoc)<br><sub>Ersin KOÇ</sub> | **942** | 56,177 | 317d | 0% | 387 | 1,307 | 12,916 <sub>15.4%</sub> | ▁▂▂▄▃▄▃▂▃▃█▇ |
 | 2 | <a href="https://github.com/andris9"><img src="https://avatars.githubusercontent.com/u/132242?s=48" width="24" height="24" alt=""></a> [andris9](https://github.com/andris9)<br><sub>Andris Reinman</sub> | **908** | 9,302 | 46d | +12% | 108 | 1,485 | 2,911 <sub>37.7%</sub> | ▂▂▂▁▁▂▂▂▃▆█▆ |
@@ -108,9 +108,9 @@
 | 98 | <a href="https://github.com/Emaasit"><img src="https://avatars.githubusercontent.com/u/7738216?s=48" width="24" height="24" alt=""></a> [Emaasit](https://github.com/Emaasit)<br><sub>Daniel Emaasit</sub> | **104** | 0 | 0d | 0% | 0 | 171 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 99 | <a href="https://github.com/EricMujjona"><img src="https://avatars.githubusercontent.com/u/130629472?s=48" width="24" height="24" alt=""></a> [EricMujjona](https://github.com/EricMujjona)<br><sub>Eric Mujjona</sub> | **83** | 0 | 0d | 0% | 0 | 139 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -144,9 +144,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=48" width="24" height="24" alt=""></a> [ersinkoc](https://github.com/ersinkoc)<br><sub>Ersin KOÇ</sub> | **12,916 <sub>15.4%</sub>** | ▁▂▂▄▃▄▃▂▃▃█▇ |
 | 2 | <a href="https://github.com/andris9"><img src="https://avatars.githubusercontent.com/u/132242?s=48" width="24" height="24" alt=""></a> [andris9](https://github.com/andris9)<br><sub>Andris Reinman</sub> | **2,911 <sub>37.7%</sub>** | ▂▂▂▁▁▂▂▂▃▆█▆ |
@@ -161,9 +161,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/bxcodec"><img src="https://avatars.githubusercontent.com/u/11002383?s=48" width="24" height="24" alt=""></a> [bxcodec](https://github.com/bxcodec)<br><sub>Iman Tumorang</sub> | **365+d** | ▁▁▁▁▁▂▁▁▁▁█▆ |
 | 2 | <a href="https://github.com/vvscode"><img src="https://avatars.githubusercontent.com/u/6904368?s=48" width="24" height="24" alt=""></a> [vvscode](https://github.com/vvscode)<br><sub>Vasiliy Vanchuk</sub> | **365+d** | █▄▄▃▂▃▃▃▃▂▃▃ |
@@ -193,9 +193,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/kuttim"><img src="https://avatars.githubusercontent.com/u/41844956?s=48" width="24" height="24" alt=""></a> [kuttim](https://github.com/kuttim)<br><sub>Mikk</sub> | **+351%** | ▁▁▁▁▁▁▁▁▂█▅▂ |
 | 2 | <a href="https://github.com/s4kibs4mi"><img src="https://avatars.githubusercontent.com/u/5650785?s=48" width="24" height="24" alt=""></a> [s4kibs4mi](https://github.com/s4kibs4mi)<br><sub>Sakib Sami</sub> | **+259%** | ▂▂▂▂▁▁▁▁▂▃█▅ |
@@ -225,9 +225,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/andrii-bodnar"><img src="https://avatars.githubusercontent.com/u/29282228?s=48" width="24" height="24" alt=""></a> [andrii-bodnar](https://github.com/andrii-bodnar)<br><sub>Andrii Bodnar</sub> | **1,005** | ▂▄▅▄▂▅▆▅▇▆██ |
 | 2 | <a href="https://github.com/kpavlov"><img src="https://avatars.githubusercontent.com/u/1517853?s=48" width="24" height="24" alt=""></a> [kpavlov](https://github.com/kpavlov)<br><sub>Konstantin Pavlov</sub> | **584** | ▃▄▄▄▃▄▅▄▅▄█▅ |
@@ -293,7 +293,7 @@
 
 <details><summary>Tallinn (70)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=48" width="24" height="24" alt=""></a> [ersinkoc](https://github.com/ersinkoc)<br><sub>Ersin KOÇ</sub> | **942** | ▁▂▂▄▃▄▃▂▃▃█▇ |
 | 2 | <a href="https://github.com/andris9"><img src="https://avatars.githubusercontent.com/u/132242?s=48" width="24" height="24" alt=""></a> [andris9](https://github.com/andris9)<br><sub>Andris Reinman</sub> | **908** | ▂▂▂▁▁▂▂▂▃▆█▆ |
@@ -325,7 +325,7 @@
 
 <details><summary>Tartu (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/egonelbre"><img src="https://avatars.githubusercontent.com/u/192964?s=48" width="24" height="24" alt=""></a> [egonelbre](https://github.com/egonelbre)<br><sub>Egon Elbre</sub> | **842** | ▁▂▂▃▁▁▁█▃▆▄▆ |
 | 2 | <a href="https://github.com/nene"><img src="https://avatars.githubusercontent.com/u/118201?s=48" width="24" height="24" alt=""></a> [nene](https://github.com/nene)<br><sub>Rene Saarsoo</sub> | **727** | ▄▅▆▇█▇▆▄▆▅█▃ |

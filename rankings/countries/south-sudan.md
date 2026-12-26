@@ -4,9 +4,9 @@
 
 3 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/Maiz27"><img src="https://avatars.githubusercontent.com/u/91534137?s=48" width="24" height="24" alt=""></a> [Maiz27](https://github.com/Maiz27)<br><sub>Maged Faiz</sub> | **671** | 1,348 | 0d | +5% | 3 | 443 | 415 <sub>35.6%</sub> | ▂▁▁▁▂▃▁▂▅█▁▁ |
 | 2 | <a href="https://github.com/Agaba-derrick"><img src="https://avatars.githubusercontent.com/u/79217378?s=48" width="24" height="24" alt=""></a> [Agaba-derrick](https://github.com/Agaba-derrick)<br><sub>Agaba Derrick </sub> | **578** | 528 | 0d | +32% | 57 | 34 | 0 | ▂█▅▄▄▄▃▂▄▂▆▃ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/Tabandenis"><img src="https://avatars.githubusercontent.com/u/62059466?s=48" width="24" height="24" alt=""></a> [Tabandenis](https://github.com/Tabandenis)<br><sub>Taban Denis Tabbi</sub> | **15** | 0 | 0d | 0% | 0 | 2 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/Zeko970"><img src="https://avatars.githubusercontent.com/u/63145452?s=48" width="24" height="24" alt=""></a> [Zeko970](https://github.com/Zeko970)<br><sub>zeko970</sub> | **15** | 0 | 0d | 0% | 0 | 2 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Maiz27"><img src="https://avatars.githubusercontent.com/u/91534137?s=48" width="24" height="24" alt=""></a> [Maiz27](https://github.com/Maiz27)<br><sub>Maged Faiz</sub> | **415 <sub>35.6%</sub>** | ▂▁▁▁▂▃▁▂▅█▁▁ |
 | 2 | <a href="https://github.com/stephen-morlex"><img src="https://avatars.githubusercontent.com/u/27579780?s=48" width="24" height="24" alt=""></a> [stephen-morlex](https://github.com/stephen-morlex)<br><sub>Stephen Victor</sub> | **238 <sub>55.6%</sub>** | ▁▁▁▁▁▁▁▁█▅▂▂ |
@@ -155,26 +155,26 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jjohnernest212-oss"><img src="https://avatars.githubusercontent.com/u/228039385?s=48" width="24" height="24" alt=""></a> [jjohnernest212-oss](https://github.com/jjohnernest212-oss)<br><sub>plenty-just-a-tecH</sub> | **1d** | ▁▃▁▁▁▁▁▁▁█▆▂ |
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/stephen-morlex"><img src="https://avatars.githubusercontent.com/u/27579780?s=48" width="24" height="24" alt=""></a> [stephen-morlex](https://github.com/stephen-morlex)<br><sub>Stephen Victor</sub> | **+149%** | ▁▁▁▁▁▁▁▁█▅▂▂ |
 | 2 | <a href="https://github.com/Maiz27"><img src="https://avatars.githubusercontent.com/u/91534137?s=48" width="24" height="24" alt=""></a> [Maiz27](https://github.com/Maiz27)<br><sub>Maged Faiz</sub> | **+5%** | ▂▁▁▁▂▃▁▂▅█▁▁ |
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Agaba-derrick"><img src="https://avatars.githubusercontent.com/u/79217378?s=48" width="24" height="24" alt=""></a> [Agaba-derrick](https://github.com/Agaba-derrick)<br><sub>Agaba Derrick </sub> | **57** | ▂█▅▄▄▄▃▂▄▂▆▃ |
 | 2 | <a href="https://github.com/puoch1of1"><img src="https://avatars.githubusercontent.com/u/136756243?s=48" width="24" height="24" alt=""></a> [puoch1of1](https://github.com/puoch1of1)<br><sub>Puoch Mabor Makuei </sub> | **4** | ▂▆█▆▁▁▁▁▁▁▁▁ |
@@ -221,7 +221,7 @@
 
 <details><summary>Juba (68)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Maiz27"><img src="https://avatars.githubusercontent.com/u/91534137?s=48" width="24" height="24" alt=""></a> [Maiz27](https://github.com/Maiz27)<br><sub>Maged Faiz</sub> | **671** | ▂▁▁▁▂▃▁▂▅█▁▁ |
 | 2 | <a href="https://github.com/Agaba-derrick"><img src="https://avatars.githubusercontent.com/u/79217378?s=48" width="24" height="24" alt=""></a> [Agaba-derrick](https://github.com/Agaba-derrick)<br><sub>Agaba Derrick </sub> | **578** | ▂█▅▄▄▄▃▂▄▂▆▃ |

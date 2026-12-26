@@ -5,20 +5,25 @@ import { claudeCommits, claudeShare, streakDays } from '../lib/metrics';
 import { Face } from './Face';
 
 const ROUNDS: [string, (u: User) => number, ((n: number) => string)?][] = [
-  ['Wander Score', (u) => u.score], ['Contributions', (u) => u.contributions], ['Active days', (u) => u.activeDays], ['Current streak', (u) => u.streak, streakDays],
-  ['Momentum', (u) => u.momentum, signed], ['Code reviews', (u) => u.reviews], ['Stars', (u) => u.stars], ['Followers', (u) => u.followers],
+  ['Overall score', (u) => u.score], ['Contributions', (u) => u.contributions], ['Active days', (u) => u.activeDays], ['Current streak', (u) => u.streak, streakDays],
+  ['Change in 13 weeks', (u) => u.momentum, signed], ['Code reviews', (u) => u.reviews], ['Stars', (u) => u.stars], ['Followers', (u) => u.followers],
 ];
 
 const claudeCell = (u: User) => (!u.claude ? 'Not checked' : claudeShare(u) === null ? 'Unclear' : num(claudeCommits(u)));
 
-export function DuelBars({ a, b }: { a: User; b: User }) {
+/** `change` puts a button under each person to swap them for someone else. */
+export function DuelBars({ a, b, change }: { a: User; b: User; change?: (side: 'a' | 'b') => void }) {
   const wins = (x: User, y: User) => ROUNDS.filter(([, of]) => of(x) > of(y)).length;
-  const corner = (u: User, w: number, side: string) => (
-    <Link to={`/dev/${u.country}/${u.login}`} className={`corner ${side}`}><Face key={u.login} id={u.id} login={u.login} size={92} /><b>{u.login}</b><span>{w} of {ROUNDS.length} rounds</span></Link>
+  const corner = (u: User, w: number, side: 'a' | 'b') => (
+    <div className={`corner ${side}`}>
+      <Link to={`/dev/${u.country}/${u.login}`}><Face key={u.login} id={u.id} login={u.login} size={92} /><b>{u.login}</b></Link>
+      <span>Ahead in {w} of {ROUNDS.length}</span>
+      {change && <button className="button quiet" onClick={() => change(side)} aria-label={`Change ${u.login}`}>Change</button>}
+    </div>
   );
   return (
     <div className="duel">
-      <div className="corners">{corner(a, wins(a, b), 'left')}<span className="versus" aria-hidden="true">vs</span>{corner(b, wins(b, a), 'right')}</div>
+      <div className="corners">{corner(a, wins(a, b), 'a')}<span className="versus" aria-hidden="true">vs</span>{corner(b, wins(b, a), 'b')}</div>
       <table>
         <caption className="sr">{a.login} against {b.login}</caption>
         <tbody>

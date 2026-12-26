@@ -4,9 +4,9 @@
 
 6 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/web-padawan"><img src="https://avatars.githubusercontent.com/u/10589913?s=48" width="24" height="24" alt=""></a> [web-padawan](https://github.com/web-padawan)<br><sub>Serhii Kulykov</sub> | **904** | 6,174 | 1d | +9% | 2,197 | 495 | 339 <sub>17.5%</sub> | ▃▃▄▃▄▄▄▄▆▆█▅ |
 | 2 | <a href="https://github.com/Latand"><img src="https://avatars.githubusercontent.com/u/36363097?s=48" width="24" height="24" alt=""></a> [Latand](https://github.com/Latand)<br><sub>Kostiantyn Kriuchkov</sub> | **897** | 8,951 | 341d | 0% | 9 | 735 | 3,065 <sub>33.6%</sub> | ▂▃▂▃▃▃█▄█▆▅▆ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/lgtome"><img src="https://avatars.githubusercontent.com/u/73399949?s=48" width="24" height="24" alt=""></a> [lgtome](https://github.com/lgtome)<br><sub>Denys</sub> | **119** | 0 | 0d | 0% | 0 | 675 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/2rv"><img src="https://avatars.githubusercontent.com/u/38906421?s=48" width="24" height="24" alt=""></a> [2rv](https://github.com/2rv)<br><sub>Turaiev Kyrylo</sub> | **102** | 0 | 0d | 0% | 0 | 528 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/LyoSU"><img src="https://avatars.githubusercontent.com/u/37080625?s=48" width="24" height="24" alt=""></a> [LyoSU](https://github.com/LyoSU)<br><sub>Yuri Ly</sub> | **4,488 <sub>81.1%</sub>** | ▂▄▃▃▃▄▃▃▅█▄▃ |
 | 2 | <a href="https://github.com/Latand"><img src="https://avatars.githubusercontent.com/u/36363097?s=48" width="24" height="24" alt=""></a> [Latand](https://github.com/Latand)<br><sub>Kostiantyn Kriuchkov</sub> | **3,065 <sub>33.6%</sub>** | ▂▃▂▃▃▃█▄█▆▅▆ |
@@ -156,9 +156,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Latand"><img src="https://avatars.githubusercontent.com/u/36363097?s=48" width="24" height="24" alt=""></a> [Latand](https://github.com/Latand)<br><sub>Kostiantyn Kriuchkov</sub> | **341d** | ▂▃▂▃▃▃█▄█▆▅▆ |
 | 2 | <a href="https://github.com/AChep"><img src="https://avatars.githubusercontent.com/u/990982?s=48" width="24" height="24" alt=""></a> [AChep](https://github.com/AChep)<br><sub>Artem Chepurnyi</sub> | **98d** | ▃██▆▄▄▅▃▆▇▆▆ |
@@ -188,9 +188,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/SergeyPirogov"><img src="https://avatars.githubusercontent.com/u/4622856?s=48" width="24" height="24" alt=""></a> [SergeyPirogov](https://github.com/SergeyPirogov)<br><sub>Serhii Pirohov</sub> | **+451%** | ▁▁▁▁▁▁▁▁▁▂█▂ |
 | 2 | <a href="https://github.com/Tyrrrz"><img src="https://avatars.githubusercontent.com/u/1935960?s=48" width="24" height="24" alt=""></a> [Tyrrrz](https://github.com/Tyrrrz)<br><sub>Oleksii Holub</sub> | **+162%** | ▁▁▄█▂▃▂▂▂▃▆▃ |
@@ -220,9 +220,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/web-padawan"><img src="https://avatars.githubusercontent.com/u/10589913?s=48" width="24" height="24" alt=""></a> [web-padawan](https://github.com/web-padawan)<br><sub>Serhii Kulykov</sub> | **2,197** | ▃▃▄▃▄▄▄▄▆▆█▅ |
 | 2 | <a href="https://github.com/webknjaz"><img src="https://avatars.githubusercontent.com/u/578543?s=48" width="24" height="24" alt=""></a> [webknjaz](https://github.com/webknjaz)<br><sub>🇺🇦 Sviatoslav Sydorenko &#40;Святослав Сидоренко&#41;</sub> | **788** | ▁▃▃▂▂▃▂▄▃▄█▂ |
@@ -288,7 +288,7 @@
 
 <details><summary>Kyiv (32)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mourner"><img src="https://avatars.githubusercontent.com/u/25395?s=48" width="24" height="24" alt=""></a> [mourner](https://github.com/mourner)<br><sub>Volodymyr Agafonkin</sub> | **891** | ▁▁▁▄▃▆▄▂▃▅█▄ |
 | 2 | <a href="https://github.com/tshemsedinov"><img src="https://avatars.githubusercontent.com/u/4405297?s=48" width="24" height="24" alt=""></a> [tshemsedinov](https://github.com/tshemsedinov)<br><sub>Timur Shemsedinov</sub> | **870** | ▃▃▄▄▂▂▃▇▆▆█▄ |
@@ -320,7 +320,7 @@
 
 <details><summary>Kharkiv (7)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/echasnovski"><img src="https://avatars.githubusercontent.com/u/24854248?s=48" width="24" height="24" alt=""></a> [echasnovski](https://github.com/echasnovski)<br><sub>Evgeni Chasnovski</sub> | **814** | ▄▆▄▇▆█▅▃▅▇█▃ |
 | 2 | <a href="https://github.com/frol"><img src="https://avatars.githubusercontent.com/u/304265?s=48" width="24" height="24" alt=""></a> [frol](https://github.com/frol)<br><sub>Vlad Frolov</sub> | **811** | ▆▆█▄▅█▇▅▅▂▆▅ |

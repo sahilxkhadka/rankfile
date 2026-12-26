@@ -4,9 +4,9 @@
 
 12 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/steipete"><img src="https://avatars.githubusercontent.com/u/58493?s=48" width="24" height="24" alt=""></a> [steipete](https://github.com/steipete)<br><sub>Peter Steinberger</sub> | **1000** | 112,663 | 179d | 0% | 647 | 53,955 | unclear | ▅▄▄▇█▄▅▄█▅▂▁ |
 | 2 | <a href="https://github.com/kentcdodds"><img src="https://avatars.githubusercontent.com/u/1500684?s=48" width="24" height="24" alt=""></a> [kentcdodds](https://github.com/kentcdodds)<br><sub>Kent C. Dodds</sub> | **990** | 13,047 | 201d | 0% | 99 | 36,297 | 31 <sub>0.2%</sub> | ▃▅▃▃▂▃▄▇▆█▆▄ |
@@ -108,9 +108,9 @@
 | 98 | <a href="https://github.com/cumsoft"><img src="https://avatars.githubusercontent.com/u/97250816?s=48" width="24" height="24" alt=""></a> [cumsoft](https://github.com/cumsoft) | **189** | 0 | 0d | 0% | 0 | 18,535 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 99 | <a href="https://github.com/bot50"><img src="https://avatars.githubusercontent.com/u/20504399?s=48" width="24" height="24" alt=""></a> [bot50](https://github.com/bot50)<br><sub>CS50 Bot</sub> | **133** | 0 | 0d | 0% | 0 | 14,482 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -144,9 +144,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/wesm"><img src="https://avatars.githubusercontent.com/u/329591?s=48" width="24" height="24" alt=""></a> [wesm](https://github.com/wesm)<br><sub>Wes McKinney</sub> | **3,776 <sub>41.7%</sub>** | ▂▃▂▂▂▂▃▃▂▃▃█ |
 | 2 | <a href="https://github.com/simonw"><img src="https://avatars.githubusercontent.com/u/9599?s=48" width="24" height="24" alt=""></a> [simonw](https://github.com/simonw)<br><sub>Simon Willison</sub> | **3,219 <sub>31.3%</sub>** | ▂▃▂▃▃█▃▂▃▂▅▃ |
@@ -158,9 +158,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mitchellh"><img src="https://avatars.githubusercontent.com/u/1299?s=48" width="24" height="24" alt=""></a> [mitchellh](https://github.com/mitchellh)<br><sub>Mitchell Hashimoto</sub> | **365+d** | ▂▃▄▄▂▄▃▄█▄▅▅ |
 | 2 | <a href="https://github.com/hadley"><img src="https://avatars.githubusercontent.com/u/4196?s=48" width="24" height="24" alt=""></a> [hadley](https://github.com/hadley)<br><sub>Hadley Wickham</sub> | **365+d** | ▅▄▆▅▄█▆▆▆▆▆▇ |
@@ -190,9 +190,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/acdlite"><img src="https://avatars.githubusercontent.com/u/3624098?s=48" width="24" height="24" alt=""></a> [acdlite](https://github.com/acdlite)<br><sub>Andrew Clark</sub> | **+272%** | ▁▁▁▁▁▁▁▁▁▆█▄ |
 | 2 | <a href="https://github.com/geerlingguy"><img src="https://avatars.githubusercontent.com/u/481677?s=48" width="24" height="24" alt=""></a> [geerlingguy](https://github.com/geerlingguy)<br><sub>Jeff Geerling</sub> | **+197%** | ▂▁▂▂▁▁▁▁▂▂▄█ |
@@ -222,9 +222,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/davidfowl"><img src="https://avatars.githubusercontent.com/u/95136?s=48" width="24" height="24" alt=""></a> [davidfowl](https://github.com/davidfowl)<br><sub>David Fowler</sub> | **849** | ▂▂▁▁▂▂▁▁▁▃█▄ |
 | 2 | <a href="https://github.com/ChrisTitusTech"><img src="https://avatars.githubusercontent.com/u/7896101?s=48" width="24" height="24" alt=""></a> [ChrisTitusTech](https://github.com/ChrisTitusTech)<br><sub>Chris Titus</sub> | **819** | ▂▂▂▃▂▃▃▃▄▃█▅ |
@@ -290,7 +290,7 @@
 
 <details><summary>San Francisco (23)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/steipete"><img src="https://avatars.githubusercontent.com/u/58493?s=48" width="24" height="24" alt=""></a> [steipete](https://github.com/steipete)<br><sub>Peter Steinberger</sub> | **1,000** | ▅▄▄▇█▄▅▄█▅▂▁ |
 | 2 | <a href="https://github.com/garrytan"><img src="https://avatars.githubusercontent.com/u/19957?s=48" width="24" height="24" alt=""></a> [garrytan](https://github.com/garrytan)<br><sub>Garry Tan</sub> | **985** | ▁▁▁▁▁▁▁▁▁▅█▄ |
@@ -320,7 +320,7 @@
 
 <details><summary>California (11)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/simonw"><img src="https://avatars.githubusercontent.com/u/9599?s=48" width="24" height="24" alt=""></a> [simonw](https://github.com/simonw)<br><sub>Simon Willison</sub> | **977** | ▂▃▂▃▃█▃▂▃▂▅▃ |
 | 2 | <a href="https://github.com/addyosmani"><img src="https://avatars.githubusercontent.com/u/110953?s=48" width="24" height="24" alt=""></a> [addyosmani](https://github.com/addyosmani)<br><sub>Addy Osmani</sub> | **926** | █▆▅▇▃▆▅▆▄▃▃▃ |
@@ -338,7 +338,7 @@
 
 <details><summary>New York (8)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/buckyroberts"><img src="https://avatars.githubusercontent.com/u/8547538?s=48" width="24" height="24" alt=""></a> [buckyroberts](https://github.com/buckyroberts)<br><sub>Bucky Roberts</sub> | **875** | ▃▅▄▄▃▄▃▃▅▇▇█ |
 | 2 | <a href="https://github.com/acdlite"><img src="https://avatars.githubusercontent.com/u/3624098?s=48" width="24" height="24" alt=""></a> [acdlite](https://github.com/acdlite)<br><sub>Andrew Clark</sub> | **867** | ▁▁▁▁▁▁▁▁▁▆█▄ |
@@ -353,7 +353,7 @@
 
 <details><summary>Portland (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mattt"><img src="https://avatars.githubusercontent.com/u/7659?s=48" width="24" height="24" alt=""></a> [mattt](https://github.com/mattt)<br><sub>Mattt</sub> | **948** | ▁▁▁▁▁▁▁▂▂▄█▇ |
 | 2 | <a href="https://github.com/wycats"><img src="https://avatars.githubusercontent.com/u/4?s=48" width="24" height="24" alt=""></a> [wycats](https://github.com/wycats)<br><sub>Yehuda Katz</sub> | **937** | ▁▁▁▂▂█▂▁▁▁▁▂ |
@@ -364,7 +364,7 @@
 
 <details><summary>Seattle (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/bradfitz"><img src="https://avatars.githubusercontent.com/u/2621?s=48" width="24" height="24" alt=""></a> [bradfitz](https://github.com/bradfitz)<br><sub>Brad Fitzpatrick</sub> | **943** | ▂▃▅▅▃▅▅▄█▇▇█ |
 | 2 | <a href="https://github.com/vczh"><img src="https://avatars.githubusercontent.com/u/773569?s=48" width="24" height="24" alt=""></a> [vczh](https://github.com/vczh) | **831** | ▄▆▄▄▅▅▅▄▇▅█▅ |
@@ -375,7 +375,7 @@
 
 <details><summary>Los Angeles (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mitchellh"><img src="https://avatars.githubusercontent.com/u/1299?s=48" width="24" height="24" alt=""></a> [mitchellh](https://github.com/mitchellh)<br><sub>Mitchell Hashimoto</sub> | **968** | ▂▃▄▄▂▄▃▄█▄▅▅ |
 | 2 | <a href="https://github.com/samyk"><img src="https://avatars.githubusercontent.com/u/411832?s=48" width="24" height="24" alt=""></a> [samyk](https://github.com/samyk)<br><sub>samy kamkar</sub> | **618** | ▁▂▁▁▁▆▆█▃▂▂▂ |

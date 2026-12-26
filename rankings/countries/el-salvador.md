@@ -4,9 +4,9 @@
 
 7 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/KevLehman"><img src="https://avatars.githubusercontent.com/u/11577696?s=48" width="24" height="24" alt=""></a> [KevLehman](https://github.com/KevLehman)<br><sub>Kevin Aleman</sub> | **794** | 1,693 | 6d | +56% | 577 | 90 | 20 <sub>1.5%</sub> | ▂▃▃▄▃▆▆▃▃▄█▆ |
 | 2 | <a href="https://github.com/phanen"><img src="https://avatars.githubusercontent.com/u/91544758?s=48" width="24" height="24" alt=""></a> [phanen](https://github.com/phanen)<br><sub>phanium</sub> | **768** | 2,401 | 0d | -92% | 8 | 35 | 0 | ▂▂▁▂▂▄▅██▁▁▁ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/jaimemejia"><img src="https://avatars.githubusercontent.com/u/29157910?s=48" width="24" height="24" alt=""></a> [jaimemejia](https://github.com/jaimemejia)<br><sub>Jaime Mejía</sub> | **52** | 0 | 0d | 0% | 0 | 41 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/hbanchong"><img src="https://avatars.githubusercontent.com/u/37353324?s=48" width="24" height="24" alt=""></a> [hbanchong](https://github.com/hbanchong)<br><sub>Henry Banchón</sub> | **49** | 0 | 0d | 0% | 0 | 34 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/MarvinQuevedo"><img src="https://avatars.githubusercontent.com/u/28677010?s=48" width="24" height="24" alt=""></a> [MarvinQuevedo](https://github.com/MarvinQuevedo)<br><sub>Marvin Quevedo</sub> | **288 <sub>51.9%</sub>** | ▁▁▁▂▂▂▂▂██▅▄ |
 | 2 | <a href="https://github.com/beihaili"><img src="https://avatars.githubusercontent.com/u/90946134?s=48" width="24" height="24" alt=""></a> [beihaili](https://github.com/beihaili)<br><sub>bhbtc1337</sub> | **239 <sub>39.6%</sub>** | ▂▂▄█▇▂▂▃▄▄▂█ |
@@ -159,9 +159,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/heycesar"><img src="https://avatars.githubusercontent.com/u/12446271?s=48" width="24" height="24" alt=""></a> [heycesar](https://github.com/heycesar)<br><sub>César A. Ramírez</sub> | **152d** | ▁▁▂▁▁▅▅▄▅▅█▆ |
 | 2 | <a href="https://github.com/LemonMantis5571"><img src="https://avatars.githubusercontent.com/u/85099589?s=48" width="24" height="24" alt=""></a> [LemonMantis5571](https://github.com/LemonMantis5571)<br><sub>Leonel Guerrero</sub> | **54d** | ▂▃▃▂▂▂▂█▄▃▅▆ |
@@ -191,9 +191,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/JosueGalRe"><img src="https://avatars.githubusercontent.com/u/6238927?s=48" width="24" height="24" alt=""></a> [JosueGalRe](https://github.com/JosueGalRe)<br><sub>Bryan Galdámez</sub> | **+335%** | ▁▁▁▁▅▄▁▅▃▃█▇ |
 | 2 | <a href="https://github.com/YonaZakkart"><img src="https://avatars.githubusercontent.com/u/181676310?s=48" width="24" height="24" alt=""></a> [YonaZakkart](https://github.com/YonaZakkart)<br><sub>Yonathan Sánchez</sub> | **+286%** | ▁▁▁▁▁▁▁▂▂▂█▇ |
@@ -215,9 +215,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/KevLehman"><img src="https://avatars.githubusercontent.com/u/11577696?s=48" width="24" height="24" alt=""></a> [KevLehman](https://github.com/KevLehman)<br><sub>Kevin Aleman</sub> | **577** | ▂▃▃▄▃▆▆▃▃▄█▆ |
 | 2 | <a href="https://github.com/YonaZakkart"><img src="https://avatars.githubusercontent.com/u/181676310?s=48" width="24" height="24" alt=""></a> [YonaZakkart](https://github.com/YonaZakkart)<br><sub>Yonathan Sánchez</sub> | **33** | ▁▁▁▁▁▁▁▂▂▂█▇ |

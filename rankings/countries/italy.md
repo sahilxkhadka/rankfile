@@ -4,9 +4,9 @@
 
 13 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/mcollina"><img src="https://avatars.githubusercontent.com/u/52195?s=48" width="24" height="24" alt=""></a> [mcollina](https://github.com/mcollina)<br><sub>Matteo Collina</sub> | **962** | 7,888 | 363d | +3% | 2,623 | 11,524 | 679 <sub>11.8%</sub> | ▃▆▄▄▃▄▆▄▆▅██ |
 | 2 | <a href="https://github.com/mudler"><img src="https://avatars.githubusercontent.com/u/2420543?s=48" width="24" height="24" alt=""></a> [mudler](https://github.com/mudler)<br><sub>Ettore Di Giacinto</sub> | **959** | 17,793 | 304d | 0% | 997 | 2,691 | 2,149 <sub>8.1%</sub> | ▂▂▂▂▂▄▅▆█▄▇▆ |
@@ -111,9 +111,9 @@
 | 101 | <a href="https://github.com/clone95"><img src="https://avatars.githubusercontent.com/u/42007246?s=48" width="24" height="24" alt=""></a> [clone95](https://github.com/clone95)<br><sub>Giacomo Ciarlini</sub> | **120** | 0 | 0d | 0% | 0 | 761 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 102 | <a href="https://github.com/elek80s"><img src="https://avatars.githubusercontent.com/u/216082151?s=48" width="24" height="24" alt=""></a> [elek80s](https://github.com/elek80s) | **111** | 0 | 0d | 0% | 0 | 753 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -147,9 +147,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mudler"><img src="https://avatars.githubusercontent.com/u/2420543?s=48" width="24" height="24" alt=""></a> [mudler](https://github.com/mudler)<br><sub>Ettore Di Giacinto</sub> | **2,149 <sub>8.1%</sub>** | ▂▂▂▂▂▄▅▆█▄▇▆ |
 | 2 | <a href="https://github.com/feder-cr"><img src="https://avatars.githubusercontent.com/u/85809106?s=48" width="24" height="24" alt=""></a> [feder-cr](https://github.com/feder-cr)<br><sub>Federico Elia</sub> | **1,927 <sub>10.2%</sub>** | ▁▁▁▁▁▁▁▂▂▃▃█ |
@@ -165,9 +165,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/edoardottt"><img src="https://avatars.githubusercontent.com/u/35783570?s=48" width="24" height="24" alt=""></a> [edoardottt](https://github.com/edoardottt)<br><sub>Edoardo Ottavianelli</sub> | **365+d** | ▄█▄█▅▆▃▃▅▇▇█ |
 | 2 | <a href="https://github.com/somekindofwallflower"><img src="https://avatars.githubusercontent.com/u/90985750?s=48" width="24" height="24" alt=""></a> [somekindofwallflower](https://github.com/somekindofwallflower)<br><sub>Mbarsila Kadiu</sub> | **365+d** | ▄▅█▅▄▅▄▄▅▄▅▃ |
@@ -197,9 +197,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/paolosalvatori"><img src="https://avatars.githubusercontent.com/u/1658419?s=48" width="24" height="24" alt=""></a> [paolosalvatori](https://github.com/paolosalvatori)<br><sub>Paolo Salvatori</sub> | **+182%** | ▁▂▂▃▃▃▂▃▃▅█▇ |
 | 2 | <a href="https://github.com/Rinnegatamante"><img src="https://avatars.githubusercontent.com/u/9152710?s=48" width="24" height="24" alt=""></a> [Rinnegatamante](https://github.com/Rinnegatamante)<br><sub>Alessio Tosto</sub> | **+145%** | ▃▂▂▂▃▃▂▂▃▄█▅ |
@@ -229,9 +229,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mcollina"><img src="https://avatars.githubusercontent.com/u/52195?s=48" width="24" height="24" alt=""></a> [mcollina](https://github.com/mcollina)<br><sub>Matteo Collina</sub> | **2,623** | ▃▆▄▄▃▄▆▄▆▅██ |
 | 2 | <a href="https://github.com/mudler"><img src="https://avatars.githubusercontent.com/u/2420543?s=48" width="24" height="24" alt=""></a> [mudler](https://github.com/mudler)<br><sub>Ettore Di Giacinto</sub> | **997** | ▂▂▂▂▂▄▅▆█▄▇▆ |
@@ -297,7 +297,7 @@
 
 <details><summary>Milan (11)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/WebReflection"><img src="https://avatars.githubusercontent.com/u/85749?s=48" width="24" height="24" alt=""></a> [WebReflection](https://github.com/WebReflection)<br><sub>Andrea Giammarchi</sub> | **892** | ▁▄▃▃▄▄▂▃▅▆█▃ |
 | 2 | <a href="https://github.com/gcanti"><img src="https://avatars.githubusercontent.com/u/878912?s=48" width="24" height="24" alt=""></a> [gcanti](https://github.com/gcanti)<br><sub>Giulio Canti</sub> | **878** | ▄█▆▆▄▇▅▅▅▄▃▂ |
@@ -315,7 +315,7 @@
 
 <details><summary>Rome (10)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/LukeMathWalker"><img src="https://avatars.githubusercontent.com/u/20745048?s=48" width="24" height="24" alt=""></a> [LukeMathWalker](https://github.com/LukeMathWalker)<br><sub>Luca Palmieri</sub> | **901** | ▁▂▄▂▃▂▃▅▄▅▄█ |
 | 2 | <a href="https://github.com/FiloSottile"><img src="https://avatars.githubusercontent.com/u/1225294?s=48" width="24" height="24" alt=""></a> [FiloSottile](https://github.com/FiloSottile)<br><sub>Filippo Valsorda</sub> | **879** | ▆▅▅▅▄▄▄▅▅▄▆█ |
@@ -332,7 +332,7 @@
 
 <details><summary>Bologna (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/JonnyBanana"><img src="https://avatars.githubusercontent.com/u/25494368?s=48" width="24" height="24" alt=""></a> [JonnyBanana](https://github.com/JonnyBanana)<br><sub>Jonny Banana</sub> | **286** | ▁▁▂█▁▁▁▁▁▁▁▁ |
 | 2 | <a href="https://github.com/HosseinJafari2001"><img src="https://avatars.githubusercontent.com/u/70998598?s=48" width="24" height="24" alt=""></a> [HosseinJafari2001](https://github.com/HosseinJafari2001)<br><sub>Hossein jafari</sub> | **183** | ▁▁▁▁▁▁▁▁▁▁▁█ |

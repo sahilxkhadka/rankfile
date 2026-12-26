@@ -4,9 +4,9 @@
 
 6 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/Vette1123"><img src="https://avatars.githubusercontent.com/u/26345237?s=48" width="24" height="24" alt=""></a> [Vette1123](https://github.com/Vette1123)<br><sub>Mohamed Gado</sub> | **832** | 7,998 | 251d | 0% | 0 | 144 | 278 <sub>3.4%</sub> | ▁▁▁▁▁▂▃▃▄▄█▇ |
 | 2 | <a href="https://github.com/sja-thedude"><img src="https://avatars.githubusercontent.com/u/70269507?s=48" width="24" height="24" alt=""></a> [sja-thedude](https://github.com/sja-thedude)<br><sub>Syeda Juveria Afreen</sub> | **784** | 1,978 | 63d | +169% | 1 | 183 | 54 <sub>10.1%</sub> | ▁▁▂▂▂▂▁▁▂▂██ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/Yomna-J"><img src="https://avatars.githubusercontent.com/u/61107570?s=48" width="24" height="24" alt=""></a> [Yomna-J](https://github.com/Yomna-J)<br><sub>Youmna Jaza</sub> | **97** | 0 | 0d | 0% | 0 | 135 | · | ▁▁█▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/amnashanwar"><img src="https://avatars.githubusercontent.com/u/31182732?s=48" width="24" height="24" alt=""></a> [amnashanwar](https://github.com/amnashanwar)<br><sub>Amnash Anwar</sub> | **88** | 1 | 0d | -6% | 0 | 126 | · | ▁▁▁▁▁▁▁█▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/devmsh"><img src="https://avatars.githubusercontent.com/u/9499808?s=48" width="24" height="24" alt=""></a> [devmsh](https://github.com/devmsh)<br><sub>Mohammed S Shurrab</sub> | **618 <sub>80.6%</sub>** | ▁▁▁▂▂▄▂▁▄█▆▃ |
 | 2 | <a href="https://github.com/Vette1123"><img src="https://avatars.githubusercontent.com/u/26345237?s=48" width="24" height="24" alt=""></a> [Vette1123](https://github.com/Vette1123)<br><sub>Mohamed Gado</sub> | **278 <sub>3.4%</sub>** | ▁▁▁▁▁▂▃▃▄▄█▇ |
@@ -157,9 +157,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Vette1123"><img src="https://avatars.githubusercontent.com/u/26345237?s=48" width="24" height="24" alt=""></a> [Vette1123](https://github.com/Vette1123)<br><sub>Mohamed Gado</sub> | **251d** | ▁▁▁▁▁▂▃▃▄▄█▇ |
 | 2 | <a href="https://github.com/salkhwlani"><img src="https://avatars.githubusercontent.com/u/10876587?s=48" width="24" height="24" alt=""></a> [salkhwlani](https://github.com/salkhwlani)<br><sub>Salah Alkhwlani</sub> | **132d** | ▁▃▂▂▃▄▂▅█▆▆▃ |
@@ -189,9 +189,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Eng-Fouad"><img src="https://avatars.githubusercontent.com/u/1194488?s=48" width="24" height="24" alt=""></a> [Eng-Fouad](https://github.com/Eng-Fouad)<br><sub>Fouad Almalki</sub> | **+288%** | ▁▁▁▁▁▁▁▂▃▄█▇ |
 | 2 | <a href="https://github.com/anqorithm"><img src="https://avatars.githubusercontent.com/u/61029571?s=48" width="24" height="24" alt=""></a> [anqorithm](https://github.com/anqorithm)<br><sub>Abdullah Alqahtani </sub> | **+181%** | ▁▁▁▁▁▁▁▁▁▂█▆ |
@@ -211,9 +211,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mo9a7i"><img src="https://avatars.githubusercontent.com/u/1753262?s=48" width="24" height="24" alt=""></a> [mo9a7i](https://github.com/mo9a7i)<br><sub>Mohannad Faihan Otaibi</sub> | **2,343** | ▄▇█▂▁▁▁▁▁▇▁▁ |
 | 2 | <a href="https://github.com/orangci"><img src="https://avatars.githubusercontent.com/u/90866414?s=48" width="24" height="24" alt=""></a> [orangci](https://github.com/orangci) | **255** | ▁▁▅▆▅▃▂▃▂█▃▃ |
@@ -276,7 +276,7 @@
 
 <details><summary>Riyadh (45)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/orangci"><img src="https://avatars.githubusercontent.com/u/90866414?s=48" width="24" height="24" alt=""></a> [orangci](https://github.com/orangci) | **780** | ▁▁▅▆▅▃▂▃▂█▃▃ |
 | 2 | <a href="https://github.com/FarisHijazi"><img src="https://avatars.githubusercontent.com/u/47270244?s=48" width="24" height="24" alt=""></a> [FarisHijazi](https://github.com/FarisHijazi)<br><sub>Faris Hijazi</sub> | **691** | ▁▁▁▁▂▁▁▂▃▄██ |
@@ -308,7 +308,7 @@
 
 <details><summary>Jeddah (7)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/sja-thedude"><img src="https://avatars.githubusercontent.com/u/70269507?s=48" width="24" height="24" alt=""></a> [sja-thedude](https://github.com/sja-thedude)<br><sub>Syeda Juveria Afreen</sub> | **784** | ▁▁▂▂▂▂▁▁▂▂██ |
 | 2 | <a href="https://github.com/ALLIA12"><img src="https://avatars.githubusercontent.com/u/64721459?s=48" width="24" height="24" alt=""></a> [ALLIA12](https://github.com/ALLIA12)<br><sub>Ali Habibullah</sub> | **565** | ▁▁▁▁▁▁▁▃▄█▄▆ |

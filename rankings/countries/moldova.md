@@ -4,9 +4,9 @@
 
 7 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/texpert"><img src="https://avatars.githubusercontent.com/u/2990033?s=48" width="24" height="24" alt=""></a> [texpert](https://github.com/texpert)<br><sub>Aurel Branzeanu</sub> | **795** | 5,927 | 5d | +2% | 4 | 55 | 3,520 <sub>64.1%</sub> | ▂▂▂▃▄▂▂▅█▆▇▆ |
 | 2 | <a href="https://github.com/kron4eg"><img src="https://avatars.githubusercontent.com/u/30984?s=48" width="24" height="24" alt=""></a> [kron4eg](https://github.com/kron4eg)<br><sub>Artiom Diomin</sub> | **784** | 1,075 | 19d | +19% | 401 | 98 | 0 | ▃▆▄▅▃▃▄▆▄▄█▅ |
@@ -111,9 +111,9 @@
 | 101 | <a href="https://github.com/bancusoft"><img src="https://avatars.githubusercontent.com/u/113748886?s=48" width="24" height="24" alt=""></a> [bancusoft](https://github.com/bancusoft) | **50** | 0 | 0d | 0% | 0 | 37 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 102 | <a href="https://github.com/michaeldart"><img src="https://avatars.githubusercontent.com/u/123308984?s=48" width="24" height="24" alt=""></a> [michaeldart](https://github.com/michaeldart)<br><sub>Michael</sub> | **50** | 0 | 0d | 0% | 0 | 37 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -147,9 +147,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/texpert"><img src="https://avatars.githubusercontent.com/u/2990033?s=48" width="24" height="24" alt=""></a> [texpert](https://github.com/texpert)<br><sub>Aurel Branzeanu</sub> | **3,520 <sub>64.1%</sub>** | ▂▂▂▃▄▂▂▅█▆▇▆ |
 | 2 | <a href="https://github.com/CyberShadow"><img src="https://avatars.githubusercontent.com/u/160894?s=48" width="24" height="24" alt=""></a> [CyberShadow](https://github.com/CyberShadow)<br><sub>Vladimir Panteleev</sub> | **939 <sub>54.7%</sub>** | ▄▂▄▄▂▁▁▂▁▁█▄ |
@@ -161,9 +161,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/MihaiCulbida"><img src="https://avatars.githubusercontent.com/u/206561296?s=48" width="24" height="24" alt=""></a> [MihaiCulbida](https://github.com/MihaiCulbida)<br><sub>Michael</sub> | **336d** | ▆▆▅▇▆▇▆▅▇▇█▆ |
 | 2 | <a href="https://github.com/nickmessing"><img src="https://avatars.githubusercontent.com/u/1633826?s=48" width="24" height="24" alt=""></a> [nickmessing](https://github.com/nickmessing)<br><sub>Nick Messing</sub> | **77d** | ▁▁▁▁▁▁▁▁▁▁▇█ |
@@ -193,9 +193,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/vsilent"><img src="https://avatars.githubusercontent.com/u/42473?s=48" width="24" height="24" alt=""></a> [vsilent](https://github.com/vsilent)<br><sub>Vasili Pascal</sub> | **+336%** | ▂▂▃▃▁▁▂▂▂▄█▆ |
 | 2 | <a href="https://github.com/strdr4605"><img src="https://avatars.githubusercontent.com/u/16056918?s=48" width="24" height="24" alt=""></a> [strdr4605](https://github.com/strdr4605)<br><sub>Dragoș Străinu</sub> | **+306%** | ▂▅▃▆▃▂▂▂▂▄█▄ |
@@ -218,9 +218,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Aragas"><img src="https://avatars.githubusercontent.com/u/5411011?s=48" width="24" height="24" alt=""></a> [Aragas](https://github.com/Aragas)<br><sub>Vitalii Mikhailov</sub> | **579** | ▂█▇▆▅▆▆▆█▅▅▂ |
 | 2 | <a href="https://github.com/kron4eg"><img src="https://avatars.githubusercontent.com/u/30984?s=48" width="24" height="24" alt=""></a> [kron4eg](https://github.com/kron4eg)<br><sub>Artiom Diomin</sub> | **401** | ▃▆▄▅▃▃▄▆▄▄█▅ |
@@ -286,7 +286,7 @@
 
 <details><summary>Chisinau (49)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/texpert"><img src="https://avatars.githubusercontent.com/u/2990033?s=48" width="24" height="24" alt=""></a> [texpert](https://github.com/texpert)<br><sub>Aurel Branzeanu</sub> | **795** | ▂▂▂▃▄▂▂▅█▆▇▆ |
 | 2 | <a href="https://github.com/Aragas"><img src="https://avatars.githubusercontent.com/u/5411011?s=48" width="24" height="24" alt=""></a> [Aragas](https://github.com/Aragas)<br><sub>Vitalii Mikhailov</sub> | **762** | ▂█▇▆▅▆▆▆█▅▅▂ |
@@ -318,7 +318,7 @@
 
 <details><summary>Tiraspol (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Eclips4"><img src="https://avatars.githubusercontent.com/u/80244920?s=48" width="24" height="24" alt=""></a> [Eclips4](https://github.com/Eclips4)<br><sub>Kirill Podoprigora</sub> | **425** | ▁▂▂▄▁▂▁▆▄▂█▁ |
 | 2 | <a href="https://github.com/AndreiRudenko"><img src="https://avatars.githubusercontent.com/u/7773355?s=48" width="24" height="24" alt=""></a> [AndreiRudenko](https://github.com/AndreiRudenko)<br><sub>Andrei Rudenko</sub> | **258** | ▄▄█▂▁▁▁▃▂▁▁▁ |

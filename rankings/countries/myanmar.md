@@ -4,9 +4,9 @@
 
 7 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/mixin27"><img src="https://avatars.githubusercontent.com/u/12999232?s=48" width="24" height="24" alt=""></a> [mixin27](https://github.com/mixin27)<br><sub>Kyaw Zayar Tun</sub> | **781** | 2,261 | 7d | +109% | 0 | 153 | 582 <sub>32.9%</sub> | ▃▄▃▄▂▁▂▂▂▃█▆ |
 | 2 | <a href="https://github.com/sannlynnhtun-coding"><img src="https://avatars.githubusercontent.com/u/70505132?s=48" width="24" height="24" alt=""></a> [sannlynnhtun-coding](https://github.com/sannlynnhtun-coding)<br><sub>Sann Lynn Htun</sub> | **768** | 2,717 | 67d | +37% | 2 | 1,089 | 0 | ▂▂▃▂▂▂▃▂▂▃█▄ |
@@ -108,9 +108,9 @@
 | 98 | <a href="https://github.com/phyuphyuthin-coding"><img src="https://avatars.githubusercontent.com/u/100819208?s=48" width="24" height="24" alt=""></a> [phyuphyuthin-coding](https://github.com/phyuphyuthin-coding)<br><sub>Phyu Phyu Thin</sub> | **79** | 0 | 0d | 0% | 0 | 60 | · | ▁▁▁▁▁█▁▁▁▁▁▁ |
 | 99 | <a href="https://github.com/devsumyat"><img src="https://avatars.githubusercontent.com/u/35591877?s=48" width="24" height="24" alt=""></a> [devsumyat](https://github.com/devsumyat)<br><sub>Su Myat</sub> | **75** | 0 | 0d | 0% | 0 | 66 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -144,9 +144,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/channyeintun"><img src="https://avatars.githubusercontent.com/u/29679269?s=48" width="24" height="24" alt=""></a> [channyeintun](https://github.com/channyeintun)<br><sub>Chan Nyein Tun</sub> | **1,004 <sub>15.2%</sub>** | ▃▂▃▄▃▄▄▅▄██▁ |
 | 2 | <a href="https://github.com/mixin27"><img src="https://avatars.githubusercontent.com/u/12999232?s=48" width="24" height="24" alt=""></a> [mixin27](https://github.com/mixin27)<br><sub>Kyaw Zayar Tun</sub> | **582 <sub>32.9%</sub>** | ▃▄▃▄▂▁▂▂▂▃█▆ |
@@ -158,9 +158,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/sannlynnhtun-coding"><img src="https://avatars.githubusercontent.com/u/70505132?s=48" width="24" height="24" alt=""></a> [sannlynnhtun-coding](https://github.com/sannlynnhtun-coding)<br><sub>Sann Lynn Htun</sub> | **67d** | ▂▂▃▂▂▂▃▂▂▃█▄ |
 | 2 | <a href="https://github.com/eimg"><img src="https://avatars.githubusercontent.com/u/339304?s=48" width="24" height="24" alt=""></a> [eimg](https://github.com/eimg)<br><sub>Ei Maung</sub> | **31d** | ▁▂▂▁▁▂▃▄▂▄▆█ |
@@ -190,9 +190,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ROM-robotics"><img src="https://avatars.githubusercontent.com/u/26279204?s=48" width="24" height="24" alt=""></a> [ROM-robotics](https://github.com/ROM-robotics)<br><sub>ROM Robotics</sub> | **+360%** | ▅▄▃▆▂▅▂▁▂▄█▄ |
 | 2 | <a href="https://github.com/aungkoman"><img src="https://avatars.githubusercontent.com/u/19356481?s=48" width="24" height="24" alt=""></a> [aungkoman](https://github.com/aungkoman)<br><sub>Aung Ko Man</sub> | **+229%** | ▁▁▁▁▁▂▁▁▁█▂▂ |
@@ -207,9 +207,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/lwinmoepaing"><img src="https://avatars.githubusercontent.com/u/49163775?s=48" width="24" height="24" alt=""></a> [lwinmoepaing](https://github.com/lwinmoepaing)<br><sub>Lwin Moe Paing</sub> | **34** | ▁▁▂▁▁▁▁▁▁▂██ |
 | 2 | <a href="https://github.com/thanthtooaung-coding"><img src="https://avatars.githubusercontent.com/u/148937860?s=48" width="24" height="24" alt=""></a> [thanthtooaung-coding](https://github.com/thanthtooaung-coding)<br><sub>Thant Htoo Aung</sub> | **7** | ▄▆▄▆▆▆▄▆▄▃██ |
@@ -258,7 +258,7 @@
 
 <details><summary>Yangon (59)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mixin27"><img src="https://avatars.githubusercontent.com/u/12999232?s=48" width="24" height="24" alt=""></a> [mixin27](https://github.com/mixin27)<br><sub>Kyaw Zayar Tun</sub> | **781** | ▃▄▃▄▂▁▂▂▂▃█▆ |
 | 2 | <a href="https://github.com/sannlynnhtun-coding"><img src="https://avatars.githubusercontent.com/u/70505132?s=48" width="24" height="24" alt=""></a> [sannlynnhtun-coding](https://github.com/sannlynnhtun-coding)<br><sub>Sann Lynn Htun</sub> | **768** | ▂▂▃▂▂▂▃▂▂▃█▄ |
@@ -290,7 +290,7 @@
 
 <details><summary>Mandalay (7)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/channyeintun"><img src="https://avatars.githubusercontent.com/u/29679269?s=48" width="24" height="24" alt=""></a> [channyeintun](https://github.com/channyeintun)<br><sub>Chan Nyein Tun</sub> | **748** | ▃▂▃▄▃▄▄▅▄██▁ |
 | 2 | <a href="https://github.com/aungkoman"><img src="https://avatars.githubusercontent.com/u/19356481?s=48" width="24" height="24" alt=""></a> [aungkoman](https://github.com/aungkoman)<br><sub>Aung Ko Man</sub> | **535** | ▁▁▁▁▁▂▁▁▁█▂▂ |

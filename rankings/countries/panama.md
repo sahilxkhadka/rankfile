@@ -4,9 +4,9 @@
 
 13 of the 18 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/dsfaccini"><img src="https://avatars.githubusercontent.com/u/64162682?s=48" width="24" height="24" alt=""></a> [dsfaccini](https://github.com/dsfaccini)<br><sub>David SF</sub> | **832** | 7,640 | 12d | +10% | 345 | 74 | 577 <sub>6.7%</sub> | ▁▁▁▁▁▂▂▃▂▃██ |
 | 2 | <a href="https://github.com/Yizack"><img src="https://avatars.githubusercontent.com/u/16264115?s=48" width="24" height="24" alt=""></a> [Yizack](https://github.com/Yizack)<br><sub>Yizack Rangel</sub> | **794** | 2,468 | 5d | -7% | 241 | 59 | 0 | ▃▅▆▂▄▅▃█▇▃▅▄ |
@@ -109,9 +109,9 @@
 | 99 <sub>▼2</sub> | <a href="https://github.com/bestsampletemplates"><img src="https://avatars.githubusercontent.com/u/5724210?s=48" width="24" height="24" alt=""></a> [bestsampletemplates](https://github.com/bestsampletemplates)<br><sub>Angela Corey</sub> | **47** | 0 | 0d | 0% | 0 | 29 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 <sub>new</sub> | <a href="https://github.com/ito2307"><img src="https://avatars.githubusercontent.com/u/7414307?s=48" width="24" height="24" alt=""></a> [ito2307](https://github.com/ito2307)<br><sub>Eduardo Herrera</sub> | **45** | 0 | 0d | 0% | 0 | 25 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/dsfaccini"><img src="https://avatars.githubusercontent.com/u/64162682?s=48" width="24" height="24" alt=""></a> [dsfaccini](https://github.com/dsfaccini)<br><sub>David SF</sub> | **577 <sub>6.7%</sub>** | ▁▁▁▁▁▂▂▃▂▃██ |
 | 2 | <a href="https://github.com/demogar"><img src="https://avatars.githubusercontent.com/u/94550?s=48" width="24" height="24" alt=""></a> [demogar](https://github.com/demogar)<br><sub>Demostenes Garcia G.</sub> | **349 <sub>81.5%</sub>** | ▁▁▂▃▃▄▄▄▆▆█▅ |
@@ -165,9 +165,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ErickAgrazal"><img src="https://avatars.githubusercontent.com/u/2469331?s=48" width="24" height="24" alt=""></a> [ErickAgrazal](https://github.com/ErickAgrazal)<br><sub>Erick Agrazal</sub> | **104d** | ▂▃▄█▇▃▄▆▆▆▅▅ |
 | 2 | <a href="https://github.com/Roeefl"><img src="https://avatars.githubusercontent.com/u/10502198?s=48" width="24" height="24" alt=""></a> [Roeefl](https://github.com/Roeefl)<br><sub>Glanduin</sub> | **96d** | ▁▁▂▁▁▁▁▁▄▅█▄ |
@@ -197,9 +197,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jbrodriguez"><img src="https://avatars.githubusercontent.com/u/1305422?s=48" width="24" height="24" alt=""></a> [jbrodriguez](https://github.com/jbrodriguez)<br><sub>Juan B. Rodriguez</sub> | **+178%** | ▁▂▂▃▃▃▂▂▃▃▆█ |
 | 2 | <a href="https://github.com/yosef7"><img src="https://avatars.githubusercontent.com/u/10167807?s=48" width="24" height="24" alt=""></a> [yosef7](https://github.com/yosef7)<br><sub>José Arnulfo R. H.</sub> | **+177%** | ▁▁▁▃▂▄▁▂▅▇█▅ |
@@ -223,9 +223,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/dsfaccini"><img src="https://avatars.githubusercontent.com/u/64162682?s=48" width="24" height="24" alt=""></a> [dsfaccini](https://github.com/dsfaccini)<br><sub>David SF</sub> | **345** | ▁▁▁▁▁▂▂▃▂▃██ |
 | 2 | <a href="https://github.com/Yizack"><img src="https://avatars.githubusercontent.com/u/16264115?s=48" width="24" height="24" alt=""></a> [Yizack](https://github.com/Yizack)<br><sub>Yizack Rangel</sub> | **241** | ▃▅▆▂▄▅▃█▇▃▅▄ |

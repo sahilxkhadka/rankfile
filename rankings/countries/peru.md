@@ -4,9 +4,9 @@
 
 8 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/Railly"><img src="https://avatars.githubusercontent.com/u/51397083?s=48" width="24" height="24" alt=""></a> [Railly](https://github.com/Railly)<br><sub>Railly Hugo</sub> | **908** | 9,938 | 64d | +6% | 488 | 506 | 162 <sub>1.6%</sub> | ▂▃▃▅▄▂▄▆▃▇█▅ |
 | 2 | <a href="https://github.com/sergiodxa"><img src="https://avatars.githubusercontent.com/u/1312018?s=48" width="24" height="24" alt=""></a> [sergiodxa](https://github.com/sergiodxa)<br><sub>Sergio Xalambrí</sub> | **866** | 8,855 | 6d | +8% | 28 | 2,198 | 322 <sub>3.7%</sub> | ▁▂▂▁▁▁▂▃▄▆▇█ |
@@ -107,9 +107,9 @@
 | 97 | <a href="https://github.com/ljporras"><img src="https://avatars.githubusercontent.com/u/74559224?s=48" width="24" height="24" alt=""></a> [ljporras](https://github.com/ljporras)<br><sub>Janet Porras</sub> | **104** | 0 | 0d | 0% | 0 | 130 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 98 | <a href="https://github.com/JoseMascaros"><img src="https://avatars.githubusercontent.com/u/61798577?s=48" width="24" height="24" alt=""></a> [JoseMascaros](https://github.com/JoseMascaros)<br><sub>Jose Mascaro</sub> | **91** | 0 | 0d | 0% | 0 | 124 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -143,9 +143,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/leotrs"><img src="https://avatars.githubusercontent.com/u/1096704?s=48" width="24" height="24" alt=""></a> [leotrs](https://github.com/leotrs)<br><sub>Leo Torres</sub> | **4,149 <sub>58.4%</sub>** | ▂▂▃▂▁▂▁▁▁▁█▅ |
 | 2 | <a href="https://github.com/MineiToshio"><img src="https://avatars.githubusercontent.com/u/38053554?s=48" width="24" height="24" alt=""></a> [MineiToshio](https://github.com/MineiToshio)<br><sub>Sergio Toshio Minei</sub> | **3,577 <sub>83.4%</sub>** | ▁▂▂▂▂▆▅▂▄▆██ |
@@ -157,9 +157,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/marcelo-earth"><img src="https://avatars.githubusercontent.com/u/47821093?s=48" width="24" height="24" alt=""></a> [marcelo-earth](https://github.com/marcelo-earth)<br><sub>Marcelo</sub> | **284d** | ▂▃▂▂▃▃▃▃▅▇█▄ |
 | 2 | <a href="https://github.com/Lamk-S"><img src="https://avatars.githubusercontent.com/u/173479017?s=48" width="24" height="24" alt=""></a> [Lamk-S](https://github.com/Lamk-S)<br><sub>Melvin López</sub> | **173d** | ▃▄▁▃▄▅▅▆█▅▇▇ |
@@ -189,9 +189,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/leotrs"><img src="https://avatars.githubusercontent.com/u/1096704?s=48" width="24" height="24" alt=""></a> [leotrs](https://github.com/leotrs)<br><sub>Leo Torres</sub> | **+168%** | ▂▂▃▂▁▂▁▁▁▁█▅ |
 | 2 | <a href="https://github.com/marco-soria"><img src="https://avatars.githubusercontent.com/u/138739751?s=48" width="24" height="24" alt=""></a> [marco-soria](https://github.com/marco-soria)<br><sub>Marco Soria</sub> | **+128%** | ▁▁▂▂▂▃▂▁▃▂▃█ |
@@ -218,9 +218,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Railly"><img src="https://avatars.githubusercontent.com/u/51397083?s=48" width="24" height="24" alt=""></a> [Railly](https://github.com/Railly)<br><sub>Railly Hugo</sub> | **488** | ▂▃▃▅▄▂▄▆▃▇█▅ |
 | 2 | <a href="https://github.com/UltiRequiem"><img src="https://avatars.githubusercontent.com/u/71897736?s=48" width="24" height="24" alt=""></a> [UltiRequiem](https://github.com/UltiRequiem)<br><sub>Eliaz Bobadilla</sub> | **171** | ▄▆▇▆▃▄▄▅▃█▆▁ |
@@ -281,7 +281,7 @@
 
 <details><summary>Lima (69)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/sergiodxa"><img src="https://avatars.githubusercontent.com/u/1312018?s=48" width="24" height="24" alt=""></a> [sergiodxa](https://github.com/sergiodxa)<br><sub>Sergio Xalambrí</sub> | **866** | ▁▂▂▁▁▁▂▃▄▆▇█ |
 | 2 | <a href="https://github.com/UltiRequiem"><img src="https://avatars.githubusercontent.com/u/71897736?s=48" width="24" height="24" alt=""></a> [UltiRequiem](https://github.com/UltiRequiem)<br><sub>Eliaz Bobadilla</sub> | **842** | ▄▆▇▆▃▄▄▅▃█▆▁ |
@@ -313,7 +313,7 @@
 
 <details><summary>Arequipa (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/cesaracjota"><img src="https://avatars.githubusercontent.com/u/81894363?s=48" width="24" height="24" alt=""></a> [cesaracjota](https://github.com/cesaracjota)<br><sub>Cesar Acjota Merma</sub> | **291** | █▇▂▃▃▄▃█▆▂▂▁ |
 | 2 | <a href="https://github.com/ELECTROALL"><img src="https://avatars.githubusercontent.com/u/40478271?s=48" width="24" height="24" alt=""></a> [ELECTROALL](https://github.com/ELECTROALL) | **275** | ▁█▅▄▄▆▄▆▂▄▅▁ |
@@ -324,7 +324,7 @@
 
 <details><summary>Trujillo (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Lamk-S"><img src="https://avatars.githubusercontent.com/u/173479017?s=48" width="24" height="24" alt=""></a> [Lamk-S](https://github.com/Lamk-S)<br><sub>Melvin López</sub> | **741** | ▃▄▁▃▄▅▅▆█▅▇▇ |
 | 2 | <a href="https://github.com/JCarlosR"><img src="https://avatars.githubusercontent.com/u/3101238?s=48" width="24" height="24" alt=""></a> [JCarlosR](https://github.com/JCarlosR)<br><sub>Juan Ramos</sub> | **210** | ▁▃▁▁▁▁▁▁█▁▃▁ |

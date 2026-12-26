@@ -4,9 +4,9 @@
 
 7 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/goanpeca"><img src="https://avatars.githubusercontent.com/u/3627835?s=48" width="24" height="24" alt=""></a> [goanpeca](https://github.com/goanpeca)<br><sub>Gonzalo Peña-Castellanos</sub> | **839** | 5,329 | 51d | -11% | 113 | 533 | 3 <sub>0.1%</sub> | ▁▂▂▁▅▇▃▅▆▃█▅ |
 | 2 | <a href="https://github.com/dfbustosus"><img src="https://avatars.githubusercontent.com/u/66847915?s=48" width="24" height="24" alt=""></a> [dfbustosus](https://github.com/dfbustosus)<br><sub>David Bustos Usta</sub> | **805** | 3,720 | 227d | 0% | 0 | 463 | 1 | ▁▂▂▂▃▄▃▃▅▅▇█ |
@@ -108,9 +108,9 @@
 | 98 | <a href="https://github.com/taller-R"><img src="https://avatars.githubusercontent.com/u/69440432?s=48" width="24" height="24" alt=""></a> [taller-R](https://github.com/taller-R)<br><sub>Taller de R</sub> | **102** | 0 | 0d | 0% | 0 | 308 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 99 | <a href="https://github.com/MichellMurallas"><img src="https://avatars.githubusercontent.com/u/96792398?s=48" width="24" height="24" alt=""></a> [MichellMurallas](https://github.com/MichellMurallas)<br><sub>Miguel Angel</sub> | **99** | 0 | 0d | 0% | 0 | 323 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -144,9 +144,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/andresmontoyat"><img src="https://avatars.githubusercontent.com/u/779399?s=48" width="24" height="24" alt=""></a> [andresmontoyat](https://github.com/andresmontoyat)<br><sub>Carlos Andrés Montoya Tobón</sub> | **834 <sub>46.7%</sub>** | ▁▂▂▃▄█▇▇▆▆▄▂ |
 | 2 | <a href="https://github.com/jdnichollsc"><img src="https://avatars.githubusercontent.com/u/2154886?s=48" width="24" height="24" alt=""></a> [jdnichollsc](https://github.com/jdnichollsc)<br><sub>J.D Nicholls</sub> | **294 <sub>26.3%</sub>** | ▁▂▂▂▁▁▁▂▁▁▅█ |
@@ -157,9 +157,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/dfbustosus"><img src="https://avatars.githubusercontent.com/u/66847915?s=48" width="24" height="24" alt=""></a> [dfbustosus](https://github.com/dfbustosus)<br><sub>David Bustos Usta</sub> | **227d** | ▁▂▂▂▃▄▃▃▅▅▇█ |
 | 2 | <a href="https://github.com/NietoDeveloper"><img src="https://avatars.githubusercontent.com/u/135185791?s=48" width="24" height="24" alt=""></a> [NietoDeveloper](https://github.com/NietoDeveloper)<br><sub>Manuel Nieto</sub> | **208d** | ▄▃▃▃▃▃▃▄▃▃█▅ |
@@ -189,9 +189,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/judlup"><img src="https://avatars.githubusercontent.com/u/3951903?s=48" width="24" height="24" alt=""></a> [judlup](https://github.com/judlup)<br><sub>Judlup Luna</sub> | **+354%** | ▁▃▁▂█▅▂▁▂█▆▆ |
 | 2 | <a href="https://github.com/jdvelasq"><img src="https://avatars.githubusercontent.com/u/8204100?s=48" width="24" height="24" alt=""></a> [jdvelasq](https://github.com/jdvelasq)<br><sub>Juan David Velásquez-Henao</sub> | **+233%** | ▂▂▂▂▁▁▁▁▅█▅▁ |
@@ -216,9 +216,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ccordoba12"><img src="https://avatars.githubusercontent.com/u/365293?s=48" width="24" height="24" alt=""></a> [ccordoba12](https://github.com/ccordoba12)<br><sub>Carlos Cordoba</sub> | **351** | ▄▇▆█▃▅▆▅█▅▇▄ |
 | 2 | <a href="https://github.com/DiegoRBaquero"><img src="https://avatars.githubusercontent.com/u/2006839?s=48" width="24" height="24" alt=""></a> [DiegoRBaquero](https://github.com/DiegoRBaquero)<br><sub>Diego Rodríguez Baquero</sub> | **220** | ▃▅▆█▄▆▃▃▃▃▅▅ |
@@ -284,7 +284,7 @@
 
 <details><summary>Bogota (23)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/goanpeca"><img src="https://avatars.githubusercontent.com/u/3627835?s=48" width="24" height="24" alt=""></a> [goanpeca](https://github.com/goanpeca)<br><sub>Gonzalo Peña-Castellanos</sub> | **839** | ▁▂▂▁▅▇▃▅▆▃█▅ |
 | 2 | <a href="https://github.com/ccordoba12"><img src="https://avatars.githubusercontent.com/u/365293?s=48" width="24" height="24" alt=""></a> [ccordoba12](https://github.com/ccordoba12)<br><sub>Carlos Cordoba</sub> | **795** | ▄▇▆█▃▅▆▅█▅▇▄ |
@@ -314,7 +314,7 @@
 
 <details><summary>Medellin (21)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/germanescobar"><img src="https://avatars.githubusercontent.com/u/166389?s=48" width="24" height="24" alt=""></a> [germanescobar](https://github.com/germanescobar)<br><sub>German Escobar</sub> | **793** | ▂▂▂▃▃█▅▅▆▄▃▄ |
 | 2 | <a href="https://github.com/andresmontoyat"><img src="https://avatars.githubusercontent.com/u/779399?s=48" width="24" height="24" alt=""></a> [andresmontoyat](https://github.com/andresmontoyat)<br><sub>Carlos Andrés Montoya Tobón</sub> | **763** | ▁▂▂▃▄█▇▇▆▆▄▂ |
@@ -342,7 +342,7 @@
 
 <details><summary>Barranquilla (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/lporras"><img src="https://avatars.githubusercontent.com/u/232293?s=48" width="24" height="24" alt=""></a> [lporras](https://github.com/lporras)<br><sub>Luis Alfredo Porras Páez</sub> | **689** | ▃▃▂▄▃▂▂▂█▃▂▂ |
 | 2 | <a href="https://github.com/davidjose47sudo"><img src="https://avatars.githubusercontent.com/u/78758821?s=48" width="24" height="24" alt=""></a> [davidjose47sudo](https://github.com/davidjose47sudo)<br><sub>David Silva</sub> | **283** | ▁▂▆▃▃▂▂▃▅▄▄█ |
@@ -352,7 +352,7 @@
 
 <details><summary>Bucaramanga (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/judlup"><img src="https://avatars.githubusercontent.com/u/3951903?s=48" width="24" height="24" alt=""></a> [judlup](https://github.com/judlup)<br><sub>Judlup Luna</sub> | **590** | ▁▃▁▂█▅▂▁▂█▆▆ |
 | 2 | <a href="https://github.com/sdkcarlos"><img src="https://avatars.githubusercontent.com/u/11634719?s=48" width="24" height="24" alt=""></a> [sdkcarlos](https://github.com/sdkcarlos)<br><sub>Carlos Delgado</sub> | **146** | █▁▁▁▁▁▁▁▁▁▁▁ |
@@ -362,7 +362,7 @@
 
 <details><summary>Cali (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/lmac-1"><img src="https://avatars.githubusercontent.com/u/64803272?s=48" width="24" height="24" alt=""></a> [lmac-1](https://github.com/lmac-1)<br><sub>Lucy Macartney</sub> | **627** | ▂▂▂▂▁▂▂▃▂▃█▇ |
 | 2 | <a href="https://github.com/configuroweb"><img src="https://avatars.githubusercontent.com/u/20095701?s=48" width="24" height="24" alt=""></a> [configuroweb](https://github.com/configuroweb)<br><sub>Mauricio Sevilla Britto</sub> | **130** | ▁▁▁▁▁▁▁▁▁▁▁▁ |

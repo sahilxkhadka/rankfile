@@ -4,9 +4,9 @@
 
 5 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/tacheraSasi"><img src="https://avatars.githubusercontent.com/u/141908385?s=48" width="24" height="24" alt=""></a> [tacheraSasi](https://github.com/tacheraSasi)<br><sub>Tach</sub> | **804** | 3,841 | 5d | -4% | 33 | 94 | 0 | ▃▆▅▄▆▇▅▄▅▃▆█ |
 | 2 | <a href="https://github.com/cleven12"><img src="https://avatars.githubusercontent.com/u/168540659?s=48" width="24" height="24" alt=""></a> [cleven12](https://github.com/cleven12)<br><sub>cleven</sub> | **774** | 12,664 | 67d | -15% | 3 | 151 | 3 | ▁▁▁▁▁█▂▁▃▂▂▁ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/lizzy-shiejer"><img src="https://avatars.githubusercontent.com/u/65948882?s=48" width="24" height="24" alt=""></a> [lizzy-shiejer](https://github.com/lizzy-shiejer)<br><sub>Elizabeth Richard</sub> | **62** | 0 | 0d | +6% | 0 | 73 | · | ▁▁▁▁▁▁▁▁▁█▁▁ |
 | 100 | <a href="https://github.com/JanuaryThomas"><img src="https://avatars.githubusercontent.com/u/16091083?s=48" width="24" height="24" alt=""></a> [JanuaryThomas](https://github.com/JanuaryThomas)<br><sub>January</sub> | **60** | 0 | 0d | 0% | 0 | 77 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/nassdaq"><img src="https://avatars.githubusercontent.com/u/130301357?s=48" width="24" height="24" alt=""></a> [nassdaq](https://github.com/nassdaq)<br><sub>Suleiman Nassdaq</sub> | **125 <sub>19%</sub>** | ▂▅▅▅█▇▅▇▆▆▇▃ |
 | 2 | <a href="https://github.com/nnkogift"><img src="https://avatars.githubusercontent.com/u/30342309?s=48" width="24" height="24" alt=""></a> [nnkogift](https://github.com/nnkogift)<br><sub>Gift Nnko</sub> | **57 <sub>19.3%</sub>** | ▃▄▃█▇▄▆▄▅▃▂▃ |
@@ -156,9 +156,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/APKnation"><img src="https://avatars.githubusercontent.com/u/189861655?s=48" width="24" height="24" alt=""></a> [APKnation](https://github.com/APKnation)<br><sub>apknation</sub> | **298d** | ▁▁▄█▄█▇▆█▇▆▄ |
 | 2 | <a href="https://github.com/zuck30"><img src="https://avatars.githubusercontent.com/u/155255765?s=48" width="24" height="24" alt=""></a> [zuck30](https://github.com/zuck30)<br><sub>Shadrackovsky Takakura</sub> | **69d** | ▂▃█▃▃▂▂▁▂▁▂▂ |
@@ -188,9 +188,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/nelsonfrank"><img src="https://avatars.githubusercontent.com/u/36732037?s=48" width="24" height="24" alt=""></a> [nelsonfrank](https://github.com/nelsonfrank)<br><sub>Nelson Frank</sub> | **+258%** | ▁▂▂▂▂▄▂▁▃██▆ |
 | 2 | <a href="https://github.com/dadyutenga"><img src="https://avatars.githubusercontent.com/u/107155249?s=48" width="24" height="24" alt=""></a> [dadyutenga](https://github.com/dadyutenga)<br><sub>Dadi Nasser Utenga</sub> | **+190%** | ▁▁▁▂▂▂▁▁▄▅█▄ |
@@ -214,9 +214,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mkumbobeaty"><img src="https://avatars.githubusercontent.com/u/20818269?s=48" width="24" height="24" alt=""></a> [mkumbobeaty](https://github.com/mkumbobeaty)<br><sub>Beatrice Mkumbo</sub> | **72** | ▁▃▃▄▂▃▂▅▃▄█▄ |
 | 2 | <a href="https://github.com/andylamax"><img src="https://avatars.githubusercontent.com/u/35181546?s=48" width="24" height="24" alt=""></a> [andylamax](https://github.com/andylamax) | **67** | █▅▃▅▄▄▆▃▃▃▅▅ |
@@ -278,7 +278,7 @@
 
 <details><summary>Dar es Salaam (48)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/tacheraSasi"><img src="https://avatars.githubusercontent.com/u/141908385?s=48" width="24" height="24" alt=""></a> [tacheraSasi](https://github.com/tacheraSasi)<br><sub>Tach</sub> | **804** | ▃▆▅▄▆▇▅▄▅▃▆█ |
 | 2 | <a href="https://github.com/BaharaJr"><img src="https://avatars.githubusercontent.com/u/41388684?s=48" width="24" height="24" alt=""></a> [BaharaJr](https://github.com/BaharaJr)<br><sub>Bennett Benedict</sub> | **689** | ▃▃▃▃▆▇▂▅▇▅█▅ |
@@ -310,7 +310,7 @@
 
 <details><summary>Dodoma (8)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/APKnation"><img src="https://avatars.githubusercontent.com/u/189861655?s=48" width="24" height="24" alt=""></a> [APKnation](https://github.com/APKnation)<br><sub>apknation</sub> | **658** | ▁▁▄█▄█▇▆█▇▆▄ |
 | 2 | <a href="https://github.com/tarxemo"><img src="https://avatars.githubusercontent.com/u/183597077?s=48" width="24" height="24" alt=""></a> [tarxemo](https://github.com/tarxemo)<br><sub>TarXemo</sub> | **607** | ▇▇█▆▅▅▃▂▃▁▁▁ |
@@ -325,7 +325,7 @@
 
 <details><summary>Arusha (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/TheCollinsByte"><img src="https://avatars.githubusercontent.com/u/85203667?s=48" width="24" height="24" alt=""></a> [TheCollinsByte](https://github.com/TheCollinsByte)<br><sub>Collins Boniface</sub> | **574** | ▂▁▁▂▂▃▃▃▂▇█▄ |
 | 2 | <a href="https://github.com/zechtz"><img src="https://avatars.githubusercontent.com/u/5102513?s=48" width="24" height="24" alt=""></a> [zechtz](https://github.com/zechtz)<br><sub>Mtabe</sub> | **480** | ▁▁▁▁▁▁▁▁▁▂▃█ |

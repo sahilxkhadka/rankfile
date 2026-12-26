@@ -4,9 +4,9 @@
 
 3 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/Uanela"><img src="https://avatars.githubusercontent.com/u/104281989?s=48" width="24" height="24" alt=""></a> [Uanela](https://github.com/Uanela)<br><sub>Uanela Como</sub> | **782** | 3,685 | 2d | -33% | 13 | 84 | 0 | ▄▆▆██▄▃▂▃▂▁▄ |
 | 2 | <a href="https://github.com/AghastyGD"><img src="https://avatars.githubusercontent.com/u/95558305?s=48" width="24" height="24" alt=""></a> [AghastyGD](https://github.com/AghastyGD)<br><sub>Augusto Domingos</sub> | **688** | 453 | 3d | -35% | 2 | 52 | 0 | ▄▅▄▅▃▄▂▆█▅▃▂ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/helinhojr"><img src="https://avatars.githubusercontent.com/u/42480265?s=48" width="24" height="24" alt=""></a> [helinhojr](https://github.com/helinhojr)<br><sub>Hélio José Zandamela</sub> | **55** | 0 | 0d | 0% | 0 | 33 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/HerminioChissico"><img src="https://avatars.githubusercontent.com/u/31236928?s=48" width="24" height="24" alt=""></a> [HerminioChissico](https://github.com/HerminioChissico)<br><sub>Herminio Andre Chissico</sub> | **49** | 0 | 0d | 0% | 0 | 33 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/gmahota"><img src="https://avatars.githubusercontent.com/u/5019560?s=48" width="24" height="24" alt=""></a> [gmahota](https://github.com/gmahota)<br><sub>Guimaraes Mahota Jr.</sub> | **105 <sub>51.7%</sub>** | ▂▁▂▃▂▅▃▃▄▁█▄ |
 | 2 | <a href="https://github.com/rnrnshn"><img src="https://avatars.githubusercontent.com/u/26844915?s=48" width="24" height="24" alt=""></a> [rnrnshn](https://github.com/rnrnshn)<br><sub>rurushu</sub> | **74 <sub>12.2%</sub>** | ▄▆▃▃▅█▅▂▂▂▂▂ |
@@ -155,9 +155,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/JoneBulande"><img src="https://avatars.githubusercontent.com/u/40224762?s=48" width="24" height="24" alt=""></a> [JoneBulande](https://github.com/JoneBulande)<br><sub>Jone </sub> | **232d** | ▁▁▁▁▂▇▆▆▇▅█▅ |
 | 2 | <a href="https://github.com/joseseie"><img src="https://avatars.githubusercontent.com/u/18400142?s=48" width="24" height="24" alt=""></a> [joseseie](https://github.com/joseseie)<br><sub>Jose Seie</sub> | **112d** | ▃▅▅▇█▇▃▃▄▃▄▇ |
@@ -184,9 +184,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/KevenGoncalves"><img src="https://avatars.githubusercontent.com/u/80492657?s=48" width="24" height="24" alt=""></a> [KevenGoncalves](https://github.com/KevenGoncalves)<br><sub>Keven Gonçalves</sub> | **+152%** | ▂▃▃▂▁▃▃▂▄▆█▅ |
 | 2 | <a href="https://github.com/ram-ismael"><img src="https://avatars.githubusercontent.com/u/306510469?s=48" width="24" height="24" alt=""></a> [ram-ismael](https://github.com/ram-ismael)<br><sub>Ramadan Ismael</sub> | **+73%** | ▁▁▁▁▁▁▁▃▄▄█▃ |
@@ -197,9 +197,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/edsonmichaque"><img src="https://avatars.githubusercontent.com/u/6823987?s=48" width="24" height="24" alt=""></a> [edsonmichaque](https://github.com/edsonmichaque)<br><sub>Edson Michaque</sub> | **103** | █▃▅▃▂▂▁▂▃▂▃▄ |
 | 2 | <a href="https://github.com/CelsoDeCarvalho"><img src="https://avatars.githubusercontent.com/u/64174170?s=48" width="24" height="24" alt=""></a> [CelsoDeCarvalho](https://github.com/CelsoDeCarvalho)<br><sub>Celso Octaviano  De Carvalho</sub> | **41** | ▂▃▃▂▅▄▃▅▅█▂▁ |
@@ -255,7 +255,7 @@
 
 <details><summary>Maputo (64)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/gmahota"><img src="https://avatars.githubusercontent.com/u/5019560?s=48" width="24" height="24" alt=""></a> [gmahota](https://github.com/gmahota)<br><sub>Guimaraes Mahota Jr.</sub> | **625** | ▂▁▂▃▂▅▃▃▄▁█▄ |
 | 2 | <a href="https://github.com/PauloPhagula"><img src="https://avatars.githubusercontent.com/u/6130991?s=48" width="24" height="24" alt=""></a> [PauloPhagula](https://github.com/PauloPhagula)<br><sub>Paulo Phagula</sub> | **596** | ▃▄▃▄▄▅▄▇█▅▇▅ |
@@ -287,7 +287,7 @@
 
 <details><summary>Beira (8)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Uanela"><img src="https://avatars.githubusercontent.com/u/104281989?s=48" width="24" height="24" alt=""></a> [Uanela](https://github.com/Uanela)<br><sub>Uanela Como</sub> | **782** | ▄▆▆██▄▃▂▃▂▁▄ |
 | 2 | <a href="https://github.com/AghastyGD"><img src="https://avatars.githubusercontent.com/u/95558305?s=48" width="24" height="24" alt=""></a> [AghastyGD](https://github.com/AghastyGD)<br><sub>Augusto Domingos</sub> | **688** | ▄▅▄▅▃▄▂▆█▅▃▂ |
@@ -302,7 +302,7 @@
 
 <details><summary>Sofala (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Uanela"><img src="https://avatars.githubusercontent.com/u/104281989?s=48" width="24" height="24" alt=""></a> [Uanela](https://github.com/Uanela)<br><sub>Uanela Como</sub> | **782** | ▄▆▆██▄▃▂▃▂▁▄ |
 | 2 | <a href="https://github.com/AghastyGD"><img src="https://avatars.githubusercontent.com/u/95558305?s=48" width="24" height="24" alt=""></a> [AghastyGD](https://github.com/AghastyGD)<br><sub>Augusto Domingos</sub> | **688** | ▄▅▄▅▃▄▂▆█▅▃▂ |
@@ -314,7 +314,7 @@
 
 <details><summary>Matola (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/EltonBata"><img src="https://avatars.githubusercontent.com/u/89780712?s=48" width="24" height="24" alt=""></a> [EltonBata](https://github.com/EltonBata)<br><sub>Elton Bata</sub> | **398** | ▃▅▅▇▄▄▃▄█▄▅▄ |
 | 2 | <a href="https://github.com/EusebioSimango"><img src="https://avatars.githubusercontent.com/u/56705157?s=48" width="24" height="24" alt=""></a> [EusebioSimango](https://github.com/EusebioSimango)<br><sub>Eusebio Simango</sub> | **310** | ▁▁▃▁▁▃▂▂▂█▅▂ |

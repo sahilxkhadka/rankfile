@@ -4,9 +4,9 @@
 
 10 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/Gaurav-Gosain"><img src="https://avatars.githubusercontent.com/u/55647468?s=48" width="24" height="24" alt=""></a> [Gaurav-Gosain](https://github.com/Gaurav-Gosain)<br><sub>Gaurav Gosain</sub> | **886** | 18,249 | 102d | +7% | 49 | 414 | 56 <sub>0.2%</sub> | ▁▁▁▁▁▁▂▃▄▇█▄ |
 | 2 | <a href="https://github.com/tschm"><img src="https://avatars.githubusercontent.com/u/2046079?s=48" width="24" height="24" alt=""></a> [tschm](https://github.com/tschm)<br><sub>Thomas Schmelzer</sub> | **883** | 22,902 | 16d | 0% | 156 | 381 | 4,817 <sub>39.6%</sub> | ▅▆▅▆▄▇▆█▇▄▄▇ |
@@ -108,9 +108,9 @@
 | 98 | <a href="https://github.com/emmanuel-martin"><img src="https://avatars.githubusercontent.com/u/28932225?s=48" width="24" height="24" alt=""></a> [emmanuel-martin](https://github.com/emmanuel-martin)<br><sub>Emmanuel Martin</sub> | **100** | 0 | 0d | -4% | 0 | 319 | · | ▁▁▁▁▁▅█▁▁▁▁▁ |
 | 99 | <a href="https://github.com/Alivanov93"><img src="https://avatars.githubusercontent.com/u/66995464?s=48" width="24" height="24" alt=""></a> [Alivanov93](https://github.com/Alivanov93)<br><sub>Alexander</sub> | **90** | 0 | 0d | 0% | 0 | 659 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -144,9 +144,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/tschm"><img src="https://avatars.githubusercontent.com/u/2046079?s=48" width="24" height="24" alt=""></a> [tschm](https://github.com/tschm)<br><sub>Thomas Schmelzer</sub> | **4,817 <sub>39.6%</sub>** | ▅▆▅▆▄▇▆█▇▄▄▇ |
 | 2 | <a href="https://github.com/ski043"><img src="https://avatars.githubusercontent.com/u/76267404?s=48" width="24" height="24" alt=""></a> [ski043](https://github.com/ski043)<br><sub>Jan</sub> | **2,134 <sub>58.7%</sub>** | ▁▂▂▂▂▂▂▂▃▇▇█ |
@@ -161,9 +161,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/xONEIROS"><img src="https://avatars.githubusercontent.com/u/174752031?s=48" width="24" height="24" alt=""></a> [xONEIROS](https://github.com/xONEIROS)<br><sub>ONEIROS</sub> | **365+d** | ▇█▇█▇█▇▇█▇█▅ |
 | 2 | <a href="https://github.com/Gaurav-Gosain"><img src="https://avatars.githubusercontent.com/u/55647468?s=48" width="24" height="24" alt=""></a> [Gaurav-Gosain](https://github.com/Gaurav-Gosain)<br><sub>Gaurav Gosain</sub> | **102d** | ▁▁▁▁▁▁▂▃▄▇█▄ |
@@ -193,9 +193,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/anefzaoui"><img src="https://avatars.githubusercontent.com/u/1832078?s=48" width="24" height="24" alt=""></a> [anefzaoui](https://github.com/anefzaoui)<br><sub>Ahmed Nefzaoui</sub> | **+426%** | ▁▁▁▁▁▁▁▁▁▁▄█ |
 | 2 | <a href="https://github.com/zuhairhalawa"><img src="https://avatars.githubusercontent.com/u/71436209?s=48" width="24" height="24" alt=""></a> [zuhairhalawa](https://github.com/zuhairhalawa)<br><sub>Zuhair Halawa</sub> | **+219%** | ▁▁▁▁▁▁▁▂▂▃█▆ |
@@ -223,9 +223,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/waterplea"><img src="https://avatars.githubusercontent.com/u/11832552?s=48" width="24" height="24" alt=""></a> [waterplea](https://github.com/waterplea)<br><sub>Alex Inkin</sub> | **889** | ▂▇▆▅▄▇▄▄█▄▆▅ |
 | 2 | <a href="https://github.com/nihalpasham"><img src="https://avatars.githubusercontent.com/u/20253082?s=48" width="24" height="24" alt=""></a> [nihalpasham](https://github.com/nihalpasham) | **545** | ▁▁▁▁▃█▃▇▄▂▄▂ |
@@ -291,7 +291,7 @@
 
 <details><summary>Dubai (70)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/knqyf263"><img src="https://avatars.githubusercontent.com/u/2253692?s=48" width="24" height="24" alt=""></a> [knqyf263](https://github.com/knqyf263)<br><sub>Teppei Fukuda</sub> | **874** | ▄▆▅█▇▇▄▃▄▃▂▃ |
 | 2 | <a href="https://github.com/NdekoCode"><img src="https://avatars.githubusercontent.com/u/85836702?s=48" width="24" height="24" alt=""></a> [NdekoCode](https://github.com/NdekoCode)<br><sub>Arick B</sub> | **853** | ▁▁▁▁▁▁▂▁▁▂█▄ |
@@ -323,7 +323,7 @@
 
 <details><summary>Abu Dhabi (13)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Gaurav-Gosain"><img src="https://avatars.githubusercontent.com/u/55647468?s=48" width="24" height="24" alt=""></a> [Gaurav-Gosain](https://github.com/Gaurav-Gosain)<br><sub>Gaurav Gosain</sub> | **886** | ▁▁▁▁▁▁▂▃▄▇█▄ |
 | 2 | <a href="https://github.com/tschm"><img src="https://avatars.githubusercontent.com/u/2046079?s=48" width="24" height="24" alt=""></a> [tschm](https://github.com/tschm)<br><sub>Thomas Schmelzer</sub> | **883** | ▅▆▅▆▄▇▆█▇▄▄▇ |

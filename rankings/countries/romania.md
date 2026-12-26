@@ -4,9 +4,9 @@
 
 11 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/cleanunicorn"><img src="https://avatars.githubusercontent.com/u/547012?s=48" width="24" height="24" alt=""></a> [cleanunicorn](https://github.com/cleanunicorn)<br><sub>Daniel Luca</sub> | **885** | 5,558 | 105d | +2% | 14 | 560 | 2,395 <sub>56.2%</sub> | ▁▁▁▂▂▃▄▃▄▆█▅ |
 | 2 | <a href="https://github.com/cristicretu"><img src="https://avatars.githubusercontent.com/u/45521157?s=48" width="24" height="24" alt=""></a> [cristicretu](https://github.com/cristicretu)<br><sub>Cristian Crețu</sub> | **871** | 3,935 | 159d | +6% | 110 | 289 | 1,424 <sub>64.6%</sub> | ▁▂▂▂▂▃▃▃▆▅▇█ |
@@ -111,9 +111,9 @@
 | 101 | <a href="https://github.com/alexandrutanasie"><img src="https://avatars.githubusercontent.com/u/18072222?s=48" width="24" height="24" alt=""></a> [alexandrutanasie](https://github.com/alexandrutanasie)<br><sub>Alexandru Tanasie</sub> | **98** | 0 | 0d | 0% | 0 | 453 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 102 | <a href="https://github.com/lighthousand"><img src="https://avatars.githubusercontent.com/u/26488586?s=48" width="24" height="24" alt=""></a> [lighthousand](https://github.com/lighthousand)<br><sub>Todor Casian Nicolae</sub> | **88** | 0 | 0d | 0% | 0 | 194 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -147,9 +147,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/victorrentea"><img src="https://avatars.githubusercontent.com/u/12481094?s=48" width="24" height="24" alt=""></a> [victorrentea](https://github.com/victorrentea)<br><sub>Victor Rentea</sub> | **7,731 <sub>61.7%</sub>** | ▁▁▃█▂▂▂▃▆▅▅▃ |
 | 2 | <a href="https://github.com/cleanunicorn"><img src="https://avatars.githubusercontent.com/u/547012?s=48" width="24" height="24" alt=""></a> [cleanunicorn](https://github.com/cleanunicorn)<br><sub>Daniel Luca</sub> | **2,395 <sub>56.2%</sub>** | ▁▁▁▂▂▃▄▃▄▆█▅ |
@@ -164,9 +164,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/0-vortex"><img src="https://avatars.githubusercontent.com/u/237133?s=48" width="24" height="24" alt=""></a> [0-vortex](https://github.com/0-vortex)<br><sub>TED Vortex &#40;Teodor-Eugen Duțulescu&#41;</sub> | **167d** | █▇▅▆▄▃▃▃▂▂▂▂ |
 | 2 | <a href="https://github.com/cristicretu"><img src="https://avatars.githubusercontent.com/u/45521157?s=48" width="24" height="24" alt=""></a> [cristicretu](https://github.com/cristicretu)<br><sub>Cristian Crețu</sub> | **159d** | ▁▂▂▂▂▃▃▃▆▅▇█ |
@@ -196,9 +196,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mihai209"><img src="https://avatars.githubusercontent.com/u/251850463?s=48" width="24" height="24" alt=""></a> [mihai209](https://github.com/mihai209)<br><sub>Mihai</sub> | **+389%** | ▂▁▂▂▁▂▁▁▁▁▆█ |
 | 2 | <a href="https://github.com/wmariuss"><img src="https://avatars.githubusercontent.com/u/6131115?s=48" width="24" height="24" alt=""></a> [wmariuss](https://github.com/wmariuss)<br><sub>Marius Stanca</sub> | **+198%** | ▁▂▃▅▂▃▁▂▂▄▄█ |
@@ -228,9 +228,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/vladfrangu"><img src="https://avatars.githubusercontent.com/u/17960496?s=48" width="24" height="24" alt=""></a> [vladfrangu](https://github.com/vladfrangu)<br><sub>Vlad Frangu</sub> | **442** | ▂▂▂▂▂▂▁▃▄▃▃█ |
 | 2 | <a href="https://github.com/razvand"><img src="https://avatars.githubusercontent.com/u/232418?s=48" width="24" height="24" alt=""></a> [razvand](https://github.com/razvand)<br><sub>Razvan Deaconescu</sub> | **431** | ▂▂▂▂▃▂▁▂▂▁▁█ |
@@ -296,7 +296,7 @@
 
 <details><summary>Bucharest (36)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/cleanunicorn"><img src="https://avatars.githubusercontent.com/u/547012?s=48" width="24" height="24" alt=""></a> [cleanunicorn](https://github.com/cleanunicorn)<br><sub>Daniel Luca</sub> | **885** | ▁▁▁▂▂▃▄▃▄▆█▅ |
 | 2 | <a href="https://github.com/victorrentea"><img src="https://avatars.githubusercontent.com/u/12481094?s=48" width="24" height="24" alt=""></a> [victorrentea](https://github.com/victorrentea)<br><sub>Victor Rentea</sub> | **852** | ▁▁▃█▂▂▂▃▆▅▅▃ |
@@ -328,7 +328,7 @@
 
 <details><summary>Cluj (16)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/dsaltares"><img src="https://avatars.githubusercontent.com/u/570314?s=48" width="24" height="24" alt=""></a> [dsaltares](https://github.com/dsaltares)<br><sub>David Saltares</sub> | **842** | ▁▁▂▁▁▁▁▁▁▃▁█ |
 | 2 | <a href="https://github.com/DavidHDev"><img src="https://avatars.githubusercontent.com/u/48634587?s=48" width="24" height="24" alt=""></a> [DavidHDev](https://github.com/DavidHDev)<br><sub>David</sub> | **817** | ▄▄▂▂▃▃▃▄█▃▄▆ |
@@ -351,7 +351,7 @@
 
 <details><summary>Iasi (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/RomulusMirauta"><img src="https://avatars.githubusercontent.com/u/181910713?s=48" width="24" height="24" alt=""></a> [RomulusMirauta](https://github.com/RomulusMirauta)<br><sub>Romulus Mirăuță</sub> | **575** | ▃▆▆▂▁▁▁▁▁▁█▃ |
 | 2 | <a href="https://github.com/cretueusebiu"><img src="https://avatars.githubusercontent.com/u/1517945?s=48" width="24" height="24" alt=""></a> [cretueusebiu](https://github.com/cretueusebiu)<br><sub>Eusebiu Cretu</sub> | **545** | ▂▇▆▄▆▄▃▅▅▆██ |

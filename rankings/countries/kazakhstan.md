@@ -4,9 +4,9 @@
 
 9 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/a1batross"><img src="https://avatars.githubusercontent.com/u/3213697?s=48" width="24" height="24" alt=""></a> [a1batross](https://github.com/a1batross)<br><sub>Alibek Omarov</sub> | **816** | 3,299 | 4d | +34% | 230 | 429 | unclear | ▁▁▁▂▂▂▁▂▂█▂▂ |
 | 2 | <a href="https://github.com/skulmakov-oss"><img src="https://avatars.githubusercontent.com/u/261052971?s=48" width="24" height="24" alt=""></a> [skulmakov-oss](https://github.com/skulmakov-oss)<br><sub>Said</sub> | **789** | 4,159 | 1d | -21% | 8 | 93 | 230 <sub>12.7%</sub> | ▁▁▂▃▆█▆▄▃▃▄▃ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/Dzhakhar"><img src="https://avatars.githubusercontent.com/u/16128752?s=48" width="24" height="24" alt=""></a> [Dzhakhar](https://github.com/Dzhakhar)<br><sub>Johar Uhaev</sub> | **80** | 0 | 0d | 0% | 0 | 84 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/sergejsulepov"><img src="https://avatars.githubusercontent.com/u/117307417?s=48" width="24" height="24" alt=""></a> [sergejsulepov](https://github.com/sergejsulepov)<br><sub>Shulep</sub> | **76** | 0 | 0d | 0% | 0 | 236 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/fnc12"><img src="https://avatars.githubusercontent.com/u/6009640?s=48" width="24" height="24" alt=""></a> [fnc12](https://github.com/fnc12)<br><sub>Yevgeniy Zakharov</sub> | **1,327 <sub>69.8%</sub>** | ▁▁▁▁▁▁▂▁▇▃▂█ |
 | 2 | <a href="https://github.com/PhysShell"><img src="https://avatars.githubusercontent.com/u/45852143?s=48" width="24" height="24" alt=""></a> [PhysShell](https://github.com/PhysShell) | **1,049 <sub>45.4%</sub>** | ▁▁▁▁▁▆▇▅▅█▅▄ |
@@ -160,9 +160,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/rodion-m"><img src="https://avatars.githubusercontent.com/u/36400912?s=48" width="24" height="24" alt=""></a> [rodion-m](https://github.com/rodion-m)<br><sub>Rodion Mostovoi</sub> | **87d** | ▁▂▁▁▂▂▃▂▄▅▆█ |
 | 2 | <a href="https://github.com/atlekbai"><img src="https://avatars.githubusercontent.com/u/29381624?s=48" width="24" height="24" alt=""></a> [atlekbai](https://github.com/atlekbai)<br><sub>Ali Tlekbai</sub> | **53d** | ▂▃▂▂▂▃▅▄▃▆██ |
@@ -192,9 +192,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/vasyapym"><img src="https://avatars.githubusercontent.com/u/76589061?s=48" width="24" height="24" alt=""></a> [vasyapym](https://github.com/vasyapym)<br><sub>Vasily Argounov</sub> | **+561%** | ▁▁▁▁▁▁▁▁▁▂▅█ |
 | 2 | <a href="https://github.com/adiletpn"><img src="https://avatars.githubusercontent.com/u/249669826?s=48" width="24" height="24" alt=""></a> [adiletpn](https://github.com/adiletpn)<br><sub>Adilet Zholdasbek</sub> | **+182%** | ▁▁▁▁▁▁▁▁▅█▆▃ |
@@ -223,9 +223,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/a1batross"><img src="https://avatars.githubusercontent.com/u/3213697?s=48" width="24" height="24" alt=""></a> [a1batross](https://github.com/a1batross)<br><sub>Alibek Omarov</sub> | **230** | ▁▁▁▂▂▂▁▂▂█▂▂ |
 | 2 | <a href="https://github.com/fnc12"><img src="https://avatars.githubusercontent.com/u/6009640?s=48" width="24" height="24" alt=""></a> [fnc12](https://github.com/fnc12)<br><sub>Yevgeniy Zakharov</sub> | **113** | ▁▁▁▁▁▁▂▁▇▃▂█ |
@@ -291,7 +291,7 @@
 
 <details><summary>Almaty (48)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/a1batross"><img src="https://avatars.githubusercontent.com/u/3213697?s=48" width="24" height="24" alt=""></a> [a1batross](https://github.com/a1batross)<br><sub>Alibek Omarov</sub> | **816** | ▁▁▁▂▂▂▁▂▂█▂▂ |
 | 2 | <a href="https://github.com/PhysShell"><img src="https://avatars.githubusercontent.com/u/45852143?s=48" width="24" height="24" alt=""></a> [PhysShell](https://github.com/PhysShell) | **787** | ▁▁▁▁▁▆▇▅▅█▅▄ |

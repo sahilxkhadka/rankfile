@@ -4,9 +4,9 @@
 
 11 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/maria-rcks"><img src="https://avatars.githubusercontent.com/u/254055478?s=48" width="24" height="24" alt=""></a> [maria-rcks](https://github.com/maria-rcks)<br><sub>maria</sub> | **908** | 8,277 | 62d | +67% | 82 | 939 | unclear | ▁▁▁▁▂▁▁▁▃▂▄█ |
 | 2 | <a href="https://github.com/montoyamoraga"><img src="https://avatars.githubusercontent.com/u/3926350?s=48" width="24" height="24" alt=""></a> [montoyamoraga](https://github.com/montoyamoraga)<br><sub>aarón montoya-moraga</sub> | **886** | 9,984 | 0d | +3% | 414 | 570 | 45 <sub>0.5%</sub> | ▁▁▃█▄█▂▆▅▄▅▃ |
@@ -106,9 +106,9 @@
 | 96 | <a href="https://github.com/frontendchile"><img src="https://avatars.githubusercontent.com/u/25823467?s=48" width="24" height="24" alt=""></a> [frontendchile](https://github.com/frontendchile)<br><sub>Front End Chile</sub> | **104** | 0 | 0d | 0% | 0 | 249 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 97 | <a href="https://github.com/m3dora"><img src="https://avatars.githubusercontent.com/u/189401973?s=48" width="24" height="24" alt=""></a> [m3dora](https://github.com/m3dora) | **84** | 0 | 0d | 0% | 0 | 206 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -142,9 +142,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/aledbf"><img src="https://avatars.githubusercontent.com/u/161571?s=48" width="24" height="24" alt=""></a> [aledbf](https://github.com/aledbf)<br><sub>Manuel Alejandro de Brito Fontes</sub> | **4,709 <sub>84.7%</sub>** | ▂▁▁▁▁▁▁▁▃▄▇█ |
 | 2 | <a href="https://github.com/paulovillarroel"><img src="https://avatars.githubusercontent.com/u/52899164?s=48" width="24" height="24" alt=""></a> [paulovillarroel](https://github.com/paulovillarroel)<br><sub>Paulo Villarroel</sub> | **1,998 <sub>99.5%</sub>** | ▁▁▂▂▂▂▂▂▂▂▅█ |
@@ -159,9 +159,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/NachoOFC"><img src="https://avatars.githubusercontent.com/u/105531940?s=48" width="24" height="24" alt=""></a> [NachoOFC](https://github.com/NachoOFC)<br><sub>Nacho</sub> | **365+d** | ▅▇▇█▆█▆▅▅▃▃▂ |
 | 2 | <a href="https://github.com/ppizarror"><img src="https://avatars.githubusercontent.com/u/12925256?s=48" width="24" height="24" alt=""></a> [ppizarror](https://github.com/ppizarror)<br><sub>Pablo Pizarro R.</sub> | **96d** | ▁▂▁▃▃▃▃▄▂▃▆█ |
@@ -191,9 +191,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jaabell"><img src="https://avatars.githubusercontent.com/u/5404696?s=48" width="24" height="24" alt=""></a> [jaabell](https://github.com/jaabell)<br><sub>Jose A. Abell</sub> | **+425%** | ▁▁▁▁▁▁▁▁▁▂▂█ |
 | 2 | <a href="https://github.com/DarkGhostHunter"><img src="https://avatars.githubusercontent.com/u/5141911?s=48" width="24" height="24" alt=""></a> [DarkGhostHunter](https://github.com/DarkGhostHunter)<br><sub>Italo</sub> | **+237%** | ▁▂▄▅▃▂▂▂▂▃▇█ |
@@ -223,9 +223,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/montoyamoraga"><img src="https://avatars.githubusercontent.com/u/3926350?s=48" width="24" height="24" alt=""></a> [montoyamoraga](https://github.com/montoyamoraga)<br><sub>aarón montoya-moraga</sub> | **414** | ▁▁▃█▄█▂▆▅▄▅▃ |
 | 2 | <a href="https://github.com/wachunei"><img src="https://avatars.githubusercontent.com/u/1024246?s=48" width="24" height="24" alt=""></a> [wachunei](https://github.com/wachunei)<br><sub>Pedro Pablo Aste Kompen</sub> | **262** | ▂▅█▆▅▇▄▃▄▃▄▃ |
@@ -291,7 +291,7 @@
 
 <details><summary>Santiago (39)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/maria-rcks"><img src="https://avatars.githubusercontent.com/u/254055478?s=48" width="24" height="24" alt=""></a> [maria-rcks](https://github.com/maria-rcks)<br><sub>maria</sub> | **908** | ▁▁▁▁▂▁▁▁▃▂▄█ |
 | 2 | <a href="https://github.com/Axel-DaMage"><img src="https://avatars.githubusercontent.com/u/178504369?s=48" width="24" height="24" alt=""></a> [Axel-DaMage](https://github.com/Axel-DaMage)<br><sub>inop1a</sub> | **854** | ▂▂▂▂▂▂▄█▅█▇▄ |
@@ -323,7 +323,7 @@
 
 <details><summary>Valparaíso (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/bidah"><img src="https://avatars.githubusercontent.com/u/1574028?s=48" width="24" height="24" alt=""></a> [bidah](https://github.com/bidah)<br><sub>Rodrigo Figueroa</sub> | **723** | ▅▆█▇▃▄▇▇▇▇▅▄ |
 | 2 | <a href="https://github.com/rivaquiroga"><img src="https://avatars.githubusercontent.com/u/31421616?s=48" width="24" height="24" alt=""></a> [rivaquiroga](https://github.com/rivaquiroga)<br><sub>Riva Quiroga</sub> | **663** | ▄▆▂▇▅▃▃█▆▆▆▄ |

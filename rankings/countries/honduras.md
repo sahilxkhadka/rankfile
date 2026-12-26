@@ -4,9 +4,9 @@
 
 8 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/Siumauricio"><img src="https://avatars.githubusercontent.com/u/47042324?s=48" width="24" height="24" alt=""></a> [Siumauricio](https://github.com/Siumauricio)<br><sub>Mauricio Siu</sub> | **858** | 3,978 | 8d | -10% | 465 | 634 | unclear | ▂█▆▆▂▂▃▄▃▁▃▂ |
 | 2 | <a href="https://github.com/dansiegel"><img src="https://avatars.githubusercontent.com/u/3860573?s=48" width="24" height="24" alt=""></a> [dansiegel](https://github.com/dansiegel)<br><sub>Dan Siegel</sub> | **778** | 846 | 94d | 0% | 11 | 514 | 57 <sub>9.2%</sub> | ▁▁▁▁▂▄▅▅▄██▇ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/coco-napky"><img src="https://avatars.githubusercontent.com/u/8443744?s=48" width="24" height="24" alt=""></a> [coco-napky](https://github.com/coco-napky)<br><sub>Brandon Napky</sub> | **59** | 0 | 0d | 0% | 0 | 43 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/jorgeacaballero"><img src="https://avatars.githubusercontent.com/u/2957505?s=48" width="24" height="24" alt=""></a> [jorgeacaballero](https://github.com/jorgeacaballero)<br><sub>Jorge Caballero</sub> | **58** | 0 | 0d | 0% | 0 | 21 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/MGeovany"><img src="https://avatars.githubusercontent.com/u/37640685?s=48" width="24" height="24" alt=""></a> [MGeovany](https://github.com/MGeovany)<br><sub>Marlon Geovany Castro</sub> | **342 <sub>20.2%</sub>** | ▁▂▂▁▃▃▂▄█▇▃▁ |
 | 2 | <a href="https://github.com/robertraf"><img src="https://avatars.githubusercontent.com/u/33938510?s=48" width="24" height="24" alt=""></a> [robertraf](https://github.com/robertraf)<br><sub>Roberto Ramírez</sub> | **59 <sub>62.8%</sub>** | ▂▂▃▄▃█▄▅▄▄▆▇ |
@@ -159,9 +159,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ciriast"><img src="https://avatars.githubusercontent.com/u/129349826?s=48" width="24" height="24" alt=""></a> [ciriast](https://github.com/ciriast)<br><sub>Carlos Irias</sub> | **116d** | ▄▄▄▅▄█▅▃▃▃▃▃ |
 | 2 | <a href="https://github.com/dansiegel"><img src="https://avatars.githubusercontent.com/u/3860573?s=48" width="24" height="24" alt=""></a> [dansiegel](https://github.com/dansiegel)<br><sub>Dan Siegel</sub> | **94d** | ▁▁▁▁▂▄▅▅▄██▇ |
@@ -191,9 +191,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/f1lander"><img src="https://avatars.githubusercontent.com/u/5679878?s=48" width="24" height="24" alt=""></a> [f1lander](https://github.com/f1lander)<br><sub>ethdax</sub> | **+206%** | ▁▁▁▁▁▂▁▁▁▂▄█ |
 | 2 | <a href="https://github.com/Asterki"><img src="https://avatars.githubusercontent.com/u/69395859?s=48" width="24" height="24" alt=""></a> [Asterki](https://github.com/Asterki)<br><sub>Fernando Rivera</sub> | **+164%** | ▂▃▂▃▃▂▂▂▂▃█▃ |
@@ -207,9 +207,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Siumauricio"><img src="https://avatars.githubusercontent.com/u/47042324?s=48" width="24" height="24" alt=""></a> [Siumauricio](https://github.com/Siumauricio)<br><sub>Mauricio Siu</sub> | **465** | ▂█▆▆▂▂▃▄▃▁▃▂ |
 | 2 | <a href="https://github.com/f1lander"><img src="https://avatars.githubusercontent.com/u/5679878?s=48" width="24" height="24" alt=""></a> [f1lander](https://github.com/f1lander)<br><sub>ethdax</sub> | **69** | ▁▁▁▁▁▂▁▁▁▂▄█ |
@@ -259,7 +259,7 @@
 
 <details><summary>Tegucigalpa (22)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/cafadev"><img src="https://avatars.githubusercontent.com/u/20230228?s=48" width="24" height="24" alt=""></a> [cafadev](https://github.com/cafadev)<br><sub>Christopher A. Flores</sub> | **665** | ▃▃▂▁▂▃▃▄▅▂▅█ |
 | 2 | <a href="https://github.com/robertraf"><img src="https://avatars.githubusercontent.com/u/33938510?s=48" width="24" height="24" alt=""></a> [robertraf](https://github.com/robertraf)<br><sub>Roberto Ramírez</sub> | **630** | ▂▂▃▄▃█▄▅▄▄▆▇ |
@@ -288,7 +288,7 @@
 
 <details><summary>San Pedro Sula (14)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Siumauricio"><img src="https://avatars.githubusercontent.com/u/47042324?s=48" width="24" height="24" alt=""></a> [Siumauricio](https://github.com/Siumauricio)<br><sub>Mauricio Siu</sub> | **858** | ▂█▆▆▂▂▃▄▃▁▃▂ |
 | 2 | <a href="https://github.com/Turupawn"><img src="https://avatars.githubusercontent.com/u/707484?s=48" width="24" height="24" alt=""></a> [Turupawn](https://github.com/Turupawn)<br><sub>Ahmed Castro</sub> | **665** | ▂▂▂▁▂▂▅▄▃▅▅█ |

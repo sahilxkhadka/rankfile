@@ -4,9 +4,9 @@
 
 9 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/tashfeenahmed"><img src="https://avatars.githubusercontent.com/u/9307356?s=48" width="24" height="24" alt=""></a> [tashfeenahmed](https://github.com/tashfeenahmed)<br><sub>Tashfeen</sub> | **933** | 4,817 | 107d | -1% | 4 | 2,833 | unclear | ▁█▂▂▂▄▃▂▃▄▄▇ |
 | 2 | <a href="https://github.com/guibranco"><img src="https://avatars.githubusercontent.com/u/3362854?s=48" width="24" height="24" alt=""></a> [guibranco](https://github.com/guibranco)<br><sub>Guilherme Branco Stracini</sub> | **907** | 13,090 | 25d | 0% | 7,892 | 927 | 503 <sub>17.4%</sub> | ▂▃▄▆▅▅▆▄▄▄█▃ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/i1idan"><img src="https://avatars.githubusercontent.com/u/61593022?s=48" width="24" height="24" alt=""></a> [i1idan](https://github.com/i1idan)<br><sub>Maryam Saeedi</sub> | **122** | 0 | 0d | -2% | 0 | 454 | · | ▁▁▁▁▁▁▁▁█▁▁▁ |
 | 100 | <a href="https://github.com/Bouncey"><img src="https://avatars.githubusercontent.com/u/18572518?s=48" width="24" height="24" alt=""></a> [Bouncey](https://github.com/Bouncey)<br><sub>Stuart Taylor</sub> | **94** | 0 | 0d | 0% | 0 | 355 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/rjrodger"><img src="https://avatars.githubusercontent.com/u/138608?s=48" width="24" height="24" alt=""></a> [rjrodger](https://github.com/rjrodger)<br><sub>Richard Rodger</sub> | **23,568 <sub>69.8%</sub>** | ▁▁▁▁▃▂▅▄█▅▃▃ |
 | 2 | <a href="https://github.com/stack72"><img src="https://avatars.githubusercontent.com/u/227823?s=48" width="24" height="24" alt=""></a> [stack72](https://github.com/stack72)<br><sub>Paul Stack</sub> | **2,257 <sub>56%</sub>** | ▃▄▆▇▅▆▆▆▇▇▇█ |
@@ -160,9 +160,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/wsdo"><img src="https://avatars.githubusercontent.com/u/9738969?s=48" width="24" height="24" alt=""></a> [wsdo](https://github.com/wsdo)<br><sub>Xishu</sub> | **246d** | ▃▁▁▂▃▅▆▃▃▆█▄ |
 | 2 | <a href="https://github.com/stack72"><img src="https://avatars.githubusercontent.com/u/227823?s=48" width="24" height="24" alt=""></a> [stack72](https://github.com/stack72)<br><sub>Paul Stack</sub> | **222d** | ▃▄▆▇▅▆▆▆▇▇▇█ |
@@ -192,9 +192,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jmcnamara"><img src="https://avatars.githubusercontent.com/u/94267?s=48" width="24" height="24" alt=""></a> [jmcnamara](https://github.com/jmcnamara)<br><sub>John McNamara</sub> | **+163%** | ▁▂▂▁▂▁▂▃▁▃█▅ |
 | 2 | <a href="https://github.com/flaviojmendes"><img src="https://avatars.githubusercontent.com/u/2036723?s=48" width="24" height="24" alt=""></a> [flaviojmendes](https://github.com/flaviojmendes)<br><sub>Flávio Mendes</sub> | **+100%** | ▁▂▁▂▁█▂▂▁▂▂▅ |
@@ -219,9 +219,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/guibranco"><img src="https://avatars.githubusercontent.com/u/3362854?s=48" width="24" height="24" alt=""></a> [guibranco](https://github.com/guibranco)<br><sub>Guilherme Branco Stracini</sub> | **7,892** | ▂▃▄▆▅▅▆▄▄▄█▃ |
 | 2 | <a href="https://github.com/ematipico"><img src="https://avatars.githubusercontent.com/u/602478?s=48" width="24" height="24" alt=""></a> [ematipico](https://github.com/ematipico)<br><sub>Emanuele Stoppa</sub> | **2,384** | ▃▆▇█▇▆▅▅▇▆▆▃ |
@@ -287,7 +287,7 @@
 
 <details><summary>Dublin (54)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/tashfeenahmed"><img src="https://avatars.githubusercontent.com/u/9307356?s=48" width="24" height="24" alt=""></a> [tashfeenahmed](https://github.com/tashfeenahmed)<br><sub>Tashfeen</sub> | **933** | ▁█▂▂▂▄▃▂▃▄▄▇ |
 | 2 | <a href="https://github.com/guibranco"><img src="https://avatars.githubusercontent.com/u/3362854?s=48" width="24" height="24" alt=""></a> [guibranco](https://github.com/guibranco)<br><sub>Guilherme Branco Stracini</sub> | **907** | ▂▃▄▆▅▅▆▄▄▄█▃ |
@@ -319,7 +319,7 @@
 
 <details><summary>Cork (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/tunetheweb"><img src="https://avatars.githubusercontent.com/u/10931297?s=48" width="24" height="24" alt=""></a> [tunetheweb](https://github.com/tunetheweb)<br><sub>Barry Pollard</sub> | **780** | █▆▅▆▃▄▄▃▇▄▅▄ |
 | 2 | <a href="https://github.com/techfort"><img src="https://avatars.githubusercontent.com/u/4130173?s=48" width="24" height="24" alt=""></a> [techfort](https://github.com/techfort)<br><sub>Gionata "Joe" Minichino</sub> | **607** | ▁▂▁▂█▅▂▂▁▁▁▂ |
@@ -330,7 +330,7 @@
 
 <details><summary>Galway (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/joreilly"><img src="https://avatars.githubusercontent.com/u/6302?s=48" width="24" height="24" alt=""></a> [joreilly](https://github.com/joreilly)<br><sub>John O'Reilly</sub> | **743** | ▂▂▁▁▁▂▂█▅▇▅▇ |
 | 2 | <a href="https://github.com/cpq"><img src="https://avatars.githubusercontent.com/u/601816?s=48" width="24" height="24" alt=""></a> [cpq](https://github.com/cpq)<br><sub>Sergey Lyubka</sub> | **711** | ▂▃▂█▅▅▂▂▃▅▄▄ |

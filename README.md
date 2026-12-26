@@ -2,37 +2,37 @@
 
 # Wander GitRank
 
-**Every commit comes from somewhere.**<br>
+**Where do you rank on GitHub?**<br>
 GitHub developers in 150 countries, ranked by how they work.
 
-[World boards](rankings/world/score.md) · [Countries](#countries) · [How ranking works](docs/method.md) · [Contributing](CONTRIBUTING.md)
+[World rankings](rankings/world/score.md) · [Countries](#countries) · [How ranking works](docs/method.md) · [Contributing](CONTRIBUTING.md)
 
-<img src="docs/images/home.jpg" alt="The Wander GitRank website: a dotted globe on yellow, under the headline Every commit comes from somewhere" width="100%">
+<img src="docs/images/home.jpg" alt="The Wander GitRank home page: a search box under the headline Where do you rank on GitHub, and a top three" width="100%">
 
-<img src="docs/images/board.jpg" alt="A split-flap board of the ten highest Wander Scores" width="32%"> <img src="docs/images/cabin.jpg" alt="A plane cabin where fuller seats mean more commits written with Claude" width="32%"> <img src="docs/images/passport.jpg" alt="A developer passport with a year ring, rank and stamps" width="32%">
+<img src="docs/images/board.jpg" alt="A split-flap board of the world's top ten" width="32%"> <img src="docs/images/cabin.jpg" alt="A plane cabin where fuller seats mean more commits written with Claude" width="32%"> <img src="docs/images/passport.jpg" alt="A developer passport with a year ring, rank and stamps" width="32%">
 
 </div>
 
-Most GitHub rankings sort by one number, and automated commits win. Wander GitRank looks at steady days, code review, momentum and teamwork, and shows how much of someone's public work is co-authored with Claude.
+Most GitHub rankings sort by one number, and automated commits win. Wander GitRank looks at steady days, code review and teamwork, and shows how much of someone's public work is co-authored with Claude.
 
-- **Seven boards**: Wander Score, contributions, Claude co-pilots, current streak, momentum, code reviews and followers.
-- **Country and city boards**, all readable right here as Markdown.
+- **Seven rankings**: overall, contributions, commits with Claude, streak, rising, code reviews and followers.
+- **Country and city rankings**, all readable right here as Markdown.
 - **Anyone can join**: add your username to [`config/guests.json`](config/guests.json), no following needed.
 - **Passports**: a page per developer with their year, stamps, a share card and a README badge.
-- **Duels**: any two developers, eight rounds.
-- **A website worth exploring**: a globe that flies as you scroll, a split-flap board, and a plane cabin that fills with Claude users.
+- **Compare**: any two developers, side by side.
+- **A website that's quick to browse**: search for anyone, start from your own country, and watch a split-flap board and a plane cabin fill up.
 
 <!-- rankings:start -->
 
 **15,002 developers** ranked across **150 countries**. Last refresh: 2026-12-26.
 
-### World boards
+### World rankings
 
-[Wander Score](rankings/world/score.md) · [Contributions](rankings/world/contributions.md) · [Claude co-pilots](rankings/world/claude.md) · [Current streak](rankings/world/streak.md) · [Momentum](rankings/world/momentum.md) · [Code reviews](rankings/world/reviews.md) · [Followers](rankings/world/followers.md)
+[Overall](rankings/world/score.md) · [Contributions](rankings/world/contributions.md) · [With Claude](rankings/world/claude.md) · [Streak](rankings/world/streak.md) · [Rising](rankings/world/momentum.md) · [Reviews](rankings/world/reviews.md) · [Followers](rankings/world/followers.md)
 
-### Top 10 by Wander Score
+### Top 10 in the world
 
-| # | Developer | Country | Wander Score | Year |
+| # | Developer | Country | Score | Year |
 |--:|:--|:--|--:|:--|
 | 1 | <a href="https://github.com/steipete"><img src="https://avatars.githubusercontent.com/u/58493?s=48" width="24" height="24" alt=""></a> [steipete](https://github.com/steipete)<br><sub>Peter Steinberger</sub> | 🇬🇧 [United Kingdom](rankings/countries/united-kingdom.md) | **1,000** | ▅▄▄▇█▄▅▄█▅▂▁ |
 | 2 | <a href="https://github.com/kentcdodds"><img src="https://avatars.githubusercontent.com/u/1500684?s=48" width="24" height="24" alt=""></a> [kentcdodds](https://github.com/kentcdodds)<br><sub>Kent C. Dodds</sub> | 🇺🇸 [United States](rankings/countries/united-states.md) | **990** | ▃▅▃▃▂▃▄▇▆█▆▄ |
@@ -45,9 +45,9 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 | 9 | <a href="https://github.com/onevcat"><img src="https://avatars.githubusercontent.com/u/1019875?s=48" width="24" height="24" alt=""></a> [onevcat](https://github.com/onevcat)<br><sub>Wei Wang</sub> | 🇨🇳 [China](rankings/countries/china.md) | **979** | ▃▆▅▇▄▅▅▄▆▅▆█ |
 | 10 | <a href="https://github.com/t3dotgg"><img src="https://avatars.githubusercontent.com/u/6751787?s=48" width="24" height="24" alt=""></a> [t3dotgg](https://github.com/t3dotgg)<br><sub>Theo Browne</sub> | 🇺🇸 [United States](rankings/countries/united-states.md) | **978** | ▁▁▁▁▁▂▂▂▅█▂▅ |
 
-### Top 10 flying with Claude
+### Top 10 with Claude
 
-| # | Developer | Country | Claude co-pilots | Year |
+| # | Developer | Country | Commits with Claude | Year |
 |--:|:--|:--|--:|:--|
 | 1 | <a href="https://github.com/rjrodger"><img src="https://avatars.githubusercontent.com/u/138608?s=48" width="24" height="24" alt=""></a> [rjrodger](https://github.com/rjrodger)<br><sub>Richard Rodger</sub> | 🇮🇪 [Ireland](rankings/countries/ireland.md) | **23,568 <sub>69.8%</sub>** | ▁▁▁▁▃▂▅▄█▅▃▃ |
 | 2 | <a href="https://github.com/noahgift"><img src="https://avatars.githubusercontent.com/u/58792?s=48" width="24" height="24" alt=""></a> [noahgift](https://github.com/noahgift)<br><sub>Noah Gift</sub> | 🇪🇸 [Spain](rankings/countries/spain.md) | **22,952 <sub>84.4%</sub>** | ▃▇█▄▃▃▁▂▄▄▇▅ |

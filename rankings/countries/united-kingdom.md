@@ -4,9 +4,9 @@
 
 13 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/steipete"><img src="https://avatars.githubusercontent.com/u/58493?s=48" width="24" height="24" alt=""></a> [steipete](https://github.com/steipete)<br><sub>Peter Steinberger</sub> | **1000** | 112,665 | 179d | 0% | 647 | 53,955 | unclear | ▅▄▄▇█▄▅▄█▅▂▁ |
 | 2 | <a href="https://github.com/rohitg00"><img src="https://avatars.githubusercontent.com/u/48523873?s=48" width="24" height="24" alt=""></a> [rohitg00](https://github.com/rohitg00)<br><sub>Rohit Ghumare</sub> | **975** | 10,878 | 31d | +51% | 83 | 8,039 | unclear | ▁▄▃▇█▃▂▂▂▄▃▅ |
@@ -117,9 +117,9 @@
 | 107 | <a href="https://github.com/TheBloke"><img src="https://avatars.githubusercontent.com/u/784313?s=48" width="24" height="24" alt=""></a> [TheBloke](https://github.com/TheBloke)<br><sub>Tom Jobbins</sub> | **123** | 0 | 0d | 0% | 0 | 2,800 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 108 | <a href="https://github.com/VagrantStory"><img src="https://avatars.githubusercontent.com/u/4069972?s=48" width="24" height="24" alt=""></a> [VagrantStory](https://github.com/VagrantStory)<br><sub>mohammad</sub> | **116** | 0 | 0d | 0% | 0 | 2,059 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -153,9 +153,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/PaulKinlan"><img src="https://avatars.githubusercontent.com/u/45510?s=48" width="24" height="24" alt=""></a> [PaulKinlan](https://github.com/PaulKinlan)<br><sub>Paul Kinlan</sub> | **3,504 <sub>10.7%</sub>** | ▁▁▁▂▁▄▂▃▄█▄▂ |
 | 2 | <a href="https://github.com/MaggieAppleton"><img src="https://avatars.githubusercontent.com/u/5599295?s=48" width="24" height="24" alt=""></a> [MaggieAppleton](https://github.com/MaggieAppleton)<br><sub>Maggie Appleton</sub> | **1,764 <sub>42.4%</sub>** | ▁▂▂▃▃▂▃▄▃█▄▅ |
@@ -169,9 +169,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/danielroe"><img src="https://avatars.githubusercontent.com/u/28706372?s=48" width="24" height="24" alt=""></a> [danielroe](https://github.com/danielroe)<br><sub>Daniel Roe</sub> | **251d** | ▂▃▃▂▃▃▄▄▆█▇▄ |
 | 2 | <a href="https://github.com/cortinico"><img src="https://avatars.githubusercontent.com/u/3001957?s=48" width="24" height="24" alt=""></a> [cortinico](https://github.com/cortinico)<br><sub>Nicola Corti</sub> | **216d** | ▃▅▆▃▇▆▇▅█▅▇▇ |
@@ -201,9 +201,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jasondavies"><img src="https://avatars.githubusercontent.com/u/31223?s=48" width="24" height="24" alt=""></a> [jasondavies](https://github.com/jasondavies)<br><sub>Jason Davies</sub> | **+273%** | ▁▁▂▅▁▁▁▁▂█▅▃ |
 | 2 | <a href="https://github.com/spite"><img src="https://avatars.githubusercontent.com/u/731885?s=48" width="24" height="24" alt=""></a> [spite](https://github.com/spite)<br><sub>Jaume Sanchez</sub> | **+244%** | ▄▄▂▂▁▁▁▂▂▄█▄ |
@@ -233,9 +233,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/MikeMcQuaid"><img src="https://avatars.githubusercontent.com/u/125011?s=48" width="24" height="24" alt=""></a> [MikeMcQuaid](https://github.com/MikeMcQuaid)<br><sub>Mike McQuaid</sub> | **2,691** | ▂▂▃▃▅▆▃▃▄▃█▅ |
 | 2 | <a href="https://github.com/danharrin"><img src="https://avatars.githubusercontent.com/u/41773797?s=48" width="24" height="24" alt=""></a> [danharrin](https://github.com/danharrin)<br><sub>Dan Harrin</sub> | **1,806** | ▃▄▃▃▃▄▄▂▄▆▇█ |
@@ -301,7 +301,7 @@
 
 <details><summary>London (64)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/steipete"><img src="https://avatars.githubusercontent.com/u/58493?s=48" width="24" height="24" alt=""></a> [steipete](https://github.com/steipete)<br><sub>Peter Steinberger</sub> | **1,000** | ▅▄▄▇█▄▅▄█▅▂▁ |
 | 2 | <a href="https://github.com/lissy93"><img src="https://avatars.githubusercontent.com/u/1862727?s=48" width="24" height="24" alt=""></a> [lissy93](https://github.com/lissy93)<br><sub>Alicia Sykes</sub> | **949** | ▃▃▅▇▆▇▇▆▇▇█▄ |
@@ -333,7 +333,7 @@
 
 <details><summary>Edinburgh (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/MikeMcQuaid"><img src="https://avatars.githubusercontent.com/u/125011?s=48" width="24" height="24" alt=""></a> [MikeMcQuaid](https://github.com/MikeMcQuaid)<br><sub>Mike McQuaid</sub> | **944** | ▂▂▃▃▅▆▃▃▄▃█▅ |
 | 2 | <a href="https://github.com/danielroe"><img src="https://avatars.githubusercontent.com/u/28706372?s=48" width="24" height="24" alt=""></a> [danielroe](https://github.com/danielroe)<br><sub>Daniel Roe</sub> | **871** | ▂▃▃▂▃▃▄▄▆█▇▄ |

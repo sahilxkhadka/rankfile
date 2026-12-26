@@ -4,9 +4,9 @@
 
 7 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/sagikazarmark"><img src="https://avatars.githubusercontent.com/u/1226384?s=48" width="24" height="24" alt=""></a> [sagikazarmark](https://github.com/sagikazarmark)<br><sub>Márk Sági-Kazár</sub> | **922** | 11,021 | 180d | +6% | 847 | 1,406 | 393 <sub>4.3%</sub> | ▃▂▃▄▆▃▆▅█▇▆▅ |
 | 2 | <a href="https://github.com/zkochan"><img src="https://avatars.githubusercontent.com/u/1927579?s=48" width="24" height="24" alt=""></a> [zkochan](https://github.com/zkochan)<br><sub>Zoltan Kochan</sub> | **909** | 13,436 | 257d | 0% | 1,911 | 2,285 | 1,080 <sub>17.9%</sub> | ▂▂▄▅█▅▂▃▅▄▅▃ |
@@ -111,9 +111,9 @@
 | 101 | <a href="https://github.com/johntakesnote"><img src="https://avatars.githubusercontent.com/u/29314819?s=48" width="24" height="24" alt=""></a> [johntakesnote](https://github.com/johntakesnote)<br><sub>John Astern</sub> | **90** | 0 | 0d | 0% | 0 | 672 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 102 | <a href="https://github.com/hunslater"><img src="https://avatars.githubusercontent.com/u/951476?s=48" width="24" height="24" alt=""></a> [hunslater](https://github.com/hunslater) | **84** | 0 | 0d | 0% | 0 | 144 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -147,9 +147,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/zkochan"><img src="https://avatars.githubusercontent.com/u/1927579?s=48" width="24" height="24" alt=""></a> [zkochan](https://github.com/zkochan)<br><sub>Zoltan Kochan</sub> | **1,080 <sub>17.9%</sub>** | ▂▂▄▅█▅▂▃▅▄▅▃ |
 | 2 | <a href="https://github.com/sagikazarmark"><img src="https://avatars.githubusercontent.com/u/1226384?s=48" width="24" height="24" alt=""></a> [sagikazarmark](https://github.com/sagikazarmark)<br><sub>Márk Sági-Kazár</sub> | **393 <sub>4.3%</sub>** | ▃▂▃▄▆▃▆▅█▇▆▅ |
@@ -160,9 +160,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/asciimoo"><img src="https://avatars.githubusercontent.com/u/20240?s=48" width="24" height="24" alt=""></a> [asciimoo](https://github.com/asciimoo)<br><sub>Adam Tauber</sub> | **320d** | ▂▅█▇▄▅▄▄▅▄▆▄ |
 | 2 | <a href="https://github.com/zkochan"><img src="https://avatars.githubusercontent.com/u/1927579?s=48" width="24" height="24" alt=""></a> [zkochan](https://github.com/zkochan)<br><sub>Zoltan Kochan</sub> | **257d** | ▂▂▄▅█▅▂▃▅▄▅▃ |
@@ -192,9 +192,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/oroszgy"><img src="https://avatars.githubusercontent.com/u/145334?s=48" width="24" height="24" alt=""></a> [oroszgy](https://github.com/oroszgy)<br><sub>György Orosz</sub> | **+222%** | ▁▁▂▁▂▅▂▂▁█▇▄ |
 | 2 | <a href="https://github.com/l1x"><img src="https://avatars.githubusercontent.com/u/20079?s=48" width="24" height="24" alt=""></a> [l1x](https://github.com/l1x)<br><sub>Istvan</sub> | **+157%** | ▅▂▃▅▂▁▁▂▂▂▇█ |
@@ -224,9 +224,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/zkochan"><img src="https://avatars.githubusercontent.com/u/1927579?s=48" width="24" height="24" alt=""></a> [zkochan](https://github.com/zkochan)<br><sub>Zoltan Kochan</sub> | **1,911** | ▂▂▄▅█▅▂▃▅▄▅▃ |
 | 2 | <a href="https://github.com/bugadani"><img src="https://avatars.githubusercontent.com/u/977627?s=48" width="24" height="24" alt=""></a> [bugadani](https://github.com/bugadani)<br><sub>Dániel Buga</sub> | **1,057** | ▃▄▄▅▃▅▄▅▄▄█▅ |
@@ -292,7 +292,7 @@
 
 <details><summary>Budapest (64)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/sagikazarmark"><img src="https://avatars.githubusercontent.com/u/1226384?s=48" width="24" height="24" alt=""></a> [sagikazarmark](https://github.com/sagikazarmark)<br><sub>Márk Sági-Kazár</sub> | **922** | ▃▂▃▄▆▃▆▅█▇▆▅ |
 | 2 | <a href="https://github.com/zkochan"><img src="https://avatars.githubusercontent.com/u/1927579?s=48" width="24" height="24" alt=""></a> [zkochan](https://github.com/zkochan)<br><sub>Zoltan Kochan</sub> | **909** | ▂▂▄▅█▅▂▃▅▄▅▃ |
@@ -324,7 +324,7 @@
 
 <details><summary>Szeged (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/cstamas"><img src="https://avatars.githubusercontent.com/u/45165?s=48" width="24" height="24" alt=""></a> [cstamas](https://github.com/cstamas)<br><sub>Tamas Cservenak</sub> | **824** | ▃▇▅▅▇▇▅▆▆▆█▄ |
 | 2 | <a href="https://github.com/renatahodovan"><img src="https://avatars.githubusercontent.com/u/3356404?s=48" width="24" height="24" alt=""></a> [renatahodovan](https://github.com/renatahodovan)<br><sub>Renáta Hodován</sub> | **588** | ▁▁▁▁▁▃▄▂▆▇█▁ |

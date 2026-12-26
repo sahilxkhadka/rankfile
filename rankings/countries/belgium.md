@@ -4,9 +4,9 @@
 
 9 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/NielsRogge"><img src="https://avatars.githubusercontent.com/u/48327001?s=48" width="24" height="24" alt=""></a> [NielsRogge](https://github.com/NielsRogge) | **955** | 15,068 | 90d | 0% | 10 | 4,803 | 1,154 <sub>27.2%</sub> | ▃▄▄▄▄▄▄███▇▅ |
 | 2 | <a href="https://github.com/freekmurze"><img src="https://avatars.githubusercontent.com/u/483853?s=48" width="24" height="24" alt=""></a> [freekmurze](https://github.com/freekmurze)<br><sub>Freek Van der Herten</sub> | **935** | 11,767 | 26d | +20% | 201 | 5,298 | 3,679 <sub>33%</sub> | ▁▂▂▂▁▂▁▂█▄▃▅ |
@@ -111,9 +111,9 @@
 | 101 | <a href="https://github.com/Jdmbs"><img src="https://avatars.githubusercontent.com/u/133748940?s=48" width="24" height="24" alt=""></a> [Jdmbs](https://github.com/Jdmbs)<br><sub>Jente De Meyer</sub> | **83** | 0 | 0d | 0% | 0 | 393 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 102 | <a href="https://github.com/lrz"><img src="https://avatars.githubusercontent.com/u/8759?s=48" width="24" height="24" alt=""></a> [lrz](https://github.com/lrz)<br><sub>Laurent Sansonetti</sub> | **82** | 0 | 0d | 0% | 0 | 377 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -147,9 +147,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/freekmurze"><img src="https://avatars.githubusercontent.com/u/483853?s=48" width="24" height="24" alt=""></a> [freekmurze](https://github.com/freekmurze)<br><sub>Freek Van der Herten</sub> | **3,679 <sub>33%</sub>** | ▁▂▂▂▁▂▁▂█▄▃▅ |
 | 2 | <a href="https://github.com/mariusandra"><img src="https://avatars.githubusercontent.com/u/53387?s=48" width="24" height="24" alt=""></a> [mariusandra](https://github.com/mariusandra)<br><sub>Marius Andra</sub> | **1,859 <sub>33.6%</sub>** | ▁▂▂▂▂▂▂▃▅▄█▆ |
@@ -163,9 +163,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/JoviDeCroock"><img src="https://avatars.githubusercontent.com/u/17125876?s=48" width="24" height="24" alt=""></a> [JoviDeCroock](https://github.com/JoviDeCroock)<br><sub>Jovi De Croock</sub> | **365+d** | ▁▂▃▃▂▃▄▄▄▆▅█ |
 | 2 | <a href="https://github.com/duggytuxy"><img src="https://avatars.githubusercontent.com/u/61513268?s=48" width="24" height="24" alt=""></a> [duggytuxy](https://github.com/duggytuxy)<br><sub>Laurent Minne</sub> | **365+d** | ▂▆▇▇▆█▇▆█▆▇▇ |
@@ -195,9 +195,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/glouppe"><img src="https://avatars.githubusercontent.com/u/477771?s=48" width="24" height="24" alt=""></a> [glouppe](https://github.com/glouppe)<br><sub>Gilles Louppe</sub> | **+714%** | ▁▁▁▁▁▁▁▁▄█▆▃ |
 | 2 | <a href="https://github.com/MichaelDeBoey"><img src="https://avatars.githubusercontent.com/u/6643991?s=48" width="24" height="24" alt=""></a> [MichaelDeBoey](https://github.com/MichaelDeBoey)<br><sub>Michaël De Boey</sub> | **+280%** | ▃▂▂▂▂▂▂▂▂█▇▇ |
@@ -227,9 +227,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/wardpeet"><img src="https://avatars.githubusercontent.com/u/1120926?s=48" width="24" height="24" alt=""></a> [wardpeet](https://github.com/wardpeet)<br><sub>Ward Peeters</sub> | **991** | ▂▄▅▅▄▆▄▃▆▅█▆ |
 | 2 | <a href="https://github.com/MichaelDeBoey"><img src="https://avatars.githubusercontent.com/u/6643991?s=48" width="24" height="24" alt=""></a> [MichaelDeBoey](https://github.com/MichaelDeBoey)<br><sub>Michaël De Boey</sub> | **847** | ▃▂▂▂▂▂▂▂▂█▇▇ |
@@ -295,7 +295,7 @@
 
 <details><summary>Antwerp (14)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/freekmurze"><img src="https://avatars.githubusercontent.com/u/483853?s=48" width="24" height="24" alt=""></a> [freekmurze](https://github.com/freekmurze)<br><sub>Freek Van der Herten</sub> | **935** | ▁▂▂▂▁▂▁▂█▄▃▅ |
 | 2 | <a href="https://github.com/estruyf"><img src="https://avatars.githubusercontent.com/u/2900833?s=48" width="24" height="24" alt=""></a> [estruyf](https://github.com/estruyf)<br><sub>Elio Struyf</sub> | **863** | ▂▄▃▃▂▃▂▄▄▇█▅ |
@@ -316,7 +316,7 @@
 
 <details><summary>Brussels (13)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/burtenshaw"><img src="https://avatars.githubusercontent.com/u/19620375?s=48" width="24" height="24" alt=""></a> [burtenshaw](https://github.com/burtenshaw) | **836** | ▄█▆▇▆▆▂▁▂▃█▃ |
 | 2 | <a href="https://github.com/zbeyens"><img src="https://avatars.githubusercontent.com/u/19695832?s=48" width="24" height="24" alt=""></a> [zbeyens](https://github.com/zbeyens)<br><sub>Ziad Beyens</sub> | **817** | ▁▂▁▂▁▁▁▁▁▃▅█ |
@@ -336,7 +336,7 @@
 
 <details><summary>Ghent (6)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/RobinMalfait"><img src="https://avatars.githubusercontent.com/u/1834413?s=48" width="24" height="24" alt=""></a> [RobinMalfait](https://github.com/RobinMalfait)<br><sub>Robin Malfait</sub> | **832** | ▂▃▂▃▂▂▂▁▁▂█▄ |
 | 2 | <a href="https://github.com/folke"><img src="https://avatars.githubusercontent.com/u/292349?s=48" width="24" height="24" alt=""></a> [folke](https://github.com/folke)<br><sub>Folke Lemaitre</sub> | **804** | ▂▁▂▆█▆▄▂▃▅▆▇ |

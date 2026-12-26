@@ -4,9 +4,9 @@
 
 4 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/apiad"><img src="https://avatars.githubusercontent.com/u/1778204?s=48" width="24" height="24" alt=""></a> [apiad](https://github.com/apiad)<br><sub>Alejandro Piad</sub> | **884** | 14,055 | 4d | 0% | 0 | 459 | 4,832 <sub>41.5%</sub> | ▁▁▂▂▃▃▃▃▃▅█▃ |
 | 2 | <a href="https://github.com/sito8943"><img src="https://avatars.githubusercontent.com/u/40501794?s=48" width="24" height="24" alt=""></a> [sito8943](https://github.com/sito8943)<br><sub>Sito</sub> | **821** | 6,121 | 79d | +35% | 10 | 84 | 1,746 <sub>34.2%</sub> | ▁▂▂▂▂▂▂▁▂▃▇█ |
@@ -106,9 +106,9 @@
 | 96 | <a href="https://github.com/eliogalindo92"><img src="https://avatars.githubusercontent.com/u/81708625?s=48" width="24" height="24" alt=""></a> [eliogalindo92](https://github.com/eliogalindo92)<br><sub>Elio Galindo Fonseca</sub> | **53** | 0 | 0d | 0% | 0 | 46 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 97 | <a href="https://github.com/Obysoftt"><img src="https://avatars.githubusercontent.com/u/83822465?s=48" width="24" height="24" alt=""></a> [Obysoftt](https://github.com/Obysoftt)<br><sub>obisofdev</sub> | **51** | 0 | 0d | 0% | 0 | 38 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -142,9 +142,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/apiad"><img src="https://avatars.githubusercontent.com/u/1778204?s=48" width="24" height="24" alt=""></a> [apiad](https://github.com/apiad)<br><sub>Alejandro Piad</sub> | **4,832 <sub>41.5%</sub>** | ▁▁▂▂▃▃▃▃▃▅█▃ |
 | 2 | <a href="https://github.com/sito8943"><img src="https://avatars.githubusercontent.com/u/40501794?s=48" width="24" height="24" alt=""></a> [sito8943](https://github.com/sito8943)<br><sub>Sito</sub> | **1,746 <sub>34.2%</sub>** | ▁▂▂▂▂▂▂▁▂▃▇█ |
@@ -153,9 +153,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/EduardoProfe666"><img src="https://avatars.githubusercontent.com/u/119138695?s=48" width="24" height="24" alt=""></a> [EduardoProfe666](https://github.com/EduardoProfe666)<br><sub>Eduardo Alejandro González Martell</sub> | **365+d** | ▃▄▃▄▃▃▃▃▃▅██ |
 | 2 | <a href="https://github.com/sito8943"><img src="https://avatars.githubusercontent.com/u/40501794?s=48" width="24" height="24" alt=""></a> [sito8943](https://github.com/sito8943)<br><sub>Sito</sub> | **79d** | ▁▂▂▂▂▂▂▁▂▃▇█ |
@@ -185,9 +185,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/blacknoize404"><img src="https://avatars.githubusercontent.com/u/43705332?s=48" width="24" height="24" alt=""></a> [blacknoize404](https://github.com/blacknoize404)<br><sub>Barnés</sub> | **+140%** | ▂▁▁▁▁▃▁▂▂▇█▃ |
 | 2 | <a href="https://github.com/3horta"><img src="https://avatars.githubusercontent.com/u/93800859?s=48" width="24" height="24" alt=""></a> [3horta](https://github.com/3horta)<br><sub>ehorta</sub> | **+92%** | ▁▂▁▃▂▄▂▂▁▂█▂ |
@@ -202,9 +202,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/markospy"><img src="https://avatars.githubusercontent.com/u/106089823?s=48" width="24" height="24" alt=""></a> [markospy](https://github.com/markospy)<br><sub>Marcos Avila</sub> | **29** | ▂▃▂▃▃▇▅▂▆▄▄█ |
 | 2 | <a href="https://github.com/cuza"><img src="https://avatars.githubusercontent.com/u/10126324?s=48" width="24" height="24" alt=""></a> [cuza](https://github.com/cuza)<br><sub>Dave Cuza</sub> | **14** | ▁▁▁▁▁▁▁▁▁▃█▂ |
@@ -257,7 +257,7 @@
 
 <details><summary>Havana (18)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/AlexSanchez-bit"><img src="https://avatars.githubusercontent.com/u/67154693?s=48" width="24" height="24" alt=""></a> [AlexSanchez-bit](https://github.com/AlexSanchez-bit)<br><sub>Alex Sánchez </sub> | **732** | ▃▅█▄▄▄▃▅▄▃▃▂ |
 | 2 | <a href="https://github.com/Alejandra1113"><img src="https://avatars.githubusercontent.com/u/69020655?s=48" width="24" height="24" alt=""></a> [Alejandra1113](https://github.com/Alejandra1113)<br><sub>Alejandra Monzón</sub> | **443** | ▃▅▄▄▃▄▃▅▆▆█▅ |
@@ -282,7 +282,7 @@
 
 <details><summary>Holguin (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/saulin18"><img src="https://avatars.githubusercontent.com/u/148368921?s=48" width="24" height="24" alt=""></a> [saulin18](https://github.com/saulin18)<br><sub>Saúl Sondón</sub> | **629** | ▄▅▅▄▅▇▃▇█▃▃▃ |
 | 2 | <a href="https://github.com/MiguelAntonioRS"><img src="https://avatars.githubusercontent.com/u/159189630?s=48" width="24" height="24" alt=""></a> [MiguelAntonioRS](https://github.com/MiguelAntonioRS)<br><sub>Miguel</sub> | **509** | ▄█▇▅▅▁▁▁▁▁▁▁ |
@@ -294,7 +294,7 @@
 
 <details><summary>Santiago de Cuba (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/sito8943"><img src="https://avatars.githubusercontent.com/u/40501794?s=48" width="24" height="24" alt=""></a> [sito8943](https://github.com/sito8943)<br><sub>Sito</sub> | **821** | ▁▂▂▂▂▂▂▁▂▃▇█ |
 | 2 | <a href="https://github.com/RoldanIsaac"><img src="https://avatars.githubusercontent.com/u/157665903?s=48" width="24" height="24" alt=""></a> [RoldanIsaac](https://github.com/RoldanIsaac)<br><sub>Orlando Llamos Isaac</sub> | **409** | ▃█▅▅▄▄▂▂▂▁▁▁ |

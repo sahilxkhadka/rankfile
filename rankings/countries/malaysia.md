@@ -4,9 +4,9 @@
 
 8 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/bluwy"><img src="https://avatars.githubusercontent.com/u/34116392?s=48" width="24" height="24" alt=""></a> [bluwy](https://github.com/bluwy)<br><sub>Bjorn Lu</sub> | **845** | 1,629 | 0d | -78% | 580 | 1,672 | 0 | ▃▆▅▆▆█▅▇▅▂▁▁ |
 | 2 | <a href="https://github.com/mkhairi"><img src="https://avatars.githubusercontent.com/u/7901659?s=48" width="24" height="24" alt=""></a> [mkhairi](https://github.com/mkhairi)<br><sub>Khairi Adnan</sub> | **824** | 1,673 | 67d | +2% | 1 | 185 | 70 <sub>8.7%</sub> | ▁▁▁▂▂▃▄▃▄▇█▇ |
@@ -108,9 +108,9 @@
 | 98 | <a href="https://github.com/faizalrozihan"><img src="https://avatars.githubusercontent.com/u/103793376?s=48" width="24" height="24" alt=""></a> [faizalrozihan](https://github.com/faizalrozihan) | **90** | 0 | 0d | 0% | 0 | 168 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 99 | <a href="https://github.com/naghmeh9"><img src="https://avatars.githubusercontent.com/u/47984911?s=48" width="24" height="24" alt=""></a> [naghmeh9](https://github.com/naghmeh9)<br><sub>Naghmeh</sub> | **77** | 0 | 0d | 0% | 0 | 157 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -144,9 +144,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/zernonia"><img src="https://avatars.githubusercontent.com/u/59365435?s=48" width="24" height="24" alt=""></a> [zernonia](https://github.com/zernonia) | **497 <sub>59.5%</sub>** | ▁▁▂▃▂▂▂▂▂██▇ |
 | 2 | <a href="https://github.com/shuvonsec"><img src="https://avatars.githubusercontent.com/u/83355567?s=48" width="24" height="24" alt=""></a> [shuvonsec](https://github.com/shuvonsec)<br><sub>Md Shariar Shanaz Shuvon</sub> | **307 <sub>18%</sub>** | ▂▂▂▂▂▂▂▂█▁▁▁ |
@@ -156,9 +156,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/data-gov-my"><img src="https://avatars.githubusercontent.com/u/127065101?s=48" width="24" height="24" alt=""></a> [data-gov-my](https://github.com/data-gov-my)<br><sub>data.gov.my</sub> | **365+d** | ▂█▇▆▅█▇▇▇▆▇▅ |
 | 2 | <a href="https://github.com/syarief02"><img src="https://avatars.githubusercontent.com/u/105992338?s=48" width="24" height="24" alt=""></a> [syarief02](https://github.com/syarief02)<br><sub>Syarief Azman</sub> | **365+d** | ▅██▆▄▅▅▆▇▅▅▄ |
@@ -188,9 +188,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/szeyu"><img src="https://avatars.githubusercontent.com/u/34510821?s=48" width="24" height="24" alt=""></a> [szeyu](https://github.com/szeyu)<br><sub>Sze Yu Sim</sub> | **+313%** | ▂▁▁▁▂▂▁▂▂▃▄█ |
 | 2 | <a href="https://github.com/zernonia"><img src="https://avatars.githubusercontent.com/u/59365435?s=48" width="24" height="24" alt=""></a> [zernonia](https://github.com/zernonia) | **+139%** | ▁▁▂▃▂▂▂▂▂██▇ |
@@ -215,9 +215,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/bluwy"><img src="https://avatars.githubusercontent.com/u/34116392?s=48" width="24" height="24" alt=""></a> [bluwy](https://github.com/bluwy)<br><sub>Bjorn Lu</sub> | **580** | ▃▆▅▆▆█▅▇▅▂▁▁ |
 | 2 | <a href="https://github.com/Y-T-G"><img src="https://avatars.githubusercontent.com/u/32206511?s=48" width="24" height="24" alt=""></a> [Y-T-G](https://github.com/Y-T-G)<br><sub>Mohammed Yasin</sub> | **106** | ▂▂▁▂▁▁▂▂█▃▁▁ |
@@ -283,7 +283,7 @@
 
 <details><summary>Kuala Lumpur (25)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/dnth"><img src="https://avatars.githubusercontent.com/u/6821286?s=48" width="24" height="24" alt=""></a> [dnth](https://github.com/dnth)<br><sub>Dickson Neoh</sub> | **764** | ▂▃▂▂▂▂▄▃▄▆▆█ |
 | 2 | <a href="https://github.com/iqfareez"><img src="https://avatars.githubusercontent.com/u/60868965?s=48" width="24" height="24" alt=""></a> [iqfareez](https://github.com/iqfareez)<br><sub>Fareez Iqmal</sub> | **756** | ▂▅▅▅▃▇▆▄▄▅█▃ |
@@ -315,7 +315,7 @@
 
 <details><summary>Selangor (6)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/rc-chuah"><img src="https://avatars.githubusercontent.com/u/44928288?s=48" width="24" height="24" alt=""></a> [rc-chuah](https://github.com/rc-chuah)<br><sub>RC Chuah</sub> | **719** | ▃▂▃▄▂▅▆▄▃▄█▂ |
 | 2 | <a href="https://github.com/bittensorrider"><img src="https://avatars.githubusercontent.com/u/280573057?s=48" width="24" height="24" alt=""></a> [bittensorrider](https://github.com/bittensorrider)<br><sub>William Wei Ming</sub> | **594** | ▁▁▁▁▂▂▃▂▁▂█▂ |
@@ -328,7 +328,7 @@
 
 <details><summary>Johor (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/od3n"><img src="https://avatars.githubusercontent.com/u/156899?s=48" width="24" height="24" alt=""></a> [od3n](https://github.com/od3n)<br><sub>Salahuddin Hairai</sub> | **646** | ▁▁▁▂▁▂▃▃▄▄▇█ |
 | 2 | <a href="https://github.com/drshahizan"><img src="https://avatars.githubusercontent.com/u/81284918?s=48" width="24" height="24" alt=""></a> [drshahizan](https://github.com/drshahizan)<br><sub>Mohd Shahizan Othman</sub> | **591** | ▅▇▅▃▃█▆▄▃▇▅▃ |
@@ -339,7 +339,7 @@
 
 <details><summary>Johor Bahru (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/od3n"><img src="https://avatars.githubusercontent.com/u/156899?s=48" width="24" height="24" alt=""></a> [od3n](https://github.com/od3n)<br><sub>Salahuddin Hairai</sub> | **646** | ▁▁▁▂▁▂▃▃▄▄▇█ |
 | 2 | <a href="https://github.com/drshahizan"><img src="https://avatars.githubusercontent.com/u/81284918?s=48" width="24" height="24" alt=""></a> [drshahizan](https://github.com/drshahizan)<br><sub>Mohd Shahizan Othman</sub> | **591** | ▅▇▅▃▃█▆▄▃▇▅▃ |

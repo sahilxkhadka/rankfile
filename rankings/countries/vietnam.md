@@ -4,9 +4,9 @@
 
 11 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/hathach"><img src="https://avatars.githubusercontent.com/u/249515?s=48" width="24" height="24" alt=""></a> [hathach](https://github.com/hathach)<br><sub>Ha Thach</sub> | **927** | 4,855 | 13d | +22% | 174 | 3,905 | 558 <sub>12.3%</sub> | ▂▂▄▃▂▄▃▂▅█▇▅ |
 | 2 | <a href="https://github.com/mrgoonie"><img src="https://avatars.githubusercontent.com/u/6857382?s=48" width="24" height="24" alt=""></a> [mrgoonie](https://github.com/mrgoonie)<br><sub>Duy &#47;zuey&#47;</sub> | **923** | 15,855 | 209d | 0% | 305 | 1,074 | 1,897 <sub>6.7%</sub> | ▁▁▁▂▁▂▂▂▃▄█▆ |
@@ -113,9 +113,9 @@
 | 103 | <a href="https://github.com/techyay"><img src="https://avatars.githubusercontent.com/u/31954453?s=48" width="24" height="24" alt=""></a> [techyay](https://github.com/techyay) | **99** | 0 | 0d | 0% | 0 | 1,285 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 104 | <a href="https://github.com/changmity"><img src="https://avatars.githubusercontent.com/u/132214739?s=48" width="24" height="24" alt=""></a> [changmity](https://github.com/changmity)<br><sub>Nhung</sub> | **85** | 0 | 0d | 0% | 0 | 447 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -149,9 +149,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mrgoonie"><img src="https://avatars.githubusercontent.com/u/6857382?s=48" width="24" height="24" alt=""></a> [mrgoonie](https://github.com/mrgoonie)<br><sub>Duy &#47;zuey&#47;</sub> | **1,897 <sub>6.7%</sub>** | ▁▁▁▂▁▂▂▂▃▄█▆ |
 | 2 | <a href="https://github.com/hathach"><img src="https://avatars.githubusercontent.com/u/249515?s=48" width="24" height="24" alt=""></a> [hathach](https://github.com/hathach)<br><sub>Ha Thach</sub> | **558 <sub>12.3%</sub>** | ▂▂▄▃▂▄▃▂▅█▇▅ |
@@ -165,9 +165,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/hoangsvit"><img src="https://avatars.githubusercontent.com/u/11882322?s=48" width="24" height="24" alt=""></a> [hoangsvit](https://github.com/hoangsvit)<br><sub>David Nguyen</sub> | **365+d** | ██▆▇▃▄▃▄▃▄▇▃ |
 | 2 | <a href="https://github.com/hunghg255"><img src="https://avatars.githubusercontent.com/u/42096908?s=48" width="24" height="24" alt=""></a> [hunghg255](https://github.com/hunghg255)<br><sub>Hung Hoang</sub> | **365+d** | ▂▁▁▂▂▃▁▂▂▃██ |
@@ -197,9 +197,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/NamesMT"><img src="https://avatars.githubusercontent.com/u/23612546?s=48" width="24" height="24" alt=""></a> [NamesMT](https://github.com/NamesMT)<br><sub>Trung Dang</sub> | **+653%** | ▁▁▁▁▁▁▁▁▃▆▆█ |
 | 2 | <a href="https://github.com/monokaijs"><img src="https://avatars.githubusercontent.com/u/42785824?s=48" width="24" height="24" alt=""></a> [monokaijs](https://github.com/monokaijs)<br><sub>Nguyễn Anh Nhân</sub> | **+142%** | ▄▅█▇▅▁▂▃▃▂█▇ |
@@ -229,9 +229,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/AskAlexSharov"><img src="https://avatars.githubusercontent.com/u/46885206?s=48" width="24" height="24" alt=""></a> [AskAlexSharov](https://github.com/AskAlexSharov)<br><sub>Alex Sharov</sub> | **3,484** | ▂▃▃▄▃▂▄▄▅▄█▇ |
 | 2 | <a href="https://github.com/mrgoonie"><img src="https://avatars.githubusercontent.com/u/6857382?s=48" width="24" height="24" alt=""></a> [mrgoonie](https://github.com/mrgoonie)<br><sub>Duy &#47;zuey&#47;</sub> | **305** | ▁▁▁▂▁▂▂▂▃▄█▆ |
@@ -297,7 +297,7 @@
 
 <details><summary>Hanoi (16)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/hunghg255"><img src="https://avatars.githubusercontent.com/u/42096908?s=48" width="24" height="24" alt=""></a> [hunghg255](https://github.com/hunghg255)<br><sub>Hung Hoang</sub> | **812** | ▂▁▁▂▂▃▁▂▂▃██ |
 | 2 | <a href="https://github.com/rain1024"><img src="https://avatars.githubusercontent.com/u/1780281?s=48" width="24" height="24" alt=""></a> [rain1024](https://github.com/rain1024)<br><sub>Vu Anh</sub> | **807** | ▁▂▃▁▂▆▃▃▄▂▅█ |
@@ -320,7 +320,7 @@
 
 <details><summary>Ho Chi Minh (15)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/tamnd"><img src="https://avatars.githubusercontent.com/u/1218621?s=48" width="24" height="24" alt=""></a> [tamnd](https://github.com/tamnd)<br><sub>Tam Nguyen Duc</sub> | **910** | ▁▁▁▃▃█▆▃▆▄▆█ |
 | 2 | <a href="https://github.com/hoangsvit"><img src="https://avatars.githubusercontent.com/u/11882322?s=48" width="24" height="24" alt=""></a> [hoangsvit](https://github.com/hoangsvit)<br><sub>David Nguyen</sub> | **902** | ██▆▇▃▄▃▄▃▄▇▃ |
@@ -342,7 +342,7 @@
 
 <details><summary>Da Nang (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/hoc081098"><img src="https://avatars.githubusercontent.com/u/36917223?s=48" width="24" height="24" alt=""></a> [hoc081098](https://github.com/hoc081098)<br><sub>Petrus Nguyễn Thái Học</sub> | **789** | █▇▆▅▄▄▄▄▆▄▅▄ |
 | 2 | <a href="https://github.com/lelinhtinh"><img src="https://avatars.githubusercontent.com/u/5460915?s=48" width="24" height="24" alt=""></a> [lelinhtinh](https://github.com/lelinhtinh)<br><sub>Thành Thân Thiện</sub> | **446** | ▆▂▃█▃▆▃█▇█▂▄ |

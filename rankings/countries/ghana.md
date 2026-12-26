@@ -4,9 +4,9 @@
 
 7 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/0x15BA88FF"><img src="https://avatars.githubusercontent.com/u/86390213?s=48" width="24" height="24" alt=""></a> [0x15BA88FF](https://github.com/0x15BA88FF)<br><sub>Cyan.dev</sub> | **829** | 191,994 | 360d | 0% | 0 | 335 | 94 | ▃▆▅▆▅▆▅▅▆▅▆█ |
 | 2 | <a href="https://github.com/bograh"><img src="https://avatars.githubusercontent.com/u/69661398?s=48" width="24" height="24" alt=""></a> [bograh](https://github.com/bograh)<br><sub>Bernard Ograh</sub> | **786** | 4,296 | 13d | +4% | 10 | 173 | 5 <sub>0.1%</sub> | ▁▁▁▂▂▂▁▂▂█▃▄ |
@@ -108,9 +108,9 @@
 | 98 | <a href="https://github.com/CarDapps"><img src="https://avatars.githubusercontent.com/u/36409790?s=48" width="24" height="24" alt=""></a> [CarDapps](https://github.com/CarDapps) | **80** | 0 | 0d | 0% | 0 | 208 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 99 | <a href="https://github.com/devn7ck"><img src="https://avatars.githubusercontent.com/u/70990830?s=48" width="24" height="24" alt=""></a> [devn7ck](https://github.com/devn7ck)<br><sub>Nicholas A. K.</sub> | **78** | 0 | 0d | 0% | 0 | 174 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -144,9 +144,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/1mrnewton"><img src="https://avatars.githubusercontent.com/u/87974207?s=48" width="24" height="24" alt=""></a> [1mrnewton](https://github.com/1mrnewton)<br><sub>Emmanuel Aidoo</sub> | **4,034 <sub>78.2%</sub>** | ▁▁▁▁▁▁▂▂▁▂█▄ |
 | 2 | <a href="https://github.com/mychidarko"><img src="https://avatars.githubusercontent.com/u/26604242?s=48" width="24" height="24" alt=""></a> [mychidarko](https://github.com/mychidarko)<br><sub>Michael Darko</sub> | **397 <sub>36.3%</sub>** | ▂▂▂▂▂▃▃▅▄▄▆█ |
@@ -157,9 +157,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/kevin2-cyber"><img src="https://avatars.githubusercontent.com/u/73193206?s=48" width="24" height="24" alt=""></a> [kevin2-cyber](https://github.com/kevin2-cyber)<br><sub>Kelvin Eduful</sub> | **365+d** | ▃▃▂▃▃▄▃▇▆▃▃█ |
 | 2 | <a href="https://github.com/Cedric-Raichand"><img src="https://avatars.githubusercontent.com/u/172207564?s=48" width="24" height="24" alt=""></a> [Cedric-Raichand](https://github.com/Cedric-Raichand)<br><sub>DZODZODZI  CEDRICK </sub> | **365+d** | ▃▃▂▂▄▂▂▃▂█▄▄ |
@@ -189,9 +189,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/00xcyd"><img src="https://avatars.githubusercontent.com/u/183819322?s=48" width="24" height="24" alt=""></a> [00xcyd](https://github.com/00xcyd) | **+254%** | ▂▁▁▁▁▁▂▁▅▇█▄ |
 | 2 | <a href="https://github.com/abena07"><img src="https://avatars.githubusercontent.com/u/62352130?s=48" width="24" height="24" alt=""></a> [abena07](https://github.com/abena07)<br><sub>Phillipa Bennett-Eghan</sub> | **+176%** | ▂▄▃▃▄▃▂▂▂▂█▇ |
@@ -212,9 +212,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/arkhurst"><img src="https://avatars.githubusercontent.com/u/42737537?s=48" width="24" height="24" alt=""></a> [arkhurst](https://github.com/arkhurst)<br><sub>Fiifi Foh Arkhurst Jr.</sub> | **314** | ▃▄▅▇▅█▇▂▆▆█▅ |
 | 2 | <a href="https://github.com/Bendomey"><img src="https://avatars.githubusercontent.com/u/41929243?s=48" width="24" height="24" alt=""></a> [Bendomey](https://github.com/Bendomey)<br><sub>Ben Domey</sub> | **103** | ▄▆█▅▃▃▃▃▃▅▃▄ |
@@ -276,7 +276,7 @@
 
 <details><summary>Accra (49)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/thedumbtechguy"><img src="https://avatars.githubusercontent.com/u/923493?s=48" width="24" height="24" alt=""></a> [thedumbtechguy](https://github.com/thedumbtechguy)<br><sub>TheDumbTechGuy</sub> | **758** | ▂▂▂▂▂▃▆▇▅▄▄█ |
 | 2 | <a href="https://github.com/mychidarko"><img src="https://avatars.githubusercontent.com/u/26604242?s=48" width="24" height="24" alt=""></a> [mychidarko](https://github.com/mychidarko)<br><sub>Michael Darko</sub> | **736** | ▂▂▂▂▂▃▃▅▄▄▆█ |
@@ -308,7 +308,7 @@
 
 <details><summary>Kumasi (6)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Randynot"><img src="https://avatars.githubusercontent.com/u/201289103?s=48" width="24" height="24" alt=""></a> [Randynot](https://github.com/Randynot)<br><sub>Caleb Agyemang Prempeh </sub> | **548** | ▁▂▁▁▂▄▄█▄▁▂▁ |
 | 2 | <a href="https://github.com/Sami64"><img src="https://avatars.githubusercontent.com/u/18492770?s=48" width="24" height="24" alt=""></a> [Sami64](https://github.com/Sami64)<br><sub>Samuel Kow Paintsil</sub> | **546** | ▂▂▃▂▂▄▆▅██▄▄ |

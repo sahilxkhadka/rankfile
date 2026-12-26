@@ -1,10 +1,10 @@
-# 🌍 World: Momentum
+# 🌍 World rankings: Rising
 
-[Wander Score](score.md) · [Contributions](contributions.md) · [Claude co-pilots](claude.md) · [Current streak](streak.md) · **Momentum** · [Code reviews](reviews.md) · [Followers](followers.md)
+[Overall](score.md) · [Contributions](contributions.md) · [With Claude](claude.md) · [Streak](streak.md) · **Rising** · [Reviews](reviews.md) · [Followers](followers.md)
 
 Top 100 of 15,002 ranked developers in 150 countries.
 
-| # | Developer | Country | Momentum | Year |
+| # | Developer | Country | Change | Year |
 |--:|:--|:--|--:|:--|
 | 1 | <a href="https://github.com/glouppe"><img src="https://avatars.githubusercontent.com/u/477771?s=48" width="24" height="24" alt=""></a> [glouppe](https://github.com/glouppe)<br><sub>Gilles Louppe</sub> | 🇧🇪 [Belgium](../countries/belgium.md) | **+714%** | ▁▁▁▁▁▁▁▁▄█▆▃ |
 | 2 | <a href="https://github.com/ykro"><img src="https://avatars.githubusercontent.com/u/398169?s=48" width="24" height="24" alt=""></a> [ykro](https://github.com/ykro)<br><sub>Adrián Catalán</sub> | 🇬🇹 [Guatemala](../countries/guatemala.md) | **+665%** | ▂▂▂▂▂▁▁▁▂▇█▃ |

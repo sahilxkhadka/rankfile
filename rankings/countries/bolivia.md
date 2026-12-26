@@ -4,9 +4,9 @@
 
 6 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/nicobytes"><img src="https://avatars.githubusercontent.com/u/7611944?s=48" width="24" height="24" alt=""></a> [nicobytes](https://github.com/nicobytes)<br><sub>Nicolas Molina Monroy</sub> | **819** | 1,255 | 5d | +16% | 124 | 1,401 | 238 <sub>27.1%</sub> | ▂▃▃▃▃▄▄▃█▅▅▆ |
 | 2 | <a href="https://github.com/SergioRibera"><img src="https://avatars.githubusercontent.com/u/56278796?s=48" width="24" height="24" alt=""></a> [SergioRibera](https://github.com/SergioRibera)<br><sub>Sergio Alejandro Ribera Costa</sub> | **809** | 7,173 | 5d | +54% | 47 | 262 | 0 | ▁▁▁▁▂▃▂▂▂▂▇█ |
@@ -107,9 +107,9 @@
 | 97 | <a href="https://github.com/AlexCriptomonedas"><img src="https://avatars.githubusercontent.com/u/76034636?s=48" width="24" height="24" alt=""></a> [AlexCriptomonedas](https://github.com/AlexCriptomonedas)<br><sub>Alex Criptomonedas</sub> | **69** | 0 | 0d | 0% | 0 | 92 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 98 | <a href="https://github.com/Dup1n"><img src="https://avatars.githubusercontent.com/u/34430120?s=48" width="24" height="24" alt=""></a> [Dup1n](https://github.com/Dup1n)<br><sub>Mauricio Elian Delgadillo Garcia</sub> | **64** | 0 | 0d | 0% | 0 | 33 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -143,9 +143,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ggonzalez94"><img src="https://avatars.githubusercontent.com/u/17907743?s=48" width="24" height="24" alt=""></a> [ggonzalez94](https://github.com/ggonzalez94)<br><sub>Gustavo Gonzalez</sub> | **427 <sub>52.2%</sub>** | ▂▂▄▄▄▄▃▂▃▃▇█ |
 | 2 | <a href="https://github.com/nicobytes"><img src="https://avatars.githubusercontent.com/u/7611944?s=48" width="24" height="24" alt=""></a> [nicobytes](https://github.com/nicobytes)<br><sub>Nicolas Molina Monroy</sub> | **238 <sub>27.1%</sub>** | ▂▃▃▃▃▄▄▃█▅▅▆ |
@@ -156,9 +156,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/AndyIbanez"><img src="https://avatars.githubusercontent.com/u/892112?s=48" width="24" height="24" alt=""></a> [AndyIbanez](https://github.com/AndyIbanez)<br><sub>Andy Ibanez</sub> | **365+d** | ▆█▆█▇█▇▆▇▆▇▇ |
 | 2 | <a href="https://github.com/Lotiel-Dev"><img src="https://avatars.githubusercontent.com/u/180131103?s=48" width="24" height="24" alt=""></a> [Lotiel-Dev](https://github.com/Lotiel-Dev)<br><sub>Carlos Antonio Gutierrez Copara</sub> | **365+d** | ▅▇▆█▆▇▅▅▇▅▇▅ |
@@ -188,9 +188,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mariocesar"><img src="https://avatars.githubusercontent.com/u/25034?s=48" width="24" height="24" alt=""></a> [mariocesar](https://github.com/mariocesar)<br><sub>Mario-César</sub> | **+164%** | ▁▁▁▁▂▁▁▁▆█▆▄ |
 | 2 | <a href="https://github.com/samuelloza"><img src="https://avatars.githubusercontent.com/u/4775012?s=48" width="24" height="24" alt=""></a> [samuelloza](https://github.com/samuelloza)<br><sub>Samuel Loza Ramirez</sub> | **+75%** | ▂▁▂▂▃▄▃▆▆█▇▇ |
@@ -212,9 +212,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/nicobytes"><img src="https://avatars.githubusercontent.com/u/7611944?s=48" width="24" height="24" alt=""></a> [nicobytes](https://github.com/nicobytes)<br><sub>Nicolas Molina Monroy</sub> | **124** | ▂▃▃▃▃▄▄▃█▅▅▆ |
 | 2 | <a href="https://github.com/ggonzalez94"><img src="https://avatars.githubusercontent.com/u/17907743?s=48" width="24" height="24" alt=""></a> [ggonzalez94](https://github.com/ggonzalez94)<br><sub>Gustavo Gonzalez</sub> | **86** | ▂▂▄▄▄▄▃▂▃▃▇█ |
@@ -271,7 +271,7 @@
 
 <details><summary>La Paz (26)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/rivera-ernesto"><img src="https://avatars.githubusercontent.com/u/1261982?s=48" width="24" height="24" alt=""></a> [rivera-ernesto](https://github.com/rivera-ernesto)<br><sub>Ernesto Rivera</sub> | **597** | ▁▁▁▁▁▂▅▃▄█▇▃ |
 | 2 | <a href="https://github.com/jhordyess"><img src="https://avatars.githubusercontent.com/u/65508346?s=48" width="24" height="24" alt=""></a> [jhordyess](https://github.com/jhordyess)<br><sub>Jhordy Gavinchu</sub> | **565** | ▁▅▅█▅▂▂▆▇▂▂▂ |
@@ -303,7 +303,7 @@
 
 <details><summary>Cochabamba (14)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/nicobytes"><img src="https://avatars.githubusercontent.com/u/7611944?s=48" width="24" height="24" alt=""></a> [nicobytes](https://github.com/nicobytes)<br><sub>Nicolas Molina Monroy</sub> | **819** | ▂▃▃▃▃▄▄▃█▅▅▆ |
 | 2 | <a href="https://github.com/Walsen"><img src="https://avatars.githubusercontent.com/u/10902?s=48" width="24" height="24" alt=""></a> [Walsen](https://github.com/Walsen)<br><sub>Sergio D. Rodríguez Inclán</sub> | **605** | ▁▃█▁▂▂▁▁▂▁▁▁ |
@@ -324,7 +324,7 @@
 
 <details><summary>Santa Cruz de la Sierra (8)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/SergioRibera"><img src="https://avatars.githubusercontent.com/u/56278796?s=48" width="24" height="24" alt=""></a> [SergioRibera](https://github.com/SergioRibera)<br><sub>Sergio Alejandro Ribera Costa</sub> | **809** | ▁▁▁▁▂▃▂▂▂▂▇█ |
 | 2 | <a href="https://github.com/ggonzalez94"><img src="https://avatars.githubusercontent.com/u/17907743?s=48" width="24" height="24" alt=""></a> [ggonzalez94](https://github.com/ggonzalez94)<br><sub>Gustavo Gonzalez</sub> | **758** | ▂▂▄▄▄▄▃▂▃▃▇█ |

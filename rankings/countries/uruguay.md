@@ -4,9 +4,9 @@
 
 10 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/daedalus"><img src="https://avatars.githubusercontent.com/u/115175?s=48" width="24" height="24" alt=""></a> [daedalus](https://github.com/daedalus)<br><sub>Darío Clavijo</sub> | **871** | 8,427 | 26d | +4% | 12 | 395 | 10 <sub>0.2%</sub> | ▁▂▃▇▇▆▄▄▅▄▇█ |
 | 2 | <a href="https://github.com/matiaszanolli"><img src="https://avatars.githubusercontent.com/u/2379093?s=48" width="24" height="24" alt=""></a> [matiaszanolli](https://github.com/matiaszanolli)<br><sub>Matias Zanolli</sub> | **863** | 26,196 | 5d | 0% | 2 | 74 | 3,510 <sub>22%</sub> | ▃▄▅▆▃▅▅▆█▆▇▃ |
@@ -111,9 +111,9 @@
 | 101 | <a href="https://github.com/tat1roliv"><img src="https://avatars.githubusercontent.com/u/75686732?s=48" width="24" height="24" alt=""></a> [tat1roliv](https://github.com/tat1roliv)<br><sub>Tati Oliveira</sub> | **85** | 0 | 0d | 0% | 0 | 84 | · | ▁▁▁▁█▁▁▁▁▁▁▁ |
 | 102 | <a href="https://github.com/andresmaidana"><img src="https://avatars.githubusercontent.com/u/82772514?s=48" width="24" height="24" alt=""></a> [andresmaidana](https://github.com/andresmaidana)<br><sub>Andres Maidana</sub> | **59** | 0 | 0d | 0% | 0 | 72 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -147,9 +147,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/matiaszanolli"><img src="https://avatars.githubusercontent.com/u/2379093?s=48" width="24" height="24" alt=""></a> [matiaszanolli](https://github.com/matiaszanolli)<br><sub>Matias Zanolli</sub> | **3,510 <sub>22%</sub>** | ▃▄▅▆▃▅▅▆█▆▇▃ |
 | 2 | <a href="https://github.com/fzipi"><img src="https://avatars.githubusercontent.com/u/3012076?s=48" width="24" height="24" alt=""></a> [fzipi](https://github.com/fzipi)<br><sub>Felipe Zipitría</sub> | **879 <sub>43.5%</sub>** | ▂▃▆▇▁▂▂▃▅█▆▃ |
@@ -162,9 +162,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ar"><img src="https://avatars.githubusercontent.com/u/100354?s=48" width="24" height="24" alt=""></a> [ar](https://github.com/ar)<br><sub>Alejandro Revilla</sub> | **365+d** | ▂▃▄▃▃▃█▆█▆▇█ |
 | 2 | <a href="https://github.com/dcadenas"><img src="https://avatars.githubusercontent.com/u/18184?s=48" width="24" height="24" alt=""></a> [dcadenas](https://github.com/dcadenas)<br><sub>Daniel Cadenas</sub> | **187d** | ▁▂▃█▄▃▅▇▆▃▅▅ |
@@ -194,9 +194,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/cherta"><img src="https://avatars.githubusercontent.com/u/373454?s=48" width="24" height="24" alt=""></a> [cherta](https://github.com/cherta)<br><sub>Gabriel Chertok</sub> | **+178%** | ▂▁▁▁▁▂▁▁▂▂██ |
 | 2 | <a href="https://github.com/fedegonc"><img src="https://avatars.githubusercontent.com/u/97002761?s=48" width="24" height="24" alt=""></a> [fedegonc](https://github.com/fedegonc)<br><sub>federico goncalvez</sub> | **+163%** | ▂▁▁▁▁▁▁▂▅█▃▁ |
@@ -226,9 +226,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/dcadenas"><img src="https://avatars.githubusercontent.com/u/18184?s=48" width="24" height="24" alt=""></a> [dcadenas](https://github.com/dcadenas)<br><sub>Daniel Cadenas</sub> | **1,945** | ▁▂▃█▄▃▅▇▆▃▅▅ |
 | 2 | <a href="https://github.com/fzipi"><img src="https://avatars.githubusercontent.com/u/3012076?s=48" width="24" height="24" alt=""></a> [fzipi](https://github.com/fzipi)<br><sub>Felipe Zipitría</sub> | **959** | ▂▃▆▇▁▂▂▃▅█▆▃ |
@@ -294,7 +294,7 @@
 
 <details><summary>Montevideo (60)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/daedalus"><img src="https://avatars.githubusercontent.com/u/115175?s=48" width="24" height="24" alt=""></a> [daedalus](https://github.com/daedalus)<br><sub>Darío Clavijo</sub> | **871** | ▁▂▃▇▇▆▄▄▅▄▇█ |
 | 2 | <a href="https://github.com/dcadenas"><img src="https://avatars.githubusercontent.com/u/18184?s=48" width="24" height="24" alt=""></a> [dcadenas](https://github.com/dcadenas)<br><sub>Daniel Cadenas</sub> | **861** | ▁▂▃█▄▃▅▇▆▃▅▅ |

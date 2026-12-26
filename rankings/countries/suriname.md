@@ -4,9 +4,9 @@
 
 6 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/rafageist"><img src="https://avatars.githubusercontent.com/u/25892480?s=48" width="24" height="24" alt=""></a> [rafageist](https://github.com/rafageist)<br><sub>Rafa Rodríguez</sub> | **810** | 36,558 | 365+d | +4% | 11 | 25 | 8 | ▇█▆▄▃▄▂▃▄▄▆▆ |
 | 2 | <a href="https://github.com/ragnarok22"><img src="https://avatars.githubusercontent.com/u/8838803?s=48" width="24" height="24" alt=""></a> [ragnarok22](https://github.com/ragnarok22)<br><sub>Reinier Hernández</sub> | **791** | 3,473 | 26d | 0% | 2 | 117 | 2 <sub>0.1%</sub> | ▃▇▇▅▄▄▄▄▄▅██ |
@@ -111,9 +111,9 @@
 | 101 | <a href="https://github.com/Sapiencethephilosopher"><img src="https://avatars.githubusercontent.com/u/21163838?s=48" width="24" height="24" alt=""></a> [Sapiencethephilosopher](https://github.com/Sapiencethephilosopher)<br><sub>Daniel Stewart</sub> | **10** | 0 | 0d | 0% | 0 | 1 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 102 | <a href="https://github.com/thboomsma"><img src="https://avatars.githubusercontent.com/u/6073400?s=48" width="24" height="24" alt=""></a> [thboomsma](https://github.com/thboomsma)<br><sub>Theo Boomsma</sub> | **10** | 0 | 0d | 0% | 0 | 1 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -147,9 +147,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Beefy-py"><img src="https://avatars.githubusercontent.com/u/52549888?s=48" width="24" height="24" alt=""></a> [Beefy-py](https://github.com/Beefy-py)<br><sub>Kenny Hoft</sub> | **83 <sub>78.3%</sub>** | ▅▅▅█▆▅▅▄▅▆▅▅ |
 | 2 | <a href="https://github.com/pawiromitchel"><img src="https://avatars.githubusercontent.com/u/11035568?s=48" width="24" height="24" alt=""></a> [pawiromitchel](https://github.com/pawiromitchel)<br><sub>Mitchel</sub> | **66 <sub>53.7%</sub>** | ▁▃▁▁▁▁▁▁▃█▁▁ |
@@ -159,9 +159,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/rafageist"><img src="https://avatars.githubusercontent.com/u/25892480?s=48" width="24" height="24" alt=""></a> [rafageist](https://github.com/rafageist)<br><sub>Rafa Rodríguez</sub> | **365+d** | ▇█▆▄▃▄▂▃▄▄▆▆ |
 | 2 | <a href="https://github.com/ragnarok22"><img src="https://avatars.githubusercontent.com/u/8838803?s=48" width="24" height="24" alt=""></a> [ragnarok22](https://github.com/ragnarok22)<br><sub>Reinier Hernández</sub> | **26d** | ▃▇▇▅▄▄▄▄▄▅██ |
@@ -177,9 +177,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Sh1vZ"><img src="https://avatars.githubusercontent.com/u/38445188?s=48" width="24" height="24" alt=""></a> [Sh1vZ](https://github.com/Sh1vZ)<br><sub>Shivam</sub> | **+10%** | ▂▄▅▃▅▃▂▃▆█▄▂ |
 | 2 | <a href="https://github.com/rafageist"><img src="https://avatars.githubusercontent.com/u/25892480?s=48" width="24" height="24" alt=""></a> [rafageist](https://github.com/rafageist)<br><sub>Rafa Rodríguez</sub> | **+4%** | ▇█▆▄▃▄▂▃▄▄▆▆ |
@@ -187,9 +187,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/rafageist"><img src="https://avatars.githubusercontent.com/u/25892480?s=48" width="24" height="24" alt=""></a> [rafageist](https://github.com/rafageist)<br><sub>Rafa Rodríguez</sub> | **11** | ▇█▆▄▃▄▂▃▄▄▆▆ |
 | 2 | <a href="https://github.com/ragnarok22"><img src="https://avatars.githubusercontent.com/u/8838803?s=48" width="24" height="24" alt=""></a> [ragnarok22](https://github.com/ragnarok22)<br><sub>Reinier Hernández</sub> | **2** | ▃▇▇▅▄▄▄▄▄▅██ |
@@ -236,7 +236,7 @@
 
 <details><summary>Paramaribo (41)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/rafageist"><img src="https://avatars.githubusercontent.com/u/25892480?s=48" width="24" height="24" alt=""></a> [rafageist](https://github.com/rafageist)<br><sub>Rafa Rodríguez</sub> | **810** | ▇█▆▄▃▄▂▃▄▄▆▆ |
 | 2 | <a href="https://github.com/giannisanni"><img src="https://avatars.githubusercontent.com/u/115853836?s=48" width="24" height="24" alt=""></a> [giannisanni](https://github.com/giannisanni)<br><sub>Gianni Sanrochman</sub> | **519** | ▁▁▁▂▂▃██▄▁▃▄ |

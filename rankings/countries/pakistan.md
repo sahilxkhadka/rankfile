@@ -4,9 +4,9 @@
 
 7 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/AhmadHassan-BTed"><img src="https://avatars.githubusercontent.com/u/123323526?s=48" width="24" height="24" alt=""></a> [AhmadHassan-BTed](https://github.com/AhmadHassan-BTed)<br><sub>Ahmad Hassan &#40;B-Ted&#41;</sub> | **878** | 2,487 | 33d | +2% | 15 | 10,794 | 46 <sub>1.9%</sub> | ▁▁▁▁▂▂▅▃▃█▆▅ |
 | 2 | <a href="https://github.com/EimanTahir027"><img src="https://avatars.githubusercontent.com/u/277070735?s=48" width="24" height="24" alt=""></a> [EimanTahir027](https://github.com/EimanTahir027)<br><sub>EIMAN TAHIR</sub> | **878** | 2,981 | 1d | -55% | 671 | 4,023 | 0 | ▁▁▁▄█▃▅▅▇▃▂▁ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/sajeed012"><img src="https://avatars.githubusercontent.com/u/209330649?s=48" width="24" height="24" alt=""></a> [sajeed012](https://github.com/sajeed012)<br><sub>Sajeed Khan</sub> | **108** | 0 | 0d | 0% | 0 | 715 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/sohail-chughtai"><img src="https://avatars.githubusercontent.com/u/94636609?s=48" width="24" height="24" alt=""></a> [sohail-chughtai](https://github.com/sohail-chughtai)<br><sub>Sohail Bashir Chughtai</sub> | **92** | 0 | 0d | 0% | 0 | 744 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/osamaayub"><img src="https://avatars.githubusercontent.com/u/77015981?s=48" width="24" height="24" alt=""></a> [osamaayub](https://github.com/osamaayub)<br><sub>Osama Ayub</sub> | **164 <sub>10.1%</sub>** | ▂▃▂▃▃▂▂▂▃▅█▄ |
 | 2 | <a href="https://github.com/AsharibAli"><img src="https://avatars.githubusercontent.com/u/102221198?s=48" width="24" height="24" alt=""></a> [AsharibAli](https://github.com/AsharibAli)<br><sub>Asharib Ali</sub> | **67 <sub>16.5%</sub>** | ▂▃▂▃▂▂▂▂▂▃▂█ |
@@ -157,9 +157,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/AsharibAli"><img src="https://avatars.githubusercontent.com/u/102221198?s=48" width="24" height="24" alt=""></a> [AsharibAli](https://github.com/AsharibAli)<br><sub>Asharib Ali</sub> | **365+d** | ▂▃▂▃▂▂▂▂▂▃▂█ |
 | 2 | <a href="https://github.com/shahidazam2020-oss"><img src="https://avatars.githubusercontent.com/u/242987063?s=48" width="24" height="24" alt=""></a> [shahidazam2020-oss](https://github.com/shahidazam2020-oss)<br><sub>Shahid Azam</sub> | **100d** | ▁▁▁▁▁▁▁▁▅▆██ |
@@ -189,9 +189,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/shahidazam2020-oss"><img src="https://avatars.githubusercontent.com/u/242987063?s=48" width="24" height="24" alt=""></a> [shahidazam2020-oss](https://github.com/shahidazam2020-oss)<br><sub>Shahid Azam</sub> | **+213%** | ▁▁▁▁▁▁▁▁▅▆██ |
 | 2 | <a href="https://github.com/osamaayub"><img src="https://avatars.githubusercontent.com/u/77015981?s=48" width="24" height="24" alt=""></a> [osamaayub](https://github.com/osamaayub)<br><sub>Osama Ayub</sub> | **+184%** | ▂▃▂▃▃▂▂▂▃▅█▄ |
@@ -211,9 +211,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/EimanTahir027"><img src="https://avatars.githubusercontent.com/u/277070735?s=48" width="24" height="24" alt=""></a> [EimanTahir027](https://github.com/EimanTahir027)<br><sub>EIMAN TAHIR</sub> | **671** | ▁▁▁▄█▃▅▅▇▃▂▁ |
 | 2 | <a href="https://github.com/EimanTahir071"><img src="https://avatars.githubusercontent.com/u/143683612?s=48" width="24" height="24" alt=""></a> [EimanTahir071](https://github.com/EimanTahir071)<br><sub>Eiman Tahir</sub> | **273** | ▃▆█▅▁▁▁▁▁▁▁▁ |
@@ -274,7 +274,7 @@
 
 <details><summary>Karachi (33)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Dani-8"><img src="https://avatars.githubusercontent.com/u/156370366?s=48" width="24" height="24" alt=""></a> [Dani-8](https://github.com/Dani-8)<br><sub>Daniyal</sub> | **864** | ▁▂▁▂▂▂▂▄▇▆█▆ |
 | 2 | <a href="https://github.com/shanraisshan"><img src="https://avatars.githubusercontent.com/u/11731897?s=48" width="24" height="24" alt=""></a> [shanraisshan](https://github.com/shanraisshan)<br><sub>Shayan Rais</sub> | **857** | ▁▄▃█▃▂▁▁▁▁▁▁ |
@@ -306,7 +306,7 @@
 
 <details><summary>Islamabad (13)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/AhmadHassan-BTed"><img src="https://avatars.githubusercontent.com/u/123323526?s=48" width="24" height="24" alt=""></a> [AhmadHassan-BTed](https://github.com/AhmadHassan-BTed)<br><sub>Ahmad Hassan &#40;B-Ted&#41;</sub> | **878** | ▁▁▁▁▂▂▅▃▃█▆▅ |
 | 2 | <a href="https://github.com/RizwanMunawar"><img src="https://avatars.githubusercontent.com/u/62513924?s=48" width="24" height="24" alt=""></a> [RizwanMunawar](https://github.com/RizwanMunawar)<br><sub>Muhammad Rizwan Munawar</sub> | **774** | ▂▃▃▃▂▄███▆▆▆ |
@@ -326,7 +326,7 @@
 
 <details><summary>Lahore (12)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/farhanashrafdev"><img src="https://avatars.githubusercontent.com/u/53370109?s=48" width="24" height="24" alt=""></a> [farhanashrafdev](https://github.com/farhanashrafdev)<br><sub>Farhan Ashraf</sub> | **802** | ▂▂█▁▁▂▁▂▁▁▁▁ |
 | 2 | <a href="https://github.com/osamaayub"><img src="https://avatars.githubusercontent.com/u/77015981?s=48" width="24" height="24" alt=""></a> [osamaayub](https://github.com/osamaayub)<br><sub>Osama Ayub</sub> | **753** | ▂▃▂▃▃▂▂▂▃▅█▄ |

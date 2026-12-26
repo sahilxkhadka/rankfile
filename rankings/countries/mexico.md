@@ -4,9 +4,9 @@
 
 14 of the 19 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/DouweM"><img src="https://avatars.githubusercontent.com/u/159434?s=48" width="24" height="24" alt=""></a> [DouweM](https://github.com/DouweM)<br><sub>Douwe Maan</sub> | **892** | 8,200 | 19d | +65% | 412 | 718 | 1,869 <sub>20.7%</sub> | ▁▁▁▂▁▁▁▂▂▃▄█ |
 | 2 | <a href="https://github.com/holasoymalva"><img src="https://avatars.githubusercontent.com/u/13058234?s=48" width="24" height="24" alt=""></a> [holasoymalva](https://github.com/holasoymalva)<br><sub>Leon Martin</sub> | **846** | 2,056 | 0d | +5% | 4 | 2,261 | 18 <sub>1.3%</sub> | ▃▇▇█▇▆▅▄▄▄▇▄ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/karengonzalezdev"><img src="https://avatars.githubusercontent.com/u/69605681?s=48" width="24" height="24" alt=""></a> [karengonzalezdev](https://github.com/karengonzalezdev)<br><sub>Karen González</sub> | **112** | 0 | 0d | 0% | 0 | 405 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/agentphantom"><img src="https://avatars.githubusercontent.com/u/5375219?s=48" width="24" height="24" alt=""></a> [agentphantom](https://github.com/agentphantom)<br><sub>Mr. Phantom</sub> | **109** | 0 | 0d | 0% | 0 | 264 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/DouweM"><img src="https://avatars.githubusercontent.com/u/159434?s=48" width="24" height="24" alt=""></a> [DouweM](https://github.com/DouweM)<br><sub>Douwe Maan</sub> | **1,869 <sub>20.7%</sub>** | ▁▁▁▂▁▁▁▂▂▃▄█ |
 | 2 | <a href="https://github.com/beto-rodriguez"><img src="https://avatars.githubusercontent.com/u/10853349?s=48" width="24" height="24" alt=""></a> [beto-rodriguez](https://github.com/beto-rodriguez)<br><sub>Beto Rodríguez</sub> | **1,495 <sub>66.2%</sub>** | ▂▁▁▂▃▃▂▂▄▆█▆ |
@@ -165,9 +165,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Tmeister"><img src="https://avatars.githubusercontent.com/u/210349?s=48" width="24" height="24" alt=""></a> [Tmeister](https://github.com/Tmeister)<br><sub>Enrique Chavez</sub> | **110d** | ▁▂▃▂▁▂▂▁▃▇██ |
 | 2 | <a href="https://github.com/obie"><img src="https://avatars.githubusercontent.com/u/3908?s=48" width="24" height="24" alt=""></a> [obie](https://github.com/obie)<br><sub>Obie Fernandez</sub> | **92d** | ▁▂▁▁▂▂▂▁▁▅█▄ |
@@ -193,9 +193,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/carlosjaime"><img src="https://avatars.githubusercontent.com/u/5743626?s=48" width="24" height="24" alt=""></a> [carlosjaime](https://github.com/carlosjaime)<br><sub>Carlos Jaime López Martínez &#40;JIMMY&#41;</sub> | **+150%** | ▂▂▃▂▆▃▂▂▃▄▅█ |
 | 2 | <a href="https://github.com/SofiDevO"><img src="https://avatars.githubusercontent.com/u/102200061?s=48" width="24" height="24" alt=""></a> [SofiDevO](https://github.com/SofiDevO)<br><sub>Angela Sofia Osorio </sub> | **+92%** | ▂▃▂▄▂▄▃▂▂▄█▅ |
@@ -216,9 +216,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/DouweM"><img src="https://avatars.githubusercontent.com/u/159434?s=48" width="24" height="24" alt=""></a> [DouweM](https://github.com/DouweM)<br><sub>Douwe Maan</sub> | **412** | ▁▁▁▂▁▁▁▂▂▃▄█ |
 | 2 | <a href="https://github.com/mrpollo"><img src="https://avatars.githubusercontent.com/u/317648?s=48" width="24" height="24" alt=""></a> [mrpollo](https://github.com/mrpollo)<br><sub>Ramon Roche</sub> | **312** | ▁▃▄█▂▂▂▂▂▃▂▁ |
@@ -284,7 +284,7 @@
 
 <details><summary>Mexico City (39)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/DouweM"><img src="https://avatars.githubusercontent.com/u/159434?s=48" width="24" height="24" alt=""></a> [DouweM](https://github.com/DouweM)<br><sub>Douwe Maan</sub> | **892** | ▁▁▁▂▁▁▁▂▂▃▄█ |
 | 2 | <a href="https://github.com/domix"><img src="https://avatars.githubusercontent.com/u/21805?s=48" width="24" height="24" alt=""></a> [domix](https://github.com/domix)<br><sub>Domingo Suarez Torres</sub> | **823** | ▂▃▂▅▅█▇▄▃▃▄▇ |
@@ -316,7 +316,7 @@
 
 <details><summary>Guadalajara (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/beto-rodriguez"><img src="https://avatars.githubusercontent.com/u/10853349?s=48" width="24" height="24" alt=""></a> [beto-rodriguez](https://github.com/beto-rodriguez)<br><sub>Beto Rodríguez</sub> | **828** | ▂▁▁▂▃▃▂▂▄▆█▆ |
 | 2 | <a href="https://github.com/sergiornelas"><img src="https://avatars.githubusercontent.com/u/42797252?s=48" width="24" height="24" alt=""></a> [sergiornelas](https://github.com/sergiornelas)<br><sub>Sergio Ornelas</sub> | **446** | ▂▂▃▃▂▂▂▂█▃▅▇ |
@@ -328,7 +328,7 @@
 
 <details><summary>Tijuana (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/abimaelmartell"><img src="https://avatars.githubusercontent.com/u/1450169?s=48" width="24" height="24" alt=""></a> [abimaelmartell](https://github.com/abimaelmartell)<br><sub>Abimael Martell</sub> | **826** | ▂▃▂▄▃▂▃▃▇▃▄█ |
 | 2 | <a href="https://github.com/mrpollo"><img src="https://avatars.githubusercontent.com/u/317648?s=48" width="24" height="24" alt=""></a> [mrpollo](https://github.com/mrpollo)<br><sub>Ramon Roche</sub> | **730** | ▁▃▄█▂▂▂▂▂▃▂▁ |

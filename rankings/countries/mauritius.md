@@ -4,9 +4,9 @@
 
 8 of the 19 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/eznix86"><img src="https://avatars.githubusercontent.com/u/26553194?s=48" width="24" height="24" alt=""></a> [eznix86](https://github.com/eznix86)<br><sub>Bruno Bernard</sub> | **778** | 2,042 | 13d | +56% | 6 | 155 | 0 | ▂▃▂▂▂▃▂▂▂▁▃█ |
 | 2 | <a href="https://github.com/MrSunshyne"><img src="https://avatars.githubusercontent.com/u/1721611?s=48" width="24" height="24" alt=""></a> [MrSunshyne](https://github.com/MrSunshyne)<br><sub>Sandeep Ramgolam</sub> | **764** | 1,661 | 5d | -13% | 7 | 112 | 20 <sub>1.5%</sub> | ▂▄▄▄▃▃▃▄▄▂▆█ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/yvann"><img src="https://avatars.githubusercontent.com/u/463129?s=48" width="24" height="24" alt=""></a> [yvann](https://github.com/yvann)<br><sub>Yvann Boucher</sub> | **44** | 0 | 0d | 0% | 0 | 23 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/msubratt"><img src="https://avatars.githubusercontent.com/u/5926059?s=48" width="24" height="24" alt=""></a> [msubratt](https://github.com/msubratt)<br><sub>Ikhlaas Subratty</sub> | **42** | 0 | 0d | 0% | 0 | 20 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/k3ii"><img src="https://avatars.githubusercontent.com/u/48174999?s=48" width="24" height="24" alt=""></a> [k3ii](https://github.com/k3ii)<br><sub>Jain Ramchurn</sub> | **208 <sub>81.3%</sub>** | ▁▃▃▃▅▃▃▅█▄▃▃ |
 | 2 | <a href="https://github.com/512banque"><img src="https://avatars.githubusercontent.com/u/3962578?s=48" width="24" height="24" alt=""></a> [512banque](https://github.com/512banque)<br><sub>Kevin Richard</sub> | **130 <sub>34.4%</sub>** | ▁▁▃▂▄▂▃▅█▃▁▂ |
@@ -160,9 +160,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Emmastro"><img src="https://avatars.githubusercontent.com/u/40155399?s=48" width="24" height="24" alt=""></a> [Emmastro](https://github.com/Emmastro)<br><sub>Emmanuel Bauma Murairi</sub> | **42d** | ▁▁▁▁▃▄▂▄▅▆▆█ |
 | 2 | <a href="https://github.com/Virgo-Alpha"><img src="https://avatars.githubusercontent.com/u/79147634?s=48" width="24" height="24" alt=""></a> [Virgo-Alpha](https://github.com/Virgo-Alpha)<br><sub>Benson King'ori</sub> | **32d** | ▂▄▁▁▁▁▁▁▅▅█▇ |
@@ -189,9 +189,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/nyashaChiza"><img src="https://avatars.githubusercontent.com/u/32567407?s=48" width="24" height="24" alt=""></a> [nyashaChiza](https://github.com/nyashaChiza)<br><sub>Nyasha Chizampeni</sub> | **+81%** | ▆▆▃▆█▅▁▁▂▁▃▁ |
 | 2 | <a href="https://github.com/cbillowes"><img src="https://avatars.githubusercontent.com/u/4352871?s=48" width="24" height="24" alt=""></a> [cbillowes](https://github.com/cbillowes)<br><sub>Clarice Bouwer</sub> | **+70%** | ▃█▃▃▂▂▂▂▃▇▄▄ |
@@ -204,9 +204,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/asvinb"><img src="https://avatars.githubusercontent.com/u/31818?s=48" width="24" height="24" alt=""></a> [asvinb](https://github.com/asvinb)<br><sub>Asvin Balloo</sub> | **364** | ▄▄▃▆▇▇▅▃▇█▇▄ |
 | 2 | <a href="https://github.com/alcaeus"><img src="https://avatars.githubusercontent.com/u/383198?s=48" width="24" height="24" alt=""></a> [alcaeus](https://github.com/alcaeus)<br><sub>Andreas Braun</sub> | **163** | ▂▆▅▅▄▃▁▂█▂█▄ |
@@ -272,7 +272,7 @@
 
 <details><summary>Port Louis (6)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/percymamedy"><img src="https://avatars.githubusercontent.com/u/11259669?s=48" width="24" height="24" alt=""></a> [percymamedy](https://github.com/percymamedy)<br><sub>Percy Mamedy</sub> | **542** | ▂▃▂▄▂▂▃▂▃▆█▇ |
 | 2 | <a href="https://github.com/damevin"><img src="https://avatars.githubusercontent.com/u/72107589?s=48" width="24" height="24" alt=""></a> [damevin](https://github.com/damevin) | **524** | ▂▂▂▂▂▂█▃▃▃█▇ |

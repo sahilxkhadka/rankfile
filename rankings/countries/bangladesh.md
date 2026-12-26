@@ -4,9 +4,9 @@
 
 10 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/NazmusSayad"><img src="https://avatars.githubusercontent.com/u/87106526?s=48" width="24" height="24" alt=""></a> [NazmusSayad](https://github.com/NazmusSayad)<br><sub>Nazmus Sayad</sub> | **908** | 9,541 | 13d | 0% | 1 | 8,952 | 0 | ▃▄▄▄▄▆▄▃▆█▇▃ |
 | 2 | <a href="https://github.com/NHTanvir"><img src="https://avatars.githubusercontent.com/u/36070006?s=48" width="24" height="24" alt=""></a> [NHTanvir](https://github.com/NHTanvir)<br><sub>Naymul Hasan Tanvir</sub> | **877** | 4,929 | 7d | 0% | 68 | 1,039 | 743 <sub>18.8%</sub> | ▁▂▂▃▂▄▃▂▃▃▇█ |
@@ -111,9 +111,9 @@
 | 101 | <a href="https://github.com/habibfcn"><img src="https://avatars.githubusercontent.com/u/95172011?s=48" width="24" height="24" alt=""></a> [habibfcn](https://github.com/habibfcn)<br><sub>Habibur Rahman</sub> | **115** | 0 | 0d | 0% | 0 | 734 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 102 | <a href="https://github.com/sakib-hossain-29"><img src="https://avatars.githubusercontent.com/u/107796469?s=48" width="24" height="24" alt=""></a> [sakib-hossain-29](https://github.com/sakib-hossain-29)<br><sub>Sakib Hossain</sub> | **109** | 0 | 0d | 0% | 0 | 789 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -147,9 +147,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/NHTanvir"><img src="https://avatars.githubusercontent.com/u/36070006?s=48" width="24" height="24" alt=""></a> [NHTanvir](https://github.com/NHTanvir)<br><sub>Naymul Hasan Tanvir</sub> | **743 <sub>18.8%</sub>** | ▁▂▂▃▂▄▃▂▃▃▇█ |
 | 2 | <a href="https://github.com/iamtashanto"><img src="https://avatars.githubusercontent.com/u/112241372?s=48" width="24" height="24" alt=""></a> [iamtashanto](https://github.com/iamtashanto)<br><sub>Md Tanvir Ahamed Shanto </sub> | **220 <sub>12.9%</sub>** | ▃▄▃▃▂▄▅▄▅▄██ |
@@ -163,9 +163,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/md-abu-kayser"><img src="https://avatars.githubusercontent.com/u/67516307?s=48" width="24" height="24" alt=""></a> [md-abu-kayser](https://github.com/md-abu-kayser)<br><sub>Md Abu Kayser</sub> | **365+d** | ▁▂▃▂▂▃▄▃▃▃▆█ |
 | 2 | <a href="https://github.com/rahadbhuiya"><img src="https://avatars.githubusercontent.com/u/62468406?s=48" width="24" height="24" alt=""></a> [rahadbhuiya](https://github.com/rahadbhuiya)<br><sub>Rahad</sub> | **197d** | ▁▁▁▁▂▂▃▃▃▃█▆ |
@@ -195,9 +195,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/theanam"><img src="https://avatars.githubusercontent.com/u/765322?s=48" width="24" height="24" alt=""></a> [theanam](https://github.com/theanam)<br><sub>Anam Ahmed</sub> | **+237%** | ▁▁▁▁▂▁▁▁██▃▂ |
 | 2 | <a href="https://github.com/rafidahmed870"><img src="https://avatars.githubusercontent.com/u/291723866?s=48" width="24" height="24" alt=""></a> [rafidahmed870](https://github.com/rafidahmed870)<br><sub>Rafid Ahmed</sub> | **+191%** | ▁▁▁▁▁▁▁▁▄▇▄█ |
@@ -223,9 +223,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/auvipy"><img src="https://avatars.githubusercontent.com/u/6212603?s=48" width="24" height="24" alt=""></a> [auvipy](https://github.com/auvipy)<br><sub>Asif Saif Uddin {"Auvi"&#58;"অভি"}</sub> | **1,592** | ▁▃▄▄▂▂▂▂█▅▅▃ |
 | 2 | <a href="https://github.com/AntsyLich"><img src="https://avatars.githubusercontent.com/u/59261191?s=48" width="24" height="24" alt=""></a> [AntsyLich](https://github.com/AntsyLich) | **92** | ▁▁▂▃▁▅▄▄▃█▂▄ |
@@ -284,7 +284,7 @@
 
 <details><summary>Dhaka (52)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/NHTanvir"><img src="https://avatars.githubusercontent.com/u/36070006?s=48" width="24" height="24" alt=""></a> [NHTanvir](https://github.com/NHTanvir)<br><sub>Naymul Hasan Tanvir</sub> | **877** | ▁▂▂▃▂▄▃▂▃▃▇█ |
 | 2 | <a href="https://github.com/me-shaon"><img src="https://avatars.githubusercontent.com/u/831997?s=48" width="24" height="24" alt=""></a> [me-shaon](https://github.com/me-shaon)<br><sub>Ahmed shamim</sub> | **788** | ▁▁▁▂▂▃▃▂▄▃██ |
@@ -316,7 +316,7 @@
 
 <details><summary>Khulna (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/NazmusSayad"><img src="https://avatars.githubusercontent.com/u/87106526?s=48" width="24" height="24" alt=""></a> [NazmusSayad](https://github.com/NazmusSayad)<br><sub>Nazmus Sayad</sub> | **908** | ▃▄▄▄▄▆▄▃▆█▇▃ |
 | 2 | <a href="https://github.com/rakibhassanme"><img src="https://avatars.githubusercontent.com/u/80609225?s=48" width="24" height="24" alt=""></a> [rakibhassanme](https://github.com/rakibhassanme)<br><sub>Rakib</sub> | **645** | █▄▃▃▃▄▃▆▆▅▇▅ |
@@ -328,7 +328,7 @@
 
 <details><summary>Sylhet (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mhhridoy7907"><img src="https://avatars.githubusercontent.com/u/230638080?s=48" width="24" height="24" alt=""></a> [mhhridoy7907](https://github.com/mhhridoy7907)<br><sub>MH2 HRIDOY</sub> | **778** | ▁▄███▄█▁▂▆▇▃ |
 | 2 | <a href="https://github.com/CodewithShahriar"><img src="https://avatars.githubusercontent.com/u/121728537?s=48" width="24" height="24" alt=""></a> [CodewithShahriar](https://github.com/CodewithShahriar)<br><sub>Abid Shahriar</sub> | **521** | ▂▁▁▂▆▂▂▃▁▁█▂ |
@@ -339,7 +339,7 @@
 
 <details><summary>Rangpur (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/SahinurDEV"><img src="https://avatars.githubusercontent.com/u/68515168?s=48" width="24" height="24" alt=""></a> [SahinurDEV](https://github.com/SahinurDEV)<br><sub>Sahinur</sub> | **654** | ▁▁▁▁▂█▁▁▁▂▁▁ |
 | 2 | <a href="https://github.com/mahmudnibir"><img src="https://avatars.githubusercontent.com/u/172995143?s=48" width="24" height="24" alt=""></a> [mahmudnibir](https://github.com/mahmudnibir)<br><sub>Nibir Mahmud</sub> | **488** | ▄█▇▅▂▁▂▂▇▂▂▇ |

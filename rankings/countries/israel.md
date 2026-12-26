@@ -4,9 +4,9 @@
 
 10 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/elie222"><img src="https://avatars.githubusercontent.com/u/3090527?s=48" width="24" height="24" alt=""></a> [elie222](https://github.com/elie222)<br><sub>Elie Steinbock</sub> | **957** | 18,201 | 153d | 0% | 76 | 3,281 | unclear | ▃▃▃▃▂▃▂▃▄▄██ |
 | 2 | <a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=48" width="24" height="24" alt=""></a> [lirantal](https://github.com/lirantal)<br><sub>Liran Tal</sub> | **945** | 8,198 | 7d | +1% | 154 | 2,588 | 113 <sub>1.5%</sub> | ▂▂▂▂█▆▃▃▂▂▅▃ |
@@ -117,9 +117,9 @@
 | 107 | <a href="https://github.com/eLoopWoo"><img src="https://avatars.githubusercontent.com/u/23553698?s=48" width="24" height="24" alt=""></a> [eLoopWoo](https://github.com/eLoopWoo)<br><sub>Tomer Eyzenberg</sub> | **126** | 0 | 0d | +4% | 0 | 220 | · | ▁▁▁▁▁▁▁▁█▁▁▁ |
 | 108 | <a href="https://github.com/mali053"><img src="https://avatars.githubusercontent.com/u/152266824?s=48" width="24" height="24" alt=""></a> [mali053](https://github.com/mali053)<br><sub>Mali</sub> | **96** | 0 | 0d | 0% | 0 | 216 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -153,9 +153,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/shaypal5"><img src="https://avatars.githubusercontent.com/u/917954?s=48" width="24" height="24" alt=""></a> [shaypal5](https://github.com/shaypal5)<br><sub>Shay Palachy-Affek</sub> | **1,773 <sub>51.2%</sub>** | ▁▁▁▁▃▂▁▂▂▂█▆ |
 | 2 | <a href="https://github.com/ealush"><img src="https://avatars.githubusercontent.com/u/11255103?s=48" width="24" height="24" alt=""></a> [ealush](https://github.com/ealush)<br><sub>Evyatar Alush</sub> | **1,506 <sub>68.7%</sub>** | ▁▁▁▁▁▁▁▁▂▂█▇ |
@@ -167,9 +167,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Hiro420"><img src="https://avatars.githubusercontent.com/u/84511935?s=48" width="24" height="24" alt=""></a> [Hiro420](https://github.com/Hiro420)<br><sub>Hiro</sub> | **365+d** | ▇▅▇▇▅▇█▆▆▆▆▅ |
 | 2 | <a href="https://github.com/algonell"><img src="https://avatars.githubusercontent.com/u/4669001?s=48" width="24" height="24" alt=""></a> [algonell](https://github.com/algonell) | **365+d** | ▆▇█▇▆▆▅▄▆▅▇▅ |
@@ -199,9 +199,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/arikfr"><img src="https://avatars.githubusercontent.com/u/71468?s=48" width="24" height="24" alt=""></a> [arikfr](https://github.com/arikfr)<br><sub>Arik Fraimovich</sub> | **+373%** | ▂▂▁▁▁▁▁▁▄▄█▂ |
 | 2 | <a href="https://github.com/ealush"><img src="https://avatars.githubusercontent.com/u/11255103?s=48" width="24" height="24" alt=""></a> [ealush](https://github.com/ealush)<br><sub>Evyatar Alush</sub> | **+315%** | ▁▁▁▁▁▁▁▁▂▂█▇ |
@@ -231,9 +231,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/alexander-akait"><img src="https://avatars.githubusercontent.com/u/4567934?s=48" width="24" height="24" alt=""></a> [alexander-akait](https://github.com/alexander-akait)<br><sub>Alexander Akait</sub> | **1,328** | ▁▃▄▃▃▃▃▃▇▆▇█ |
 | 2 | <a href="https://github.com/gkorland"><img src="https://avatars.githubusercontent.com/u/753206?s=48" width="24" height="24" alt=""></a> [gkorland](https://github.com/gkorland)<br><sub>Guy Korland</sub> | **1,249** | ▄▇█▆▃▂▂▄▃▂▄▅ |
@@ -299,7 +299,7 @@
 
 <details><summary>Tel Aviv (32)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/elie222"><img src="https://avatars.githubusercontent.com/u/3090527?s=48" width="24" height="24" alt=""></a> [elie222](https://github.com/elie222)<br><sub>Elie Steinbock</sub> | **957** | ▃▃▃▃▂▃▂▃▄▄██ |
 | 2 | <a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=48" width="24" height="24" alt=""></a> [lirantal](https://github.com/lirantal)<br><sub>Liran Tal</sub> | **945** | ▂▂▂▂█▆▃▃▂▂▅▃ |

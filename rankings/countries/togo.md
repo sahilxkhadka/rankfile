@@ -4,9 +4,9 @@
 
 5 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/hermannleboss"><img src="https://avatars.githubusercontent.com/u/28951070?s=48" width="24" height="24" alt=""></a> [hermannleboss](https://github.com/hermannleboss)<br><sub>Hermann EHO</sub> | **783** | 4,791 | 0d | -9% | 251 | 21 | 0 | ▃▃▄▇▄▆▇█▇▃▄▇ |
 | 2 | <a href="https://github.com/omarfarouk228"><img src="https://avatars.githubusercontent.com/u/35071109?s=48" width="24" height="24" alt=""></a> [omarfarouk228](https://github.com/omarfarouk228)<br><sub>Omar farouk KOUGBADA</sub> | **742** | 912 | 19d | 0% | 1 | 113 | 2 <sub>0.3%</sub> | ▁▂▂▂▂▃▃▄█▆▅▄ |
@@ -107,9 +107,9 @@
 | 97 | <a href="https://github.com/fortuneedric"><img src="https://avatars.githubusercontent.com/u/60347589?s=48" width="24" height="24" alt=""></a> [fortuneedric](https://github.com/fortuneedric) | **42** | 0 | 0d | 0% | 0 | 19 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 98 | <a href="https://github.com/zakkoumai"><img src="https://avatars.githubusercontent.com/u/59667943?s=48" width="24" height="24" alt=""></a> [zakkoumai](https://github.com/zakkoumai)<br><sub>Abdou-Razak KOUMAI</sub> | **41** | 0 | 0d | 0% | 0 | 18 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -143,9 +143,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/toutpuissantged"><img src="https://avatars.githubusercontent.com/u/58160473?s=48" width="24" height="24" alt=""></a> [toutpuissantged](https://github.com/toutpuissantged)<br><sub>Gedeon AMOUSSOU</sub> | **106 <sub>35.5%</sub>** | ▃▄▄▅▂▅▅▆██▃▄ |
 | 2 | <a href="https://github.com/henocn"><img src="https://avatars.githubusercontent.com/u/147044619?s=48" width="24" height="24" alt=""></a> [henocn](https://github.com/henocn)<br><sub>Henoc N'GASAMA</sub> | **58 <sub>4.5%</sub>** | ▂▅▄▃▁▃▁▂▃▄█▄ |
@@ -155,9 +155,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/gausoft"><img src="https://avatars.githubusercontent.com/u/26385667?s=48" width="24" height="24" alt=""></a> [gausoft](https://github.com/gausoft)<br><sub>Gauthier Eholoum</sub> | **47d** | ▃▆▄▇▇█▆▇▅▃▃▅ |
 | 2 | <a href="https://github.com/JOJO165556"><img src="https://avatars.githubusercontent.com/u/190205817?s=48" width="24" height="24" alt=""></a> [JOJO165556](https://github.com/JOJO165556)<br><sub>Josué HOUNKPATI</sub> | **45d** | ▁▂▃▅▇▇▄▂▃▆█▆ |
@@ -187,9 +187,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ABP01"><img src="https://avatars.githubusercontent.com/u/90875123?s=48" width="24" height="24" alt=""></a> [ABP01](https://github.com/ABP01)<br><sub>Armel Bogue</sub> | **+155%** | ▃▄▃▃▃▄▄▂▄▆█▂ |
 | 2 | <a href="https://github.com/henocn"><img src="https://avatars.githubusercontent.com/u/147044619?s=48" width="24" height="24" alt=""></a> [henocn](https://github.com/henocn)<br><sub>Henoc N'GASAMA</sub> | **+133%** | ▂▅▄▃▁▃▁▂▃▄█▄ |
@@ -204,9 +204,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/hermannleboss"><img src="https://avatars.githubusercontent.com/u/28951070?s=48" width="24" height="24" alt=""></a> [hermannleboss](https://github.com/hermannleboss)<br><sub>Hermann EHO</sub> | **251** | ▃▃▄▇▄▆▇█▇▃▄▇ |
 | 2 | <a href="https://github.com/JOJO165556"><img src="https://avatars.githubusercontent.com/u/190205817?s=48" width="24" height="24" alt=""></a> [JOJO165556](https://github.com/JOJO165556)<br><sub>Josué HOUNKPATI</sub> | **24** | ▁▂▃▅▇▇▄▂▃▆█▆ |
@@ -265,7 +265,7 @@
 
 <details><summary>Lome (75)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/hermannleboss"><img src="https://avatars.githubusercontent.com/u/28951070?s=48" width="24" height="24" alt=""></a> [hermannleboss](https://github.com/hermannleboss)<br><sub>Hermann EHO</sub> | **783** | ▃▃▄▇▄▆▇█▇▃▄▇ |
 | 2 | <a href="https://github.com/gausoft"><img src="https://avatars.githubusercontent.com/u/26385667?s=48" width="24" height="24" alt=""></a> [gausoft](https://github.com/gausoft)<br><sub>Gauthier Eholoum</sub> | **725** | ▃▆▄▇▇█▆▇▅▃▃▅ |

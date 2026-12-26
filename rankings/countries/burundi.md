@@ -4,9 +4,9 @@
 
 3 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/srugano"><img src="https://avatars.githubusercontent.com/u/4678996?s=48" width="24" height="24" alt=""></a> [srugano](https://github.com/srugano)<br><sub>Allan Stockman RUGANO </sub> | **594** | 510 | 0d | -21% | 57 | 87 | 0 | ▂▃▅▄▅▇█▁▅▄▄▃ |
 | 2 | <a href="https://github.com/muco-rolle"><img src="https://avatars.githubusercontent.com/u/43722815?s=48" width="24" height="24" alt=""></a> [muco-rolle](https://github.com/muco-rolle)<br><sub>Trésor Muco</sub> | **571** | 34 | 7d | +55% | 0 | 101 | 0 | ▁▂▂▁▂▁▁▂▂▄█▇ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/KennyChrisUmurundi"><img src="https://avatars.githubusercontent.com/u/47476612?s=48" width="24" height="24" alt=""></a> [KennyChrisUmurundi](https://github.com/KennyChrisUmurundi)<br><sub>Kenny Chris Ndayikengurukiye</sub> | **33** | 0 | 1d | 0% | 0 | 9 | · | ▁▁▁▁▁▁▁▁▁▁▁█ |
 | 100 | <a href="https://github.com/ricaNga"><img src="https://avatars.githubusercontent.com/u/27896099?s=48" width="24" height="24" alt=""></a> [ricaNga](https://github.com/ricaNga)<br><sub>Erica NGABIRE</sub> | **30** | 0 | 0d | 0% | 0 | 8 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Janeirohurley"><img src="https://avatars.githubusercontent.com/u/93239335?s=48" width="24" height="24" alt=""></a> [Janeirohurley](https://github.com/Janeirohurley)<br><sub>Janeiro Hurley</sub> | **33 <sub>9.2%</sub>** | ▁▃▂▃▁▁▅▂▄█▂▂ |
 | 2 | <a href="https://github.com/Ndikuma"><img src="https://avatars.githubusercontent.com/u/114569011?s=48" width="24" height="24" alt=""></a> [Ndikuma](https://github.com/Ndikuma)<br><sub>Idris Ndikumana</sub> | **12 <sub>3.9%</sub>** | █▆▂▃▅▆▅▃▄▃▃▂ |
@@ -155,9 +155,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/INGANZAMARUMPU"><img src="https://avatars.githubusercontent.com/u/38755447?s=48" width="24" height="24" alt=""></a> [INGANZAMARUMPU](https://github.com/INGANZAMARUMPU)<br><sub>NKURUNZIZA</sub> | **11d** | ▇█▅▆▆▆▃▆▅▇▆█ |
 | 2 | <a href="https://github.com/mugar"><img src="https://avatars.githubusercontent.com/u/6993793?s=48" width="24" height="24" alt=""></a> [mugar](https://github.com/mugar)<br><sub>mugabo armand</sub> | **11d** | ▁▁▁▂▁▂▂▄▅▇█▆ |
@@ -185,18 +185,18 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Dylan-io"><img src="https://avatars.githubusercontent.com/u/270315390?s=48" width="24" height="24" alt=""></a> [Dylan-io](https://github.com/Dylan-io)<br><sub>Ardy Dylan</sub> | **+366%** | ▁▁▁▁▁▁▁▁▃▅█▃ |
 | 2 | <a href="https://github.com/Janeirohurley"><img src="https://avatars.githubusercontent.com/u/93239335?s=48" width="24" height="24" alt=""></a> [Janeirohurley](https://github.com/Janeirohurley)<br><sub>Janeiro Hurley</sub> | **+59%** | ▁▃▂▃▁▁▅▂▄█▂▂ |
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/srugano"><img src="https://avatars.githubusercontent.com/u/4678996?s=48" width="24" height="24" alt=""></a> [srugano](https://github.com/srugano)<br><sub>Allan Stockman RUGANO </sub> | **57** | ▂▃▅▄▅▇█▁▅▄▄▃ |
 | 2 | <a href="https://github.com/francisdanzo"><img src="https://avatars.githubusercontent.com/u/173243953?s=48" width="24" height="24" alt=""></a> [francisdanzo](https://github.com/francisdanzo)<br><sub>Francis Ndayubaha</sub> | **3** | ▁▁▁▂▂█▂▂▂▁▅▅ |
@@ -239,7 +239,7 @@
 
 <details><summary>Bujumbura (60)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/muco-rolle"><img src="https://avatars.githubusercontent.com/u/43722815?s=48" width="24" height="24" alt=""></a> [muco-rolle](https://github.com/muco-rolle)<br><sub>Trésor Muco</sub> | **571** | ▁▂▂▁▂▁▁▂▂▄█▇ |
 | 2 | <a href="https://github.com/INGANZAMARUMPU"><img src="https://avatars.githubusercontent.com/u/38755447?s=48" width="24" height="24" alt=""></a> [INGANZAMARUMPU](https://github.com/INGANZAMARUMPU)<br><sub>NKURUNZIZA</sub> | **529** | ▇█▅▆▆▆▃▆▅▇▆█ |
@@ -271,7 +271,7 @@
 
 <details><summary>Gitega (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Advaxe"><img src="https://avatars.githubusercontent.com/u/105533385?s=48" width="24" height="24" alt=""></a> [Advaxe](https://github.com/Advaxe)<br><sub>Advaxe Ndayisenga</sub> | **473** | ▁▁▂▅▂█▂▂▇▃▃▁ |
 | 2 | <a href="https://github.com/Masango2001"><img src="https://avatars.githubusercontent.com/u/173386229?s=48" width="24" height="24" alt=""></a> [Masango2001](https://github.com/Masango2001)<br><sub>Masango Alain Blaise </sub> | **246** | ▁▁▁▁▅▆█▁▆▁▁▁ |

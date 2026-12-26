@@ -4,9 +4,9 @@
 
 5 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/KINGH242"><img src="https://avatars.githubusercontent.com/u/876963?s=48" width="24" height="24" alt=""></a> [KINGH242](https://github.com/KINGH242)<br><sub>Hareem Adderley</sub> | **583** | 2,504 | 4d | +132% | 0 | 19 | 113 <sub>4.9%</sub> | ▁▁▁▂▂▇▂▁▅▇█▃ |
 | 2 | <a href="https://github.com/zoejessica"><img src="https://avatars.githubusercontent.com/u/3765594?s=48" width="24" height="24" alt=""></a> [zoejessica](https://github.com/zoejessica)<br><sub>Zoë Smith</sub> | **551** | 14 | 18d | +155% | 4 | 100 | 0 | ▁▁▂▁▁▁▁▁▁▅▅█ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/VedaBeans"><img src="https://avatars.githubusercontent.com/u/135769001?s=48" width="24" height="24" alt=""></a> [VedaBeans](https://github.com/VedaBeans)<br><sub>Aveda Samuels</sub> | **22** | 0 | 0d | 0% | 0 | 4 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/wheepbot"><img src="https://avatars.githubusercontent.com/u/95723925?s=48" width="24" height="24" alt=""></a> [wheepbot](https://github.com/wheepbot)<br><sub>Wheep Bot</sub> | **22** | 0 | 0d | 0% | 0 | 4 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/gtsbahamas"><img src="https://avatars.githubusercontent.com/u/164244816?s=48" width="24" height="24" alt=""></a> [gtsbahamas](https://github.com/gtsbahamas)<br><sub>Ty Wells</sub> | **292 <sub>56.3%</sub>** | ▁▁▁▁▁▅▂█▅▃▃▇ |
 | 2 | <a href="https://github.com/KINGH242"><img src="https://avatars.githubusercontent.com/u/876963?s=48" width="24" height="24" alt=""></a> [KINGH242](https://github.com/KINGH242)<br><sub>Hareem Adderley</sub> | **113 <sub>4.9%</sub>** | ▁▁▁▂▂▇▂▁▅▇█▃ |
@@ -157,9 +157,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/carlswann"><img src="https://avatars.githubusercontent.com/u/11665573?s=48" width="24" height="24" alt=""></a> [carlswann](https://github.com/carlswann)<br><sub>Carl Swann</sub> | **95d** | ▁▁▁▁▁▂▄▃▃▅█▆ |
 | 2 | <a href="https://github.com/gtsbahamas"><img src="https://avatars.githubusercontent.com/u/164244816?s=48" width="24" height="24" alt=""></a> [gtsbahamas](https://github.com/gtsbahamas)<br><sub>Ty Wells</sub> | **33d** | ▁▁▁▁▁▅▂█▅▃▃▇ |
@@ -176,18 +176,18 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/KINGH242"><img src="https://avatars.githubusercontent.com/u/876963?s=48" width="24" height="24" alt=""></a> [KINGH242](https://github.com/KINGH242)<br><sub>Hareem Adderley</sub> | **+132%** | ▁▁▁▂▂▇▂▁▅▇█▃ |
 | 2 | <a href="https://github.com/justnardo"><img src="https://avatars.githubusercontent.com/u/32949367?s=48" width="24" height="24" alt=""></a> [justnardo](https://github.com/justnardo)<br><sub>Just&#95;Nardo</sub> | **+131%** | ▁▂▁▁▁▁▃▂█▄▆▆ |
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/zoejessica"><img src="https://avatars.githubusercontent.com/u/3765594?s=48" width="24" height="24" alt=""></a> [zoejessica](https://github.com/zoejessica)<br><sub>Zoë Smith</sub> | **4** | ▁▁▂▁▁▁▁▁▁▅▅█ |
 | 2 | <a href="https://github.com/Clearwood"><img src="https://avatars.githubusercontent.com/u/11144110?s=48" width="24" height="24" alt=""></a> [Clearwood](https://github.com/Clearwood) | **3** | ▃█▃▆▃▁▂▂▅▆▄▂ |

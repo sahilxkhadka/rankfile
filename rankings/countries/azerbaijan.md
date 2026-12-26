@@ -4,9 +4,9 @@
 
 6 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=48" width="24" height="24" alt=""></a> [martian56](https://github.com/martian56)<br><sub>Martian</sub> | **921** | 13,081 | 242d | 0% | 210 | 2,083 | 1,172 <sub>11.4%</sub> | ▁▁▁▄▃█▅▃▇▄▅▆ |
 | 2 | <a href="https://github.com/nazarli-shabnam"><img src="https://avatars.githubusercontent.com/u/193402395?s=48" width="24" height="24" alt=""></a> [nazarli-shabnam](https://github.com/nazarli-shabnam)<br><sub>Shabnam</sub> | **873** | 9,913 | 288d | +1% | 443 | 145 | 51 <sub>0.9%</sub> | ▁▂▁▃▃▄▅▄▄▄█▇ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/Vasilisa-St"><img src="https://avatars.githubusercontent.com/u/122917108?s=48" width="24" height="24" alt=""></a> [Vasilisa-St](https://github.com/Vasilisa-St)<br><sub>Vasilisa</sub> | **66** | 0 | 0d | 0% | 0 | 118 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/jamieus"><img src="https://avatars.githubusercontent.com/u/89152828?s=48" width="24" height="24" alt=""></a> [jamieus](https://github.com/jamieus)<br><sub>Jamila Agazada </sub> | **62** | 0 | 0d | 0% | 0 | 86 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=48" width="24" height="24" alt=""></a> [martian56](https://github.com/martian56)<br><sub>Martian</sub> | **1,172 <sub>11.4%</sub>** | ▁▁▁▄▃█▅▃▇▄▅▆ |
 | 2 | <a href="https://github.com/KhanbalaRashidov"><img src="https://avatars.githubusercontent.com/u/50279392?s=48" width="24" height="24" alt=""></a> [KhanbalaRashidov](https://github.com/KhanbalaRashidov)<br><sub>Khanbala Rashidov</sub> | **110 <sub>85.9%</sub>** | ▃█▅▇▆▃▅▅▄█▅▄ |
@@ -158,9 +158,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/nazarli-shabnam"><img src="https://avatars.githubusercontent.com/u/193402395?s=48" width="24" height="24" alt=""></a> [nazarli-shabnam](https://github.com/nazarli-shabnam)<br><sub>Shabnam</sub> | **288d** | ▁▂▁▃▃▄▅▄▄▄█▇ |
 | 2 | <a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=48" width="24" height="24" alt=""></a> [martian56](https://github.com/martian56)<br><sub>Martian</sub> | **242d** | ▁▁▁▄▃█▅▃▇▄▅▆ |
@@ -190,9 +190,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/eldarlrd"><img src="https://avatars.githubusercontent.com/u/95304986?s=48" width="24" height="24" alt=""></a> [eldarlrd](https://github.com/eldarlrd)<br><sub>Eldar Paşazadə</sub> | **+179%** | ▁▂▁▁▃▁▁▂▃▄█▁ |
 | 2 | <a href="https://github.com/mearashadowfax"><img src="https://avatars.githubusercontent.com/u/125820963?s=48" width="24" height="24" alt=""></a> [mearashadowfax](https://github.com/mearashadowfax)<br><sub>Emil Gulamov</sub> | **+60%** | ▃▃▃▃▃▃▄▃▇▅▇█ |
@@ -206,9 +206,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/nazarli-shabnam"><img src="https://avatars.githubusercontent.com/u/193402395?s=48" width="24" height="24" alt=""></a> [nazarli-shabnam](https://github.com/nazarli-shabnam)<br><sub>Shabnam</sub> | **443** | ▁▂▁▃▃▄▅▄▄▄█▇ |
 | 2 | <a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=48" width="24" height="24" alt=""></a> [martian56](https://github.com/martian56)<br><sub>Martian</sub> | **210** | ▁▁▁▄▃█▅▃▇▄▅▆ |
@@ -259,7 +259,7 @@
 
 <details><summary>Baku (72)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/nurullaibadov"><img src="https://avatars.githubusercontent.com/u/151769024?s=48" width="24" height="24" alt=""></a> [nurullaibadov](https://github.com/nurullaibadov)<br><sub>Nurulla Ibadov</sub> | **775** | ▁▂▂▂▁▁▂▆█▆█▆ |
 | 2 | <a href="https://github.com/Sadykhzadeh"><img src="https://avatars.githubusercontent.com/u/51178055?s=48" width="24" height="24" alt=""></a> [Sadykhzadeh](https://github.com/Sadykhzadeh)<br><sub>Azer Sadykhzadeh</sub> | **767** | ▁▁▁▁▁▂▂▄▃▆██ |

@@ -4,9 +4,9 @@
 
 3 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/alberto-rj"><img src="https://avatars.githubusercontent.com/u/160677568?s=48" width="24" height="24" alt=""></a> [alberto-rj](https://github.com/alberto-rj)<br><sub>Alberto José</sub> | **761** | 2,354 | 0d | -15% | 0 | 67 | 0 | ▃▄▃▅█▆▃▃▃▄▃▂ |
 | 2 | <a href="https://github.com/noejunior299"><img src="https://avatars.githubusercontent.com/u/153394025?s=48" width="24" height="24" alt=""></a> [noejunior299](https://github.com/noejunior299)<br><sub>Noé Idagi</sub> | **730** | 638 | 21d | +240% | 0 | 103 | 1 <sub>0.3%</sub> | ▁▁▁▁▁▁▁▁▁▁▂█ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/pedromassangocode"><img src="https://avatars.githubusercontent.com/u/67424416?s=48" width="24" height="24" alt=""></a> [pedromassangocode](https://github.com/pedromassangocode)<br><sub>Pedro Massango</sub> | **65** | 0 | 0d | 0% | 0 | 111 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/edricel"><img src="https://avatars.githubusercontent.com/u/89753656?s=48" width="24" height="24" alt=""></a> [edricel](https://github.com/edricel) | **60** | 0 | 0d | 0% | 0 | 74 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ithustle"><img src="https://avatars.githubusercontent.com/u/5114680?s=48" width="24" height="24" alt=""></a> [ithustle](https://github.com/ithustle)<br><sub>Célio Garcia</sub> | **29 <sub>37.2%</sub>** | ▁▂▂▃▂▄▃▃▁▃█▅ |
 | 2 | <a href="https://github.com/jedin01"><img src="https://avatars.githubusercontent.com/u/147453866?s=48" width="24" height="24" alt=""></a> [jedin01](https://github.com/jedin01)<br><sub>Abner Lourenço</sub> | **2 <sub>0.8%</sub>** | ▂▂▁▁▁▂▁▂▁█▇█ |
@@ -155,9 +155,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/noejunior299"><img src="https://avatars.githubusercontent.com/u/153394025?s=48" width="24" height="24" alt=""></a> [noejunior299](https://github.com/noejunior299)<br><sub>Noé Idagi</sub> | **21d** | ▁▁▁▁▁▁▁▁▁▁▂█ |
 | 2 | <a href="https://github.com/JoseCage"><img src="https://avatars.githubusercontent.com/u/4200487?s=48" width="24" height="24" alt=""></a> [JoseCage](https://github.com/JoseCage)<br><sub>José Cage </sub> | **21d** | ▁▁▁▁▁▁▂▆▆█▆▆ |
@@ -183,9 +183,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jedin01"><img src="https://avatars.githubusercontent.com/u/147453866?s=48" width="24" height="24" alt=""></a> [jedin01](https://github.com/jedin01)<br><sub>Abner Lourenço</sub> | **+336%** | ▂▂▁▁▁▂▁▂▁█▇█ |
 | 2 | <a href="https://github.com/Keybachira"><img src="https://avatars.githubusercontent.com/u/189608125?s=48" width="24" height="24" alt=""></a> [Keybachira](https://github.com/Keybachira)<br><sub>Aquiles&#95;Bachira</sub> | **+273%** | ▁▁▁▁▁▁▁▁▁▁█▅ |
@@ -199,9 +199,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/felixdomingos1"><img src="https://avatars.githubusercontent.com/u/97100392?s=48" width="24" height="24" alt=""></a> [felixdomingos1](https://github.com/felixdomingos1)<br><sub> Félix Domingos</sub> | **2** | ▁▂▁▇█▄▆▃▂▃▆▃ |
 | 2 | <a href="https://github.com/nazarepiedady"><img src="https://avatars.githubusercontent.com/u/31008635?s=48" width="24" height="24" alt=""></a> [nazarepiedady](https://github.com/nazarepiedady)<br><sub>Nazaré da Piedade</sub> | **2** | ▁▅▅▇▁▁▂▁█▂▄▁ |
@@ -249,7 +249,7 @@
 
 <details><summary>Luanda (78)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/alberto-rj"><img src="https://avatars.githubusercontent.com/u/160677568?s=48" width="24" height="24" alt=""></a> [alberto-rj](https://github.com/alberto-rj)<br><sub>Alberto José</sub> | **761** | ▃▄▃▅█▆▃▃▃▄▃▂ |
 | 2 | <a href="https://github.com/noejunior299"><img src="https://avatars.githubusercontent.com/u/153394025?s=48" width="24" height="24" alt=""></a> [noejunior299](https://github.com/noejunior299)<br><sub>Noé Idagi</sub> | **730** | ▁▁▁▁▁▁▁▁▁▁▂█ |

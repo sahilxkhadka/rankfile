@@ -4,9 +4,9 @@
 
 10 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/ZoranPandovski"><img src="https://avatars.githubusercontent.com/u/7192539?s=48" width="24" height="24" alt=""></a> [ZoranPandovski](https://github.com/ZoranPandovski)<br><sub>Zoran Pandovski</sub> | **848** | 1,573 | 5d | +43% | 347 | 604 | 18 <sub>1.8%</sub> | ▁▂▂▆▄▅▃▆▇▅██ |
 | 2 | <a href="https://github.com/Delemangi"><img src="https://avatars.githubusercontent.com/u/64418237?s=48" width="24" height="24" alt=""></a> [Delemangi](https://github.com/Delemangi)<br><sub>Stefan Milev</sub> | **839** | 7,332 | 44d | -11% | 17 | 94 | 0 | ▂▂▃▂▂▃▆▃▃▃▆█ |
@@ -108,9 +108,9 @@
 | 98 | <a href="https://github.com/davidtrpchevski"><img src="https://avatars.githubusercontent.com/u/13114412?s=48" width="24" height="24" alt=""></a> [davidtrpchevski](https://github.com/davidtrpchevski)<br><sub>David Trpchevski</sub> | **59** | 0 | 0d | 0% | 0 | 58 | · | ▁█▁▁▁▁▁▁▁▁▁▁ |
 | 99 | <a href="https://github.com/karovgose"><img src="https://avatars.githubusercontent.com/u/134695091?s=48" width="24" height="24" alt=""></a> [karovgose](https://github.com/karovgose)<br><sub>Goshe Karov</sub> | **53** | 0 | 0d | 0% | 0 | 44 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -144,9 +144,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/davorminchorov"><img src="https://avatars.githubusercontent.com/u/6518995?s=48" width="24" height="24" alt=""></a> [davorminchorov](https://github.com/davorminchorov)<br><sub>Davor Minchorov</sub> | **713 <sub>76.1%</sub>** | ▁▁▂▂▁▂▂▂▃▃█▃ |
 | 2 | <a href="https://github.com/bor0"><img src="https://avatars.githubusercontent.com/u/1620929?s=48" width="24" height="24" alt=""></a> [bor0](https://github.com/bor0)<br><sub>Boro Sitnikovski</sub> | **382 <sub>80.1%</sub>** | ▄▆█▇▄▅▃▄▆▆▇▆ |
@@ -160,9 +160,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/EienMosu"><img src="https://avatars.githubusercontent.com/u/82905592?s=48" width="24" height="24" alt=""></a> [EienMosu](https://github.com/EienMosu)<br><sub>Ozkan Selcuk</sub> | **130d** | ▁▁▁▁▁▁▁▂▃█▅▄ |
 | 2 | <a href="https://github.com/ViktorKuzmanov"><img src="https://avatars.githubusercontent.com/u/32278714?s=48" width="24" height="24" alt=""></a> [ViktorKuzmanov](https://github.com/ViktorKuzmanov)<br><sub>Viktor Kuzmanov</sub> | **47d** | ▁▁▁▁▁▁▁▁▁▃█▄ |
@@ -192,9 +192,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/claxten10"><img src="https://avatars.githubusercontent.com/u/136853788?s=48" width="24" height="24" alt=""></a> [claxten10](https://github.com/claxten10)<br><sub>Claxten</sub> | **+521%** | ▁▁▁▁▁▂▁▁▁█▃▃ |
 | 2 | <a href="https://github.com/EienMosu"><img src="https://avatars.githubusercontent.com/u/82905592?s=48" width="24" height="24" alt=""></a> [EienMosu](https://github.com/EienMosu)<br><sub>Ozkan Selcuk</sub> | **+179%** | ▁▁▁▁▁▁▁▂▃█▅▄ |
@@ -218,9 +218,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/martinmitrevski"><img src="https://avatars.githubusercontent.com/u/2971717?s=48" width="24" height="24" alt=""></a> [martinmitrevski](https://github.com/martinmitrevski)<br><sub>Martin Mitrevski</sub> | **1,181** | ▂▃▃▃▂▃▂▃▂▃▇█ |
 | 2 | <a href="https://github.com/oliverlaz"><img src="https://avatars.githubusercontent.com/u/843172?s=48" width="24" height="24" alt=""></a> [oliverlaz](https://github.com/oliverlaz)<br><sub>Oliver Lazoroski</sub> | **933** | ▂▂▂▃▂▃▃▃▃▃█▇ |
@@ -286,7 +286,7 @@
 
 <details><summary>Skopje (55)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Delemangi"><img src="https://avatars.githubusercontent.com/u/64418237?s=48" width="24" height="24" alt=""></a> [Delemangi](https://github.com/Delemangi)<br><sub>Stefan Milev</sub> | **839** | ▂▂▃▂▂▃▆▃▃▃▆█ |
 | 2 | <a href="https://github.com/bor0"><img src="https://avatars.githubusercontent.com/u/1620929?s=48" width="24" height="24" alt=""></a> [bor0](https://github.com/bor0)<br><sub>Boro Sitnikovski</sub> | **788** | ▄▆█▇▄▅▃▄▆▆▇▆ |
@@ -318,7 +318,7 @@
 
 <details><summary>Bitola (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ZoranPandovski"><img src="https://avatars.githubusercontent.com/u/7192539?s=48" width="24" height="24" alt=""></a> [ZoranPandovski](https://github.com/ZoranPandovski)<br><sub>Zoran Pandovski</sub> | **848** | ▁▂▂▆▄▅▃▆▇▅██ |
 | 2 | <a href="https://github.com/tino097"><img src="https://avatars.githubusercontent.com/u/2707446?s=48" width="24" height="24" alt=""></a> [tino097](https://github.com/tino097)<br><sub>Konstantin Sivakov</sub> | **797** | ▂▃▄█▇▅▃▃▆▅▇▄ |
@@ -330,7 +330,7 @@
 
 <details><summary>Struga (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/eritislami"><img src="https://avatars.githubusercontent.com/u/22680785?s=48" width="24" height="24" alt=""></a> [eritislami](https://github.com/eritislami)<br><sub>Erit Islami</sub> | **169** | ██▂▁▁▁▁▁▁▁▁▁ |
 | 2 | <a href="https://github.com/igorkol91"><img src="https://avatars.githubusercontent.com/u/73760803?s=48" width="24" height="24" alt=""></a> [igorkol91](https://github.com/igorkol91)<br><sub>Igor Koloski</sub> | **108** | ▁▁▁▁▁▁▁█▁▁▁▁ |
@@ -341,7 +341,7 @@
 
 <details><summary>Kumanovo (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/sAleksovski"><img src="https://avatars.githubusercontent.com/u/7473800?s=48" width="24" height="24" alt=""></a> [sAleksovski](https://github.com/sAleksovski)<br><sub>Stefan Aleksovski</sub> | **300** | █▁▁▁▃▁▅▃▃▄▅▂ |
 | 2 | <a href="https://github.com/FlamurL"><img src="https://avatars.githubusercontent.com/u/75123450?s=48" width="24" height="24" alt=""></a> [FlamurL](https://github.com/FlamurL)<br><sub>Flamur Limani</sub> | **151** | ▂▃▁█▁▂▁▁▁▂▄▂ |

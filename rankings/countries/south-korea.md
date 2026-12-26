@@ -4,9 +4,9 @@
 
 14 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/Yeachan-Heo"><img src="https://avatars.githubusercontent.com/u/54757707?s=48" width="24" height="24" alt=""></a> [Yeachan-Heo](https://github.com/Yeachan-Heo)<br><sub>Bellman</sub> | **968** | 33,669 | 342d | 0% | 3,604 | 4,861 | unclear | ▁▃▅▆▃▄▄▅▄▄▄█ |
 | 2 | <a href="https://github.com/code-yeongyu"><img src="https://avatars.githubusercontent.com/u/11153873?s=48" width="24" height="24" alt=""></a> [code-yeongyu](https://github.com/code-yeongyu)<br><sub>YeonGyu-Kim</sub> | **966** | 83,510 | 285d | 0% | 917 | 4,431 | 5,943 <sub>1.8%</sub> | ▁▁▁▁▂▂▂▃▃▅█▅ |
@@ -110,9 +110,9 @@
 | 100 | <a href="https://github.com/ratsgo"><img src="https://avatars.githubusercontent.com/u/26211652?s=48" width="24" height="24" alt=""></a> [ratsgo](https://github.com/ratsgo)<br><sub>gichang.lee</sub> | **151** | 0 | 0d | 0% | 0 | 695 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 101 | <a href="https://github.com/noonmaru"><img src="https://avatars.githubusercontent.com/u/58920942?s=48" width="24" height="24" alt=""></a> [noonmaru](https://github.com/noonmaru) | **147** | 0 | 0d | 0% | 0 | 825 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -146,9 +146,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/lidge-jun"><img src="https://avatars.githubusercontent.com/u/243035832?s=48" width="24" height="24" alt=""></a> [lidge-jun](https://github.com/lidge-jun)<br><sub>JUN</sub> | **7,641 <sub>6.8%</sub>** | ▁▁▁▂▂▄▄▅▆▄▄█ |
 | 2 | <a href="https://github.com/code-yeongyu"><img src="https://avatars.githubusercontent.com/u/11153873?s=48" width="24" height="24" alt=""></a> [code-yeongyu](https://github.com/code-yeongyu)<br><sub>YeonGyu-Kim</sub> | **5,943 <sub>1.8%</sub>** | ▁▁▁▁▂▂▂▃▃▅█▅ |
@@ -163,9 +163,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/hahwul"><img src="https://avatars.githubusercontent.com/u/13212227?s=48" width="24" height="24" alt=""></a> [hahwul](https://github.com/hahwul) | **365+d** | ▂▃▃▆▃▄▃▃▄▅▆█ |
 | 2 | <a href="https://github.com/revfactory"><img src="https://avatars.githubusercontent.com/u/2889542?s=48" width="24" height="24" alt=""></a> [revfactory](https://github.com/revfactory)<br><sub>Minho Hwang</sub> | **365+d** | ▁▂▂▂▂▂▂▁▁▁▃█ |
@@ -195,9 +195,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/easylogic"><img src="https://avatars.githubusercontent.com/u/591983?s=48" width="24" height="24" alt=""></a> [easylogic](https://github.com/easylogic)<br><sub>jinho park</sub> | **+158%** | ▁▁▁▁▁▁▁▁▂█▅█ |
 | 2 | <a href="https://github.com/revfactory"><img src="https://avatars.githubusercontent.com/u/2889542?s=48" width="24" height="24" alt=""></a> [revfactory](https://github.com/revfactory)<br><sub>Minho Hwang</sub> | **+134%** | ▁▂▂▂▂▂▂▁▁▁▃█ |
@@ -227,9 +227,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Yeachan-Heo"><img src="https://avatars.githubusercontent.com/u/54757707?s=48" width="24" height="24" alt=""></a> [Yeachan-Heo](https://github.com/Yeachan-Heo)<br><sub>Bellman</sub> | **3,604** | ▁▃▅▆▃▄▄▅▄▄▄█ |
 | 2 | <a href="https://github.com/youknowone"><img src="https://avatars.githubusercontent.com/u/69878?s=48" width="24" height="24" alt=""></a> [youknowone](https://github.com/youknowone)<br><sub>Jeong, YunWon</sub> | **2,199** | ▂▂▃█▃▂▃▄▄▄▄▄ |
@@ -295,7 +295,7 @@
 
 <details><summary>Seoul (68)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Yeachan-Heo"><img src="https://avatars.githubusercontent.com/u/54757707?s=48" width="24" height="24" alt=""></a> [Yeachan-Heo](https://github.com/Yeachan-Heo)<br><sub>Bellman</sub> | **968** | ▁▃▅▆▃▄▄▅▄▄▄█ |
 | 2 | <a href="https://github.com/code-yeongyu"><img src="https://avatars.githubusercontent.com/u/11153873?s=48" width="24" height="24" alt=""></a> [code-yeongyu](https://github.com/code-yeongyu)<br><sub>YeonGyu-Kim</sub> | **966** | ▁▁▁▁▂▂▂▃▃▅█▅ |

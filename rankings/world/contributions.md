@@ -1,6 +1,6 @@
-# 🌍 World: Contributions
+# 🌍 World rankings: Contributions
 
-[Wander Score](score.md) · **Contributions** · [Claude co-pilots](claude.md) · [Current streak](streak.md) · [Momentum](momentum.md) · [Code reviews](reviews.md) · [Followers](followers.md)
+[Overall](score.md) · **Contributions** · [With Claude](claude.md) · [Streak](streak.md) · [Rising](momentum.md) · [Reviews](reviews.md) · [Followers](followers.md)
 
 Top 100 of 15,002 ranked developers in 150 countries.
 

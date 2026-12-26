@@ -4,9 +4,9 @@
 
 7 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/spwoodcock"><img src="https://avatars.githubusercontent.com/u/78538841?s=48" width="24" height="24" alt=""></a> [spwoodcock](https://github.com/spwoodcock)<br><sub>Sam</sub> | **794** | 4,021 | 1d | +6% | 185 | 69 | 1 | ▃▆██▇▃▅▅▇▃▆▅ |
 | 2 | <a href="https://github.com/traoreera"><img src="https://avatars.githubusercontent.com/u/68350805?s=48" width="24" height="24" alt=""></a> [traoreera](https://github.com/traoreera)<br><sub>Eliezer Traore</sub> | **736** | 1,973 | 5d | +102% | 1 | 13 | 39 <sub>2.9%</sub> | ▁▂▃█▄▃▂▃▄▆▇▆ |
@@ -108,9 +108,9 @@
 | 98 | <a href="https://github.com/anagalo23"><img src="https://avatars.githubusercontent.com/u/9287831?s=48" width="24" height="24" alt=""></a> [anagalo23](https://github.com/anagalo23)<br><sub>NAGALO Alexis</sub> | **34** | 0 | 0d | 0% | 0 | 11 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 99 | <a href="https://github.com/konsame"><img src="https://avatars.githubusercontent.com/u/92488972?s=48" width="24" height="24" alt=""></a> [konsame](https://github.com/konsame)<br><sub>Dieudonné Zongo</sub> | **33** | 0 | 0d | 0% | 0 | 10 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -144,9 +144,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mibienpanjoe"><img src="https://avatars.githubusercontent.com/u/221641553?s=48" width="24" height="24" alt=""></a> [mibienpanjoe](https://github.com/mibienpanjoe)<br><sub>PARE Mibienpan Joseph</sub> | **44 <sub>2.9%</sub>** | ▁▂▁▂▁▁▂▂▂▅██ |
 | 2 | <a href="https://github.com/traoreera"><img src="https://avatars.githubusercontent.com/u/68350805?s=48" width="24" height="24" alt=""></a> [traoreera](https://github.com/traoreera)<br><sub>Eliezer Traore</sub> | **39 <sub>2.9%</sub>** | ▁▂▃█▄▃▂▃▄▆▇▆ |
@@ -157,9 +157,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/kulturman"><img src="https://avatars.githubusercontent.com/u/11850979?s=48" width="24" height="24" alt=""></a> [kulturman](https://github.com/kulturman)<br><sub>Arnaud Bakyono </sub> | **365+d** | ▅▅▆█▂▆▅▅▆▅▆█ |
 | 2 | <a href="https://github.com/mibienpanjoe"><img src="https://avatars.githubusercontent.com/u/221641553?s=48" width="24" height="24" alt=""></a> [mibienpanjoe](https://github.com/mibienpanjoe)<br><sub>PARE Mibienpan Joseph</sub> | **31d** | ▁▂▁▂▁▁▂▂▂▅██ |
@@ -189,9 +189,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jomvick"><img src="https://avatars.githubusercontent.com/u/217502378?s=48" width="24" height="24" alt=""></a> [jomvick](https://github.com/jomvick)<br><sub>koanda chekib</sub> | **+121%** | ▁▁▁▁▂▃▁▃▅▆█▆ |
 | 2 | <a href="https://github.com/SABF226"><img src="https://avatars.githubusercontent.com/u/208259631?s=48" width="24" height="24" alt=""></a> [SABF226](https://github.com/SABF226)<br><sub>SANON Ben</sub> | **+113%** | ▂▂▁▃▃▂▄▂▂▁█▅ |
@@ -211,9 +211,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/spwoodcock"><img src="https://avatars.githubusercontent.com/u/78538841?s=48" width="24" height="24" alt=""></a> [spwoodcock](https://github.com/spwoodcock)<br><sub>Sam</sub> | **185** | ▃▆██▇▃▅▅▇▃▆▅ |
 | 2 | <a href="https://github.com/NICE-DEV226"><img src="https://avatars.githubusercontent.com/u/218308544?s=48" width="24" height="24" alt=""></a> [NICE-DEV226](https://github.com/NICE-DEV226)<br><sub>Azaël Wend-panga SAWADOGO </sub> | **21** | ▁▁▁▁▁▁▁▃▃▆█▄ |
@@ -272,7 +272,7 @@
 
 <details><summary>Ouagadougou (53)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/spwoodcock"><img src="https://avatars.githubusercontent.com/u/78538841?s=48" width="24" height="24" alt=""></a> [spwoodcock](https://github.com/spwoodcock)<br><sub>Sam</sub> | **794** | ▃▆██▇▃▅▅▇▃▆▅ |
 | 2 | <a href="https://github.com/faso-dev"><img src="https://avatars.githubusercontent.com/u/40303326?s=48" width="24" height="24" alt=""></a> [faso-dev](https://github.com/faso-dev)<br><sub>Clovis S.J Onadja</sub> | **629** | ▁▂▃▃▃▅▄▃▄▅█▇ |
@@ -304,7 +304,7 @@
 
 <details><summary>Bobo-Dioulasso (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/nanaelie"><img src="https://avatars.githubusercontent.com/u/91574567?s=48" width="24" height="24" alt=""></a> [nanaelie](https://github.com/nanaelie)<br><sub>Nana Elie </sub> | **642** | ▆▄▂▃▅▇▇▇█▂██ |
 | 2 | <a href="https://github.com/KABORE-DEV"><img src="https://avatars.githubusercontent.com/u/125933389?s=48" width="24" height="24" alt=""></a> [KABORE-DEV](https://github.com/KABORE-DEV)<br><sub>Frank Baowendsom KABORE</sub> | **237** | ▁▁▁▁▂▁█▆▃▂▂▁ |
@@ -316,7 +316,7 @@
 
 <details><summary>Koudougou (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Zangafigue"><img src="https://avatars.githubusercontent.com/u/205786929?s=48" width="24" height="24" alt=""></a> [Zangafigue](https://github.com/Zangafigue)<br><sub>Zangafigué Mathias TRAORE</sub> | **531** | ▁▁▄▃▄█▇▅▆▂▄▅ |
 | 2 | <a href="https://github.com/Kodek-10"><img src="https://avatars.githubusercontent.com/u/212634139?s=48" width="24" height="24" alt=""></a> [Kodek-10](https://github.com/Kodek-10)<br><sub>Israel Wa Nzambi NKUNA</sub> | **421** | ▁▁▄▃▂▆▄▅▆▁▄█ |

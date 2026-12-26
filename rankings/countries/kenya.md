@@ -4,9 +4,9 @@
 
 5 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/StanleyMasinde"><img src="https://avatars.githubusercontent.com/u/35426405?s=48" width="24" height="24" alt=""></a> [StanleyMasinde](https://github.com/StanleyMasinde)<br><sub>Stanley Masinde</sub> | **807** | 1,836 | 4d | -7% | 72 | 396 | 0 | ▂▅█▃▂▅▆▆▇▇▆▆ |
 | 2 | <a href="https://github.com/wangerekaharun"><img src="https://avatars.githubusercontent.com/u/15122455?s=48" width="24" height="24" alt=""></a> [wangerekaharun](https://github.com/wangerekaharun)<br><sub>Harun Wangereka</sub> | **805** | 1,423 | 0d | +26% | 703 | 667 | 4 <sub>1%</sub> | ▂▂▂▃▂▂▂▅█▇▆▄ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/kenyansongithub"><img src="https://avatars.githubusercontent.com/u/16535377?s=48" width="24" height="24" alt=""></a> [kenyansongithub](https://github.com/kenyansongithub)<br><sub>Kenyans Github</sub> | **108** | 0 | 0d | 0% | 0 | 424 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/billykybe"><img src="https://avatars.githubusercontent.com/u/97258876?s=48" width="24" height="24" alt=""></a> [billykybe](https://github.com/billykybe)<br><sub>BILLY K.</sub> | **100** | 0 | 0d | 0% | 0 | 525 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Allankw-dev"><img src="https://avatars.githubusercontent.com/u/234766466?s=48" width="24" height="24" alt=""></a> [Allankw-dev](https://github.com/Allankw-dev)<br><sub>Allan kamau </sub> | **76 <sub>4.7%</sub>** | ▁▂▃▃▃▄▄▃▃▃▄█ |
 | 2 | <a href="https://github.com/kamaukavana-dev"><img src="https://avatars.githubusercontent.com/u/228977401?s=48" width="24" height="24" alt=""></a> [kamaukavana-dev](https://github.com/kamaukavana-dev)<br><sub>Daniel Maina</sub> | **7 <sub>0.6%</sub>** | ▁▂▅█▅▆▇▂▃▅▄▄ |
@@ -157,9 +157,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/fbiego"><img src="https://avatars.githubusercontent.com/u/45796740?s=48" width="24" height="24" alt=""></a> [fbiego](https://github.com/fbiego)<br><sub>Felix Biego</sub> | **365+d** | ▆█▇▇▅▆▅▆▃▂▂▂ |
 | 2 | <a href="https://github.com/Obraims"><img src="https://avatars.githubusercontent.com/u/194851135?s=48" width="24" height="24" alt=""></a> [Obraims](https://github.com/Obraims)<br><sub>Stephen Baraka</sub> | **365+d** | ▇█▇▇▆▇██▃▆▃▅ |
@@ -189,9 +189,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Mulandii"><img src="https://avatars.githubusercontent.com/u/133756414?s=48" width="24" height="24" alt=""></a> [Mulandii](https://github.com/Mulandii)<br><sub>Baraka</sub> | **+263%** | ▃▃▂▃▁▂▁▁▄▆█▄ |
 | 2 | <a href="https://github.com/lewiii254"><img src="https://avatars.githubusercontent.com/u/164312183?s=48" width="24" height="24" alt=""></a> [lewiii254](https://github.com/lewiii254)<br><sub>MARKLEWIS MUTUGI</sub> | **+174%** | ▁▂▄▆█▃▁▁▄▇▃▁ |
@@ -210,9 +210,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/wangerekaharun"><img src="https://avatars.githubusercontent.com/u/15122455?s=48" width="24" height="24" alt=""></a> [wangerekaharun](https://github.com/wangerekaharun)<br><sub>Harun Wangereka</sub> | **703** | ▂▂▂▃▂▂▂▅█▇▆▄ |
 | 2 | <a href="https://github.com/jumaallan"><img src="https://avatars.githubusercontent.com/u/25085146?s=48" width="24" height="24" alt=""></a> [jumaallan](https://github.com/jumaallan)<br><sub>Juma Allan</sub> | **362** | ▂▂▁▂▂▁▂▄▇█▅▂ |
@@ -277,7 +277,7 @@
 
 <details><summary>Nairobi (67)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/wangerekaharun"><img src="https://avatars.githubusercontent.com/u/15122455?s=48" width="24" height="24" alt=""></a> [wangerekaharun](https://github.com/wangerekaharun)<br><sub>Harun Wangereka</sub> | **805** | ▂▂▂▃▂▂▂▅█▇▆▄ |
 | 2 | <a href="https://github.com/nejidevelops"><img src="https://avatars.githubusercontent.com/u/79839603?s=48" width="24" height="24" alt=""></a> [nejidevelops](https://github.com/nejidevelops)<br><sub>Neji Develops</sub> | **779** | ▆█▅▃▂▄▄▃▄▂▃▂ |
@@ -309,7 +309,7 @@
 
 <details><summary>Mombasa (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/waynegakuo"><img src="https://avatars.githubusercontent.com/u/30318171?s=48" width="24" height="24" alt=""></a> [waynegakuo](https://github.com/waynegakuo)<br><sub>Wayne Gakuo</sub> | **640** | ▁▄▃▂█▄▂▂▅▃▂▄ |
 | 2 | <a href="https://github.com/ochiengbrian"><img src="https://avatars.githubusercontent.com/u/68417924?s=48" width="24" height="24" alt=""></a> [ochiengbrian](https://github.com/ochiengbrian)<br><sub>Ochieng Brian</sub> | **468** | ▂▁▁▁▂▂▇█▆▄▄▃ |

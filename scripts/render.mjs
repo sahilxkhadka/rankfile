@@ -33,9 +33,9 @@ const day = (iso) => iso.slice(0, 10);
 
 function lensTable(users, lens, limit, withCountry) {
   const rows = rankBy([...users], lens).slice(0, limit);
-  if (!rows.length) return '_Nobody on this board yet._\n';
+  if (!rows.length) return '_Nobody in this ranking yet._\n';
   return [
-    `| # | Developer |${withCountry ? ' Country |' : ''} ${lens.title} | Year |`,
+    `| # | Developer |${withCountry ? ' Country |' : ''} ${lens.column} | Year |`,
     `|--:|:--|${withCountry ? ':--|' : ''}--:|:--|`,
     ...rows.map((u, i) => {
       const c = byName.get(u.country);
@@ -46,22 +46,22 @@ function lensTable(users, lens, limit, withCountry) {
 
 for (const c of all) {
   const scanned = c.users.filter((u) => u.claude);
-  const flying = scanned.filter((u) => claudeCommits(u) > 0).length;
+  const using = scanned.filter((u) => claudeCommits(u) > 0).length;
   const cities = cityBoards(c.users, c.cities).slice(0, 12);
   const rest = LENSES.filter((lens) => lens.key !== 'score');
   write(`rankings/countries/${c.slug}.md`, `# ${flag(c.iso)} GitHub rankings: ${c.name}
 
 ${n(c.users.length)} ranked out of ${n(c.developers)} developers who list ${c.name} on GitHub. Entry needs about ${n(c.entryFollowers)} followers. Updated ${day(c.updatedAt)}.
-${scanned.length ? `\n${flying} of the ${scanned.length} people checked so far published commits co-authored with Claude in the past year.\n` : ''}
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+${scanned.length ? `\n${using} of the ${scanned.length} people checked so far published commits co-authored with Claude in the past year.\n` : ''}
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 ${c.users.map((u, i) => `| ${i + 1}${moveCell(u, i + 1)} | ${person(u)} | **${u.score}** | ${n(u.contributions)} | ${streakDays(u.streak)}d | ${signed(u.momentum)} | ${n(u.reviews)} | ${n(u.followers)} | ${claudeCell(u)} | ${sparkline(u.weeks)} |`).join('\n')}
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 ${rest.map((lens) => `<details><summary>${lens.title}</summary>\n\n${lensTable(c.users, lens, 25)}\n</details>`).join('\n\n')}
 ${cities.length ? `
@@ -72,7 +72,7 @@ ${cities.map((city) => `<details><summary>${city.name} (${city.count})</summary>
 }
 
 for (const lens of LENSES) {
-  write(`rankings/world/${lens.key}.md`, `# 🌍 World: ${lens.title}
+  write(`rankings/world/${lens.key}.md`, `# 🌍 World rankings: ${lens.title}
 
 ${LENSES.map((l) => (l === lens ? `**${l.title}**` : `[${l.title}](${l.key}.md)`)).join(' · ')}
 
@@ -87,14 +87,14 @@ const regions = Object.groupBy(all, (c) => c.region);
 const block = `
 **${n(people.length)} developers** ranked across **${all.length} countries**. Last refresh: ${all.length ? day(all.map((c) => c.updatedAt).sort().at(-1)) : 'not yet'}.
 
-### World boards
+### World rankings
 
 ${LENSES.map((l) => `[${l.title}](rankings/world/${l.key}.md)`).join(' · ')}
 
-### Top 10 by Wander Score
+### Top 10 in the world
 
 ${lensTable(people, score, 10, 'rankings/countries/')}
-### Top 10 flying with Claude
+### Top 10 with Claude
 
 ${lensTable(people, claude, 10, 'rankings/countries/')}
 ### Countries

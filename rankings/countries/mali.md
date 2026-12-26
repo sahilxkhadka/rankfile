@@ -4,9 +4,9 @@
 
 5 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/Dioman-Keita"><img src="https://avatars.githubusercontent.com/u/179656446?s=48" width="24" height="24" alt=""></a> [Dioman-Keita](https://github.com/Dioman-Keita)<br><sub>Dioman Keïta</sub> | **714** | 1,524 | 7d | +5% | 20 | 23 | 231 <sub>18.2%</sub> | ▃▅▄▂▅█▄▃▂▃▄▃ |
 | 2 | <a href="https://github.com/rgaudin"><img src="https://avatars.githubusercontent.com/u/57929?s=48" width="24" height="24" alt=""></a> [rgaudin](https://github.com/rgaudin) | **708** | 1,219 | 0d | +60% | 84 | 131 | 0 | ▄▄▄▆▆█▁▃▆▄▇▅ |
@@ -105,9 +105,9 @@
 | 95 | <a href="https://github.com/bilalyTraore"><img src="https://avatars.githubusercontent.com/u/38560371?s=48" width="24" height="24" alt=""></a> [bilalyTraore](https://github.com/bilalyTraore)<br><sub>bilaly Sadio Traore</sub> | **27** | 0 | 0d | 0% | 0 | 6 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 96 | <a href="https://github.com/ketacompany"><img src="https://avatars.githubusercontent.com/u/114296936?s=48" width="24" height="24" alt=""></a> [ketacompany](https://github.com/ketacompany)<br><sub>K'ETA</sub> | **27** | 0 | 0d | 0% | 0 | 6 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -141,9 +141,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Dioman-Keita"><img src="https://avatars.githubusercontent.com/u/179656446?s=48" width="24" height="24" alt=""></a> [Dioman-Keita](https://github.com/Dioman-Keita)<br><sub>Dioman Keïta</sub> | **231 <sub>18.2%</sub>** | ▃▅▄▂▅█▄▃▂▃▄▃ |
 | 2 | <a href="https://github.com/MFOF7310"><img src="https://avatars.githubusercontent.com/u/177466279?s=48" width="24" height="24" alt=""></a> [MFOF7310](https://github.com/MFOF7310)<br><sub>MFOFANA</sub> | **136 <sub>3.2%</sub>** | ▁▁▅▇▂█▆▄▅▃▂▂ |
@@ -153,9 +153,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/MFOF7310"><img src="https://avatars.githubusercontent.com/u/177466279?s=48" width="24" height="24" alt=""></a> [MFOF7310](https://github.com/MFOF7310)<br><sub>MFOFANA</sub> | **20d** | ▁▁▅▇▂█▆▄▅▃▂▂ |
 | 2 | <a href="https://github.com/Tomota113"><img src="https://avatars.githubusercontent.com/u/189792901?s=48" width="24" height="24" alt=""></a> [Tomota113](https://github.com/Tomota113)<br><sub>Ibrahim Modibo Tomota</sub> | **15d** | ▁▁▁▁▁▁▁▂▂█▃▆ |
@@ -185,9 +185,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Tomota113"><img src="https://avatars.githubusercontent.com/u/189792901?s=48" width="24" height="24" alt=""></a> [Tomota113](https://github.com/Tomota113)<br><sub>Ibrahim Modibo Tomota</sub> | **+331%** | ▁▁▁▁▁▁▁▂▂█▃▆ |
 | 2 | <a href="https://github.com/mandjou-dama"><img src="https://avatars.githubusercontent.com/u/79732869?s=48" width="24" height="24" alt=""></a> [mandjou-dama](https://github.com/mandjou-dama)<br><sub>Mandjou Dama</sub> | **+270%** | ▂▁▂▂▂▂▁▂▃▅█▄ |
@@ -199,9 +199,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/rgaudin"><img src="https://avatars.githubusercontent.com/u/57929?s=48" width="24" height="24" alt=""></a> [rgaudin](https://github.com/rgaudin) | **84** | ▄▄▄▆▆█▁▃▆▄▇▅ |
 | 2 | <a href="https://github.com/Dioman-Keita"><img src="https://avatars.githubusercontent.com/u/179656446?s=48" width="24" height="24" alt=""></a> [Dioman-Keita](https://github.com/Dioman-Keita)<br><sub>Dioman Keïta</sub> | **20** | ▃▅▄▂▅█▄▃▂▃▄▃ |
@@ -252,7 +252,7 @@
 
 <details><summary>Bamako (70)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Dioman-Keita"><img src="https://avatars.githubusercontent.com/u/179656446?s=48" width="24" height="24" alt=""></a> [Dioman-Keita](https://github.com/Dioman-Keita)<br><sub>Dioman Keïta</sub> | **714** | ▃▅▄▂▅█▄▃▂▃▄▃ |
 | 2 | <a href="https://github.com/rgaudin"><img src="https://avatars.githubusercontent.com/u/57929?s=48" width="24" height="24" alt=""></a> [rgaudin](https://github.com/rgaudin) | **708** | ▄▄▄▆▆█▁▃▆▄▇▅ |

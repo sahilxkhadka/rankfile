@@ -4,9 +4,9 @@
 
 10 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/jserv"><img src="https://avatars.githubusercontent.com/u/478921?s=48" width="24" height="24" alt=""></a> [jserv](https://github.com/jserv)<br><sub>Jim Huang</sub> | **940** | 7,996 | 182d | +10% | 853 | 4,514 | 0 | ▃▃▂▃▃▂▃▄█▆█▇ |
 | 2 | <a href="https://github.com/vinta"><img src="https://avatars.githubusercontent.com/u/652070?s=48" width="24" height="24" alt=""></a> [vinta](https://github.com/vinta)<br><sub>Vinta Chen</sub> | **919** | 6,986 | 88d | +15% | 42 | 10,006 | 6,774 <sub>76.7%</sub> | ▂▄▇▇▂▁▃▆█▇██ |
@@ -112,9 +112,9 @@
 | 102 | <a href="https://github.com/JustinSDK"><img src="https://avatars.githubusercontent.com/u/3424741?s=48" width="24" height="24" alt=""></a> [JustinSDK](https://github.com/JustinSDK)<br><sub>Justin Lin</sub> | **168** | 0 | 0d | 0% | 0 | 1,097 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 103 | <a href="https://github.com/moskytw"><img src="https://avatars.githubusercontent.com/u/594141?s=48" width="24" height="24" alt=""></a> [moskytw](https://github.com/moskytw)<br><sub>Mosky Liu</sub> | **165** | 0 | 0d | 0% | 0 | 1,387 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -148,9 +148,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/vinta"><img src="https://avatars.githubusercontent.com/u/652070?s=48" width="24" height="24" alt=""></a> [vinta](https://github.com/vinta)<br><sub>Vinta Chen</sub> | **6,774 <sub>76.7%</sub>** | ▂▄▇▇▂▁▃▆█▇██ |
 | 2 | <a href="https://github.com/yuaanlin"><img src="https://avatars.githubusercontent.com/u/21105863?s=48" width="24" height="24" alt=""></a> [yuaanlin](https://github.com/yuaanlin)<br><sub>Yuanlin Lin</sub> | **2,641 <sub>71.7%</sub>** | ▁▁▁▁▁▁▁▁▂▂█▄ |
@@ -163,9 +163,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jhen0409"><img src="https://avatars.githubusercontent.com/u/3001525?s=48" width="24" height="24" alt=""></a> [jhen0409](https://github.com/jhen0409)<br><sub>Jhen-Jie Hong</sub> | **365+d** | ▃▃▄▄▄▇▇▆▆▆█▆ |
 | 2 | <a href="https://github.com/ronnywang"><img src="https://avatars.githubusercontent.com/u/527063?s=48" width="24" height="24" alt=""></a> [ronnywang](https://github.com/ronnywang)<br><sub>Ronny Wang</sub> | **365+d** | ▄▄▃▅▃▅▄▅▆▅▇█ |
@@ -195,9 +195,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/z-huang"><img src="https://avatars.githubusercontent.com/u/39427017?s=48" width="24" height="24" alt=""></a> [z-huang](https://github.com/z-huang)<br><sub>Zion Huang</sub> | **+230%** | ▁▁▁▂▁▁▁▂▁▂▃█ |
 | 2 | <a href="https://github.com/yoyo930021"><img src="https://avatars.githubusercontent.com/u/9126398?s=48" width="24" height="24" alt=""></a> [yoyo930021](https://github.com/yoyo930021)<br><sub>yoyoIU</sub> | **+214%** | ▁▄▂▂▅▂▂▁▂▄█▂ |
@@ -227,9 +227,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Kudo"><img src="https://avatars.githubusercontent.com/u/46429?s=48" width="24" height="24" alt=""></a> [Kudo](https://github.com/Kudo)<br><sub>Kudo Chien</sub> | **1,185** | ▂▂▃▃▄▄▃▃▅█▇▁ |
 | 2 | <a href="https://github.com/jserv"><img src="https://avatars.githubusercontent.com/u/478921?s=48" width="24" height="24" alt=""></a> [jserv](https://github.com/jserv)<br><sub>Jim Huang</sub> | **853** | ▃▃▂▃▃▂▃▄█▆█▇ |
@@ -295,7 +295,7 @@
 
 <details><summary>Taipei (51)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jserv"><img src="https://avatars.githubusercontent.com/u/478921?s=48" width="24" height="24" alt=""></a> [jserv](https://github.com/jserv)<br><sub>Jim Huang</sub> | **940** | ▃▃▂▃▃▂▃▄█▆█▇ |
 | 2 | <a href="https://github.com/narumiruna"><img src="https://avatars.githubusercontent.com/u/4680567?s=48" width="24" height="24" alt=""></a> [narumiruna](https://github.com/narumiruna)<br><sub>なるみ</sub> | **906** | ▃▂▂▃▅▂▄▅█▅█▅ |
@@ -327,7 +327,7 @@
 
 <details><summary>Kaohsiung (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/singyichen"><img src="https://avatars.githubusercontent.com/u/71552060?s=48" width="24" height="24" alt=""></a> [singyichen](https://github.com/singyichen)<br><sub>Ｍandy</sub> | **851** | ▁▁▁▁▁▁▁▂▅▄▅█ |
 | 2 | <a href="https://github.com/Wcc723"><img src="https://avatars.githubusercontent.com/u/3422575?s=48" width="24" height="24" alt=""></a> [Wcc723](https://github.com/Wcc723)<br><sub>Casper</sub> | **699** | ▁▁▁▁▁▂▁▁▄█▅▇ |
@@ -339,7 +339,7 @@
 
 <details><summary>Hsinchu (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=48" width="24" height="24" alt=""></a> [appleboy](https://github.com/appleboy)<br><sub>Bo-Yi Wu</sub> | **912** | ▃▅▆█▅▇▅▅▆▇█▆ |
 | 2 | <a href="https://github.com/KohakuBlueleaf"><img src="https://avatars.githubusercontent.com/u/59680068?s=48" width="24" height="24" alt=""></a> [KohakuBlueleaf](https://github.com/KohakuBlueleaf)<br><sub>Kohaku-Blueleaf</sub> | **821** | ▁▁▁▃▂▁▁▁▂▂▆█ |

@@ -4,9 +4,9 @@
 
 11 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/selimaj-dev"><img src="https://avatars.githubusercontent.com/u/103524696?s=48" width="24" height="24" alt=""></a> [selimaj-dev](https://github.com/selimaj-dev)<br><sub>Klesti Selimaj</sub> | **746** | 3,391 | 8d | -85% | 0 | 41 | 28 <sub>0.9%</sub> | ▃█▅▆▆▅▄▄▃▁▁▂ |
 | 2 | <a href="https://github.com/okanerturan"><img src="https://avatars.githubusercontent.com/u/59735073?s=48" width="24" height="24" alt=""></a> [okanerturan](https://github.com/okanerturan)<br><sub>Okan Erturan</sub> | **742** | 1,941 | 88d | +4% | 0 | 41 | 58 <sub>3.2%</sub> | ▁▁▂▂▅▄▄▄▄▃▅█ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/kisanm21"><img src="https://avatars.githubusercontent.com/u/161191978?s=48" width="24" height="24" alt=""></a> [kisanm21](https://github.com/kisanm21)<br><sub>Kisan Mehta</sub> | **54** | 0 | 0d | 0% | 0 | 49 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/ggerveni"><img src="https://avatars.githubusercontent.com/u/49442276?s=48" width="24" height="24" alt=""></a> [ggerveni](https://github.com/ggerveni)<br><sub>Griseld Gerveni</sub> | **45** | 0 | 0d | 0% | 0 | 24 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/hisuic"><img src="https://avatars.githubusercontent.com/u/130957043?s=48" width="24" height="24" alt=""></a> [hisuic](https://github.com/hisuic) | **166 <sub>15.3%</sub>** | ▁▂▂▁▂▅▄▆█▅▅▄ |
 | 2 | <a href="https://github.com/fadion"><img src="https://avatars.githubusercontent.com/u/374519?s=48" width="24" height="24" alt=""></a> [fadion](https://github.com/fadion)<br><sub>Fadion Dashi</sub> | **138 <sub>1.7%</sub>** | ▁▁▁▁▁▁▁▃▇▆█▇ |
@@ -163,9 +163,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/hisuic"><img src="https://avatars.githubusercontent.com/u/130957043?s=48" width="24" height="24" alt=""></a> [hisuic](https://github.com/hisuic) | **232d** | ▁▂▂▁▂▅▄▆█▅▅▄ |
 | 2 | <a href="https://github.com/ergishasani"><img src="https://avatars.githubusercontent.com/u/93652055?s=48" width="24" height="24" alt=""></a> [ergishasani](https://github.com/ergishasani)<br><sub>Ergis</sub> | **202d** | ▃▃▂▂▂▅▂▄▃▂▄█ |
@@ -195,9 +195,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ezekaj"><img src="https://avatars.githubusercontent.com/u/109224674?s=48" width="24" height="24" alt=""></a> [ezekaj](https://github.com/ezekaj)<br><sub>Elvi Zekaj</sub> | **+201%** | ▁▄▂▅▂▁▁▁▂▂█▇ |
 | 2 | <a href="https://github.com/kukalajet"><img src="https://avatars.githubusercontent.com/u/20740821?s=48" width="24" height="24" alt=""></a> [kukalajet](https://github.com/kukalajet)<br><sub>Jeton Kukalaj</sub> | **+162%** | ▃▂▂▂▄▁▁▂▄▇█▂ |
@@ -216,9 +216,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/kostandinang"><img src="https://avatars.githubusercontent.com/u/3462436?s=48" width="24" height="24" alt=""></a> [kostandinang](https://github.com/kostandinang)<br><sub>Kostandin Angjellari</sub> | **135** | ▂▂▅█▂▂▂▁▂▂▂▂ |
 | 2 | <a href="https://github.com/orgito1015"><img src="https://avatars.githubusercontent.com/u/86354243?s=48" width="24" height="24" alt=""></a> [orgito1015](https://github.com/orgito1015)<br><sub>PR0F3550R1</sub> | **77** | ▄█▅▆▃▂▁▁▂▁▂▁ |
@@ -273,7 +273,7 @@
 
 <details><summary>Tirana (51)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/okanerturan"><img src="https://avatars.githubusercontent.com/u/59735073?s=48" width="24" height="24" alt=""></a> [okanerturan](https://github.com/okanerturan)<br><sub>Okan Erturan</sub> | **742** | ▁▁▂▂▅▄▄▄▄▃▅█ |
 | 2 | <a href="https://github.com/kostandinang"><img src="https://avatars.githubusercontent.com/u/3462436?s=48" width="24" height="24" alt=""></a> [kostandinang](https://github.com/kostandinang)<br><sub>Kostandin Angjellari</sub> | **710** | ▂▂▅█▂▂▂▁▂▂▂▂ |

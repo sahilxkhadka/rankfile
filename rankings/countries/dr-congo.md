@@ -4,9 +4,9 @@
 
 9 of the 19 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/NdekoCode"><img src="https://avatars.githubusercontent.com/u/85836702?s=48" width="24" height="24" alt=""></a> [NdekoCode](https://github.com/NdekoCode)<br><sub>Arick B</sub> | **853** | 6,905 | 6d | +72% | 25 | 294 | 129 <sub>1.9%</sub> | ▁▁▁▁▁▁▂▁▁▂█▄ |
 | 2 | <a href="https://github.com/coolbeatz71"><img src="https://avatars.githubusercontent.com/u/25999336?s=48" width="24" height="24" alt=""></a> [coolbeatz71](https://github.com/coolbeatz71)<br><sub>Mutombo Jean-Vincent</sub> | **792** | 32,382 | 0d | -31% | 0 | 33 | 0 | ▃▅▆▆▅▇▇▇█▆▃▂ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/Joelfioti"><img src="https://avatars.githubusercontent.com/u/6720808?s=48" width="24" height="24" alt=""></a> [Joelfioti](https://github.com/Joelfioti)<br><sub>Joel Fioti</sub> | **50** | 0 | 0d | 0% | 0 | 37 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/Rabbivoka9"><img src="https://avatars.githubusercontent.com/u/120008896?s=48" width="24" height="24" alt=""></a> [Rabbivoka9](https://github.com/Rabbivoka9)<br><sub>Rabbi Voka</sub> | **48** | 0 | 0d | 0% | 0 | 32 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/atheon006"><img src="https://avatars.githubusercontent.com/u/271720845?s=48" width="24" height="24" alt=""></a> [atheon006](https://github.com/atheon006)<br><sub>𝕷</sub> | **172 <sub>17.6%</sub>** | ▁▂▂▃▁▂▁▄▂▃▃█ |
 | 2 | <a href="https://github.com/NdekoCode"><img src="https://avatars.githubusercontent.com/u/85836702?s=48" width="24" height="24" alt=""></a> [NdekoCode](https://github.com/NdekoCode)<br><sub>Arick B</sub> | **129 <sub>1.9%</sub>** | ▁▁▁▁▁▁▂▁▁▂█▄ |
@@ -161,9 +161,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/fordimalanda"><img src="https://avatars.githubusercontent.com/u/131183274?s=48" width="24" height="24" alt=""></a> [fordimalanda](https://github.com/fordimalanda)<br><sub>Fordi Malanda</sub> | **365+d** | ▅▆▆▆▆▆▆▆▇▆█▇ |
 | 2 | <a href="https://github.com/joel-jt-243"><img src="https://avatars.githubusercontent.com/u/71219379?s=48" width="24" height="24" alt=""></a> [joel-jt-243](https://github.com/joel-jt-243)<br><sub>Joel jt </sub> | **40d** | ▃▄▂▃▃▅▅▄▂▂▄█ |
@@ -191,9 +191,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/GUELORD-MWENDERWA"><img src="https://avatars.githubusercontent.com/u/177535461?s=48" width="24" height="24" alt=""></a> [GUELORD-MWENDERWA](https://github.com/GUELORD-MWENDERWA)<br><sub>Guelord Mwenderwa</sub> | **+294%** | ▁▁▁▁▁▁▁▂▄█▆▂ |
 | 2 | <a href="https://github.com/vanotis720"><img src="https://avatars.githubusercontent.com/u/51024128?s=48" width="24" height="24" alt=""></a> [vanotis720](https://github.com/vanotis720)<br><sub>Vander Otis</sub> | **+257%** | ▁▂▁▁▁▁▁▁▂▃▅█ |
@@ -212,9 +212,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/bim-g"><img src="https://avatars.githubusercontent.com/u/16068170?s=48" width="24" height="24" alt=""></a> [bim-g](https://github.com/bim-g)<br><sub>Boss</sub> | **265** | ▁▁▁▁▁▁▁▁▁▁▇█ |
 | 2 | <a href="https://github.com/Dieumerci-M2"><img src="https://avatars.githubusercontent.com/u/90259785?s=48" width="24" height="24" alt=""></a> [Dieumerci-M2](https://github.com/Dieumerci-M2)<br><sub>Dieumerci Md</sub> | **37** | ▁▁▃█▁▁▁▁▁▁▁▁ |
@@ -277,7 +277,7 @@
 
 <details><summary>Kinshasa (40)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/NdekoCode"><img src="https://avatars.githubusercontent.com/u/85836702?s=48" width="24" height="24" alt=""></a> [NdekoCode](https://github.com/NdekoCode)<br><sub>Arick B</sub> | **853** | ▁▁▁▁▁▁▂▁▁▂█▄ |
 | 2 | <a href="https://github.com/coolbeatz71"><img src="https://avatars.githubusercontent.com/u/25999336?s=48" width="24" height="24" alt=""></a> [coolbeatz71](https://github.com/coolbeatz71)<br><sub>Mutombo Jean-Vincent</sub> | **792** | ▃▅▆▆▅▇▇▇█▆▃▂ |
@@ -309,7 +309,7 @@
 
 <details><summary>Goma (23)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/atheon006"><img src="https://avatars.githubusercontent.com/u/271720845?s=48" width="24" height="24" alt=""></a> [atheon006](https://github.com/atheon006)<br><sub>𝕷</sub> | **682** | ▁▂▂▃▁▂▁▄▂▃▃█ |
 | 2 | <a href="https://github.com/adkif"><img src="https://avatars.githubusercontent.com/u/45813955?s=48" width="24" height="24" alt=""></a> [adkif](https://github.com/adkif)<br><sub>Kifungo A</sub> | **591** | ▂▃▄█▆▆▅▂▄▃▃▁ |
@@ -339,7 +339,7 @@
 
 <details><summary>Lubumbashi (23)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Tresor-Kasenda"><img src="https://avatars.githubusercontent.com/u/34010260?s=48" width="24" height="24" alt=""></a> [Tresor-Kasenda](https://github.com/Tresor-Kasenda) | **669** | ▅▅▅▄▄▄▄▅███▆ |
 | 2 | <a href="https://github.com/yveskalume"><img src="https://avatars.githubusercontent.com/u/55670723?s=48" width="24" height="24" alt=""></a> [yveskalume](https://github.com/yveskalume)<br><sub>Yves Kalume</sub> | **664** | █▇▃▆▄▆▅▆▄▅▇▄ |
@@ -369,7 +369,7 @@
 
 <details><summary>Bukavu (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/marcellintacite"><img src="https://avatars.githubusercontent.com/u/71480535?s=48" width="24" height="24" alt=""></a> [marcellintacite](https://github.com/marcellintacite)<br><sub>Aksanti Bahiga </sub> | **541** | ▂▆▃█▅▅▃██▇█▇ |
 | 2 | <a href="https://github.com/Samuel11s"><img src="https://avatars.githubusercontent.com/u/98274760?s=48" width="24" height="24" alt=""></a> [Samuel11s](https://github.com/Samuel11s)<br><sub>Samuel BITINGINGWA</sub> | **498** | ▁▁▂▃▁▂▂▅▂█▂▂ |

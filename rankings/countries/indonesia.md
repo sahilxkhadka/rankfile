@@ -4,9 +4,9 @@
 
 12 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/hendisantika"><img src="https://avatars.githubusercontent.com/u/3713580?s=48" width="24" height="24" alt=""></a> [hendisantika](https://github.com/hendisantika)<br><sub>Hendi Santika</sub> | **927** | 39,704 | 365+d | 0% | 0 | 2,081 | 2,678 <sub>7.2%</sub> | ▃▄▃▄▃▃▄▄▆▄█▆ |
 | 2 | <a href="https://github.com/dwisiswant0"><img src="https://avatars.githubusercontent.com/u/25837540?s=48" width="24" height="24" alt=""></a> [dwisiswant0](https://github.com/dwisiswant0)<br><sub>dw1</sub> | **924** | 4,304 | 248d | +135% | 838 | 2,344 | 0 | ▂▂▃▂▂▂▂▂▂▃▆█ |
@@ -111,9 +111,9 @@
 | 101 | <a href="https://github.com/niomic-id"><img src="https://avatars.githubusercontent.com/u/37602130?s=48" width="24" height="24" alt=""></a> [niomic-id](https://github.com/niomic-id)<br><sub>NIOMIC</sub> | **121** | 0 | 0d | 0% | 0 | 947 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 102 | <a href="https://github.com/SUR3VBREC"><img src="https://avatars.githubusercontent.com/u/255238313?s=48" width="24" height="24" alt=""></a> [SUR3VBREC](https://github.com/SUR3VBREC)<br><sub>RUDO SUR3BREC</sub> | **111** | 1 | 0d | 0% | 0 | 732 | · | █▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -147,9 +147,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/hendisantika"><img src="https://avatars.githubusercontent.com/u/3713580?s=48" width="24" height="24" alt=""></a> [hendisantika](https://github.com/hendisantika)<br><sub>Hendi Santika</sub> | **2,678 <sub>7.2%</sub>** | ▃▄▃▄▃▃▄▄▆▄█▆ |
 | 2 | <a href="https://github.com/fzn0x"><img src="https://avatars.githubusercontent.com/u/50759463?s=48" width="24" height="24" alt=""></a> [fzn0x](https://github.com/fzn0x)<br><sub>functionx.dev</sub> | **2,458 <sub>38.6%</sub>** | ▁▃▂▂▂▂▂▂▃▃█▄ |
@@ -163,9 +163,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/hendisantika"><img src="https://avatars.githubusercontent.com/u/3713580?s=48" width="24" height="24" alt=""></a> [hendisantika](https://github.com/hendisantika)<br><sub>Hendi Santika</sub> | **365+d** | ▃▄▃▄▃▃▄▄▆▄█▆ |
 | 2 | <a href="https://github.com/zakirkun"><img src="https://avatars.githubusercontent.com/u/61570975?s=48" width="24" height="24" alt=""></a> [zakirkun](https://github.com/zakirkun)<br><sub>Muhammad Zakir Ramadhan </sub> | **365+d** | ▅▅▅▅▄█▄▃▃▃▃▃ |
@@ -195,9 +195,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/nafiesl"><img src="https://avatars.githubusercontent.com/u/8721551?s=48" width="24" height="24" alt=""></a> [nafiesl](https://github.com/nafiesl)<br><sub>Nafies Luthfi</sub> | **+228%** | ▂▂▂▂▁▁▂▂▄▇█▄ |
 | 2 | <a href="https://github.com/nauvalazhar"><img src="https://avatars.githubusercontent.com/u/14899175?s=48" width="24" height="24" alt=""></a> [nauvalazhar](https://github.com/nauvalazhar) | **+197%** | ▁▁▁▂▂▂▁▂▁▃█▁ |
@@ -227,9 +227,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/dwisiswant0"><img src="https://avatars.githubusercontent.com/u/25837540?s=48" width="24" height="24" alt=""></a> [dwisiswant0](https://github.com/dwisiswant0)<br><sub>dw1</sub> | **838** | ▂▂▃▂▂▂▂▂▂▃▆█ |
 | 2 | <a href="https://github.com/samsonasik"><img src="https://avatars.githubusercontent.com/u/459648?s=48" width="24" height="24" alt=""></a> [samsonasik](https://github.com/samsonasik)<br><sub>Abdul Malik Ikhsan</sub> | **351** | ▃▄▃▆▆██▇▇▅▇█ |
@@ -295,7 +295,7 @@
 
 <details><summary>Jakarta (26)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/dwisiswant0"><img src="https://avatars.githubusercontent.com/u/25837540?s=48" width="24" height="24" alt=""></a> [dwisiswant0](https://github.com/dwisiswant0)<br><sub>dw1</sub> | **924** | ▂▂▃▂▂▂▂▂▂▃▆█ |
 | 2 | <a href="https://github.com/naufaldi"><img src="https://avatars.githubusercontent.com/u/13159420?s=48" width="24" height="24" alt=""></a> [naufaldi](https://github.com/naufaldi)<br><sub>Naufaldi</sub> | **884** | ▁▁▂▂▁▁▁▁▂▃█▆ |
@@ -327,7 +327,7 @@
 
 <details><summary>Bandung (8)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/hendisantika"><img src="https://avatars.githubusercontent.com/u/3713580?s=48" width="24" height="24" alt=""></a> [hendisantika](https://github.com/hendisantika)<br><sub>Hendi Santika</sub> | **927** | ▃▄▃▄▃▃▄▄▆▄█▆ |
 | 2 | <a href="https://github.com/samsonasik"><img src="https://avatars.githubusercontent.com/u/459648?s=48" width="24" height="24" alt=""></a> [samsonasik](https://github.com/samsonasik)<br><sub>Abdul Malik Ikhsan</sub> | **890** | ▃▄▃▆▆██▇▇▅▇█ |
@@ -342,7 +342,7 @@
 
 <details><summary>Surabaya (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/onedionys"><img src="https://avatars.githubusercontent.com/u/161098412?s=48" width="24" height="24" alt=""></a> [onedionys](https://github.com/onedionys)<br><sub>One Dionys</sub> | **643** | ▇█▇█▇█▇▇█▆▆▄ |
 | 2 | <a href="https://github.com/wahyudesu"><img src="https://avatars.githubusercontent.com/u/96912274?s=48" width="24" height="24" alt=""></a> [wahyudesu](https://github.com/wahyudesu)<br><sub>wahyu ikbal maulana</sub> | **541** | ▃█▇▄▃▃▂▁▂▂▃▅ |

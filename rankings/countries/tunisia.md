@@ -4,9 +4,9 @@
 
 7 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/Nour-yahyaoui"><img src="https://avatars.githubusercontent.com/u/177131499?s=48" width="24" height="24" alt=""></a> [Nour-yahyaoui](https://github.com/Nour-yahyaoui)<br><sub>Nour-Yahyaoui</sub> | **891** | 21,766 | 180d | +8% | 70 | 1,143 | 0 | ▁▁▁▁▁▁▁▅██▄▄ |
 | 2 | <a href="https://github.com/anis-marrouchi"><img src="https://avatars.githubusercontent.com/u/3036133?s=48" width="24" height="24" alt=""></a> [anis-marrouchi](https://github.com/anis-marrouchi)<br><sub>Anis Marrouchi</sub> | **867** | 7,761 | 10d | +31% | 328 | 142 | 1,653 <sub>45.6%</sub> | ▁▂▁▃▃▁▂▂▄▆█▇ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/jasser-cherif"><img src="https://avatars.githubusercontent.com/u/120514151?s=48" width="24" height="24" alt=""></a> [jasser-cherif](https://github.com/jasser-cherif)<br><sub>Jasser Cherif</sub> | **83** | 0 | 0d | 0% | 0 | 187 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/asyrm"><img src="https://avatars.githubusercontent.com/u/39007717?s=48" width="24" height="24" alt=""></a> [asyrm](https://github.com/asyrm)<br><sub>ERRRAAA</sub> | **69** | 0 | 0d | 0% | 0 | 144 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/anis-marrouchi"><img src="https://avatars.githubusercontent.com/u/3036133?s=48" width="24" height="24" alt=""></a> [anis-marrouchi](https://github.com/anis-marrouchi)<br><sub>Anis Marrouchi</sub> | **1,653 <sub>45.6%</sub>** | ▁▂▁▃▃▁▂▂▄▆█▇ |
 | 2 | <a href="https://github.com/mehdibha"><img src="https://avatars.githubusercontent.com/u/12223900?s=48" width="24" height="24" alt=""></a> [mehdibha](https://github.com/mehdibha)<br><sub>mehdi</sub> | **265 <sub>39.7%</sub>** | ▂▁▁▁▁▄▆▄▅█▂▁ |
@@ -159,9 +159,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=48" width="24" height="24" alt=""></a> [JawherKl](https://github.com/JawherKl)<br><sub>Jawher Kl</sub> | **223d** | ▂▃▂▁▁▂▁▁▁▁▄█ |
 | 2 | <a href="https://github.com/Nour-yahyaoui"><img src="https://avatars.githubusercontent.com/u/177131499?s=48" width="24" height="24" alt=""></a> [Nour-yahyaoui](https://github.com/Nour-yahyaoui)<br><sub>Nour-Yahyaoui</sub> | **180d** | ▁▁▁▁▁▁▁▅██▄▄ |
@@ -191,9 +191,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/eminemahjoub"><img src="https://avatars.githubusercontent.com/u/31483078?s=48" width="24" height="24" alt=""></a> [eminemahjoub](https://github.com/eminemahjoub)<br><sub>Amine Mahjoub</sub> | **+319%** | ▃▂▁▂▂▃▁▁▂▄█▇ |
 | 2 | <a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=48" width="24" height="24" alt=""></a> [JawherKl](https://github.com/JawherKl)<br><sub>Jawher Kl</sub> | **+302%** | ▂▃▂▁▁▂▁▁▁▁▄█ |
@@ -216,9 +216,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/anis-marrouchi"><img src="https://avatars.githubusercontent.com/u/3036133?s=48" width="24" height="24" alt=""></a> [anis-marrouchi](https://github.com/anis-marrouchi)<br><sub>Anis Marrouchi</sub> | **328** | ▁▂▁▃▃▁▂▂▄▆█▇ |
 | 2 | <a href="https://github.com/Nour-yahyaoui"><img src="https://avatars.githubusercontent.com/u/177131499?s=48" width="24" height="24" alt=""></a> [Nour-yahyaoui](https://github.com/Nour-yahyaoui)<br><sub>Nour-Yahyaoui</sub> | **70** | ▁▁▁▁▁▁▁▅██▄▄ |
@@ -278,7 +278,7 @@
 
 <details><summary>Tunis (23)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/anis-marrouchi"><img src="https://avatars.githubusercontent.com/u/3036133?s=48" width="24" height="24" alt=""></a> [anis-marrouchi](https://github.com/anis-marrouchi)<br><sub>Anis Marrouchi</sub> | **867** | ▁▂▁▃▃▁▂▂▄▆█▇ |
 | 2 | <a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=48" width="24" height="24" alt=""></a> [JawherKl](https://github.com/JawherKl)<br><sub>Jawher Kl</sub> | **784** | ▂▃▂▁▁▂▁▁▁▁▄█ |
@@ -308,7 +308,7 @@
 
 <details><summary>Ariana (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ShaheenJawadi"><img src="https://avatars.githubusercontent.com/u/25234311?s=48" width="24" height="24" alt=""></a> [ShaheenJawadi](https://github.com/ShaheenJawadi)<br><sub>Shaheen Jawadi</sub> | **526** | ▃▆▃▃▅▅▆▅▆▄█▄ |
 | 2 | <a href="https://github.com/fawzeus"><img src="https://avatars.githubusercontent.com/u/45331914?s=48" width="24" height="24" alt=""></a> [fawzeus](https://github.com/fawzeus)<br><sub>Faouzi RJILI</sub> | **271** | ▁▁▁▁▁▁▁▁▁▁▃█ |
@@ -318,7 +318,7 @@
 
 <details><summary>Sousse (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mehdibha"><img src="https://avatars.githubusercontent.com/u/12223900?s=48" width="24" height="24" alt=""></a> [mehdibha](https://github.com/mehdibha)<br><sub>mehdi</sub> | **713** | ▂▁▁▁▁▄▆▄▅█▂▁ |
 | 2 | <a href="https://github.com/nevermind78"><img src="https://avatars.githubusercontent.com/u/45246688?s=48" width="24" height="24" alt=""></a> [nevermind78](https://github.com/nevermind78)<br><sub>Abdallah Khemais</sub> | **385** | ▁▅▂▂▂▃▄▂▆▁█▄ |

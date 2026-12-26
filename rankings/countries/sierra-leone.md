@@ -4,9 +4,9 @@
 
 7 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/mkk2026"><img src="https://avatars.githubusercontent.com/u/175357468?s=48" width="24" height="24" alt=""></a> [mkk2026](https://github.com/mkk2026)<br><sub>Momodu Kamara-Kolleh</sub> | **716** | 819 | 3d | -2% | 0 | 17 | 22 <sub>11.2%</sub> | ▁▄▃▃▅█▄▃▄▂▆▃ |
 | 2 | <a href="https://github.com/saidubundukamara"><img src="https://avatars.githubusercontent.com/u/165312202?s=48" width="24" height="24" alt=""></a> [saidubundukamara](https://github.com/saidubundukamara)<br><sub>Saidu</sub> | **699** | 2,409 | 12d | -31% | 18 | 9 | 1 | ▁▂▃▄▂▆▆▅▆▃▂█ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/BAH410"><img src="https://avatars.githubusercontent.com/u/98534978?s=48" width="24" height="24" alt=""></a> [BAH410](https://github.com/BAH410)<br><sub>Abubakarr Bah</sub> | **25** | 0 | 0d | 0% | 0 | 5 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/muctarr-rahim"><img src="https://avatars.githubusercontent.com/u/55337140?s=48" width="24" height="24" alt=""></a> [muctarr-rahim](https://github.com/muctarr-rahim)<br><sub>Muctarr Rahim</sub> | **25** | 0 | 0d | 0% | 0 | 5 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/stElmitchay"><img src="https://avatars.githubusercontent.com/u/106969604?s=48" width="24" height="24" alt=""></a> [stElmitchay](https://github.com/stElmitchay)<br><sub>Mitch</sub> | **186 <sub>22.4%</sub>** | ▃▆▄▃▃▂▂▃▂▃▁█ |
 | 2 | <a href="https://github.com/mkk2026"><img src="https://avatars.githubusercontent.com/u/175357468?s=48" width="24" height="24" alt=""></a> [mkk2026](https://github.com/mkk2026)<br><sub>Momodu Kamara-Kolleh</sub> | **22 <sub>11.2%</sub>** | ▁▄▃▃▅█▄▃▄▂▆▃ |
@@ -158,9 +158,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/pythonnelson"><img src="https://avatars.githubusercontent.com/u/77267910?s=48" width="24" height="24" alt=""></a> [pythonnelson](https://github.com/pythonnelson)<br><sub>Isaac NSB Kargbo</sub> | **31d** | ▂▂▁▁▁▂▁▁▂▁▅█ |
 | 2 | <a href="https://github.com/alphashaw"><img src="https://avatars.githubusercontent.com/u/14175735?s=48" width="24" height="24" alt=""></a> [alphashaw](https://github.com/alphashaw)<br><sub>Alpha Shaw</sub> | **27d** | ▃▅▂▅▃▄▆▄▅█▅▅ |
@@ -184,9 +184,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Dennis2340"><img src="https://avatars.githubusercontent.com/u/113228672?s=48" width="24" height="24" alt=""></a> [Dennis2340](https://github.com/Dennis2340)<br><sub>Dennis Stephen Kamara </sub> | **+139%** | ▅▂▂▃▃▄▂▂▄▅█▄ |
 | 2 | <a href="https://github.com/IshmaelKargbo"><img src="https://avatars.githubusercontent.com/u/68370070?s=48" width="24" height="24" alt=""></a> [IshmaelKargbo](https://github.com/IshmaelKargbo)<br><sub>Ishmael Kargbo</sub> | **+59%** | ▁▁▂▄▃▅▂▂█▆▇▂ |
@@ -196,9 +196,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/saidubundukamara"><img src="https://avatars.githubusercontent.com/u/165312202?s=48" width="24" height="24" alt=""></a> [saidubundukamara](https://github.com/saidubundukamara)<br><sub>Saidu</sub> | **18** | ▁▂▃▄▂▆▆▅▆▃▂█ |
 | 2 | <a href="https://github.com/bnjox"><img src="https://avatars.githubusercontent.com/u/61359802?s=48" width="24" height="24" alt=""></a> [bnjox](https://github.com/bnjox)<br><sub>Ben</sub> | **12** | ▂▃▄▃▃▄▆█▂▂▂▂ |
@@ -249,7 +249,7 @@
 
 <details><summary>Freetown (51)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mkk2026"><img src="https://avatars.githubusercontent.com/u/175357468?s=48" width="24" height="24" alt=""></a> [mkk2026](https://github.com/mkk2026)<br><sub>Momodu Kamara-Kolleh</sub> | **716** | ▁▄▃▃▅█▄▃▄▂▆▃ |
 | 2 | <a href="https://github.com/EmmanuelKeifala"><img src="https://avatars.githubusercontent.com/u/54929076?s=48" width="24" height="24" alt=""></a> [EmmanuelKeifala](https://github.com/EmmanuelKeifala)<br><sub>Emmanuel Keifala</sub> | **617** | ▃▂▂▂▆█▁▄▃▄▃▄ |
@@ -281,7 +281,7 @@
 
 <details><summary>Makeni (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/anwarrturay"><img src="https://avatars.githubusercontent.com/u/111454005?s=48" width="24" height="24" alt=""></a> [anwarrturay](https://github.com/anwarrturay)<br><sub>Anwarr O.B Turay</sub> | **182** | █▂▁▁▁▁▂▁▁▁▂▁ |
 | 2 | <a href="https://github.com/daudalile"><img src="https://avatars.githubusercontent.com/u/116561152?s=48" width="24" height="24" alt=""></a> [daudalile](https://github.com/daudalile)<br><sub>Dauda</sub> | **112** | ▁█▁▁▁▁▁▁▁▁▁▁ |

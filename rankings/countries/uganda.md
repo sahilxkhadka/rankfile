@@ -4,9 +4,9 @@
 
 5 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/MUKE-coder"><img src="https://avatars.githubusercontent.com/u/64189841?s=48" width="24" height="24" alt=""></a> [MUKE-coder](https://github.com/MUKE-coder)<br><sub>MUKE JOHNBAPTIST</sub> | **831** | 4,157 | 3d | -2% | 1 | 324 | 454 <sub>10.8%</sub> | ▂▃▅▆▆▇▅▅▇▄█▅ |
 | 2 | <a href="https://github.com/has2k1"><img src="https://avatars.githubusercontent.com/u/780341?s=48" width="24" height="24" alt=""></a> [has2k1](https://github.com/has2k1)<br><sub>Hassan Kibirige</sub> | **815** | 2,847 | 0d | +1% | 9 | 304 | 0 | ▁▂▂▁▂▂▃▃▄▃█▃ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/whiz25"><img src="https://avatars.githubusercontent.com/u/19773024?s=48" width="24" height="24" alt=""></a> [whiz25](https://github.com/whiz25)<br><sub>Afani Martin</sub> | **87** | 0 | 0d | 0% | 0 | 136 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/jacques-ngwasi"><img src="https://avatars.githubusercontent.com/u/172331317?s=48" width="24" height="24" alt=""></a> [jacques-ngwasi](https://github.com/jacques-ngwasi)<br><sub>jacques</sub> | **73** | 0 | 0d | 0% | 0 | 94 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/MUKE-coder"><img src="https://avatars.githubusercontent.com/u/64189841?s=48" width="24" height="24" alt=""></a> [MUKE-coder](https://github.com/MUKE-coder)<br><sub>MUKE JOHNBAPTIST</sub> | **454 <sub>10.8%</sub>** | ▂▃▅▆▆▇▅▅▇▄█▅ |
 | 2 | <a href="https://github.com/mozzy11"><img src="https://avatars.githubusercontent.com/u/29783151?s=48" width="24" height="24" alt=""></a> [mozzy11](https://github.com/mozzy11)<br><sub>Mutesasira Moses</sub> | **189 <sub>11.6%</sub>** | ▁▂▂▂▂▂▂▂▃▄██ |
@@ -157,9 +157,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Ronlin1"><img src="https://avatars.githubusercontent.com/u/66623378?s=48" width="24" height="24" alt=""></a> [Ronlin1](https://github.com/Ronlin1)<br><sub>Ronnie Atuhaire</sub> | **153d** | ▁▁▁▁▁▁▁▂█▂▃▂ |
 | 2 | <a href="https://github.com/amkayondo"><img src="https://avatars.githubusercontent.com/u/46356108?s=48" width="24" height="24" alt=""></a> [amkayondo](https://github.com/amkayondo)<br><sub>Kayondo Edward</sub> | **31d** | ▅▅▄▅▄▆▅▅█▆▇▄ |
@@ -189,9 +189,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/AshabaJasper"><img src="https://avatars.githubusercontent.com/u/106011252?s=48" width="24" height="24" alt=""></a> [AshabaJasper](https://github.com/AshabaJasper)<br><sub>Ashaba Jasper</sub> | **+166%** | ▁▁▂▁▁▂▂▁▄▅█▅ |
 | 2 | <a href="https://github.com/PerezChris99"><img src="https://avatars.githubusercontent.com/u/48088622?s=48" width="24" height="24" alt=""></a> [PerezChris99](https://github.com/PerezChris99)<br><sub>Perez Chris</sub> | **+129%** | ▁▁▁▂▂▂▁▁▃█▅▆ |
@@ -214,9 +214,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mozzy11"><img src="https://avatars.githubusercontent.com/u/29783151?s=48" width="24" height="24" alt=""></a> [mozzy11](https://github.com/mozzy11)<br><sub>Mutesasira Moses</sub> | **881** | ▁▂▂▂▂▂▂▂▃▄██ |
 | 2 | <a href="https://github.com/jabahum"><img src="https://avatars.githubusercontent.com/u/24471994?s=48" width="24" height="24" alt=""></a> [jabahum](https://github.com/jabahum)<br><sub>Jabar Jeremy</sub> | **98** | ▁▂▂▁▁▂▂▂▂▃▇█ |
@@ -282,7 +282,7 @@
 
 <details><summary>Kampala (74)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/MUKE-coder"><img src="https://avatars.githubusercontent.com/u/64189841?s=48" width="24" height="24" alt=""></a> [MUKE-coder](https://github.com/MUKE-coder)<br><sub>MUKE JOHNBAPTIST</sub> | **831** | ▂▃▅▆▆▇▅▅▇▄█▅ |
 | 2 | <a href="https://github.com/has2k1"><img src="https://avatars.githubusercontent.com/u/780341?s=48" width="24" height="24" alt=""></a> [has2k1](https://github.com/has2k1)<br><sub>Hassan Kibirige</sub> | **815** | ▁▂▂▁▂▂▃▃▄▃█▃ |

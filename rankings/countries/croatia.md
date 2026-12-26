@@ -4,9 +4,9 @@
 
 9 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/nibzard"><img src="https://avatars.githubusercontent.com/u/6250945?s=48" width="24" height="24" alt=""></a> [nibzard](https://github.com/nibzard)<br><sub>Nikola Balic</sub> | **870** | 7,370 | 27d | -3% | 25 | 314 | 4,523 <sub>53.4%</sub> | ▅█▄▃▂▄▄▄▇▅▃▇ |
 | 2 | <a href="https://github.com/vladmandic"><img src="https://avatars.githubusercontent.com/u/57876960?s=48" width="24" height="24" alt=""></a> [vladmandic](https://github.com/vladmandic)<br><sub>Vladimir Mandic</sub> | **861** | 5,339 | 365+d | +9% | 29 | 1,199 | 0 | ▆▇▆▇▆▆▅▆██▇▆ |
@@ -113,9 +113,9 @@
 | 103 | <a href="https://github.com/LorDClockaN"><img src="https://avatars.githubusercontent.com/u/693854?s=48" width="24" height="24" alt=""></a> [LorDClockaN](https://github.com/LorDClockaN)<br><sub>Davor Bertovic</sub> | **101** | 0 | 0d | 0% | 0 | 119 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 104 | <a href="https://github.com/mdomba"><img src="https://avatars.githubusercontent.com/u/209837?s=48" width="24" height="24" alt=""></a> [mdomba](https://github.com/mdomba)<br><sub>Maurizio Domba Cerin</sub> | **80** | 0 | 0d | 0% | 0 | 197 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -149,9 +149,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/nibzard"><img src="https://avatars.githubusercontent.com/u/6250945?s=48" width="24" height="24" alt=""></a> [nibzard](https://github.com/nibzard)<br><sub>Nikola Balic</sub> | **4,523 <sub>53.4%</sub>** | ▅█▄▃▂▄▄▄▇▅▃▇ |
 | 2 | <a href="https://github.com/ralfbecher"><img src="https://avatars.githubusercontent.com/u/3512714?s=48" width="24" height="24" alt=""></a> [ralfbecher](https://github.com/ralfbecher)<br><sub>Ralfo Becher</sub> | **1,516 <sub>56.8%</sub>** | ▁▂▂▅▂▅▄▄█▄▅▃ |
@@ -164,9 +164,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/vladmandic"><img src="https://avatars.githubusercontent.com/u/57876960?s=48" width="24" height="24" alt=""></a> [vladmandic](https://github.com/vladmandic)<br><sub>Vladimir Mandic</sub> | **365+d** | ▆▇▆▇▆▆▅▆██▇▆ |
 | 2 | <a href="https://github.com/stamparm"><img src="https://avatars.githubusercontent.com/u/921555?s=48" width="24" height="24" alt=""></a> [stamparm](https://github.com/stamparm)<br><sub>Miroslav Stampar</sub> | **365+d** | ▂▂▁▁▁▃▃▆▆▂▄█ |
@@ -196,9 +196,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/dkorunic"><img src="https://avatars.githubusercontent.com/u/3041939?s=48" width="24" height="24" alt=""></a> [dkorunic](https://github.com/dkorunic)<br><sub>Dinko Korunic</sub> | **+297%** | ▂▂▄▃▃▃▂▁▃█▆▅ |
 | 2 | <a href="https://github.com/andreicek"><img src="https://avatars.githubusercontent.com/u/1520965?s=48" width="24" height="24" alt=""></a> [andreicek](https://github.com/andreicek)<br><sub>Andrei Zvonimir Crnković</sub> | **+185%** | ▂▂▄▃▂▃▂▂▂▂█▃ |
@@ -225,9 +225,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/infomiho"><img src="https://avatars.githubusercontent.com/u/2223680?s=48" width="24" height="24" alt=""></a> [infomiho](https://github.com/infomiho)<br><sub>Mihovil Ilakovac</sub> | **252** | ▃▄▂▂▂▃▅█▅▃▃▄ |
 | 2 | <a href="https://github.com/DuckySoLucky"><img src="https://avatars.githubusercontent.com/u/75372052?s=48" width="24" height="24" alt=""></a> [DuckySoLucky](https://github.com/DuckySoLucky)<br><sub>Robert Kovac</sub> | **116** | ▄▄▆▃▃█▆▃▅▃▅▅ |
@@ -293,7 +293,7 @@
 
 <details><summary>Zagreb (51)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/monorkin"><img src="https://avatars.githubusercontent.com/u/1655218?s=48" width="24" height="24" alt=""></a> [monorkin](https://github.com/monorkin)<br><sub>Stanko Krtalić</sub> | **788** | ▁▂▁▁▁▂▁▂▄▃▅█ |
 | 2 | <a href="https://github.com/dkorunic"><img src="https://avatars.githubusercontent.com/u/3041939?s=48" width="24" height="24" alt=""></a> [dkorunic](https://github.com/dkorunic)<br><sub>Dinko Korunic</sub> | **744** | ▂▂▄▃▃▃▂▁▃█▆▅ |
@@ -325,7 +325,7 @@
 
 <details><summary>Osijek (6)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/maliMirkec"><img src="https://avatars.githubusercontent.com/u/2345786?s=48" width="24" height="24" alt=""></a> [maliMirkec](https://github.com/maliMirkec)<br><sub>Silvestar Bistrović</sub> | **565** | ▄█▃▂▃▂▂▂▅▅▆▂ |
 | 2 | <a href="https://github.com/mgrubisic"><img src="https://avatars.githubusercontent.com/u/10792254?s=48" width="24" height="24" alt=""></a> [mgrubisic](https://github.com/mgrubisic)<br><sub>Marin Grubišić</sub> | **445** | ▂▁▂▃▁▃▁▁▃▃█▆ |
@@ -338,7 +338,7 @@
 
 <details><summary>Rijeka (6)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/vladmandic"><img src="https://avatars.githubusercontent.com/u/57876960?s=48" width="24" height="24" alt=""></a> [vladmandic](https://github.com/vladmandic)<br><sub>Vladimir Mandic</sub> | **861** | ▆▇▆▇▆▆▅▆██▇▆ |
 | 2 | <a href="https://github.com/0x19"><img src="https://avatars.githubusercontent.com/u/255984?s=48" width="24" height="24" alt=""></a> [0x19](https://github.com/0x19)<br><sub>Nevio Vesić</sub> | **641** | ▁▁▁▁▁▁▁▁▁▂▃█ |

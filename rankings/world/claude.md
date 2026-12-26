@@ -1,10 +1,10 @@
-# 🌍 World: Claude co-pilots
+# 🌍 World rankings: With Claude
 
-[Wander Score](score.md) · [Contributions](contributions.md) · **Claude co-pilots** · [Current streak](streak.md) · [Momentum](momentum.md) · [Code reviews](reviews.md) · [Followers](followers.md)
+[Overall](score.md) · [Contributions](contributions.md) · **With Claude** · [Streak](streak.md) · [Rising](momentum.md) · [Reviews](reviews.md) · [Followers](followers.md)
 
 Top 100 of 15,002 ranked developers in 150 countries.
 
-| # | Developer | Country | Claude co-pilots | Year |
+| # | Developer | Country | Commits with Claude | Year |
 |--:|:--|:--|--:|:--|
 | 1 | <a href="https://github.com/rjrodger"><img src="https://avatars.githubusercontent.com/u/138608?s=48" width="24" height="24" alt=""></a> [rjrodger](https://github.com/rjrodger)<br><sub>Richard Rodger</sub> | 🇮🇪 [Ireland](../countries/ireland.md) | **23,568 <sub>69.8%</sub>** | ▁▁▁▁▃▂▅▄█▅▃▃ |
 | 2 | <a href="https://github.com/noahgift"><img src="https://avatars.githubusercontent.com/u/58792?s=48" width="24" height="24" alt=""></a> [noahgift](https://github.com/noahgift)<br><sub>Noah Gift</sub> | 🇪🇸 [Spain](../countries/spain.md) | **22,952 <sub>84.4%</sub>** | ▃▇█▄▃▃▁▂▄▄▇▅ |

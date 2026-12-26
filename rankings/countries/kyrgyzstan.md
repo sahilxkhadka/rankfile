@@ -4,9 +4,9 @@
 
 8 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/toksaitov"><img src="https://avatars.githubusercontent.com/u/97272?s=48" width="24" height="24" alt=""></a> [toksaitov](https://github.com/toksaitov)<br><sub>Toksaitov Dmitrii Alexandrovich</sub> | **845** | 16,792 | 20d | +61% | 0 | 180 | 0 | ▁▁▁▁▁▁▁▁▄▄█▃ |
 | 2 | <a href="https://github.com/raimbekovm"><img src="https://avatars.githubusercontent.com/u/144048515?s=48" width="24" height="24" alt=""></a> [raimbekovm](https://github.com/raimbekovm)<br><sub>Murat Raimbekov</sub> | **785** | 1,860 | 0d | -2% | 36 | 47 | unclear | ▄▂▂▃▂▃▄█▅▅▆▅ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/i-Coderr"><img src="https://avatars.githubusercontent.com/u/76399128?s=48" width="24" height="24" alt=""></a> [i-Coderr](https://github.com/i-Coderr)<br><sub>Chyngyz Sharshekeev</sub> | **51** | 0 | 0d | 0% | 0 | 38 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/Vladislav001015"><img src="https://avatars.githubusercontent.com/u/82525626?s=48" width="24" height="24" alt=""></a> [Vladislav001015](https://github.com/Vladislav001015)<br><sub>Vladislav</sub> | **51** | 0 | 0d | 0% | 0 | 38 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/alxnko"><img src="https://avatars.githubusercontent.com/u/89140687?s=48" width="24" height="24" alt=""></a> [alxnko](https://github.com/alxnko)<br><sub>Alex Neko</sub> | **1,213 <sub>50.6%</sub>** | ▁▂▄▄▂▃▃▃▄▃█▆ |
 | 2 | <a href="https://github.com/dontsovcmc"><img src="https://avatars.githubusercontent.com/u/6192152?s=48" width="24" height="24" alt=""></a> [dontsovcmc](https://github.com/dontsovcmc)<br><sub>Evgeny Dontsov</sub> | **927 <sub>65.5%</sub>** | ▁▁▁▃▃▁▁▂█▂▅▅ |
@@ -159,9 +159,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/SergeyBiryukov"><img src="https://avatars.githubusercontent.com/u/144512?s=48" width="24" height="24" alt=""></a> [SergeyBiryukov](https://github.com/SergeyBiryukov)<br><sub>Sergey Biryukov</sub> | **365+d** | ▅█▆▇▆▆▆▆▇▆▇▆ |
 | 2 | <a href="https://github.com/songhee24"><img src="https://avatars.githubusercontent.com/u/44497623?s=48" width="24" height="24" alt=""></a> [songhee24](https://github.com/songhee24)<br><sub>Azamat</sub> | **88d** | ▁▁▁▁▁▁▂▁▁▂▆█ |
@@ -191,9 +191,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/soffokl"><img src="https://avatars.githubusercontent.com/u/8612618?s=48" width="24" height="24" alt=""></a> [soffokl](https://github.com/soffokl)<br><sub>Dmitry Shihovtsev</sub> | **+180%** | ▁▂▁▂▁▂▂▂▂▃▄█ |
 | 2 | <a href="https://github.com/oneku16"><img src="https://avatars.githubusercontent.com/u/98453315?s=48" width="24" height="24" alt=""></a> [oneku16](https://github.com/oneku16)<br><sub>Elnazar Ulanbek uulu</sub> | **+141%** | ▂▂▂▂▁▃▂▂█▅▄▅ |
@@ -212,9 +212,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/esen"><img src="https://avatars.githubusercontent.com/u/150481?s=48" width="24" height="24" alt=""></a> [esen](https://github.com/esen)<br><sub>Esenbek Kydyr uulu</sub> | **111** | ▄▆▅█▅▆▅█▂▅▃▃ |
 | 2 | <a href="https://github.com/SergeyBiryukov"><img src="https://avatars.githubusercontent.com/u/144512?s=48" width="24" height="24" alt=""></a> [SergeyBiryukov](https://github.com/SergeyBiryukov)<br><sub>Sergey Biryukov</sub> | **58** | ▅█▆▇▆▆▆▆▇▆▇▆ |
@@ -269,7 +269,7 @@
 
 <details><summary>Bishkek (71)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/toksaitov"><img src="https://avatars.githubusercontent.com/u/97272?s=48" width="24" height="24" alt=""></a> [toksaitov](https://github.com/toksaitov)<br><sub>Toksaitov Dmitrii Alexandrovich</sub> | **845** | ▁▁▁▁▁▁▁▁▄▄█▃ |
 | 2 | <a href="https://github.com/raimbekovm"><img src="https://avatars.githubusercontent.com/u/144048515?s=48" width="24" height="24" alt=""></a> [raimbekovm](https://github.com/raimbekovm)<br><sub>Murat Raimbekov</sub> | **785** | ▄▂▂▃▂▃▄█▅▅▆▅ |
@@ -301,7 +301,7 @@
 
 <details><summary>Osh (6)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ilkhom19"><img src="https://avatars.githubusercontent.com/u/70379907?s=48" width="24" height="24" alt=""></a> [ilkhom19](https://github.com/ilkhom19)<br><sub>Ilkhom Sidikov</sub> | **710** | ▁▂▂▄▂▃▂▂▇█▆▆ |
 | 2 | <a href="https://github.com/Nurbolottop"><img src="https://avatars.githubusercontent.com/u/108578199?s=48" width="24" height="24" alt=""></a> [Nurbolottop](https://github.com/Nurbolottop)<br><sub>Нурболот</sub> | **434** | ▂▃▃▃▂▃▃▂▆█▅▃ |

@@ -4,9 +4,9 @@
 
 10 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/hrydgard"><img src="https://avatars.githubusercontent.com/u/130929?s=48" width="24" height="24" alt=""></a> [hrydgard](https://github.com/hrydgard)<br><sub>Henrik Rydgård</sub> | **961** | 9,254 | 90d | +14% | 164 | 7,283 | unclear | ▁▃▂▂▂▂▂▃▄██▅ |
 | 2 | <a href="https://github.com/emilk"><img src="https://avatars.githubusercontent.com/u/1148717?s=48" width="24" height="24" alt=""></a> [emilk](https://github.com/emilk)<br><sub>Emil Ernerfeldt</sub> | **952** | 4,625 | 2d | +20% | 557 | 8,364 | 1,709 <sub>26.8%</sub> | ▂▃▃▅▃▄▂▄▇▆█▇ |
@@ -111,9 +111,9 @@
 | 101 | <a href="https://github.com/mvahit"><img src="https://avatars.githubusercontent.com/u/13828606?s=48" width="24" height="24" alt=""></a> [mvahit](https://github.com/mvahit)<br><sub>Vahit Keskin</sub> | **146** | 0 | 0d | 0% | 0 | 1,545 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 102 | <a href="https://github.com/bella-silveira"><img src="https://avatars.githubusercontent.com/u/4542747?s=48" width="24" height="24" alt=""></a> [bella-silveira](https://github.com/bella-silveira)<br><sub>Isa Silveira</sub> | **145** | 0 | 0d | 0% | 0 | 1,293 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -147,9 +147,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ewels"><img src="https://avatars.githubusercontent.com/u/465550?s=48" width="24" height="24" alt=""></a> [ewels](https://github.com/ewels)<br><sub>Phil Ewels</sub> | **1,802 <sub>48.2%</sub>** | ▂▆▅▄▃▅▂▃▆▄▆█ |
 | 2 | <a href="https://github.com/emilk"><img src="https://avatars.githubusercontent.com/u/1148717?s=48" width="24" height="24" alt=""></a> [emilk](https://github.com/emilk)<br><sub>Emil Ernerfeldt</sub> | **1,709 <sub>26.8%</sub>** | ▂▃▃▅▃▄▂▄▇▆█▇ |
@@ -161,9 +161,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/awesomekling"><img src="https://avatars.githubusercontent.com/u/5954907?s=48" width="24" height="24" alt=""></a> [awesomekling](https://github.com/awesomekling)<br><sub>Andreas Kling</sub> | **140d** | ▁▂▁▁▂▂▂▂▂█▄█ |
 | 2 | <a href="https://github.com/juliusmarminge"><img src="https://avatars.githubusercontent.com/u/51714798?s=48" width="24" height="24" alt=""></a> [juliusmarminge](https://github.com/juliusmarminge)<br><sub>Julius Marminge</sub> | **121d** | ▁▂▃▂▁▂▁▁▃▅██ |
@@ -193,9 +193,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/johannilsson"><img src="https://avatars.githubusercontent.com/u/43943?s=48" width="24" height="24" alt=""></a> [johannilsson](https://github.com/johannilsson)<br><sub>Johan Berg</sub> | **+492%** | ▁▃▃▄▂▂▂▁▂▄█▇ |
 | 2 | <a href="https://github.com/hakimel"><img src="https://avatars.githubusercontent.com/u/629429?s=48" width="24" height="24" alt=""></a> [hakimel](https://github.com/hakimel)<br><sub>Hakim El Hattab</sub> | **+168%** | ▁▂▂▂▁▁▁▁▃▄▃█ |
@@ -225,9 +225,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/spydon"><img src="https://avatars.githubusercontent.com/u/744771?s=48" width="24" height="24" alt=""></a> [spydon](https://github.com/spydon)<br><sub>Lukas Klingsbo</sub> | **1,271** | ▂▂▃▄▂▄▄▄▆▄▇█ |
 | 2 | <a href="https://github.com/bagder"><img src="https://avatars.githubusercontent.com/u/177011?s=48" width="24" height="24" alt=""></a> [bagder](https://github.com/bagder)<br><sub>Daniel Stenberg</sub> | **972** | ▅▄▇█▅▆▃▆█▄▆▇ |
@@ -293,7 +293,7 @@
 
 <details><summary>Stockholm (51)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/hrydgard"><img src="https://avatars.githubusercontent.com/u/130929?s=48" width="24" height="24" alt=""></a> [hrydgard](https://github.com/hrydgard)<br><sub>Henrik Rydgård</sub> | **961** | ▁▃▂▂▂▂▂▃▄██▅ |
 | 2 | <a href="https://github.com/emilk"><img src="https://avatars.githubusercontent.com/u/1148717?s=48" width="24" height="24" alt=""></a> [emilk](https://github.com/emilk)<br><sub>Emil Ernerfeldt</sub> | **952** | ▂▃▃▅▃▄▂▄▇▆█▇ |
@@ -325,7 +325,7 @@
 
 <details><summary>Gothenburg (7)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ericmj"><img src="https://avatars.githubusercontent.com/u/316890?s=48" width="24" height="24" alt=""></a> [ericmj](https://github.com/ericmj)<br><sub>Eric Meadows-Jönsson</sub> | **872** | ▁▂▃▃▂▃▂▃▅▆▄█ |
 | 2 | <a href="https://github.com/killercup"><img src="https://avatars.githubusercontent.com/u/20063?s=48" width="24" height="24" alt=""></a> [killercup](https://github.com/killercup)<br><sub>Pascal Hertleif</sub> | **810** | ▁▁▂▃▂▁▁▁▄▃█▃ |

@@ -4,9 +4,9 @@
 
 12 of the 19 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/shahednasser"><img src="https://avatars.githubusercontent.com/u/27354907?s=48" width="24" height="24" alt=""></a> [shahednasser](https://github.com/shahednasser)<br><sub>Shahed Nasser</sub> | **906** | 3,772 | 5d | 0% | 953 | 2,912 | unclear | ▄▅▃█▇▇█▇▇▇▆▄ |
 | 2 | <a href="https://github.com/KhaledSaeed18"><img src="https://avatars.githubusercontent.com/u/147975926?s=48" width="24" height="24" alt=""></a> [KhaledSaeed18](https://github.com/KhaledSaeed18)<br><sub>Khaled Saeed</sub> | **839** | 7,148 | 37d | 0% | 3 | 420 | 184 <sub>2.7%</sub> | ▂▃▂▃▂▂▃▃▄█▃▇ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/ANTOINE1128"><img src="https://avatars.githubusercontent.com/u/121253412?s=48" width="24" height="24" alt=""></a> [ANTOINE1128](https://github.com/ANTOINE1128)<br><sub>Antoine Makdessy</sub> | **77** | 0 | 0d | 0% | 0 | 40 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/ShinnoT"><img src="https://avatars.githubusercontent.com/u/26269548?s=48" width="24" height="24" alt=""></a> [ShinnoT](https://github.com/ShinnoT)<br><sub>Shinnosuke Taguchi</sub> | **51** | 0 | 0d | 0% | 0 | 39 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Kaakati"><img src="https://avatars.githubusercontent.com/u/5206411?s=48" width="24" height="24" alt=""></a> [Kaakati](https://github.com/Kaakati)<br><sub>Mohamad Kaakati</sub> | **185 <sub>86%</sub>** | ▁▁▁▁▁▄▃▁▂█▄▁ |
 | 2 | <a href="https://github.com/KhaledSaeed18"><img src="https://avatars.githubusercontent.com/u/147975926?s=48" width="24" height="24" alt=""></a> [KhaledSaeed18](https://github.com/KhaledSaeed18)<br><sub>Khaled Saeed</sub> | **184 <sub>2.7%</sub>** | ▂▃▂▃▂▂▃▃▄█▃▇ |
@@ -162,9 +162,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/FadiZahhar"><img src="https://avatars.githubusercontent.com/u/8089881?s=48" width="24" height="24" alt=""></a> [FadiZahhar](https://github.com/FadiZahhar)<br><sub>Fadi Nicolas Zahhar</sub> | **43d** | ▂▂▂▂▂▂▂▂▃▇▄█ |
 | 2 | <a href="https://github.com/KhaledSaeed18"><img src="https://avatars.githubusercontent.com/u/147975926?s=48" width="24" height="24" alt=""></a> [KhaledSaeed18](https://github.com/KhaledSaeed18)<br><sub>Khaled Saeed</sub> | **37d** | ▂▃▂▃▂▂▃▃▄█▃▇ |
@@ -194,9 +194,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/rafeasaayfan"><img src="https://avatars.githubusercontent.com/u/137558795?s=48" width="24" height="24" alt=""></a> [rafeasaayfan](https://github.com/rafeasaayfan)<br><sub>Rafeh Saayfan</sub> | **+107%** | ▅▅▁▁▅▆▁▂▅▂█▃ |
 | 2 | <a href="https://github.com/NBK-01"><img src="https://avatars.githubusercontent.com/u/73779089?s=48" width="24" height="24" alt=""></a> [NBK-01](https://github.com/NBK-01)<br><sub>Nayef Kanaan</sub> | **+100%** | ▅▃▁▁▁▂▂▃▁▄█▁ |
@@ -211,9 +211,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/shahednasser"><img src="https://avatars.githubusercontent.com/u/27354907?s=48" width="24" height="24" alt=""></a> [shahednasser](https://github.com/shahednasser)<br><sub>Shahed Nasser</sub> | **953** | ▄▅▃█▇▇█▇▇▇▆▄ |
 | 2 | <a href="https://github.com/rhamzeh"><img src="https://avatars.githubusercontent.com/u/536147?s=48" width="24" height="24" alt=""></a> [rhamzeh](https://github.com/rhamzeh)<br><sub>Raghd Hamzeh</sub> | **479** | ▂▄▃█▆▄▄▂▂▃▃▅ |
@@ -276,7 +276,7 @@
 
 <details><summary>Beirut (34)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Omar7tech"><img src="https://avatars.githubusercontent.com/u/130991308?s=48" width="24" height="24" alt=""></a> [Omar7tech](https://github.com/Omar7tech)<br><sub>Omar Abi Farraj</sub> | **662** | ▁▂▂▆▄█▄▄▅▆▄▂ |
 | 2 | <a href="https://github.com/rhamzeh"><img src="https://avatars.githubusercontent.com/u/536147?s=48" width="24" height="24" alt=""></a> [rhamzeh](https://github.com/rhamzeh)<br><sub>Raghd Hamzeh</sub> | **642** | ▂▄▃█▆▄▄▂▂▃▃▅ |
@@ -308,7 +308,7 @@
 
 <details><summary>Tripoli (7)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Abdullah-Arab"><img src="https://avatars.githubusercontent.com/u/60699364?s=48" width="24" height="24" alt=""></a> [Abdullah-Arab](https://github.com/Abdullah-Arab)<br><sub>Abdullah Arab</sub> | **376** | ▄█▂▆▅▆▆▆▂▂▂▂ |
 | 2 | <a href="https://github.com/abbood"><img src="https://avatars.githubusercontent.com/u/774379?s=48" width="24" height="24" alt=""></a> [abbood](https://github.com/abbood)<br><sub>Abdullah Bakhach</sub> | **329** | ▇▁▁▁▁█▅▂▁▁▁▁ |

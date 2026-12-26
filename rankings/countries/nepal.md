@@ -4,9 +4,9 @@
 
 8 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/lohanidamodar"><img src="https://avatars.githubusercontent.com/u/6360216?s=48" width="24" height="24" alt=""></a> [lohanidamodar](https://github.com/lohanidamodar)<br><sub>Damodar Lohani</sub> | **905** | 7,895 | 63d | +6% | 93 | 2,092 | 5,051 <sub>50.4%</sub> | ▁▂▂▃▃▃▃▂█▄▅▆ |
 | 2 | <a href="https://github.com/Azathothas"><img src="https://avatars.githubusercontent.com/u/58171889?s=48" width="24" height="24" alt=""></a> [Azathothas](https://github.com/Azathothas)<br><sub>Ajam</sub> | **874** | 36,393 | 365+d | 0% | 0 | 172 | 42 <sub>0.1%</sub> | ▂▂▂▂▂▂▂▂▂▃█▅ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/NikeshKhatiwada"><img src="https://avatars.githubusercontent.com/u/55629421?s=48" width="24" height="24" alt=""></a> [NikeshKhatiwada](https://github.com/NikeshKhatiwada)<br><sub>Nikesh</sub> | **98** | 0 | 0d | 0% | 0 | 246 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/sumanashrestha"><img src="https://avatars.githubusercontent.com/u/166157818?s=48" width="24" height="24" alt=""></a> [sumanashrestha](https://github.com/sumanashrestha)<br><sub>Sumana Shrestha</sub> | **77** | 0 | 0d | 0% | 0 | 253 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/lohanidamodar"><img src="https://avatars.githubusercontent.com/u/6360216?s=48" width="24" height="24" alt=""></a> [lohanidamodar](https://github.com/lohanidamodar)<br><sub>Damodar Lohani</sub> | **5,051 <sub>50.4%</sub>** | ▁▂▂▃▃▃▃▂█▄▅▆ |
 | 2 | <a href="https://github.com/CaffeineDuck"><img src="https://avatars.githubusercontent.com/u/64601348?s=48" width="24" height="24" alt=""></a> [CaffeineDuck](https://github.com/CaffeineDuck)<br><sub>Samrid</sub> | **1,794 <sub>71.5%</sub>** | ▁▁▁▁▁▁▂▂▂▃▆█ |
@@ -160,9 +160,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Azathothas"><img src="https://avatars.githubusercontent.com/u/58171889?s=48" width="24" height="24" alt=""></a> [Azathothas](https://github.com/Azathothas)<br><sub>Ajam</sub> | **365+d** | ▂▂▂▂▂▂▂▂▂▃█▅ |
 | 2 | <a href="https://github.com/Roshan-Metrix"><img src="https://avatars.githubusercontent.com/u/79070796?s=48" width="24" height="24" alt=""></a> [Roshan-Metrix](https://github.com/Roshan-Metrix)<br><sub>Roshan Patel</sub> | **365+d** | ▆▅▅▃▃█▅▄▅▃▅▄ |
@@ -192,9 +192,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/sanamhub"><img src="https://avatars.githubusercontent.com/u/31341013?s=48" width="24" height="24" alt=""></a> [sanamhub](https://github.com/sanamhub)<br><sub>Sanam Pakuwal</sub> | **+628%** | ▁▁▁▁▁▁▁▁▂█▆▅ |
 | 2 | <a href="https://github.com/springmusk026"><img src="https://avatars.githubusercontent.com/u/85071855?s=48" width="24" height="24" alt=""></a> [springmusk026](https://github.com/springmusk026)<br><sub>Basanta</sub> | **+438%** | ▁▁▁▁▁▁▁▁▁▁█▆ |
@@ -221,9 +221,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/theoctober19th"><img src="https://avatars.githubusercontent.com/u/25663267?s=48" width="24" height="24" alt=""></a> [theoctober19th](https://github.com/theoctober19th)<br><sub>Bikalpa Dhakal</sub> | **536** | ▂█▅▅▄▆▃▂▅▅▄▂ |
 | 2 | <a href="https://github.com/shreemaan-abhishek"><img src="https://avatars.githubusercontent.com/u/61597896?s=48" width="24" height="24" alt=""></a> [shreemaan-abhishek](https://github.com/shreemaan-abhishek)<br><sub>Shreemaan Abhishek</sub> | **533** | ▄▅▃▅▄▇█▅▄▃▃▅ |
@@ -288,7 +288,7 @@
 
 <details><summary>Kathmandu (39)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/lohanidamodar"><img src="https://avatars.githubusercontent.com/u/6360216?s=48" width="24" height="24" alt=""></a> [lohanidamodar](https://github.com/lohanidamodar)<br><sub>Damodar Lohani</sub> | **905** | ▁▂▂▃▃▃▃▂█▄▅▆ |
 | 2 | <a href="https://github.com/bhimrazy"><img src="https://avatars.githubusercontent.com/u/46085301?s=48" width="24" height="24" alt=""></a> [bhimrazy](https://github.com/bhimrazy)<br><sub>Bhimraj Yadav</sub> | **849** | ▂▂▂▂▂▂▂▂▂▆█▄ |
@@ -320,7 +320,7 @@
 
 <details><summary>Pokhara (6)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/theoctober19th"><img src="https://avatars.githubusercontent.com/u/25663267?s=48" width="24" height="24" alt=""></a> [theoctober19th](https://github.com/theoctober19th)<br><sub>Bikalpa Dhakal</sub> | **716** | ▂█▅▅▄▆▃▂▅▅▄▂ |
 | 2 | <a href="https://github.com/theArjun"><img src="https://avatars.githubusercontent.com/u/33110520?s=48" width="24" height="24" alt=""></a> [theArjun](https://github.com/theArjun)<br><sub>Arjun Adhikari</sub> | **679** | ▄█▇▇▅▃▃▂▃▃▃▆ |
@@ -333,7 +333,7 @@
 
 <details><summary>Birgunj (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/haitomnsg"><img src="https://avatars.githubusercontent.com/u/67961014?s=48" width="24" height="24" alt=""></a> [haitomnsg](https://github.com/haitomnsg)<br><sub>Ashish Gupta</sub> | **638** | ▁▂▁▃▃▃▄▄▄▆▇█ |
 | 2 | <a href="https://github.com/ritesh-chauhan0x1"><img src="https://avatars.githubusercontent.com/u/155845254?s=48" width="24" height="24" alt=""></a> [ritesh-chauhan0x1](https://github.com/ritesh-chauhan0x1)<br><sub>Ritesh Chauhan</sub> | **319** | ▁▃▄▂▁▆▂▂█▂▅▁ |

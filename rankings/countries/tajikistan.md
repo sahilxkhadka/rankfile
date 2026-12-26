@@ -4,9 +4,9 @@
 
 11 of the 23 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/veyxov"><img src="https://avatars.githubusercontent.com/u/78646870?s=48" width="24" height="24" alt=""></a> [veyxov](https://github.com/veyxov)<br><sub>Shekhov Ismoil</sub> | **744** | 2,128 | 17d | -1% | 4 | 56 | 7 <sub>0.5%</sub> | ▂▂▂▃▄▇▆▃▃▃▆█ |
 | 2 | <a href="https://github.com/Amsurur"><img src="https://avatars.githubusercontent.com/u/138652787?s=48" width="24" height="24" alt=""></a> [Amsurur](https://github.com/Amsurur)<br><sub>Muhammadsurur Abdulloev</sub> | **650** | 305 | 12d | -20% | 0 | 133 | 35 <sub>12.6%</sub> | ▃▃▃▂▂█▆▄▄▅▅▇ |
@@ -109,9 +109,9 @@
 | 99 <sub>new</sub> | <a href="https://github.com/RamziNazarov"><img src="https://avatars.githubusercontent.com/u/62469936?s=48" width="24" height="24" alt=""></a> [RamziNazarov](https://github.com/RamziNazarov) | **42** | 0 | 0d | -2% | 0 | 18 | · | ▁▁▁▁▁▁█▁▁▁▁▁ |
 | 100 <sub>new</sub> | <a href="https://github.com/Mukhammadullo"><img src="https://avatars.githubusercontent.com/u/123205991?s=48" width="24" height="24" alt=""></a> [Mukhammadullo](https://github.com/Mukhammadullo) | **40** | 0 | 0d | 0% | 0 | 17 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/11bit"><img src="https://avatars.githubusercontent.com/u/4057095?s=48" width="24" height="24" alt=""></a> [11bit](https://github.com/11bit)<br><sub>Ivan Buryak</sub> | **282 <sub>78.8%</sub>** | ▁▁▁▁▁▁▁▂█▂█▇ |
 | 2 | <a href="https://github.com/ifteakhor"><img src="https://avatars.githubusercontent.com/u/77550379?s=48" width="24" height="24" alt=""></a> [ifteakhor](https://github.com/ifteakhor) | **245 <sub>83.6%</sub>** | ▂▂▃▅▄▇▃▃▆▆█▆ |
@@ -163,9 +163,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ifteakhor"><img src="https://avatars.githubusercontent.com/u/77550379?s=48" width="24" height="24" alt=""></a> [ifteakhor](https://github.com/ifteakhor) | **51d** | ▂▂▃▅▄▇▃▃▆▆█▆ |
 | 2 | <a href="https://github.com/sr-44"><img src="https://avatars.githubusercontent.com/u/128609088?s=48" width="24" height="24" alt=""></a> [sr-44](https://github.com/sr-44)<br><sub>Shahrom</sub> | **36d** | ▂▂▂▂▂▂▂▂▃▃▄█ |
@@ -195,9 +195,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/GulomovCreative"><img src="https://avatars.githubusercontent.com/u/20814058?s=48" width="24" height="24" alt=""></a> [GulomovCreative](https://github.com/GulomovCreative)<br><sub>Bakhtovar Gulomov</sub> | **+186%** | ▁▁▁▁▁▁▁▁█▃▅▇ |
 | 2 | <a href="https://github.com/faridun-dev"><img src="https://avatars.githubusercontent.com/u/121972180?s=48" width="24" height="24" alt=""></a> [faridun-dev](https://github.com/faridun-dev)<br><sub>Faridun Fatkhullozoda</sub> | **+142%** | ▂▃▄█▃▄▂▂▂▅▅▃ |
@@ -210,9 +210,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/MirolimMajidov"><img src="https://avatars.githubusercontent.com/u/30924837?s=48" width="24" height="24" alt=""></a> [MirolimMajidov](https://github.com/MirolimMajidov)<br><sub>Mirolim Majidov</sub> | **10** | ▆▁▄▆▂▁▁▁▄▇█▅ |
 | 2 | <a href="https://github.com/komdil"><img src="https://avatars.githubusercontent.com/u/50167116?s=48" width="24" height="24" alt=""></a> [komdil](https://github.com/komdil)<br><sub>Dilshod Komilov</sub> | **9** | ▂▂▂▁▁▁▁▃▂█▃▃ |
@@ -268,7 +268,7 @@
 
 <details><summary>Dushanbe (50)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Amsurur"><img src="https://avatars.githubusercontent.com/u/138652787?s=48" width="24" height="24" alt=""></a> [Amsurur](https://github.com/Amsurur)<br><sub>Muhammadsurur Abdulloev</sub> | **650** | ▃▃▃▂▂█▆▄▄▅▅▇ |
 | 2 | <a href="https://github.com/shyn1ck"><img src="https://avatars.githubusercontent.com/u/159446422?s=48" width="24" height="24" alt=""></a> [shyn1ck](https://github.com/shyn1ck)<br><sub>Parvizjon Hasanov</sub> | **619** | ▁▂▂▂▃█▅▃▄▃▄▇ |
@@ -300,7 +300,7 @@
 
 <details><summary>Khujand (9)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/urunov-fedya"><img src="https://avatars.githubusercontent.com/u/61844570?s=48" width="24" height="24" alt=""></a> [urunov-fedya](https://github.com/urunov-fedya)<br><sub>urunov</sub> | **415** | ▁▁▁▁▁▁▁▃▂█▆▄ |
 | 2 | <a href="https://github.com/abdullokhonz"><img src="https://avatars.githubusercontent.com/u/153506949?s=48" width="24" height="24" alt=""></a> [abdullokhonz](https://github.com/abdullokhonz)<br><sub>Abdullokhon Ghaibulloev</sub> | **392** | ▁▁▁▅▄▂▄█▁▁▁▁ |

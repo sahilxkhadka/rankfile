@@ -4,9 +4,9 @@
 
 8 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/gakonst"><img src="https://avatars.githubusercontent.com/u/17802178?s=48" width="24" height="24" alt=""></a> [gakonst](https://github.com/gakonst)<br><sub>Georgios Konstantopoulos</sub> | **947** | 24,506 | 146d | +15% | 112 | 5,737 | 82 <sub>0.3%</sub> | ▁▃▂▁▁▁▁▁▂▃█▄ |
 | 2 | <a href="https://github.com/pablof7z"><img src="https://avatars.githubusercontent.com/u/779813?s=48" width="24" height="24" alt=""></a> [pablof7z](https://github.com/pablof7z)<br><sub>Pablo Fernandez</sub> | **917** | 25,129 | 26d | -23% | 17 | 566 | 6,616 <sub>36.3%</sub> | ▂▂▂▃▄█▇▄▃▂▂▃ |
@@ -111,9 +111,9 @@
 | 101 | <a href="https://github.com/Louisathenios"><img src="https://avatars.githubusercontent.com/u/89946462?s=48" width="24" height="24" alt=""></a> [Louisathenios](https://github.com/Louisathenios)<br><sub>Sir John atevor</sub> | **97** | 0 | 0d | 0% | 0 | 271 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 102 | <a href="https://github.com/maxbyz"><img src="https://avatars.githubusercontent.com/u/13717208?s=48" width="24" height="24" alt=""></a> [maxbyz](https://github.com/maxbyz)<br><sub>Gkoran Stoilkovits</sub> | **89** | 0 | 0d | 0% | 0 | 384 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -147,9 +147,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/pablof7z"><img src="https://avatars.githubusercontent.com/u/779813?s=48" width="24" height="24" alt=""></a> [pablof7z](https://github.com/pablof7z)<br><sub>Pablo Fernandez</sub> | **6,616 <sub>36.3%</sub>** | ▂▂▂▃▄█▇▄▃▂▂▃ |
 | 2 | <a href="https://github.com/aristath"><img src="https://avatars.githubusercontent.com/u/588688?s=48" width="24" height="24" alt=""></a> [aristath](https://github.com/aristath)<br><sub>Ari Stathopoulos</sub> | **122 <sub>2%</sub>** | ▁▄▅▄▇▅█▇█▄▆▃ |
@@ -162,9 +162,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/gakonst"><img src="https://avatars.githubusercontent.com/u/17802178?s=48" width="24" height="24" alt=""></a> [gakonst](https://github.com/gakonst)<br><sub>Georgios Konstantopoulos</sub> | **146d** | ▁▃▂▁▁▁▁▁▂▃█▄ |
 | 2 | <a href="https://github.com/chatziko"><img src="https://avatars.githubusercontent.com/u/362089?s=48" width="24" height="24" alt=""></a> [chatziko](https://github.com/chatziko)<br><sub>Kostas Chatzikokolakis</sub> | **131d** | ▁▂▂▁▁▂▄▅█▅▇▄ |
@@ -194,9 +194,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/costashatz"><img src="https://avatars.githubusercontent.com/u/1283922?s=48" width="24" height="24" alt=""></a> [costashatz](https://github.com/costashatz)<br><sub>Konstantinos Chatzilygeroudis</sub> | **+271%** | ▂▂▂▂▂▂▁▁▅▄▅█ |
 | 2 | <a href="https://github.com/skmp"><img src="https://avatars.githubusercontent.com/u/393266?s=48" width="24" height="24" alt=""></a> [skmp](https://github.com/skmp)<br><sub>Stefanos Kornilios Mitsis Poiitidis</sub> | **+163%** | ▁▂▂▂▁▁▂▁▁█▄▅ |
@@ -222,9 +222,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/geoand"><img src="https://avatars.githubusercontent.com/u/4374975?s=48" width="24" height="24" alt=""></a> [geoand](https://github.com/geoand)<br><sub>Georgios Andrianakis</sub> | **1,826** | ▃▅▃▅▅▅▄▃▅▅█▄ |
 | 2 | <a href="https://github.com/mandarini"><img src="https://avatars.githubusercontent.com/u/6603745?s=48" width="24" height="24" alt=""></a> [mandarini](https://github.com/mandarini)<br><sub>Katerina Skroumpelou</sub> | **773** | ▃▆▄▇▅▄▆▄█▃▁▁ |
@@ -290,7 +290,7 @@
 
 <details><summary>Athens (35)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/geoand"><img src="https://avatars.githubusercontent.com/u/4374975?s=48" width="24" height="24" alt=""></a> [geoand](https://github.com/geoand)<br><sub>Georgios Andrianakis</sub> | **850** | ▃▅▃▅▅▅▄▃▅▅█▄ |
 | 2 | <a href="https://github.com/kostis-codefresh"><img src="https://avatars.githubusercontent.com/u/39800303?s=48" width="24" height="24" alt=""></a> [kostis-codefresh](https://github.com/kostis-codefresh)<br><sub>Kostis &#40;Octopus Deploy&#41;</sub> | **849** | █▃▃▃▃▃▅▄▄▃▃▂ |
@@ -322,7 +322,7 @@
 
 <details><summary>Thessaloniki (9)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/gakonst"><img src="https://avatars.githubusercontent.com/u/17802178?s=48" width="24" height="24" alt=""></a> [gakonst](https://github.com/gakonst)<br><sub>Georgios Konstantopoulos</sub> | **947** | ▁▃▂▁▁▁▁▁▂▃█▄ |
 | 2 | <a href="https://github.com/sdroege"><img src="https://avatars.githubusercontent.com/u/301846?s=48" width="24" height="24" alt=""></a> [sdroege](https://github.com/sdroege)<br><sub>Sebastian Dröge</sub> | **863** | ▅▆▃▄▄▅▄▄▅▃█▅ |
@@ -338,7 +338,7 @@
 
 <details><summary>Patras (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/costashatz"><img src="https://avatars.githubusercontent.com/u/1283922?s=48" width="24" height="24" alt=""></a> [costashatz](https://github.com/costashatz)<br><sub>Konstantinos Chatzilygeroudis</sub> | **636** | ▂▂▂▂▂▂▁▁▅▄▅█ |
 | 2 | <a href="https://github.com/GeorgeGkolfis"><img src="https://avatars.githubusercontent.com/u/169752219?s=48" width="24" height="24" alt=""></a> [GeorgeGkolfis](https://github.com/GeorgeGkolfis)<br><sub>George Gkolfis</sub> | **255** | ▂█▄▆▇▆▄▁▄▂▂▂ |

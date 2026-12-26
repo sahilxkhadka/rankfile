@@ -4,9 +4,9 @@
 
 4 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/ripienaar"><img src="https://avatars.githubusercontent.com/u/82342?s=48" width="24" height="24" alt=""></a> [ripienaar](https://github.com/ripienaar)<br><sub>R.I.Pienaar</sub> | **940** | 3,901 | 10d | +5% | 428 | 4,148 | 0 | ▃▄▄▄▄▃▃▄▆▄█▃ |
 | 2 | <a href="https://github.com/novatechflow"><img src="https://avatars.githubusercontent.com/u/1323575?s=48" width="24" height="24" alt=""></a> [novatechflow](https://github.com/novatechflow)<br><sub>Alexander Alten</sub> | **823** | 3,594 | 5d | +33% | 92 | 72 | 18 <sub>0.7%</sub> | ▂▃▆▂▂▂▃▂▄█▅▄ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/nurhayatkoklu"><img src="https://avatars.githubusercontent.com/u/108660163?s=48" width="24" height="24" alt=""></a> [nurhayatkoklu](https://github.com/nurhayatkoklu)<br><sub>Nurhayat KOKLU</sub> | **60** | 0 | 0d | 0% | 0 | 77 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/scarlat-pereira"><img src="https://avatars.githubusercontent.com/u/108958216?s=48" width="24" height="24" alt=""></a> [scarlat-pereira](https://github.com/scarlat-pereira)<br><sub>Scarlat Pereira</sub> | **52** | 0 | 0d | 0% | 0 | 41 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/stephenlautier"><img src="https://avatars.githubusercontent.com/u/3908723?s=48" width="24" height="24" alt=""></a> [stephenlautier](https://github.com/stephenlautier)<br><sub>Stephen Lautier</sub> | **29 <sub>11.1%</sub>** | ▁▂▃▃▃▃▃▄▅▂▇█ |
 | 2 | <a href="https://github.com/novatechflow"><img src="https://avatars.githubusercontent.com/u/1323575?s=48" width="24" height="24" alt=""></a> [novatechflow](https://github.com/novatechflow)<br><sub>Alexander Alten</sub> | **18 <sub>0.7%</sub>** | ▂▃▆▂▂▂▃▂▄█▅▄ |
@@ -156,9 +156,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mattbeedle"><img src="https://avatars.githubusercontent.com/u/2170?s=48" width="24" height="24" alt=""></a> [mattbeedle](https://github.com/mattbeedle)<br><sub>Matt Beedle</sub> | **327d** | ▂▃▂▂▄▆▄▃▄▄▄█ |
 | 2 | <a href="https://github.com/BatuhanYilmaz26"><img src="https://avatars.githubusercontent.com/u/65656783?s=48" width="24" height="24" alt=""></a> [BatuhanYilmaz26](https://github.com/BatuhanYilmaz26)<br><sub>Batuhan Yılmaz</sub> | **90d** | ▁▁▁▂▂▂▂▂▂▃▇█ |
@@ -188,9 +188,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/BatuhanYilmaz26"><img src="https://avatars.githubusercontent.com/u/65656783?s=48" width="24" height="24" alt=""></a> [BatuhanYilmaz26](https://github.com/BatuhanYilmaz26)<br><sub>Batuhan Yılmaz</sub> | **+218%** | ▁▁▁▂▂▂▂▂▂▃▇█ |
 | 2 | <a href="https://github.com/lauroguedes"><img src="https://avatars.githubusercontent.com/u/3677780?s=48" width="24" height="24" alt=""></a> [lauroguedes](https://github.com/lauroguedes)<br><sub>Lauro Guedes</sub> | **+210%** | ▂▂▂▂▂▂▁▂▃▃█▄ |
@@ -213,9 +213,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/camilamacedo86"><img src="https://avatars.githubusercontent.com/u/7708031?s=48" width="24" height="24" alt=""></a> [camilamacedo86](https://github.com/camilamacedo86)<br><sub>Camila Macedo</sub> | **819** | ▄▇▄█▂▂▂▂▂▂▂▃ |
 | 2 | <a href="https://github.com/ripienaar"><img src="https://avatars.githubusercontent.com/u/82342?s=48" width="24" height="24" alt=""></a> [ripienaar](https://github.com/ripienaar)<br><sub>R.I.Pienaar</sub> | **428** | ▃▄▄▄▄▃▃▄▆▄█▃ |

@@ -4,9 +4,9 @@
 
 8 of the 18 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/appcypher"><img src="https://avatars.githubusercontent.com/u/20358651?s=48" width="24" height="24" alt=""></a> [appcypher](https://github.com/appcypher)<br><sub>Stephen Akinyemi</sub> | **884** | 2,292 | 72d | -1% | 129 | 831 | 4 <sub>0.4%</sub> | ▃▅▂▃▂▅▄▄▄▃█▅ |
 | 2 | <a href="https://github.com/Wealthometer"><img src="https://avatars.githubusercontent.com/u/184154682?s=48" width="24" height="24" alt=""></a> [Wealthometer](https://github.com/Wealthometer)<br><sub>Wealth Hajoh</sub> | **877** | 154,354 | 365+d | +11% | 4,900 | 350 | 15 | ▂▂▁▂▂▃▁▁▇▃▅█ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/oyeyemmy123"><img src="https://avatars.githubusercontent.com/u/39464704?s=48" width="24" height="24" alt=""></a> [oyeyemmy123](https://github.com/oyeyemmy123)<br><sub>OYEYEMI OLUWO</sub> | **85** | 0 | 0d | 0% | 0 | 445 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/Scute12"><img src="https://avatars.githubusercontent.com/u/78453778?s=48" width="24" height="24" alt=""></a> [Scute12](https://github.com/Scute12)<br><sub>Sarah Daniel Nirat</sub> | **84** | 0 | 0d | 0% | 0 | 421 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/kromate"><img src="https://avatars.githubusercontent.com/u/52849936?s=48" width="24" height="24" alt=""></a> [kromate](https://github.com/kromate)<br><sub>Anthony Akpan</sub> | **1,520 <sub>53.6%</sub>** | ▂▂▂▂▂▂▂▂▃█▅▂ |
 | 2 | <a href="https://github.com/dohoudaniel"><img src="https://avatars.githubusercontent.com/u/106144737?s=48" width="24" height="24" alt=""></a> [dohoudaniel](https://github.com/dohoudaniel)<br><sub>Daniel Favour Dohou</sub> | **337 <sub>42.9%</sub>** | ▂▂▂▂▂▃▂▂▃▃▃█ |
@@ -159,9 +159,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Wealthometer"><img src="https://avatars.githubusercontent.com/u/184154682?s=48" width="24" height="24" alt=""></a> [Wealthometer](https://github.com/Wealthometer)<br><sub>Wealth Hajoh</sub> | **365+d** | ▂▂▁▂▂▃▁▁▇▃▅█ |
 | 2 | <a href="https://github.com/aniebietafia"><img src="https://avatars.githubusercontent.com/u/54312052?s=48" width="24" height="24" alt=""></a> [aniebietafia](https://github.com/aniebietafia)<br><sub>Aniebiet Afia</sub> | **280d** | ▂▂▄▃▅█▃▃▄▃▃▃ |
@@ -191,9 +191,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/abdulboyprogramming-arch"><img src="https://avatars.githubusercontent.com/u/227305340?s=48" width="24" height="24" alt=""></a> [abdulboyprogramming-arch](https://github.com/abdulboyprogramming-arch)<br><sub>Abdulrahman Adeeyo</sub> | **+138%** | ▁▁▁▂█▃▂▁▃▆▅▁ |
 | 2 | <a href="https://github.com/Resolutefemi"><img src="https://avatars.githubusercontent.com/u/198766034?s=48" width="24" height="24" alt=""></a> [Resolutefemi](https://github.com/Resolutefemi)<br><sub>Ariyo Oluwafemi</sub> | **+62%** | ▁▁▁▁▃▂▃▁█▅▃▃ |
@@ -217,9 +217,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Wealthometer"><img src="https://avatars.githubusercontent.com/u/184154682?s=48" width="24" height="24" alt=""></a> [Wealthometer](https://github.com/Wealthometer)<br><sub>Wealth Hajoh</sub> | **4,900** | ▂▂▁▂▂▃▁▁▇▃▅█ |
 | 2 | <a href="https://github.com/adelowo"><img src="https://avatars.githubusercontent.com/u/12677701?s=48" width="24" height="24" alt=""></a> [adelowo](https://github.com/adelowo)<br><sub>Lanre Adelowo</sub> | **576** | ▆█▆▅▃▃▃▄▄▄▆▆ |
@@ -285,7 +285,7 @@
 
 <details><summary>Lagos (41)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/appcypher"><img src="https://avatars.githubusercontent.com/u/20358651?s=48" width="24" height="24" alt=""></a> [appcypher](https://github.com/appcypher)<br><sub>Stephen Akinyemi</sub> | **884** | ▃▅▂▃▂▅▄▄▄▃█▅ |
 | 2 | <a href="https://github.com/adelowo"><img src="https://avatars.githubusercontent.com/u/12677701?s=48" width="24" height="24" alt=""></a> [adelowo](https://github.com/adelowo)<br><sub>Lanre Adelowo</sub> | **841** | ▆█▆▅▃▃▃▄▄▄▆▆ |

@@ -4,9 +4,9 @@
 
 14 of the 17 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/tim-smart"><img src="https://avatars.githubusercontent.com/u/40680?s=48" width="24" height="24" alt=""></a> [tim-smart](https://github.com/tim-smart)<br><sub>Tim</sub> | **912** | 9,373 | 1d | -3% | 753 | 912 | 782 <sub>7.1%</sub> | ▂▅▅▃▂▂▂▅▆█▄▁ |
 | 2 | <a href="https://github.com/ndbroadbent"><img src="https://avatars.githubusercontent.com/u/139536?s=48" width="24" height="24" alt=""></a> [ndbroadbent](https://github.com/ndbroadbent)<br><sub>Nathan Broadbent</sub> | **899** | 14,593 | 103d | +154% | 6 | 359 | 368 <sub>3.5%</sub> | ▁▁▁▁▁▁▁▁▁▃▄█ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/your-ai-solution"><img src="https://avatars.githubusercontent.com/u/192407107?s=48" width="24" height="24" alt=""></a> [your-ai-solution](https://github.com/your-ai-solution)<br><sub>Dr. Ding Ning</sub> | **111** | 0 | 0d | 0% | 0 | 371 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/shohil-kishore"><img src="https://avatars.githubusercontent.com/u/33049612?s=48" width="24" height="24" alt=""></a> [shohil-kishore](https://github.com/shohil-kishore)<br><sub>Shohil Kishore</sub> | **102** | 0 | 0d | 0% | 0 | 371 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ryanbr"><img src="https://avatars.githubusercontent.com/u/1659004?s=48" width="24" height="24" alt=""></a> [ryanbr](https://github.com/ryanbr)<br><sub>Fanboynz</sub> | **3,703 <sub>3%</sub>** | ▄▆▅▆▄▅▅▄▆▅█▇ |
 | 2 | <a href="https://github.com/passcod"><img src="https://avatars.githubusercontent.com/u/155787?s=48" width="24" height="24" alt=""></a> [passcod](https://github.com/passcod)<br><sub>Félix Saparelli</sub> | **1,644 <sub>16.4%</sub>** | ▁▃▃▄▄▅▄▄▆▅██ |
@@ -164,9 +164,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ryanbr"><img src="https://avatars.githubusercontent.com/u/1659004?s=48" width="24" height="24" alt=""></a> [ryanbr](https://github.com/ryanbr)<br><sub>Fanboynz</sub> | **365+d** | ▄▆▅▆▄▅▅▄▆▅█▇ |
 | 2 | <a href="https://github.com/jwulf"><img src="https://avatars.githubusercontent.com/u/406975?s=48" width="24" height="24" alt=""></a> [jwulf](https://github.com/jwulf)<br><sub>Josh Wulf</sub> | **365+d** | ▁▁▁▂▂▂▂▃▂▂▄█ |
@@ -196,9 +196,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/oieduardorabelo"><img src="https://avatars.githubusercontent.com/u/829902?s=48" width="24" height="24" alt=""></a> [oieduardorabelo](https://github.com/oieduardorabelo)<br><sub>Eduardo Rabelo</sub> | **+282%** | ▁▁▁▁▂▁▁▂▁▂▄█ |
 | 2 | <a href="https://github.com/RichardLitt"><img src="https://avatars.githubusercontent.com/u/910753?s=48" width="24" height="24" alt=""></a> [RichardLitt](https://github.com/RichardLitt)<br><sub>Richard Littauer</sub> | **+273%** | ▁▂▂▄▅▆▂▂▁█▆▁ |
@@ -227,9 +227,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jesserockz"><img src="https://avatars.githubusercontent.com/u/3060199?s=48" width="24" height="24" alt=""></a> [jesserockz](https://github.com/jesserockz)<br><sub>Jesse Hills</sub> | **1,292** | ▁▂▃▆▅▆▅▄▆▅█▂ |
 | 2 | <a href="https://github.com/jwulf"><img src="https://avatars.githubusercontent.com/u/406975?s=48" width="24" height="24" alt=""></a> [jwulf](https://github.com/jwulf)<br><sub>Josh Wulf</sub> | **1,162** | ▁▁▁▂▂▂▂▃▂▂▄█ |
@@ -295,7 +295,7 @@
 
 <details><summary>Auckland (31)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/alanrsoares"><img src="https://avatars.githubusercontent.com/u/273334?s=48" width="24" height="24" alt=""></a> [alanrsoares](https://github.com/alanrsoares)<br><sub>Alan</sub> | **859** | ▂▃▂▂▃▆▄▃▅▄▄█ |
 | 2 | <a href="https://github.com/odow"><img src="https://avatars.githubusercontent.com/u/8177701?s=48" width="24" height="24" alt=""></a> [odow](https://github.com/odow)<br><sub>Oscar Dowson</sub> | **854** | ▄▆▆▇▅▄▆▅█▆▄▂ |
@@ -327,7 +327,7 @@
 
 <details><summary>Wellington (23)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jesserockz"><img src="https://avatars.githubusercontent.com/u/3060199?s=48" width="24" height="24" alt=""></a> [jesserockz](https://github.com/jesserockz)<br><sub>Jesse Hills</sub> | **870** | ▁▂▃▆▅▆▅▄▆▅█▂ |
 | 2 | <a href="https://github.com/pH-7"><img src="https://avatars.githubusercontent.com/u/1325411?s=48" width="24" height="24" alt=""></a> [pH-7](https://github.com/pH-7)<br><sub>♚ Pierre-Henry♛ - pH⑦</sub> | **835** | ▁▁▁▄▃▃█▇█▁▄▄ |
@@ -357,7 +357,7 @@
 
 <details><summary>Christchurch (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/benhoyt"><img src="https://avatars.githubusercontent.com/u/999033?s=48" width="24" height="24" alt=""></a> [benhoyt](https://github.com/benhoyt)<br><sub>Ben Hoyt</sub> | **801** | ▃▃▂▃▂▃▃█▃▁▃▅ |
 | 2 | <a href="https://github.com/Arachnid"><img src="https://avatars.githubusercontent.com/u/17865?s=48" width="24" height="24" alt=""></a> [Arachnid](https://github.com/Arachnid)<br><sub>Nick Johnson</sub> | **797** | ▁▁▁▁▂▂█▃▃▂▄▇ |
@@ -367,7 +367,7 @@
 
 <details><summary>Hamilton (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/lukemurraynz"><img src="https://avatars.githubusercontent.com/u/24467442?s=48" width="24" height="24" alt=""></a> [lukemurraynz](https://github.com/lukemurraynz)<br><sub>Luke Murray</sub> | **777** | ▂▂▃▂▂▃█▅▃▂▂▂ |
 | 2 | <a href="https://github.com/Tyler-Barham"><img src="https://avatars.githubusercontent.com/u/20099987?s=48" width="24" height="24" alt=""></a> [Tyler-Barham](https://github.com/Tyler-Barham)<br><sub>Tyler Barham</sub> | **362** | ▂▇▅█▂▂▁▃▃▂▂▁ |

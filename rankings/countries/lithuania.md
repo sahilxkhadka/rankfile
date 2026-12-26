@@ -4,9 +4,9 @@
 
 8 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/kibertoad"><img src="https://avatars.githubusercontent.com/u/1847934?s=48" width="24" height="24" alt=""></a> [kibertoad](https://github.com/kibertoad)<br><sub>Igor Savin</sub> | **895** | 33,781 | 110d | 0% | 344 | 398 | 1,677 <sub>7%</sub> | ▁▁▁▁▁▂▃▂▃▆▆█ |
 | 2 | <a href="https://github.com/Nedomas"><img src="https://avatars.githubusercontent.com/u/1877286?s=48" width="24" height="24" alt=""></a> [Nedomas](https://github.com/Nedomas)<br><sub>Domas Bitvinskas</sub> | **888** | 11,170 | 37d | -5% | 0 | 207 | 745 <sub>5.1%</sub> | ▁▁▁▁▂▃▆▃▃▅▄█ |
@@ -111,9 +111,9 @@
 | 101 | <a href="https://github.com/Marius-K"><img src="https://avatars.githubusercontent.com/u/35399830?s=48" width="24" height="24" alt=""></a> [Marius-K](https://github.com/Marius-K)<br><sub>Marius Kasparavičius</sub> | **105** | 0 | 0d | +44% | 0 | 73 | · | ▁▁▂█▄▃▁▁▁▁▇▁ |
 | 102 | <a href="https://github.com/atvirasvilnius"><img src="https://avatars.githubusercontent.com/u/12123428?s=48" width="24" height="24" alt=""></a> [atvirasvilnius](https://github.com/atvirasvilnius)<br><sub>Atviras Vilnius</sub> | **85** | 1 | 0d | 0% | 0 | 108 | · | ▁▁▁█▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -147,9 +147,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/kibertoad"><img src="https://avatars.githubusercontent.com/u/1847934?s=48" width="24" height="24" alt=""></a> [kibertoad](https://github.com/kibertoad)<br><sub>Igor Savin</sub> | **1,677 <sub>7%</sub>** | ▁▁▁▁▁▂▃▂▃▆▆█ |
 | 2 | <a href="https://github.com/bring-shrubbery"><img src="https://avatars.githubusercontent.com/u/29360707?s=48" width="24" height="24" alt=""></a> [bring-shrubbery](https://github.com/bring-shrubbery)<br><sub>Antoni Silvestrovič</sub> | **1,234 <sub>79.5%</sub>** | ▁▃▄▄▃▅▄▅▅▇█▆ |
@@ -162,9 +162,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/kibertoad"><img src="https://avatars.githubusercontent.com/u/1847934?s=48" width="24" height="24" alt=""></a> [kibertoad](https://github.com/kibertoad)<br><sub>Igor Savin</sub> | **110d** | ▁▁▁▁▁▂▃▂▃▆▆█ |
 | 2 | <a href="https://github.com/spajus"><img src="https://avatars.githubusercontent.com/u/70706?s=48" width="24" height="24" alt=""></a> [spajus](https://github.com/spajus) | **110d** | ▂▂▂▂▂▃▂▂▃▅▆█ |
@@ -194,9 +194,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/aurimasniekis"><img src="https://avatars.githubusercontent.com/u/15481?s=48" width="24" height="24" alt=""></a> [aurimasniekis](https://github.com/aurimasniekis)<br><sub>Aurimas Niekis</sub> | **+312%** | ▁▁▁▁▁▂▁▁▁█▄▃ |
 | 2 | <a href="https://github.com/TheJustas228"><img src="https://avatars.githubusercontent.com/u/59165658?s=48" width="24" height="24" alt=""></a> [TheJustas228](https://github.com/TheJustas228)<br><sub>Justas</sub> | **+213%** | ▁▂▂▂▂▁▁▁▂▂█▂ |
@@ -222,9 +222,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/LukasTy"><img src="https://avatars.githubusercontent.com/u/4941090?s=48" width="24" height="24" alt=""></a> [LukasTy](https://github.com/LukasTy)<br><sub>Lukas Tyla</sub> | **850** | ▂▂▂▄▄▄▄▄▃▅█▅ |
 | 2 | <a href="https://github.com/mjudeikis"><img src="https://avatars.githubusercontent.com/u/3225744?s=48" width="24" height="24" alt=""></a> [mjudeikis](https://github.com/mjudeikis)<br><sub>Mangirdas Judeikis</sub> | **752** | ▂▃▃▃▃▆▄▄▆▃██ |
@@ -290,7 +290,7 @@
 
 <details><summary>Vilnius (52)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/kibertoad"><img src="https://avatars.githubusercontent.com/u/1847934?s=48" width="24" height="24" alt=""></a> [kibertoad](https://github.com/kibertoad)<br><sub>Igor Savin</sub> | **895** | ▁▁▁▁▁▂▃▂▃▆▆█ |
 | 2 | <a href="https://github.com/savonarola"><img src="https://avatars.githubusercontent.com/u/4236?s=48" width="24" height="24" alt=""></a> [savonarola](https://github.com/savonarola)<br><sub>Ilia Averianov</sub> | **808** | ▅█▂▃▄▇▃▃▃▂▄▄ |
@@ -322,7 +322,7 @@
 
 <details><summary>Kaunas (9)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mkobuolys"><img src="https://avatars.githubusercontent.com/u/17415795?s=48" width="24" height="24" alt=""></a> [mkobuolys](https://github.com/mkobuolys)<br><sub>Mangirdas Kazlauskas</sub> | **720** | ▂▄▃▃▂▂▃▅▆▃█▇ |
 | 2 | <a href="https://github.com/GiedriusS"><img src="https://avatars.githubusercontent.com/u/2377233?s=48" width="24" height="24" alt=""></a> [GiedriusS](https://github.com/GiedriusS)<br><sub>Giedrius Statkevičius</sub> | **715** | ▄▆▅▂▂▃▅▅▄▆▆█ |

@@ -25,5 +25,4 @@ The place names in `config/countries.json` started from the location presets of
 > OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 > SOFTWARE.
 
-Country names, codes and coordinates come from [world-countries](https://github.com/mledoze/countries)
-(ODbL 1.0), and land shapes from [world-atlas](https://github.com/topojson/world-atlas) (ISC, Natural Earth data).
+Country names and codes come from [world-countries](https://github.com/mledoze/countries) (ODbL 1.0).

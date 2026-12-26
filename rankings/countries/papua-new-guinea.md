@@ -4,9 +4,9 @@
 
 3 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/n30dyn4m1c"><img src="https://avatars.githubusercontent.com/u/29080183?s=48" width="24" height="24" alt=""></a> [n30dyn4m1c](https://github.com/n30dyn4m1c)<br><sub>Neo Malesa</sub> | **756** | 2,435 | 227d | -8% | 0 | 25 | 426 <sub>20.9%</sub> | ▁▂▂▂▂▂▂█▅▃▃▅ |
 | 2 | <a href="https://github.com/myitsolutionspg"><img src="https://avatars.githubusercontent.com/u/228201899?s=48" width="24" height="24" alt=""></a> [myitsolutionspg](https://github.com/myitsolutionspg)<br><sub>Melky Warinak</sub> | **668** | 3,299 | 244d | -64% | 19 | 2 | 0 | ▁▁▄▁█▆▅▇▄▂▂▂ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/tuwokHowardii"><img src="https://avatars.githubusercontent.com/u/34435371?s=48" width="24" height="24" alt=""></a> [tuwokHowardii](https://github.com/tuwokHowardii)<br><sub>Howard Numan</sub> | **15** | 0 | 0d | 0% | 0 | 2 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/valentinesmaven"><img src="https://avatars.githubusercontent.com/u/75957333?s=48" width="24" height="24" alt=""></a> [valentinesmaven](https://github.com/valentinesmaven)<br><sub>Valentine Cherake</sub> | **15** | 0 | 0d | 0% | 0 | 2 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/n30dyn4m1c"><img src="https://avatars.githubusercontent.com/u/29080183?s=48" width="24" height="24" alt=""></a> [n30dyn4m1c](https://github.com/n30dyn4m1c)<br><sub>Neo Malesa</sub> | **426 <sub>20.9%</sub>** | ▁▂▂▂▂▂▂█▅▃▃▅ |
 | 2 | <a href="https://github.com/jm0535"><img src="https://avatars.githubusercontent.com/u/11036831?s=48" width="24" height="24" alt=""></a> [jm0535](https://github.com/jm0535)<br><sub>Jimmy Moses</sub> | **185 <sub>25.3%</sub>** | ▅▃▁▁▂▆▆▂█▂▂▂ |
@@ -155,9 +155,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/myitsolutionspg"><img src="https://avatars.githubusercontent.com/u/228201899?s=48" width="24" height="24" alt=""></a> [myitsolutionspg](https://github.com/myitsolutionspg)<br><sub>Melky Warinak</sub> | **244d** | ▁▁▄▁█▆▅▇▄▂▂▂ |
 | 2 | <a href="https://github.com/n30dyn4m1c"><img src="https://avatars.githubusercontent.com/u/29080183?s=48" width="24" height="24" alt=""></a> [n30dyn4m1c](https://github.com/n30dyn4m1c)<br><sub>Neo Malesa</sub> | **227d** | ▁▂▂▂▂▂▂█▅▃▃▅ |
@@ -170,9 +170,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Amesi"><img src="https://avatars.githubusercontent.com/u/51464486?s=48" width="24" height="24" alt=""></a> [Amesi](https://github.com/Amesi)<br><sub>Victor Temokang</sub> | **+107%** | ▁▁▁▁▁▂▃▃▁██▄ |
 | 2 | <a href="https://github.com/Emmanue707"><img src="https://avatars.githubusercontent.com/u/71161820?s=48" width="24" height="24" alt=""></a> [Emmanue707](https://github.com/Emmanue707)<br><sub>Emmanuel Kokele</sub> | **+60%** | ▁█▃▁▁▁▁▁▂▂▂▄ |
@@ -180,9 +180,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/EzraMulaga"><img src="https://avatars.githubusercontent.com/u/140321627?s=48" width="24" height="24" alt=""></a> [EzraMulaga](https://github.com/EzraMulaga)<br><sub>Ezra Mulaga</sub> | **24** | ▄█▃▂▁▃▁▁▂▁▁▁ |
 | 2 | <a href="https://github.com/myitsolutionspg"><img src="https://avatars.githubusercontent.com/u/228201899?s=48" width="24" height="24" alt=""></a> [myitsolutionspg](https://github.com/myitsolutionspg)<br><sub>Melky Warinak</sub> | **19** | ▁▁▄▁█▆▅▇▄▂▂▂ |
@@ -227,7 +227,7 @@
 
 <details><summary>Port Moresby (45)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/n30dyn4m1c"><img src="https://avatars.githubusercontent.com/u/29080183?s=48" width="24" height="24" alt=""></a> [n30dyn4m1c](https://github.com/n30dyn4m1c)<br><sub>Neo Malesa</sub> | **756** | ▁▂▂▂▂▂▂█▅▃▃▅ |
 | 2 | <a href="https://github.com/myitsolutionspg"><img src="https://avatars.githubusercontent.com/u/228201899?s=48" width="24" height="24" alt=""></a> [myitsolutionspg](https://github.com/myitsolutionspg)<br><sub>Melky Warinak</sub> | **668** | ▁▁▄▁█▆▅▇▄▂▂▂ |
@@ -259,7 +259,7 @@
 
 <details><summary>Lae (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jangap411"><img src="https://avatars.githubusercontent.com/u/77943305?s=48" width="24" height="24" alt=""></a> [jangap411](https://github.com/jangap411)<br><sub>JANGAP411</sub> | **257** | ▁▁▁█▃▂▂▅▂▁▁▁ |
 | 2 | <a href="https://github.com/JHEK675"><img src="https://avatars.githubusercontent.com/u/230714184?s=48" width="24" height="24" alt=""></a> [JHEK675](https://github.com/JHEK675)<br><sub>Hosea Wartabar Kolis</sub> | **219** | ▂██▄▁▁▁▁▁▁▁▁ |

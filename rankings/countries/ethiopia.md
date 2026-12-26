@@ -4,9 +4,9 @@
 
 5 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/vernu"><img src="https://avatars.githubusercontent.com/u/7479824?s=48" width="24" height="24" alt=""></a> [vernu](https://github.com/vernu) | **804** | 2,899 | 27d | +9% | 32 | 156 | 2,170 <sub>58.7%</sub> | ▁▁▂▁▁▁▂▂▃▃██ |
 | 2 | <a href="https://github.com/yared2124"><img src="https://avatars.githubusercontent.com/u/219840869?s=48" width="24" height="24" alt=""></a> [yared2124](https://github.com/yared2124)<br><sub>yared aregayehu</sub> | **798** | 2,907 | 13d | -27% | 37 | 564 | 0 | ▁▂▂▄▃▂██▆▆▃▄ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/ethiopique"><img src="https://avatars.githubusercontent.com/u/115791260?s=48" width="24" height="24" alt=""></a> [ethiopique](https://github.com/ethiopique)<br><sub>techdude</sub> | **89** | 0 | 0d | 0% | 0 | 251 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/abuti"><img src="https://avatars.githubusercontent.com/u/10364012?s=48" width="24" height="24" alt=""></a> [abuti](https://github.com/abuti)<br><sub>Besufekad Negussie Gebregziabher</sub> | **79** | 0 | 0d | 0% | 0 | 138 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/vernu"><img src="https://avatars.githubusercontent.com/u/7479824?s=48" width="24" height="24" alt=""></a> [vernu](https://github.com/vernu) | **2,170 <sub>58.7%</sub>** | ▁▁▂▁▁▁▂▂▃▃██ |
 | 2 | <a href="https://github.com/dagmawibabi"><img src="https://avatars.githubusercontent.com/u/44819176?s=48" width="24" height="24" alt=""></a> [dagmawibabi](https://github.com/dagmawibabi)<br><sub>Dagmawi Babi</sub> | **88 <sub>23.2%</sub>** | ▂▂▂▃▃▆▄▃▃▄██ |
@@ -157,9 +157,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Micky373"><img src="https://avatars.githubusercontent.com/u/59280162?s=48" width="24" height="24" alt=""></a> [Micky373](https://github.com/Micky373)<br><sub>Michael Tamirie</sub> | **365+d** | ▇█▇█▆▅▃▃▃▃▃▂ |
 | 2 | <a href="https://github.com/bonatolasa"><img src="https://avatars.githubusercontent.com/u/146835715?s=48" width="24" height="24" alt=""></a> [bonatolasa](https://github.com/bonatolasa)<br><sub>BonaTolasa</sub> | **94d** | ▆▃▆▅█▄▁▂▃▅▅▃ |
@@ -189,9 +189,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/BinaDev29"><img src="https://avatars.githubusercontent.com/u/201996932?s=48" width="24" height="24" alt=""></a> [BinaDev29](https://github.com/BinaDev29)<br><sub>꧁༒☬ᶜᴿᴬᶻᵞkíllє®™r☬༒꧂</sub> | **+390%** | ▁▁▂▁▁▁▁▁▄█▄▅ |
 | 2 | <a href="https://github.com/hgusweldeyowhanes"><img src="https://avatars.githubusercontent.com/u/158445585?s=48" width="24" height="24" alt=""></a> [hgusweldeyowhanes](https://github.com/hgusweldeyowhanes)<br><sub>Hgus </sub> | **+254%** | ▁▁▁▁▁▁▁▁▃▃▄█ |
@@ -217,9 +217,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/yared2124"><img src="https://avatars.githubusercontent.com/u/219840869?s=48" width="24" height="24" alt=""></a> [yared2124](https://github.com/yared2124)<br><sub>yared aregayehu</sub> | **37** | ▁▂▂▄▃▂██▆▆▃▄ |
 | 2 | <a href="https://github.com/yofabr"><img src="https://avatars.githubusercontent.com/u/169093816?s=48" width="24" height="24" alt=""></a> [yofabr](https://github.com/yofabr)<br><sub>Yoftahe Abraham</sub> | **37** | ▄▃█▇▅▆▅▂▄█▃▂ |
@@ -280,7 +280,7 @@
 
 <details><summary>Addis Ababa (65)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/vernu"><img src="https://avatars.githubusercontent.com/u/7479824?s=48" width="24" height="24" alt=""></a> [vernu](https://github.com/vernu) | **804** | ▁▁▂▁▁▁▂▂▃▃██ |
 | 2 | <a href="https://github.com/TadesseAsrie"><img src="https://avatars.githubusercontent.com/u/223765537?s=48" width="24" height="24" alt=""></a> [TadesseAsrie](https://github.com/TadesseAsrie)<br><sub>Tadesse Asrie</sub> | **794** | ▁▂▁▁▂█▃▄▃▄▃▁ |
@@ -312,7 +312,7 @@
 
 <details><summary>Adama (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/dawitlabs"><img src="https://avatars.githubusercontent.com/u/144016968?s=48" width="24" height="24" alt=""></a> [dawitlabs](https://github.com/dawitlabs)<br><sub>Dawit Worku</sub> | **627** | ▁▁▁▁▁▁▁▁▁▂▃█ |
 | 2 | <a href="https://github.com/natanmuletahunde"><img src="https://avatars.githubusercontent.com/u/144028875?s=48" width="24" height="24" alt=""></a> [natanmuletahunde](https://github.com/natanmuletahunde)<br><sub>ruthhabitamu</sub> | **455** | ▄▄▄▃▁▁▅█▃▂▁▁ |

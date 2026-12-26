@@ -4,9 +4,9 @@
 
 7 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/midsonlajeanty"><img src="https://avatars.githubusercontent.com/u/63215721?s=48" width="24" height="24" alt=""></a> [midsonlajeanty](https://github.com/midsonlajeanty)<br><sub>Louis Midson Lajeanty</sub> | **715** | 2,434 | 3d | +5% | 2 | 40 | 19 <sub>1%</sub> | ▁▁▁▁▁▂▂▂▅▆█▄ |
 | 2 | <a href="https://github.com/jecode93"><img src="https://avatars.githubusercontent.com/u/45808742?s=48" width="24" height="24" alt=""></a> [jecode93](https://github.com/jecode93)<br><sub>Jean Emmanuel Cadet</sub> | **714** | 452 | 365+d | -1% | 218 | 28 | 0 | ▄█▄▇▆▇▆▆▅▅▇▆ |
@@ -107,9 +107,9 @@
 | 97 | <a href="https://github.com/fabricemarcelin"><img src="https://avatars.githubusercontent.com/u/3242497?s=48" width="24" height="24" alt=""></a> [fabricemarcelin](https://github.com/fabricemarcelin)<br><sub>Fabrice Marcelin</sub> | **29** | 0 | 0d | 0% | 0 | 7 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 98 | <a href="https://github.com/LoyCassin"><img src="https://avatars.githubusercontent.com/u/25519348?s=48" width="24" height="24" alt=""></a> [LoyCassin](https://github.com/LoyCassin)<br><sub>Estefania Bode</sub> | **29** | 0 | 0d | 0% | 0 | 7 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -143,9 +143,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/bendy2509"><img src="https://avatars.githubusercontent.com/u/135654002?s=48" width="24" height="24" alt=""></a> [bendy2509](https://github.com/bendy2509)<br><sub>Bendy SERVILUS</sub> | **81 <sub>35.1%</sub>** | ▄▂▂▄▂▁▄▄▃▆█▅ |
 | 2 | <a href="https://github.com/jsbeaudry"><img src="https://avatars.githubusercontent.com/u/44278705?s=48" width="24" height="24" alt=""></a> [jsbeaudry](https://github.com/jsbeaudry)<br><sub>Beaudry Jean Sauvenel</sub> | **60 <sub>50.4%</sub>** | ▂▅▄▇▄█▆▄▄▃▃▄ |
@@ -157,9 +157,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jecode93"><img src="https://avatars.githubusercontent.com/u/45808742?s=48" width="24" height="24" alt=""></a> [jecode93](https://github.com/jecode93)<br><sub>Jean Emmanuel Cadet</sub> | **365+d** | ▄█▄▇▆▇▆▆▅▅▇▆ |
 | 2 | <a href="https://github.com/jkenley"><img src="https://avatars.githubusercontent.com/u/8725648?s=48" width="24" height="24" alt=""></a> [jkenley](https://github.com/jkenley)<br><sub>Kenley Jean</sub> | **57d** | ▂▁▂▅▅█▆▂▄▃▇▄ |
@@ -182,9 +182,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/deldesir"><img src="https://avatars.githubusercontent.com/u/16546989?s=48" width="24" height="24" alt=""></a> [deldesir](https://github.com/deldesir)<br><sub>Blondel Mondesir</sub> | **+131%** | ▁▁▁▁▁▁▂▁▁▂▅█ |
 | 2 | <a href="https://github.com/bendy2509"><img src="https://avatars.githubusercontent.com/u/135654002?s=48" width="24" height="24" alt=""></a> [bendy2509](https://github.com/bendy2509)<br><sub>Bendy SERVILUS</sub> | **+70%** | ▄▂▂▄▂▁▄▄▃▆█▅ |
@@ -198,9 +198,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jecode93"><img src="https://avatars.githubusercontent.com/u/45808742?s=48" width="24" height="24" alt=""></a> [jecode93](https://github.com/jecode93)<br><sub>Jean Emmanuel Cadet</sub> | **218** | ▄█▄▇▆▇▆▆▅▅▇▆ |
 | 2 | <a href="https://github.com/deldesir"><img src="https://avatars.githubusercontent.com/u/16546989?s=48" width="24" height="24" alt=""></a> [deldesir](https://github.com/deldesir)<br><sub>Blondel Mondesir</sub> | **16** | ▁▁▁▁▁▁▂▁▁▂▅█ |
@@ -245,7 +245,7 @@
 
 <details><summary>Port-Au-Prince (25)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/didierganthier"><img src="https://avatars.githubusercontent.com/u/45739963?s=48" width="24" height="24" alt=""></a> [didierganthier](https://github.com/didierganthier)<br><sub>Didier Peran Ganthier</sub> | **611** | ▃▄▃▃▂▃▅▄▄▃▃█ |
 | 2 | <a href="https://github.com/jsbeaudry"><img src="https://avatars.githubusercontent.com/u/44278705?s=48" width="24" height="24" alt=""></a> [jsbeaudry](https://github.com/jsbeaudry)<br><sub>Beaudry Jean Sauvenel</sub> | **547** | ▂▅▄▇▄█▆▄▄▃▃▄ |
@@ -277,7 +277,7 @@
 
 <details><summary>Petion-Ville (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/clarensromeus"><img src="https://avatars.githubusercontent.com/u/108362048?s=48" width="24" height="24" alt=""></a> [clarensromeus](https://github.com/clarensromeus)<br><sub>Romeus Clarens</sub> | **233** | ▅█▃▃▁▃▂▂▁▁▁▁ |
 | 2 | <a href="https://github.com/kervensorima"><img src="https://avatars.githubusercontent.com/u/79113891?s=48" width="24" height="24" alt=""></a> [kervensorima](https://github.com/kervensorima)<br><sub>&#64;kervens</sub> | **153** | ▁▁▁▁▁▁▂▁▁█▃▁ |

@@ -4,9 +4,9 @@
 
 6 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/lalinsky"><img src="https://avatars.githubusercontent.com/u/220839?s=48" width="24" height="24" alt=""></a> [lalinsky](https://github.com/lalinsky)<br><sub>Lukáš Lalinský</sub> | **877** | 4,402 | 1d | +10% | 34 | 392 | 4 <sub>0.1%</sub> | ▃▅▂▂▂█▅▇▅▆▇▄ |
 | 2 | <a href="https://github.com/mrshu"><img src="https://avatars.githubusercontent.com/u/461491?s=48" width="24" height="24" alt=""></a> [mrshu](https://github.com/mrshu)<br><sub>Marek Šuppa</sub> | **849** | 4,731 | 359d | 0% | 119 | 203 | 6 <sub>0.1%</sub> | ▂▂▂▅▃▄▄▃██▆▄ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/z4palovac1"><img src="https://avatars.githubusercontent.com/u/207080217?s=48" width="24" height="24" alt=""></a> [z4palovac1](https://github.com/z4palovac1)<br><sub>Dante Basilio</sub> | **70** | 0 | 0d | 0% | 0 | 158 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/craigp-execsearch"><img src="https://avatars.githubusercontent.com/u/82937585?s=48" width="24" height="24" alt=""></a> [craigp-execsearch](https://github.com/craigp-execsearch)<br><sub>Craig Pearman - ExecSearch&#58; Technology and Quant roles</sub> | **64** | 0 | 0d | 0% | 0 | 97 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/michaltakac"><img src="https://avatars.githubusercontent.com/u/6513576?s=48" width="24" height="24" alt=""></a> [michaltakac](https://github.com/michaltakac)<br><sub>Michal Takac</sub> | **279 <sub>22.1%</sub>** | ▁▁▁▁▁▁▁▁▁▄▆█ |
 | 2 | <a href="https://github.com/tkislan"><img src="https://avatars.githubusercontent.com/u/5370798?s=48" width="24" height="24" alt=""></a> [tkislan](https://github.com/tkislan)<br><sub>Tomas Kislan</sub> | **162 <sub>33.3%</sub>** | ▂▄▃▃▃▄▃▄▄▆▆█ |
@@ -158,9 +158,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mireq"><img src="https://avatars.githubusercontent.com/u/33599?s=48" width="24" height="24" alt=""></a> [mireq](https://github.com/mireq)<br><sub>Miroslav Bendík</sub> | **365+d** | ▂▂▂▂▂▂▂▃▂▂▂█ |
 | 2 | <a href="https://github.com/mrshu"><img src="https://avatars.githubusercontent.com/u/461491?s=48" width="24" height="24" alt=""></a> [mrshu](https://github.com/mrshu)<br><sub>Marek Šuppa</sub> | **359d** | ▂▂▂▅▃▄▄▃██▆▄ |
@@ -190,9 +190,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/michalkvasnicak"><img src="https://avatars.githubusercontent.com/u/174716?s=48" width="24" height="24" alt=""></a> [michalkvasnicak](https://github.com/michalkvasnicak)<br><sub>Michal Kvasničák</sub> | **+102%** | ▂▆▃▂▄▂▃▄▄▅█▄ |
 | 2 | <a href="https://github.com/xhyrom"><img src="https://avatars.githubusercontent.com/u/56601352?s=48" width="24" height="24" alt=""></a> [xhyrom](https://github.com/xhyrom)<br><sub>Jozef Steinhübl</sub> | **+101%** | ▃▄▃▅▂▂▂▂▁▂▂█ |
@@ -219,9 +219,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/misohu"><img src="https://avatars.githubusercontent.com/u/17260453?s=48" width="24" height="24" alt=""></a> [misohu](https://github.com/misohu)<br><sub>Michal Hucko</sub> | **272** | ▇█▃▅▃▄▄▂▃▄▄▂ |
 | 2 | <a href="https://github.com/tkislan"><img src="https://avatars.githubusercontent.com/u/5370798?s=48" width="24" height="24" alt=""></a> [tkislan](https://github.com/tkislan)<br><sub>Tomas Kislan</sub> | **183** | ▂▄▃▃▃▄▃▄▄▆▆█ |
@@ -287,7 +287,7 @@
 
 <details><summary>Bratislava (29)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ChmaraX"><img src="https://avatars.githubusercontent.com/u/32128755?s=48" width="24" height="24" alt=""></a> [ChmaraX](https://github.com/ChmaraX)<br><sub>Adam Chmara</sub> | **824** | ▁▃▃▄▅▃▅▆▇▃█▄ |
 | 2 | <a href="https://github.com/misohu"><img src="https://avatars.githubusercontent.com/u/17260453?s=48" width="24" height="24" alt=""></a> [misohu](https://github.com/misohu)<br><sub>Michal Hucko</sub> | **684** | ▇█▃▅▃▄▄▂▃▄▄▂ |
@@ -319,7 +319,7 @@
 
 <details><summary>Kosice (9)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/michaltakac"><img src="https://avatars.githubusercontent.com/u/6513576?s=48" width="24" height="24" alt=""></a> [michaltakac](https://github.com/michaltakac)<br><sub>Michal Takac</sub> | **745** | ▁▁▁▁▁▁▁▁▁▄▆█ |
 | 2 | <a href="https://github.com/vojto"><img src="https://avatars.githubusercontent.com/u/50943?s=48" width="24" height="24" alt=""></a> [vojto](https://github.com/vojto)<br><sub>Vojtech Rinik</sub> | **699** | ▃▅▂▂▂▅▅▄▅▄█▆ |

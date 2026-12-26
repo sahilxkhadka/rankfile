@@ -4,9 +4,9 @@
 
 9 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/igorpecovnik"><img src="https://avatars.githubusercontent.com/u/6281704?s=48" width="24" height="24" alt=""></a> [igorpecovnik](https://github.com/igorpecovnik)<br><sub>Igor</sub> | **886** | 8,817 | 168d | +3% | 1,889 | 935 | 8 <sub>0.1%</sub> | ▃▃▂▄▂▃▃▄▇▅█▆ |
 | 2 | <a href="https://github.com/garbas"><img src="https://avatars.githubusercontent.com/u/20208?s=48" width="24" height="24" alt=""></a> [garbas](https://github.com/garbas)<br><sub>Rok Garbas</sub> | **873** | 12,477 | 4d | -10% | 9,463 | 242 | 26 <sub>1%</sub> | ▂▂▁▃▃▇██▇▂▄▅ |
@@ -113,9 +113,9 @@
 | 103 | <a href="https://github.com/WasLuka"><img src="https://avatars.githubusercontent.com/u/104713428?s=48" width="24" height="24" alt=""></a> [WasLuka](https://github.com/WasLuka)<br><sub>Luka Sajovic</sub> | **76** | 0 | 0d | 0% | 0 | 87 | · | ▁▁▁▁▁▁▁▁▁▁▁█ |
 | 104 | <a href="https://github.com/adrijano"><img src="https://avatars.githubusercontent.com/u/45051889?s=48" width="24" height="24" alt=""></a> [adrijano](https://github.com/adrijano)<br><sub>Adrijan</sub> | **75** | 0 | 0d | 0% | 0 | 228 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -149,9 +149,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/itechdom"><img src="https://avatars.githubusercontent.com/u/12499719?s=48" width="24" height="24" alt=""></a> [itechdom](https://github.com/itechdom)<br><sub>Osama Alghanmi</sub> | **6,781 <sub>79.4%</sub>** | ▃█▃▃▂▄▃▁▂▂▄▅ |
 | 2 | <a href="https://github.com/dz0ny"><img src="https://avatars.githubusercontent.com/u/239513?s=48" width="24" height="24" alt=""></a> [dz0ny](https://github.com/dz0ny)<br><sub>Janez Troha</sub> | **1,328 <sub>40.7%</sub>** | ▂▃▄▃▃▃▃▃▅▃█▃ |
@@ -164,9 +164,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/OBattler"><img src="https://avatars.githubusercontent.com/u/10365853?s=48" width="24" height="24" alt=""></a> [OBattler](https://github.com/OBattler)<br><sub>Miran Grča</sub> | **208d** | ▂▂▃▃▂▃▃▃▄▅██ |
 | 2 | <a href="https://github.com/Meemaw"><img src="https://avatars.githubusercontent.com/u/8524109?s=48" width="24" height="24" alt=""></a> [Meemaw](https://github.com/Meemaw)<br><sub>Matej Šnuderl</sub> | **174d** | ▂▄▄▅▃▅▄▇▇▆▇█ |
@@ -196,9 +196,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/otobrglez"><img src="https://avatars.githubusercontent.com/u/225946?s=48" width="24" height="24" alt=""></a> [otobrglez](https://github.com/otobrglez)<br><sub>Oto Brglez</sub> | **+240%** | ▁▁▁▂▁▁▁▁▃▄█▅ |
 | 2 | <a href="https://github.com/jankoslavic"><img src="https://avatars.githubusercontent.com/u/5072664?s=48" width="24" height="24" alt=""></a> [jankoslavic](https://github.com/jankoslavic)<br><sub>Janko Slavič</sub> | **+133%** | ▁▁▂▁▁▂▂▅▃▃█▃ |
@@ -228,9 +228,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/garbas"><img src="https://avatars.githubusercontent.com/u/20208?s=48" width="24" height="24" alt=""></a> [garbas](https://github.com/garbas)<br><sub>Rok Garbas</sub> | **9,463** | ▂▂▁▃▃▇██▇▂▄▅ |
 | 2 | <a href="https://github.com/stefanb"><img src="https://avatars.githubusercontent.com/u/319826?s=48" width="24" height="24" alt=""></a> [stefanb](https://github.com/stefanb)<br><sub>Štefan Baebler</sub> | **3,460** | ▅▃▃▅▄▃▃▃█▆▄▄ |
@@ -296,7 +296,7 @@
 
 <details><summary>Ljubljana (35)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/igorpecovnik"><img src="https://avatars.githubusercontent.com/u/6281704?s=48" width="24" height="24" alt=""></a> [igorpecovnik](https://github.com/igorpecovnik)<br><sub>Igor</sub> | **886** | ▃▃▂▄▂▃▃▄▇▅█▆ |
 | 2 | <a href="https://github.com/garbas"><img src="https://avatars.githubusercontent.com/u/20208?s=48" width="24" height="24" alt=""></a> [garbas](https://github.com/garbas)<br><sub>Rok Garbas</sub> | **873** | ▂▂▁▃▃▇██▇▂▄▅ |
@@ -328,7 +328,7 @@
 
 <details><summary>Maribor (8)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/zbejas"><img src="https://avatars.githubusercontent.com/u/5880434?s=48" width="24" height="24" alt=""></a> [zbejas](https://github.com/zbejas)<br><sub>Anže Mavrič</sub> | **694** | ▂▂▁▂▄▂▂▂▅▅█▅ |
 | 2 | <a href="https://github.com/Meemaw"><img src="https://avatars.githubusercontent.com/u/8524109?s=48" width="24" height="24" alt=""></a> [Meemaw](https://github.com/Meemaw)<br><sub>Matej Šnuderl</sub> | **674** | ▂▄▄▅▃▅▄▇▇▆▇█ |

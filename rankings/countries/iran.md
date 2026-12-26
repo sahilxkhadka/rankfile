@@ -4,9 +4,9 @@
 
 1 of the 18 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/thecompez"><img src="https://avatars.githubusercontent.com/u/4066299?s=48" width="24" height="24" alt=""></a> [thecompez](https://github.com/thecompez)<br><sub>COMPΞZ</sub> | **815** | 6,380 | 86d | +43% | 0 | 1,005 | 0 | ▁▁▁▁▁▁▁▂▂▂█▇ |
 | 2 | <a href="https://github.com/VIDAKHOSHPEY22"><img src="https://avatars.githubusercontent.com/u/162012108?s=48" width="24" height="24" alt=""></a> [VIDAKHOSHPEY22](https://github.com/VIDAKHOSHPEY22)<br><sub>Vida Khoshpey </sub> | **731** | 3,042 | 214d | +9% | 0 | 1,286 | 0 | ▁▁▁▁▁▂▂█▆▄▄▃ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/Abolfazlghaseemi"><img src="https://avatars.githubusercontent.com/u/85543976?s=48" width="24" height="24" alt=""></a> [Abolfazlghaseemi](https://github.com/Abolfazlghaseemi)<br><sub>Abolfazl ghasemi </sub> | **115** | 0 | 0d | 0% | 0 | 965 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/rootnitocom"><img src="https://avatars.githubusercontent.com/u/170228551?s=48" width="24" height="24" alt=""></a> [rootnitocom](https://github.com/rootnitocom)<br><sub>Yousef Ataei</sub> | **95** | 0 | 0d | 0% | 0 | 944 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,17 +145,17 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/EhsanShahbazii"><img src="https://avatars.githubusercontent.com/u/93768870?s=48" width="24" height="24" alt=""></a> [EhsanShahbazii](https://github.com/EhsanShahbazii)<br><sub>Ehsan Shahbazi</sub> | **1 <sub>0.1%</sub>** | ▂▂▂▂▃▄▃▃█▄▄▃ |
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/EhsanShahbazii"><img src="https://avatars.githubusercontent.com/u/93768870?s=48" width="24" height="24" alt=""></a> [EhsanShahbazii](https://github.com/EhsanShahbazii)<br><sub>Ehsan Shahbazi</sub> | **365+d** | ▂▂▂▂▃▄▃▃█▄▄▃ |
 | 2 | <a href="https://github.com/yasinkarimzadehgh"><img src="https://avatars.githubusercontent.com/u/95045563?s=48" width="24" height="24" alt=""></a> [yasinkarimzadehgh](https://github.com/yasinkarimzadehgh)<br><sub>Yasin Karimzadeh</sub> | **365+d** | ▄▃▃▃▅█▃▄▄▆▇▅ |
@@ -185,9 +185,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/itstonywhite"><img src="https://avatars.githubusercontent.com/u/289275044?s=48" width="24" height="24" alt=""></a> [itstonywhite](https://github.com/itstonywhite)<br><sub>Tony White</sub> | **+233%** | ▁▁▁▁▁▁▁▁▆█▅▂ |
 | 2 | <a href="https://github.com/Hoomanzoh79"><img src="https://avatars.githubusercontent.com/u/86908448?s=48" width="24" height="24" alt=""></a> [Hoomanzoh79](https://github.com/Hoomanzoh79)<br><sub>Hooman Zohrevand</sub> | **+110%** | ▂▃▁▁▂▅▂▁▃█▆▃ |
@@ -205,9 +205,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/SoheilGtex"><img src="https://avatars.githubusercontent.com/u/95968394?s=48" width="24" height="24" alt=""></a> [SoheilGtex](https://github.com/SoheilGtex)<br><sub>Soheil Salmani</sub> | **46** | ▁▁▁▁▁▁█▂▅▆▃▄ |
 | 2 | <a href="https://github.com/amir1376"><img src="https://avatars.githubusercontent.com/u/38394888?s=48" width="24" height="24" alt=""></a> [amir1376](https://github.com/amir1376)<br><sub>AmirHossein Abdolmotallebi</sub> | **24** | ▃▄▁▂▂█▄▄▃▃▂▂ |
@@ -260,7 +260,7 @@
 
 <details><summary>Tehran (29)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/EhsanShahbazii"><img src="https://avatars.githubusercontent.com/u/93768870?s=48" width="24" height="24" alt=""></a> [EhsanShahbazii](https://github.com/EhsanShahbazii)<br><sub>Ehsan Shahbazi</sub> | **710** | ▂▂▂▂▃▄▃▃█▄▄▃ |
 | 2 | <a href="https://github.com/ShekibHaidari"><img src="https://avatars.githubusercontent.com/u/152655078?s=48" width="24" height="24" alt=""></a> [ShekibHaidari](https://github.com/ShekibHaidari)<br><sub>Ahmad Shekib Haidari</sub> | **673** | ▅▆▆▇▅▇█▅▂▁▂▂ |
@@ -292,7 +292,7 @@
 
 <details><summary>Shiraz (6)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/safaeean"><img src="https://avatars.githubusercontent.com/u/19506782?s=48" width="24" height="24" alt=""></a> [safaeean](https://github.com/safaeean)<br><sub>Hossein Piri</sub> | **265** | ▁▁▁▁█▁▁▁▂▁▂▁ |
 | 2 | <a href="https://github.com/ZahraSahranavard"><img src="https://avatars.githubusercontent.com/u/155989843?s=48" width="24" height="24" alt=""></a> [ZahraSahranavard](https://github.com/ZahraSahranavard)<br><sub>Zahra Sahranavard 🐋</sub> | **260** | ▁▁▁▁▁▁▂▁▁▂█▂ |
@@ -305,7 +305,7 @@
 
 <details><summary>Mashhad (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/seramo"><img src="https://avatars.githubusercontent.com/u/23317510?s=48" width="24" height="24" alt=""></a> [seramo](https://github.com/seramo)<br><sub>Rasoul Mousavian</sub> | **569** | ▁▁▁▂▂▂▂█▅▂▃▁ |
 | 2 | <a href="https://github.com/mjhesari"><img src="https://avatars.githubusercontent.com/u/127418624?s=48" width="24" height="24" alt=""></a> [mjhesari](https://github.com/mjhesari)<br><sub>MJ-Hesari</sub> | **485** | ▁▁▁▁▂▁▄▇██▇▅ |
@@ -317,7 +317,7 @@
 
 <details><summary>Tabriz (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/AmirAbdollahi"><img src="https://avatars.githubusercontent.com/u/20721114?s=48" width="24" height="24" alt=""></a> [AmirAbdollahi](https://github.com/AmirAbdollahi)<br><sub>Amir Abdollahi</sub> | **380** | ▂▁▁▁▁▂▃▂▄▇█▄ |
 | 2 | <a href="https://github.com/mahdinazmi"><img src="https://avatars.githubusercontent.com/u/29691479?s=48" width="24" height="24" alt=""></a> [mahdinazmi](https://github.com/mahdinazmi)<br><sub>Mahdi </sub> | **283** | ▁▅▁█▁▁▁▇▁▂▁█ |
@@ -328,7 +328,7 @@
 
 <details><summary>Isfahan (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ParhamPishro"><img src="https://avatars.githubusercontent.com/u/123332363?s=48" width="24" height="24" alt=""></a> [ParhamPishro](https://github.com/ParhamPishro)<br><sub>Parham Pishro</sub> | **411** | ▁▁▁▁▁▁█▂▇▁▁▂ |
 | 2 | <a href="https://github.com/Mehrdadghassabi"><img src="https://avatars.githubusercontent.com/u/53050138?s=48" width="24" height="24" alt=""></a> [Mehrdadghassabi](https://github.com/Mehrdadghassabi)<br><sub>mehrdadghassabi</sub> | **349** | ▆▂▁▁▅▄▅▆▅█▅▁ |
@@ -338,7 +338,7 @@
 
 <details><summary>Karaj (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/MatinT-SA"><img src="https://avatars.githubusercontent.com/u/85360666?s=48" width="24" height="24" alt=""></a> [MatinT-SA](https://github.com/MatinT-SA)<br><sub>Matin Taherzadeh</sub> | **561** | █▇▄▄▄▄▄▄▄▃▂▂ |
 | 2 | <a href="https://github.com/AliBigdeli"><img src="https://avatars.githubusercontent.com/u/29748439?s=48" width="24" height="24" alt=""></a> [AliBigdeli](https://github.com/AliBigdeli)<br><sub>TheAliBigdeli</sub> | **433** | ▄▇▃▃▂▅▂▂▄█▃▃ |

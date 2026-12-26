@@ -4,9 +4,9 @@
 
 5 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/T8RIN"><img src="https://avatars.githubusercontent.com/u/52178347?s=48" width="24" height="24" alt=""></a> [T8RIN](https://github.com/T8RIN)<br><sub>Malik Mukhametzyanov</sub> | **927** | 6,376 | 365+d | -14% | 72 | 1,230 | 0 | ▃▆█▂▂▃▃▂▂▂▃▂ |
 | 2 | <a href="https://github.com/StressOzz"><img src="https://avatars.githubusercontent.com/u/131419324?s=48" width="24" height="24" alt=""></a> [StressOzz](https://github.com/StressOzz) | **802** | 6,280 | 29d | -9% | 0 | 420 | 45 <sub>1.1%</sub> | ██▅▇▄▃▅▆▇▄▄▃ |
@@ -108,9 +108,9 @@
 | 98 | <a href="https://github.com/cepseu1"><img src="https://avatars.githubusercontent.com/u/118836783?s=48" width="24" height="24" alt=""></a> [cepseu1](https://github.com/cepseu1)<br><sub>SERGEY BRAUN</sub> | **111** | 0 | 0d | 0% | 0 | 2,914 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 99 | <a href="https://github.com/alalek"><img src="https://avatars.githubusercontent.com/u/4981219?s=48" width="24" height="24" alt=""></a> [alalek](https://github.com/alalek)<br><sub>Alexander Alekhin</sub> | **100** | 0 | 0d | 0% | 0 | 538 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -144,9 +144,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/floatdrop"><img src="https://avatars.githubusercontent.com/u/365089?s=48" width="24" height="24" alt=""></a> [floatdrop](https://github.com/floatdrop)<br><sub>Vsevolod Strukchinsky</sub> | **3,978 <sub>86.4%</sub>** | ▁▁▁▁▁▁▅▇█▄▅▇ |
 | 2 | <a href="https://github.com/AlariCode"><img src="https://avatars.githubusercontent.com/u/2528600?s=48" width="24" height="24" alt=""></a> [AlariCode](https://github.com/AlariCode)<br><sub>Anton Larichev</sub> | **426 <sub>37%</sub>** | ▃▃▁▂▃▃▃▃▃▅▆█ |
@@ -156,9 +156,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/T8RIN"><img src="https://avatars.githubusercontent.com/u/52178347?s=48" width="24" height="24" alt=""></a> [T8RIN](https://github.com/T8RIN)<br><sub>Malik Mukhametzyanov</sub> | **365+d** | ▃▆█▂▂▃▃▂▂▂▃▂ |
 | 2 | <a href="https://github.com/NeilAlishev"><img src="https://avatars.githubusercontent.com/u/13526045?s=48" width="24" height="24" alt=""></a> [NeilAlishev](https://github.com/NeilAlishev)<br><sub>Neil Alishev</sub> | **115d** | ▁▁▁▃▂▂█▂▃▃▅█ |
@@ -188,9 +188,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/adw0rd"><img src="https://avatars.githubusercontent.com/u/546889?s=48" width="24" height="24" alt=""></a> [adw0rd](https://github.com/adw0rd)<br><sub>Mikhail Andreev</sub> | **+193%** | ▁▁▄▁▁▁▁▂▃▂█▃ |
 | 2 | <a href="https://github.com/antonkomarev"><img src="https://avatars.githubusercontent.com/u/1849174?s=48" width="24" height="24" alt=""></a> [antonkomarev](https://github.com/antonkomarev)<br><sub>Anton Komarev</sub> | **+78%** | ▁▂▃▄█▄▃▂▇▆▆▇ |
@@ -210,9 +210,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/dstogov"><img src="https://avatars.githubusercontent.com/u/2510034?s=48" width="24" height="24" alt=""></a> [dstogov](https://github.com/dstogov)<br><sub>Dmitry Stogov</sub> | **193** | ▂▃▂▃▃▅▂▃▆▄▅█ |
 | 2 | <a href="https://github.com/vpisarev"><img src="https://avatars.githubusercontent.com/u/2110786?s=48" width="24" height="24" alt=""></a> [vpisarev](https://github.com/vpisarev)<br><sub>Vadim Pisarevsky</sub> | **142** | ▁▁▁▁▁▁▂█▅▁▁▁ |
@@ -278,7 +278,7 @@
 
 <details><summary>Moscow (38)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Dvurechensky"><img src="https://avatars.githubusercontent.com/u/46356631?s=48" width="24" height="24" alt=""></a> [Dvurechensky](https://github.com/Dvurechensky) | **782** | ▄▅▄█▇█▆▆▇▆▇▅ |
 | 2 | <a href="https://github.com/1t1sCooL"><img src="https://avatars.githubusercontent.com/u/137305666?s=48" width="24" height="24" alt=""></a> [1t1sCooL](https://github.com/1t1sCooL)<br><sub>Mikhail Alabugin</sub> | **780** | ▅▃▂▃▅█▆▅▅▄▅▂ |
@@ -310,7 +310,7 @@
 
 <details><summary>Saint Petersburg (10)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mrDIMAS"><img src="https://avatars.githubusercontent.com/u/2785135?s=48" width="24" height="24" alt=""></a> [mrDIMAS](https://github.com/mrDIMAS)<br><sub>Dmitry Stepanov</sub> | **745** | ▃▇█▃▃▂▂▂▃▃▄▃ |
 | 2 | <a href="https://github.com/adw0rd"><img src="https://avatars.githubusercontent.com/u/546889?s=48" width="24" height="24" alt=""></a> [adw0rd](https://github.com/adw0rd)<br><sub>Mikhail Andreev</sub> | **671** | ▁▁▄▁▁▁▁▂▃▂█▃ |
@@ -327,7 +327,7 @@
 
 <details><summary>Nizhny Novgorod (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/DIMFLIX"><img src="https://avatars.githubusercontent.com/u/112165977?s=48" width="24" height="24" alt=""></a> [DIMFLIX](https://github.com/DIMFLIX) | **687** | ▃█▃▂▃▃▂▁▁▂▅▄ |
 | 2 | <a href="https://github.com/dkurt"><img src="https://avatars.githubusercontent.com/u/25801568?s=48" width="24" height="24" alt=""></a> [dkurt](https://github.com/dkurt)<br><sub>Dmitry Kurtaev</sub> | **407** | ▃█▂▃▆▂▂▁▃▁▁▁ |
@@ -339,7 +339,7 @@
 
 <details><summary>Kazan (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/T8RIN"><img src="https://avatars.githubusercontent.com/u/52178347?s=48" width="24" height="24" alt=""></a> [T8RIN](https://github.com/T8RIN)<br><sub>Malik Mukhametzyanov</sub> | **927** | ▃▆█▂▂▃▃▂▂▂▃▂ |
 | 2 | <a href="https://github.com/the1Riddle"><img src="https://avatars.githubusercontent.com/u/125451537?s=48" width="24" height="24" alt=""></a> [the1Riddle](https://github.com/the1Riddle)<br><sub>Elvis M.</sub> | **718** | ▁█▄▁▁▂▁▁▁▁▂▁ |
@@ -350,7 +350,7 @@
 
 <details><summary>Novosibirsk (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/VladimirNagibin"><img src="https://avatars.githubusercontent.com/u/154306836?s=48" width="24" height="24" alt=""></a> [VladimirNagibin](https://github.com/VladimirNagibin)<br><sub>Vladimir Nagibin</sub> | **650** | ▂▅▅█▃▄▄▂▅▄▅▅ |
 | 2 | <a href="https://github.com/extremecodetv"><img src="https://avatars.githubusercontent.com/u/16631907?s=48" width="24" height="24" alt=""></a> [extremecodetv](https://github.com/extremecodetv)<br><sub>Artem Dontsov</sub> | **341** | ▁▁▁▁▁▁▁▁▁▄▁█ |

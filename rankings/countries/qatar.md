@@ -4,9 +4,9 @@
 
 8 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/nirzaf"><img src="https://avatars.githubusercontent.com/u/18024930?s=48" width="24" height="24" alt=""></a> [nirzaf](https://github.com/nirzaf)<br><sub>M.F.M Fazrin</sub> | **862** | 12,438 | 163d | +2% | 2 | 130 | 429 <sub>4.1%</sub> | ▂▃▂▂▂▃▂▄██▆▆ |
 | 2 | <a href="https://github.com/kevinpiac"><img src="https://avatars.githubusercontent.com/u/15961122?s=48" width="24" height="24" alt=""></a> [kevinpiac](https://github.com/kevinpiac)<br><sub>Kevin Piacentini</sub> | **796** | 2,962 | 0d | +50% | 2 | 111 | 1,585 <sub>67.8%</sub> | ▂▂▃▂▂▂▂▂▆▃█▇ |
@@ -107,9 +107,9 @@
 | 97 | <a href="https://github.com/Khalifamohammed111"><img src="https://avatars.githubusercontent.com/u/172025827?s=48" width="24" height="24" alt=""></a> [Khalifamohammed111](https://github.com/Khalifamohammed111)<br><sub>Khalifa Mohammed</sub> | **56** | 0 | 0d | 0% | 0 | 54 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 98 | <a href="https://github.com/Mokhlis310"><img src="https://avatars.githubusercontent.com/u/53723040?s=48" width="24" height="24" alt=""></a> [Mokhlis310](https://github.com/Mokhlis310)<br><sub>Ahmed Mounir</sub> | **45** | 0 | 0d | 0% | 0 | 24 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -143,9 +143,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/kevinpiac"><img src="https://avatars.githubusercontent.com/u/15961122?s=48" width="24" height="24" alt=""></a> [kevinpiac](https://github.com/kevinpiac)<br><sub>Kevin Piacentini</sub> | **1,585 <sub>67.8%</sub>** | ▂▂▃▂▂▂▂▂▆▃█▇ |
 | 2 | <a href="https://github.com/altyebv"><img src="https://avatars.githubusercontent.com/u/193164502?s=48" width="24" height="24" alt=""></a> [altyebv](https://github.com/altyebv)<br><sub>Altayeb Abdeljalil </sub> | **1,464 <sub>49%</sub>** | ▁▂▂▂▂▂▁▁▄▅▄█ |
@@ -158,9 +158,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ilhamsyahids"><img src="https://avatars.githubusercontent.com/u/19968375?s=48" width="24" height="24" alt=""></a> [ilhamsyahids](https://github.com/ilhamsyahids)<br><sub>Ilham Syahid S</sub> | **365+d** | ▃▃▂▃▃▃▃▃▄▅█▇ |
 | 2 | <a href="https://github.com/mbrksntrk"><img src="https://avatars.githubusercontent.com/u/32896514?s=48" width="24" height="24" alt=""></a> [mbrksntrk](https://github.com/mbrksntrk)<br><sub>M Burak Şentürk</sub> | **365+d** | ▃▃▃▃▄▅▅▄▇███ |
@@ -190,9 +190,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/A7med7x7"><img src="https://avatars.githubusercontent.com/u/95593096?s=48" width="24" height="24" alt=""></a> [A7med7x7](https://github.com/A7med7x7)<br><sub>Ahmed Alghali</sub> | **+448%** | ▁▁▁▁▁▁▁▁▂▃█▇ |
 | 2 | <a href="https://github.com/rafatahmed"><img src="https://avatars.githubusercontent.com/u/11280478?s=48" width="24" height="24" alt=""></a> [rafatahmed](https://github.com/rafatahmed)<br><sub>Rafat A. Al Khashan</sub> | **+129%** | ▁▁▁▁▁▁▂▂▂█▅▅ |
@@ -209,9 +209,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/atick-faisal"><img src="https://avatars.githubusercontent.com/u/38709932?s=48" width="24" height="24" alt=""></a> [atick-faisal](https://github.com/atick-faisal)<br><sub>Atick Faisal</sub> | **205** | ▂▂▂▂▂▁▁▃▅██▄ |
 | 2 | <a href="https://github.com/Snowy7"><img src="https://avatars.githubusercontent.com/u/97126807?s=48" width="24" height="24" alt=""></a> [Snowy7](https://github.com/Snowy7)<br><sub>Snowy</sub> | **29** | ▁▁▂▁▁▁▂▂▂▃█▂ |
@@ -270,7 +270,7 @@
 
 <details><summary>Doha (59)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/nirzaf"><img src="https://avatars.githubusercontent.com/u/18024930?s=48" width="24" height="24" alt=""></a> [nirzaf](https://github.com/nirzaf)<br><sub>M.F.M Fazrin</sub> | **862** | ▂▃▂▂▂▃▂▄██▆▆ |
 | 2 | <a href="https://github.com/kevinpiac"><img src="https://avatars.githubusercontent.com/u/15961122?s=48" width="24" height="24" alt=""></a> [kevinpiac](https://github.com/kevinpiac)<br><sub>Kevin Piacentini</sub> | **796** | ▂▂▃▂▂▂▂▂▆▃█▇ |

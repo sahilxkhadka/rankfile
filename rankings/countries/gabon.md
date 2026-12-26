@@ -4,9 +4,9 @@
 
 5 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/Ggboykxz"><img src="https://avatars.githubusercontent.com/u/178436499?s=48" width="24" height="24" alt=""></a> [Ggboykxz](https://github.com/Ggboykxz)<br><sub>Mr. ROBOT</sub> | **646** | 4,643 | 0d | +435% | 23 | 31 | 2 <sub>0.1%</sub> | ▁▂▂▁▂▁▁▁▁▂█▁ |
 | 2 | <a href="https://github.com/Dylan245-droid"><img src="https://avatars.githubusercontent.com/u/67437542?s=48" width="24" height="24" alt=""></a> [Dylan245-droid](https://github.com/Dylan245-droid)<br><sub>Dylan ONDO</sub> | **520** | 236 | 5d | +49% | 3 | 20 | 0 | ▂▂▃▂▂▂▂▄▅▄█▅ |
@@ -107,9 +107,9 @@
 | 97 | <a href="https://github.com/bricehilarion"><img src="https://avatars.githubusercontent.com/u/88079510?s=48" width="24" height="24" alt=""></a> [bricehilarion](https://github.com/bricehilarion)<br><sub>Brice Hilarion KUASSIA</sub> | **19** | 0 | 0d | 0% | 0 | 3 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 98 | <a href="https://github.com/ysnipeur"><img src="https://avatars.githubusercontent.com/u/26521726?s=48" width="24" height="24" alt=""></a> [ysnipeur](https://github.com/ysnipeur)<br><sub>TAKOUMBO MBE Yvan</sub> | **19** | 0 | 0d | 0% | 0 | 3 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -143,9 +143,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/EbenEzer-MOMBO"><img src="https://avatars.githubusercontent.com/u/120035192?s=48" width="24" height="24" alt=""></a> [EbenEzer-MOMBO](https://github.com/EbenEzer-MOMBO)<br><sub>MOMBO Eben</sub> | **202 <sub>40.2%</sub>** | ▁▂▂▁▁▂▁▂▃█▃▂ |
 | 2 | <a href="https://github.com/Marseven"><img src="https://avatars.githubusercontent.com/u/18088746?s=48" width="24" height="24" alt=""></a> [Marseven](https://github.com/Marseven)<br><sub>Aristide Mebodo</sub> | **108 <sub>10.9%</sub>** | ▂▇█▂▁▆▇▁▁▁█▂ |
@@ -155,9 +155,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/hervedelmas"><img src="https://avatars.githubusercontent.com/u/8463452?s=48" width="24" height="24" alt=""></a> [hervedelmas](https://github.com/hervedelmas)<br><sub>herve delmas</sub> | **45d** | ▁▁▁▄▇▃▁▁▁▁█▄ |
 | 2 | <a href="https://github.com/DoX-Develop"><img src="https://avatars.githubusercontent.com/u/268625932?s=48" width="24" height="24" alt=""></a> [DoX-Develop](https://github.com/DoX-Develop)<br><sub>DoX</sub> | **14d** | ▁▁▁▁▃▅▂▄▂▆█▄ |
@@ -173,9 +173,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/yesseboukinda-afk"><img src="https://avatars.githubusercontent.com/u/244332350?s=48" width="24" height="24" alt=""></a> [yesseboukinda-afk](https://github.com/yesseboukinda-afk)<br><sub>Yesse&#95;B</sub> | **+238%** | ▁▁▁▁▁▁▁▁▃█▄▂ |
 | 2 | <a href="https://github.com/EbenEzer-MOMBO"><img src="https://avatars.githubusercontent.com/u/120035192?s=48" width="24" height="24" alt=""></a> [EbenEzer-MOMBO](https://github.com/EbenEzer-MOMBO)<br><sub>MOMBO Eben</sub> | **+142%** | ▁▂▂▁▁▂▁▂▃█▃▂ |
@@ -186,9 +186,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Ggboykxz"><img src="https://avatars.githubusercontent.com/u/178436499?s=48" width="24" height="24" alt=""></a> [Ggboykxz](https://github.com/Ggboykxz)<br><sub>Mr. ROBOT</sub> | **23** | ▁▂▂▁▂▁▁▁▁▂█▁ |
 | 2 | <a href="https://github.com/yannickaboh"><img src="https://avatars.githubusercontent.com/u/23084185?s=48" width="24" height="24" alt=""></a> [yannickaboh](https://github.com/yannickaboh)<br><sub>Yannick ABOH</sub> | **14** | ▁▁▁▁▁▁▁▁▁▁▁█ |
@@ -235,7 +235,7 @@
 
 <details><summary>Libreville (74)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Dylan245-droid"><img src="https://avatars.githubusercontent.com/u/67437542?s=48" width="24" height="24" alt=""></a> [Dylan245-droid](https://github.com/Dylan245-droid)<br><sub>Dylan ONDO</sub> | **520** | ▂▂▃▂▂▂▂▄▅▄█▅ |
 | 2 | <a href="https://github.com/Yusufibin"><img src="https://avatars.githubusercontent.com/u/71589435?s=48" width="24" height="24" alt=""></a> [Yusufibin](https://github.com/Yusufibin)<br><sub>Youssouf ⚜️</sub> | **519** | ▂▂▄▅▂▅▂▃▄█▇▃ |

@@ -4,9 +4,9 @@
 
 10 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/antonbabenko"><img src="https://avatars.githubusercontent.com/u/393243?s=48" width="24" height="24" alt=""></a> [antonbabenko](https://github.com/antonbabenko)<br><sub>Anton Babenko</sub> | **914** | 2,474 | 108d | +44% | 125 | 5,654 | 2 <sub>0.1%</sub> | ▁▁▁▂▂▃▁▂▅▆█▅ |
 | 2 | <a href="https://github.com/aurorascharff"><img src="https://avatars.githubusercontent.com/u/66901228?s=48" width="24" height="24" alt=""></a> [aurorascharff](https://github.com/aurorascharff)<br><sub>Aurora Scharff</sub> | **910** | 7,320 | 54d | -5% | 404 | 1,426 | 180 <sub>2.5%</sub> | ▁▂▄█▅█▅▅▅▅▆▅ |
@@ -111,9 +111,9 @@
 | 101 | <a href="https://github.com/bykowski"><img src="https://avatars.githubusercontent.com/u/8548241?s=48" width="24" height="24" alt=""></a> [bykowski](https://github.com/bykowski)<br><sub>Przemysław Bykowski</sub> | **153** | 2 | 0d | +4% | 0 | 431 | · | ▁▁▁▁▁▁▁▁▁▁▁█ |
 | 102 | <a href="https://github.com/sandsmark"><img src="https://avatars.githubusercontent.com/u/25765?s=48" width="24" height="24" alt=""></a> [sandsmark](https://github.com/sandsmark)<br><sub>martin</sub> | **147** | 0 | 0d | 0% | 0 | 413 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -147,9 +147,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/bep"><img src="https://avatars.githubusercontent.com/u/394382?s=48" width="24" height="24" alt=""></a> [bep](https://github.com/bep)<br><sub>Bjørn Erik Pedersen</sub> | **227 <sub>10.5%</sub>** | ▅█▅▅▄▅▂▄▄▄▄▄ |
 | 2 | <a href="https://github.com/aurorascharff"><img src="https://avatars.githubusercontent.com/u/66901228?s=48" width="24" height="24" alt=""></a> [aurorascharff](https://github.com/aurorascharff)<br><sub>Aurora Scharff</sub> | **180 <sub>2.5%</sub>** | ▁▂▄█▅█▅▅▅▅▆▅ |
@@ -162,9 +162,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/robipresotto"><img src="https://avatars.githubusercontent.com/u/3818948?s=48" width="24" height="24" alt=""></a> [robipresotto](https://github.com/robipresotto)<br><sub>Robinson Presotto</sub> | **365+d** | ▃▃▅█▇▆▄▅▆▄▆▇ |
 | 2 | <a href="https://github.com/eried"><img src="https://avatars.githubusercontent.com/u/1091420?s=48" width="24" height="24" alt=""></a> [eried](https://github.com/eried)<br><sub>Erwin Ried</sub> | **334d** | ▁▂▂▃▅█▄▄▅▅▇█ |
@@ -194,9 +194,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/christianalfoni"><img src="https://avatars.githubusercontent.com/u/3956929?s=48" width="24" height="24" alt=""></a> [christianalfoni](https://github.com/christianalfoni)<br><sub>Christian Alfoni</sub> | **+487%** | ▁▂▂▃▂▂▁▁▂▄█▅ |
 | 2 | <a href="https://github.com/daohainam"><img src="https://avatars.githubusercontent.com/u/11513104?s=48" width="24" height="24" alt=""></a> [daohainam](https://github.com/daohainam)<br><sub>Dao Hai Nam</sub> | **+218%** | ▆█▃▇▃▃▂▂▃██▅ |
@@ -226,9 +226,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/stipsan"><img src="https://avatars.githubusercontent.com/u/81981?s=48" width="24" height="24" alt=""></a> [stipsan](https://github.com/stipsan)<br><sub>Cody Olsen</sub> | **6,314** | ▃▂▂▃▂▅▅▅▅▆▇█ |
 | 2 | <a href="https://github.com/ludeeus"><img src="https://avatars.githubusercontent.com/u/15093472?s=48" width="24" height="24" alt=""></a> [ludeeus](https://github.com/ludeeus)<br><sub>Joakim Sørensen</sub> | **1,202** | ▄█▆▄▃▃▅▃▃▄▄▃ |
@@ -294,7 +294,7 @@
 
 <details><summary>Oslo (46)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/antonbabenko"><img src="https://avatars.githubusercontent.com/u/393243?s=48" width="24" height="24" alt=""></a> [antonbabenko](https://github.com/antonbabenko)<br><sub>Anton Babenko</sub> | **914** | ▁▁▁▂▂▃▁▂▅▆█▅ |
 | 2 | <a href="https://github.com/aurorascharff"><img src="https://avatars.githubusercontent.com/u/66901228?s=48" width="24" height="24" alt=""></a> [aurorascharff](https://github.com/aurorascharff)<br><sub>Aurora Scharff</sub> | **910** | ▁▂▄█▅█▅▅▅▅▆▅ |
@@ -326,7 +326,7 @@
 
 <details><summary>Trondheim (9)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/HansKristian-Work"><img src="https://avatars.githubusercontent.com/u/17786731?s=48" width="24" height="24" alt=""></a> [HansKristian-Work](https://github.com/HansKristian-Work)<br><sub>Hans-Kristian Arntzen</sub> | **816** | ▂▄▅▅▆▄▃▅▇▃█▃ |
 | 2 | <a href="https://github.com/thomthom"><img src="https://avatars.githubusercontent.com/u/192418?s=48" width="24" height="24" alt=""></a> [thomthom](https://github.com/thomthom)<br><sub>Thomas Thomassen</sub> | **735** | ▃▃▂▂▂▃▄▇█▄▄▄ |
@@ -342,7 +342,7 @@
 
 <details><summary>Stavanger (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/oleavr"><img src="https://avatars.githubusercontent.com/u/735197?s=48" width="24" height="24" alt=""></a> [oleavr](https://github.com/oleavr)<br><sub>Ole André Vadla Ravnås</sub> | **863** | ▂▂▂▅▄▄▃▄▅▇█▆ |
 | 2 | <a href="https://github.com/LukasMosser"><img src="https://avatars.githubusercontent.com/u/4195648?s=48" width="24" height="24" alt=""></a> [LukasMosser](https://github.com/LukasMosser)<br><sub>Lukas Mosser</sub> | **651** | ▂▂▂▂▂▄▆▃▅█▄▂ |

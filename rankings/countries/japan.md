@@ -4,9 +4,9 @@
 
 16 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/onevcat"><img src="https://avatars.githubusercontent.com/u/1019875?s=48" width="24" height="24" alt=""></a> [onevcat](https://github.com/onevcat)<br><sub>Wei Wang</sub> | **979** | 8,659 | 365+d | -1% | 18 | 15,899 | 288 <sub>3.3%</sub> | ▃▆▅▇▄▅▅▄▆▅▆█ |
 | 2 | <a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=48" width="24" height="24" alt=""></a> [antfu](https://github.com/antfu)<br><sub>Anthony Fu</sub> | **972** | 4,719 | 0d | +4% | 601 | 41,390 | 345 <sub>8.5%</sub> | ▂▃▄▄▄▂▃▃▄▄▃█ |
@@ -117,9 +117,9 @@
 | 107 | <a href="https://github.com/haruue"><img src="https://avatars.githubusercontent.com/u/13131972?s=48" width="24" height="24" alt=""></a> [haruue](https://github.com/haruue)<br><sub>Haruue</sub> | **144** | 0 | 0d | 0% | 0 | 1,291 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 108 | <a href="https://github.com/Sen-Takatsuki"><img src="https://avatars.githubusercontent.com/u/68904509?s=48" width="24" height="24" alt=""></a> [Sen-Takatsuki](https://github.com/Sen-Takatsuki)<br><sub>Yoshimura Eto</sub> | **139** | 0 | 0d | 0% | 0 | 2,818 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -153,9 +153,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/matz"><img src="https://avatars.githubusercontent.com/u/30733?s=48" width="24" height="24" alt=""></a> [matz](https://github.com/matz)<br><sub>Yukihiro "Matz" Matsumoto</sub> | **10,468 <sub>36.7%</sub>** | ▁▁▁▁▂▃▂▂▂▆▄█ |
 | 2 | <a href="https://github.com/mizchi"><img src="https://avatars.githubusercontent.com/u/73962?s=48" width="24" height="24" alt=""></a> [mizchi](https://github.com/mizchi)<br><sub>Kotaro Chikuba</sub> | **10,241 <sub>39.2%</sub>** | ▂▃▃▄▄▃▂▃▄▂▃█ |
@@ -174,9 +174,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/onevcat"><img src="https://avatars.githubusercontent.com/u/1019875?s=48" width="24" height="24" alt=""></a> [onevcat](https://github.com/onevcat)<br><sub>Wei Wang</sub> | **365+d** | ▃▆▅▇▄▅▅▄▆▅▆█ |
 | 2 | <a href="https://github.com/unhappychoice"><img src="https://avatars.githubusercontent.com/u/5608948?s=48" width="24" height="24" alt=""></a> [unhappychoice](https://github.com/unhappychoice)<br><sub>Yuji Ueki</sub> | **365+d** | ▁▂▂▂▂▂▂▂▂▂██ |
@@ -206,9 +206,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/guo-yu"><img src="https://avatars.githubusercontent.com/u/1269537?s=48" width="24" height="24" alt=""></a> [guo-yu](https://github.com/guo-yu)<br><sub>Guo Yu</sub> | **+497%** | ▂▃▃▃▂▂▁▁▁▃█▆ |
 | 2 | <a href="https://github.com/mariotaku"><img src="https://avatars.githubusercontent.com/u/830358?s=48" width="24" height="24" alt=""></a> [mariotaku](https://github.com/mariotaku)<br><sub>Mariotaku</sub> | **+245%** | ▁▁▁▁▁▂▁▂▃▅█▅ |
@@ -238,9 +238,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/unhappychoice"><img src="https://avatars.githubusercontent.com/u/5608948?s=48" width="24" height="24" alt=""></a> [unhappychoice](https://github.com/unhappychoice)<br><sub>Yuji Ueki</sub> | **2,760** | ▁▂▂▂▂▂▂▂▂▂██ |
 | 2 | <a href="https://github.com/AkihiroSuda"><img src="https://avatars.githubusercontent.com/u/9248427?s=48" width="24" height="24" alt=""></a> [AkihiroSuda](https://github.com/AkihiroSuda)<br><sub>Akihiro Suda</sub> | **1,926** | ▃▄▅▆▃▇▆▄█▅▇▆ |
@@ -306,7 +306,7 @@
 
 <details><summary>Tokyo (64)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/bee-san"><img src="https://avatars.githubusercontent.com/u/10378052?s=48" width="24" height="24" alt=""></a> [bee-san](https://github.com/bee-san)<br><sub>Autumn &#40;Bee&#41;</sub> | **958** | ▁▁▁▁▅▄▂▂▇▆█▄ |
 | 2 | <a href="https://github.com/wkentaro"><img src="https://avatars.githubusercontent.com/u/4310419?s=48" width="24" height="24" alt=""></a> [wkentaro](https://github.com/wkentaro)<br><sub>Kentaro Wada</sub> | **953** | ▁▁▁▂▁▂▂▂▃▄▇█ |
@@ -338,7 +338,7 @@
 
 <details><summary>Osaka (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mattn"><img src="https://avatars.githubusercontent.com/u/10111?s=48" width="24" height="24" alt=""></a> [mattn](https://github.com/mattn) | **972** | ▄▄▃▄▃▄▇▅█▄▂▄ |
 | 2 | <a href="https://github.com/craftzdog"><img src="https://avatars.githubusercontent.com/u/1332805?s=48" width="24" height="24" alt=""></a> [craftzdog](https://github.com/craftzdog)<br><sub>Takuya Matsuyama</sub> | **859** | ▁▃▃▃▃▇▇▅▅▇█▅ |
@@ -349,7 +349,7 @@
 
 <details><summary>Yokohama (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/onevcat"><img src="https://avatars.githubusercontent.com/u/1019875?s=48" width="24" height="24" alt=""></a> [onevcat](https://github.com/onevcat)<br><sub>Wei Wang</sub> | **979** | ▃▆▅▇▄▅▅▄▆▅▆█ |
 | 2 | <a href="https://github.com/yusukebe"><img src="https://avatars.githubusercontent.com/u/10682?s=48" width="24" height="24" alt=""></a> [yusukebe](https://github.com/yusukebe)<br><sub>Yusuke Wada</sub> | **909** | ▃▄▄▃▄▅█▅█▇▇▆ |

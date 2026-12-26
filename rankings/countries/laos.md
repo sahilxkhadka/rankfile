@@ -4,9 +4,9 @@
 
 8 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/hippietrail"><img src="https://avatars.githubusercontent.com/u/533619?s=48" width="24" height="24" alt=""></a> [hippietrail](https://github.com/hippietrail)<br><sub>Andrew Dunbar</sub> | **804** | 2,693 | 13d | +17% | 178 | 40 | 0 | ▇▇▄▄▅▆▄▄▆▅█▇ |
 | 2 | <a href="https://github.com/jan-jao"><img src="https://avatars.githubusercontent.com/u/18229355?s=48" width="24" height="24" alt=""></a> [jan-jao](https://github.com/jan-jao)<br><sub>Jan Jao</sub> | **718** | 1,832 | 33d | +34% | 0 | 43 | 0 | ▅▃▂▂▃▂▁▅▅▃▄█ |
@@ -107,9 +107,9 @@
 | 97 | <a href="https://github.com/Anouwong"><img src="https://avatars.githubusercontent.com/u/51252090?s=48" width="24" height="24" alt=""></a> [Anouwong](https://github.com/Anouwong) | **25** | 0 | 0d | 0% | 0 | 5 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 98 | <a href="https://github.com/joepyro17"><img src="https://avatars.githubusercontent.com/u/12807907?s=48" width="24" height="24" alt=""></a> [joepyro17](https://github.com/joepyro17)<br><sub>Sithixay Douangchak</sub> | **25** | 0 | 0d | 0% | 0 | 5 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -143,9 +143,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/bobby-sills"><img src="https://avatars.githubusercontent.com/u/76852105?s=48" width="24" height="24" alt=""></a> [bobby-sills](https://github.com/bobby-sills)<br><sub>Bobby Sills</sub> | **78 <sub>8.9%</sub>** | ▂▂▂▁█▅▂▃▂▂▃▂ |
 | 2 | <a href="https://github.com/dhecaptain"><img src="https://avatars.githubusercontent.com/u/133240337?s=48" width="24" height="24" alt=""></a> [dhecaptain](https://github.com/dhecaptain)<br><sub>David Wambua</sub> | **77 <sub>21.5%</sub>** | ▁▁▁▂▂▁▁▁█▃▂▃ |
@@ -158,9 +158,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jan-jao"><img src="https://avatars.githubusercontent.com/u/18229355?s=48" width="24" height="24" alt=""></a> [jan-jao](https://github.com/jan-jao)<br><sub>Jan Jao</sub> | **33d** | ▅▃▂▂▃▂▁▅▅▃▄█ |
 | 2 | <a href="https://github.com/Bee777"><img src="https://avatars.githubusercontent.com/u/25630823?s=48" width="24" height="24" alt=""></a> [Bee777](https://github.com/Bee777)<br><sub>Bee</sub> | **26d** | ▁▂▂▂▂▃▄█▃▃▅▆ |
@@ -182,9 +182,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/dhecaptain"><img src="https://avatars.githubusercontent.com/u/133240337?s=48" width="24" height="24" alt=""></a> [dhecaptain](https://github.com/dhecaptain)<br><sub>David Wambua</sub> | **+83%** | ▁▁▁▂▂▁▁▁█▃▂▃ |
 | 2 | <a href="https://github.com/jan-jao"><img src="https://avatars.githubusercontent.com/u/18229355?s=48" width="24" height="24" alt=""></a> [jan-jao](https://github.com/jan-jao)<br><sub>Jan Jao</sub> | **+34%** | ▅▃▂▂▃▂▁▅▅▃▄█ |
@@ -194,9 +194,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/hippietrail"><img src="https://avatars.githubusercontent.com/u/533619?s=48" width="24" height="24" alt=""></a> [hippietrail](https://github.com/hippietrail)<br><sub>Andrew Dunbar</sub> | **178** | ▇▇▄▄▅▆▄▄▆▅█▇ |
 | 2 | <a href="https://github.com/dhecaptain"><img src="https://avatars.githubusercontent.com/u/133240337?s=48" width="24" height="24" alt=""></a> [dhecaptain](https://github.com/dhecaptain)<br><sub>David Wambua</sub> | **8** | ▁▁▁▂▂▁▁▁█▃▂▃ |
@@ -242,7 +242,7 @@
 
 <details><summary>Vientiane (54)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/hippietrail"><img src="https://avatars.githubusercontent.com/u/533619?s=48" width="24" height="24" alt=""></a> [hippietrail](https://github.com/hippietrail)<br><sub>Andrew Dunbar</sub> | **804** | ▇▇▄▄▅▆▄▄▆▅█▇ |
 | 2 | <a href="https://github.com/jan-jao"><img src="https://avatars.githubusercontent.com/u/18229355?s=48" width="24" height="24" alt=""></a> [jan-jao](https://github.com/jan-jao)<br><sub>Jan Jao</sub> | **718** | ▅▃▂▂▃▂▁▅▅▃▄█ |

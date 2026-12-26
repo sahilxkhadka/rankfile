@@ -4,9 +4,9 @@
 
 9 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/puikinsh"><img src="https://avatars.githubusercontent.com/u/3451398?s=48" width="24" height="24" alt=""></a> [puikinsh](https://github.com/puikinsh)<br><sub>Aigars Silkalns</sub> | **870** | 3,872 | 18d | +28% | 1 | 2,411 | 3,598 <sub>76.2%</sub> | ▁▁▁▁▁▁▁▁▂▄█▂ |
 | 2 | <a href="https://github.com/rabestro"><img src="https://avatars.githubusercontent.com/u/52966251?s=48" width="24" height="24" alt=""></a> [rabestro](https://github.com/rabestro)<br><sub>Jegors Čemisovs</sub> | **850** | 6,078 | 13d | +12% | 40 | 115 | 808 <sub>21.2%</sub> | ▁▁▁▂▃▂▂▃█▄▄▄ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/vleushin"><img src="https://avatars.githubusercontent.com/u/781553?s=48" width="24" height="24" alt=""></a> [vleushin](https://github.com/vleushin)<br><sub>Valery Leushin</sub> | **77** | 0 | 0d | 0% | 0 | 65 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/shbadr"><img src="https://avatars.githubusercontent.com/u/384442?s=48" width="24" height="24" alt=""></a> [shbadr](https://github.com/shbadr)<br><sub>Sarah Badr</sub> | **57** | 0 | 0d | 0% | 0 | 59 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/puikinsh"><img src="https://avatars.githubusercontent.com/u/3451398?s=48" width="24" height="24" alt=""></a> [puikinsh](https://github.com/puikinsh)<br><sub>Aigars Silkalns</sub> | **3,598 <sub>76.2%</sub>** | ▁▁▁▁▁▁▁▁▂▄█▂ |
 | 2 | <a href="https://github.com/mbrock"><img src="https://avatars.githubusercontent.com/u/8154?s=48" width="24" height="24" alt=""></a> [mbrock](https://github.com/mbrock)<br><sub>Mikael Brockman</sub> | **899 <sub>13.8%</sub>** | ▁▁▁▂▃▄▅▆▃▆▆█ |
@@ -161,9 +161,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/skibish"><img src="https://avatars.githubusercontent.com/u/5479211?s=48" width="24" height="24" alt=""></a> [skibish](https://github.com/skibish)<br><sub>Sergey Kibish</sub> | **365+d** | ▃▅▄▅▅▇█▅▄▄▄▅ |
 | 2 | <a href="https://github.com/lauris"><img src="https://avatars.githubusercontent.com/u/625264?s=48" width="24" height="24" alt=""></a> [lauris](https://github.com/lauris)<br><sub>Lauris Dzilums</sub> | **54d** | ▁▁▁▁▁▁▃▃▆▄█▅ |
@@ -193,9 +193,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/dedalik"><img src="https://avatars.githubusercontent.com/u/5513495?s=48" width="24" height="24" alt=""></a> [dedalik](https://github.com/dedalik)<br><sub>Radiks Alijevs</sub> | **+547%** | ▁▁▁▁▁▁▁▁▂▇█▂ |
 | 2 | <a href="https://github.com/justgook"><img src="https://avatars.githubusercontent.com/u/306976?s=48" width="24" height="24" alt=""></a> [justgook](https://github.com/justgook)<br><sub>Romāns Potašovs</sub> | **+308%** | ▂▃▁▁▁▁▁▃▂▅█▃ |
@@ -225,9 +225,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ar2rsawseen"><img src="https://avatars.githubusercontent.com/u/399992?s=48" width="24" height="24" alt=""></a> [ar2rsawseen](https://github.com/ar2rsawseen)<br><sub>Arturs Sosins</sub> | **579** | ▂▂▂▄▄▅▃▄███▄ |
 | 2 | <a href="https://github.com/lafriks"><img src="https://avatars.githubusercontent.com/u/165205?s=48" width="24" height="24" alt=""></a> [lafriks](https://github.com/lafriks)<br><sub>Lauris B</sub> | **248** | ▅▄▂▅▃█▆▄█▅█▅ |
@@ -293,7 +293,7 @@
 
 <details><summary>Riga (54)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/puikinsh"><img src="https://avatars.githubusercontent.com/u/3451398?s=48" width="24" height="24" alt=""></a> [puikinsh](https://github.com/puikinsh)<br><sub>Aigars Silkalns</sub> | **870** | ▁▁▁▁▁▁▁▁▂▄█▂ |
 | 2 | <a href="https://github.com/yarlson"><img src="https://avatars.githubusercontent.com/u/751584?s=48" width="24" height="24" alt=""></a> [yarlson](https://github.com/yarlson)<br><sub>Yar Kravtsov</sub> | **799** | ▁▂▂█▅▅▄▃▃▅▄▂ |

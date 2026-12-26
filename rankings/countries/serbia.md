@@ -4,9 +4,9 @@
 
 6 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/valentinajemuovic"><img src="https://avatars.githubusercontent.com/u/677159?s=48" width="24" height="24" alt=""></a> [valentinajemuovic](https://github.com/valentinajemuovic)<br><sub>Valentina Jemuović </sub> | **894** | 12,778 | 59d | +45% | 0 | 485 | 7,276 <sub>73.5%</sub> | ▁▂▂▃▂▂▁▁▁▂▆█ |
 | 2 | <a href="https://github.com/proffesor-for-testing"><img src="https://avatars.githubusercontent.com/u/214853444?s=48" width="24" height="24" alt=""></a> [proffesor-for-testing](https://github.com/proffesor-for-testing)<br><sub>Dragan Spiridonov</sub> | **873** | 5,298 | 174d | 0% | 199 | 326 | 2,086 <sub>34.2%</sub> | ▁▂▂▂▂▂▃█▅▇▆▄ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/VladanStar"><img src="https://avatars.githubusercontent.com/u/47221439?s=48" width="24" height="24" alt=""></a> [VladanStar](https://github.com/VladanStar)<br><sub>Vladan Cupric</sub> | **108** | 0 | 0d | 0% | 0 | 221 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/slobodanmiric"><img src="https://avatars.githubusercontent.com/u/17683269?s=48" width="24" height="24" alt=""></a> [slobodanmiric](https://github.com/slobodanmiric)<br><sub>Slobodan Mirić</sub> | **100** | 0 | 0d | 0% | 0 | 139 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/valentinajemuovic"><img src="https://avatars.githubusercontent.com/u/677159?s=48" width="24" height="24" alt=""></a> [valentinajemuovic](https://github.com/valentinajemuovic)<br><sub>Valentina Jemuović </sub> | **7,276 <sub>73.5%</sub>** | ▁▂▂▃▂▂▁▁▁▂▆█ |
 | 2 | <a href="https://github.com/proffesor-for-testing"><img src="https://avatars.githubusercontent.com/u/214853444?s=48" width="24" height="24" alt=""></a> [proffesor-for-testing](https://github.com/proffesor-for-testing)<br><sub>Dragan Spiridonov</sub> | **2,086 <sub>34.2%</sub>** | ▁▂▂▂▂▂▃█▅▇▆▄ |
@@ -158,9 +158,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/proffesor-for-testing"><img src="https://avatars.githubusercontent.com/u/214853444?s=48" width="24" height="24" alt=""></a> [proffesor-for-testing](https://github.com/proffesor-for-testing)<br><sub>Dragan Spiridonov</sub> | **174d** | ▁▂▂▂▂▂▃█▅▇▆▄ |
 | 2 | <a href="https://github.com/m-jovanovic"><img src="https://avatars.githubusercontent.com/u/34191235?s=48" width="24" height="24" alt=""></a> [m-jovanovic](https://github.com/m-jovanovic)<br><sub>Milan Jovanović</sub> | **65d** | ▁▁▁▁▁▂▃▂▂▃▆█ |
@@ -190,9 +190,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/igr"><img src="https://avatars.githubusercontent.com/u/2280001?s=48" width="24" height="24" alt=""></a> [igr](https://github.com/igr)<br><sub>Igor Spasić</sub> | **+264%** | ▁▂▃▃▂▂▂▂▂▂██ |
 | 2 | <a href="https://github.com/majkinetor"><img src="https://avatars.githubusercontent.com/u/85767?s=48" width="24" height="24" alt=""></a> [majkinetor](https://github.com/majkinetor)<br><sub>Miodrag Milić</sub> | **+227%** | ▁▁▁▁▁▃▂▁▁▄█▂ |
@@ -222,9 +222,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/MilosPaunovic"><img src="https://avatars.githubusercontent.com/u/62475782?s=48" width="24" height="24" alt=""></a> [MilosPaunovic](https://github.com/MilosPaunovic)<br><sub>Miloš Paunović</sub> | **1,294** | ▄▃▃▃▂▄▂▄▅▅█▅ |
 | 2 | <a href="https://github.com/xmudrii"><img src="https://avatars.githubusercontent.com/u/18719127?s=48" width="24" height="24" alt=""></a> [xmudrii](https://github.com/xmudrii)<br><sub>Marko Mudrinić</sub> | **570** | ▂▅▅▆▇█▅▃▂▅▃▄ |
@@ -290,7 +290,7 @@
 
 <details><summary>Belgrade (50)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/valentinajemuovic"><img src="https://avatars.githubusercontent.com/u/677159?s=48" width="24" height="24" alt=""></a> [valentinajemuovic](https://github.com/valentinajemuovic)<br><sub>Valentina Jemuović </sub> | **894** | ▁▂▂▃▂▂▁▁▁▂▆█ |
 | 2 | <a href="https://github.com/MilosPaunovic"><img src="https://avatars.githubusercontent.com/u/62475782?s=48" width="24" height="24" alt=""></a> [MilosPaunovic](https://github.com/MilosPaunovic)<br><sub>Miloš Paunović</sub> | **840** | ▄▃▃▃▂▄▂▄▅▅█▅ |
@@ -322,7 +322,7 @@
 
 <details><summary>Novi Sad (12)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mmicko"><img src="https://avatars.githubusercontent.com/u/3623496?s=48" width="24" height="24" alt=""></a> [mmicko](https://github.com/mmicko)<br><sub>Miodrag Milanović</sub> | **779** | ▃▅▆▃▄█▅▄▄▄▅▅ |
 | 2 | <a href="https://github.com/mekanix"><img src="https://avatars.githubusercontent.com/u/610855?s=48" width="24" height="24" alt=""></a> [mekanix](https://github.com/mekanix)<br><sub>Goran Mekić</sub> | **772** | ▁▁▂▃▂▃▆▇▇▇█▆ |
@@ -341,7 +341,7 @@
 
 <details><summary>Nis (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/m-jovanovic"><img src="https://avatars.githubusercontent.com/u/34191235?s=48" width="24" height="24" alt=""></a> [m-jovanovic](https://github.com/m-jovanovic)<br><sub>Milan Jovanović</sub> | **810** | ▁▁▁▁▁▂▃▂▂▃▆█ |
 | 2 | <a href="https://github.com/zlatnaspirala"><img src="https://avatars.githubusercontent.com/u/3426783?s=48" width="24" height="24" alt=""></a> [zlatnaspirala](https://github.com/zlatnaspirala)<br><sub>Nikola</sub> | **764** | ▂▂▂▂▂▂▁▁▂▂▄█ |

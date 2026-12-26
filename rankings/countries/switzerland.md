@@ -4,9 +4,9 @@
 
 10 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/JonnyBurger"><img src="https://avatars.githubusercontent.com/u/1629785?s=48" width="24" height="24" alt=""></a> [JonnyBurger](https://github.com/JonnyBurger)<br><sub>Jonny Burger</sub> | **925** | 18,389 | 105d | +3% | 129 | 3,401 | 3,795 <sub>6.6%</sub> | ▄▇▅▃▆▆▄▄▇██▅ |
 | 2 | <a href="https://github.com/mafintosh"><img src="https://avatars.githubusercontent.com/u/376661?s=48" width="24" height="24" alt=""></a> [mafintosh](https://github.com/mafintosh)<br><sub>Mathias Buus</sub> | **924** | 2,518 | 0d | -11% | 512 | 6,400 | 250 <sub>15.2%</sub> | ▂▄▆▄▆▄▃▄█▃▄▃ |
@@ -110,9 +110,9 @@
 | 100 | <a href="https://github.com/kenp-io"><img src="https://avatars.githubusercontent.com/u/47064018?s=48" width="24" height="24" alt=""></a> [kenp-io](https://github.com/kenp-io)<br><sub>Ken Pillonel</sub> | **166** | 0 | 0d | +2% | 0 | 786 | · | ▁▁▁█▂▁▁▁▁▁▂▁ |
 | 101 | <a href="https://github.com/fabxc"><img src="https://avatars.githubusercontent.com/u/4948210?s=48" width="24" height="24" alt=""></a> [fabxc](https://github.com/fabxc)<br><sub>Fabian Reinartz</sub> | **134** | 0 | 0d | 0% | 0 | 773 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -146,9 +146,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/oetiker"><img src="https://avatars.githubusercontent.com/u/429279?s=48" width="24" height="24" alt=""></a> [oetiker](https://github.com/oetiker)<br><sub>Tobias Oetiker</sub> | **8,102 <sub>77.6%</sub>** | ▁▂▂▃▁▅▃▆▄██▄ |
 | 2 | <a href="https://github.com/JonnyBurger"><img src="https://avatars.githubusercontent.com/u/1629785?s=48" width="24" height="24" alt=""></a> [JonnyBurger](https://github.com/JonnyBurger)<br><sub>Jonny Burger</sub> | **3,795 <sub>6.6%</sub>** | ▄▇▅▃▆▆▄▄▇██▅ |
@@ -161,9 +161,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/fabaff"><img src="https://avatars.githubusercontent.com/u/116184?s=48" width="24" height="24" alt=""></a> [fabaff](https://github.com/fabaff)<br><sub>Fabian Affolter</sub> | **166d** | ▄▄▄▆▄▅▃▄▆▅█▅ |
 | 2 | <a href="https://github.com/JonnyBurger"><img src="https://avatars.githubusercontent.com/u/1629785?s=48" width="24" height="24" alt=""></a> [JonnyBurger](https://github.com/JonnyBurger)<br><sub>Jonny Burger</sub> | **105d** | ▄▇▅▃▆▆▄▄▇██▅ |
@@ -193,9 +193,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/JohnCoene"><img src="https://avatars.githubusercontent.com/u/7833796?s=48" width="24" height="24" alt=""></a> [JohnCoene](https://github.com/JohnCoene)<br><sub>John Coene</sub> | **+253%** | ▁▁▁▁▁▁▁▁▁█▆▄ |
 | 2 | <a href="https://github.com/Neo-Oli"><img src="https://avatars.githubusercontent.com/u/7983745?s=48" width="24" height="24" alt=""></a> [Neo-Oli](https://github.com/Neo-Oli)<br><sub>glow</sub> | **+222%** | ▂▂▂▂▂▂▂▂▂█▃▄ |
@@ -225,9 +225,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/fabaff"><img src="https://avatars.githubusercontent.com/u/116184?s=48" width="24" height="24" alt=""></a> [fabaff](https://github.com/fabaff)<br><sub>Fabian Affolter</sub> | **2,623** | ▄▄▄▆▄▅▃▄▆▅█▅ |
 | 2 | <a href="https://github.com/alan-agius4"><img src="https://avatars.githubusercontent.com/u/17563226?s=48" width="24" height="24" alt=""></a> [alan-agius4](https://github.com/alan-agius4)<br><sub>Alan Agius</sub> | **2,090** | ▂▄█▅▅▆▃▆▇▆▆▃ |
@@ -293,7 +293,7 @@
 
 <details><summary>Zurich (42)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/JonnyBurger"><img src="https://avatars.githubusercontent.com/u/1629785?s=48" width="24" height="24" alt=""></a> [JonnyBurger](https://github.com/JonnyBurger)<br><sub>Jonny Burger</sub> | **925** | ▄▇▅▃▆▆▄▄▇██▅ |
 | 2 | <a href="https://github.com/hediet"><img src="https://avatars.githubusercontent.com/u/2931520?s=48" width="24" height="24" alt=""></a> [hediet](https://github.com/hediet)<br><sub>Henning Dieterichs</sub> | **919** | ▁▃▂▂▂▂▂▄▆▄█▄ |
@@ -325,7 +325,7 @@
 
 <details><summary>Bern (5)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/andimarafioti"><img src="https://avatars.githubusercontent.com/u/9143109?s=48" width="24" height="24" alt=""></a> [andimarafioti](https://github.com/andimarafioti)<br><sub>Andrés Marafioti</sub> | **877** | ▁▄▄▃▃▄▃▅▄▆█▄ |
 | 2 | <a href="https://github.com/lewtun"><img src="https://avatars.githubusercontent.com/u/26859204?s=48" width="24" height="24" alt=""></a> [lewtun](https://github.com/lewtun) | **791** | ▂▃▂▄▄▅▂▄▂▃██ |
@@ -337,7 +337,7 @@
 
 <details><summary>Basel (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/MrNeRF"><img src="https://avatars.githubusercontent.com/u/33876434?s=48" width="24" height="24" alt=""></a> [MrNeRF](https://github.com/MrNeRF)<br><sub>janusch</sub> | **917** | ▂▂▂▂▁▂▁▃▄█▃▄ |
 | 2 | <a href="https://github.com/marcoroth"><img src="https://avatars.githubusercontent.com/u/6411752?s=48" width="24" height="24" alt=""></a> [marcoroth](https://github.com/marcoroth)<br><sub>Marco Roth</sub> | **912** | ▅▃▄▄▄▃▄█▇▄▄▇ |
@@ -348,7 +348,7 @@
 
 <details><summary>Geneva (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/daniel149afonso"><img src="https://avatars.githubusercontent.com/u/182422760?s=48" width="24" height="24" alt=""></a> [daniel149afonso](https://github.com/daniel149afonso)<br><sub>Daniel</sub> | **654** | ▂▆▆▇█▆▅▃▅▄▇▄ |
 | 2 | <a href="https://github.com/fabianp"><img src="https://avatars.githubusercontent.com/u/277639?s=48" width="24" height="24" alt=""></a> [fabianp](https://github.com/fabianp)<br><sub>Fabian Pedregosa</sub> | **369** | ▁▁▁▁▁▂█▄▅▆▁▁ |

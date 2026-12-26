@@ -4,9 +4,9 @@
 
 16 of the 17 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/glittercowboy"><img src="https://avatars.githubusercontent.com/u/186001655?s=48" width="24" height="24" alt=""></a> [glittercowboy](https://github.com/glittercowboy)<br><sub>TÂCHES</sub> | **889** | 4,403 | 96d | +14% | 117 | 1,288 | unclear | ▃▂▂▃▂▁▁▃▃▅█▄ |
 | 2 | <a href="https://github.com/skylartaylor"><img src="https://avatars.githubusercontent.com/u/26588250?s=48" width="24" height="24" alt=""></a> [skylartaylor](https://github.com/skylartaylor)<br><sub>skylar taylor</sub> | **870** | 11,154 | 48d | +7% | 383 | 119 | 187 <sub>0.4%</sub> | ▁▁▂█▂▁▁▂▂▂▂▃ |
@@ -109,9 +109,9 @@
 | 99 | <a href="https://github.com/jchassoul"><img src="https://avatars.githubusercontent.com/u/874267?s=48" width="24" height="24" alt=""></a> [jchassoul](https://github.com/jchassoul)<br><sub>Jean Chassoul</sub> | **79** | 0 | 0d | 0% | 0 | 78 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 100 | <a href="https://github.com/jeancarlozapata"><img src="https://avatars.githubusercontent.com/u/1937003?s=48" width="24" height="24" alt=""></a> [jeancarlozapata](https://github.com/jeancarlozapata)<br><sub>Jean Carlo</sub> | **54** | 0 | 0d | 0% | 0 | 48 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -145,9 +145,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/fmontes"><img src="https://avatars.githubusercontent.com/u/751424?s=48" width="24" height="24" alt=""></a> [fmontes](https://github.com/fmontes)<br><sub>Freddy Montes</sub> | **1,049 <sub>82.9%</sub>** | ▁▂▂▃▂▄▂▃▇▃█▃ |
 | 2 | <a href="https://github.com/thoughtpunch"><img src="https://avatars.githubusercontent.com/u/140802?s=48" width="24" height="24" alt=""></a> [thoughtpunch](https://github.com/thoughtpunch)<br><sub>Dan Barrett</sub> | **836 <sub>64.4%</sub>** | ▁▄▁▄▄▄█▂▁▁▇▄ |
@@ -164,9 +164,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/xmorera"><img src="https://avatars.githubusercontent.com/u/7174278?s=48" width="24" height="24" alt=""></a> [xmorera](https://github.com/xmorera)<br><sub>Xavier Morera</sub> | **116d** | ▂▃▃▄▅▇▅▅▅▅█▇ |
 | 2 | <a href="https://github.com/glittercowboy"><img src="https://avatars.githubusercontent.com/u/186001655?s=48" width="24" height="24" alt=""></a> [glittercowboy](https://github.com/glittercowboy)<br><sub>TÂCHES</sub> | **96d** | ▃▂▂▃▂▁▁▃▃▅█▄ |
@@ -191,9 +191,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/AndrewJey"><img src="https://avatars.githubusercontent.com/u/8399156?s=48" width="24" height="24" alt=""></a> [AndrewJey](https://github.com/AndrewJey)<br><sub>Andrés Joseph Jiménez Leandro</sub> | **+298%** | ▁▁▁▁▁▁▁▁▁▁▅█ |
 | 2 | <a href="https://github.com/diestrin"><img src="https://avatars.githubusercontent.com/u/909327?s=48" width="24" height="24" alt=""></a> [diestrin](https://github.com/diestrin)<br><sub>Diego Barahona</sub> | **+283%** | ▁▁▁▁▁▁▁▁▃▃▅█ |
@@ -217,9 +217,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/salazarsebas"><img src="https://avatars.githubusercontent.com/u/112297389?s=48" width="24" height="24" alt=""></a> [salazarsebas](https://github.com/salazarsebas)<br><sub>Sebastián Salazar Solano</sub> | **577** | ▁▂▁▂▁▂▂▃▄▆█▆ |
 | 2 | <a href="https://github.com/jetm"><img src="https://avatars.githubusercontent.com/u/474838?s=48" width="24" height="24" alt=""></a> [jetm](https://github.com/jetm)<br><sub>Javier Tia</sub> | **434** | ▁▂▂▂▃▄▂▄▄▅▆█ |
@@ -285,7 +285,7 @@
 
 <details><summary>San José (16)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/JoelVR17"><img src="https://avatars.githubusercontent.com/u/93002899?s=48" width="24" height="24" alt=""></a> [JoelVR17](https://github.com/JoelVR17)<br><sub>Joel Vargas</sub> | **718** | ▄▆▄▅▅▆▇▂▃▁▂█ |
 | 2 | <a href="https://github.com/Bran18"><img src="https://avatars.githubusercontent.com/u/31634868?s=48" width="24" height="24" alt=""></a> [Bran18](https://github.com/Bran18)<br><sub>Brandon Fernández</sub> | **662** | ▁▄▂▂▄▆█▄▄▆▇▅ |
@@ -308,7 +308,7 @@
 
 <details><summary>Cartago (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/salazarsebas"><img src="https://avatars.githubusercontent.com/u/112297389?s=48" width="24" height="24" alt=""></a> [salazarsebas](https://github.com/salazarsebas)<br><sub>Sebastián Salazar Solano</sub> | **837** | ▁▂▁▂▁▂▂▃▄▆█▆ |
 | 2 | <a href="https://github.com/ErickOF"><img src="https://avatars.githubusercontent.com/u/22231306?s=48" width="24" height="24" alt=""></a> [ErickOF](https://github.com/ErickOF)<br><sub>Erick Andrés Obregón Fonseca</sub> | **590** | ▁▃▅▄▃▄▄▄▅█▄▂ |
@@ -319,7 +319,7 @@
 
 <details><summary>Heredia (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/xe-nvdk"><img src="https://avatars.githubusercontent.com/u/64545348?s=48" width="24" height="24" alt=""></a> [xe-nvdk](https://github.com/xe-nvdk)<br><sub>Ignacio Van Droogenbroeck</sub> | **830** | ▁▂▂▂▁▂▂▂▄▄▆█ |
 | 2 | <a href="https://github.com/mfvargas"><img src="https://avatars.githubusercontent.com/u/1533726?s=48" width="24" height="24" alt=""></a> [mfvargas](https://github.com/mfvargas)<br><sub>Manuel Vargas</sub> | **595** | ▁▁▂▂▂▃▁█▄▃▃▁ |

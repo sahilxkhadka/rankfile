@@ -4,9 +4,9 @@
 
 14 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/jph00"><img src="https://avatars.githubusercontent.com/u/346999?s=48" width="24" height="24" alt=""></a> [jph00](https://github.com/jph00)<br><sub>Jeremy Howard</sub> | **936** | 14,715 | 15d | -4% | 27 | 7,816 | 19 <sub>0.2%</sub> | ▂▃▂▃▂▂▄▄▅▂▅█ |
 | 2 | <a href="https://github.com/harlan-zw"><img src="https://avatars.githubusercontent.com/u/5326365?s=48" width="24" height="24" alt=""></a> [harlan-zw](https://github.com/harlan-zw)<br><sub>Harlan Wilton</sub> | **933** | 17,185 | 61d | 0% | 109 | 1,196 | 417 <sub>3.4%</sub> | ▂▃▃▃▂▃▃▅▆▇▆█ |
@@ -111,9 +111,9 @@
 | 101 | <a href="https://github.com/MaryamAustralia"><img src="https://avatars.githubusercontent.com/u/26271749?s=48" width="24" height="24" alt=""></a> [MaryamAustralia](https://github.com/MaryamAustralia)<br><sub>Maryam</sub> | **116** | 0 | 0d | 0% | 0 | 1,703 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 102 | <a href="https://github.com/TuPayChain"><img src="https://avatars.githubusercontent.com/u/49770741?s=48" width="24" height="24" alt=""></a> [TuPayChain](https://github.com/TuPayChain)<br><sub>TuPay </sub> | **110** | 0 | 0d | 0% | 0 | 1,364 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -147,9 +147,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/mnot"><img src="https://avatars.githubusercontent.com/u/74384?s=48" width="24" height="24" alt=""></a> [mnot](https://github.com/mnot)<br><sub>Mark Nottingham</sub> | **2,657 <sub>45.8%</sub>** | ▂▁▁▂▂▄▃▂▁▄▄█ |
 | 2 | <a href="https://github.com/thomasdavis"><img src="https://avatars.githubusercontent.com/u/416209?s=48" width="24" height="24" alt=""></a> [thomasdavis](https://github.com/thomasdavis)<br><sub>Thomas Davis</sub> | **1,993 <sub>44.1%</sub>** | ▄▄▄▂▃▄▄▄█▆▆▄ |
@@ -166,9 +166,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/tysoncung"><img src="https://avatars.githubusercontent.com/u/45380903?s=48" width="24" height="24" alt=""></a> [tysoncung](https://github.com/tysoncung)<br><sub>Tyson Cung</sub> | **365+d** | ▂▃▄▃▂▄▆██▅▃▃ |
 | 2 | <a href="https://github.com/jpillora"><img src="https://avatars.githubusercontent.com/u/633843?s=48" width="24" height="24" alt=""></a> [jpillora](https://github.com/jpillora)<br><sub>Jaime Pillora</sub> | **250d** | ▄▇▅▂▅▆▆█▆██▅ |
@@ -198,9 +198,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/domesticmouse"><img src="https://avatars.githubusercontent.com/u/30503?s=48" width="24" height="24" alt=""></a> [domesticmouse](https://github.com/domesticmouse)<br><sub>Brett Morgan</sub> | **+409%** | ▁▁▁▁▁▁▁▁▂▃██ |
 | 2 | <a href="https://github.com/ghuntley"><img src="https://avatars.githubusercontent.com/u/127353?s=48" width="24" height="24" alt=""></a> [ghuntley](https://github.com/ghuntley)<br><sub>Geoffrey Huntley</sub> | **+345%** | ▃▄▃▂▁▁▁▁▄█▃▂ |
@@ -230,9 +230,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/rvagg"><img src="https://avatars.githubusercontent.com/u/495647?s=48" width="24" height="24" alt=""></a> [rvagg](https://github.com/rvagg)<br><sub>Rod Vagg</sub> | **2,409** | ▂▆▄▃▆▄▇▅▄▄█▅ |
 | 2 | <a href="https://github.com/aaronpowell"><img src="https://avatars.githubusercontent.com/u/434140?s=48" width="24" height="24" alt=""></a> [aaronpowell](https://github.com/aaronpowell)<br><sub>Aaron Powell</sub> | **1,842** | ▂▆▅▄▄▄▄▄▄▅█▇ |
@@ -298,7 +298,7 @@
 
 <details><summary>Sydney (29)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/davecheney"><img src="https://avatars.githubusercontent.com/u/7171?s=48" width="24" height="24" alt=""></a> [davecheney](https://github.com/davecheney)<br><sub>Dave Cheney</sub> | **926** | ▃▄▄▄▂▂▃▃█▅▇▇ |
 | 2 | <a href="https://github.com/alecthomas"><img src="https://avatars.githubusercontent.com/u/41767?s=48" width="24" height="24" alt=""></a> [alecthomas](https://github.com/alecthomas)<br><sub>Alec Thomas</sub> | **907** | ▂▅▃▅▃▄▅█▅▅▆▃ |
@@ -330,7 +330,7 @@
 
 <details><summary>Melbourne (24)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jxom"><img src="https://avatars.githubusercontent.com/u/7336481?s=48" width="24" height="24" alt=""></a> [jxom](https://github.com/jxom) | **922** | ▁▃▂▂▂▂▃▃▃▃█▇ |
 | 2 | <a href="https://github.com/rstacruz"><img src="https://avatars.githubusercontent.com/u/74385?s=48" width="24" height="24" alt=""></a> [rstacruz](https://github.com/rstacruz)<br><sub>Rico Sta. Cruz</sub> | **914** | ▄▃▂▃▃▄▄▄▃▄█▆ |
@@ -361,7 +361,7 @@
 
 <details><summary>Brisbane (14)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/jph00"><img src="https://avatars.githubusercontent.com/u/346999?s=48" width="24" height="24" alt=""></a> [jph00](https://github.com/jph00)<br><sub>Jeremy Howard</sub> | **936** | ▂▃▂▃▂▂▄▄▅▂▅█ |
 | 2 | <a href="https://github.com/petercorke"><img src="https://avatars.githubusercontent.com/u/11801682?s=48" width="24" height="24" alt=""></a> [petercorke](https://github.com/petercorke)<br><sub>Peter Corke</sub> | **844** | ▁▁▁▂▂▂▂█▃▇▆▂ |
@@ -382,7 +382,7 @@
 
 <details><summary>Perth (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/freakboy3742"><img src="https://avatars.githubusercontent.com/u/37345?s=48" width="24" height="24" alt=""></a> [freakboy3742](https://github.com/freakboy3742)<br><sub>Russell Keith-Magee</sub> | **883** | ▂▄▆▅▅▆▆▅▇▅█▅ |
 | 2 | <a href="https://github.com/TimOliver"><img src="https://avatars.githubusercontent.com/u/429119?s=48" width="24" height="24" alt=""></a> [TimOliver](https://github.com/TimOliver)<br><sub>Tim Oliver</sub> | **849** | ▂▃▃▅▆█▅▄▆▄▅▅ |
@@ -393,7 +393,7 @@
 
 <details><summary>Adelaide (3)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/yesmeck"><img src="https://avatars.githubusercontent.com/u/465125?s=48" width="24" height="24" alt=""></a> [yesmeck](https://github.com/yesmeck)<br><sub>Wei Zhu</sub> | **728** | ▁▂▂▂▂▂▇▇▇▅█▅ |
 | 2 | <a href="https://github.com/aussieBIMguru"><img src="https://avatars.githubusercontent.com/u/58870499?s=48" width="24" height="24" alt=""></a> [aussieBIMguru](https://github.com/aussieBIMguru)<br><sub>Gavin Nicholls</sub> | **497** | ▁▁▁▁▁▄▂▇▆█▆▇ |

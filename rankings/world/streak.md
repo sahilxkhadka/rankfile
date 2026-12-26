@@ -1,10 +1,10 @@
-# 🌍 World: Current streak
+# 🌍 World rankings: Streak
 
-[Wander Score](score.md) · [Contributions](contributions.md) · [Claude co-pilots](claude.md) · **Current streak** · [Momentum](momentum.md) · [Code reviews](reviews.md) · [Followers](followers.md)
+[Overall](score.md) · [Contributions](contributions.md) · [With Claude](claude.md) · **Streak** · [Rising](momentum.md) · [Reviews](reviews.md) · [Followers](followers.md)
 
 Top 100 of 15,002 ranked developers in 150 countries.
 
-| # | Developer | Country | Current streak | Year |
+| # | Developer | Country | Streak | Year |
 |--:|:--|:--|--:|:--|
 | 1 | <a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=48" width="24" height="24" alt=""></a> [xiaolai](https://github.com/xiaolai) | 🇨🇳 [China](../countries/china.md) | **365+d** | ▃▄▄▇▅▄▃▅▆█▄▅ |
 | 2 | <a href="https://github.com/phodal"><img src="https://avatars.githubusercontent.com/u/472311?s=48" width="24" height="24" alt=""></a> [phodal](https://github.com/phodal)<br><sub>Fengda Huang</sub> | 🇨🇳 [China](../countries/china.md) | **365+d** | ▁▂▃▄▂▂▃▃▃▄█▇ |

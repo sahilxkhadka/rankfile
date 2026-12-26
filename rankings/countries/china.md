@@ -4,9 +4,9 @@
 
 13 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=48" width="24" height="24" alt=""></a> [xiaolai](https://github.com/xiaolai) | **987** | 39,357 | 365+d | 0% | 31 | 24,414 | 1,724 <sub>5.1%</sub> | ▃▄▄▇▅▄▃▅▆█▄▅ |
 | 2 | <a href="https://github.com/phodal"><img src="https://avatars.githubusercontent.com/u/472311?s=48" width="24" height="24" alt=""></a> [phodal](https://github.com/phodal)<br><sub>Fengda Huang</sub> | **982** | 14,152 | 365+d | +3% | 18 | 20,870 | 342 <sub>1.7%</sub> | ▁▂▃▄▂▂▃▃▃▄█▇ |
@@ -110,9 +110,9 @@
 | 100 | <a href="https://github.com/zdaxie"><img src="https://avatars.githubusercontent.com/u/33708987?s=48" width="24" height="24" alt=""></a> [zdaxie](https://github.com/zdaxie)<br><sub>Zhenda Xie</sub> | **178** | 0 | 0d | -2% | 0 | 5,984 | · | ▁▁▁▁▁▁▁▁█▁▁▁ |
 | 101 | <a href="https://github.com/lifesinger"><img src="https://avatars.githubusercontent.com/u/97227?s=48" width="24" height="24" alt=""></a> [lifesinger](https://github.com/lifesinger) | **157** | 0 | 0d | 0% | 0 | 15,851 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -146,9 +146,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=48" width="24" height="24" alt=""></a> [egoist](https://github.com/egoist)<br><sub>EGOIST</sub> | **7,525 <sub>57.7%</sub>** | ▁▁▂▁▁▁▁▂▂▃▇█ |
 | 2 | <a href="https://github.com/madeye"><img src="https://avatars.githubusercontent.com/u/627917?s=48" width="24" height="24" alt=""></a> [madeye](https://github.com/madeye)<br><sub>Max Lv</sub> | **3,356 <sub>63.5%</sub>** | ▁▁▃▆▆█▅▅▄▂▁▁ |
@@ -165,9 +165,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=48" width="24" height="24" alt=""></a> [xiaolai](https://github.com/xiaolai) | **365+d** | ▃▄▄▇▅▄▃▅▆█▄▅ |
 | 2 | <a href="https://github.com/phodal"><img src="https://avatars.githubusercontent.com/u/472311?s=48" width="24" height="24" alt=""></a> [phodal](https://github.com/phodal)<br><sub>Fengda Huang</sub> | **365+d** | ▁▂▃▄▂▂▃▃▃▄█▇ |
@@ -197,9 +197,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/nihui"><img src="https://avatars.githubusercontent.com/u/171016?s=48" width="24" height="24" alt=""></a> [nihui](https://github.com/nihui) | **+132%** | ▄▄▃▂▄▃▂▃▅▇█▅ |
 | 2 | <a href="https://github.com/bigtreetech"><img src="https://avatars.githubusercontent.com/u/38851044?s=48" width="24" height="24" alt=""></a> [bigtreetech](https://github.com/bigtreetech)<br><sub>BIGTREETECH</sub> | **+79%** | ▄▃▃▃▂▃▂▂▂▁▇█ |
@@ -220,9 +220,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/yegor256"><img src="https://avatars.githubusercontent.com/u/526301?s=48" width="24" height="24" alt=""></a> [yegor256](https://github.com/yegor256)<br><sub>Yegor Bugayenko</sub> | **9,594** | ▃▄▃▃▃▃▃▄▄▄█▅ |
 | 2 | <a href="https://github.com/overtrue"><img src="https://avatars.githubusercontent.com/u/1472352?s=48" width="24" height="24" alt=""></a> [overtrue](https://github.com/overtrue)<br><sub>Chris An</sub> | **2,497** | ▁▁▂▂▂▄▆▄▆▄█▅ |
@@ -288,7 +288,7 @@
 
 <details><summary>Beijing (22)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=48" width="24" height="24" alt=""></a> [xiaolai](https://github.com/xiaolai) | **987** | ▃▄▄▇▅▄▃▅▆█▄▅ |
 | 2 | <a href="https://github.com/hiyouga"><img src="https://avatars.githubusercontent.com/u/16256802?s=48" width="24" height="24" alt=""></a> [hiyouga](https://github.com/hiyouga)<br><sub>Yaowei Zheng</sub> | **957** | ▁▁▁▁▁▁▂▄▄▅█▃ |
@@ -317,7 +317,7 @@
 
 <details><summary>Shanghai (21)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/madeye"><img src="https://avatars.githubusercontent.com/u/627917?s=48" width="24" height="24" alt=""></a> [madeye](https://github.com/madeye)<br><sub>Max Lv</sub> | **931** | ▁▁▃▆▆█▅▅▄▂▁▁ |
 | 2 | <a href="https://github.com/dyc87112"><img src="https://avatars.githubusercontent.com/u/3391170?s=48" width="24" height="24" alt=""></a> [dyc87112](https://github.com/dyc87112)<br><sub>程序猿DD</sub> | **882** | ▅▆▆▅█▇▇▆█▆██ |
@@ -345,7 +345,7 @@
 
 <details><summary>Hangzhou (12)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/phodal"><img src="https://avatars.githubusercontent.com/u/472311?s=48" width="24" height="24" alt=""></a> [phodal](https://github.com/phodal)<br><sub>Fengda Huang</sub> | **982** | ▁▂▃▄▂▂▃▃▃▄█▇ |
 | 2 | <a href="https://github.com/sorrycc"><img src="https://avatars.githubusercontent.com/u/35128?s=48" width="24" height="24" alt=""></a> [sorrycc](https://github.com/sorrycc)<br><sub>chencheng &#40;云谦&#41;</sub> | **956** | ▂▃▃▂▃▃▂▁▂▆█▅ |
@@ -364,7 +364,7 @@
 
 <details><summary>Guangzhou (4)</summary>
 
-| # | Developer | Wander Score | Year |
+| # | Developer | Score | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/CyC2018"><img src="https://avatars.githubusercontent.com/u/36260787?s=48" width="24" height="24" alt=""></a> [CyC2018](https://github.com/CyC2018) | **587** | ▁▁▁▁▁▁▁▁▁▁█▁ |
 | 2 | <a href="https://github.com/coderwhy"><img src="https://avatars.githubusercontent.com/u/10335230?s=48" width="24" height="24" alt=""></a> [coderwhy](https://github.com/coderwhy) | **424** | ▁▁▁▁▁▂▁█▆▁▁▃ |

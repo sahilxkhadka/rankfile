@@ -4,9 +4,9 @@
 
 10 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
-[All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
+[All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Momentum | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
 | 1 | <a href="https://github.com/Vonng"><img src="https://avatars.githubusercontent.com/u/8587410?s=48" width="24" height="24" alt=""></a> [Vonng](https://github.com/Vonng)<br><sub>Feng Ruohang</sub> | **942** | 18,361 | 8d | +5% | 8 | 2,202 | 2,145 <sub>11.7%</sub> | ▂▂▁▂▁▁▂▄█▃▆▄ |
 | 2 | <a href="https://github.com/karlseguin"><img src="https://avatars.githubusercontent.com/u/206480?s=48" width="24" height="24" alt=""></a> [karlseguin](https://github.com/karlseguin)<br><sub>Karl Seguin</sub> | **937** | 7,691 | 96d | +3% | 421 | 2,615 | unclear | ▃▄▄▄▃▄▄▄▆▇█▆ |
@@ -111,9 +111,9 @@
 | 101 | <a href="https://github.com/sayanee"><img src="https://avatars.githubusercontent.com/u/413879?s=48" width="24" height="24" alt=""></a> [sayanee](https://github.com/sayanee)<br><sub>Sayanee Basu</sub> | **156** | 0 | 0d | 0% | 0 | 765 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 102 | <a href="https://github.com/zhouxinyu"><img src="https://avatars.githubusercontent.com/u/3961183?s=48" width="24" height="24" alt=""></a> [zhouxinyu](https://github.com/zhouxinyu)<br><sub>yukon</sub> | **99** | 0 | 0d | 0% | 0 | 804 | · | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 
-"With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
-## Other boards
+## Other rankings
 
 <details><summary>Contributions</summary>
 
@@ -147,9 +147,9 @@
 
 </details>
 
-<details><summary>Claude co-pilots</summary>
+<details><summary>With Claude</summary>
 
-| # | Developer | Claude co-pilots | Year |
+| # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/DIYgod"><img src="https://avatars.githubusercontent.com/u/8266075?s=48" width="24" height="24" alt=""></a> [DIYgod](https://github.com/DIYgod) | **5,033 <sub>57.4%</sub>** | ▂▃▂▂▂▁▁▁▂█▆▇ |
 | 2 | <a href="https://github.com/Brooooooklyn"><img src="https://avatars.githubusercontent.com/u/3468483?s=48" width="24" height="24" alt=""></a> [Brooooooklyn](https://github.com/Brooooooklyn)<br><sub>LongYinan</sub> | **2,166 <sub>56.3%</sub>** | ▂▃▄▅▅▄▄▃▄█▆▆ |
@@ -161,9 +161,9 @@
 
 </details>
 
-<details><summary>Current streak</summary>
+<details><summary>Streak</summary>
 
-| # | Developer | Current streak | Year |
+| # | Developer | Streak | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/NanmiCoder"><img src="https://avatars.githubusercontent.com/u/47178017?s=48" width="24" height="24" alt=""></a> [NanmiCoder](https://github.com/NanmiCoder)<br><sub>程序员阿江-Relakkes</sub> | **187d** | ▂▂▂▅▅▃▅▄▄▅█▄ |
 | 2 | <a href="https://github.com/callmewhy"><img src="https://avatars.githubusercontent.com/u/6276527?s=48" width="24" height="24" alt=""></a> [callmewhy](https://github.com/callmewhy)<br><sub>Haiyang Wang</sub> | **133d** | ▃▃▃▃▂▃▂▂▄▃█▇ |
@@ -193,9 +193,9 @@
 
 </details>
 
-<details><summary>Momentum</summary>
+<details><summary>Rising</summary>
 
-| # | Developer | Momentum | Year |
+| # | Developer | Change | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/yzddmr6"><img src="https://avatars.githubusercontent.com/u/46088090?s=48" width="24" height="24" alt=""></a> [yzddmr6](https://github.com/yzddmr6) | **+491%** | ▁▁▁▁▁▁▁▁▂▄▆█ |
 | 2 | <a href="https://github.com/phith0n"><img src="https://avatars.githubusercontent.com/u/5711185?s=48" width="24" height="24" alt=""></a> [phith0n](https://github.com/phith0n)<br><sub>Owen Gong</sub> | **+249%** | ▁▁▂▂▁▁▁▁▂▂▅█ |
@@ -225,9 +225,9 @@
 
 </details>
 
-<details><summary>Code reviews</summary>
+<details><summary>Reviews</summary>
 
-| # | Developer | Code reviews | Year |
+| # | Developer | Reviews | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/fengmk2"><img src="https://avatars.githubusercontent.com/u/156269?s=48" width="24" height="24" alt=""></a> [fengmk2](https://github.com/fengmk2)<br><sub>MK &#40;fengmk2&#41;</sub> | **2,076** | ▃▂▄▃▃▄▃▃▅▅▅█ |
 | 2 | <a href="https://github.com/JamesNK"><img src="https://avatars.githubusercontent.com/u/303201?s=48" width="24" height="24" alt=""></a> [JamesNK](https://github.com/JamesNK)<br><sub>James Newton-King</sub> | **1,229** | ▅▅▇█▇█▃▅▆▅▇▆ |
