@@ -2,7 +2,7 @@
 
 94 ranked out of 79,199 developers who list Portugal on GitHub. Entry needs about 484 followers. Updated 2026-12-25.
 
-8 of the 11 people checked so far published commits co-authored with Claude in the past year.
+12 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,11 +19,11 @@
 | 9 | <a href="https://github.com/DiogoRibeiro7"><img src="https://avatars.githubusercontent.com/u/15965640?s=48" width="24" height="24" alt=""></a> [DiogoRibeiro7](https://github.com/DiogoRibeiro7)<br><sub>Diogo Ribeiro</sub> | **880** | 37,196 | 120d | 0% | 875 | 684 | 1 | ▁▁▂▂▁▂▂▂█▄▄▄ |
 | 10 | <a href="https://github.com/rcarmo"><img src="https://avatars.githubusercontent.com/u/392683?s=48" width="24" height="24" alt=""></a> [rcarmo](https://github.com/rcarmo)<br><sub>Rui Carmo</sub> | **880** | 33,059 | 365+d | 0% | 22 | 745 | 0 | ▁▂▃▄▆▆▂▂▅▅█▃ |
 | 11 | <a href="https://github.com/snipe"><img src="https://avatars.githubusercontent.com/u/197404?s=48" width="24" height="24" alt=""></a> [snipe](https://github.com/snipe) | **875** | 5,930 | 1d | -5% | 24 | 2,015 | unclear | ▂▃▄▅▅▄▆▇▅▆█▄ |
-| 12 | <a href="https://github.com/macabeus"><img src="https://avatars.githubusercontent.com/u/9501115?s=48" width="24" height="24" alt=""></a> [macabeus](https://github.com/macabeus)<br><sub>Bruno Macabeus</sub> | **854** | 3,289 | 3d | -2% | 16 | 722 | · | ▂▃▄▅▂▂▅▄▅█▅▃ |
-| 13 | <a href="https://github.com/WendellAdriel"><img src="https://avatars.githubusercontent.com/u/11641518?s=48" width="24" height="24" alt=""></a> [WendellAdriel](https://github.com/WendellAdriel)<br><sub>Wendell Adriel</sub> | **853** | 2,844 | 0d | +13% | 48 | 796 | · | ▂▂▂▂▂▂▂▂▂▂▅█ |
-| 14 | <a href="https://github.com/andremion"><img src="https://avatars.githubusercontent.com/u/12762356?s=48" width="24" height="24" alt=""></a> [andremion](https://github.com/andremion)<br><sub>André Mion</sub> | **822** | 1,259 | 12d | +157% | 619 | 580 | · | ▁▂▂▃▂▃▂▂▃▄▇█ |
-| 15 | <a href="https://github.com/matklad"><img src="https://avatars.githubusercontent.com/u/1711539?s=48" width="24" height="24" alt=""></a> [matklad](https://github.com/matklad)<br><sub>Alex Kladov</sub> | **820** | 740 | 0d | -38% | 137 | 7,317 | · | ▄▆▅▅▅▅▄▃█▄▃▁ |
-| 16 | <a href="https://github.com/wbnns"><img src="https://avatars.githubusercontent.com/u/1130872?s=48" width="24" height="24" alt=""></a> [wbnns](https://github.com/wbnns)<br><sub>Will Binns</sub> | **812** | 1,747 | 40d | +13% | 0 | 1,219 | · | ▁▂▂▂▂▂▃▃▅███ |
+| 12 | <a href="https://github.com/macabeus"><img src="https://avatars.githubusercontent.com/u/9501115?s=48" width="24" height="24" alt=""></a> [macabeus](https://github.com/macabeus)<br><sub>Bruno Macabeus</sub> | **854** | 3,289 | 3d | -2% | 16 | 722 | 1,325 <sub>79.7%</sub> | ▂▃▄▅▂▂▅▄▅█▅▃ |
+| 13 | <a href="https://github.com/WendellAdriel"><img src="https://avatars.githubusercontent.com/u/11641518?s=48" width="24" height="24" alt=""></a> [WendellAdriel](https://github.com/WendellAdriel)<br><sub>Wendell Adriel</sub> | **853** | 2,844 | 0d | +13% | 48 | 796 | 1 | ▂▂▂▂▂▂▂▂▂▂▅█ |
+| 14 | <a href="https://github.com/andremion"><img src="https://avatars.githubusercontent.com/u/12762356?s=48" width="24" height="24" alt=""></a> [andremion](https://github.com/andremion)<br><sub>André Mion</sub> | **822** | 1,259 | 12d | +157% | 619 | 580 | 1 <sub>0.3%</sub> | ▁▂▂▃▂▃▂▂▃▄▇█ |
+| 15 | <a href="https://github.com/matklad"><img src="https://avatars.githubusercontent.com/u/1711539?s=48" width="24" height="24" alt=""></a> [matklad](https://github.com/matklad)<br><sub>Alex Kladov</sub> | **820** | 740 | 0d | -38% | 137 | 7,317 | 0 | ▄▆▅▅▅▅▄▃█▄▃▁ |
+| 16 | <a href="https://github.com/wbnns"><img src="https://avatars.githubusercontent.com/u/1130872?s=48" width="24" height="24" alt=""></a> [wbnns](https://github.com/wbnns)<br><sub>Will Binns</sub> | **812** | 1,747 | 40d | +13% | 0 | 1,219 | 20 <sub>1.5%</sub> | ▁▂▂▂▂▂▃▃▅███ |
 | 17 | <a href="https://github.com/mxssl"><img src="https://avatars.githubusercontent.com/u/14476356?s=48" width="24" height="24" alt=""></a> [mxssl](https://github.com/mxssl)<br><sub>Max</sub> | **791** | 412 | 8d | +44% | 115 | 509 | · | ▂▃▃▄▂▅▄▄▄▄██ |
 | 18 | <a href="https://github.com/rochacbruno"><img src="https://avatars.githubusercontent.com/u/458654?s=48" width="24" height="24" alt=""></a> [rochacbruno](https://github.com/rochacbruno)<br><sub>Bruno Rocha</sub> | **789** | 658 | 0d | -56% | 58 | 4,711 | · | ▄▅▄▅▅▆█▄▃▃▃▂ |
 | 19 | <a href="https://github.com/Correia-jpv"><img src="https://avatars.githubusercontent.com/u/16155781?s=48" width="24" height="24" alt=""></a> [Correia-jpv](https://github.com/Correia-jpv)<br><sub>João Correia</sub> | **771** | 32,038 | 7d | 0% | 0 | 498 | · | ▅▆▅▆▅▆▅▄▅▅█▄ |
@@ -145,9 +145,12 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/pirapira"><img src="https://avatars.githubusercontent.com/u/44281?s=48" width="24" height="24" alt=""></a> [pirapira](https://github.com/pirapira)<br><sub>Yoichi Hirai</sub> | **12,748 <sub>11.5%</sub>** | ▁▁▁▃▇█▃▃▇▆▄▂ |
 | 2 | <a href="https://github.com/Th0rgal"><img src="https://avatars.githubusercontent.com/u/41830259?s=48" width="24" height="24" alt=""></a> [Th0rgal](https://github.com/Th0rgal)<br><sub>Thomas Marchand</sub> | **1,588 <sub>6.8%</sub>** | ▂▄▅▂▂▃▃▄▅▇██ |
-| 3 | <a href="https://github.com/rubenmarcus"><img src="https://avatars.githubusercontent.com/u/8454267?s=48" width="24" height="24" alt=""></a> [rubenmarcus](https://github.com/rubenmarcus)<br><sub>Ruben</sub> | **490 <sub>6.2%</sub>** | ▁▁▁▁▁▁▁▂▃▄▇█ |
-| 4 | <a href="https://github.com/nunomaduro"><img src="https://avatars.githubusercontent.com/u/5457236?s=48" width="24" height="24" alt=""></a> [nunomaduro](https://github.com/nunomaduro) | **110 <sub>1%</sub>** | ▃▄▂▄▇▆▄▃▄▅█▅ |
-| 5 | <a href="https://github.com/daniel3303"><img src="https://avatars.githubusercontent.com/u/36623265?s=48" width="24" height="24" alt=""></a> [daniel3303](https://github.com/daniel3303)<br><sub>Daniel Oliveira</sub> | **32 <sub>0.2%</sub>** | ▁▂▂▂▄█▂▂▂▃▃▃ |
+| 3 | <a href="https://github.com/macabeus"><img src="https://avatars.githubusercontent.com/u/9501115?s=48" width="24" height="24" alt=""></a> [macabeus](https://github.com/macabeus)<br><sub>Bruno Macabeus</sub> | **1,325 <sub>79.7%</sub>** | ▂▃▄▅▂▂▅▄▅█▅▃ |
+| 4 | <a href="https://github.com/rubenmarcus"><img src="https://avatars.githubusercontent.com/u/8454267?s=48" width="24" height="24" alt=""></a> [rubenmarcus](https://github.com/rubenmarcus)<br><sub>Ruben</sub> | **490 <sub>6.2%</sub>** | ▁▁▁▁▁▁▁▂▃▄▇█ |
+| 5 | <a href="https://github.com/nunomaduro"><img src="https://avatars.githubusercontent.com/u/5457236?s=48" width="24" height="24" alt=""></a> [nunomaduro](https://github.com/nunomaduro) | **110 <sub>1%</sub>** | ▃▄▂▄▇▆▄▃▄▅█▅ |
+| 6 | <a href="https://github.com/daniel3303"><img src="https://avatars.githubusercontent.com/u/36623265?s=48" width="24" height="24" alt=""></a> [daniel3303](https://github.com/daniel3303)<br><sub>Daniel Oliveira</sub> | **32 <sub>0.2%</sub>** | ▁▂▂▂▄█▂▂▂▃▃▃ |
+| 7 | <a href="https://github.com/wbnns"><img src="https://avatars.githubusercontent.com/u/1130872?s=48" width="24" height="24" alt=""></a> [wbnns](https://github.com/wbnns)<br><sub>Will Binns</sub> | **20 <sub>1.5%</sub>** | ▁▂▂▂▂▂▃▃▅███ |
+| 8 | <a href="https://github.com/andremion"><img src="https://avatars.githubusercontent.com/u/12762356?s=48" width="24" height="24" alt=""></a> [andremion](https://github.com/andremion)<br><sub>André Mion</sub> | **1 <sub>0.3%</sub>** | ▁▂▂▃▂▃▂▂▃▄▇█ |
 
 </details>
 

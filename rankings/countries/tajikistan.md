@@ -2,7 +2,7 @@
 
 53 ranked out of 1,949 developers who list Tajikistan on GitHub. Entry needs about 27 followers. Updated 2026-12-25.
 
-6 of the 11 people checked so far published commits co-authored with Claude in the past year.
+7 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,11 +19,11 @@
 | 9 | <a href="https://github.com/dev-muhammad"><img src="https://avatars.githubusercontent.com/u/63408454?s=48" width="24" height="24" alt=""></a> [dev-muhammad](https://github.com/dev-muhammad)<br><sub>Muhammad Abdugafarov </sub> | **529** | 25 | 22d | +5% | 1 | 38 | 4 <sub>23.5%</sub> | ▃▄▄▃▃▅▇▆▇▇█▅ |
 | 10 | <a href="https://github.com/11bit"><img src="https://avatars.githubusercontent.com/u/4057095?s=48" width="24" height="24" alt=""></a> [11bit](https://github.com/11bit)<br><sub>Ivan Buryak</sub> | **461** | 434 | 2d | +64% | 3 | 49 | 282 <sub>78.8%</sub> | ▁▁▁▁▁▁▁▂█▂█▇ |
 | 11 | <a href="https://github.com/IllMind11"><img src="https://avatars.githubusercontent.com/u/79250459?s=48" width="24" height="24" alt=""></a> [IllMind11](https://github.com/IllMind11)<br><sub>Islom Khushnazarov</sub> | **441** | 3 | 5d | +24% | 1 | 28 | 0 | ▅█▄▆▄▅▅▄▄▄▇▇ |
-| 12 | <a href="https://github.com/umedsondoniyor"><img src="https://avatars.githubusercontent.com/u/8350817?s=48" width="24" height="24" alt=""></a> [umedsondoniyor](https://github.com/umedsondoniyor)<br><sub>Umedzhon Izbasarov</sub> | **432** | 7 | 19d | +24% | 0 | 35 | · | ▁▁▁▂▂▁▃▄▆█▅▄ |
-| 13 | <a href="https://github.com/bezhan2009"><img src="https://avatars.githubusercontent.com/u/157696306?s=48" width="24" height="24" alt=""></a> [bezhan2009](https://github.com/bezhan2009)<br><sub>Karimov Bezhan</sub> | **428** | 717 | 0d | -77% | 0 | 27 | · | ▂▆▃▄▄█▅▅▂▁▁▁ |
-| 14 | <a href="https://github.com/awtb"><img src="https://avatars.githubusercontent.com/u/56587546?s=48" width="24" height="24" alt=""></a> [awtb](https://github.com/awtb)<br><sub>Ilyas Qalandarzoda</sub> | **413** | 999 | 0d | +32% | 0 | 56 | · | ▂▃▃█▂▁▁▁▁▁▁▁ |
-| 15 | <a href="https://github.com/Abdughafur"><img src="https://avatars.githubusercontent.com/u/215494004?s=48" width="24" height="24" alt=""></a> [Abdughafur](https://github.com/Abdughafur)<br><sub>Abdughafur Khujzoda</sub> | **400** | 248 | 2d | +161% | 1 | 54 | · | ▂▁▂▂▁▁▃▂▁▁██ |
-| 16 | <a href="https://github.com/abdullokhonz"><img src="https://avatars.githubusercontent.com/u/153506949?s=48" width="24" height="24" alt=""></a> [abdullokhonz](https://github.com/abdullokhonz)<br><sub>Abdullokhon Ghaibulloev</sub> | **394** | 131 | 0d | -72% | 1 | 432 | · | ▁▁▁▅▄▂▄█▁▁▁▁ |
+| 12 | <a href="https://github.com/umedsondoniyor"><img src="https://avatars.githubusercontent.com/u/8350817?s=48" width="24" height="24" alt=""></a> [umedsondoniyor](https://github.com/umedsondoniyor)<br><sub>Umedzhon Izbasarov</sub> | **432** | 7 | 19d | +24% | 0 | 35 | 0 | ▁▁▁▂▂▁▃▄▆█▅▄ |
+| 13 | <a href="https://github.com/bezhan2009"><img src="https://avatars.githubusercontent.com/u/157696306?s=48" width="24" height="24" alt=""></a> [bezhan2009](https://github.com/bezhan2009)<br><sub>Karimov Bezhan</sub> | **428** | 717 | 0d | -77% | 0 | 27 | 7 <sub>1%</sub> | ▂▆▃▄▄█▅▅▂▁▁▁ |
+| 14 | <a href="https://github.com/awtb"><img src="https://avatars.githubusercontent.com/u/56587546?s=48" width="24" height="24" alt=""></a> [awtb](https://github.com/awtb)<br><sub>Ilyas Qalandarzoda</sub> | **413** | 999 | 0d | +32% | 0 | 56 | 0 | ▂▃▃█▂▁▁▁▁▁▁▁ |
+| 15 | <a href="https://github.com/Abdughafur"><img src="https://avatars.githubusercontent.com/u/215494004?s=48" width="24" height="24" alt=""></a> [Abdughafur](https://github.com/Abdughafur)<br><sub>Abdughafur Khujzoda</sub> | **400** | 248 | 2d | +161% | 1 | 54 | 0 | ▂▁▂▂▁▁▃▂▁▁██ |
+| 16 | <a href="https://github.com/abdullokhonz"><img src="https://avatars.githubusercontent.com/u/153506949?s=48" width="24" height="24" alt=""></a> [abdullokhonz](https://github.com/abdullokhonz)<br><sub>Abdullokhon Ghaibulloev</sub> | **394** | 131 | 0d | -72% | 1 | 432 | 0 | ▁▁▁▅▄▂▄█▁▁▁▁ |
 | 17 | <a href="https://github.com/Dzheka"><img src="https://avatars.githubusercontent.com/u/16388685?s=48" width="24" height="24" alt=""></a> [Dzheka](https://github.com/Dzheka)<br><sub>Eraj Sherov</sub> | **392** | 56 | 0d | +8% | 0 | 33 | · | ▅▃▄▃▅▂▃▇▆▄█▃ |
 | 18 | <a href="https://github.com/MirolimMajidov"><img src="https://avatars.githubusercontent.com/u/30924837?s=48" width="24" height="24" alt=""></a> [MirolimMajidov](https://github.com/MirolimMajidov)<br><sub>Mirolim Majidov</sub> | **386** | 213 | 1d | +116% | 10 | 34 | · | ▆▁▄▆▂▁▁▁▄▇█▅ |
 | 19 | <a href="https://github.com/islom-din"><img src="https://avatars.githubusercontent.com/u/47791792?s=48" width="24" height="24" alt=""></a> [islom-din](https://github.com/islom-din)<br><sub>Islom Nuridinov </sub> | **375** | 7 | 0d | +79% | 0 | 47 | · | ▃▃▂▃▆▄▄▄▄▄█▅ |
@@ -105,9 +105,10 @@
 | 1 | <a href="https://github.com/11bit"><img src="https://avatars.githubusercontent.com/u/4057095?s=48" width="24" height="24" alt=""></a> [11bit](https://github.com/11bit)<br><sub>Ivan Buryak</sub> | **282 <sub>78.8%</sub>** | ▁▁▁▁▁▁▁▂█▂█▇ |
 | 2 | <a href="https://github.com/Amsurur"><img src="https://avatars.githubusercontent.com/u/138652787?s=48" width="24" height="24" alt=""></a> [Amsurur](https://github.com/Amsurur)<br><sub>Muhammadsurur Abdulloev</sub> | **35 <sub>12.6%</sub>** | ▃▃▃▂▂█▆▄▄▅▅▇ |
 | 3 | <a href="https://github.com/veyxov"><img src="https://avatars.githubusercontent.com/u/78646870?s=48" width="24" height="24" alt=""></a> [veyxov](https://github.com/veyxov)<br><sub>Shekhov Ismoil</sub> | **7 <sub>0.5%</sub>** | ▂▂▂▃▄▇▆▃▃▃▆█ |
-| 4 | <a href="https://github.com/faridun-dev"><img src="https://avatars.githubusercontent.com/u/121972180?s=48" width="24" height="24" alt=""></a> [faridun-dev](https://github.com/faridun-dev)<br><sub>Faridun Fatkhullozoda</sub> | **5 <sub>6.8%</sub>** | ▂▃▄█▃▄▂▂▂▅▅▃ |
-| 5 | <a href="https://github.com/Bohirjon"><img src="https://avatars.githubusercontent.com/u/17494227?s=48" width="24" height="24" alt=""></a> [Bohirjon](https://github.com/Bohirjon)<br><sub>Bohirjon Akhmedov</sub> | **4 <sub>2.6%</sub>** | ▂▃▂▃▂▇▂▃▄▃█▇ |
-| 6 | <a href="https://github.com/dev-muhammad"><img src="https://avatars.githubusercontent.com/u/63408454?s=48" width="24" height="24" alt=""></a> [dev-muhammad](https://github.com/dev-muhammad)<br><sub>Muhammad Abdugafarov </sub> | **4 <sub>23.5%</sub>** | ▃▄▄▃▃▅▇▆▇▇█▅ |
+| 4 | <a href="https://github.com/bezhan2009"><img src="https://avatars.githubusercontent.com/u/157696306?s=48" width="24" height="24" alt=""></a> [bezhan2009](https://github.com/bezhan2009)<br><sub>Karimov Bezhan</sub> | **7 <sub>1%</sub>** | ▂▆▃▄▄█▅▅▂▁▁▁ |
+| 5 | <a href="https://github.com/faridun-dev"><img src="https://avatars.githubusercontent.com/u/121972180?s=48" width="24" height="24" alt=""></a> [faridun-dev](https://github.com/faridun-dev)<br><sub>Faridun Fatkhullozoda</sub> | **5 <sub>6.8%</sub>** | ▂▃▄█▃▄▂▂▂▅▅▃ |
+| 6 | <a href="https://github.com/Bohirjon"><img src="https://avatars.githubusercontent.com/u/17494227?s=48" width="24" height="24" alt=""></a> [Bohirjon](https://github.com/Bohirjon)<br><sub>Bohirjon Akhmedov</sub> | **4 <sub>2.6%</sub>** | ▂▃▂▃▂▇▂▃▄▃█▇ |
+| 7 | <a href="https://github.com/dev-muhammad"><img src="https://avatars.githubusercontent.com/u/63408454?s=48" width="24" height="24" alt=""></a> [dev-muhammad](https://github.com/dev-muhammad)<br><sub>Muhammad Abdugafarov </sub> | **4 <sub>23.5%</sub>** | ▃▄▄▃▃▅▇▆▇▇█▅ |
 
 </details>
 
