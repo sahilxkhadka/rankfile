@@ -4,16 +4,16 @@ on:
     inputs:
       rounds:
         description: How many 10-minute rounds to run. Each one commits what it collected.
-        default: '6'
+        default: '28'
       only:
         description: Limit to these countries (comma-separated slugs)
         default: ''
   schedule:
-    # Weekly. Fits in a private repository's free Actions minutes.
-    - cron: '17 2 * * 1'
-    # Every six hours, only when the repository variable REFRESH_OFTEN is "true".
-    # Turn that on once the repository is public, where minutes are free.
-    - cron: '43 */6 * * *'
+    # Once a month. The website is rebuilt from the result and stays the same until the next one,
+    # so visitors never use up GitHub's API limits.
+    - cron: '17 2 1 * *'
+    # Two days later, for whatever that run missed. It stops at once when nothing is missing.
+    - cron: '17 2 3 * *'
 permissions:
   contents: write
 concurrency:
@@ -21,7 +21,6 @@ concurrency:
   cancel-in-progress: false
 jobs:
   refresh:
-    if: github.event.schedule != '43 */6 * * *' || vars.REFRESH_OFTEN == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 350
     steps:
@@ -35,7 +34,9 @@ jobs:
       - name: Collect, render and commit in rounds
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          ROUNDS: ${{ inputs.rounds || '6' }}
+          # 28 rounds are about five and a half hours. Every country is done in the first few; the rest check commits with Claude.
+          ROUNDS: ${{ inputs.rounds || '28' }}
+          CATCH_UP: ${{ github.event.schedule == '17 2 3 * *' && 'true' || '' }}
           ONLY: ${{ inputs.only }}
         run: |
           git config user.name 'github-actions[bot]'

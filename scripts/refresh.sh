@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Refreshes the rankings in rounds. Each round collects, renders the Markdown and pushes,
 # so a run that is cut short loses one round at most.
-#   GITHUB_TOKEN=... ROUNDS=6 MINUTES=10 ONLY=nepal,india scripts/refresh.sh
+#   GITHUB_TOKEN=... ROUNDS=28 MINUTES=10 ONLY=nepal,india scripts/refresh.sh
+# With CATCH_UP=true it only runs until no country is older than 20 days.
 set -uo pipefail
 cd "$(dirname "$0")/.."
 
@@ -27,9 +28,10 @@ publish_with_retries() {
 
 failures=0
 unpushed=0
-for round in $(seq 1 "${ROUNDS:-6}"); do
-  echo "::group::Round $round of ${ROUNDS:-6}"
-  if node scripts/collect.mjs --minutes "${MINUTES:-10}" ${ONLY:+--only "$ONLY"}; then failures=0; else failures=$((failures + 1)); fi
+for round in $(seq 1 "${ROUNDS:-28}"); do
+  if [ -n "${CATCH_UP:-}" ] && [ "$(node scripts/collect.mjs --waiting --fresh 480)" = 0 ]; then echo 'Every country is up to date.'; break; fi
+  echo "::group::Round $round of ${ROUNDS:-28}"
+  if node scripts/collect.mjs --minutes "${MINUTES:-10}" ${ONLY:+--only "$ONLY"} ${CATCH_UP:+--fresh 480}; then failures=0; else failures=$((failures + 1)); fi
   # Countries that finished before a failure are still good.
   git add data
   git diff --cached --quiet || git commit -qm "data: refresh rankings $(date -u +%F)"

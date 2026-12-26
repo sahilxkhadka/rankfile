@@ -1,6 +1,6 @@
 @layer components {
   /* First screen */
-  .stage { display: grid; gap: 40px clamp(40px, 5vw, 80px); padding: clamp(34px, 6vh, 64px) var(--gutter); background: var(--stage); color: var(--on-stage); }
+  .stage { display: grid; gap: 40px clamp(40px, 5vw, 80px); padding: clamp(34px, 6vh, 64px) var(--gutter); border-bottom: 1px solid var(--stage-line); background: var(--stage); color: var(--on-stage); }
   .stage > * { min-width: 0; }
   .stage h1 { font-size: clamp(2.7rem, 9vw, 5.4rem); line-height: 0.9; letter-spacing: -0.055em; }
   .stage h1 em { display: block; overflow: hidden; font-style: normal; padding: 0.08em 0.06em 0.04em 0; }
@@ -9,12 +9,12 @@
   @keyframes title { from { translate: 0 115%; rotate: 3deg; } }
   .search-row, .quick > *, .departures { animation: rise 0.6s 0.15s var(--ease) backwards; }
   .stage p { margin: 14px 0 26px; font-size: 1.12rem; }
-  .finder { display: flex; align-items: center; gap: 14px; width: min(680px, 100%); padding: 9px 9px 9px 22px; border: 0; border-radius: 18px; background: #fff; color: #4b5b64; font-size: 1.2rem; text-align: left; transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease); }
+  .finder { display: flex; align-items: center; gap: 14px; width: min(680px, 100%); padding: 9px 9px 9px 22px; border: 1px solid var(--field-line); border-radius: 18px; background: var(--field); color: var(--on-field); font-size: 1.2rem; text-align: left; transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease); }
   @media (hover: hover) {
     .finder:hover { transform: translateY(-3px); box-shadow: 0 14px 0 -6px rgb(15 28 36 / 0.22); }
   }
   .finder span { flex: 1; padding-top: 0.14em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .finder b { padding: 0.72em 1.3em 0.56em; border-radius: 12px; background: var(--ink); color: #fff; font-size: 1.05rem; }
+  .finder b { padding: 0.72em 1.3em 0.56em; border-radius: 12px; background: var(--go); color: var(--on-go); font-size: 1.05rem; }
   .quick { display: flex; flex-wrap: wrap; gap: 8px; max-width: 680px; margin-top: 18px; }
   .quick > * { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 3px 16px 0; border: 2px solid color-mix(in srgb, var(--on-stage) 28%, transparent); border-radius: 99px; background: none; color: inherit; font-weight: 700; text-decoration: none; transition: background 0.2s, color 0.2s, border-color 0.2s; }
   .quick > .mine { background: var(--on-stage); border-color: var(--on-stage); color: var(--stage); }
@@ -26,15 +26,15 @@
   .scope-name { margin-bottom: 14px; font-weight: 700; }
   .scope { width: fit-content; margin-bottom: 18px; padding: 4px; border-radius: 14px; background: var(--flap); }
   .departures[aria-busy='true'] ol { opacity: 0.5; }
-  .departures { --text: #f4f1e6; --soft: #9fb3be; padding: 26px 28px; border-radius: 28px; background: var(--board); color: var(--text); }
+  .departures { --text: var(--on-board); --soft: var(--board-soft); padding: 26px 28px; border-radius: 28px; background: var(--board); color: var(--text); }
   .departures ol a { display: flex; justify-content: space-between; gap: 10px; padding: 3px 0; border-radius: 6px; text-decoration: none; transition: background 0.2s, transform 0.35s var(--ease); }
   @media (hover: hover) {
-    .departures ol a:hover { background: var(--yellow); transform: scale(1.012); }
+    .departures ol a:hover { background: var(--signal); transform: scale(1.012); }
   }
   .departures .full { display: inline-block; margin-top: 18px; font-weight: 700; }
   .flap { display: flex; gap: 1px; perspective: 300px; font-weight: 700; font-variant-numeric: tabular-nums; font-size: calc((100cqw - 44px) / 25.6); }
   .departures ol { container-type: inline-size; }
-  .flap > span { position: relative; display: grid; place-items: center; width: 1.06em; height: 1.68em; padding-top: 0.12em; border-radius: 3px; background: linear-gradient(var(--flap) 49%, #050b0f 49%, #050b0f 51%, var(--flap) 51%); line-height: 1; }
+  .flap > span { position: relative; display: grid; place-items: center; width: 1.06em; height: 1.68em; padding-top: 0.12em; border-radius: 3px; background: linear-gradient(var(--flap) 49%, var(--slit) 49%, var(--slit) 51%, var(--flap) 51%); line-height: 1; }
 
   /* Cabin */
   .only-narrow { display: none; }

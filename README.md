@@ -21,6 +21,7 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 - **Passports**: a page per developer, with their ranks, their year and where their score comes from. Comes with a picture to share and a README badge.
 - **Compare**: any two developers, side by side.
 - **A website that's quick to browse**: search for anyone, start from your own country, and watch a split-flap board and a plane cabin fill up.
+- **Two looks**: airport yellow or GitHub's own colours, each in light and dark.
 - **At home on a phone**: bottom sheets, swipes between rankings, the phone's own share menu, and an icon on your home screen if you want one.
 
 <!-- rankings:start -->

@@ -17,7 +17,7 @@ export default function How() {
   return (
     <main className="page prose">
       <h1>How it works</h1>
-      <p>Everything comes from GitHub's public API. For each country, we take the most-followed people who name it, or one of its cities, on their profile. Then we rank them by what they did in the past year.</p>
+      <p>Everything comes from GitHub's public API. For each country, we take the most-followed people who name it, or one of its cities, on their profile. Then we rank them by what they did in the past year. The rankings refresh once a month.</p>
       <h2>The overall score</h2>
       <p>The Overall ranking uses a score out of 1,000, made of five parts. Counting contributions alone would put accounts that post hundreds of automated commits a day on top, so no single part can carry someone there.</p>
       <ul className="weights">{SCORE_PARTS.map((p) => <li key={p.key} style={{ flexGrow: p.weight }}><b>{p.weight}</b><span>{p.label}</span></li>)}</ul>
@@ -31,7 +31,7 @@ export default function How() {
       <h2>What this can't see</h2>
       <p>Location is free text, so some people are missed and some land in the wrong country. GitHub can't list people by contributions, so someone with few followers is missing until they add themselves. Private contributions don't count, because not everyone shares theirs.</p>
       <h2 id="join">Not on the list?</h2>
-      <p>You don't need a following. Add your username to <code>config/guests.json</code> in <a href={REPO}>the repository</a>, make sure your GitHub location names one country, and the next refresh ranks you with everyone else.</p>
+      <p>You don't need a following. Add your username to <code>config/guests.json</code> in <a href={REPO}>the repository</a>, make sure your GitHub location names one country, and the next monthly refresh ranks you with everyone else.</p>
       <h2 id="opt-out">Leaving the rankings</h2>
       <p>Open an issue from your account on <a href={`${REPO}/issues`}>the repository</a>. The opt-out list stores a hash, so it doesn't name you.</p>
     </main>

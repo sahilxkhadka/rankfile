@@ -6,6 +6,7 @@ import type { ReactNode } from 'react';
 import { Footer } from '@/features/shell/Footer';
 import { Shell } from '@/features/shell/Shell';
 import { SITE } from '@/lib/site';
+import { DRESS } from '@/lib/theme';
 import { totals } from '@/server/atlas';
 
 // The Latin letters load with the page. Other scripts come from the package above, only where a page uses them.
@@ -26,13 +27,10 @@ export const viewport: Viewport = {
   themeColor: [{ media: '(prefers-color-scheme: light)', color: '#f7f8f6' }, { media: '(prefers-color-scheme: dark)', color: '#0c1820' }],
 };
 
-// Runs before the first paint, so a night visitor never sees a flash of day.
-const THEME = `try{document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'night':'day')}catch{}`;
-
 export default function Layout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" data-theme="day" data-scroll-behavior="smooth" className={overpass.variable} suppressHydrationWarning>
-      <head><script dangerouslySetInnerHTML={{ __html: THEME }} /></head>
+    <html lang="en" data-look="airport" data-theme="day" data-scroll-behavior="smooth" className={overpass.variable} suppressHydrationWarning>
+      <head><script dangerouslySetInnerHTML={{ __html: DRESS }} /></head>
       <body><Shell>{children}<Footer updatedAt={totals().updatedAt} /></Shell></body>
     </html>
   );

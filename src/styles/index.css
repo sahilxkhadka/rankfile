@@ -2,6 +2,7 @@
 @import 'tailwindcss';
 @import 'tw-animate-css';
 @import 'shadcn/tailwind.css';
+@import './themes.css';
 @import './base.css';
 
 @custom-variant dark (&:is([data-theme='night'] *, [data-theme='dark'] *));
@@ -19,23 +20,22 @@
   }
 }
 
-/* The components' colour names, pointed at the tokens in base.css. */
+/* The components' colour names, pointed at the tokens in themes.css. */
 @theme inline {
-  --color-ink: var(--ink);
   --color-background: var(--sky);
   --color-foreground: var(--text);
   --color-card: var(--card);
   --color-card-foreground: var(--text);
   --color-popover: var(--lift);
   --color-popover-foreground: var(--text);
-  --color-primary: var(--yellow);
-  --color-primary-foreground: var(--ink);
+  --color-primary: var(--signal);
+  --color-primary-foreground: var(--on-signal);
   --color-secondary: var(--card);
   --color-secondary-foreground: var(--text);
   --color-muted: var(--card);
   --color-muted-foreground: var(--soft);
-  --color-accent: var(--yellow);
-  --color-accent-foreground: var(--ink);
+  --color-accent: var(--signal);
+  --color-accent-foreground: var(--on-signal);
   --color-destructive: var(--down);
   --color-border: var(--line);
   --color-input: var(--card);

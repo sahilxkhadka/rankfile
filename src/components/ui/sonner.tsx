@@ -7,7 +7,7 @@ function Toaster(props: ToasterProps) {
       position="bottom-center"
       mobileOffset={{ bottom: 'calc(5rem + env(safe-area-inset-bottom))' }}
       style={{ '--normal-bg': 'var(--text)', '--normal-text': 'var(--sky)', '--normal-border': 'transparent', '--border-radius': '14px', fontFamily: 'inherit' } as React.CSSProperties}
-      toastOptions={{ style: { fontSize: '1rem', fontWeight: 600 }, actionButtonStyle: { height: 34, padding: '2px 14px 0', borderRadius: 10, background: 'var(--yellow)', color: 'var(--ink)', fontSize: '0.95rem', fontWeight: 800 } }}
+      toastOptions={{ style: { fontSize: '1rem', fontWeight: 600 }, actionButtonStyle: { height: 34, padding: '2px 14px 0', borderRadius: 10, background: 'var(--signal)', color: 'var(--on-signal)', fontSize: '0.95rem', fontWeight: 800 } }}
       {...props}
     />
   );

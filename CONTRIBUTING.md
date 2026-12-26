@@ -23,9 +23,13 @@ npm run build      # every page as a plain file, in out/ (about two minutes)
 | `src/features/` | One folder per part of the site: home, rankings, profile, compare, search and the shell around them |
 | `src/components/` | Pieces that more than one feature uses |
 | `src/components/ui/` | [shadcn/ui](https://ui.shadcn.com) components (Base UI version) in the site's colours |
-| `src/styles/` | One stylesheet per feature, loaded only by the pages that use it |
+| `src/styles/` | One stylesheet per feature, loaded only by the pages that use it. Every colour is in `themes.css` |
 
 `data/`, `rankings/` and the README's tables are generated. Change the scripts, not the files.
+
+## Colours
+
+There are two looks, airport and GitHub, each in light and dark. They are four blocks of named colours in `src/styles/themes.css`, and nothing else in the site names a colour. To add a look, copy a pair of blocks and offer it in `src/features/shell/Theme.tsx`.
 
 ## How the website is built
 

@@ -8,8 +8,8 @@ const toggleVariants = cva(
   {
     variants: {
       variant: {
-        tab: 'h-11 rounded-lg px-4 font-bold text-muted-foreground hover:text-foreground aria-pressed:text-ink',
-        segment: 'h-10.5 rounded-lg px-4.5 font-bold text-muted-foreground hover:text-foreground aria-pressed:bg-foreground aria-pressed:text-ink',
+        tab: 'h-11 rounded-lg px-4 font-bold text-muted-foreground hover:text-foreground aria-pressed:text-primary-foreground',
+        segment: 'h-10.5 rounded-lg px-4.5 font-bold text-muted-foreground hover:text-foreground aria-pressed:bg-foreground aria-pressed:text-(--board)',
       },
     },
     defaultVariants: { variant: 'tab' },

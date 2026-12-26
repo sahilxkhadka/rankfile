@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Refreshes data/countries, stalest country first, until the time budget is spent.
-//   GITHUB_TOKEN=... node scripts/collect.mjs --minutes 20 [--only nepal,india]
+//   GITHUB_TOKEN=... node scripts/collect.mjs --minutes 20 [--only nepal,india] [--fresh 20]
+// Countries collected in the last `fresh` hours are left alone. With --waiting it only prints how many are older.
 import { GitHub, OutOfTime } from './lib/github.mjs';
 import { toRow } from './lib/metrics.mjs';
 import { byScore, countries, guests, isListed, isOptedOut, loadCountry, places, saveCountry, settings } from './lib/store.mjs';
@@ -165,19 +166,18 @@ async function collectClaude() {
 }
 
 let collecting = true;
+const age = (c) => Date.parse(loadCountry(c.slug)?.updatedAt ?? 0);
+const waiting = () => countries.filter((c) => (only ? only.includes(c.slug) : Date.now() - age(c) > freshFor));
 async function collectRankings() {
-  const age = (c) => Date.parse(loadCountry(c.slug)?.updatedAt ?? 0);
   const order = (c) => (settings.first.indexOf(c.slug) + 1 || 999);
-  const queue = countries
-    .filter((c) => (only ? only.includes(c.slug) : Date.now() - age(c) > freshFor))
-    .sort((a, b) => age(a) - age(b) || order(a) - order(b));
+  const queue = waiting().sort((a, b) => age(a) - age(b) || order(a) - order(b));
   console.log(`${queue.length} countries to refresh, ${minutes} minutes`);
   let failures = 0;
   try {
     const visitors = await loadGuests();
     // A guest's country goes first, so that joining shows up on the next run.
-    const waiting = (c) => (visitors.get(c.slug) ?? []).some((v) => !loadCountry(c.slug)?.users.some((u) => u.login === v.login));
-    if (!only) queue.unshift(...countries.filter((c) => waiting(c) && !queue.includes(c)));
+    const joining = (c) => (visitors.get(c.slug) ?? []).some((v) => !loadCountry(c.slug)?.users.some((u) => u.login === v.login));
+    if (!only) queue.unshift(...countries.filter((c) => joining(c) && !queue.includes(c)));
     const worker = async () => {
       for (let country = queue.shift(); country; country = queue.shift()) {
         try {
@@ -203,4 +203,5 @@ const ignoreTimeout = (error) => {
   if (!(error instanceof OutOfTime)) throw error;
   console.log('Time budget spent. The next run continues from here.');
 };
-await Promise.all([collectRankings().catch(ignoreTimeout), collectClaude().catch(ignoreTimeout)]);
+if ('waiting' in args) console.log(waiting().length);
+else await Promise.all([collectRankings().catch(ignoreTimeout), collectClaude().catch(ignoreTimeout)]);

@@ -2,9 +2,9 @@
   /* Ranking tabs */
   .toolbar { position: sticky; z-index: 10; top: var(--bar); margin: 0 calc(-1 * var(--gutter)); padding: 10px var(--gutter); background: var(--sky); }
   .lenses { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
-  .lenses i { position: absolute; inset: 0; border-radius: 10px; background: var(--yellow); }
+  .lenses i { position: absolute; inset: 0; border-radius: 10px; background: var(--signal); }
   .lenses .clay i { background: var(--clay); }
-  .lenses .clay[aria-pressed='true'] { --ink: #fff; }
+  .lenses .clay[aria-pressed='true'] { --on-signal: #fff; }
   .lenses span { position: relative; }
   .about { padding-top: 0; }
   .about .part { margin-top: 0; }
@@ -49,7 +49,7 @@
     tr:hover .spark polyline { stroke: var(--signal-ink); stroke-width: 2.5; }
   }
 
-  .arrival { padding: 26px var(--gutter) 28px; background: var(--stage); color: var(--on-stage); overflow: hidden; }
+  .arrival { padding: 26px var(--gutter) 28px; border-bottom: 1px solid var(--stage-line); background: var(--stage); color: var(--on-stage); overflow: hidden; }
   .where { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 30px; margin: 14px 0 20px; }
   .arrival h1 { display: flex; align-items: center; gap: 0.22em; min-width: 0; font-size: clamp(2.3rem, 5.4vw, 4.6rem); letter-spacing: -0.055em; }
   .arrival h1 .flag { font-size: 0.72em; line-height: 1; }
@@ -64,9 +64,8 @@
   .clay-panel strong { display: block; font-size: 5.4rem; font-weight: 900; line-height: 0.95; letter-spacing: -0.06em; }
   .languages li { position: relative; display: flex; justify-content: space-between; padding: 7px 12px 4px; }
   .languages li::before { content: ''; position: absolute; inset: 1px auto 1px 0; width: calc(var(--share) * 100%); border-radius: 8px; background: var(--line); opacity: 0.55; }
-  .languages li:first-child::before { background: var(--yellow); opacity: 1; }
-  .languages li:first-child { color: var(--text); }
-  :is([data-theme='night'], [data-theme='dark']) .languages li:first-child :is(b, span) { color: var(--ink); }
+  .languages li:first-child::before { background: var(--signal); opacity: 1; }
+  .languages li:first-child { color: var(--on-signal); }
   .languages b, .languages span { position: relative; }
   @media (max-width: 860px) {
     .ranks tbody tr:active { background: color-mix(in srgb, var(--soft) 22%, var(--card)); }

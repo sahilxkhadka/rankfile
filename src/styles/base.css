@@ -1,29 +1,12 @@
 @layer components {
-  /* Wander GitRank borrows from airports: signage type and colour, a flap board, passports and seats. */
+  /* Wander GitRank borrows from airports: signage type, a flap board, passports and seats. Its colours are in themes.css. */
   :root {
-    --yellow: #ffc61a;
-    --ink: #0f1c24;
-    --clay: #d4603a;
     --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
     --gutter: clamp(18px, 5vw, 80px);
     --bar: 66px;
     font-family: var(--font-latin, 'Overpass Variable'), 'Overpass Variable', 'Helvetica Neue', Arial, sans-serif;
     font-size: 17px;
     line-height: 1.5;
-  }
-  :root, [data-theme='day'] {
-    color-scheme: light;
-    --sky: #f7f8f6; --paper: #f7f8f6; --card: #e5ebec; --text: #0f1c24; --soft: #4b5b64; --line: #c3ced2;
-    --lift: #ffffff; --stage: #ffc61a; --on-stage: #0f1c24;
-    --signal-ink: #b87f00; --clay-text: #a8431f; --up: #0b7257; --down: #a8431f;
-    --board: #0f1c24; --flap: #1c2d38;
-  }
-  :root:is([data-theme='night'], [data-theme='dark']) {
-    color-scheme: dark;
-    --sky: #0c1820; --paper: #11212b; --card: #182c38; --text: #eaf1f4; --soft: #9fb3be; --line: #2b4250;
-    --lift: #182c38; --stage: #0c1820; --on-stage: #ffc61a;
-    --signal-ink: #ffc61a; --clay-text: #f08a63; --up: #4fcfa7; --down: #f08a63;
-    --board: #071016; --flap: #14232d;
   }
   * { -webkit-tap-highlight-color: transparent; }
   html { background: var(--sky); color: var(--text); scrollbar-color: var(--soft) transparent; }
@@ -42,10 +25,10 @@
   @keyframes rise { from { opacity: 0; translate: 0 22px; } }
   @keyframes grow { from { scale: 1 0; } }
   .sr, .skip:not(:focus) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-  .skip:focus { position: fixed; z-index: 60; top: 12px; left: 12px; padding: 10px 16px; background: var(--yellow); color: var(--ink); border-radius: 8px; }
+  .skip:focus { position: fixed; z-index: 60; top: 12px; left: 12px; padding: 10px 16px; background: var(--signal); color: var(--on-signal); border-radius: 8px; }
   .flag { font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif; font-weight: 400; letter-spacing: 0; }
 
-  .face { position: relative; display: inline-grid; place-items: center; flex: none; border-radius: 50%; overflow: hidden; background: var(--yellow); color: var(--ink); font-weight: 800; line-height: 1; }
+  .face { position: relative; display: inline-grid; place-items: center; flex: none; border-radius: 50%; overflow: hidden; background: var(--signal); color: var(--on-signal); font-weight: 800; line-height: 1; }
   .face::before { content: attr(data-letter); }
   .face img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   /* Every button. Overpass sits high in its line, so text gets a little space above it and icons give that space back. */
@@ -62,7 +45,7 @@
   @media (hover: hover) {
     .nav nav a:hover { color: var(--text); }
   }
-  .here { position: absolute; left: 12px; right: 12px; bottom: -1px; height: 4px; background: var(--yellow); }
+  .here { position: absolute; left: 12px; right: 12px; bottom: -1px; height: 4px; background: var(--mark); }
   kbd { margin-left: auto; padding: 2px 8px 0; border-radius: 5px; background: var(--sky); color: var(--soft); font: inherit; font-size: 0.85rem; }
   .tabs, .appbar { display: none; }
   .crumbs { display: flex; flex-wrap: wrap; gap: 4px 9px; font-size: 0.95rem; }
@@ -111,9 +94,9 @@
     .tabs :is(a, button) { display: grid; justify-items: center; gap: 1px; padding: 2px 0; border: 0; background: none; color: var(--soft); font-size: 0.76rem; font-weight: 600; text-decoration: none; }
     .tabs .active { color: var(--text); }
     .tabs span { position: relative; display: grid; place-items: center; width: 56px; height: 30px; }
-    .tabs i { position: absolute; inset: 0; border-radius: 99px; background: var(--yellow); }
+    .tabs i { position: absolute; inset: 0; border-radius: 99px; background: var(--signal); }
     .tabs svg { position: relative; }
-    .tabs .active svg { color: var(--ink); }
+    .tabs .active svg { color: var(--on-signal); }
   }
   @media (max-width: 760px) {
     .page { padding-top: 24px; }

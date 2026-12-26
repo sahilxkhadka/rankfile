@@ -1,5 +1,5 @@
 'use client';
-import { ArrowLeftIcon, ArrowLeftRightIcon, ChartNoAxesColumnIcon, HouseIcon, MoonIcon, SearchIcon, SunIcon, type LucideIcon } from 'lucide-react';
+import { ArrowLeftIcon, ArrowLeftRightIcon, ChartNoAxesColumnIcon, HouseIcon, SearchIcon, type LucideIcon } from 'lucide-react';
 import * as m from 'motion/react-m';
 import { useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
@@ -7,6 +7,7 @@ import { Link } from '@/components/Link';
 import { Button } from '@/components/ui/button';
 import { openSearch } from '@/features/search/open';
 import { toTop } from '@/lib/smooth';
+import { Theme } from './Theme';
 import { cameFromHere, usePath } from './travel';
 
 type Place = { to: string; label: string; icon: LucideIcon };
@@ -27,7 +28,7 @@ export function Nav() {
       <header className="nav">
         <Back path={path} />
         <Link href="/" className="brand" aria-label="Wander GitRank, home">
-          <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#ffc61a" /><path d="M6 11l4.2 12L16 11l5.8 12L26 11" fill="none" stroke="#0f1c24" strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" /></svg>
+          <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="7" fill="var(--signal)" /><path d="M6 11l4.2 12L16 11l5.8 12L26 11" fill="none" stroke="var(--on-signal)" strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" /></svg>
           <span>Wander GitRank</span>
         </Link>
         <nav aria-label="Main">
@@ -48,20 +49,6 @@ export function Nav() {
       </nav>
     </>
   );
-}
-
-/** Colours the browser's own bar like the page. */
-const tint = () => document.querySelectorAll('meta[name="theme-color"]').forEach((meta) => meta.setAttribute('content', getComputedStyle(document.documentElement).getPropertyValue('--sky')));
-
-function Theme() {
-  useEffect(tint, []);
-  const flip = () => {
-    const next = document.documentElement.dataset.theme === 'night' ? 'day' : 'night';
-    const apply = () => { document.documentElement.dataset.theme = next; tint(); };
-    try { localStorage.setItem('theme', next); } catch { /* private mode */ }
-    if (document.startViewTransition) document.startViewTransition(apply); else apply();
-  };
-  return <Button variant="ghost" size="icon" onClick={flip} aria-label="Switch between day and night" title="Switch between day and night"><MoonIcon className="dark:hidden" /><SunIcon className="hidden dark:block" /></Button>;
 }
 
 /** On phones, pages below the main ones get a way back, and their name once the heading has scrolled away. */

@@ -38,11 +38,11 @@ The Rising ranking compares the last 13 full weeks with the 13 before: `(recent 
 
 - Location is free text, so some people are missed and some land in the wrong country.
 - GitHub can't list people by contributions. Someone with few followers is missing until they add themselves.
-- Private contributions are shown but never ranked.
+- Private contributions don't count, because not everyone shares theirs.
 
 ## Keeping the data fresh
 
-The [Refresh rankings](../.github/workflows/refresh.yml) workflow runs weekly and starts with the country that has waited longest.
+The [Refresh rankings](../.github/workflows/refresh.yml) workflow runs on the 1st of every month and starts with the country that has waited longest. Two days later it checks for countries that were missed. In between, everyone sees the same ready-made pages, and no visit uses GitHub's API. Only the profile photos come from GitHub.
 
 - It commits every 10 minutes, so a run that stops early loses little and the next one carries on from there.
 - When a push fails, it tries again, then carries the results into the next round.
@@ -50,7 +50,7 @@ The [Refresh rankings](../.github/workflows/refresh.yml) workflow runs weekly an
 - A result that looks wrong never replaces a good one: a list that shrinks by half, empty calendars, duplicates or incomplete rows.
 - The website is a static build of the last good data, so it stays up whatever happens to a refresh.
 
-Set the repository variable `REFRESH_OFTEN` to `true` to refresh every six hours.
+To refresh sooner, run the workflow by hand from the Actions tab. Give it a country's name in `only` to refresh just that one.
 
 ## Not on the list?
 
