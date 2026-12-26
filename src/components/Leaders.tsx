@@ -1,12 +1,11 @@
-import { useMemo, useState, useSyncExternalStore, useTransition } from 'react';
+import { useMemo, useState, useTransition } from 'react';
 import { Link } from 'react-router';
+import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
 import { flag, load, useData, useIndex, type Country, type CountryFile, type User, type World } from '../lib/data';
+import { useMedia } from '../lib/media';
 import { LENS_NOTES, lensOf, rankBy, show } from '../lib/metrics';
 import { Flap } from './Flap';
 import { LensTabs } from './LensTabs';
-
-const query = '(max-width: 760px)';
-const useSmall = () => useSyncExternalStore((cb) => { const m = matchMedia(query); m.addEventListener('change', cb); return () => m.removeEventListener('change', cb); }, () => matchMedia(query).matches);
 
 /** The split-flap board: the top ten of the world, or of the visitor's own country. */
 export function Leaders({ home }: { home?: Country }) {
@@ -17,10 +16,10 @@ export function Leaders({ home }: { home?: Country }) {
   return (
     <div className="departures" aria-busy={pending}>
       {home && (
-        <div className="scope" role="group" aria-label="Where">
-          <button aria-pressed={!local} onClick={() => startTransition(() => setLocal(false))}>World</button>
-          <button aria-pressed={local} onPointerEnter={() => void load(`countries/${home.slug}`)} onClick={() => startTransition(() => setLocal(true))}><span className="flag">{flag(home.iso)}</span> {home.name}</button>
-        </div>
+        <ToggleGroup className="scope" aria-label="Where" value={[local ? 'home' : 'world']} onValueChange={([next]) => next && startTransition(() => setLocal(next === 'home'))}>
+          <ToggleGroupItem variant="segment" value="world">World</ToggleGroupItem>
+          <ToggleGroupItem variant="segment" value="home" onPointerEnter={() => void load(`countries/${home.slug}`)}><span className="flag">{flag(home.iso)}</span> {home.name}</ToggleGroupItem>
+        </ToggleGroup>
       )}
       <LensTabs value={key} onChange={setKey} />
       <p className="lens-note">{LENS_NOTES[key]}</p>
@@ -43,7 +42,7 @@ function Local({ country, by }: { country: Country; by: string }) {
 /** The third column names the country, or the main language when everyone shares a country. */
 function Rows({ users, by, local = false }: { users: User[]; by: string; local?: boolean }) {
   const lens = lensOf(by);
-  const small = useSmall();
+  const small = useMedia('(max-width: 760px)');
   const { countries } = useIndex();
   const names = useMemo(() => new Map(countries.map((c) => [c.slug, c.name])), [countries]);
   return (

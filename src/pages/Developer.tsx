@@ -1,11 +1,15 @@
 import { motion, useSpring } from 'motion/react';
+import { ArrowLeftRightIcon, CopyIcon, DownloadIcon, Share2Icon } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router';
+import { toast } from 'sonner';
+import { Button, buttonVariants } from '@/components/ui/button';
 import { Crumbs } from '../components/Crumbs';
 import { Face } from '../components/Face';
 import { Meter, Weekdays, YearRing } from '../components/Year';
-import { drawCard } from '../lib/card';
+import { canShare, drawCard, save } from '../lib/card';
 import { num, signed, useCountry, useData, type Country, type CountryFile, type User } from '../lib/data';
+import { usePage } from '../lib/page';
 import { LENSES, SCORE_PARTS, claudeCommits, claudeShare, rankBy, show, stamps, streakDays } from '../lib/metrics';
 
 export default function Developer() {
@@ -27,17 +31,33 @@ function Found({ country, login }: { country: Country; login: string }) {
 }
 
 function Open({ user: u, rank, country, users }: { user: User; rank: number; country: Country; users: User[] }) {
+  usePage(u.login);
   const rx = useSpring(0, { stiffness: 200, damping: 20 });
   const ry = useSpring(0, { stiffness: 200, damping: 20 });
   const marks = stamps(u);
   const ranks = useMemo(() => LENSES.map((lens) => ({ lens, at: rankBy([...users], lens).findIndex((x) => x.login === u.login) + 1 })), [users, u]);
   const [above, below] = [users[rank - 2], users[rank]];
   const share = claudeShare(u);
-  const [note, setNote] = useState('');
+  const [drawing, setDrawing] = useState(false);
+  const shares = canShare();
   const base = `${location.origin}${location.pathname.replace(/[^/]*$/, '')}`;
   const badge = `[![Wander GitRank](${base}badge/${country.slug}/${u.login}.svg)](${base}#/dev/${country.slug}/${u.login})`;
-  const say = (text: string) => { setNote(text); setTimeout(() => setNote(''), 2600); };
-  const copy = async (text: string, done: string) => { try { await navigator.clipboard.writeText(text); say(done); } catch { say("Your browser blocked copying. Select the text and copy it by hand."); } };
+  const copy = async (text: string, done: string) => { try { await navigator.clipboard.writeText(text); toast(done); } catch { toast("Your browser blocked copying."); } };
+  const send = async (file: File) => {
+    try {
+      await navigator.share({ files: [file], text: `${u.name} is #${rank} in ${country.name} on Wander GitRank`, url: `${base}#/dev/${country.slug}/${u.login}` });
+    } catch (error) {
+      // Drawing can outlast the tap that phones ask for, so offer a second one.
+      if ((error as Error).name === 'NotAllowedError') toast('Your card is ready.', { action: { label: 'Share', onClick: () => void send(file) } });
+      else if ((error as Error).name !== 'AbortError') save(file);
+    }
+  };
+  const card = async () => {
+    setDrawing(true);
+    try { const file = await drawCard(u, rank, country, marks); if (shares) await send(file); else save(file); }
+    catch { toast("The picture couldn't be made in this browser."); }
+    finally { setDrawing(false); }
+  };
 
   return (
     <main className="page passport-page">
@@ -65,10 +85,9 @@ function Open({ user: u, rank, country, users }: { user: User; rank: number; cou
       </motion.section>
 
       <div className="actions">
-        <button className="button" onClick={async () => { try { await drawCard(u, rank, country, marks); } catch { say("The image couldn't be made in this browser."); } }}>Download share card</button>
-        <Link className="button quiet" to={`/compare?a=${country.slug}/${u.login}`}>Compare with someone</Link>
-        <button className="button quiet" onClick={() => copy(badge, 'Badge copied. Paste it in your README.')}>Copy README badge</button>
-        <span role="status">{note}</span>
+        <Button onClick={card} disabled={drawing}>{shares ? <Share2Icon /> : <DownloadIcon />}{shares ? 'Share card' : 'Download share card'}</Button>
+        <Link className={buttonVariants({ variant: 'secondary' })} to={`/compare?a=${country.slug}/${u.login}`}><ArrowLeftRightIcon />Compare</Link>
+        <Button variant="secondary" onClick={() => copy(badge, 'Badge copied. Paste it in your README.')}><CopyIcon />Copy badge</Button>
       </div>
 
       <h2 className="part">Ranks in {country.name}</h2>

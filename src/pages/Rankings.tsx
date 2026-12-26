@@ -1,11 +1,17 @@
-import { useDeferredValue, useMemo, useState } from 'react';
+import { useDeferredValue, useMemo } from 'react';
 import { useNavigate, useSearchParams } from 'react-router';
-import { LensTabs } from '../components/LensTabs';
+import { Button } from '@/components/ui/button';
+import { Find } from '../components/Find';
+import { LensTabs, nextLens } from '../components/LensTabs';
+import { Picker } from '../components/Picker';
 import { RankTable } from '../components/RankTable';
-import { flag, useData, useIndex, type World } from '../lib/data';
+import { useData, useIndex, type World } from '../lib/data';
 import { LENS_NOTES, lensOf } from '../lib/metrics';
+import { useKept, usePage } from '../lib/page';
+import { useSwipe } from '../lib/swipe';
 
 export default function Rankings() {
+  usePage('World rankings');
   const { users, boards } = useData<World>('world');
   const { countries } = useIndex();
   const [params, setParams] = useSearchParams();
@@ -13,9 +19,9 @@ export default function Rankings() {
   const region = params.get('region') ?? '';
   const language = params.get('language') ?? '';
   const go = useNavigate();
-  const [text, setText] = useState('');
+  const [text, setText] = useKept('text', '');
   const q = useDeferredValue(text.trim().toLowerCase());
-  const [limit, setLimit] = useState(50);
+  const [limit, setLimit] = useKept('limit', 50);
   const set = (key: string, value: string) => { setLimit(50); setParams((p) => { if (value) p.set(key, value); else p.delete(key); return p; }, { replace: true, preventScrollReset: true }); };
 
   const regionOf = useMemo(() => new Map(countries.map((c) => [c.slug, c.region])), [countries]);
@@ -30,20 +36,28 @@ export default function Rankings() {
   const places = useMemo(() => new Map(ranked.map((u, i) => [u.login, i + 1])), [ranked]);
   const list = ranked.filter((u) => (!region || regionOf.get(u.country!) === region) && (!language || u.language === language) && (!q || u.login.toLowerCase().includes(q) || u.name.toLowerCase().includes(q)));
 
+  const rank = (key: string) => set('by', key === 'score' ? '' : key);
+  const pane = useSwipe<HTMLDivElement>((step) => { const next = nextLens(lens.key, step); if (next) rank(next); });
+  const any = (label: string, values: string[]) => [{ value: '', label }, ...values.map((value) => ({ value, label: value }))];
+
   return (
     <main className="page">
       <h1>World rankings</h1>
-      <div className="toolbar"><LensTabs value={lens.key} onChange={(key) => set('by', key === 'score' ? '' : key)} /></div>
+      <div className="toolbar"><LensTabs value={lens.key} onChange={rank} /></div>
       <p className="lens-note">{LENS_NOTES[lens.key]}</p>
       <div className="filters">
-        <input type="search" value={text} onChange={(e) => setText(e.target.value)} placeholder="Find someone" aria-label="Find someone in this list" />
-        <select value="" onChange={(e) => go(`/country/${e.target.value}${lens.key === 'score' ? '' : `?by=${lens.key}`}`)} aria-label="Open a country"><option value="">All countries</option>{names.map((c) => <option key={c.slug} value={c.slug}>{flag(c.iso)} {c.name}</option>)}</select>
-        <select value={region} onChange={(e) => set('region', e.target.value)} aria-label="Region"><option value="">Every region</option>{regions.map((r) => <option key={r}>{r}</option>)}</select>
-        <select value={language} onChange={(e) => set('language', e.target.value)} aria-label="Main language"><option value="">Every language</option>{languages.map((l) => <option key={l}>{l}</option>)}</select>
+        <Find value={text} onChange={setText} label="Find someone" />
+        <div className="pickers">
+          <Picker label="Country" value="" onChange={(slug) => slug && go(`/country/${slug}${lens.key === 'score' ? '' : `?by=${lens.key}`}`)} options={[{ value: '', label: 'All countries' }, ...names.map((c) => ({ value: c.slug, label: c.name, iso: c.iso }))]} />
+          <Picker label="Region" value={region} onChange={(value) => set('region', value)} options={any('Every region', regions)} />
+          <Picker label="Language" value={language} onChange={(value) => set('language', value)} options={any('Every language', languages)} />
+        </div>
         <span role="status">{list.length} of the top {ranked.length}</span>
       </div>
-      <RankTable users={list.slice(0, limit)} lens={lens} places={places} />
-      {list.length > limit && <button className="button quiet" onClick={() => setLimit((n) => n + 50)}>Show 50 more</button>}
+      <div ref={pane}>
+        <RankTable users={list.slice(0, limit)} lens={lens} places={places} />
+        {list.length > limit && <Button variant="secondary" onClick={() => setLimit((n) => n + 50)}>Show 50 more</Button>}
+      </div>
     </main>
   );
 }

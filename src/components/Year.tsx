@@ -19,7 +19,7 @@ export function YearRing({ weeks, children }: { weeks: number[]; children?: Reac
   const max = Math.max(...weeks, 1);
   const busiest = weeks.indexOf(Math.max(...weeks));
   return (
-    <figure className="ring">
+    <figure className="year-ring">
       <svg viewBox="-110 -110 220 220" role="img" aria-label={`Weekly contributions over the past year. Busiest week: ${num(weeks[busiest])}.`}>
         {weeks.map((n, i) => {
           const turn = ((i + 1) / weeks.length) * 360;

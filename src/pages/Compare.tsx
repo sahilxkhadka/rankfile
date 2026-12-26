@@ -1,11 +1,14 @@
-import { AnimatePresence, motion } from 'motion/react';
+import { motion } from 'motion/react';
 import { Suspense, useState } from 'react';
 import { useSearchParams } from 'react-router';
+import { Button } from '@/components/ui/button';
 import { DuelBars } from '../components/DuelBars';
-import { Palette } from '../components/Palette';
+import { Search } from '../components/Search';
 import { useData, useIndex, type CountryFile, type User, type World } from '../lib/data';
+import { usePage } from '../lib/page';
 
 export default function Compare() {
+  usePage('Compare');
   const [params, setParams] = useSearchParams();
   const { users, boards } = useData<World>('world');
   const [slot, setSlot] = useState<'a' | 'b' | null>(null);
@@ -19,13 +22,13 @@ export default function Compare() {
       <h1>Compare</h1>
       <p className="lens-note">Pick any two ranked developers to see them side by side.</p>
       <Suspense fallback={<p role="status">Loading</p>}><motion.div key={a + b} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}><Match a={a} b={b} change={setSlot} /></motion.div></Suspense>
-      <AnimatePresence>{slot && <Palette onClose={() => setSlot(null)} onPick={([login, , country]) => pick(`${country}/${login}`)} />}</AnimatePresence>
+      <Search open={!!slot} onClose={() => setSlot(null)} onPick={([login, , country]) => pick(`${country}/${login}`)} />
     </main>
   );
 }
 
 type Sides = { a: string; b: string; change: (side: 'a' | 'b') => void };
-const Gone = ({ change }: Pick<Sides, 'change'>) => <div className="empty"><p>One of these developers isn't ranked now. Pick someone else.</p><div className="actions"><button className="button quiet" onClick={() => change('a')}>Change left</button><button className="button quiet" onClick={() => change('b')}>Change right</button></div></div>;
+const Gone = ({ change }: Pick<Sides, 'change'>) => <div className="empty"><p>One of these developers isn't ranked now. Pick someone else.</p><div className="actions"><Button variant="secondary" onClick={() => change('a')}>Change left</Button><Button variant="secondary" onClick={() => change('b')}>Change right</Button></div></div>;
 
 function Match(sides: Sides) {
   const known = new Set(useIndex().countries.map((c) => c.slug));

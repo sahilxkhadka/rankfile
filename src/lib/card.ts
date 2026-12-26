@@ -12,7 +12,7 @@ const picture = (url: string) => new Promise<HTMLImageElement | null>((resolve) 
   img.src = url;
 });
 
-/** Draws the share card (1200 by 630, the size link previews use) and downloads it. */
+/** Draws the share card, 1200 by 630, the size link previews use. */
 export async function drawCard(u: User, rank: number, country: Country, marks: Stamp[]) {
   // A font that fails to load isn't worth losing the card over: the browser's own steps in.
   await document.fonts.load('900 40px "Overpass Variable"', `${u.name ?? ''}${u.login}`).catch(() => []);
@@ -52,7 +52,14 @@ export async function drawCard(u: User, rank: number, country: Country, marks: S
   font(500, 24); g.fillText(`${u.activeDays} active days, ${streakDays(u.streak)}-day streak`, 0, 245);
 
   const blob = await new Promise<Blob>((resolve, reject) => canvas.toBlob((b) => (b ? resolve(b) : reject(new Error('No image'))), 'image/png'));
+  return new File([blob], `${u.login}-wander-gitrank.png`, { type: 'image/png' });
+}
+
+export function save(file: File) {
   const link = document.createElement('a');
-  link.href = URL.createObjectURL(blob); link.download = `${u.login}-wander-gitrank.png`; link.click();
+  link.href = URL.createObjectURL(file); link.download = file.name; link.click();
   setTimeout(() => URL.revokeObjectURL(link.href), 5000);
 }
+
+/** True on phones and tablets that can hand a picture to other apps. */
+export const canShare = () => matchMedia('(pointer: coarse)').matches && !!navigator.canShare?.({ files: [new File([''], 'card.png', { type: 'image/png' })] });

@@ -14,7 +14,7 @@ export const SCORE_PARTS = [
   { key: 'craft', weight: 100, ceiling: 50000, label: 'Craft', of: (u) => logScale(u.stars, 50000) },
 ];
 
-export function wanderScore(user) {
+export function overallScore(user) {
   return Math.round(SCORE_PARTS.reduce((sum, part) => sum + part.weight * part.of(user), 0));
 }
 
@@ -61,7 +61,7 @@ export function derive(row) {
     longestStreak: Math.min(row.longestStreak, 365),
     momentum: momentum(row.weeks),
   };
-  user.score = wanderScore(user);
+  user.score = overallScore(user);
   return user;
 }
 

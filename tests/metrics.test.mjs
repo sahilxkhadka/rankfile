@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { LENSES, cityBoards, claudeCommits, livesIn, SCORE_PARTS, claudeShare, momentum, parseCalendar, rankBy, sparkline, streaks, wanderScore } from '../scripts/lib/metrics.mjs';
+import { LENSES, cityBoards, claudeCommits, livesIn, SCORE_PARTS, claudeShare, momentum, parseCalendar, rankBy, sparkline, streaks, overallScore } from '../scripts/lib/metrics.mjs';
 
 test('an empty today does not break a streak, an empty yesterday does', () => {
   assert.deepEqual(streaks([1, 1, 0, 1, 1, 1, 0]), { current: 3, longest: 3 });
@@ -26,9 +26,9 @@ test('calendar: weekday totals start on Sunday', () => {
 test('the score tops out at 1000 and volume alone cannot win', () => {
   assert.equal(SCORE_PARTS.reduce((s, p) => s + p.weight, 0), 1000);
   const blank = { activeDays: 0, contributions: 0, prs: 0, reviews: 0, issues: 0, followers: 0, stars: 0 };
-  assert.equal(wanderScore(blank), 0);
-  assert.equal(wanderScore({ ...blank, contributions: 1e9 }), 250);
-  assert.equal(wanderScore({ activeDays: 366, contributions: 1e6, prs: 1e5, reviews: 1e5, issues: 0, followers: 1e6, stars: 1e6 }), 1000);
+  assert.equal(overallScore(blank), 0);
+  assert.equal(overallScore({ ...blank, contributions: 1e9 }), 250);
+  assert.equal(overallScore({ activeDays: 366, contributions: 1e6, prs: 1e5, reviews: 1e5, issues: 0, followers: 1e6, stars: 1e6 }), 1000);
 });
 
 test('claude numbers survive commits copied into other repositories', () => {

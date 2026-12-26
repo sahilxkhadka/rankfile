@@ -1,12 +1,18 @@
+import { ArrowLeftIcon, ArrowLeftRightIcon, ChartNoAxesColumnIcon, FlagIcon, HouseIcon, MoonIcon, SearchIcon, type LucideIcon } from 'lucide-react';
 import { motion } from 'motion/react';
-import { Link, NavLink, useLocation } from 'react-router';
+import { useEffect, useState } from 'react';
+import { Link, NavLink, useLocation, useNavigate } from 'react-router';
+import { Button } from '@/components/ui/button';
+import { usePageName } from '../lib/page';
+import { scroller } from '../lib/scroll';
 
-const links = [
-  { to: '/rankings', label: 'Rankings', icon: 'M5 20v-7M12 20V4M19 20v-10' },
-  { to: '/countries', label: 'Countries', icon: 'M5 21V4M5 5c5-3 8 3 14 0v9c-6 3-9-3-14 0' },
-  { to: '/compare', label: 'Compare', icon: 'M8 4v16M8 4 4 8M8 4l4 4M16 20V4M16 20l4-4M16 20l-4-4' },
+type Place = { to: string; label: string; icon: LucideIcon };
+const HOME: Place = { to: '/', label: 'Home', icon: HouseIcon };
+const PLACES: Place[] = [
+  { to: '/rankings', label: 'Rankings', icon: ChartNoAxesColumnIcon },
+  { to: '/countries', label: 'Countries', icon: FlagIcon },
+  { to: '/compare', label: 'Compare', icon: ArrowLeftRightIcon },
 ];
-const SEARCH = 'M11 4a7 7 0 1 1 0 14 7 7 0 0 1 0-14M16.2 16.2 21 21';
 
 export function Nav({ onSearch }: { onSearch: () => void }) {
   const { pathname } = useLocation();
@@ -14,7 +20,10 @@ export function Nav({ onSearch }: { onSearch: () => void }) {
   const lit = (to: string) => (to === '/' ? pathname === '/' : pathname.startsWith(to) || (to === '/countries' && /^\/(country|dev)\//.test(pathname)));
   const flip = () => {
     const next = /night|dark/.test(document.documentElement.dataset.theme ?? '') ? 'day' : 'night';
-    const apply = () => { document.documentElement.dataset.theme = next; };
+    const apply = () => {
+      document.documentElement.dataset.theme = next;
+      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', getComputedStyle(document.documentElement).getPropertyValue('--sky'));
+    };
     try { localStorage.setItem('theme', next); } catch { /* private mode */ }
     if (document.startViewTransition) document.startViewTransition(apply); else apply();
   };
@@ -22,31 +31,54 @@ export function Nav({ onSearch }: { onSearch: () => void }) {
   return (
     <>
       <header className="nav">
+        <Back />
         <Link to="/" className="brand" aria-label="Wander GitRank, home">
           <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#ffc61a" /><path d="M6 11l4.2 12L16 11l5.8 12L26 11" fill="none" stroke="#0f1c24" strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" /></svg>
           <span>Wander GitRank</span>
         </Link>
         <nav aria-label="Main">
-          {[...links, { to: '/how', label: 'How it works' }].map(({ to, label }) => (
+          {[...PLACES, { to: '/how', label: 'How it works' }].map(({ to, label }) => (
             <NavLink key={to} to={to} className={lit(to) ? 'active' : ''}>{label}{lit(to) && <motion.i layoutId="here" className="here" />}</NavLink>
           ))}
         </nav>
-        <button className="tool search" onClick={onSearch}><Icon d={SEARCH} /><span>Search</span><kbd>/</kbd></button>
-        <button className="tool" onClick={flip} aria-label="Switch between day and night" title="Switch between day and night"><Icon d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9" /></button>
+        <Button variant="secondary" size="sm" className="min-w-52 justify-start max-[1080px]:min-w-0 max-[860px]:hidden font-semibold hover:translate-y-0 hover:bg-accent hover:text-accent-foreground hover:shadow-none" onClick={onSearch}><SearchIcon />Search<kbd>/</kbd></Button>
+        <Button variant="ghost" size="icon" onClick={flip} aria-label="Switch between day and night" title="Switch between day and night"><MoonIcon /></Button>
       </header>
 
       {/* On phones the same places sit within reach of a thumb. */}
       <nav className="tabs" aria-label="Main, bottom">
-        {[{ to: '/', label: 'Home', icon: 'M4 11l8-7 8 7v9h-5v-6H9v6H4z' }, ...links].map(({ to, label, icon }) => (
-          <NavLink key={to} to={to} end={to === '/'} className={lit(to) ? 'active' : ''}>
-            <span>{lit(to) && <motion.i layoutId="tab" transition={{ type: 'spring', stiffness: 500, damping: 38 }} />}<Icon d={icon} /></span>{label}
+        {[HOME, ...PLACES].map(({ to, label, icon: Icon }) => (
+          <NavLink key={to} to={to} end={to === '/'} className={lit(to) ? 'active' : ''} onClick={(e) => { if (pathname === to) { e.preventDefault(); toTop(); } }}>
+            <span>{lit(to) && <motion.i layoutId="tab" transition={{ type: 'spring', stiffness: 500, damping: 38 }} />}<Icon size={21} aria-hidden="true" /></span>{label}
           </NavLink>
         ))}
-        <button onClick={onSearch}><span><Icon d={SEARCH} /></span>Search</button>
+        <button onClick={onSearch}><span><SearchIcon size={21} aria-hidden="true" /></span>Search</button>
       </nav>
     </>
   );
 }
 
-export const Icon = ({ d }: { d: string }) => <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={d} /></svg>;
-export const SearchIcon = () => <Icon d={SEARCH} />;
+const toTop = () => (scroller.current ? scroller.current.scrollTo(0) : scrollTo({ top: 0, behavior: 'smooth' }));
+
+/** On phones, pages below the four main ones get a way back, and their name once the heading has scrolled away. */
+function Back() {
+  const { pathname } = useLocation();
+  const go = useNavigate();
+  const name = usePageName();
+  const [past, setPast] = useState(false);
+  useEffect(() => {
+    const look = () => setPast(scrollY > 130);
+    look();
+    addEventListener('scroll', look, { passive: true });
+    return () => removeEventListener('scroll', look);
+  }, []);
+  if (pathname === '/' || PLACES.some(({ to }) => to === pathname)) return null;
+  const [, kind, slug] = pathname.split('/');
+  const up = kind === 'dev' ? `/country/${slug}` : kind === 'country' ? '/countries' : '/';
+  return (
+    <div className="appbar">
+      <Button variant="ghost" size="icon" aria-label="Back" onClick={() => (history.state?.idx > 0 ? go(-1) : go(up, { replace: true }))}><ArrowLeftIcon className="size-6" /></Button>
+      <button className="here-name" data-shown={past} tabIndex={past ? 0 : -1} onClick={toTop}>{name}</button>
+    </div>
+  );
+}

@@ -1,5 +1,6 @@
 import { motion } from 'motion/react';
 import { Link } from 'react-router';
+import { Button } from '@/components/ui/button';
 import { num, signed, type User } from '../lib/data';
 import { claudeCommits, claudeShare, streakDays } from '../lib/metrics';
 import { Face } from './Face';
@@ -18,7 +19,7 @@ export function DuelBars({ a, b, change }: { a: User; b: User; change?: (side: '
     <div className={`corner ${side}`}>
       <Link to={`/dev/${u.country}/${u.login}`}><Face key={u.login} id={u.id} login={u.login} size={92} /><b>{u.login}</b></Link>
       <span>Ahead in {w} of {ROUNDS.length}</span>
-      {change && <button className="button quiet" onClick={() => change(side)} aria-label={`Change ${u.login}`}>Change</button>}
+      {change && <Button variant="secondary" size="sm" onClick={() => change(side)} aria-label={`Change ${u.login}`}>Change</Button>}
     </div>
   );
   return (

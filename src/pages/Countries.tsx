@@ -1,7 +1,11 @@
 import { AnimatePresence, motion } from 'motion/react';
-import { useMemo, useState } from 'react';
+import { useMemo } from 'react';
+import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
 import { CountryCard } from '../components/CountryCard';
+import { Find } from '../components/Find';
+import { Picker } from '../components/Picker';
 import { compact, useIndex, type Country } from '../lib/data';
+import { useKept, usePage } from '../lib/page';
 
 const SORTS: Record<string, [string, (c: Country) => number, (c: Country) => string]> = {
   developers: ['Most developers', (c) => c.developers, (c) => `${compact(c.developers)} developers`],
@@ -12,10 +16,11 @@ const SORTS: Record<string, [string, (c: Country) => number, (c: Country) => str
 };
 
 export default function Countries() {
+  usePage('Countries');
   const { countries } = useIndex();
-  const [sort, setSort] = useState('developers');
-  const [region, setRegion] = useState('');
-  const [text, setText] = useState('');
+  const [sort, setSort] = useKept('sort', 'developers');
+  const [region, setRegion] = useKept('region', '');
+  const [text, setText] = useKept('text', '');
   const [, by, note] = SORTS[sort];
   const regions = useMemo(() => [...new Set(countries.map((c) => c.region))].sort(), [countries]);
   const list = useMemo(() => countries
@@ -25,13 +30,13 @@ export default function Countries() {
     <main className="page">
       <h1>Countries</h1>
       <div className="filters">
-        <input type="search" value={text} onChange={(e) => setText(e.target.value)} placeholder="Find a country" aria-label="Find a country" />
-        <select value={sort} onChange={(e) => setSort(e.target.value)} aria-label="Sort by">{Object.entries(SORTS).map(([key, [title]]) => <option key={key} value={key}>{title}</option>)}</select>
+        <Find value={text} onChange={setText} label="Find a country" />
+        <Picker label="Sort by" value={sort} onChange={setSort} options={Object.entries(SORTS).map(([value, [label]]) => ({ value, label }))} />
       </div>
-      <div className="pills" role="group" aria-label="Region">
-        <button aria-pressed={!region} onClick={() => setRegion('')}>Everywhere <small>{countries.length}</small></button>
-        {regions.map((r) => <button key={r} aria-pressed={r === region} onClick={() => setRegion(r)}>{r} <small>{countries.filter((c) => c.region === r).length}</small></button>)}
-      </div>
+      <ToggleGroup className="pills" aria-label="Region" value={[region || 'all']} onValueChange={([next]) => next && setRegion(next === 'all' ? '' : (next as string))}>
+        <ToggleGroupItem variant="pill" value="all">Everywhere <small>{countries.length}</small></ToggleGroupItem>
+        {regions.map((r) => <ToggleGroupItem key={r} variant="pill" value={r}>{r} <small>{countries.filter((c) => c.region === r).length}</small></ToggleGroupItem>)}
+      </ToggleGroup>
       <ul className="cards">
         <AnimatePresence mode="popLayout" initial={false}>
           {list.map((c) => (

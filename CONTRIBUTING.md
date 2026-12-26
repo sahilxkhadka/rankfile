@@ -19,6 +19,7 @@ npm run build   # type check and production build
 | `scripts/render.mjs` | Writes `rankings/` and the tables in the README |
 | `scripts/site-data.mjs` | Prepares the website's data at build time |
 | `src/` | The website |
+| `src/components/ui/` | [shadcn/ui](https://ui.shadcn.com) components (Base UI version) in the site's colours |
 
 `data/`, `rankings/` and the README's tables are generated. Change the scripts, not the files.
 

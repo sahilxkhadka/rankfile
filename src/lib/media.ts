@@ -1,0 +1,9 @@
+import { useCallback, useSyncExternalStore } from 'react';
+
+export function useMedia(query: string) {
+  const subscribe = useCallback((notify: () => void) => { const m = matchMedia(query); m.addEventListener('change', notify); return () => m.removeEventListener('change', notify); }, [query]);
+  return useSyncExternalStore(subscribe, () => matchMedia(query).matches);
+}
+
+/** The width where the tab bar replaces the menu, as in site.css. */
+export const usePhone = () => useMedia('(max-width: 860px)');

@@ -3,19 +3,22 @@ import { gsap } from 'gsap';
 import { AnimatePresence, motion } from 'motion/react';
 import { useMemo, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
+import { SearchIcon } from 'lucide-react';
+import { buttonVariants } from '@/components/ui/button';
 import { CountryCard } from '../components/CountryCard';
 import { DuelBars } from '../components/DuelBars';
 import { Face } from '../components/Face';
 import { Leaders } from '../components/Leaders';
-import { SearchIcon } from '../components/Nav';
 import { Podium } from '../components/Podium';
 import { Meter } from '../components/Year';
 import { flag, num, useData, useIndex, type Country, type User, type World } from '../lib/data';
 import { homeCountry } from '../lib/home';
 import { claudeCommits, claudeShare } from '../lib/metrics';
+import { usePage } from '../lib/page';
 import { wander } from '../lib/wander';
 
 export function Home({ onSearch }: { onSearch: () => void }) {
+  usePage('');
   const { countries } = useIndex();
   const home = useMemo(() => homeCountry(countries), [countries]);
   const biggest = useMemo(() => [...countries].sort((a, b) => b.developers - a.developers), [countries]);
@@ -28,7 +31,7 @@ export function Home({ onSearch }: { onSearch: () => void }) {
       <section className="join">
         <h2>Not on the list?</h2>
         <p>Rankings start from each country's most-followed developers. If that leaves you out, add yourself. You don't need a following.</p>
-        <Link className="button" to="/how#join">See how to join</Link>
+        <Link className={buttonVariants()} to="/how#join">See how to join</Link>
       </section>
     </main>
   );
@@ -79,7 +82,7 @@ function Places({ biggest, home }: { biggest: Country[]; home?: Country }) {
   }, { scope: root });
   return (
     <section className="band" ref={root}>
-      <div className="lead"><h2>Browse by country</h2><Link className="button quiet" to="/countries">See all {biggest.length}</Link></div>
+      <div className="lead"><h2>Browse by country</h2><Link className={buttonVariants({ variant: 'secondary' })} to="/countries">See all {biggest.length}</Link></div>
       <ul className="cards dozen">{shown.map((c) => <li key={c.slug}><CountryCard country={c} /></li>)}</ul>
     </section>
   );
@@ -135,7 +138,7 @@ function Cabin() {
           ))}
         </ol>
       )}
-      <p className="more"><Link className="button quiet" to="/rankings?by=claude">See the Claude ranking</Link>{checked > 0 && <span>{num(withClaude)} of the {num(checked)} people checked so far use Claude.</span>}</p>
+      <p className="more"><Link className={buttonVariants({ variant: 'secondary' })} to="/rankings?by=claude">See the Claude ranking</Link>{checked > 0 && <span>{num(withClaude)} of the {num(checked)} people checked so far use Claude.</span>}</p>
     </section>
   );
 }
@@ -146,7 +149,7 @@ function Versus() {
   if (!b) return null;
   return (
     <section className="band">
-      <div className="lead"><h2>Compare two developers</h2><Link className="button quiet" to="/compare">Pick your own two</Link></div>
+      <div className="lead"><h2>Compare two developers</h2><Link className={buttonVariants({ variant: 'secondary' })} to="/compare">Pick your own two</Link></div>
       <DuelBars a={a} b={b} />
     </section>
   );

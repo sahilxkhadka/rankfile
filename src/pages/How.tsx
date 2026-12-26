@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router';
 import { SCORE_PARTS } from '../lib/metrics';
+import { usePage } from '../lib/page';
 
 const HOW: Record<string, string> = {
   consistency: 'Days with at least one contribution. Full marks at 260, about every working day.',
@@ -11,6 +12,7 @@ const HOW: Record<string, string> = {
 };
 
 export default function How() {
+  usePage('How it works');
   const { hash } = useLocation();
   useEffect(() => { if (hash) document.getElementById(hash.slice(1))?.scrollIntoView(); }, [hash]);
   return (

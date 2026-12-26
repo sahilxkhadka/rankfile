@@ -25,4 +25,7 @@ The place names in `config/countries.json` started from the location presets of
 > OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 > SOFTWARE.
 
+The components in `src/components/ui` are adapted from [shadcn/ui](https://github.com/shadcn-ui/ui),
+under the same MIT licence. Copyright (c) 2023 shadcn.
+
 Country names and codes come from [world-countries](https://github.com/mledoze/countries) (ODbL 1.0).

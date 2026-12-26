@@ -1,14 +1,19 @@
 import { useGSAP } from '@gsap/react';
 import { gsap } from 'gsap';
-import { useDeferredValue, useMemo, useRef, useState } from 'react';
+import { useDeferredValue, useMemo, useRef } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router';
+import { Button } from '@/components/ui/button';
 import { Crumbs } from '../components/Crumbs';
-import { LensTabs } from '../components/LensTabs';
+import { Find } from '../components/Find';
+import { LensTabs, nextLens } from '../components/LensTabs';
+import { Picker } from '../components/Picker';
 import { Podium } from '../components/Podium';
 import { RankTable } from '../components/RankTable';
 import { Weekdays } from '../components/Year';
 import { claudeUse, compact, flag, num, useCountry, useData, useIndex, type Country, type CountryFile } from '../lib/data';
 import { LENS_NOTES, lensOf, livesIn, rankBy } from '../lib/metrics';
+import { useKept, usePage } from '../lib/page';
+import { useSwipe } from '../lib/swipe';
 
 export default function CountryPage() {
   const country = useCountry(useParams().slug);
@@ -17,34 +22,37 @@ export default function CountryPage() {
 }
 
 function Ranked({ country }: { country: Country }) {
+  usePage(country.name);
   const file = useData<CountryFile>(`countries/${country.slug}`);
   const [params, setParams] = useSearchParams();
   const lens = lensOf(params.get('by'));
   const city = file.cities.find((c) => c.name === params.get('city'))?.name ?? '';
-  const [text, setText] = useState('');
+  const [text, setText] = useKept('text', '');
   const q = useDeferredValue(text.trim().toLowerCase());
-  const [all, setAll] = useState(false);
+  const [all, setAll] = useKept('all', false);
   const set = (key: string, value: string) => setParams((p) => { if (value) p.set(key, value); else p.delete(key); return p; }, { replace: true, preventScrollReset: true });
 
   const ranked = useMemo(() => rankBy(file.users.filter((u) => !city || livesIn(u.location, city)), lens), [file, lens, city]);
   const places = useMemo(() => new Map(ranked.map((u, i) => [u.login, i + 1])), [ranked]);
   const list = q ? ranked.filter((u) => u.login.toLowerCase().includes(q) || u.name.toLowerCase().includes(q)) : ranked;
   const shown = all || q ? list : list.slice(0, 25);
+  const rank = (key: string) => set('by', key === 'score' ? '' : key);
+  const pane = useSwipe<HTMLDivElement>((step) => { const next = nextLens(lens.key, step); if (next) rank(next); });
 
   return (
     <main>
       <Header country={country} file={file} />
       <div className="page flush">
-        <div className="toolbar"><LensTabs value={lens.key} onChange={(key) => set('by', key === 'score' ? '' : key)} /></div>
+        <div className="toolbar"><LensTabs value={lens.key} onChange={rank} /></div>
         <p className="lens-note">{LENS_NOTES[lens.key]} Updated {new Date(file.updatedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long' })}.</p>
         <div className="filters">
-          <input type="search" value={text} onChange={(e) => setText(e.target.value)} placeholder={`Find someone in ${country.name}`} aria-label={`Find someone in ${country.name}`} />
-          {file.cities.length > 0 && (
-            <select value={city} onChange={(e) => set('city', e.target.value)} aria-label="City"><option value="">Every city</option>{file.cities.map((c) => <option key={c.name} value={c.name}>{c.name} ({c.count})</option>)}</select>
-          )}
+          <Find value={text} onChange={setText} label={`Find someone in ${country.name}`} />
+          {file.cities.length > 0 && <Picker label="City" value={city} onChange={(value) => set('city', value)} options={[{ value: '', label: 'Every city' }, ...file.cities.map((c) => ({ value: c.name, label: c.name, note: String(c.count) }))]} />}
         </div>
-        <RankTable users={shown} lens={lens} country={country.slug} places={places} moves={!city && lens.key === 'score'} />
-        {shown.length < list.length && <button className="button quiet" onClick={() => setAll(true)}>Show all {list.length}</button>}
+        <div ref={pane}>
+          <RankTable users={shown} lens={lens} country={country.slug} places={places} moves={!city && lens.key === 'score'} />
+          {shown.length < list.length && <Button variant="secondary" onClick={() => setAll(true)}>Show all {list.length}</Button>}
+        </div>
         <About country={country} file={file} />
       </div>
     </main>
@@ -71,7 +79,7 @@ function Header({ country, file }: { country: Country; file: CountryFile }) {
           <div><dt>Ranked</dt><dd>{file.users.length}</dd></div>
           <div><dt>Followers to get in</dt><dd>{num(file.entryFollowers)}</dd></div>
         </dl>
-        <select value={country.slug} onChange={(e) => go(`/country/${e.target.value}`)} aria-label="Switch country">{names.map((c) => <option key={c.slug} value={c.slug}>{flag(c.iso)} {c.name}</option>)}</select>
+        <Picker label="Switch country" variant="outline" value={country.slug} onChange={(slug) => go(`/country/${slug}`)} options={names.map((c) => ({ value: c.slug, label: c.name, iso: c.iso }))} className="w-64 max-[560px]:w-full" />
       </div>
       <Podium three={country.top.map((u) => ({ ...u, country: country.slug }))} label="Top three" />
     </section>
