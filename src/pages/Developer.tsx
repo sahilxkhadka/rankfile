@@ -43,12 +43,12 @@ function Open({ user: u, rank, country, users }: { user: User; rank: number; cou
   const base = `${location.origin}${location.pathname.replace(/[^/]*$/, '')}`;
   const badge = `[![Wander GitRank](${base}badge/${country.slug}/${u.login}.svg)](${base}#/dev/${country.slug}/${u.login})`;
   const copy = async (text: string, done: string) => { try { await navigator.clipboard.writeText(text); toast(done); } catch { toast("Your browser blocked copying."); } };
-  const send = async (file: File) => {
+  const send = async (file: File, again = false) => {
     try {
       await navigator.share({ files: [file], text: `${u.name} is #${rank} in ${country.name} on Wander GitRank`, url: `${base}#/dev/${country.slug}/${u.login}` });
     } catch (error) {
       // Drawing can outlast the tap that phones ask for, so offer a second one.
-      if ((error as Error).name === 'NotAllowedError') toast('Your card is ready.', { action: { label: 'Share', onClick: () => void send(file) } });
+      if ((error as Error).name === 'NotAllowedError' && !again) toast('Your card is ready.', { action: { label: 'Share', onClick: () => void send(file, true) } });
       else if ((error as Error).name !== 'AbortError') save(file);
     }
   };
