@@ -2,7 +2,7 @@
 
 100 ranked out of 13,457 developers who list Algeria on GitHub. Entry needs about 149 followers. Updated 2026-12-25.
 
-7 of the 11 people checked so far published commits co-authored with Claude in the past year.
+7 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/yasserbdj96"><img src="https://avatars.githubusercontent.com/u/24677945?s=48" width="24" height="24" alt=""></a> [yasserbdj96](https://github.com/yasserbdj96)<br><sub>Boudjada Yasser</sub> | **670** | 783 | 1d | -41% | 0 | 1,160 | 0 | ▂▂▂▂▂█▄▁▂▂▁▁ |
 | 10 | <a href="https://github.com/MoussaabBadla"><img src="https://avatars.githubusercontent.com/u/106885435?s=48" width="24" height="24" alt=""></a> [MoussaabBadla](https://github.com/MoussaabBadla)<br><sub>Moussaab Badla</sub> | **664** | 330 | 7d | +8% | 4 | 195 | 0 | ▂▁▂▂▃▄▆▂▄▃▄█ |
 | 11 | <a href="https://github.com/01walid"><img src="https://avatars.githubusercontent.com/u/983020?s=48" width="24" height="24" alt=""></a> [01walid](https://github.com/01walid)<br><sub>Walid ZIOUCHE</sub> | **650** | 112 | 34d | +589% | 2 | 432 | 46 <sub>50%</sub> | ▁▁▁▂▁▂▁▁▂▆▃█ |
-| 12 | <a href="https://github.com/x4nth055"><img src="https://avatars.githubusercontent.com/u/37851086?s=48" width="24" height="24" alt=""></a> [x4nth055](https://github.com/x4nth055)<br><sub>Rockikz</sub> | **644** | 199 | 2d | +20% | 0 | 850 | · | ▃▄▃▃▄▅▆▄█▆█▄ |
+| 12 | <a href="https://github.com/x4nth055"><img src="https://avatars.githubusercontent.com/u/37851086?s=48" width="24" height="24" alt=""></a> [x4nth055](https://github.com/x4nth055)<br><sub>Rockikz</sub> | **644** | 199 | 2d | +20% | 0 | 850 | 0 | ▃▄▃▃▄▅▆▄█▆█▄ |
 | 13 | <a href="https://github.com/aladin002dz"><img src="https://avatars.githubusercontent.com/u/26669835?s=48" width="24" height="24" alt=""></a> [aladin002dz](https://github.com/aladin002dz)<br><sub>Mahfoudh Arous</sub> | **625** | 557 | 0d | +23% | 53 | 281 | · | ▅▄▃▂▂▂▂▄█▇▃▂ |
 | 14 | <a href="https://github.com/Kadacheahmedrami"><img src="https://avatars.githubusercontent.com/u/147886553?s=48" width="24" height="24" alt=""></a> [Kadacheahmedrami](https://github.com/Kadacheahmedrami)<br><sub>Kadache ahmed rami</sub> | **621** | 528 | 8d | +29% | 0 | 282 | · | ▃▅▂▂▄▆▃▃▃▄▆█ |
 | 15 | <a href="https://github.com/tixxdz"><img src="https://avatars.githubusercontent.com/u/1549291?s=48" width="24" height="24" alt=""></a> [tixxdz](https://github.com/tixxdz)<br><sub>Djalal Harouni</sub> | **613** | 187 | 0d | +42% | 6 | 231 | · | ▁▂▄▄▄▂▂▃▃▂▄█ |

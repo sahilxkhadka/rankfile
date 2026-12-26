@@ -2,7 +2,7 @@
 
 100 ranked out of 25,915 developers who list Belarus on GitHub. Entry needs about 58 followers. Updated 2026-12-25.
 
-4 of the 11 people checked so far published commits co-authored with Claude in the past year.
+4 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/michail-nikolaev"><img src="https://avatars.githubusercontent.com/u/2277142?s=48" width="24" height="24" alt=""></a> [michail-nikolaev](https://github.com/michail-nikolaev)<br><sub>Mikhail Nikalayeu</sub> | **708** | 3,595 | 0d | -45% | 109 | 71 | 64 <sub>1.3%</sub> | ▄▆█▃▂▁▁▁▁▁▁▁ |
 | 10 | <a href="https://github.com/nbulaj"><img src="https://avatars.githubusercontent.com/u/1443426?s=48" width="24" height="24" alt=""></a> [nbulaj](https://github.com/nbulaj)<br><sub>Nikita Bulai</sub> | **690** | 780 | 5d | -54% | 340 | 82 | 0 | ▁▂▃▄▅▄██▆▃▄▃ |
 | 11 | <a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=48" width="24" height="24" alt=""></a> [BEPb](https://github.com/BEPb)<br><sub>Andrej Marinchenko</sub> | **681** | 368 | 46d | 0% | 0 | 29,009 | 0 | ▆█▆▇▆▇▆▆▇▆▇▆ |
-| 12 | <a href="https://github.com/basiliscos"><img src="https://avatars.githubusercontent.com/u/3630048?s=48" width="24" height="24" alt=""></a> [basiliscos](https://github.com/basiliscos)<br><sub>Ivan Baidakou</sub> | **647** | 791 | 0d | -5% | 0 | 88 | · | █▅▅▇▇▄▄▃▃▁▄▃ |
+| 12 | <a href="https://github.com/basiliscos"><img src="https://avatars.githubusercontent.com/u/3630048?s=48" width="24" height="24" alt=""></a> [basiliscos](https://github.com/basiliscos)<br><sub>Ivan Baidakou</sub> | **647** | 791 | 0d | -5% | 0 | 88 | 0 | █▅▅▇▇▄▄▃▃▁▄▃ |
 | 13 | <a href="https://github.com/SecondThundeR"><img src="https://avatars.githubusercontent.com/u/36604233?s=48" width="24" height="24" alt=""></a> [SecondThundeR](https://github.com/SecondThundeR)<br><sub>Uladzislau Hramyka</sub> | **627** | 831 | 0d | -38% | 3 | 65 | · | ▂█▅▇█▇█▇▇▃▅▇ |
 | 14 | <a href="https://github.com/yzh44yzh"><img src="https://avatars.githubusercontent.com/u/460032?s=48" width="24" height="24" alt=""></a> [yzh44yzh](https://github.com/yzh44yzh)<br><sub>Yuri Zhloba</sub> | **625** | 218 | 55d | +82% | 1 | 266 | · | ▁▁▁▁▂▄▃▃▅▆█▅ |
 | 15 | <a href="https://github.com/DmitryScaletta"><img src="https://avatars.githubusercontent.com/u/5096735?s=48" width="24" height="24" alt=""></a> [DmitryScaletta](https://github.com/DmitryScaletta) | **614** | 381 | 0d | +133% | 1 | 60 | · | ▃▂▂▃▃▅▁▃▄█▇▃ |

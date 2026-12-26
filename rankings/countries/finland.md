@@ -2,7 +2,7 @@
 
 100 ranked out of 43,852 developers who list Finland on GitHub. Entry needs about 321 followers. Updated 2026-12-25.
 
-5 of the 11 people checked so far published commits co-authored with Claude in the past year.
+6 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/nikohoffren"><img src="https://avatars.githubusercontent.com/u/82566656?s=48" width="24" height="24" alt=""></a> [nikohoffren](https://github.com/nikohoffren)<br><sub>Niko Hoffrén</sub> | **854** | 3,691 | 6d | +7% | 736 | 647 | 0 | ▆▆▇▇█▆▆▆▅▆▅▇ |
 | 10 | <a href="https://github.com/akheron"><img src="https://avatars.githubusercontent.com/u/70927?s=48" width="24" height="24" alt=""></a> [akheron](https://github.com/akheron)<br><sub>Petri Lehtinen</sub> | **848** | 2,386 | 0d | +69% | 239 | 523 | 16 <sub>0.5%</sub> | ▃█▇▆▆▅▂▃▅▆▅▅ |
 | 11 | <a href="https://github.com/bebraw"><img src="https://avatars.githubusercontent.com/u/166921?s=48" width="24" height="24" alt=""></a> [bebraw](https://github.com/bebraw)<br><sub>Juho Vepsäläinen</sub> | **848** | 7,330 | 4d | -20% | 0 | 2,227 | 0 | ▁▂▁▇█▆▆▆▅▂▃▃ |
-| 12 | <a href="https://github.com/akx"><img src="https://avatars.githubusercontent.com/u/58669?s=48" width="24" height="24" alt=""></a> [akx](https://github.com/akx)<br><sub>Aarni Koskela</sub> | **841** | 1,710 | 40d | -5% | 245 | 540 | · | ▂▃▄▄▂▆▆▅▅▃▇█ |
+| 12 | <a href="https://github.com/akx"><img src="https://avatars.githubusercontent.com/u/58669?s=48" width="24" height="24" alt=""></a> [akx](https://github.com/akx)<br><sub>Aarni Koskela</sub> | **841** | 1,710 | 40d | -5% | 245 | 540 | 88 <sub>3.7%</sub> | ▂▃▄▄▂▆▆▅▅▃▇█ |
 | 13 | <a href="https://github.com/rollecode"><img src="https://avatars.githubusercontent.com/u/1534150?s=48" width="24" height="24" alt=""></a> [rollecode](https://github.com/rollecode)<br><sub>Rolle Laukkarinen</sub> | **838** | 7,186 | 365+d | 0% | 0 | 346 | · | ▂▅▂▄▃▄▄▃▆▃█▅ |
 | 14 | <a href="https://github.com/raine"><img src="https://avatars.githubusercontent.com/u/11027?s=48" width="24" height="24" alt=""></a> [raine](https://github.com/raine)<br><sub>Raine Virta</sub> | **836** | 12,599 | 131d | -0% | 0 | 363 | · | ▄▅▃▅▃▄▄▄▅▄▄█ |
 | 15 | <a href="https://github.com/avehtari"><img src="https://avatars.githubusercontent.com/u/6705400?s=48" width="24" height="24" alt=""></a> [avehtari](https://github.com/avehtari)<br><sub>Aki Vehtari</sub> | **831** | 1,635 | 69d | +78% | 26 | 1,065 | · | ▁▁▁▁▁▁▁▁▂▄█▃ |
@@ -150,9 +150,10 @@
 | # | Developer | Claude co-pilots | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/lahma"><img src="https://avatars.githubusercontent.com/u/171892?s=48" width="24" height="24" alt=""></a> [lahma](https://github.com/lahma)<br><sub>Marko Lahma</sub> | **5,572 <sub>93.7%</sub>** | ▁▁▂▂▁▁▂▅█▃▅▇ |
-| 2 | <a href="https://github.com/hugovk"><img src="https://avatars.githubusercontent.com/u/1324225?s=48" width="24" height="24" alt=""></a> [hugovk](https://github.com/hugovk)<br><sub>Hugo van Kemenade</sub> | **17 <sub>0.3%</sub>** | ▄▄▃█▅▃▄▄▄▂▂▁ |
-| 3 | <a href="https://github.com/akheron"><img src="https://avatars.githubusercontent.com/u/70927?s=48" width="24" height="24" alt=""></a> [akheron](https://github.com/akheron)<br><sub>Petri Lehtinen</sub> | **16 <sub>0.5%</sub>** | ▃█▇▆▆▅▂▃▅▆▅▅ |
-| 4 | <a href="https://github.com/penberg"><img src="https://avatars.githubusercontent.com/u/81939?s=48" width="24" height="24" alt=""></a> [penberg](https://github.com/penberg)<br><sub>Pekka Enberg</sub> | **15 <sub>0.1%</sub>** | ▄▄▃▅▃▃▃▃▅▃█▄ |
+| 2 | <a href="https://github.com/akx"><img src="https://avatars.githubusercontent.com/u/58669?s=48" width="24" height="24" alt=""></a> [akx](https://github.com/akx)<br><sub>Aarni Koskela</sub> | **88 <sub>3.7%</sub>** | ▂▃▄▄▂▆▆▅▅▃▇█ |
+| 3 | <a href="https://github.com/hugovk"><img src="https://avatars.githubusercontent.com/u/1324225?s=48" width="24" height="24" alt=""></a> [hugovk](https://github.com/hugovk)<br><sub>Hugo van Kemenade</sub> | **17 <sub>0.3%</sub>** | ▄▄▃█▅▃▄▄▄▂▂▁ |
+| 4 | <a href="https://github.com/akheron"><img src="https://avatars.githubusercontent.com/u/70927?s=48" width="24" height="24" alt=""></a> [akheron](https://github.com/akheron)<br><sub>Petri Lehtinen</sub> | **16 <sub>0.5%</sub>** | ▃█▇▆▆▅▂▃▅▆▅▅ |
+| 5 | <a href="https://github.com/penberg"><img src="https://avatars.githubusercontent.com/u/81939?s=48" width="24" height="24" alt=""></a> [penberg](https://github.com/penberg)<br><sub>Pekka Enberg</sub> | **15 <sub>0.1%</sub>** | ▄▄▃▅▃▃▃▃▅▃█▄ |
 
 </details>
 

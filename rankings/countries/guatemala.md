@@ -2,7 +2,7 @@
 
 100 ranked out of 8,284 developers who list Guatemala on GitHub. Entry needs about 41 followers. Updated 2026-12-25.
 
-4 of the 11 people checked so far published commits co-authored with Claude in the past year.
+5 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/ykro"><img src="https://avatars.githubusercontent.com/u/398169?s=48" width="24" height="24" alt=""></a> [ykro](https://github.com/ykro)<br><sub>Adrián Catalán</sub> | **641** | 1,715 | 8d | +665% | 0 | 438 | 109 <sub>7.3%</sub> | ▂▂▂▂▂▁▁▁▂▇█▃ |
 | 10 | <a href="https://github.com/dougbutner"><img src="https://avatars.githubusercontent.com/u/1251232?s=48" width="24" height="24" alt=""></a> [dougbutner](https://github.com/dougbutner)<br><sub>Douglas Butner 🜛 Gudasol </sub> | **623** | 613 | 4d | -9% | 0 | 75 | 0 | ▂▂▂▃▄▅▃▄█▅▄▇ |
 | 11 | <a href="https://github.com/Guerra24"><img src="https://avatars.githubusercontent.com/u/9023392?s=48" width="24" height="24" alt=""></a> [Guerra24](https://github.com/Guerra24)<br><sub>Lili</sub> | **619** | 404 | 0d | +9% | 22 | 75 | 0 | ▂▁▃▅█▆▄▅▇▇▆▃ |
-| 12 | <a href="https://github.com/EdwinKestler"><img src="https://avatars.githubusercontent.com/u/4536353?s=48" width="24" height="24" alt=""></a> [EdwinKestler](https://github.com/EdwinKestler)<br><sub>Edwin Kestler</sub> | **615** | 742 | 1d | -26% | 2 | 46 | · | ▁▁▃▃▂▂▃▄█▅▂▂ |
+| 12 | <a href="https://github.com/EdwinKestler"><img src="https://avatars.githubusercontent.com/u/4536353?s=48" width="24" height="24" alt=""></a> [EdwinKestler](https://github.com/EdwinKestler)<br><sub>Edwin Kestler</sub> | **615** | 742 | 1d | -26% | 2 | 46 | 44 <sub>6.9%</sub> | ▁▁▃▃▂▂▃▄█▅▂▂ |
 | 13 | <a href="https://github.com/fjbatresv"><img src="https://avatars.githubusercontent.com/u/7740766?s=48" width="24" height="24" alt=""></a> [fjbatresv](https://github.com/fjbatresv)<br><sub>Javier Batres</sub> | **605** | 373 | 4d | +277% | 9 | 54 | · | ▃▂▂▂▂▂▂▁▂▃█▂ |
 | 14 | <a href="https://github.com/ArielMejiaDev"><img src="https://avatars.githubusercontent.com/u/31971074?s=48" width="24" height="24" alt=""></a> [ArielMejiaDev](https://github.com/ArielMejiaDev) | **598** | 169 | 0d | +33% | 0 | 98 | · | ▂▇█▅▃▅▂▂▃▂▅▂ |
 | 15 | <a href="https://github.com/josealvarez97"><img src="https://avatars.githubusercontent.com/u/21250471?s=48" width="24" height="24" alt=""></a> [josealvarez97](https://github.com/josealvarez97)<br><sub>José A. Alvarez Cabrera</sub> | **583** | 78 | 66d | +25% | 0 | 62 | · | ▃▁▂▂▃▄▅▂▃▃█▆ |
@@ -152,7 +152,8 @@
 | 1 | <a href="https://github.com/albizures"><img src="https://avatars.githubusercontent.com/u/6843073?s=48" width="24" height="24" alt=""></a> [albizures](https://github.com/albizures)<br><sub>Jose Albizures</sub> | **223 <sub>32.5%</sub>** | ▂▂▂▂▂▂▃▃▄▅██ |
 | 2 | <a href="https://github.com/ykro"><img src="https://avatars.githubusercontent.com/u/398169?s=48" width="24" height="24" alt=""></a> [ykro](https://github.com/ykro)<br><sub>Adrián Catalán</sub> | **109 <sub>7.3%</sub>** | ▂▂▂▂▂▁▁▁▂▇█▃ |
 | 3 | <a href="https://github.com/yoelfme"><img src="https://avatars.githubusercontent.com/u/4493680?s=48" width="24" height="24" alt=""></a> [yoelfme](https://github.com/yoelfme)<br><sub>Yoel</sub> | **59 <sub>4.5%</sub>** | ▁▁▁▁▁▁▁▂▂▅█▂ |
-| 4 | <a href="https://github.com/josejuanqm"><img src="https://avatars.githubusercontent.com/u/7193708?s=48" width="24" height="24" alt=""></a> [josejuanqm](https://github.com/josejuanqm)<br><sub>Jose Quintero</sub> | **15 <sub>0.9%</sub>** | ▁▁▆▂▄▂▁▁▂█▃▃ |
+| 4 | <a href="https://github.com/EdwinKestler"><img src="https://avatars.githubusercontent.com/u/4536353?s=48" width="24" height="24" alt=""></a> [EdwinKestler](https://github.com/EdwinKestler)<br><sub>Edwin Kestler</sub> | **44 <sub>6.9%</sub>** | ▁▁▃▃▂▂▃▄█▅▂▂ |
+| 5 | <a href="https://github.com/josejuanqm"><img src="https://avatars.githubusercontent.com/u/7193708?s=48" width="24" height="24" alt=""></a> [josejuanqm](https://github.com/josejuanqm)<br><sub>Jose Quintero</sub> | **15 <sub>0.9%</sub>** | ▁▁▆▂▄▂▁▁▂█▃▃ |
 
 </details>
 

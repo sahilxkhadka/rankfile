@@ -2,7 +2,7 @@
 
 100 ranked out of 7,455 developers who list Cambodia on GitHub. Entry needs about 44 followers. Updated 2026-12-25.
 
-7 of the 11 people checked so far published commits co-authored with Claude in the past year.
+7 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/rithythul"><img src="https://avatars.githubusercontent.com/u/5461492?s=48" width="24" height="24" alt=""></a> [rithythul](https://github.com/rithythul) | **687** | 3,277 | 6d | -22% | 7 | 69 | 229 <sub>7.5%</sub> | ▁▂▃▂▂▃▂▅█▆▂▄ |
 | 10 | <a href="https://github.com/Rathanak-Phan"><img src="https://avatars.githubusercontent.com/u/173990272?s=48" width="24" height="24" alt=""></a> [Rathanak-Phan](https://github.com/Rathanak-Phan)<br><sub>Rathanak Phan</sub> | **676** | 778 | 27d | +288% | 3 | 47 | 0 | ▁▂▁▁▁▂▁▁▂▄▅█ |
 | 11 | <a href="https://github.com/chantouchsek"><img src="https://avatars.githubusercontent.com/u/26726287?s=48" width="24" height="24" alt=""></a> [chantouchsek](https://github.com/chantouchsek)<br><sub>Chantouch Sek</sub> | **648** | 225 | 3d | +52% | 2 | 56 | 0 | ▂▄▃▇█▃▃▄▅▇▇▄ |
-| 12 | <a href="https://github.com/tochratana"><img src="https://avatars.githubusercontent.com/u/159990218?s=48" width="24" height="24" alt=""></a> [tochratana](https://github.com/tochratana)<br><sub>Toch Ratana</sub> | **620** | 940 | 0d | -66% | 0 | 108 | · | ▂▅▆█▇▅▃▅▅▂▁▂ |
+| 12 | <a href="https://github.com/tochratana"><img src="https://avatars.githubusercontent.com/u/159990218?s=48" width="24" height="24" alt=""></a> [tochratana](https://github.com/tochratana)<br><sub>Toch Ratana</sub> | **620** | 940 | 0d | -66% | 0 | 108 | 0 | ▂▅▆█▇▅▃▅▅▂▁▂ |
 | 13 | <a href="https://github.com/shiliaiwei"><img src="https://avatars.githubusercontent.com/u/70220432?s=48" width="24" height="24" alt=""></a> [shiliaiwei](https://github.com/shiliaiwei)<br><sub>史力爱卫</sub> | **600** | 2,019 | 5d | -8% | 19 | 60 | · | ▁▁▃▅▄█▁▂▁▁▂▃ |
 | 14 | <a href="https://github.com/Mengsreang-Chhoeung"><img src="https://avatars.githubusercontent.com/u/63326252?s=48" width="24" height="24" alt=""></a> [Mengsreang-Chhoeung](https://github.com/Mengsreang-Chhoeung)<br><sub>Mengsreang Chhoeung</sub> | **595** | 322 | 5d | -20% | 13 | 103 | · | ▂▁▂▂▂▁▄▄▆█▅▂ |
 | 15 | <a href="https://github.com/rin-yato"><img src="https://avatars.githubusercontent.com/u/106462074?s=48" width="24" height="24" alt=""></a> [rin-yato](https://github.com/rin-yato)<br><sub>Yato</sub> | **592** | 398 | 70d | +460% | 0 | 70 | · | ▁▁▁▁▁▁▁▁▁▂▄█ |

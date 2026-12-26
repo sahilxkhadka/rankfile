@@ -2,7 +2,7 @@
 
 99 ranked out of 7,528 developers who list Dominican Republic on GitHub. Entry needs about 53 followers. Updated 2026-12-25.
 
-7 of the 11 people checked so far published commits co-authored with Claude in the past year.
+8 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/fraineralex"><img src="https://avatars.githubusercontent.com/u/89224196?s=48" width="24" height="24" alt=""></a> [fraineralex](https://github.com/fraineralex)<br><sub>Frainer Encarnación</sub> | **691** | 600 | 15d | +16% | 1 | 92 | 0 | ▆█▄▂▂█▆▃▄▆█▄ |
 | 10 | <a href="https://github.com/sgermosen"><img src="https://avatars.githubusercontent.com/u/23745678?s=48" width="24" height="24" alt=""></a> [sgermosen](https://github.com/sgermosen)<br><sub>Starling Germosen</sub> | **659** | 242 | 9d | +107% | 0 | 729 | 16 <sub>9.1%</sub> | ▁▂▂▂▁▂▂▂▂▂█▆ |
 | 11 | <a href="https://github.com/GianCastle"><img src="https://avatars.githubusercontent.com/u/6842883?s=48" width="24" height="24" alt=""></a> [GianCastle](https://github.com/GianCastle)<br><sub>Giancarlos Castillo</sub> | **657** | 229 | 0d | +86% | 0 | 54 | 0 | ▄▇▇▆█▅▃▃▃▃█▇ |
-| 12 | <a href="https://github.com/felixalguzman"><img src="https://avatars.githubusercontent.com/u/17243615?s=48" width="24" height="24" alt=""></a> [felixalguzman](https://github.com/felixalguzman)<br><sub>Félix Alejandro Guzmán</sub> | **632** | 262 | 0d | -64% | 0 | 88 | · | ▂█▅▄▅▅▄▄▂▂▂▂ |
+| 12 | <a href="https://github.com/felixalguzman"><img src="https://avatars.githubusercontent.com/u/17243615?s=48" width="24" height="24" alt=""></a> [felixalguzman](https://github.com/felixalguzman)<br><sub>Félix Alejandro Guzmán</sub> | **632** | 262 | 0d | -64% | 0 | 88 | 114 <sub>68.7%</sub> | ▂█▅▄▅▅▄▄▂▂▂▂ |
 | 13 | <a href="https://github.com/Rudxain"><img src="https://avatars.githubusercontent.com/u/76864299?s=48" width="24" height="24" alt=""></a> [Rudxain](https://github.com/Rudxain)<br><sub>Ricardo Fernández Serrata</sub> | **624** | 1,143 | 1d | -5% | 26 | 91 | · | ▄▂▃▂▂█▃▂▁▁▃▃ |
 | 14 | <a href="https://github.com/jeasoft"><img src="https://avatars.githubusercontent.com/u/424073?s=48" width="24" height="24" alt=""></a> [jeasoft](https://github.com/jeasoft)<br><sub>Jearel Alcantara</sub> | **618** | 716 | 24d | +35% | 0 | 83 | · | ▁▂▁▂▆▃▂▂▂▂▆█ |
 | 15 | <a href="https://github.com/ming-tsai"><img src="https://avatars.githubusercontent.com/u/37890026?s=48" width="24" height="24" alt=""></a> [ming-tsai](https://github.com/ming-tsai)<br><sub>Ming Tsai</sub> | **608** | 92 | 365+d | +218% | 0 | 107 | · | ▂▂▂▂▂▂▂▂▂▂▃█ |
@@ -151,10 +151,11 @@
 | 1 | <a href="https://github.com/peopleworks"><img src="https://avatars.githubusercontent.com/u/13633911?s=48" width="24" height="24" alt=""></a> [peopleworks](https://github.com/peopleworks)<br><sub>Pedro Hernández</sub> | **967 <sub>64.6%</sub>** | ▁▁▂▂▂▃▂▄▆▅▇█ |
 | 2 | <a href="https://github.com/kaioken"><img src="https://avatars.githubusercontent.com/u/118385?s=48" width="24" height="24" alt=""></a> [kaioken](https://github.com/kaioken)<br><sub>Max Castro</sub> | **438 <sub>5.6%</sub>** | ▅▆▅▆▅▆▄▅▅▅▆█ |
 | 3 | <a href="https://github.com/jesusantguerrero"><img src="https://avatars.githubusercontent.com/u/17421742?s=48" width="24" height="24" alt=""></a> [jesusantguerrero](https://github.com/jesusantguerrero)<br><sub>Jesus Guerrero Álvarez </sub> | **394 <sub>23.6%</sub>** | ▁▂▂▃▂▂▂▂▂▄▄█ |
-| 4 | <a href="https://github.com/Victor1890"><img src="https://avatars.githubusercontent.com/u/46900196?s=48" width="24" height="24" alt=""></a> [Victor1890](https://github.com/Victor1890)<br><sub>Victor Rosario</sub> | **111 <sub>15.9%</sub>** | ▄▄▃▄▃▃▃▃▃▂█▆ |
-| 5 | <a href="https://github.com/xeno097"><img src="https://avatars.githubusercontent.com/u/42520800?s=48" width="24" height="24" alt=""></a> [xeno097](https://github.com/xeno097) | **64 <sub>15.5%</sub>** | ▃▅▅▆▃▃▃▄█▃▄▄ |
-| 6 | <a href="https://github.com/sgermosen"><img src="https://avatars.githubusercontent.com/u/23745678?s=48" width="24" height="24" alt=""></a> [sgermosen](https://github.com/sgermosen)<br><sub>Starling Germosen</sub> | **16 <sub>9.1%</sub>** | ▁▂▂▂▁▂▂▂▂▂█▆ |
-| 7 | <a href="https://github.com/KevRojo"><img src="https://avatars.githubusercontent.com/u/9065636?s=48" width="24" height="24" alt=""></a> [KevRojo](https://github.com/KevRojo)<br><sub>Kevin Rojo</sub> | **6 <sub>0.4%</sub>** | ▁▁▁▂▇▃▂▂▆▄█▄ |
+| 4 | <a href="https://github.com/felixalguzman"><img src="https://avatars.githubusercontent.com/u/17243615?s=48" width="24" height="24" alt=""></a> [felixalguzman](https://github.com/felixalguzman)<br><sub>Félix Alejandro Guzmán</sub> | **114 <sub>68.7%</sub>** | ▂█▅▄▅▅▄▄▂▂▂▂ |
+| 5 | <a href="https://github.com/Victor1890"><img src="https://avatars.githubusercontent.com/u/46900196?s=48" width="24" height="24" alt=""></a> [Victor1890](https://github.com/Victor1890)<br><sub>Victor Rosario</sub> | **111 <sub>15.9%</sub>** | ▄▄▃▄▃▃▃▃▃▂█▆ |
+| 6 | <a href="https://github.com/xeno097"><img src="https://avatars.githubusercontent.com/u/42520800?s=48" width="24" height="24" alt=""></a> [xeno097](https://github.com/xeno097) | **64 <sub>15.5%</sub>** | ▃▅▅▆▃▃▃▄█▃▄▄ |
+| 7 | <a href="https://github.com/sgermosen"><img src="https://avatars.githubusercontent.com/u/23745678?s=48" width="24" height="24" alt=""></a> [sgermosen](https://github.com/sgermosen)<br><sub>Starling Germosen</sub> | **16 <sub>9.1%</sub>** | ▁▂▂▂▁▂▂▂▂▂█▆ |
+| 8 | <a href="https://github.com/KevRojo"><img src="https://avatars.githubusercontent.com/u/9065636?s=48" width="24" height="24" alt=""></a> [KevRojo](https://github.com/KevRojo)<br><sub>Kevin Rojo</sub> | **6 <sub>0.4%</sub>** | ▁▁▁▂▇▃▂▂▆▄█▄ |
 
 </details>
 

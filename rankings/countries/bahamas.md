@@ -2,7 +2,7 @@
 
 100 ranked out of 408 developers who list Bahamas on GitHub. Entry needs about 4 followers. Updated 2026-12-25.
 
-5 of the 11 people checked so far published commits co-authored with Claude in the past year.
+5 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/Johndiddles"><img src="https://avatars.githubusercontent.com/u/48492384?s=48" width="24" height="24" alt=""></a> [Johndiddles](https://github.com/Johndiddles) | **381** | 83 | 0d | +35% | 0 | 37 | 0 | ▃▃▄▇▅▅▅▅█▇▆▇ |
 | 10 | <a href="https://github.com/dorson755"><img src="https://avatars.githubusercontent.com/u/68614535?s=48" width="24" height="24" alt=""></a> [dorson755](https://github.com/dorson755)<br><sub>Dorson Williams</sub> | **355** | 187 | 0d | -48% | 0 | 7 | 0 | ▃▄▂█▂▂▅▄▇▂▄▃ |
 | 11 | <a href="https://github.com/carlswann"><img src="https://avatars.githubusercontent.com/u/11665573?s=48" width="24" height="24" alt=""></a> [carlswann](https://github.com/carlswann)<br><sub>Carl Swann</sub> | **352** | 1 | 95d | 0% | 0 | 6 | 0 | ▁▁▁▁▁▂▄▃▃▅█▆ |
-| 12 | <a href="https://github.com/Clearwood"><img src="https://avatars.githubusercontent.com/u/11144110?s=48" width="24" height="24" alt=""></a> [Clearwood](https://github.com/Clearwood) | **343** | 6 | 0d | +63% | 3 | 87 | · | ▃█▃▆▃▁▂▂▅▆▄▂ |
+| 12 | <a href="https://github.com/Clearwood"><img src="https://avatars.githubusercontent.com/u/11144110?s=48" width="24" height="24" alt=""></a> [Clearwood](https://github.com/Clearwood) | **343** | 6 | 0d | +63% | 3 | 87 | 0 | ▃█▃▆▃▁▂▂▅▆▄▂ |
 | 13 | <a href="https://github.com/JayRKyd"><img src="https://avatars.githubusercontent.com/u/63754188?s=48" width="24" height="24" alt=""></a> [JayRKyd](https://github.com/JayRKyd)<br><sub>Jay Knowles</sub> | **323** | 566 | 0d | -51% | 0 | 6 | · | ▁▁▁▁▃█▅▂▄▂▃▂ |
 | 14 | <a href="https://github.com/jsphpndr"><img src="https://avatars.githubusercontent.com/u/30876622?s=48" width="24" height="24" alt=""></a> [jsphpndr](https://github.com/jsphpndr)<br><sub>Joseph Pinder</sub> | **318** | 56 | 6d | -53% | 0 | 38 | · | ▁▁▁▁▁▁▅█▃▁▂▇ |
 | 15 | <a href="https://github.com/Reheight"><img src="https://avatars.githubusercontent.com/u/49356068?s=48" width="24" height="24" alt=""></a> [Reheight](https://github.com/Reheight) | **274** | 741 | 0d | +206% | 0 | 7 | · | ▁▁▁▁▁▁▁▁▁▁▁█ |

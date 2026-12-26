@@ -2,7 +2,7 @@
 
 100 ranked out of 4,796 developers who list Afghanistan on GitHub. Entry needs about 45 followers. Updated 2026-12-25.
 
-3 of the 11 people checked so far published commits co-authored with Claude in the past year.
+4 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/Satayesh-Esmaily"><img src="https://avatars.githubusercontent.com/u/206318544?s=48" width="24" height="24" alt=""></a> [Satayesh-Esmaily](https://github.com/Satayesh-Esmaily)<br><sub>Satayesh Esmaily</sub> | **582** | 1,283 | 2d | -38% | 52 | 69 | 0 | ▃▅▅▅▇▆▃▆▄▂█▄ |
 | 10 | <a href="https://github.com/MOwaisAzizi"><img src="https://avatars.githubusercontent.com/u/153943409?s=48" width="24" height="24" alt=""></a> [MOwaisAzizi](https://github.com/MOwaisAzizi)<br><sub>Mohammad Owais Azizi</sub> | **580** | 112 | 8d | -14% | 0 | 105 | 0 | █▅▄▄▄▄▅▆▇▆▅▃ |
 | 11 | <a href="https://github.com/shahghasiadil"><img src="https://avatars.githubusercontent.com/u/64509320?s=48" width="24" height="24" alt=""></a> [shahghasiadil](https://github.com/shahghasiadil)<br><sub>Shahghasi Adil</sub> | **579** | 84 | 0d | +15% | 1 | 115 | 0 | ▃▂▅█▆▃▁▃▃▃▃▂ |
-| 12 | <a href="https://github.com/ahmadjoya"><img src="https://avatars.githubusercontent.com/u/35627961?s=48" width="24" height="24" alt=""></a> [ahmadjoya](https://github.com/ahmadjoya)<br><sub>Ahmad Joya</sub> | **552** | 23 | 103d | +63% | 0 | 94 | · | ▁▁▁▁▁▁▁▂▄▅█▃ |
+| 12 | <a href="https://github.com/ahmadjoya"><img src="https://avatars.githubusercontent.com/u/35627961?s=48" width="24" height="24" alt=""></a> [ahmadjoya](https://github.com/ahmadjoya)<br><sub>Ahmad Joya</sub> | **552** | 23 | 103d | +63% | 0 | 94 | 5 <sub>35.7%</sub> | ▁▁▁▁▁▁▁▂▄▅█▃ |
 | 13 | <a href="https://github.com/FatemaAhm4di"><img src="https://avatars.githubusercontent.com/u/161871547?s=48" width="24" height="24" alt=""></a> [FatemaAhm4di](https://github.com/FatemaAhm4di)<br><sub>Fatema Ahmadi</sub> | **551** | 377 | 0d | -42% | 0 | 80 | · | ▁▃▅█▆▆▇▄▆▄▄▁ |
 | 14 | <a href="https://github.com/M-Anwar-Hussaini"><img src="https://avatars.githubusercontent.com/u/131291114?s=48" width="24" height="24" alt=""></a> [M-Anwar-Hussaini](https://github.com/M-Anwar-Hussaini)<br><sub>Anwar Hussaini</sub> | **546** | 77 | 6d | +3% | 0 | 52 | · | ▂▂█▄▂▂▃▂▃▂▄▂ |
 | 15 | <a href="https://github.com/MahdiRezaeiDev"><img src="https://avatars.githubusercontent.com/u/50738922?s=48" width="24" height="24" alt=""></a> [MahdiRezaeiDev](https://github.com/MahdiRezaeiDev)<br><sub>Mahdi Rezaei</sub> | **545** | 128 | 40d | +13% | 0 | 51 | · | ▁▂▂▃▄▃▃▄▅▅█▆ |
@@ -151,7 +151,8 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/YaserZarifi"><img src="https://avatars.githubusercontent.com/u/109222371?s=48" width="24" height="24" alt=""></a> [YaserZarifi](https://github.com/YaserZarifi)<br><sub>Yaser Zarifi</sub> | **32 <sub>3.2%</sub>** | ▁▂▃▃▃▃▄▇▄▂██ |
 | 2 | <a href="https://github.com/snavid-dev"><img src="https://avatars.githubusercontent.com/u/58168739?s=48" width="24" height="24" alt=""></a> [snavid-dev](https://github.com/snavid-dev)<br><sub>Sayed Navid Azimi</sub> | **10 <sub>4.3%</sub>** | ▆▆▆▇█▅▄▆▇▆▃▂ |
-| 3 | <a href="https://github.com/emadrasooli"><img src="https://avatars.githubusercontent.com/u/155413103?s=48" width="24" height="24" alt=""></a> [emadrasooli](https://github.com/emadrasooli)<br><sub>Emad Rasooli</sub> | **3 <sub>3.1%</sub>** | ▁▄▂▅▅▅█▇▇▄▇▆ |
+| 3 | <a href="https://github.com/ahmadjoya"><img src="https://avatars.githubusercontent.com/u/35627961?s=48" width="24" height="24" alt=""></a> [ahmadjoya](https://github.com/ahmadjoya)<br><sub>Ahmad Joya</sub> | **5 <sub>35.7%</sub>** | ▁▁▁▁▁▁▁▂▄▅█▃ |
+| 4 | <a href="https://github.com/emadrasooli"><img src="https://avatars.githubusercontent.com/u/155413103?s=48" width="24" height="24" alt=""></a> [emadrasooli](https://github.com/emadrasooli)<br><sub>Emad Rasooli</sub> | **3 <sub>3.1%</sub>** | ▁▄▂▅▅▅█▇▇▄▇▆ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 100 ranked out of 21,464 developers who list Uzbekistan on GitHub. Entry needs about 122 followers. Updated 2026-12-25.
 
-8 of the 10 people checked so far published commits co-authored with Claude in the past year.
+8 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/Fayzimurod"><img src="https://avatars.githubusercontent.com/u/194051402?s=48" width="24" height="24" alt=""></a> [Fayzimurod](https://github.com/Fayzimurod)<br><sub>Dodgy</sub> | **612** | 6,361 | 2d | +19% | 0 | 191 | 0 | ▁█▁▁▁▁▁▁▁▁▁▁ |
 | 9 | <a href="https://github.com/vyacheslavhere"><img src="https://avatars.githubusercontent.com/u/91011801?s=48" width="24" height="24" alt=""></a> [vyacheslavhere](https://github.com/vyacheslavhere)<br><sub>Vyacheslav</sub> | **607** | 1,005 | 1d | -30% | 17 | 142 | 1 <sub>0.1%</sub> | ▃█▄▂▂▂▂▁▂▁▁▂ |
 | 10 | <a href="https://github.com/bexgboost"><img src="https://avatars.githubusercontent.com/u/56342698?s=48" width="24" height="24" alt=""></a> [bexgboost](https://github.com/bexgboost)<br><sub>Bex Tuychiev</sub> | **593** | 203 | 5d | +7% | 0 | 230 | 4 <sub>2.1%</sub> | ▂▄██▅▃▂▂▄▂▃▄ |
-| 11 | <a href="https://github.com/ibragimov-owner"><img src="https://avatars.githubusercontent.com/u/233426522?s=48" width="24" height="24" alt=""></a> [ibragimov-owner](https://github.com/ibragimov-owner)<br><sub>Ibragimov Muhammadali</sub> | **583** | 54 | 365+d | 0% | 0 | 254 | · | ▅▆▅█▇█▇▇█▇█▆ |
+| 11 | <a href="https://github.com/ibragimov-owner"><img src="https://avatars.githubusercontent.com/u/233426522?s=48" width="24" height="24" alt=""></a> [ibragimov-owner](https://github.com/ibragimov-owner)<br><sub>Ibragimov Muhammadali</sub> | **583** | 54 | 365+d | 0% | 0 | 254 | 0 | ▅▆▅█▇█▇▇█▇█▆ |
 | 12 | <a href="https://github.com/Azizbek432"><img src="https://avatars.githubusercontent.com/u/217930423?s=48" width="24" height="24" alt=""></a> [Azizbek432](https://github.com/Azizbek432)<br><sub>Azizbek Abdullayev</sub> | **573** | 780 | 0d | -59% | 6 | 267 | · | ▅▄▅▆▃▂▂█▄▁▃▂ |
 | 13 | <a href="https://github.com/Xushnudd"><img src="https://avatars.githubusercontent.com/u/107742731?s=48" width="24" height="24" alt=""></a> [Xushnudd](https://github.com/Xushnudd)<br><sub>Xushnud</sub> | **546** | 582 | 0d | +172% | 0 | 519 | · | ▅▂▁▄▁▄▂▂▂▆█▂ |
 | 14 | <a href="https://github.com/yunuscode"><img src="https://avatars.githubusercontent.com/u/69850756?s=48" width="24" height="24" alt=""></a> [yunuscode](https://github.com/yunuscode)<br><sub>Yunusjon Yusupov</sub> | **546** | 93 | 1d | -44% | 0 | 306 | · | ▂▂▂▃▃▅██▅▅▃▂ |

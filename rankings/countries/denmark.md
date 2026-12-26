@@ -2,7 +2,7 @@
 
 100 ranked out of 44,261 developers who list Denmark on GitHub. Entry needs about 331 followers. Updated 2026-12-25.
 
-6 of the 11 people checked so far published commits co-authored with Claude in the past year.
+6 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/yoshuawuyts"><img src="https://avatars.githubusercontent.com/u/2467194?s=48" width="24" height="24" alt=""></a> [yoshuawuyts](https://github.com/yoshuawuyts)<br><sub>Yosh</sub> | **871** | 1,399 | 3d | +3% | 241 | 3,420 | 0 | ▁▂▂▂▂▂▂▁▂▂▂█ |
 | 10 | <a href="https://github.com/Daniele-Cangi"><img src="https://avatars.githubusercontent.com/u/217463740?s=48" width="24" height="24" alt=""></a> [Daniele-Cangi](https://github.com/Daniele-Cangi)<br><sub>DaC</sub> | **865** | 5,449 | 22d | -1% | 3 | 408 | 68 <sub>1.6%</sub> | ▁▁▂▁▂▄▂▆▅▇▄█ |
 | 11 | <a href="https://github.com/akien-mga"><img src="https://avatars.githubusercontent.com/u/4701338?s=48" width="24" height="24" alt=""></a> [akien-mga](https://github.com/akien-mga)<br><sub>Rémi Verschelde</sub> | **860** | 1,808 | 0d | +77% | 852 | 1,804 | 0 | ██▆▆▂▃▂▂▂▄▃▃ |
-| 12 | <a href="https://github.com/FrederikBolding"><img src="https://avatars.githubusercontent.com/u/1561200?s=48" width="24" height="24" alt=""></a> [FrederikBolding](https://github.com/FrederikBolding)<br><sub>Frederik Bolding</sub> | **857** | 2,193 | 0d | +43% | 947 | 483 | · | ▃▆▄▆▅▆▅▄▅▅█▅ |
+| 12 | <a href="https://github.com/FrederikBolding"><img src="https://avatars.githubusercontent.com/u/1561200?s=48" width="24" height="24" alt=""></a> [FrederikBolding](https://github.com/FrederikBolding)<br><sub>Frederik Bolding</sub> | **857** | 2,193 | 0d | +43% | 947 | 483 | 0 | ▃▆▄▆▅▆▅▄▅▅█▅ |
 | 13 | <a href="https://github.com/maxandersen"><img src="https://avatars.githubusercontent.com/u/54129?s=48" width="24" height="24" alt=""></a> [maxandersen](https://github.com/maxandersen)<br><sub>Max Rydahl Andersen</sub> | **853** | 3,599 | 106d | +20% | 402 | 430 | · | ▅▇▂▆▆▆▆▄▅▅██ |
 | 14 | <a href="https://github.com/LayZeeDK"><img src="https://avatars.githubusercontent.com/u/6364586?s=48" width="24" height="24" alt=""></a> [LayZeeDK](https://github.com/LayZeeDK)<br><sub>Lars Gyrup Brink Nielsen</sub> | **848** | 27,173 | 0d | 0% | 15 | 553 | · | ▁▁▂▂▁▂▃▅▁▂█▄ |
 | 15 | <a href="https://github.com/watson"><img src="https://avatars.githubusercontent.com/u/10602?s=48" width="24" height="24" alt=""></a> [watson](https://github.com/watson)<br><sub>Thomas Watson</sub> | **847** | 1,682 | 0d | +302% | 121 | 1,977 | · | ▂▄▄▂▃▄▁▁▆█▃▃ |

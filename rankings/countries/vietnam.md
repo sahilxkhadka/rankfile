@@ -2,7 +2,7 @@
 
 104 ranked out of 96,210 developers who list Vietnam on GitHub. Entry needs about 308 followers. Updated 2026-12-25.
 
-10 of the 10 people checked so far published commits co-authored with Claude in the past year.
+11 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/AskAlexSharov"><img src="https://avatars.githubusercontent.com/u/46885206?s=48" width="24" height="24" alt=""></a> [AskAlexSharov](https://github.com/AskAlexSharov)<br><sub>Alex Sharov</sub> | **863** | 8,121 | 205d | +2% | 3,484 | 453 | 75 <sub>2.3%</sub> | ▂▃▃▄▃▂▄▄▅▄█▇ |
 | 9 | <a href="https://github.com/tuanductran"><img src="https://avatars.githubusercontent.com/u/69758022?s=48" width="24" height="24" alt=""></a> [tuanductran](https://github.com/tuanductran)<br><sub>Tuan Duc Tran</sub> | **856** | 3,693 | 79d | -9% | 43 | 608 | 8 <sub>0.3%</sub> | ▂▄▂▃▂▃▅▆█▆▇▆ |
 | 10 | <a href="https://github.com/tanbaycu"><img src="https://avatars.githubusercontent.com/u/166855109?s=48" width="24" height="24" alt=""></a> [tanbaycu](https://github.com/tanbaycu)<br><sub>Tran Minh Tan</sub> | **841** | 8,858 | 171d | +4% | 0 | 484 | 8 <sub>0.1%</sub> | ▁▁▁▁▁▁▂▆█▇▆▅ |
-| 11 | <a href="https://github.com/vinhnx"><img src="https://avatars.githubusercontent.com/u/1097578?s=48" width="24" height="24" alt=""></a> [vinhnx](https://github.com/vinhnx)<br><sub>Vinh Nguyen</sub> | **837** | 8,084 | 2d | 0% | 3 | 627 | · | ▃▄▄▃▁▃▃▂▅▅█▄ |
+| 11 | <a href="https://github.com/vinhnx"><img src="https://avatars.githubusercontent.com/u/1097578?s=48" width="24" height="24" alt=""></a> [vinhnx](https://github.com/vinhnx)<br><sub>Vinh Nguyen</sub> | **837** | 8,084 | 2d | 0% | 3 | 627 | 4 | ▃▄▄▃▁▃▃▂▅▅█▄ |
 | 12 | <a href="https://github.com/maxrave-dev"><img src="https://avatars.githubusercontent.com/u/113747128?s=48" width="24" height="24" alt=""></a> [maxrave-dev](https://github.com/maxrave-dev)<br><sub>Nguyễn Đức Tuấn Minh</sub> | **830** | 1,488 | 0d | +25% | 21 | 1,793 | · | ▂▃▄▂▃▃▃▆█▆▆▅ |
 | 13 | <a href="https://github.com/dopaemon"><img src="https://avatars.githubusercontent.com/u/43093213?s=48" width="24" height="24" alt=""></a> [dopaemon](https://github.com/dopaemon)<br><sub>Trần Nguyễn Tuấn Anh</sub> | **826** | 4,833 | 2d | +36% | 27 | 1,173 | · | ▁▁▁▃▂▃█▄▄▅▄▄ |
 | 14 | <a href="https://github.com/hunghg255"><img src="https://avatars.githubusercontent.com/u/42096908?s=48" width="24" height="24" alt=""></a> [hunghg255](https://github.com/hunghg255)<br><sub>Hung Hoang</sub> | **812** | 2,054 | 365+d | +86% | 1 | 379 | · | ▂▁▁▂▂▃▁▂▂▃██ |

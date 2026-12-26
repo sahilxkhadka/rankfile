@@ -2,7 +2,7 @@
 
 100 ranked out of 4,675 developers who list Bosnia and Herzegovina on GitHub. Entry needs about 30 followers. Updated 2026-12-25.
 
-6 of the 11 people checked so far published commits co-authored with Claude in the past year.
+7 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/kemo"><img src="https://avatars.githubusercontent.com/u/100160?s=48" width="24" height="24" alt=""></a> [kemo](https://github.com/kemo) | **675** | 757 | 6d | +5% | 1 | 66 | 0 | ▁▂▃▅▃▂▄▂▅██▇ |
 | 10 | <a href="https://github.com/muhamed-didovic"><img src="https://avatars.githubusercontent.com/u/3872717?s=48" width="24" height="24" alt=""></a> [muhamed-didovic](https://github.com/muhamed-didovic)<br><sub>Muhamed</sub> | **665** | 1,647 | 141d | +2% | 0 | 53 | 337 <sub>33.3%</sub> | ▁▁▁▁▁▁▁▁▆▇█▂ |
 | 11 | <a href="https://github.com/MocLG"><img src="https://avatars.githubusercontent.com/u/143273094?s=48" width="24" height="24" alt=""></a> [MocLG](https://github.com/MocLG)<br><sub>Luka Gejak</sub> | **654** | 1,254 | 4d | +55% | 3 | 30 | 0 | █▄▄▃▅▆▅▂▂▂▆▆ |
-| 12 | <a href="https://github.com/penumbra23"><img src="https://avatars.githubusercontent.com/u/27889599?s=48" width="24" height="24" alt=""></a> [penumbra23](https://github.com/penumbra23)<br><sub>Branimir Malesevic</sub> | **643** | 131 | 5d | +102% | 32 | 45 | · | ▁▂▂▂▁▁▂▃▃▄█▅ |
+| 12 | <a href="https://github.com/penumbra23"><img src="https://avatars.githubusercontent.com/u/27889599?s=48" width="24" height="24" alt=""></a> [penumbra23](https://github.com/penumbra23)<br><sub>Branimir Malesevic</sub> | **643** | 131 | 5d | +102% | 32 | 45 | 9 <sub>27.3%</sub> | ▁▂▂▂▁▁▂▃▃▄█▅ |
 | 13 | <a href="https://github.com/esensar"><img src="https://avatars.githubusercontent.com/u/2764831?s=48" width="24" height="24" alt=""></a> [esensar](https://github.com/esensar)<br><sub>Ensar Sarajčić</sub> | **625** | 656 | 4d | -1% | 5 | 67 | · | ▃█▃▆▇▄▄▅▇▃▄▅ |
 | 14 | <a href="https://github.com/elvircrn"><img src="https://avatars.githubusercontent.com/u/5296734?s=48" width="24" height="24" alt=""></a> [elvircrn](https://github.com/elvircrn)<br><sub>Elvir Crnčević</sub> | **611** | 643 | 0d | +45% | 3 | 48 | · | ▅▃▃▂▃▄▃█▄▃█▇ |
 | 15 | <a href="https://github.com/Aldin-SXR"><img src="https://avatars.githubusercontent.com/u/24822460?s=48" width="24" height="24" alt=""></a> [Aldin-SXR](https://github.com/Aldin-SXR)<br><sub>Aldin Kovačević</sub> | **579** | 321 | 12d | -10% | 0 | 147 | · | ▁▁▂▂▂▄█▁█▆▅▄ |
@@ -152,9 +152,10 @@
 | 1 | <a href="https://github.com/xiprox"><img src="https://avatars.githubusercontent.com/u/2550945?s=48" width="24" height="24" alt=""></a> [xiprox](https://github.com/xiprox)<br><sub>İhsan Işık</sub> | **2,013 <sub>98.5%</sub>** | ▁▂▃▂▂▂▁▂▃▆██ |
 | 2 | <a href="https://github.com/sake92"><img src="https://avatars.githubusercontent.com/u/12010694?s=48" width="24" height="24" alt=""></a> [sake92](https://github.com/sake92)<br><sub>Sakib Hadžiavdić</sub> | **635 <sub>17.6%</sub>** | ▂▂▃▄▅▆▃▄▆▄▇█ |
 | 3 | <a href="https://github.com/muhamed-didovic"><img src="https://avatars.githubusercontent.com/u/3872717?s=48" width="24" height="24" alt=""></a> [muhamed-didovic](https://github.com/muhamed-didovic)<br><sub>Muhamed</sub> | **337 <sub>33.3%</sub>** | ▁▁▁▁▁▁▁▁▆▇█▂ |
-| 4 | <a href="https://github.com/mstijak"><img src="https://avatars.githubusercontent.com/u/433394?s=48" width="24" height="24" alt=""></a> [mstijak](https://github.com/mstijak)<br><sub>Marko Stijak</sub> | **8 <sub>1.7%</sub>** | ▁▂▁▂▂▂▁▄█▅▆▅ |
-| 5 | <a href="https://github.com/AleksaMCode"><img src="https://avatars.githubusercontent.com/u/23129943?s=48" width="24" height="24" alt=""></a> [AleksaMCode](https://github.com/AleksaMCode)<br><sub>Aleksa Majkić</sub> | **2 <sub>0.1%</sub>** | ▄▃▃▃▃▃▃▂▁▂█▇ |
-| 6 | <a href="https://github.com/enisdenjo"><img src="https://avatars.githubusercontent.com/u/11807600?s=48" width="24" height="24" alt=""></a> [enisdenjo](https://github.com/enisdenjo)<br><sub>Denis Badurina</sub> | **1 <sub>0.1%</sub>** | ▂▃▃▅▂▄▃▃▄▄▇█ |
+| 4 | <a href="https://github.com/penumbra23"><img src="https://avatars.githubusercontent.com/u/27889599?s=48" width="24" height="24" alt=""></a> [penumbra23](https://github.com/penumbra23)<br><sub>Branimir Malesevic</sub> | **9 <sub>27.3%</sub>** | ▁▂▂▂▁▁▂▃▃▄█▅ |
+| 5 | <a href="https://github.com/mstijak"><img src="https://avatars.githubusercontent.com/u/433394?s=48" width="24" height="24" alt=""></a> [mstijak](https://github.com/mstijak)<br><sub>Marko Stijak</sub> | **8 <sub>1.7%</sub>** | ▁▂▁▂▂▂▁▄█▅▆▅ |
+| 6 | <a href="https://github.com/AleksaMCode"><img src="https://avatars.githubusercontent.com/u/23129943?s=48" width="24" height="24" alt=""></a> [AleksaMCode](https://github.com/AleksaMCode)<br><sub>Aleksa Majkić</sub> | **2 <sub>0.1%</sub>** | ▄▃▃▃▃▃▃▂▁▂█▇ |
+| 7 | <a href="https://github.com/enisdenjo"><img src="https://avatars.githubusercontent.com/u/11807600?s=48" width="24" height="24" alt=""></a> [enisdenjo](https://github.com/enisdenjo)<br><sub>Denis Badurina</sub> | **1 <sub>0.1%</sub>** | ▂▃▃▅▂▄▃▃▄▄▇█ |
 
 </details>
 

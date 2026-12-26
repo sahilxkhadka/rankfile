@@ -2,7 +2,7 @@
 
 100 ranked out of 11,114 developers who list Uganda on GitHub. Entry needs about 77 followers. Updated 2026-12-25.
 
-4 of the 10 people checked so far published commits co-authored with Claude in the past year.
+5 of the 11 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -18,7 +18,7 @@
 | 8 | <a href="https://github.com/kallyas"><img src="https://avatars.githubusercontent.com/u/60466044?s=48" width="24" height="24" alt=""></a> [kallyas](https://github.com/kallyas)<br><sub>Iden</sub> | **707** | 1,270 | 4d | +14% | 0 | 183 | 0 | ▃█▆▇█▄▅▂▄▄▅▆ |
 | 9 | <a href="https://github.com/codebender828"><img src="https://avatars.githubusercontent.com/u/21237954?s=48" width="24" height="24" alt=""></a> [codebender828](https://github.com/codebender828)<br><sub>Jonathan Bakebwa</sub> | **705** | 172 | 7d | -6% | 56 | 591 | 0 | ▃▂▅▅▇█▄▄▄█▄▃ |
 | 10 | <a href="https://github.com/Hussseinkizz"><img src="https://avatars.githubusercontent.com/u/59565430?s=48" width="24" height="24" alt=""></a> [Hussseinkizz](https://github.com/Hussseinkizz)<br><sub>Hussein Kizz ★</sub> | **695** | 1,060 | 15d | -11% | 1 | 128 | 132 <sub>14.1%</sub> | ▂▃▃▃▃█▆▄▇▅▇▄ |
-| 11 | <a href="https://github.com/shawal-mbalire"><img src="https://avatars.githubusercontent.com/u/99623436?s=48" width="24" height="24" alt=""></a> [shawal-mbalire](https://github.com/shawal-mbalire)<br><sub>Shawal Mbalire</sub> | **695** | 803 | 5d | +35% | 1 | 109 | · | ▁▅▅▆▆▃▂▃█▄▄█ |
+| 11 | <a href="https://github.com/shawal-mbalire"><img src="https://avatars.githubusercontent.com/u/99623436?s=48" width="24" height="24" alt=""></a> [shawal-mbalire](https://github.com/shawal-mbalire)<br><sub>Shawal Mbalire</sub> | **695** | 803 | 5d | +35% | 1 | 109 | 63 <sub>9.3%</sub> | ▁▅▅▆▆▃▂▃█▄▄█ |
 | 12 | <a href="https://github.com/jod35"><img src="https://avatars.githubusercontent.com/u/47812529?s=48" width="24" height="24" alt=""></a> [jod35](https://github.com/jod35)<br><sub>Jonathan Ssali Kiggundu</sub> | **689** | 521 | 18d | +217% | 2 | 738 | · | ▃▄▄▄█▅▁▁▂▃▂▇ |
 | 13 | <a href="https://github.com/Kaweesi-Matia"><img src="https://avatars.githubusercontent.com/u/71219070?s=48" width="24" height="24" alt=""></a> [Kaweesi-Matia](https://github.com/Kaweesi-Matia)<br><sub>Kaweesi Matia</sub> | **672** | 1,119 | 0d | -81% | 0 | 104 | · | ▅▆▆▇▅▇▅▅█▁▁▁ |
 | 14 | <a href="https://github.com/judeotine"><img src="https://avatars.githubusercontent.com/u/75664161?s=48" width="24" height="24" alt=""></a> [judeotine](https://github.com/judeotine)<br><sub>Judeotine</sub> | **646** | 882 | 0d | +15% | 1 | 922 | · | ▂▂▆▂▃▂▂▄▄██▆ |
@@ -153,6 +153,7 @@
 | 2 | <a href="https://github.com/mozzy11"><img src="https://avatars.githubusercontent.com/u/29783151?s=48" width="24" height="24" alt=""></a> [mozzy11](https://github.com/mozzy11)<br><sub>Mutesasira Moses</sub> | **189 <sub>11.6%</sub>** | ▁▂▂▂▂▂▂▂▃▄██ |
 | 3 | <a href="https://github.com/Hussseinkizz"><img src="https://avatars.githubusercontent.com/u/59565430?s=48" width="24" height="24" alt=""></a> [Hussseinkizz](https://github.com/Hussseinkizz)<br><sub>Hussein Kizz ★</sub> | **132 <sub>14.1%</sub>** | ▂▃▃▃▃█▆▄▇▅▇▄ |
 | 4 | <a href="https://github.com/jabahum"><img src="https://avatars.githubusercontent.com/u/24471994?s=48" width="24" height="24" alt=""></a> [jabahum](https://github.com/jabahum)<br><sub>Jabar Jeremy</sub> | **127 <sub>6.8%</sub>** | ▁▂▂▁▁▂▂▂▂▃▇█ |
+| 5 | <a href="https://github.com/shawal-mbalire"><img src="https://avatars.githubusercontent.com/u/99623436?s=48" width="24" height="24" alt=""></a> [shawal-mbalire](https://github.com/shawal-mbalire)<br><sub>Shawal Mbalire</sub> | **63 <sub>9.3%</sub>** | ▁▅▅▆▆▃▂▃█▄▄█ |
 
 </details>
 

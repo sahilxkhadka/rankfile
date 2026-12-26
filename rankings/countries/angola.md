@@ -2,7 +2,7 @@
 
 100 ranked out of 6,346 developers who list Angola on GitHub. Entry needs about 52 followers. Updated 2026-12-25.
 
-3 of the 11 people checked so far published commits co-authored with Claude in the past year.
+3 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/efeeseao"><img src="https://avatars.githubusercontent.com/u/39916301?s=48" width="24" height="24" alt=""></a> [efeeseao](https://github.com/efeeseao)<br><sub>Fernando dos Santos</sub> | **550** | 368 | 4d | +89% | 0 | 78 | 0 | ▁▁▂▃▂▂▁▁▃▃▂█ |
 | 10 | <a href="https://github.com/antonio-nicolau"><img src="https://avatars.githubusercontent.com/u/67912928?s=48" width="24" height="24" alt=""></a> [antonio-nicolau](https://github.com/antonio-nicolau)<br><sub>António Nicolau</sub> | **533** | 105 | 9d | +78% | 0 | 57 | 0 | ▂▂▂▂▂▂▃▂▂▂▇█ |
 | 11 | <a href="https://github.com/ortizdavid"><img src="https://avatars.githubusercontent.com/u/70776057?s=48" width="24" height="24" alt=""></a> [ortizdavid](https://github.com/ortizdavid)<br><sub>Ortiz David</sub> | **527** | 502 | 0d | +16% | 0 | 66 | 0 | ▂▄▅▆▂▃▂▃▆█▃▃ |
-| 12 | <a href="https://github.com/goncalveshigino"><img src="https://avatars.githubusercontent.com/u/62660875?s=48" width="24" height="24" alt=""></a> [goncalveshigino](https://github.com/goncalveshigino)<br><sub>Gonçalves  Higino </sub> | **511** | 34 | 5d | +113% | 0 | 86 | · | ▁▂▂▃▃▂▃▂▂▂█▅ |
+| 12 | <a href="https://github.com/goncalveshigino"><img src="https://avatars.githubusercontent.com/u/62660875?s=48" width="24" height="24" alt=""></a> [goncalveshigino](https://github.com/goncalveshigino)<br><sub>Gonçalves  Higino </sub> | **511** | 34 | 5d | +113% | 0 | 86 | 0 | ▁▂▂▃▃▂▃▂▂▂█▅ |
 | 13 | <a href="https://github.com/PedroMakengo"><img src="https://avatars.githubusercontent.com/u/61626420?s=48" width="24" height="24" alt=""></a> [PedroMakengo](https://github.com/PedroMakengo)<br><sub>Pedro Makengo</sub> | **509** | 209 | 2d | +18% | 0 | 90 | · | ▃█▆█▅▅▂▃▃▃▃▂ |
 | 14 | <a href="https://github.com/Nicasiomarques"><img src="https://avatars.githubusercontent.com/u/16815826?s=48" width="24" height="24" alt=""></a> [Nicasiomarques](https://github.com/Nicasiomarques)<br><sub>Nicasio Silva</sub> | **506** | 336 | 6d | -2% | 0 | 56 | · | ▄▃▁▄▂▃▇▃▅█▃▆ |
 | 15 | <a href="https://github.com/ivandro-neto"><img src="https://avatars.githubusercontent.com/u/64737334?s=48" width="24" height="24" alt=""></a> [ivandro-neto](https://github.com/ivandro-neto)<br><sub>Ivandro Neto</sub> | **489** | 89 | 0d | +83% | 0 | 52 | · | ▂▃▃▅█▅▃▂▂▅▃▃ |

@@ -2,7 +2,7 @@
 
 100 ranked out of 5,412 developers who list El Salvador on GitHub. Entry needs about 28 followers. Updated 2026-12-25.
 
-7 of the 11 people checked so far published commits co-authored with Claude in the past year.
+7 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/FredyRivera-dev"><img src="https://avatars.githubusercontent.com/u/116135955?s=48" width="24" height="24" alt=""></a> [FredyRivera-dev](https://github.com/FredyRivera-dev)<br><sub>Fredy Rivera</sub> | **676** | 797 | 0d | +3% | 1 | 30 | 0 | █▅▄▄▄▄▃▄▄▄▄▄ |
 | 10 | <a href="https://github.com/MarvinQuevedo"><img src="https://avatars.githubusercontent.com/u/28677010?s=48" width="24" height="24" alt=""></a> [MarvinQuevedo](https://github.com/MarvinQuevedo)<br><sub>Marvin Quevedo</sub> | **675** | 680 | 5d | +7% | 1 | 31 | 288 <sub>51.9%</sub> | ▁▁▁▂▂▂▂▂██▅▄ |
 | 11 | <a href="https://github.com/beihaili"><img src="https://avatars.githubusercontent.com/u/90946134?s=48" width="24" height="24" alt=""></a> [beihaili](https://github.com/beihaili)<br><sub>bhbtc1337</sub> | **648** | 990 | 11d | +133% | 31 | 35 | 239 <sub>39.6%</sub> | ▂▂▄█▇▂▂▃▄▄▂█ |
-| 12 | <a href="https://github.com/saulhdev"><img src="https://avatars.githubusercontent.com/u/6044050?s=48" width="24" height="24" alt=""></a> [saulhdev](https://github.com/saulhdev)<br><sub>Saul Henriquez</sub> | **642** | 683 | 2d | +17% | 4 | 57 | · | ▄▄▃▃▄▃▅▄▅▄█▃ |
+| 12 | <a href="https://github.com/saulhdev"><img src="https://avatars.githubusercontent.com/u/6044050?s=48" width="24" height="24" alt=""></a> [saulhdev](https://github.com/saulhdev)<br><sub>Saul Henriquez</sub> | **642** | 683 | 2d | +17% | 4 | 57 | 0 | ▄▄▃▃▄▃▅▄▅▄█▃ |
 | 13 | <a href="https://github.com/eliseo-arevalo"><img src="https://avatars.githubusercontent.com/u/96401071?s=48" width="24" height="24" alt=""></a> [eliseo-arevalo](https://github.com/eliseo-arevalo)<br><sub>Eliseo Arévalo</sub> | **635** | 441 | 2d | +7% | 7 | 41 | · | ▂▄▂▃▃▂▄▃▄█▅▁ |
 | 14 | <a href="https://github.com/D3Portillo"><img src="https://avatars.githubusercontent.com/u/26236985?s=48" width="24" height="24" alt=""></a> [D3Portillo](https://github.com/D3Portillo)<br><sub>Denny Portillo</sub> | **630** | 422 | 0d | -2% | 3 | 200 | · | ▃▇▆█▄▃▃▅▆▃▇▄ |
 | 15 | <a href="https://github.com/YonaZakkart"><img src="https://avatars.githubusercontent.com/u/181676310?s=48" width="24" height="24" alt=""></a> [YonaZakkart](https://github.com/YonaZakkart)<br><sub>Yonathan Sánchez</sub> | **609** | 1,674 | 0d | +286% | 33 | 56 | · | ▁▁▁▁▁▁▁▂▂▂█▇ |

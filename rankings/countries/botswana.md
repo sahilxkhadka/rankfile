@@ -2,7 +2,7 @@
 
 100 ranked out of 1,410 developers who list Botswana on GitHub. Entry needs about 9 followers. Updated 2026-12-25.
 
-5 of the 11 people checked so far published commits co-authored with Claude in the past year.
+6 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/mrdiin"><img src="https://avatars.githubusercontent.com/u/57068426?s=48" width="24" height="24" alt=""></a> [mrdiin](https://github.com/mrdiin)<br><sub>Botshelo Brandon Tidimalo</sub> | **491** | 99 | 0d | -53% | 0 | 24 | 8 <sub>5.4%</sub> | ▂▂▂▂▁▄▄▆█▂▅▁ |
 | 10 | <a href="https://github.com/oarabilekoore"><img src="https://avatars.githubusercontent.com/u/153186345?s=48" width="24" height="24" alt=""></a> [oarabilekoore](https://github.com/oarabilekoore)<br><sub>Oarabile Koore</sub> | **451** | 851 | 1d | +279% | 1 | 25 | 0 | ▁▁▁▁▁▁▁▁▁▁█▂ |
 | 11 | <a href="https://github.com/TheZimbabweanKarabo"><img src="https://avatars.githubusercontent.com/u/227762879?s=48" width="24" height="24" alt=""></a> [TheZimbabweanKarabo](https://github.com/TheZimbabweanKarabo)<br><sub>Karabo Machanja</sub> | **434** | 494 | 0d | +28% | 0 | 18 | 0 | ▁▁▁▂█▅▃▂█▇▄▂ |
-| 12 | <a href="https://github.com/cse21-077"><img src="https://avatars.githubusercontent.com/u/102771883?s=48" width="24" height="24" alt=""></a> [cse21-077](https://github.com/cse21-077)<br><sub>Topo Lefika Rapula</sub> | **430** | 239 | 0d | +10% | 0 | 9 | · | ▆▅▃█▅▄▆▃▆▆▇▂ |
+| 12 | <a href="https://github.com/cse21-077"><img src="https://avatars.githubusercontent.com/u/102771883?s=48" width="24" height="24" alt=""></a> [cse21-077](https://github.com/cse21-077)<br><sub>Topo Lefika Rapula</sub> | **430** | 239 | 0d | +10% | 0 | 9 | 3 <sub>1.3%</sub> | ▆▅▃█▅▄▆▃▆▆▇▂ |
 | 13 | <a href="https://github.com/Chalebgwa"><img src="https://avatars.githubusercontent.com/u/15668752?s=48" width="24" height="24" alt=""></a> [Chalebgwa](https://github.com/Chalebgwa)<br><sub>Pako Chalebgwa</sub> | **419** | 88 | 0d | +48% | 1 | 16 | · | █▃▂▂▁▁▁▂▂▃▃▁ |
 | 14 | <a href="https://github.com/lesley-cyborg"><img src="https://avatars.githubusercontent.com/u/122064840?s=48" width="24" height="24" alt=""></a> [lesley-cyborg](https://github.com/lesley-cyborg)<br><sub>Kagiso Lesley Setilo</sub> | **385** | 379 | 20d | +341% | 6 | 11 | · | ▁▁▁▁▁▁▁▁▂▁▅█ |
 | 15 | <a href="https://github.com/programmergeek"><img src="https://avatars.githubusercontent.com/u/17335426?s=48" width="24" height="24" alt=""></a> [programmergeek](https://github.com/programmergeek)<br><sub>Will Joseph</sub> | **381** | 68 | 0d | +491% | 0 | 18 | · | ▁▁▂▂▁▁▁▁▁▂█▃ |
@@ -151,9 +151,10 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Batoli19"><img src="https://avatars.githubusercontent.com/u/166249151?s=48" width="24" height="24" alt=""></a> [Batoli19](https://github.com/Batoli19)<br><sub>future</sub> | **103 <sub>17.4%</sub>** | ▁▁▁▁▂▂▂▁▂▂▄█ |
 | 2 | <a href="https://github.com/mrdiin"><img src="https://avatars.githubusercontent.com/u/57068426?s=48" width="24" height="24" alt=""></a> [mrdiin](https://github.com/mrdiin)<br><sub>Botshelo Brandon Tidimalo</sub> | **8 <sub>5.4%</sub>** | ▂▂▂▂▁▄▄▆█▂▅▁ |
-| 3 | <a href="https://github.com/mwmiller"><img src="https://avatars.githubusercontent.com/u/6280000?s=48" width="24" height="24" alt=""></a> [mwmiller](https://github.com/mwmiller)<br><sub>Matt Miller</sub> | **2 <sub>0.1%</sub>** | ██▃▁▁▁▄▆▅▆▅▄ |
-| 4 | <a href="https://github.com/the-dezeray"><img src="https://avatars.githubusercontent.com/u/146452474?s=48" width="24" height="24" alt=""></a> [the-dezeray](https://github.com/the-dezeray)<br><sub>Desiree Chingwaru</sub> | **1 <sub>0.4%</sub>** | ▇▄▂▆▄▇▆▄▅▆▄█ |
-| 5 | <a href="https://github.com/WyvernPirate"><img src="https://avatars.githubusercontent.com/u/164012202?s=48" width="24" height="24" alt=""></a> [WyvernPirate](https://github.com/WyvernPirate)<br><sub>Phemelo Moloi</sub> | **1 <sub>0.3%</sub>** | ▁▂▄▅▂▃▂▆▅▃█▂ |
+| 3 | <a href="https://github.com/cse21-077"><img src="https://avatars.githubusercontent.com/u/102771883?s=48" width="24" height="24" alt=""></a> [cse21-077](https://github.com/cse21-077)<br><sub>Topo Lefika Rapula</sub> | **3 <sub>1.3%</sub>** | ▆▅▃█▅▄▆▃▆▆▇▂ |
+| 4 | <a href="https://github.com/mwmiller"><img src="https://avatars.githubusercontent.com/u/6280000?s=48" width="24" height="24" alt=""></a> [mwmiller](https://github.com/mwmiller)<br><sub>Matt Miller</sub> | **2 <sub>0.1%</sub>** | ██▃▁▁▁▄▆▅▆▅▄ |
+| 5 | <a href="https://github.com/the-dezeray"><img src="https://avatars.githubusercontent.com/u/146452474?s=48" width="24" height="24" alt=""></a> [the-dezeray](https://github.com/the-dezeray)<br><sub>Desiree Chingwaru</sub> | **1 <sub>0.4%</sub>** | ▇▄▂▆▄▇▆▄▅▆▄█ |
+| 6 | <a href="https://github.com/WyvernPirate"><img src="https://avatars.githubusercontent.com/u/164012202?s=48" width="24" height="24" alt=""></a> [WyvernPirate](https://github.com/WyvernPirate)<br><sub>Phemelo Moloi</sub> | **1 <sub>0.3%</sub>** | ▁▂▄▅▂▃▂▆▅▃█▂ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 102 ranked out of 32,414 developers who list Greece on GitHub. Entry needs about 220 followers. Updated 2026-12-25.
 
-8 of the 11 people checked so far published commits co-authored with Claude in the past year.
+8 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/aristath"><img src="https://avatars.githubusercontent.com/u/588688?s=48" width="24" height="24" alt=""></a> [aristath](https://github.com/aristath)<br><sub>Ari Stathopoulos</sub> | **816** | 6,621 | 0d | -11% | 16 | 579 | 122 <sub>2%</sub> | ▁▄▅▄▇▅█▇█▄▆▃ |
 | 10 | <a href="https://github.com/chatziko"><img src="https://avatars.githubusercontent.com/u/362089?s=48" width="24" height="24" alt=""></a> [chatziko](https://github.com/chatziko)<br><sub>Kostas Chatzikokolakis</sub> | **787** | 2,977 | 131d | +4% | 0 | 299 | 35 <sub>2%</sub> | ▁▂▂▁▁▂▄▅█▅▇▄ |
 | 11 | <a href="https://github.com/sger"><img src="https://avatars.githubusercontent.com/u/118588?s=48" width="24" height="24" alt=""></a> [sger](https://github.com/sger)<br><sub>Spiros Gerokostas</sub> | **775** | 6,511 | 7d | +113% | 0 | 231 | 13 <sub>0.4%</sub> | ▁▃▃▄▂▁▁▁▅▂█▅ |
-| 12 | <a href="https://github.com/daviwil"><img src="https://avatars.githubusercontent.com/u/79405?s=48" width="24" height="24" alt=""></a> [daviwil](https://github.com/daviwil)<br><sub>David Wilson</sub> | **756** | 2,211 | 4d | +160% | 0 | 1,980 | · | ▁▁▁▁▁▂▂▁▇█▄▃ |
+| 12 | <a href="https://github.com/daviwil"><img src="https://avatars.githubusercontent.com/u/79405?s=48" width="24" height="24" alt=""></a> [daviwil](https://github.com/daviwil)<br><sub>David Wilson</sub> | **756** | 2,211 | 4d | +160% | 0 | 1,980 | 0 | ▁▁▁▁▁▂▂▁▇█▄▃ |
 | 13 | <a href="https://github.com/mandarini"><img src="https://avatars.githubusercontent.com/u/6603745?s=48" width="24" height="24" alt=""></a> [mandarini](https://github.com/mandarini)<br><sub>Katerina Skroumpelou</sub> | **748** | 2,138 | 0d | -71% | 773 | 547 | · | ▃▆▄▇▅▄▆▄█▃▁▁ |
 | 14 | <a href="https://github.com/skmp"><img src="https://avatars.githubusercontent.com/u/393266?s=48" width="24" height="24" alt=""></a> [skmp](https://github.com/skmp)<br><sub>Stefanos Kornilios Mitsis Poiitidis</sub> | **747** | 3,307 | 39d | +163% | 0 | 253 | · | ▁▂▂▂▁▁▂▁▁█▄▅ |
 | 15 | <a href="https://github.com/maldevel"><img src="https://avatars.githubusercontent.com/u/3490557?s=48" width="24" height="24" alt=""></a> [maldevel](https://github.com/maldevel) | **724** | 201 | 26d | +67% | 0 | 1,410 | · | ▁▁▁▁▁▂▁▂▂▂█▇ |

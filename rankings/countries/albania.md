@@ -2,7 +2,7 @@
 
 100 ranked out of 2,892 developers who list Albania on GitHub. Entry needs about 23 followers. Updated 2026-12-25.
 
-11 of the 11 people checked so far published commits co-authored with Claude in the past year.
+11 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/fadion"><img src="https://avatars.githubusercontent.com/u/374519?s=48" width="24" height="24" alt=""></a> [fadion](https://github.com/fadion)<br><sub>Fadion Dashi</sub> | **653** | 9,496 | 8d | +65% | 0 | 66 | 138 <sub>1.7%</sub> | ▁▁▁▁▁▁▁▃▇▆█▇ |
 | 10 | <a href="https://github.com/ezekaj"><img src="https://avatars.githubusercontent.com/u/109224674?s=48" width="24" height="24" alt=""></a> [ezekaj](https://github.com/ezekaj)<br><sub>Elvi Zekaj</sub> | **596** | 956 | 12d | +201% | 0 | 32 | 76 <sub>8.4%</sub> | ▁▄▂▅▂▁▁▁▂▂█▇ |
 | 11 | <a href="https://github.com/kukalajet"><img src="https://avatars.githubusercontent.com/u/20740821?s=48" width="24" height="24" alt=""></a> [kukalajet](https://github.com/kukalajet)<br><sub>Jeton Kukalaj</sub> | **592** | 226 | 3d | +162% | 0 | 29 | 82 <sub>46.9%</sub> | ▃▂▂▂▄▁▁▂▄▇█▂ |
-| 12 | <a href="https://github.com/deniscerri"><img src="https://avatars.githubusercontent.com/u/64997243?s=48" width="24" height="24" alt=""></a> [deniscerri](https://github.com/deniscerri)<br><sub>Denis Çerri</sub> | **590** | 575 | 3d | +73% | 0 | 764 | · | ▃▆▃▄▂▃▃▂▇██▅ |
+| 12 | <a href="https://github.com/deniscerri"><img src="https://avatars.githubusercontent.com/u/64997243?s=48" width="24" height="24" alt=""></a> [deniscerri](https://github.com/deniscerri)<br><sub>Denis Çerri</sub> | **590** | 575 | 3d | +73% | 0 | 764 | 0 | ▃▆▃▄▂▃▃▂▇██▅ |
 | 13 | <a href="https://github.com/ergishasani"><img src="https://avatars.githubusercontent.com/u/93652055?s=48" width="24" height="24" alt=""></a> [ergishasani](https://github.com/ergishasani)<br><sub>Ergis</sub> | **584** | 87 | 202d | +6% | 4 | 28 | · | ▃▃▂▂▂▅▂▄▃▂▄█ |
 | 14 | <a href="https://github.com/eneajaho"><img src="https://avatars.githubusercontent.com/u/25394362?s=48" width="24" height="24" alt=""></a> [eneajaho](https://github.com/eneajaho)<br><sub>Enea Jahollari</sub> | **572** | 334 | 0d | +83% | 32 | 462 | · | ▁▂▁▁▁▂▃▂▃▂█▆ |
 | 15 | <a href="https://github.com/GentBajko"><img src="https://avatars.githubusercontent.com/u/59751573?s=48" width="24" height="24" alt=""></a> [GentBajko](https://github.com/GentBajko)<br><sub>Gent Bajko</sub> | **547** | 2,680 | 5d | -9% | 0 | 25 | · | ▁▁▁▁▂▂▁▃▇█▃▂ |
