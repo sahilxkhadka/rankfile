@@ -2,7 +2,7 @@
 
 [Wander Score](score.md) · [Contributions](contributions.md) · [Claude co-pilots](claude.md) · [Current streak](streak.md) · [Momentum](momentum.md) · [Code reviews](reviews.md) · **Followers**
 
-Top 100 of 14,949 ranked developers in 150 countries.
+Top 100 of 15,002 ranked developers in 150 countries.
 
 | # | Developer | Country | Followers | Year |
 |--:|:--|:--|--:|:--|
@@ -40,7 +40,7 @@ Top 100 of 14,949 ranked developers in 150 countries.
 | 32 | <a href="https://github.com/WebDevSimplified"><img src="https://avatars.githubusercontent.com/u/39717099?s=48" width="24" height="24" alt=""></a> [WebDevSimplified](https://github.com/WebDevSimplified) | 🇺🇸 [United States](../countries/united-states.md) | **32,430** | ▆█▅▃▂▂▆▃▁▁▂▃ |
 | 33 | <a href="https://github.com/gamemann"><img src="https://avatars.githubusercontent.com/u/6509565?s=48" width="24" height="24" alt=""></a> [gamemann](https://github.com/gamemann)<br><sub>Christian Deacon</sub> | 🇺🇸 [United States](../countries/united-states.md) | **31,779** | ▁▁▁▁▁▁▁▁▂▃█▄ |
 | 34 | <a href="https://github.com/kennethreitz"><img src="https://avatars.githubusercontent.com/u/119893?s=48" width="24" height="24" alt=""></a> [kennethreitz](https://github.com/kennethreitz)<br><sub>Kenneth Reitz</sub> | 🇺🇸 [United States](../countries/united-states.md) | **30,234** | ▁▁▁█▁▄▄▃▁▁█▇ |
-| 35 | <a href="https://github.com/jonasschmedtmann"><img src="https://avatars.githubusercontent.com/u/18718850?s=48" width="24" height="24" alt=""></a> [jonasschmedtmann](https://github.com/jonasschmedtmann)<br><sub>Jonas Schmedtmann</sub> | 🇵🇹 [Portugal](../countries/portugal.md) | **29,128** | ▁▃▅▆▂▃▂▁▃▆▆█ |
+| 35 | <a href="https://github.com/jonasschmedtmann"><img src="https://avatars.githubusercontent.com/u/18718850?s=48" width="24" height="24" alt=""></a> [jonasschmedtmann](https://github.com/jonasschmedtmann)<br><sub>Jonas Schmedtmann</sub> | 🇵🇹 [Portugal](../countries/portugal.md) | **29,128** | ▁▃▅▅▂▃▂▁▃▆▆█ |
 | 36 | <a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=48" width="24" height="24" alt=""></a> [BEPb](https://github.com/BEPb)<br><sub>Andrej Marinchenko</sub> | 🇧🇾 [Belarus](../countries/belarus.md) | **29,009** | ▆█▆▇▆▇▆▆▇▆▇▆ |
 | 37 | <a href="https://github.com/benawad"><img src="https://avatars.githubusercontent.com/u/7872329?s=48" width="24" height="24" alt=""></a> [benawad](https://github.com/benawad)<br><sub>Ben Awad</sub> | 🇺🇸 [United States](../countries/united-states.md) | **28,840** | ▁▁▁▂▁▂▂▂▂▃▄█ |
 | 38 | <a href="https://github.com/geerlingguy"><img src="https://avatars.githubusercontent.com/u/481677?s=48" width="24" height="24" alt=""></a> [geerlingguy](https://github.com/geerlingguy)<br><sub>Jeff Geerling</sub> | 🇺🇸 [United States](../countries/united-states.md) | **27,729** | ▂▁▂▂▁▁▁▁▂▂▄█ |

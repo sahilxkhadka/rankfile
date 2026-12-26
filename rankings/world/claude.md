@@ -2,7 +2,7 @@
 
 [Wander Score](score.md) · [Contributions](contributions.md) · **Claude co-pilots** · [Current streak](streak.md) · [Momentum](momentum.md) · [Code reviews](reviews.md) · [Followers](followers.md)
 
-Top 100 of 14,949 ranked developers in 150 countries.
+Top 100 of 15,002 ranked developers in 150 countries.
 
 | # | Developer | Country | Claude co-pilots | Year |
 |--:|:--|:--|--:|:--|
@@ -26,7 +26,7 @@ Top 100 of 14,949 ranked developers in 150 countries.
 | 18 | <a href="https://github.com/lidge-jun"><img src="https://avatars.githubusercontent.com/u/243035832?s=48" width="24" height="24" alt=""></a> [lidge-jun](https://github.com/lidge-jun)<br><sub>JUN</sub> | 🇰🇷 [South Korea](../countries/south-korea.md) | **7,641 <sub>6.8%</sub>** | ▁▁▁▂▂▄▄▅▆▄▄█ |
 | 19 | <a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=48" width="24" height="24" alt=""></a> [egoist](https://github.com/egoist)<br><sub>EGOIST</sub> | 🇨🇳 [China](../countries/china.md) | **7,525 <sub>57.7%</sub>** | ▁▁▂▁▁▁▁▂▂▃▇█ |
 | 20 | <a href="https://github.com/valentinajemuovic"><img src="https://avatars.githubusercontent.com/u/677159?s=48" width="24" height="24" alt=""></a> [valentinajemuovic](https://github.com/valentinajemuovic)<br><sub>Valentina Jemuović </sub> | 🇷🇸 [Serbia](../countries/serbia.md) | **7,276 <sub>73.5%</sub>** | ▁▂▂▃▂▂▁▁▁▂▆█ |
-| 21 | <a href="https://github.com/mayouni"><img src="https://avatars.githubusercontent.com/u/66162229?s=48" width="24" height="24" alt=""></a> [mayouni](https://github.com/mayouni)<br><sub>Mansour Ayouni</sub> | 🇳🇪 [Niger](../countries/niger.md) | **6,971 <sub>89.5%</sub>** | ▁▁▁▃▄▅▄█▇▆▇▄ |
+| 21 | <a href="https://github.com/mayouni"><img src="https://avatars.githubusercontent.com/u/66162229?s=48" width="24" height="24" alt=""></a> [mayouni](https://github.com/mayouni)<br><sub>Mansour Ayouni</sub> | 🇳🇪 [Niger](../countries/niger.md) | **6,971 <sub>89.5%</sub>** | ▁▁▁▃▄▅▄█▇▆▇▅ |
 | 22 | <a href="https://github.com/itechdom"><img src="https://avatars.githubusercontent.com/u/12499719?s=48" width="24" height="24" alt=""></a> [itechdom](https://github.com/itechdom)<br><sub>Osama Alghanmi</sub> | 🇸🇮 [Slovenia](../countries/slovenia.md) | **6,781 <sub>79.4%</sub>** | ▃█▃▃▂▄▃▁▂▂▄▅ |
 | 23 | <a href="https://github.com/vinta"><img src="https://avatars.githubusercontent.com/u/652070?s=48" width="24" height="24" alt=""></a> [vinta](https://github.com/vinta)<br><sub>Vinta Chen</sub> | 🇹🇼 [Taiwan](../countries/taiwan.md) | **6,774 <sub>76.7%</sub>** | ▂▄▇▇▂▁▃▆█▇██ |
 | 24 | <a href="https://github.com/pablof7z"><img src="https://avatars.githubusercontent.com/u/779813?s=48" width="24" height="24" alt=""></a> [pablof7z](https://github.com/pablof7z)<br><sub>Pablo Fernandez</sub> | 🇬🇷 [Greece](../countries/greece.md) | **6,616 <sub>36.3%</sub>** | ▂▂▂▃▄█▇▄▃▂▂▃ |

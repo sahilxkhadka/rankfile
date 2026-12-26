@@ -2,7 +2,7 @@
 
 100 ranked out of 2,072 developers who list Sudan on GitHub. Entry needs about 16 followers. Updated 2026-12-26.
 
-9 of the 16 people checked so far published commits co-authored with Claude in the past year.
+10 of the 18 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World boards](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -24,8 +24,8 @@
 | 14 | <a href="https://github.com/mustafa-online"><img src="https://avatars.githubusercontent.com/u/5323832?s=48" width="24" height="24" alt=""></a> [mustafa-online](https://github.com/mustafa-online)<br><sub>Mustafa Online</sub> | **497** | 18 | 0d | -29% | 0 | 37 | 0 | ▆█▃▅▂▄▆▃▅▃▂▂ |
 | 15 | <a href="https://github.com/TheYass1n"><img src="https://avatars.githubusercontent.com/u/21006775?s=48" width="24" height="24" alt=""></a> [TheYass1n](https://github.com/TheYass1n)<br><sub>Yassin Hussein</sub> | **489** | 53 | 147d | 0% | 0 | 29 | 40 <sub>76.9%</sub> | ▁▁▁▅▄▄▅▅▆▇██ |
 | 16 | <a href="https://github.com/MoAnwer"><img src="https://avatars.githubusercontent.com/u/124696582?s=48" width="24" height="24" alt=""></a> [MoAnwer](https://github.com/MoAnwer)<br><sub>Mohamed Anwer</sub> | **487** | 478 | 2d | -31% | 0 | 29 | 0 | ▂▃▁█▂▄▇▄▃▄▄▂ |
-| 17 <sub>new</sub> | <a href="https://github.com/hassankotti"><img src="https://avatars.githubusercontent.com/u/23038382?s=48" width="24" height="24" alt=""></a> [hassankotti](https://github.com/hassankotti)<br><sub>Hassan Kotti</sub> | **473** | 30 | 6d | +198% | 1 | 18 | · | ▁▁▂▃▂▂▂▂▂▄▇█ |
-| 18 <sub>▼1</sub> | <a href="https://github.com/daemon-bixia"><img src="https://avatars.githubusercontent.com/u/42561778?s=48" width="24" height="24" alt=""></a> [daemon-bixia](https://github.com/daemon-bixia)<br><sub>Muhammad Salah</sub> | **462** | 134 | 1d | -4% | 0 | 39 | · | ▇▄▃▄▄█▃▂▃▂▃▂ |
+| 17 <sub>new</sub> | <a href="https://github.com/hassankotti"><img src="https://avatars.githubusercontent.com/u/23038382?s=48" width="24" height="24" alt=""></a> [hassankotti](https://github.com/hassankotti)<br><sub>Hassan Kotti</sub> | **473** | 30 | 6d | +198% | 1 | 18 | 6 <sub>30%</sub> | ▁▁▂▃▂▂▂▂▂▄▇█ |
+| 18 <sub>▼1</sub> | <a href="https://github.com/daemon-bixia"><img src="https://avatars.githubusercontent.com/u/42561778?s=48" width="24" height="24" alt=""></a> [daemon-bixia](https://github.com/daemon-bixia)<br><sub>Muhammad Salah</sub> | **462** | 134 | 1d | -4% | 0 | 39 | 0 | ▇▄▃▄▄█▃▂▃▂▃▂ |
 | 19 <sub>▼1</sub> | <a href="https://github.com/Bakrialtaif"><img src="https://avatars.githubusercontent.com/u/11804952?s=48" width="24" height="24" alt=""></a> [Bakrialtaif](https://github.com/Bakrialtaif)<br><sub>Abobaker Altaif</sub> | **455** | 38 | 2d | -20% | 0 | 24 | · | ▃█▆▃▃▂▅▂▃▃▂▃ |
 | 20 <sub>▼1</sub> | <a href="https://github.com/blacksud0"><img src="https://avatars.githubusercontent.com/u/31898849?s=48" width="24" height="24" alt=""></a> [blacksud0](https://github.com/blacksud0)<br><sub>OMER SAEED</sub> | **455** | 44 | 30d | +79% | 0 | 22 | · | ▁▁▁▁▁▁▁▂▂▄▆█ |
 | 21 <sub>▼1</sub> | <a href="https://github.com/moe-elsadig"><img src="https://avatars.githubusercontent.com/u/20112966?s=48" width="24" height="24" alt=""></a> [moe-elsadig](https://github.com/moe-elsadig)<br><sub>Moe Abdalla</sub> | **447** | 71 | 0d | +10% | 0 | 21 | · | ▁▅█▆▃▄▁▂▆▂▃▂ |
@@ -157,7 +157,8 @@
 | 6 | <a href="https://github.com/hacktolove"><img src="https://avatars.githubusercontent.com/u/87209980?s=48" width="24" height="24" alt=""></a> [hacktolove](https://github.com/hacktolove)<br><sub>Ashraf Alhaj</sub> | **14 <sub>22.6%</sub>** | ▅▅▃▄▆▄▂▅▆▆█▇ |
 | 7 | <a href="https://github.com/amolood"><img src="https://avatars.githubusercontent.com/u/8304924?s=48" width="24" height="24" alt=""></a> [amolood](https://github.com/amolood)<br><sub>ABDALRAHMAN MOLOOD</sub> | **12 <sub>7.4%</sub>** | ▁▁▁▁▂▃▁▁▁▃█▇ |
 | 8 | <a href="https://github.com/star4droid"><img src="https://avatars.githubusercontent.com/u/81539602?s=48" width="24" height="24" alt=""></a> [star4droid](https://github.com/star4droid)<br><sub>Star4Droid </sub> | **6 <sub>1.5%</sub>** | ▂█▅█▄█▆▃▄▆▇▄ |
-| 9 | <a href="https://github.com/adonese"><img src="https://avatars.githubusercontent.com/u/13869876?s=48" width="24" height="24" alt=""></a> [adonese](https://github.com/adonese)<br><sub>Mohamed Yousif</sub> | **1 <sub>0.1%</sub>** | ▄▃▂▁▁█▃▂▅▃▆▅ |
+| 9 | <a href="https://github.com/hassankotti"><img src="https://avatars.githubusercontent.com/u/23038382?s=48" width="24" height="24" alt=""></a> [hassankotti](https://github.com/hassankotti)<br><sub>Hassan Kotti</sub> | **6 <sub>30%</sub>** | ▁▁▂▃▂▂▂▂▂▄▇█ |
+| 10 | <a href="https://github.com/adonese"><img src="https://avatars.githubusercontent.com/u/13869876?s=48" width="24" height="24" alt=""></a> [adonese](https://github.com/adonese)<br><sub>Mohamed Yousif</sub> | **1 <sub>0.1%</sub>** | ▄▃▂▁▁█▃▂▅▃▆▅ |
 
 </details>
 

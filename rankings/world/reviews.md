@@ -2,7 +2,7 @@
 
 [Wander Score](score.md) · [Contributions](contributions.md) · [Claude co-pilots](claude.md) · [Current streak](streak.md) · [Momentum](momentum.md) · **Code reviews** · [Followers](followers.md)
 
-Top 100 of 14,949 ranked developers in 150 countries.
+Top 100 of 15,002 ranked developers in 150 countries.
 
 | # | Developer | Country | Code reviews | Year |
 |--:|:--|:--|--:|:--|
@@ -43,7 +43,7 @@ Top 100 of 14,949 ranked developers in 150 countries.
 | 35 | <a href="https://github.com/AkihiroSuda"><img src="https://avatars.githubusercontent.com/u/9248427?s=48" width="24" height="24" alt=""></a> [AkihiroSuda](https://github.com/AkihiroSuda)<br><sub>Akihiro Suda</sub> | 🇯🇵 [Japan](../countries/japan.md) | **1,926** | ▃▄▅▆▃▇▆▄█▅▇▆ |
 | 36 | <a href="https://github.com/zkochan"><img src="https://avatars.githubusercontent.com/u/1927579?s=48" width="24" height="24" alt=""></a> [zkochan](https://github.com/zkochan)<br><sub>Zoltan Kochan</sub> | 🇭🇺 [Hungary](../countries/hungary.md) | **1,911** | ▂▂▄▅█▅▂▃▅▄▅▃ |
 | 37 | <a href="https://github.com/igorpecovnik"><img src="https://avatars.githubusercontent.com/u/6281704?s=48" width="24" height="24" alt=""></a> [igorpecovnik](https://github.com/igorpecovnik)<br><sub>Igor</sub> | 🇸🇮 [Slovenia](../countries/slovenia.md) | **1,889** | ▃▃▂▄▂▃▃▄▇▅█▆ |
-| 38 | <a href="https://github.com/nelsonic"><img src="https://avatars.githubusercontent.com/u/194400?s=48" width="24" height="24" alt=""></a> [nelsonic](https://github.com/nelsonic)<br><sub>Nelson</sub> | 🇵🇹 [Portugal](../countries/portugal.md) | **1,856** | ▂█▅▅▄▅▆▅▆▃▅▅ |
+| 38 | <a href="https://github.com/nelsonic"><img src="https://avatars.githubusercontent.com/u/194400?s=48" width="24" height="24" alt=""></a> [nelsonic](https://github.com/nelsonic)<br><sub>Nelson</sub> | 🇵🇹 [Portugal](../countries/portugal.md) | **1,880** | ▂█▅▅▄▅▆▅▆▃▅▆ |
 | 39 | <a href="https://github.com/aaronpowell"><img src="https://avatars.githubusercontent.com/u/434140?s=48" width="24" height="24" alt=""></a> [aaronpowell](https://github.com/aaronpowell)<br><sub>Aaron Powell</sub> | 🇦🇺 [Australia](../countries/australia.md) | **1,842** | ▂▆▅▄▄▄▄▄▄▅█▇ |
 | 40 | <a href="https://github.com/geoand"><img src="https://avatars.githubusercontent.com/u/4374975?s=48" width="24" height="24" alt=""></a> [geoand](https://github.com/geoand)<br><sub>Georgios Andrianakis</sub> | 🇬🇷 [Greece](../countries/greece.md) | **1,826** | ▃▅▃▅▅▅▄▃▅▅█▄ |
 | 41 | <a href="https://github.com/danharrin"><img src="https://avatars.githubusercontent.com/u/41773797?s=48" width="24" height="24" alt=""></a> [danharrin](https://github.com/danharrin)<br><sub>Dan Harrin</sub> | 🇬🇧 [United Kingdom](../countries/united-kingdom.md) | **1,806** | ▃▄▃▃▃▄▄▂▄▆▇█ |
