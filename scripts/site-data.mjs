@@ -19,10 +19,8 @@ out('index.json', {
     const checked = c.users.filter((u) => u.claude);
     return {
       slug: c.slug, name: c.name, iso: c.iso, region: c.region,
-      developers: c.developers, ranked: c.users.length, entryFollowers: c.entryFollowers,
+      developers: c.developers, ranked: c.users.length,
       checked: checked.length, withClaude: checked.filter((u) => claudeCommits(u) > 0).length,
-      average: Math.round(c.users.reduce((s, u) => s + u.score, 0) / c.users.length),
-      top: c.users.slice(0, 3).map(({ login, id, score }) => ({ login, id, score })),
     };
   }),
 });

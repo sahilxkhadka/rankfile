@@ -12,19 +12,22 @@ const ROUNDS: [string, (u: User) => number, ((n: number) => string)?][] = [
 
 const claudeCell = (u: User) => (!u.claude ? 'Not checked' : claudeShare(u) === null ? 'Unclear' : num(claudeCommits(u)));
 
-/** `change` puts a button under each person to swap them for someone else. */
-export function DuelBars({ a, b, change }: { a: User; b: User; change?: (side: 'a' | 'b') => void }) {
-  const wins = (x: User, y: User) => ROUNDS.filter(([, of]) => of(x) > of(y)).length;
-  const corner = (u: User, w: number, side: 'a' | 'b') => (
-    <div className={`corner ${side}`}>
-      <Link to={`/dev/${u.country}/${u.login}`}><Face key={u.login} id={u.id} login={u.login} size={92} /><b>{u.login}</b></Link>
-      <span>Ahead in {w} of {ROUNDS.length}</span>
-      {change && <Button variant="secondary" size="sm" onClick={() => change(side)} aria-label={`Change ${u.login}`}>Change</Button>}
-    </div>
-  );
+type Side = 'a' | 'b';
+
+/** One of the two people, with a button to swap them for someone else. */
+export const Corner = ({ user: u, side, note, change }: { user: User; side: Side; note?: string; change: (side: Side) => void }) => (
+  <div className={`corner ${side}`}>
+    <Link to={`/dev/${u.country}/${u.login}`}><Face key={u.login} id={u.id} login={u.login} size={92} /><b>{u.login}</b></Link>
+    {note && <span>{note}</span>}
+    <Button variant="secondary" size="sm" onClick={() => change(side)} aria-label={`Change ${u.login}`}>Change</Button>
+  </div>
+);
+
+export function DuelBars({ a, b, change }: { a: User; b: User; change: (side: Side) => void }) {
+  const wins = (x: User, y: User) => `Ahead in ${ROUNDS.filter(([, of]) => of(x) > of(y)).length} of ${ROUNDS.length}`;
   return (
     <div className="duel">
-      <div className="corners">{corner(a, wins(a, b), 'a')}<span className="versus" aria-hidden="true">vs</span>{corner(b, wins(b, a), 'b')}</div>
+      <div className="corners"><Corner user={a} side="a" note={wins(a, b)} change={change} /><span className="versus" aria-hidden="true">vs</span><Corner user={b} side="b" note={wins(b, a)} change={change} /></div>
       <table>
         <caption className="sr">{a.login} against {b.login}</caption>
         <tbody>

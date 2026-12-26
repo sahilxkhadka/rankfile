@@ -4,7 +4,7 @@ import { useGSAP } from '@gsap/react';
 import Lenis from 'lenis';
 import { MotionConfig, motion } from 'motion/react';
 import { Component, Suspense, lazy, useEffect, useRef, useState, type ReactNode } from 'react';
-import { Route, Routes, useLocation, useNavigationType } from 'react-router';
+import { Navigate, Route, Routes, useLocation, useNavigationType } from 'react-router';
 import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/skeleton';
 import { Toaster } from '@/components/ui/sonner';
@@ -19,8 +19,6 @@ gsap.registerPlugin(ScrollTrigger, useGSAP);
 
 const Search = lazy(() => import('./components/Search').then((m) => ({ default: m.Search })));
 const Rankings = lazy(() => import('./pages/Rankings'));
-const Countries = lazy(() => import('./pages/Countries'));
-const CountryPage = lazy(() => import('./pages/CountryPage'));
 const Developer = lazy(() => import('./pages/Developer'));
 const Compare = lazy(() => import('./pages/Compare'));
 const How = lazy(() => import('./pages/How'));
@@ -93,11 +91,12 @@ export function App() {
             <Routes>
               <Route path="/" element={<Home onSearch={() => setSearching(true)} />} />
               <Route path="/rankings" element={<Rankings />} />
-              <Route path="/countries" element={<Countries />} />
-              <Route path="/country/:slug" element={<CountryPage />} />
+              <Route path="/country/:slug" element={<Rankings />} />
               <Route path="/dev/:country/:login" element={<Developer />} />
               <Route path="/compare" element={<Compare />} />
               <Route path="/how" element={<How />} />
+              {/* The list of countries is now a picker on the rankings page. */}
+              <Route path="/countries" element={<Navigate to="/rankings" replace />} />
               <Route path="*" element={<main className="page notice"><h1>Page not found</h1><p>That address doesn't match a page. <a href="#/">Go to the home page</a> or <a href="#/rankings">see the rankings</a>.</p></main>} />
             </Routes>
             <Footer />

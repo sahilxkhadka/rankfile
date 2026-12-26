@@ -8,7 +8,7 @@ import { Crumbs } from '../components/Crumbs';
 import { Face } from '../components/Face';
 import { Meter, Weekdays, YearRing } from '../components/Year';
 import { canShare, drawCard, save } from '../lib/card';
-import { num, signed, useCountry, useData, type Country, type CountryFile, type User } from '../lib/data';
+import { num, useCountry, useData, type Country, type CountryFile, type User } from '../lib/data';
 import { usePage } from '../lib/page';
 import { LENSES, SCORE_PARTS, claudeCommits, claudeShare, rankBy, show, stamps, streakDays } from '../lib/metrics';
 
@@ -35,7 +35,7 @@ function Open({ user: u, rank, country, users }: { user: User; rank: number; cou
   const rx = useSpring(0, { stiffness: 200, damping: 20 });
   const ry = useSpring(0, { stiffness: 200, damping: 20 });
   const marks = stamps(u);
-  const ranks = useMemo(() => LENSES.map((lens) => ({ lens, at: rankBy([...users], lens).findIndex((x) => x.login === u.login) + 1 })), [users, u]);
+  const ranks = useMemo(() => LENSES.slice(1).map((lens) => ({ lens, at: rankBy([...users], lens).findIndex((x) => x.login === u.login) + 1 })), [users, u]);
   const [above, below] = [users[rank - 2], users[rank]];
   const share = claudeShare(u);
   const [drawing, setDrawing] = useState(false);
@@ -61,7 +61,7 @@ function Open({ user: u, rank, country, users }: { user: User; rank: number; cou
 
   return (
     <main className="page passport-page">
-      <Crumbs trail={[['/', 'Home'], ['/countries', 'Countries'], [`/country/${country.slug}`, country.name]]} here={u.login} />
+      <Crumbs trail={[['/rankings', 'World'], [`/country/${country.slug}`, country.name]]} here={u.login} />
       <motion.section className="passport" style={{ rotateX: rx, rotateY: ry }} initial={{ y: 60, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ type: 'spring', stiffness: 120, damping: 18 }}
         onPointerMove={(e) => { if (e.pointerType !== 'mouse') return; const r = e.currentTarget.getBoundingClientRect(); ry.set(((e.clientX - r.left) / r.width - 0.5) * 7); rx.set((0.5 - (e.clientY - r.top) / r.height) * 7); }}
         onPointerLeave={() => { rx.set(0); ry.set(0); }}>
@@ -90,11 +90,11 @@ function Open({ user: u, rank, country, users }: { user: User; rank: number; cou
         <Button variant="secondary" onClick={() => copy(badge, 'Badge copied. Paste it in your README.')}><CopyIcon />Copy badge</Button>
       </div>
 
-      <h2 className="part">Ranks in {country.name}</h2>
+      <h2 className="part">Other ranks in {country.name}</h2>
       <ul className="standing">
         {ranks.map(({ lens, at }) => (
           <li key={lens.key} className={`${lens.key === 'claude' ? 'clay' : ''}${at ? '' : ' out'}`}>
-            <Link to={`/country/${country.slug}${lens.key === 'score' ? '' : `?by=${lens.key}`}`}><span>{lens.title}</span><b>{at ? `#${at}` : 'Not ranked'}</b><small>{lens.key === 'claude' && !u.claude ? 'Not checked yet' : show(lens, u)}</small></Link>
+            <Link to={`/country/${country.slug}?by=${lens.key}`}><span>{lens.title}</span><b>{at ? `#${at}` : 'Not ranked'}</b><small>{lens.key === 'claude' && !u.claude ? 'Not checked yet' : show(lens, u)}</small></Link>
           </li>
         ))}
       </ul>
@@ -114,7 +114,7 @@ function Open({ user: u, rank, country, users }: { user: User; rank: number; cou
         </div>
       </section>
       <dl className="numbers">
-        {([['Current streak', `${streakDays(u.streak)} days`], ['Longest streak', `${streakDays(u.longestStreak)} days`], ['Active days', num(u.activeDays)], ['Change in 13 weeks', signed(u.momentum)], ['Pull requests', num(u.prs)], ['Reviews', num(u.reviews)], ['Issues', num(u.issues)], ['Followers', num(u.followers)], ['Stars', num(u.stars)], ['Private contributions', num(u.private)]] as const).map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
+        {([['Longest streak', `${streakDays(u.longestStreak)} days`], ['Active days', num(u.activeDays)], ['Pull requests', num(u.prs)], ['Issues', num(u.issues)], ['Stars', num(u.stars)]] as const).map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
         {u.topRepo && <div><dt>Most-starred repository</dt><dd><a href={`https://github.com/${u.login}/${u.topRepo.name}`}>{u.topRepo.name}</a></dd></div>}
         {u.language && <div><dt>Main language</dt><dd>{u.language}</dd></div>}
       </dl>

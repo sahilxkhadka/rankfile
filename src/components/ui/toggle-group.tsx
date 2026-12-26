@@ -10,7 +10,6 @@ const toggleVariants = cva(
       variant: {
         tab: 'h-11 rounded-lg px-4 font-bold text-muted-foreground hover:text-foreground aria-pressed:text-ink',
         segment: 'h-10.5 rounded-lg px-4.5 font-bold text-muted-foreground hover:text-foreground aria-pressed:bg-foreground aria-pressed:text-ink',
-        pill: 'h-10.5 rounded-full border-2 border-border px-4 font-semibold hover:border-foreground aria-pressed:border-foreground aria-pressed:bg-foreground aria-pressed:text-background',
       },
     },
     defaultVariants: { variant: 'tab' },

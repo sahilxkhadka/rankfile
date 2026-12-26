@@ -1,4 +1,4 @@
-import { ArrowLeftIcon, ArrowLeftRightIcon, ChartNoAxesColumnIcon, FlagIcon, HouseIcon, MoonIcon, SearchIcon, type LucideIcon } from 'lucide-react';
+import { ArrowLeftIcon, ArrowLeftRightIcon, ChartNoAxesColumnIcon, HouseIcon, MoonIcon, SearchIcon, type LucideIcon } from 'lucide-react';
 import { motion } from 'motion/react';
 import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation, useNavigate } from 'react-router';
@@ -10,14 +10,13 @@ type Place = { to: string; label: string; icon: LucideIcon };
 const HOME: Place = { to: '/', label: 'Home', icon: HouseIcon };
 const PLACES: Place[] = [
   { to: '/rankings', label: 'Rankings', icon: ChartNoAxesColumnIcon },
-  { to: '/countries', label: 'Countries', icon: FlagIcon },
   { to: '/compare', label: 'Compare', icon: ArrowLeftRightIcon },
 ];
 
 export function Nav({ onSearch }: { onSearch: () => void }) {
   const { pathname } = useLocation();
-  // A country or a developer is reached through Countries, so that entry stays lit there.
-  const lit = (to: string) => (to === '/' ? pathname === '/' : pathname.startsWith(to) || (to === '/countries' && /^\/(country|dev)\//.test(pathname)));
+  // A country is a ranking and a developer is reached through one, so Rankings stays lit there.
+  const lit = (to: string) => (to === '/' ? pathname === '/' : pathname.startsWith(to) || (to === '/rankings' && /^\/(country|dev)\//.test(pathname)));
   const flip = () => {
     const next = /night|dark/.test(document.documentElement.dataset.theme ?? '') ? 'day' : 'night';
     const apply = () => {
@@ -60,7 +59,7 @@ export function Nav({ onSearch }: { onSearch: () => void }) {
 
 const toTop = () => (scroller.current ? scroller.current.scrollTo(0) : scrollTo({ top: 0, behavior: 'smooth' }));
 
-/** On phones, pages below the four main ones get a way back, and their name once the heading has scrolled away. */
+/** On phones, pages below the main ones get a way back, and their name once the heading has scrolled away. */
 function Back() {
   const { pathname } = useLocation();
   const go = useNavigate();
@@ -74,7 +73,7 @@ function Back() {
   }, []);
   if (pathname === '/' || PLACES.some(({ to }) => to === pathname)) return null;
   const [, kind, slug] = pathname.split('/');
-  const up = kind === 'dev' ? `/country/${slug}` : kind === 'country' ? '/countries' : '/';
+  const up = kind === 'dev' ? `/country/${slug}` : kind === 'country' ? '/rankings' : '/';
   return (
     <div className="appbar">
       <Button variant="ghost" size="icon" aria-label="Back" onClick={() => (history.state?.idx > 0 ? go(-1) : go(up, { replace: true }))}><ArrowLeftIcon className="size-6" /></Button>

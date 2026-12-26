@@ -10,8 +10,7 @@ export type User = {
 };
 export type Country = {
   slug: string; name: string; iso: string; region: string; developers: number; ranked: number;
-  entryFollowers: number; checked: number; withClaude: number; average: number;
-  top: Pick<User, 'login' | 'id' | 'score'>[];
+  checked: number; withClaude: number;
 };
 export type Index = { updatedAt: string | null; people: number; checked: number; withClaude: number; countries: Country[] };
 export type World = { users: User[]; boards: Record<string, number[]> };
