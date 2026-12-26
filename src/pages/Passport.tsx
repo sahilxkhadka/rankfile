@@ -75,7 +75,7 @@ function Open({ user: u, rank, country }: { user: User; rank: number; country: C
         <div className="clay-panel"><h2>With Claude</h2>
           {!u.claude ? <p>Not checked yet. The next refresh picks this up.</p> : claudeCommits(u) ? <>
             <strong>{share === null ? 'Yes' : `${share}%`}</strong>
-            <p>{share === null ? 'They ship public commits with Claude, but their work is copied into so many repositories that a count would mislead.' : `${num(claudeCommits(u))} public commits this year name Claude as co-author, ${share}% of what GitHub search finds.`}</p>
+            <p>{share === null ? 'They ship public commits with Claude, but their work is copied into so many repositories that a count would mislead.' : `${claudeCommits(u) === 1 ? '1 public commit this year names' : `${num(claudeCommits(u))} public commits this year name`} Claude as co-author, ${share}% of what GitHub search finds.`}</p>
             <a href={`https://github.com/search?type=commits&q=${encodeURIComponent(`author:${u.login} "noreply@anthropic.com"`)}`}>See them on GitHub</a>
           </> : <p>No public commits with Claude as co-author this year.</p>}
         </div>

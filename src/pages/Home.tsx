@@ -164,7 +164,7 @@ function Cabin() {
       <div className="manifest" aria-hidden="true">
         <AnimatePresence mode="popLayout" initial={false}>
           <motion.p key={over?.login ?? 'none'} initial={{ y: 16, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: -16, opacity: 0 }} transition={{ duration: 0.18 }}>
-            {over ? <><Face id={over.id} login={over.login} size={30} /><b>{over.login}</b> {names.get(over.country!)}. {over.claude ? claudeCommits(over) ? claudeShare(over) === null ? 'Ships commits with Claude, count unclear.' : `${num(claudeCommits(over))} commits with Claude, ${claudeShare(over)}% of their public commits.` : 'No public commits with Claude this year.' : 'Not checked yet.'}</> : 'Hover a seat to see who is in it. The fuller the seat, the larger the share written with Claude.'}
+            {over ? <><Face id={over.id} login={over.login} size={30} /><b>{over.login}</b> {names.get(over.country!)}. {over.claude ? claudeCommits(over) ? claudeShare(over) === null ? 'Ships commits with Claude, count unclear.' : `${num(claudeCommits(over))} commit${claudeCommits(over) === 1 ? '' : 's'} with Claude, ${claudeShare(over)}% of their public commits.` : 'No public commits with Claude this year.' : 'Not checked yet.'}</> : 'Hover a seat to see who is in it. The fuller the seat, the larger the share written with Claude.'}
           </motion.p>
         </AnimatePresence>
       </div>
