@@ -84,11 +84,11 @@ export function profile(slug: string, login: string) {
 
 export const everyone = once(() => [...stored().values()].flatMap((c) => c.users.map((u, i) => ({ country: c.slug, name: c.name, user: u, rank: i + 1 }))));
 
-/** What search needs, as short rows: people name their country by its position in the list. */
+/** What search needs, as short rows, best first: people name their country by its position in the list. */
 export const searchIndex = once((): SearchIndex => {
   const at = new Map(countries().map((c, i) => [c.slug, i]));
   return {
     countries: countries().map((c) => [c.slug, c.name, c.iso, c.ranked, c.developers]),
-    people: people().map((u) => [u.login, u.name === u.login ? '' : u.name, at.get(u.country)!, u.id]),
+    people: rankBy(people(), LENSES[0]).map((u) => [u.login, u.name === u.login ? '' : u.name, at.get(u.country)!, u.id]),
   };
 });

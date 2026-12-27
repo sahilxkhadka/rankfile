@@ -67,6 +67,7 @@ export function derive(row) {
 
 /** GitHub's calendar ends after a year, and so does what we know about a streak. */
 export const streakDays = (days) => (days >= 365 ? '365+' : String(days));
+export const streakText = (days) => `${streakDays(days)} ${days === 1 ? 'day' : 'days'}`;
 
 export function parseCalendar(calendar) {
   const flat = calendar.weeks.flatMap((week) => week.contributionDays);
@@ -138,13 +139,13 @@ export function claudeShare(user) {
 
 /** The rankings: a title for the tab and a heading for the number. `keep` drops people the board says nothing about. */
 export const LENSES = [
-  { key: 'score', title: 'Overall', column: 'Score', unit: '', value: (u) => u.score },
-  { key: 'contributions', title: 'Contributions', column: 'Contributions', unit: '', value: (u) => u.contributions },
-  { key: 'claude', title: 'With Claude', column: 'Commits with Claude', unit: '', value: claudeCommits, keep: (u) => (claudeShare(u) ?? 0) > 0 },
-  { key: 'streak', title: 'Streak', column: 'Streak', unit: 'd', value: (u) => u.streak, keep: (u) => u.streak > 0 },
-  { key: 'momentum', title: 'Rising', column: 'Change', unit: '%', value: (u) => u.momentum, keep: (u) => u.momentum > 0 && u.contributions >= 100 && quarter(u.weeks, 1) >= 100 },
-  { key: 'reviews', title: 'Reviews', column: 'Reviews', unit: '', value: (u) => u.reviews, keep: (u) => u.reviews > 0 },
-  { key: 'followers', title: 'Followers', column: 'Followers', unit: '', value: (u) => u.followers },
+  { key: 'score', title: 'Overall', column: 'Score', value: (u) => u.score },
+  { key: 'contributions', title: 'Contributions', column: 'Contributions', value: (u) => u.contributions },
+  { key: 'claude', title: 'With Claude', column: 'Commits with Claude', value: claudeCommits, keep: (u) => (claudeShare(u) ?? 0) > 0 },
+  { key: 'streak', title: 'Streak', column: 'Streak', value: (u) => u.streak, keep: (u) => u.streak > 0 },
+  { key: 'momentum', title: 'Rising', column: 'Change', value: (u) => u.momentum, keep: (u) => u.momentum > 0 && u.contributions >= 100 && quarter(u.weeks, 1) >= 100 },
+  { key: 'reviews', title: 'Reviews', column: 'Reviews', value: (u) => u.reviews, keep: (u) => u.reviews > 0 },
+  { key: 'followers', title: 'Followers', column: 'Followers', value: (u) => u.followers },
 ];
 
 export function rankBy(users, lens) {

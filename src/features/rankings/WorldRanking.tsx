@@ -33,7 +33,7 @@ export function WorldRanking({ rows, places }: { rows: Row[]; places: (Place & {
   const regions = [...new Set([...board.rows.map(regionOf), ...(region ? [region] : [])])].sort();
   const shown = board.rows.filter((u) => (!region || regionOf(u) === region) && (!language || u.language === language));
   return (
-    <Ranking filters={filters} lens={board.lens} ranked={board.rows} shown={shown} find="Find someone" home={home} busy={board.lens !== filters.lens}>
+    <Ranking filters={filters} lens={board.lens} ranked={board.rows} shown={shown} home={home} busy={board.lens !== filters.lens}>
       <Picker label="Region" value={region} onChange={(value) => set({ region: value })} options={every('Every region', regions)} />
       <Picker label="Language" value={language} onChange={(value) => set({ language: value })} options={every('Every language', languagesOf(board.rows).map(([name]) => name))} />
     </Ranking>

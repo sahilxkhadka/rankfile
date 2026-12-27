@@ -151,7 +151,8 @@
     .profile .band { padding-block: 36px; }
     .halves > * { padding-block: 36px; }
     .months span:nth-child(even) { display: none; }
-    .figures { grid-template-columns: repeat(4, minmax(0, auto)); gap: 10px; }
+    .figures { grid-template-columns: repeat(4, auto); gap: 10px; }
+    .figures dd { font-size: clamp(1.3rem, 6.6vw, 1.7rem); }
     .figures dt { font-size: 0.8rem; }
     .points li { grid-template-columns: 6.6em minmax(0, 1fr) 5.8em; gap: 10px; }
     .points ul { min-height: 230px; }

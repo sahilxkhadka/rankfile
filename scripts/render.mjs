@@ -2,7 +2,7 @@
 // Writes the rankings as Markdown: README.md's generated part and rankings/.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { LENSES, cityBoards, claudeCommits, claudeShare, livesIn, rankBy, sparkline, streakDays } from './lib/metrics.mjs';
+import { LENSES, cityBoards, claudeCommits, claudeShare, livesIn, rankBy, sparkline, streakDays, streakText } from './lib/metrics.mjs';
 import { ROOT, countries, loadAll, uniqueUsers, write } from './lib/store.mjs';
 
 const all = loadAll();
@@ -28,7 +28,7 @@ const moveCell = (u, rank) => {
   return move > 0 ? ` <sub>▲${move}</sub>` : move < 0 ? ` <sub>▼${-move}</sub>` : '';
 };
 const signed = (value) => `${value > 0 ? '+' : ''}${n(value)}%`;
-const show = (lens, u) => (lens.key === 'claude' ? claudeCell(u) : lens.key === 'momentum' ? signed(u.momentum) : lens.key === 'streak' ? `${streakDays(u.streak)}d` : `${n(lens.value(u))}${lens.unit}`);
+const show = (lens, u) => (lens.key === 'claude' ? claudeCell(u) : lens.key === 'momentum' ? signed(u.momentum) : lens.key === 'streak' ? streakText(u.streak) : n(lens.value(u)));
 const day = (iso) => iso.slice(0, 10);
 
 function lensTable(users, lens, limit, withCountry) {
@@ -55,9 +55,9 @@ ${n(c.users.length)} ranked out of ${n(c.developers)} developers who list ${c.na
 ${scanned.length ? `\n${using} of the ${scanned.length} people checked so far published commits co-authored with Claude in the past year.\n` : ''}
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak | Change | Reviews | Followers | With Claude | Year |
+| # | Developer | Score | Contributions | Streak (days) | Change | Reviews | Followers | With Claude | Year |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-${c.users.map((u, i) => `| ${i + 1}${moveCell(u, i + 1)} | ${person(u)} | **${u.score}** | ${n(u.contributions)} | ${streakDays(u.streak)}d | ${signed(u.momentum)} | ${n(u.reviews)} | ${n(u.followers)} | ${claudeCell(u)} | ${sparkline(u.weeks)} |`).join('\n')}
+${c.users.map((u, i) => `| ${i + 1}${moveCell(u, i + 1)} | ${person(u)} | **${u.score}** | ${n(u.contributions)} | ${streakDays(u.streak)} | ${signed(u.momentum)} | ${n(u.reviews)} | ${n(u.followers)} | ${claudeCell(u)} | ${sparkline(u.weeks)} |`).join('\n')}
 
 "Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 

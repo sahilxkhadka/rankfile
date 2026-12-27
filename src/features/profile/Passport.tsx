@@ -26,7 +26,7 @@ const Person = ({ user: u, rank, world, country }: Profile) => (
       <div>
         <h1 className={u.name.length > 20 ? 'long' : undefined}>{u.name}</h1>
         <a href={`https://github.com/${u.login}`}>@{u.login}</a>
-        <p className="place"><b>#{num(rank)}</b><span>{inside(country.name)} <Flag iso={country.iso} /><small>#{num(world)} in the world</small></span></p>
+        <p className="place"><b>#{num(rank)}</b><span>{inside(country.name)}{'\u00a0'}<Flag iso={country.iso} /><small>#{num(world)} in the world</small></span></p>
       </div>
     </div>
     <Facts className="fields" facts={[
@@ -35,7 +35,7 @@ const Person = ({ user: u, rank, world, country }: Profile) => (
       ['Stars', num(u.stars)],
       ['On GitHub since', u.since],
       ['Based in', u.location?.replace(/,(?=\S)/g, ', ')],
-      ['Works at', u.company],
+      ['Works at', u.company?.replace(/^https?:\/\/(www\.)?|\/$/g, '')],
       ['Known for', u.topRepo && <Repo login={u.login} name={u.topRepo.name} />],
     ]} />
   </div>

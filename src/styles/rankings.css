@@ -3,7 +3,7 @@
   .toolbar { position: sticky; z-index: 10; top: var(--bar); margin: 0 calc(-1 * var(--gutter)); padding: 10px var(--gutter); background: var(--sky); }
   .lenses { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
   .lenses i { position: absolute; inset: 0; border-radius: 10px; background: var(--signal); }
-  .lenses .clay i { background: var(--clay); }
+  .lenses .clay i { background: var(--clay-deep); }
   .lenses .clay[aria-pressed='true'] { --on-signal: #fff; }
   .lenses span { position: relative; }
   .about { padding-top: 0; }
@@ -20,7 +20,7 @@
   .ranks + [data-slot='button'] { margin-top: 28px; }
   .ranks thead th { padding: 0 14px 10px 0; text-align: left; font-size: 0.88rem; font-weight: 600; color: var(--soft); }
   .ranks td, .ranks tbody th { padding: 11px 14px 11px 0; border-top: 1px solid var(--line); text-align: left; font-weight: 400; vertical-align: middle; }
-  .ranks .n { padding-right: 0; text-align: right; font-variant-numeric: tabular-nums; }
+  .ranks .n { padding-right: 0; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
   .ranks .wide.n { padding-right: 24px; }
   .ranks .rank { width: 76px; font-size: 1.35rem; font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
   .ranks .rank small { margin-left: 6px; font-size: 0.75rem; letter-spacing: 0; }
@@ -60,7 +60,7 @@
   .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 12px; margin-bottom: 40px; }
   .facts > div { padding: 28px; border-radius: 24px; background: var(--card); }
   .facts h3 { margin-bottom: 20px; font-size: 1.35rem; letter-spacing: -0.03em; }
-  .facts .clay-panel { background: var(--clay); color: #fff; }
+  .facts .clay-panel { background: var(--clay-deep); color: #fff; }
   .clay-panel strong { display: block; font-size: 5.4rem; font-weight: 900; line-height: 0.95; letter-spacing: -0.06em; }
   .languages li { position: relative; display: flex; justify-content: space-between; padding: 7px 12px 4px; }
   .languages li::before { content: ''; position: absolute; inset: 1px auto 1px 0; width: calc(var(--share) * 100%); border-radius: 8px; background: var(--line); opacity: 0.55; }
@@ -83,5 +83,9 @@
     .arrival dd { font-size: 1.5rem; }
     .ranks .rank { width: 52px; font-size: 1.1rem; }
     .ranks .rank small { display: block; margin: 0; }
+  }
+  @media (max-width: 380px) {
+    .ranks .rank { width: 42px; }
+    .ranks tbody th a { gap: 10px; }
   }
 }

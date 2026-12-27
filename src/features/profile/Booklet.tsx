@@ -36,16 +36,18 @@ export function Print({ weeks }: { weeks: number[] }) {
     const draw = () => {
       const { clientWidth: width, clientHeight: height } = canvas;
       const scale = Math.min(devicePixelRatio, 2);
+      // On a phone the lines run closer together and right behind the words.
+      const ink = width < 480 ? 0.5 : 1;
       canvas.width = Math.round(width * scale);
       canvas.height = Math.round(height * scale);
       const g = canvas.getContext('2d')!;
       g.scale(scale, scale);
       g.lineWidth = 0.8;
       g.strokeStyle = tone('print');
-      g.globalAlpha = 0.5;
+      g.globalAlpha = 0.5 * ink;
       ribbon(g, weeks, { width, middle: height * 0.3, depth: height * 0.24 });
       g.strokeStyle = tone('print-back');
-      g.globalAlpha = 0.16;
+      g.globalAlpha = 0.16 * ink;
       ribbon(g, [...weeks].reverse(), { width, middle: height * 0.72, depth: height * 0.18, turns: 7 });
     };
     const watcher = new ResizeObserver(draw);

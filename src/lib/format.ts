@@ -1,4 +1,4 @@
-import { claudeShare, streakDays, type Lens, type Row } from '@pipeline/metrics.mjs';
+import { claudeShare, streakText, type Lens, type Row } from '@pipeline/metrics.mjs';
 import type { Country } from './types';
 
 export const num = (value: number) => value.toLocaleString('en-US');
@@ -18,7 +18,7 @@ const THE = /^(United |Netherlands|Philippines|Bahamas|Gambia|Maldives|Central A
 export const inside = (name: string) => `in ${THE.test(name) ? 'the ' : ''}${name}`;
 
 /** Someone's number in a ranking, as shown in its table. */
-export const show = (lens: Lens, u: Row) => (lens.key === 'momentum' ? signed(u.momentum) : lens.key === 'streak' ? `${streakDays(u.streak)}${lens.unit}` : `${num(lens.value(u))}${lens.unit}`);
+export const show = (lens: Lens, u: Row) => (lens.key === 'momentum' ? signed(u.momentum) : lens.key === 'streak' ? streakText(u.streak) : num(lens.value(u)));
 
 /** A percentage once enough people are checked to mean something, plain counts before that. */
 export const claudeUse = (c: Country) => (c.checked >= 30 ? `${Math.round((c.withClaude / c.checked) * 100)}%` : `${c.withClaude} of ${c.checked}`);

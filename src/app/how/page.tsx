@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react';
 import { SCORE_PARTS } from '@pipeline/metrics.mjs';
 import { REPO } from '@/lib/site';
 import { describe } from '@/server/seo';
@@ -20,7 +21,7 @@ export default function How() {
       <p>Everything comes from GitHub's public API. For each country, we take the most-followed people who name it, or one of its cities, on their profile. Then we rank them by what they did in the past year. The rankings refresh once a month.</p>
       <h2>The overall score</h2>
       <p>The Overall ranking uses a score out of 1,000, made of five parts. Counting contributions alone would put accounts that post hundreds of automated commits a day on top, so no single part can carry someone there.</p>
-      <ul className="weights">{SCORE_PARTS.map((p) => <li key={p.key} style={{ flexGrow: p.weight }}><b>{p.weight}</b><span>{p.label}</span></li>)}</ul>
+      <ul className="weights">{SCORE_PARTS.map((p) => <li key={p.key} style={{ '--weight': p.weight } as CSSProperties}><b>{p.weight}</b><span>{p.label}</span></li>)}</ul>
       <dl>{SCORE_PARTS.map((p) => <div key={p.key}><dt>{p.label}</dt><dd>{HOW[p.key]}</dd></div>)}</dl>
       <h2 id="claude">Commits with Claude</h2>
       <p>Claude Code signs the commits it helps write with a co-author line. We count a person's public commits from the past year that carry it, and divide by all their public commits in the same search. It's a fact about how someone works, so it never adds to or takes away from the score.</p>

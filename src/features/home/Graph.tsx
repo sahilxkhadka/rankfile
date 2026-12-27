@@ -30,7 +30,7 @@ export function Graph({ squares }: { squares: Square[] }) {
     <>
       <div className="graph">
         <div aria-hidden="true">
-          <p className="ranks">{RANKS.map((rank) => <span key={rank} style={{ gridColumnStart: Math.ceil(rank / 7) }}>#{rank}</span>)}</p>
+          <p className="ticks">{RANKS.map((rank) => <span key={rank} style={{ gridColumnStart: Math.ceil(rank / 7) }}>#{rank}</span>)}</p>
           <div className="squares">
             {squares.map((square) => (
               <NextLink key={square.login} prefetch={false} tabIndex={-1} href={page(square)} className={`heat-${level(square)}${picked === square ? ' on' : ''}`}
