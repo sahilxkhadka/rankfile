@@ -31,12 +31,12 @@
   .leaders li b { max-width: 100%; overflow: hidden; font-weight: var(--strong); text-overflow: ellipsis; white-space: nowrap; }
   .leaders strong { font-weight: var(--strong); text-align: right; font-variant-numeric: var(--figures); }
   .leaders .flagged { transition: scale 0.3s var(--ease); }
-  .leaders li:nth-child(n + 4) .flagged > img { width: 44%; height: 44%; }
+  .leaders li:nth-child(n + 4) .flagged > img { --ring: 1.5px; right: -3%; bottom: -3%; width: 34%; height: 34%; }
   .leaders li:nth-child(-n + 3) { grid-column: auto; border-top: 0; }
   .leaders li:nth-child(-n + 3) + li:nth-child(-n + 3) { border-left: 1px solid var(--line); }
   .leaders li:nth-child(-n + 3) a { position: relative; grid-template-columns: minmax(0, 1fr); align-content: start; justify-items: center; gap: 0; height: 100%; padding: 22px 12px 18px; text-align: center; }
   .leaders li:nth-child(-n + 3) a > i { position: absolute; top: 12px; left: 14px; font-size: 1.05rem; }
-  .leaders li:nth-child(-n + 3) .flagged { --ring: 3px; }
+  .leaders li:nth-child(-n + 3) .flagged { --ring: 2.5px; }
   .leaders li:nth-child(-n + 3) b { margin-top: 14px; line-height: 1.3; }
   .leaders li:nth-child(-n + 3) strong { margin-top: 4px; font-size: 1.7rem; font-weight: var(--heavy); line-height: 1.1; letter-spacing: calc(-0.04em * var(--tight)); }
   .leaders footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 20px; padding: 12px 20px; border-top: 1px solid var(--line); color: var(--soft); font-size: 0.92rem; }
