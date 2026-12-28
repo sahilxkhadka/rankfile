@@ -2,7 +2,7 @@
 
 99 ranked out of 159,864 developers who list Russia on GitHub. Entry needs about 397 followers. Updated 2026-12-25.
 
-5 of the 15 people checked so far published commits co-authored with Claude in the past year.
+5 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/antonkomarev"><img src="https://avatars.githubusercontent.com/u/1849174?s=48" width="24" height="24" alt=""></a> [antonkomarev](https://github.com/antonkomarev)<br><sub>Anton Komarev</sub> | **708** | 291 | 3,148 | 1 | +78% | 2 | 1,060 | 0 | ▁▂▃▄█▄▃▂▇▆▆▇ |
 | 14 | <a href="https://github.com/mig1023"><img src="https://avatars.githubusercontent.com/u/45512128?s=48" width="24" height="24" alt=""></a> [mig1023](https://github.com/mig1023) | **708** | 15,735 | 16,883 | 45 | +7% | 0 | 1,525 | 0 | ▅█▆▇▄▅▃▂▄▃▃▅ |
 | 15 | <a href="https://github.com/Kerminator1973"><img src="https://avatars.githubusercontent.com/u/32524563?s=48" width="24" height="24" alt=""></a> [Kerminator1973](https://github.com/Kerminator1973)<br><sub>Maksim Rozhkov</sub> | **699** | 1,090 | 1,301 | 0 | -39% | 0 | 567 | 0 | ▅▅▄▅▄█▃▅▄▃▄▂ |
-| 16 | <a href="https://github.com/DIMFLIX"><img src="https://avatars.githubusercontent.com/u/112165977?s=48" width="24" height="24" alt=""></a> [DIMFLIX](https://github.com/DIMFLIX) | **687** | 721 | 979 | 3 | +132% | 1 | 9,122 | · | ▃█▃▂▃▃▂▁▁▂▅▄ |
+| 16 | <a href="https://github.com/DIMFLIX"><img src="https://avatars.githubusercontent.com/u/112165977?s=48" width="24" height="24" alt=""></a> [DIMFLIX](https://github.com/DIMFLIX) | **687** | 721 | 979 | 3 | +132% | 1 | 9,122 | 0 | ▃█▃▂▃▃▂▁▁▂▅▄ |
 | 17 | <a href="https://github.com/adw0rd"><img src="https://avatars.githubusercontent.com/u/546889?s=48" width="24" height="24" alt=""></a> [adw0rd](https://github.com/adw0rd)<br><sub>Mikhail Andreev</sub> | **671** | 719 | 719 | 25 | +193% | 0 | 513 | · | ▁▁▄▁▁▁▁▂▃▂█▃ |
 | 18 | <a href="https://github.com/vpisarev"><img src="https://avatars.githubusercontent.com/u/2110786?s=48" width="24" height="24" alt=""></a> [vpisarev](https://github.com/vpisarev)<br><sub>Vadim Pisarevsky</sub> | **663** | 1,514 | 1,839 | 1 | -83% | 142 | 588 | · | ▁▁▁▁▁▁▂█▅▁▁▁ |
 | 19 | <a href="https://github.com/VladimirNagibin"><img src="https://avatars.githubusercontent.com/u/154306836?s=48" width="24" height="24" alt=""></a> [VladimirNagibin](https://github.com/VladimirNagibin)<br><sub>Vladimir Nagibin</sub> | **650** | 580 | 596 | 0 | +29% | 0 | 436 | · | ▂▅▅█▃▄▄▂▅▄▅▅ |

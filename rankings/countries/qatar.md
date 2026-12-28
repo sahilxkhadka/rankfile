@@ -2,7 +2,7 @@
 
 98 ranked out of 3,904 developers who list Qatar on GitHub. Entry needs about 24 followers. Updated 2026-12-25.
 
-11 of the 15 people checked so far published commits co-authored with Claude in the past year.
+11 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/BlockNotes-4515"><img src="https://avatars.githubusercontent.com/u/137479629?s=48" width="24" height="24" alt=""></a> [BlockNotes-4515](https://github.com/BlockNotes-4515)<br><sub>Dhruv Dhayal&#95;</sub> | **586** | 1,926 | 1,950 | 6 | -19% | 0 | 39 | 0 | ▃▂▁▁▄▂▇██▅▇▅ |
 | 14 | <a href="https://github.com/kattaliraees"><img src="https://avatars.githubusercontent.com/u/574396?s=48" width="24" height="24" alt=""></a> [kattaliraees](https://github.com/kattaliraees)<br><sub>Raees</sub> | **564** | 90 | 1,827 | 15 | -17% | 0 | 33 | 6 <sub>7.4%</sub> | ▁▄▃▂▂▅▄▅█▄▅▄ |
 | 15 | <a href="https://github.com/niyazrazak"><img src="https://avatars.githubusercontent.com/u/76736615?s=48" width="24" height="24" alt=""></a> [niyazrazak](https://github.com/niyazrazak)<br><sub>NIYAZ RAZAK</sub> | **564** | 79 | 5,043 | 4 | +73% | 0 | 27 | 1 <sub>1.8%</sub> | ▂▃▄▅▄▄▂▂▅▆█▄ |
-| 16 | <a href="https://github.com/ilhamsyahids"><img src="https://avatars.githubusercontent.com/u/19968375?s=48" width="24" height="24" alt=""></a> [ilhamsyahids](https://github.com/ilhamsyahids)<br><sub>Ilham Syahid S</sub> | **551** | 30 | 7,264 | 365+ | +5% | 1 | 47 | · | ▃▃▂▃▃▃▃▃▄▅█▇ |
+| 16 | <a href="https://github.com/ilhamsyahids"><img src="https://avatars.githubusercontent.com/u/19968375?s=48" width="24" height="24" alt=""></a> [ilhamsyahids](https://github.com/ilhamsyahids)<br><sub>Ilham Syahid S</sub> | **551** | 30 | 7,264 | 365+ | +5% | 1 | 47 | 0 | ▃▃▂▃▃▃▃▃▄▅█▇ |
 | 17 | <a href="https://github.com/NouradinAbdurahman"><img src="https://avatars.githubusercontent.com/u/70664023?s=48" width="24" height="24" alt=""></a> [NouradinAbdurahman](https://github.com/NouradinAbdurahman)<br><sub>NOURADDIN ABDURAHMAN ADEN</sub> | **541** | 384 | 3,435 | 6 | -6% | 1 | 32 | · | ▁▃▂▁▁▁▄▃▇▂▅█ |
 | 18 | <a href="https://github.com/mbrksntrk"><img src="https://avatars.githubusercontent.com/u/32896514?s=48" width="24" height="24" alt=""></a> [mbrksntrk](https://github.com/mbrksntrk)<br><sub>M Burak Şentürk</sub> | **537** | 51 | 10,029 | 365+ | 0% | 0 | 127 | · | ▃▃▃▃▄▅▅▄▇███ |
 | 19 | <a href="https://github.com/s4rv4d"><img src="https://avatars.githubusercontent.com/u/28919497?s=48" width="24" height="24" alt=""></a> [s4rv4d](https://github.com/s4rv4d)<br><sub>serverConnected</sub> | **536** | 111 | 1,286 | 5 | +68% | 0 | 86 | · | ▄▆▃▃▃▄▄▄▅▇█▆ |

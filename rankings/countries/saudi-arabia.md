@@ -2,7 +2,7 @@
 
 100 ranked out of 27,428 developers who list Saudi Arabia on GitHub. Entry needs about 125 followers. Updated 2026-12-25.
 
-9 of the 15 people checked so far published commits co-authored with Claude in the past year.
+9 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/Almo7aya"><img src="https://avatars.githubusercontent.com/u/17254073?s=48" width="24" height="24" alt=""></a> [Almo7aya](https://github.com/Almo7aya)<br><sub>Ali Almohaya</sub> | **635** | 335 | 1,234 | 4 | +154% | 0 | 176 | 33 <sub>5%</sub> | ▂▂▂▃▂▂▃▂▃▄█▄ |
 | 14 | <a href="https://github.com/Eng-Fouad"><img src="https://avatars.githubusercontent.com/u/1194488?s=48" width="24" height="24" alt=""></a> [Eng-Fouad](https://github.com/Eng-Fouad)<br><sub>Fouad Almalki</sub> | **631** | 2,543 | 2,727 | 0 | +288% | 1 | 156 | 2 <sub>0.1%</sub> | ▁▁▁▁▁▁▁▂▃▄█▇ |
 | 15 | <a href="https://github.com/obahareth"><img src="https://avatars.githubusercontent.com/u/3428118?s=48" width="24" height="24" alt=""></a> [obahareth](https://github.com/obahareth)<br><sub>Omar Bahareth</sub> | **625** | 53 | 5,946 | 27 | +18% | 0 | 479 | 4 <sub>6%</sub> | ▂▂▂▂▂▂▃▃▅▇█▇ |
-| 16 | <a href="https://github.com/Saleh7"><img src="https://avatars.githubusercontent.com/u/5176469?s=48" width="24" height="24" alt=""></a> [Saleh7](https://github.com/Saleh7)<br><sub>&#126;&#47;Saleh</sub> | **616** | 141,454 | 232,455 | 1 | -64% | 0 | 162 | · | ▆█▇█▆▅▁▁▁▁▁▁ |
+| 16 | <a href="https://github.com/Saleh7"><img src="https://avatars.githubusercontent.com/u/5176469?s=48" width="24" height="24" alt=""></a> [Saleh7](https://github.com/Saleh7)<br><sub>&#126;&#47;Saleh</sub> | **616** | 141,454 | 232,455 | 1 | -64% | 0 | 162 | 0 | ▆█▇█▆▅▁▁▁▁▁▁ |
 | 17 | <a href="https://github.com/ketch"><img src="https://avatars.githubusercontent.com/u/697763?s=48" width="24" height="24" alt=""></a> [ketch](https://github.com/ketch)<br><sub>David Ketcheson</sub> | **591** | 1,186 | 1,782 | 0 | +625% | 2 | 239 | · | ▁▁▁▁▁▁▁▁▁▁▂█ |
 | 18 | <a href="https://github.com/salkhwlani"><img src="https://avatars.githubusercontent.com/u/10876587?s=48" width="24" height="24" alt=""></a> [salkhwlani](https://github.com/salkhwlani)<br><sub>Salah Alkhwlani</sub> | **583** | 33 | 8,972 | 132 | +8% | 0 | 182 | · | ▁▃▂▂▃▄▂▅█▆▆▃ |
 | 19 | <a href="https://github.com/ma7dev"><img src="https://avatars.githubusercontent.com/u/17136125?s=48" width="24" height="24" alt=""></a> [ma7dev](https://github.com/ma7dev)<br><sub>Mazen — sa&#47;acc</sub> | **572** | 281 | 2,986 | 1 | -17% | 0 | 227 | · | ▁▁▂█▆▃▂▂▄▂▁▃ |

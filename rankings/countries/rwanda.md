@@ -2,7 +2,7 @@
 
 104 ranked out of 8,406 developers who list Rwanda on GitHub. Entry needs about 85 followers. Updated 2026-12-25.
 
-10 of the 15 people checked so far published commits co-authored with Claude in the past year.
+10 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/shemaikuzwe"><img src="https://avatars.githubusercontent.com/u/130182097?s=48" width="24" height="24" alt=""></a> [shemaikuzwe](https://github.com/shemaikuzwe)<br><sub>Ikuzwe shema Elie</sub> | **701** | 542 | 1,952 | 6 | +7% | 2 | 312 | 14 <sub>3.1%</sub> | ▄▄▄█▅▅▅▅▅▅█▄ |
 | 14 | <a href="https://github.com/ndizeyedavid"><img src="https://avatars.githubusercontent.com/u/126089767?s=48" width="24" height="24" alt=""></a> [ndizeyedavid](https://github.com/ndizeyedavid)<br><sub>David Ndizeye</sub> | **699** | 1,955 | 2,891 | 2 | +19% | 28 | 162 | 13 <sub>0.7%</sub> | ▃▃▃▅▄▇▄██▄▆▇ |
 | 15 | <a href="https://github.com/musayann"><img src="https://avatars.githubusercontent.com/u/29999003?s=48" width="24" height="24" alt=""></a> [musayann](https://github.com/musayann)<br><sub>Yannick Musafiri</sub> | **691** | 566 | 1,581 | 5 | +70% | 102 | 96 | 14 <sub>3.4%</sub> | ▃▄█▇▄▄▃▂▄▅▅▃ |
-| 16 | <a href="https://github.com/Edouard144"><img src="https://avatars.githubusercontent.com/u/182372855?s=48" width="24" height="24" alt=""></a> [Edouard144](https://github.com/Edouard144)<br><sub>Edouard</sub> | **688** | 1,452 | 3,091 | 20 | +12% | 1 | 1,897 | · | ▁▂▄▃▂▂▄█▃▄▆▇ |
+| 16 | <a href="https://github.com/Edouard144"><img src="https://avatars.githubusercontent.com/u/182372855?s=48" width="24" height="24" alt=""></a> [Edouard144](https://github.com/Edouard144)<br><sub>Edouard</sub> | **688** | 1,452 | 3,091 | 20 | +12% | 1 | 1,897 | 0 | ▁▂▄▃▂▂▄█▃▄▆▇ |
 | 17 | <a href="https://github.com/oesukam"><img src="https://avatars.githubusercontent.com/u/17350127?s=48" width="24" height="24" alt=""></a> [oesukam](https://github.com/oesukam)<br><sub>Olivier M. Esuka</sub> | **686** | 316 | 6,306 | 1 | +36% | 0 | 105 | · | ▁▁▂▂▂▂▁▃▂▃█▂ |
 | 18 | <a href="https://github.com/PATRICKNDIZEYE"><img src="https://avatars.githubusercontent.com/u/116964464?s=48" width="24" height="24" alt=""></a> [PATRICKNDIZEYE](https://github.com/PATRICKNDIZEYE) | **679** | 684 | 5,789 | 33 | +12% | 1 | 275 | · | ▂▃▃▄▂▄▅▄▇▃██ |
 | 19 | <a href="https://github.com/Emmanuel-Melon"><img src="https://avatars.githubusercontent.com/u/21015204?s=48" width="24" height="24" alt=""></a> [Emmanuel-Melon](https://github.com/Emmanuel-Melon)<br><sub>Emmanuel Gatwech </sub> | **677** | 770 | 2,570 | 1 | -7% | 1 | 101 | · | ▂▃█▆▆▄▄▆▆▄▇▄ |

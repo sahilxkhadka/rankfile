@@ -2,7 +2,7 @@
 
 250 ranked out of 109,301 developers who list Netherlands on GitHub. Entry needs about 522 followers. Updated 2026-12-28.
 
-16 of the 19 people checked so far published commits co-authored with Claude in the past year.
+16 of the 20 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/Mytherin"><img src="https://avatars.githubusercontent.com/u/3978469?s=48" width="24" height="24" alt=""></a> [Mytherin](https://github.com/Mytherin)<br><sub>Mark</sub> | **893** | 7,126 | 22,116 | 0 | -6% | 597 | 1,428 | unclear | ▄▆▆█▇█▃▃▅▃▃▁ |
 | 14 | <a href="https://github.com/JuliusBrussee"><img src="https://avatars.githubusercontent.com/u/104168679?s=48" width="24" height="24" alt=""></a> [JuliusBrussee](https://github.com/JuliusBrussee)<br><sub>Julius Brussee</sub> | **890** | 2,928 | 20,492 | 14 | +3% | 6 | 3,185 | unclear | ▁▂▂▂▂▃▂▃▃█▆▂ |
 | 15 | <a href="https://github.com/jdevalk"><img src="https://avatars.githubusercontent.com/u/487629?s=48" width="24" height="24" alt=""></a> [jdevalk](https://github.com/jdevalk)<br><sub>Joost de Valk</sub> | **887** | 6,325 | 8,884 | 137 | +9% | 27 | 600 | 2,074 <sub>43.3%</sub> | ▁█▄▄▄▄▄▃▇▇▇▅ |
-| 16 | <a href="https://github.com/dlemstra"><img src="https://avatars.githubusercontent.com/u/10426229?s=48" width="24" height="24" alt=""></a> [dlemstra](https://github.com/dlemstra)<br><sub>Dirk Lemstra</sub> | **885** | 3,549 | 3,549 | 331 | +22% | 466 | 831 | · | ▃▆▆▇▆▇▆▅▅█▇▆ |
+| 16 | <a href="https://github.com/dlemstra"><img src="https://avatars.githubusercontent.com/u/10426229?s=48" width="24" height="24" alt=""></a> [dlemstra](https://github.com/dlemstra)<br><sub>Dirk Lemstra</sub> | **885** | 3,549 | 3,549 | 331 | +22% | 466 | 831 | 0 | ▃▆▆▇▆▇▆▅▅█▇▆ |
 | 17 | <a href="https://github.com/jeroen"><img src="https://avatars.githubusercontent.com/u/216319?s=48" width="24" height="24" alt=""></a> [jeroen](https://github.com/jeroen)<br><sub>Jeroen Ooms</sub> | **885** | 7,219 | 7,426 | 3 | +19% | 29 | 1,886 | 300 <sub>6.3%</sub> | ▆▂▂▃▂█▃▂▂▃▃▂ |
 | 18 | <a href="https://github.com/can1357"><img src="https://avatars.githubusercontent.com/u/11807264?s=48" width="24" height="24" alt=""></a> [can1357](https://github.com/can1357)<br><sub>Can Bölük</sub> | **883** | 31,408 | 67,627 | 3 | +7% | 13 | 4,166 | 0 | ▃▃▂▂▄▇▅▄▄▃█▅ |
 | 19 | <a href="https://github.com/koaning"><img src="https://avatars.githubusercontent.com/u/1019791?s=48" width="24" height="24" alt=""></a> [koaning](https://github.com/koaning)<br><sub>vincent d warmerdam</sub> | **883** | 1,908 | 5,125 | 57 | +16% | 33 | 2,892 | 654 <sub>53.8%</sub> | ▃▄▄▄▄▄▄▃▃▃██ |

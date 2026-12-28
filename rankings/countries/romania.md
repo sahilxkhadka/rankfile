@@ -2,7 +2,7 @@
 
 102 ranked out of 42,856 developers who list Romania on GitHub. Entry needs about 194 followers. Updated 2026-12-25.
 
-14 of the 15 people checked so far published commits co-authored with Claude in the past year.
+15 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/vladmihalcea"><img src="https://avatars.githubusercontent.com/u/5571399?s=48" width="24" height="24" alt=""></a> [vladmihalcea](https://github.com/vladmihalcea)<br><sub>Vlad Mihalcea</sub> | **772** | 422 | 2,466 | 6 | +1% | 2 | 4,252 | 3 <sub>1.3%</sub> | ▄█▆▆▆▆█▄▇▇▇▆ |
 | 14 | <a href="https://github.com/wmariuss"><img src="https://avatars.githubusercontent.com/u/6131115?s=48" width="24" height="24" alt=""></a> [wmariuss](https://github.com/wmariuss)<br><sub>Marius Stanca</sub> | **772** | 529 | 3,068 | 83 | +198% | 104 | 197 | 0 | ▁▂▃▅▂▃▁▂▂▄▄█ |
 | 15 | <a href="https://github.com/Bogdanp"><img src="https://avatars.githubusercontent.com/u/43347?s=48" width="24" height="24" alt=""></a> [Bogdanp](https://github.com/Bogdanp)<br><sub>Bogdan Popa</sub> | **771** | 747 | 8,791 | 26 | -19% | 18 | 880 | 253 <sub>35.6%</sub> | ▁▂▂▂▂▁▃▃▃▁█▇ |
-| 16 | <a href="https://github.com/aromanro"><img src="https://avatars.githubusercontent.com/u/16321322?s=48" width="24" height="24" alt=""></a> [aromanro](https://github.com/aromanro)<br><sub>Adrian Roman</sub> | **759** | 1,545 | 2,088 | 2 | +108% | 16 | 361 | · | ▃▄▄▃▂▂▂▃▆▄▇█ |
+| 16 | <a href="https://github.com/aromanro"><img src="https://avatars.githubusercontent.com/u/16321322?s=48" width="24" height="24" alt=""></a> [aromanro](https://github.com/aromanro)<br><sub>Adrian Roman</sub> | **759** | 1,545 | 2,088 | 2 | +108% | 16 | 361 | 52 <sub>4.4%</sub> | ▃▄▄▃▂▂▂▃▆▄▇█ |
 | 17 | <a href="https://github.com/rklaehn"><img src="https://avatars.githubusercontent.com/u/248257?s=48" width="24" height="24" alt=""></a> [rklaehn](https://github.com/rklaehn)<br><sub>Rüdiger Klaehn</sub> | **755** | 1,721 | 2,067 | 0 | +185% | 182 | 213 | · | ▃▄▄▄▃▃▂▂▄█▇▂ |
 | 18 | <a href="https://github.com/valinet"><img src="https://avatars.githubusercontent.com/u/6503598?s=48" width="24" height="24" alt=""></a> [valinet](https://github.com/valinet)<br><sub>Valentin Radu</sub> | **751** | 316 | 955 | 152 | +98% | 0 | 1,740 | · | ▃▃▂▂▂▃▂▂▂▂▂█ |
 | 19 | <a href="https://github.com/alin23"><img src="https://avatars.githubusercontent.com/u/3819725?s=48" width="24" height="24" alt=""></a> [alin23](https://github.com/alin23)<br><sub>Alin Panaitiu</sub> | **743** | 2,949 | 13,505 | 96 | 0% | 0 | 768 | · | ▁▁▁▁▂▃▂▂▄▅█▅ |
@@ -192,10 +192,11 @@
 | 7 | <a href="https://github.com/Bogdanp"><img src="https://avatars.githubusercontent.com/u/43347?s=48" width="24" height="24" alt=""></a> [Bogdanp](https://github.com/Bogdanp)<br><sub>Bogdan Popa</sub> | **253 <sub>35.6%</sub>** | ▁▂▂▂▂▁▃▃▃▁█▇ |
 | 8 | <a href="https://github.com/gabimoncha"><img src="https://avatars.githubusercontent.com/u/39256258?s=48" width="24" height="24" alt=""></a> [gabimoncha](https://github.com/gabimoncha) | **99 <sub>13%</sub>** | ▂▃▂▂▂▂▂▂▇▃▆█ |
 | 9 | <a href="https://github.com/adrianthedev"><img src="https://avatars.githubusercontent.com/u/1334409?s=48" width="24" height="24" alt=""></a> [adrianthedev](https://github.com/adrianthedev)<br><sub>Adrian Marin</sub> | **65 <sub>5.7%</sub>** | ▂▃▃▅▂▆▅█▅▄▇▅ |
-| 10 | <a href="https://github.com/DavidHDev"><img src="https://avatars.githubusercontent.com/u/48634587?s=48" width="24" height="24" alt=""></a> [DavidHDev](https://github.com/DavidHDev)<br><sub>David</sub> | **20 <sub>0.4%</sub>** | ▄▄▂▂▃▃▃▄█▃▄▆ |
-| 11 | <a href="https://github.com/0-vortex"><img src="https://avatars.githubusercontent.com/u/237133?s=48" width="24" height="24" alt=""></a> [0-vortex](https://github.com/0-vortex)<br><sub>TED Vortex &#40;Teodor-Eugen Duțulescu&#41;</sub> | **18 <sub>0.1%</sub>** | █▇▅▆▄▃▃▃▂▂▂▂ |
-| 12 | <a href="https://github.com/vladfrangu"><img src="https://avatars.githubusercontent.com/u/17960496?s=48" width="24" height="24" alt=""></a> [vladfrangu](https://github.com/vladfrangu)<br><sub>Vlad Frangu</sub> | **4 <sub>1.6%</sub>** | ▂▂▂▂▂▂▁▃▄▃▃█ |
-| 13 | <a href="https://github.com/vladmihalcea"><img src="https://avatars.githubusercontent.com/u/5571399?s=48" width="24" height="24" alt=""></a> [vladmihalcea](https://github.com/vladmihalcea)<br><sub>Vlad Mihalcea</sub> | **3 <sub>1.3%</sub>** | ▄█▆▆▆▆█▄▇▇▇▆ |
+| 10 | <a href="https://github.com/aromanro"><img src="https://avatars.githubusercontent.com/u/16321322?s=48" width="24" height="24" alt=""></a> [aromanro](https://github.com/aromanro)<br><sub>Adrian Roman</sub> | **52 <sub>4.4%</sub>** | ▃▄▄▃▂▂▂▃▆▄▇█ |
+| 11 | <a href="https://github.com/DavidHDev"><img src="https://avatars.githubusercontent.com/u/48634587?s=48" width="24" height="24" alt=""></a> [DavidHDev](https://github.com/DavidHDev)<br><sub>David</sub> | **20 <sub>0.4%</sub>** | ▄▄▂▂▃▃▃▄█▃▄▆ |
+| 12 | <a href="https://github.com/0-vortex"><img src="https://avatars.githubusercontent.com/u/237133?s=48" width="24" height="24" alt=""></a> [0-vortex](https://github.com/0-vortex)<br><sub>TED Vortex &#40;Teodor-Eugen Duțulescu&#41;</sub> | **18 <sub>0.1%</sub>** | █▇▅▆▄▃▃▃▂▂▂▂ |
+| 13 | <a href="https://github.com/vladfrangu"><img src="https://avatars.githubusercontent.com/u/17960496?s=48" width="24" height="24" alt=""></a> [vladfrangu](https://github.com/vladfrangu)<br><sub>Vlad Frangu</sub> | **4 <sub>1.6%</sub>** | ▂▂▂▂▂▂▁▃▄▃▃█ |
+| 14 | <a href="https://github.com/vladmihalcea"><img src="https://avatars.githubusercontent.com/u/5571399?s=48" width="24" height="24" alt=""></a> [vladmihalcea](https://github.com/vladmihalcea)<br><sub>Vlad Mihalcea</sub> | **3 <sub>1.3%</sub>** | ▄█▆▆▆▆█▄▇▇▇▆ |
 
 </details>
 

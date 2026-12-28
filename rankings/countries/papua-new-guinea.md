@@ -2,7 +2,7 @@
 
 100 ranked out of 758 developers who list Papua New Guinea on GitHub. Entry needs about 2 followers. Updated 2026-12-25.
 
-4 of the 15 people checked so far published commits co-authored with Claude in the past year.
+5 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/nshoresh"><img src="https://avatars.githubusercontent.com/u/179494221?s=48" width="24" height="24" alt=""></a> [nshoresh](https://github.com/nshoresh)<br><sub>Shoresh Nick Narowen</sub> | **325** | 107 | 794 | 2 | -7% | 0 | 3 | 0 | █▆▃▁▃▄▇▃▅▆▆▃ |
 | 14 | <a href="https://github.com/nessktn"><img src="https://avatars.githubusercontent.com/u/130320891?s=48" width="24" height="24" alt=""></a> [nessktn](https://github.com/nessktn)<br><sub>Johannes Kutan</sub> | **320** | 57 | 1,125 | 0 | -41% | 0 | 4 | 0 | ▂▁▁▆▅▄▂█▂▂▁▂ |
 | 15 | <a href="https://github.com/Sethsam675"><img src="https://avatars.githubusercontent.com/u/104307838?s=48" width="24" height="24" alt=""></a> [Sethsam675](https://github.com/Sethsam675)<br><sub>Seth Sam</sub> | **318** | 261 | 261 | 0 | +33% | 0 | 3 | 2 <sub>0.9%</sub> | ▁▁▁▃▂█▃▁▃▂▁▆ |
-| 16 | <a href="https://github.com/EzraMulaga"><img src="https://avatars.githubusercontent.com/u/140321627?s=48" width="24" height="24" alt=""></a> [EzraMulaga](https://github.com/EzraMulaga)<br><sub>Ezra Mulaga</sub> | **310** | 216 | 216 | 0 | +7% | 24 | 3 | · | ▄█▃▂▁▃▁▁▂▁▁▁ |
+| 16 | <a href="https://github.com/EzraMulaga"><img src="https://avatars.githubusercontent.com/u/140321627?s=48" width="24" height="24" alt=""></a> [EzraMulaga](https://github.com/EzraMulaga)<br><sub>Ezra Mulaga</sub> | **310** | 216 | 216 | 0 | +7% | 24 | 3 | 9 <sub>6%</sub> | ▄█▃▂▁▃▁▁▂▁▁▁ |
 | 17 | <a href="https://github.com/gideonzozingao"><img src="https://avatars.githubusercontent.com/u/126525621?s=48" width="24" height="24" alt=""></a> [gideonzozingao](https://github.com/gideonzozingao)<br><sub>Gideon Zozingao</sub> | **279** | 78 | 78 | 0 | +124% | 0 | 4 | · | ▂▁▁▂▁▂▁▁▁▃█▁ |
 | 18 | <a href="https://github.com/jangap411"><img src="https://avatars.githubusercontent.com/u/77943305?s=48" width="24" height="24" alt=""></a> [jangap411](https://github.com/jangap411)<br><sub>JANGAP411</sub> | **257** | 149 | 182 | 0 | -50% | 0 | 7 | · | ▁▁▁█▃▂▂▅▂▁▁▁ |
 | 19 | <a href="https://github.com/mrwicktheprogrammer"><img src="https://avatars.githubusercontent.com/u/202581163?s=48" width="24" height="24" alt=""></a> [mrwicktheprogrammer](https://github.com/mrwicktheprogrammer)<br><sub>Jonathan Kamalan</sub> | **253** | 56 | 309 | 0 | -71% | 0 | 5 | · | ▁▁▁▁▁▁▄█▅▃▁▁ |
@@ -183,8 +183,9 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/n30dyn4m1c"><img src="https://avatars.githubusercontent.com/u/29080183?s=48" width="24" height="24" alt=""></a> [n30dyn4m1c](https://github.com/n30dyn4m1c)<br><sub>Neo Malesa</sub> | **426 <sub>20.9%</sub>** | ▁▂▂▂▂▂▂█▅▃▃▅ |
 | 2 | <a href="https://github.com/jm0535"><img src="https://avatars.githubusercontent.com/u/11036831?s=48" width="24" height="24" alt=""></a> [jm0535](https://github.com/jm0535)<br><sub>Jimmy Moses</sub> | **185 <sub>25.3%</sub>** | ▅▃▁▁▂▆▆▂█▂▂▂ |
-| 3 | <a href="https://github.com/Sethsam675"><img src="https://avatars.githubusercontent.com/u/104307838?s=48" width="24" height="24" alt=""></a> [Sethsam675](https://github.com/Sethsam675)<br><sub>Seth Sam</sub> | **2 <sub>0.9%</sub>** | ▁▁▁▃▂█▃▁▃▂▁▆ |
-| 4 | <a href="https://github.com/Amesi"><img src="https://avatars.githubusercontent.com/u/51464486?s=48" width="24" height="24" alt=""></a> [Amesi](https://github.com/Amesi)<br><sub>Victor Temokang</sub> | **1 <sub>6.7%</sub>** | ▁▁▁▁▁▂▃▃▁██▄ |
+| 3 | <a href="https://github.com/EzraMulaga"><img src="https://avatars.githubusercontent.com/u/140321627?s=48" width="24" height="24" alt=""></a> [EzraMulaga](https://github.com/EzraMulaga)<br><sub>Ezra Mulaga</sub> | **9 <sub>6%</sub>** | ▄█▃▂▁▃▁▁▂▁▁▁ |
+| 4 | <a href="https://github.com/Sethsam675"><img src="https://avatars.githubusercontent.com/u/104307838?s=48" width="24" height="24" alt=""></a> [Sethsam675](https://github.com/Sethsam675)<br><sub>Seth Sam</sub> | **2 <sub>0.9%</sub>** | ▁▁▁▃▂█▃▁▃▂▁▆ |
+| 5 | <a href="https://github.com/Amesi"><img src="https://avatars.githubusercontent.com/u/51464486?s=48" width="24" height="24" alt=""></a> [Amesi](https://github.com/Amesi)<br><sub>Victor Temokang</sub> | **1 <sub>6.7%</sub>** | ▁▁▁▁▁▂▃▃▁██▄ |
 
 </details>
 
