@@ -2,14 +2,16 @@
 import { LazyMotion, MotionConfig } from 'motion/react';
 import dynamic from 'next/dynamic';
 import { useEffect, type ReactNode } from 'react';
+import { Veil } from '@/components/Loader';
 import { searching } from '@/features/search/open';
+import { useLeaving } from '@/lib/leaving';
 import { smoothWheel } from '@/lib/smooth';
 import { Nav } from './Nav';
 import { useArrival, usePath } from './travel';
 
 // None of these are needed to read a page, so they download after it.
 const features = () => import('@/lib/motion-features').then((m) => m.default);
-const Search = dynamic(() => import('@/features/search/Search').then((m) => m.Search), { ssr: false });
+const Search = dynamic(() => import('@/features/search/Search').then((m) => m.Search), { ssr: false, loading: Veil });
 const Toaster = dynamic(() => import('@/components/ui/sonner').then((m) => m.Toaster), { ssr: false });
 
 /** What stays in place while pages change: the menu, search, messages and smooth scrolling. */
@@ -23,12 +25,16 @@ export function Shell({ children }: { children: ReactNode }) {
         <a className="skip" href="#content">Skip to content</a>
         <Nav />
         <div id="content" tabIndex={-1} key={path} data-from={from}>{children}</div>
+        <Leaving />
         <SiteSearch />
         <Toaster />
       </MotionConfig>
     </LazyMotion>
   );
 }
+
+/** Pages are ready-made, so this only shows on a slow connection. */
+const Leaving = () => useLeaving() && <Veil />;
 
 function SiteSearch() {
   const open = searching.use();

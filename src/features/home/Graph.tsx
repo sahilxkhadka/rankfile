@@ -2,7 +2,7 @@
 import NextLink from 'next/link';
 import { useState } from 'react';
 import { Face } from '@/components/Face';
-import { Link } from '@/components/Link';
+import { Follow, Link } from '@/components/Link';
 import { buttonVariants } from '@/components/ui/button';
 import { plural } from '@/lib/format';
 import { hovers } from '@/lib/media';
@@ -36,7 +36,7 @@ export function Graph({ squares }: { squares: Square[] }) {
               <NextLink key={square.login} prefetch={false} tabIndex={-1} href={page(square)} className={`heat-${level(square)}${picked === square ? ' on' : ''}`}
                 onPointerEnter={(e) => e.pointerType === 'mouse' && setPicked(square)}
                 // A finger can't hover, so the first tap names the person and the second opens them.
-                onClick={(e) => { if (picked !== square && !hovers()) { e.preventDefault(); setPicked(square); } }} />
+                onClick={(e) => { if (picked !== square && !hovers()) { e.preventDefault(); setPicked(square); } }}><Follow /></NextLink>
             ))}
           </div>
         </div>
@@ -49,6 +49,7 @@ export function Graph({ squares }: { squares: Square[] }) {
         <NextLink key={picked.login} prefetch={false} href={page(picked)}>
           <span className="authors"><Face id={picked.id} login={picked.login} />{!!picked.commits && <Face id={CLAUDE} login="claude" />}</span>
           <span><b>{note(picked)}</b>{picked.login}{!!picked.commits && ' and claude'} <small>World #{squares.indexOf(picked) + 1}</small></span>
+          <Follow />
         </NextLink>
         <Link className={buttonVariants({ variant: 'secondary' })} href="/rankings?by=claude">See the Claude ranking</Link>
       </div>

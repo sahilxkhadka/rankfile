@@ -1,6 +1,7 @@
 'use client';
 import { useDeferredValue, useMemo, type ReactNode } from 'react';
 import type { Lens, Row } from '@pipeline/metrics.mjs';
+import { Loader } from '@/components/Loader';
 import { Segments } from '@/components/Segments';
 import { Button } from '@/components/ui/button';
 import { LENS_NOTES, nextTab, tabOf } from '@/lib/lenses';
@@ -47,6 +48,7 @@ export function Ranking({ filters, lens, ranked, shown, busy, home, moves, child
         <span role="status">{list.length < ranked.length && `${list.length} of ${ranked.length}`}</span>
       </div>
       <div ref={pane} className="pane" aria-busy={busy}>
+        {busy && <Loader size={88} />}
         <RankTable users={all ? list : list.slice(0, FIRST)} lens={lens} places={places} home={home} moves={moves && lens.key === 'score'} />
         {!all && <Button variant="secondary" onClick={() => set({ all: '1' })}>Show all {list.length}</Button>}
       </div>

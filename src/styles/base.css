@@ -1,7 +1,7 @@
 @layer components {
   /* Rankfile borrows its colours, type and contribution squares from GitHub, and its profiles from passports. The colours and the typeface are in themes.css. */
   :root {
-    --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+    --ease: cubic-bezier(0.2, 0.8, 0.2, 1); --spring: cubic-bezier(0.5, 0, 0.1, 1.12);
     --gutter: clamp(18px, 5vw, 80px);
     --bar: 66px;
     font-family: var(--type);
@@ -62,6 +62,29 @@
   .segments [aria-pressed='true'] { border-color: var(--line); background: var(--sky); color: var(--text); }
   @media (hover: hover) { .line-tab:hover, .segments button:hover { color: var(--text); } }
   .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+
+  /* Waiting: the logo's steps rise, its signs are written, then second overtakes first, third overtakes second, and so on until all are back. */
+  .loader { display: grid; place-items: center; }
+  /* Over a page or a list it stands on a patch of the background, so names don't show between its steps. */
+  :is([aria-busy='true'], .veil) > .loader svg { box-sizing: content-box; padding: 44px; background: radial-gradient(closest-side, var(--under-loader, var(--sky)) 55%, transparent); }
+  .veil { position: fixed; z-index: 20; inset: var(--bar) 0 0; display: grid; place-items: center; background: color-mix(in srgb, var(--sky) 82%, transparent); pointer-events: none; }
+  .loader, .veil { animation: appear 0.2s 0.25s backwards; }
+  @keyframes appear { from { opacity: 0; } }
+  .climb-0 { --climb: climb-0; --i: 0; }
+  .climb-1 { --climb: climb-1; --i: 2; }
+  .climb-2 { --climb: climb-2; --i: 1; }
+  @media (prefers-reduced-motion: no-preference) {
+    .climb { animation: var(--climb) 3.6s var(--spring) infinite; }
+    .loader .climb { animation: enter 0.6s calc(0.25s + var(--i) * 0.09s) var(--ease) backwards, var(--climb) 3.6s 1.05s var(--spring) infinite; }
+    .loader path { animation: sign 0.35s calc(0.6s + var(--i) * 0.09s) ease-out backwards; }
+  }
+  @keyframes enter { from { transform: translateY(236px); } }
+  @keyframes sign { from { opacity: 0; stroke-dasharray: 0 1; } to { stroke-dasharray: 1 0; } }
+  /* Six orders of three, each one overtake from the last. A step stands 76 or 106 lower than first place. */
+  @keyframes climb-0 { 0%, 50%, 100% { translate: 0 0; } 16.7%, 33.3% { translate: 0 -76px; } 66.7%, 83.3% { translate: 0 30px; } }
+  @keyframes climb-1 { 0%, 83.3%, 100% { translate: 0 0; } 16.7%, 66.7% { translate: 0 76px; } 33.3%, 50% { translate: 0 106px; } }
+  @keyframes climb-2 { 0%, 16.7%, 100% { translate: 0 0; } 33.3%, 83.3% { translate: 0 -30px; } 50%, 66.7% { translate: 0 -106px; } }
+  .busy { overflow: hidden; }
 
   /* Navigation */
   .nav { position: sticky; z-index: 30; top: 0; display: flex; align-items: center; gap: 22px; height: var(--bar); padding: 0 var(--gutter); background: var(--sky); border-bottom: 1px solid var(--line); }

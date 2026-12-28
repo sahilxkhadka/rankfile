@@ -27,10 +27,11 @@
   }
 
   /* The top ten: three people side by side, then the rest in lines. */
-  .leaders { overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: var(--lift); color: var(--text); }
+  .leaders { position: relative; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: var(--lift); color: var(--text); }
   .leaders .line-tabs { padding-inline: 8px; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
   .leaders ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); transition: opacity 0.2s; }
-  .leaders[aria-busy='true'] ol { opacity: 0.45; }
+  .leaders[aria-busy='true'] ol { opacity: 0.35; }
+  .leaders > .loader { position: absolute; z-index: 1; inset: 48px 0 0; --under-loader: var(--lift); }
   .leaders li { grid-column: 1 / -1; border-top: 1px solid var(--line); animation: rise 0.45s calc(var(--i) * 0.035s) var(--ease) backwards; }
   .leaders li a { --under: var(--lift); display: grid; grid-template-columns: 1.6em auto minmax(0, 1fr) auto; align-items: center; gap: 14px; padding: 6px 20px 6px 16px; background: var(--under); text-decoration: none; transition: background 0.2s; }
   .leaders li > a > i { color: var(--soft); font-style: normal; font-weight: 600; text-align: center; }

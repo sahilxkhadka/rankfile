@@ -4,6 +4,7 @@ import { useState, useTransition, type CSSProperties } from 'react';
 import { toast } from 'sonner';
 import { FlaggedFace, type Badge } from '@/components/Face';
 import { Link } from '@/components/Link';
+import { Loader } from '@/components/Loader';
 import { Picker } from '@/components/Picker';
 import { Tabs } from '@/components/Tabs';
 import { inside, num } from '@/lib/format';
@@ -34,6 +35,7 @@ export function Leaders({ world, places }: { world: Leader[]; places: Place[] })
         tabs={[{ key: 'world', label: 'World' }]}
         last={{ on: !!place, children: <Picker label="Country" variant="tab" className={place ? 'on' : undefined} text={place ? undefined : 'Any country'} value={place?.slug ?? ''} onChange={show} options={places.map(({ slug, name, iso }) => ({ value: slug, label: name, iso }))} /> }}
       />
+      {pending && <Loader size={88} />}
       <ol key={place?.slug ?? 'world'}>
         {rows.map((u, i) => (
           <li key={u.login} style={{ '--i': i } as CSSProperties}>

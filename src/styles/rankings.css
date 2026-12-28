@@ -10,8 +10,10 @@
   .find { flex: 0 1 320px; }
   .pickers { display: flex; gap: 10px; }
   .filters [role='status'] { color: var(--soft); }
-  .pane { transition: opacity 0.2s; }
-  .pane[aria-busy='true'] { opacity: 0.45; }
+  .pane > * { transition: opacity 0.2s; }
+  .pane[aria-busy='true'] > :not(.loader) { opacity: 0.35; }
+  /* Takes no room, and stays in sight however long the table is. */
+  .pane > .loader { position: sticky; z-index: 1; top: 42dvh; height: 0; overflow: visible; }
   .ranks { width: 100%; border-collapse: collapse; }
   .ranks + [data-slot='button'] { margin-top: 28px; }
   .ranks thead th { padding: 0 14px 10px 0; text-align: left; font-size: 0.88rem; font-weight: 600; color: var(--soft); }

@@ -2,6 +2,7 @@ import { ArrowLeftRightIcon, CopyIcon, DownloadIcon, Share2Icon } from 'lucide-r
 import { useState, useSyncExternalStore } from 'react';
 import { toast } from 'sonner';
 import { Link } from '@/components/Link';
+import { BusyIcon } from '@/components/Loader';
 import { Button, buttonVariants } from '@/components/ui/button';
 import { inside } from '@/lib/format';
 import type { Profile } from '@/server/atlas';
@@ -47,7 +48,7 @@ export function Actions({ profile }: { profile: Profile }) {
   };
   return (
     <div className="actions">
-      <Button onClick={send} disabled={drawing}>{shares ? <Share2Icon /> : <DownloadIcon />}{shares ? 'Share passport' : 'Download passport'}</Button>
+      <Button onClick={send} disabled={drawing}>{drawing ? <BusyIcon /> : shares ? <Share2Icon /> : <DownloadIcon />}{shares ? 'Share passport' : 'Download passport'}</Button>
       <Link className={buttonVariants({ variant: 'secondary' })} href={`/compare?a=${id}`}><ArrowLeftRightIcon />Compare</Link>
       <Button variant="secondary" onClick={copyBadge}><CopyIcon />Copy badge</Button>
     </div>

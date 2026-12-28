@@ -1,13 +1,14 @@
 'use client';
-import { useRouter } from 'next/navigation';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Face } from '@/components/Face';
 import { Flag } from '@/components/Flag';
 import { Link } from '@/components/Link';
+import { Loader } from '@/components/Loader';
 import { Button } from '@/components/ui/button';
 import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from '@/components/ui/command';
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
 import { Drawer, DrawerContent, DrawerTitle } from '@/components/ui/drawer';
+import { useGo } from '@/lib/leaving';
 import { loadSearch } from '@/lib/load';
 import { usePhone } from '@/lib/media';
 import { holdPage } from '@/lib/smooth';
@@ -21,8 +22,10 @@ export function Search({ open, onClose, onPick }: Props) {
   const phone = usePhone();
   const input = useRef<HTMLInputElement>(null);
   const title = onPick ? 'Pick a developer' : 'Find a developer or country';
+  // Asked for here, because the list below is gone once the search has closed.
+  const go = useGo();
   useEffect(() => (open ? holdPage() : undefined), [open]);
-  const body = <Finder input={input} onClose={onClose} onPick={onPick} />;
+  const body = <Finder input={input} onClose={onClose} onPick={onPick} onGo={go} />;
   const change = (next: boolean) => { if (!next) onClose(); };
   return phone ? (
     <Drawer open={open} onOpenChange={change}><DrawerContent className="h-[calc(100dvh-3.5rem)]" initialFocus={input}><DrawerTitle className="sr-only">{title}</DrawerTitle>{body}</DrawerContent></Drawer>
@@ -33,12 +36,11 @@ export function Search({ open, onClose, onPick }: Props) {
 
 const NONE: SearchIndex = { countries: [], people: [] };
 
-function Finder({ input, onClose, onPick }: Omit<Props, 'open'> & { input: React.RefObject<HTMLInputElement | null> }) {
+function Finder({ input, onClose, onPick, onGo }: Omit<Props, 'open'> & { input: React.RefObject<HTMLInputElement | null>; onGo: (to: string) => void }) {
   const [index, setIndex] = useState<SearchIndex | null>(null);
   const [failed, setFailed] = useState(false);
   const [text, setText] = useState('');
   const [recent] = useState(recents);
-  const router = useRouter();
   const q = text.trim().toLowerCase().replace(/^@/, '');
   useEffect(() => { loadSearch().then(setIndex, () => setFailed(true)); }, []);
 
@@ -60,7 +62,7 @@ function Finder({ input, onClose, onPick }: Omit<Props, 'open'> & { input: React
     onClose();
     if (onPick) return onPick(hit.to.replace('/dev/', ''));
     remember(hit);
-    router.push(hit.to);
+    onGo(hit.to);
   };
   const group = (heading: string, hits: Recent[]) => hits.length > 0 && (
     <CommandGroup heading={heading}>
@@ -82,6 +84,7 @@ function Finder({ input, onClose, onPick }: Omit<Props, 'open'> & { input: React
         {!q && !onPick && group('Recent', recent)}
         {group(q ? 'Countries' : 'Popular countries', foundPlaces)}
         {group('Developers', foundPeople)}
+        {!index && !failed && <Loader size={72} className="py-10" />}
         {failed ? <CommandEmpty>Search didn't load. Close this and try again.</CommandEmpty>
           : index && q && <CommandEmpty>No one ranked matches “{text}”. Rankings start from each country's most-followed developers. <Link href="/how#join" onClick={onClose}>You can add yourself</Link>.</CommandEmpty>}
       </CommandList>
