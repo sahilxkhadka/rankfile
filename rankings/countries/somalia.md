@@ -2,7 +2,7 @@
 
 100 ranked out of 3,218 developers who list Somalia on GitHub. Entry needs about 29 followers. Updated 2026-12-25.
 
-6 of the 14 people checked so far published commits co-authored with Claude in the past year.
+6 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/ugaazka"><img src="https://avatars.githubusercontent.com/u/135448976?s=48" width="24" height="24" alt=""></a> [ugaazka](https://github.com/ugaazka)<br><sub>UgaaskaInTech</sub> | **516** | 70 | 422,713 | 63 | +71% | 0 | 172 | 0 | ▁▁▁▁▁▁▁▁▁▁▄█ |
 | 13 | <a href="https://github.com/najiibmohamed11"><img src="https://avatars.githubusercontent.com/u/114617596?s=48" width="24" height="24" alt=""></a> [najiibmohamed11](https://github.com/najiibmohamed11)<br><sub>Abdinajib </sub> | **499** | 58 | 8,045 | 28 | -3% | 0 | 63 | 2 <sub>3.8%</sub> | ▅▁▃▄▄▆▇█▇▅▄▄ |
 | 14 | <a href="https://github.com/abdorizak"><img src="https://avatars.githubusercontent.com/u/59319407?s=48" width="24" height="24" alt=""></a> [abdorizak](https://github.com/abdorizak)<br><sub>Abdirizak Abdalla </sub> | **496** | 197 | 1,884 | 0 | +3% | 0 | 91 | 6 <sub>4.8%</sub> | ▄▃█▄▄▂▂▄▅▂▅▄ |
-| 15 | <a href="https://github.com/ahmed-moha"><img src="https://avatars.githubusercontent.com/u/73517024?s=48" width="24" height="24" alt=""></a> [ahmed-moha](https://github.com/ahmed-moha)<br><sub>Ahmed Mohamed Abdulkadir</sub> | **495** | 11 | 1,862 | 1 | -19% | 0 | 345 | · | ▅█▁▃▁▂▂▂▂▂▂▁ |
+| 15 | <a href="https://github.com/ahmed-moha"><img src="https://avatars.githubusercontent.com/u/73517024?s=48" width="24" height="24" alt=""></a> [ahmed-moha](https://github.com/ahmed-moha)<br><sub>Ahmed Mohamed Abdulkadir</sub> | **495** | 11 | 1,862 | 1 | -19% | 0 | 345 | 0 | ▅█▁▃▁▂▂▂▂▂▂▁ |
 | 16 | <a href="https://github.com/apdufath"><img src="https://avatars.githubusercontent.com/u/221118550?s=48" width="24" height="24" alt=""></a> [apdufath](https://github.com/apdufath)<br><sub>Abdifatah Bashe</sub> | **495** | 1,263 | 1,263 | 0 | +53% | 0 | 295 | · | ▁▁▁▄█▄▁▁▂▁▂▂ |
 | 17 | <a href="https://github.com/rihhanna"><img src="https://avatars.githubusercontent.com/u/135016746?s=48" width="24" height="24" alt=""></a> [rihhanna](https://github.com/rihhanna)<br><sub>Rehana Hassan Muhumed</sub> | **493** | 305 | 305 | 0 | -65% | 0 | 677 | · | ▁▁▁▂▇█▅▂▃▁▁▁ |
 | 18 | <a href="https://github.com/abzalan"><img src="https://avatars.githubusercontent.com/u/124435563?s=48" width="24" height="24" alt=""></a> [abzalan](https://github.com/abzalan)<br><sub>Abdizalaan H Abdi</sub> | **488** | 19 | 3,001 | 3 | -50% | 0 | 70 | · | ▆█▆▇▆█▆█▇▄▄▃ |

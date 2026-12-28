@@ -2,7 +2,7 @@
 
 100 ranked out of 2,585 developers who list Mongolia on GitHub. Entry needs about 20 followers. Updated 2026-12-25.
 
-11 of the 14 people checked so far published commits co-authored with Claude in the past year.
+11 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/dolgoonnn"><img src="https://avatars.githubusercontent.com/u/83904398?s=48" width="24" height="24" alt=""></a> [dolgoonnn](https://github.com/dolgoonnn)<br><sub>Dolgoon</sub> | **624** | 517 | 16,808 | 4 | +8% | 1 | 20 | 49 <sub>10.5%</sub> | ▁▂▂▂▃▇▅▅█▇▇▃ |
 | 13 | <a href="https://github.com/PQ-007"><img src="https://avatars.githubusercontent.com/u/129917243?s=48" width="24" height="24" alt=""></a> [PQ-007](https://github.com/PQ-007)<br><sub>Bilguuntushig</sub> | **607** | 750 | 934 | 0 | +85% | 0 | 21 | 198 <sub>29.5%</sub> | ▂▂▄▅▂▅▃▂▃▄█▃ |
 | 14 | <a href="https://github.com/enkhee-Osiris"><img src="https://avatars.githubusercontent.com/u/14227502?s=48" width="24" height="24" alt=""></a> [enkhee-Osiris](https://github.com/enkhee-Osiris)<br><sub>Enkh-Erdene &#40;osiris&#41;</sub> | **591** | 306 | 1,200 | 23 | -8% | 0 | 95 | 4 <sub>1.4%</sub> | ▂███▇▇▃▂▂▂▃▂ |
-| 15 | <a href="https://github.com/blgn94"><img src="https://avatars.githubusercontent.com/u/63008494?s=48" width="24" height="24" alt=""></a> [blgn94](https://github.com/blgn94)<br><sub>Bilguun</sub> | **562** | 108 | 8,200 | 6 | -8% | 1 | 22 | · | ▁▂▂▃▄▅▄█▇▄▆▄ |
+| 15 | <a href="https://github.com/blgn94"><img src="https://avatars.githubusercontent.com/u/63008494?s=48" width="24" height="24" alt=""></a> [blgn94](https://github.com/blgn94)<br><sub>Bilguun</sub> | **562** | 108 | 8,200 | 6 | -8% | 1 | 22 | 0 | ▁▂▂▃▄▅▄█▇▄▆▄ |
 | 16 | <a href="https://github.com/barsboldb"><img src="https://avatars.githubusercontent.com/u/113093171?s=48" width="24" height="24" alt=""></a> [barsboldb](https://github.com/barsboldb)<br><sub>Barsbold Bayar-Erdene</sub> | **556** | 731 | 2,550 | 5 | +250% | 1 | 20 | · | ▂▂▂▂▁▃▂▁▃▆█▅ |
 | 17 | <a href="https://github.com/Ericwasepic127"><img src="https://avatars.githubusercontent.com/u/236621357?s=48" width="24" height="24" alt=""></a> [Ericwasepic127](https://github.com/Ericwasepic127)<br><sub>Erkhembayr Batjargal</sub> | **556** | 1,399 | 1,417 | 5 | -37% | 1 | 62 | · | █▃▁▁▁▁███▄▆▇ |
 | 18 | <a href="https://github.com/erdenekhuu-bot"><img src="https://avatars.githubusercontent.com/u/131874258?s=48" width="24" height="24" alt=""></a> [erdenekhuu-bot](https://github.com/erdenekhuu-bot)<br><sub>erdenee</sub> | **542** | 286 | 544 | 0 | +28% | 0 | 398 | · | ▃▃▂▃▃▄▃▄█▃█▄ |

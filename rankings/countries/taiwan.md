@@ -2,7 +2,7 @@
 
 103 ranked out of 49,394 developers who list Taiwan on GitHub. Entry needs about 458 followers. Updated 2026-12-25.
 
-13 of the 14 people checked so far published commits co-authored with Claude in the past year.
+13 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/weihanglo"><img src="https://avatars.githubusercontent.com/u/14314532?s=48" width="24" height="24" alt=""></a> [weihanglo](https://github.com/weihanglo)<br><sub>Weihang Lo</sub> | **873** | 3,501 | 3,501 | 104 | +18% | 718 | 643 | 11 <sub>0.1%</sub> | ▄▄▃▆▄▄▄▄▅▄▆█ |
 | 13 | <a href="https://github.com/Kudo"><img src="https://avatars.githubusercontent.com/u/46429?s=48" width="24" height="24" alt=""></a> [Kudo](https://github.com/Kudo)<br><sub>Kudo Chien</sub> | **868** | 2,213 | 2,213 | 0 | +44% | 1,185 | 793 | 18 <sub>2.4%</sub> | ▂▂▃▃▄▄▃▃▅█▇▁ |
 | 14 | <a href="https://github.com/jhen0409"><img src="https://avatars.githubusercontent.com/u/3001525?s=48" width="24" height="24" alt=""></a> [jhen0409](https://github.com/jhen0409)<br><sub>Jhen-Jie Hong</sub> | **863** | 1,890 | 16,624 | 365+ | 0% | 94 | 754 | 100 <sub>1.9%</sub> | ▃▃▄▄▄▇▇▆▆▆█▆ |
-| 15 | <a href="https://github.com/zonble"><img src="https://avatars.githubusercontent.com/u/53011?s=48" width="24" height="24" alt=""></a> [zonble](https://github.com/zonble)<br><sub>Weizhong Yang a.k.a zonble</sub> | **862** | 5,320 | 7,804 | 34 | +8% | 157 | 694 | · | ▁▁▅▄▄▅▃█▇█▇▅ |
+| 15 | <a href="https://github.com/zonble"><img src="https://avatars.githubusercontent.com/u/53011?s=48" width="24" height="24" alt=""></a> [zonble](https://github.com/zonble)<br><sub>Weizhong Yang a.k.a zonble</sub> | **862** | 5,320 | 7,804 | 34 | +8% | 157 | 694 | 0 | ▁▁▅▄▄▅▃█▇█▇▅ |
 | 16 | <a href="https://github.com/singyichen"><img src="https://avatars.githubusercontent.com/u/71552060?s=48" width="24" height="24" alt=""></a> [singyichen](https://github.com/singyichen)<br><sub>Ｍandy</sub> | **851** | 8,482 | 16,170 | 5 | +15% | 0 | 493 | · | ▁▁▁▁▁▁▁▂▅▄▅█ |
 | 17 | <a href="https://github.com/c9s"><img src="https://avatars.githubusercontent.com/u/50894?s=48" width="24" height="24" alt=""></a> [c9s](https://github.com/c9s) | **848** | 1,241 | 1,442 | 8 | +87% | 410 | 2,776 | · | ▂▁▂▃▂▄▂▄▃▅▅█ |
 | 18 | <a href="https://github.com/Yukaii"><img src="https://avatars.githubusercontent.com/u/4230968?s=48" width="24" height="24" alt=""></a> [Yukaii](https://github.com/Yukaii)<br><sub>Yukai Huang</sub> | **842** | 5,626 | 5,626 | 1 | +79% | 32 | 562 | · | ▁▂▃▁▂▂▁▂▃▄█▂ |

@@ -2,7 +2,7 @@
 
 100 ranked out of 26,110 developers who list Serbia on GitHub. Entry needs about 139 followers. Updated 2026-12-25.
 
-8 of the 14 people checked so far published commits co-authored with Claude in the past year.
+9 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/savely-krasovsky"><img src="https://avatars.githubusercontent.com/u/5345489?s=48" width="24" height="24" alt=""></a> [savely-krasovsky](https://github.com/savely-krasovsky)<br><sub>Savely Krasovsky</sub> | **752** | 3,190 | 3,407 | 13 | -27% | 2 | 162 | 0 | ▁▁▁▁▂▂▃▂▂▁▂█ |
 | 13 | <a href="https://github.com/majkinetor"><img src="https://avatars.githubusercontent.com/u/85767?s=48" width="24" height="24" alt=""></a> [majkinetor](https://github.com/majkinetor)<br><sub>Miodrag Milić</sub> | **749** | 2,676 | 2,752 | 1 | +227% | 0 | 185 | 1,474 <sub>65.2%</sub> | ▁▁▁▁▁▃▂▁▁▄█▂ |
 | 14 | <a href="https://github.com/Paget96"><img src="https://avatars.githubusercontent.com/u/10515077?s=48" width="24" height="24" alt=""></a> [Paget96](https://github.com/Paget96)<br><sub>Danijel Markov</sub> | **735** | 1,396 | 11,945 | 12 | +3% | 5 | 155 | 404 <sub>23%</sub> | ▁▁▁▂▁▂▂▂▂▁▅█ |
-| 15 | <a href="https://github.com/rakita"><img src="https://avatars.githubusercontent.com/u/13179220?s=48" width="24" height="24" alt=""></a> [rakita](https://github.com/rakita) | **734** | 1,013 | 1,013 | 0 | -38% | 283 | 418 | · | ▇███▅▆▅▅▆▃▄▂ |
+| 15 | <a href="https://github.com/rakita"><img src="https://avatars.githubusercontent.com/u/13179220?s=48" width="24" height="24" alt=""></a> [rakita](https://github.com/rakita) | **734** | 1,013 | 1,013 | 0 | -38% | 283 | 418 | 22 <sub>2.8%</sub> | ▇███▅▆▅▅▆▃▄▂ |
 | 16 | <a href="https://github.com/makemake-kbo"><img src="https://avatars.githubusercontent.com/u/55022497?s=48" width="24" height="24" alt=""></a> [makemake-kbo](https://github.com/makemake-kbo)<br><sub>makemake</sub> | **728** | 498 | 2,145 | 0 | +1% | 56 | 156 | · | ▃▃▂▄▂▄▄▄▃▅█▁ |
 | 17 | <a href="https://github.com/gorangajic"><img src="https://avatars.githubusercontent.com/u/249310?s=48" width="24" height="24" alt=""></a> [gorangajic](https://github.com/gorangajic)<br><sub>Goran Gajic</sub> | **726** | 202 | 5,781 | 6 | +26% | 73 | 198 | · | ▂▂▂▂▂▃▂▂▄█▇▄ |
 | 18 | <a href="https://github.com/gen2brain"><img src="https://avatars.githubusercontent.com/u/17418?s=48" width="24" height="24" alt=""></a> [gen2brain](https://github.com/gen2brain)<br><sub>Milan Nikolic</sub> | **725** | 5,658 | 5,861 | 1 | +2% | 0 | 437 | · | ▁▁▃▃▂▃▃▆▇▇█▅ |
@@ -188,7 +188,8 @@
 | 5 | <a href="https://github.com/Paget96"><img src="https://avatars.githubusercontent.com/u/10515077?s=48" width="24" height="24" alt=""></a> [Paget96](https://github.com/Paget96)<br><sub>Danijel Markov</sub> | **404 <sub>23%</sub>** | ▁▁▁▂▁▂▂▂▂▁▅█ |
 | 6 | <a href="https://github.com/mekanix"><img src="https://avatars.githubusercontent.com/u/610855?s=48" width="24" height="24" alt=""></a> [mekanix](https://github.com/mekanix)<br><sub>Goran Mekić</sub> | **145 <sub>5.5%</sub>** | ▁▁▂▃▂▃▆▇▇▇█▆ |
 | 7 | <a href="https://github.com/fiftin"><img src="https://avatars.githubusercontent.com/u/914224?s=48" width="24" height="24" alt=""></a> [fiftin](https://github.com/fiftin)<br><sub>Denis Gukov</sub> | **82 <sub>1.9%</sub>** | ▂▄▃▅▃▇▅▂▇▆█▄ |
-| 8 | <a href="https://github.com/m-jovanovic"><img src="https://avatars.githubusercontent.com/u/34191235?s=48" width="24" height="24" alt=""></a> [m-jovanovic](https://github.com/m-jovanovic)<br><sub>Milan Jovanović</sub> | **1 <sub>0.1%</sub>** | ▁▁▁▁▁▂▃▂▂▃▆█ |
+| 8 | <a href="https://github.com/rakita"><img src="https://avatars.githubusercontent.com/u/13179220?s=48" width="24" height="24" alt=""></a> [rakita](https://github.com/rakita) | **22 <sub>2.8%</sub>** | ▇███▅▆▅▅▆▃▄▂ |
+| 9 | <a href="https://github.com/m-jovanovic"><img src="https://avatars.githubusercontent.com/u/34191235?s=48" width="24" height="24" alt=""></a> [m-jovanovic](https://github.com/m-jovanovic)<br><sub>Milan Jovanović</sub> | **1 <sub>0.1%</sub>** | ▁▁▁▁▁▂▃▂▂▃▆█ |
 
 </details>
 

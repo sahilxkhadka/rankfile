@@ -2,7 +2,7 @@
 
 102 ranked out of 64,127 developers who list Philippines on GitHub. Entry needs about 237 followers. Updated 2026-12-25.
 
-10 of the 14 people checked so far published commits co-authored with Claude in the past year.
+10 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/audreyfeldroy"><img src="https://avatars.githubusercontent.com/u/74739?s=48" width="24" height="24" alt=""></a> [audreyfeldroy](https://github.com/audreyfeldroy)<br><sub>Audrey M. Roy Greenfeld</sub> | **818** | 1,075 | 10,730 | 0 | +35% | 11 | 2,180 | 0 | ▁▃▃▂▁▁▁▃█▄▂▂ |
 | 13 | <a href="https://github.com/carlocab"><img src="https://avatars.githubusercontent.com/u/30379873?s=48" width="24" height="24" alt=""></a> [carlocab](https://github.com/carlocab)<br><sub>Carlo Cabrera</sub> | **816** | 1,675 | 7,633 | 1 | -6% | 1,239 | 237 | 172 <sub>9.9%</sub> | ▁▂▃▂▂▃▃▃▃▃█▂ |
 | 14 | <a href="https://github.com/worksinshadow"><img src="https://avatars.githubusercontent.com/u/46703268?s=48" width="24" height="24" alt=""></a> [worksinshadow](https://github.com/worksinshadow)<br><sub>あゆみ</sub> | **810** | 2,834 | 36,175 | 365+ | 0% | 14 | 614 | 0 | ▆█▆▄▄▄▄▄▄▃▄▃ |
-| 15 | <a href="https://github.com/marcuwynu23"><img src="https://avatars.githubusercontent.com/u/61897063?s=48" width="24" height="24" alt=""></a> [marcuwynu23](https://github.com/marcuwynu23)<br><sub>Mark Wayne Menorca</sub> | **790** | 7,215 | 11,436 | 5 | -14% | 0 | 468 | · | ▁▃▆█▄▄▆▃▅▃▄▂ |
+| 15 | <a href="https://github.com/marcuwynu23"><img src="https://avatars.githubusercontent.com/u/61897063?s=48" width="24" height="24" alt=""></a> [marcuwynu23](https://github.com/marcuwynu23)<br><sub>Mark Wayne Menorca</sub> | **790** | 7,215 | 11,436 | 5 | -14% | 0 | 468 | 0 | ▁▃▆█▄▄▆▃▅▃▄▂ |
 | 16 | <a href="https://github.com/Baelfyre"><img src="https://avatars.githubusercontent.com/u/192281269?s=48" width="24" height="24" alt=""></a> [Baelfyre](https://github.com/Baelfyre)<br><sub>James Ongo</sub> | **776** | 2,610 | 6,366 | 6 | -46% | 18 | 329 | · | ▁▁▁▁▁▂▃▅█▂▁▁ |
 | 17 | <a href="https://github.com/armlynobinguar"><img src="https://avatars.githubusercontent.com/u/65301944?s=48" width="24" height="24" alt=""></a> [armlynobinguar](https://github.com/armlynobinguar) | **773** | 2,819 | 4,366 | 1 | +86% | 0 | 253 | · | ▁▃▂▁▂▁▂▁▃▃▅█ |
 | 18 | <a href="https://github.com/xiv3r"><img src="https://avatars.githubusercontent.com/u/117867334?s=48" width="24" height="24" alt=""></a> [xiv3r](https://github.com/xiv3r)<br><sub>𝑹𝒂𝒇𝒇 𝑨𝒍𝒅𝒔</sub> | **720** | 4,072 | 4,072 | 7 | +28% | 0 | 838 | · | ▁▂▂▅▆▆▃▂▆▅█▃ |

@@ -2,7 +2,7 @@
 
 98 ranked out of 31,025 developers who list Peru on GitHub. Entry needs about 119 followers. Updated 2026-12-25.
 
-11 of the 14 people checked so far published commits co-authored with Claude in the past year.
+11 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/jorgemunozl"><img src="https://avatars.githubusercontent.com/u/133463267?s=48" width="24" height="24" alt=""></a> [jorgemunozl](https://github.com/jorgemunozl)<br><sub>jorge-munoz-lar</sub> | **733** | 785 | 2,394 | 13 | +49% | 0 | 666 | 108 <sub>16.3%</sub> | ▇▇▃▆▄▆▅▄▄▄█▇ |
 | 13 | <a href="https://github.com/csaybar"><img src="https://avatars.githubusercontent.com/u/16768318?s=48" width="24" height="24" alt=""></a> [csaybar](https://github.com/csaybar)<br><sub>Cesar Aybar</sub> | **731** | 2,318 | 2,513 | 8 | +74% | 0 | 582 | 31 <sub>1.3%</sub> | ▂▁▁▁▂▂▂▃█▄█▄ |
 | 14 | <a href="https://github.com/ivandevp"><img src="https://avatars.githubusercontent.com/u/9284690?s=48" width="24" height="24" alt=""></a> [ivandevp](https://github.com/ivandevp)<br><sub>Ivan Medina</sub> | **725** | 373 | 2,075 | 5 | +90% | 38 | 268 | 18 <sub>12%</sub> | ▂▃▃▂▂▃▃▃▄▄█▅ |
-| 15 | <a href="https://github.com/jgcamiloaga"><img src="https://avatars.githubusercontent.com/u/99489785?s=48" width="24" height="24" alt=""></a> [jgcamiloaga](https://github.com/jgcamiloaga)<br><sub>Johann Camiloaga</sub> | **711** | 860 | 1,875 | 6 | +17% | 0 | 131 | · | ▃▃▃▄▃▃▆▅▅▄█▆ |
+| 15 | <a href="https://github.com/jgcamiloaga"><img src="https://avatars.githubusercontent.com/u/99489785?s=48" width="24" height="24" alt=""></a> [jgcamiloaga](https://github.com/jgcamiloaga)<br><sub>Johann Camiloaga</sub> | **711** | 860 | 1,875 | 6 | +17% | 0 | 131 | 0 | ▃▃▃▄▃▃▆▅▅▄█▆ |
 | 16 | <a href="https://github.com/joedayz"><img src="https://avatars.githubusercontent.com/u/1118135?s=48" width="24" height="24" alt=""></a> [joedayz](https://github.com/joedayz)<br><sub>José Díaz</sub> | **710** | 1,156 | 2,047 | 2 | -28% | 0 | 620 | · | ▂▃▄▃▃▂▂▂█▁▃▂ |
 | 17 | <a href="https://github.com/joelibaceta"><img src="https://avatars.githubusercontent.com/u/864790?s=48" width="24" height="24" alt=""></a> [joelibaceta](https://github.com/joelibaceta)<br><sub>Joel Ibaceta</sub> | **710** | 536 | 4,576 | 18 | -44% | 0 | 668 | · | ▂▃▂▃▃▅▆▇█▅▂▆ |
 | 18 | <a href="https://github.com/luismayta"><img src="https://avatars.githubusercontent.com/u/833664?s=48" width="24" height="24" alt=""></a> [luismayta](https://github.com/luismayta)<br><sub>Lucho</sub> | **689** | 459 | 7,604 | 78 | +29% | 0 | 337 | · | ▁▁▂▂▂▃▂▅▄▄█▇ |

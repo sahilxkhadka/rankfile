@@ -2,7 +2,7 @@
 
 250 ranked out of 119,358 developers who list Poland on GitHub. Entry needs about 293 followers. Updated 2026-12-28.
 
-13 of the 18 people checked so far published commits co-authored with Claude in the past year.
+14 of the 19 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/satya164"><img src="https://avatars.githubusercontent.com/u/1174278?s=48" width="24" height="24" alt=""></a> [satya164](https://github.com/satya164)<br><sub>Satyajit Sahoo</sub> | **888** | 2,241 | 2,363 | 1 | +34% | 314 | 2,523 | 2 <sub>0.1%</sub> | ▇█▇▅▇█▆▃▅▆▅█ |
 | 13 | <a href="https://github.com/mmstick"><img src="https://avatars.githubusercontent.com/u/4143535?s=48" width="24" height="24" alt=""></a> [mmstick](https://github.com/mmstick)<br><sub>Michael Murphy</sub> | **881** | 2,789 | 2,801 | 1 | +18% | 1,325 | 851 | 0 | ▅▄▅▇▆▆▅▆▇██▇ |
 | 14 | <a href="https://github.com/Blaizzy"><img src="https://avatars.githubusercontent.com/u/23445657?s=48" width="24" height="24" alt=""></a> [Blaizzy](https://github.com/Blaizzy)<br><sub>Prince Canuma</sub> | **877** | 2,447 | 3,594 | 2 | -7% | 558 | 1,572 | 199 <sub>4.8%</sub> | ▅▆▄▅▅▅█▄▄▅▇▂ |
-| 15 | <a href="https://github.com/stalniy"><img src="https://avatars.githubusercontent.com/u/1159966?s=48" width="24" height="24" alt=""></a> [stalniy](https://github.com/stalniy)<br><sub>Serhii Stotskyi</sub> | **876** | 2,426 | 2,686 | 8 | +28% | 366 | 347 | · | ▃▅▄▄▅▅▃▄█▄▆▅ |
+| 15 | <a href="https://github.com/stalniy"><img src="https://avatars.githubusercontent.com/u/1159966?s=48" width="24" height="24" alt=""></a> [stalniy](https://github.com/stalniy)<br><sub>Serhii Stotskyi</sub> | **876** | 2,426 | 2,686 | 8 | +28% | 366 | 347 | 140 <sub>11.6%</sub> | ▃▅▄▄▅▅▃▄█▄▆▅ |
 | 16 | <a href="https://github.com/potiuk"><img src="https://avatars.githubusercontent.com/u/595491?s=48" width="24" height="24" alt=""></a> [potiuk](https://github.com/potiuk)<br><sub>Jarek Potiuk</sub> | **875** | 13,023 | 15,333 | 2 | +6% | 4,092 | 933 | 1,286 <sub>8.5%</sub> | ▂▂▃▆▅▆▅▃▆▆▇█ |
 | 17 | <a href="https://github.com/pivovarit"><img src="https://avatars.githubusercontent.com/u/2182533?s=48" width="24" height="24" alt=""></a> [pivovarit](https://github.com/pivovarit)<br><sub>Grzegorz Piwowarek</sub> | **874** | 2,953 | 8,319 | 8 | -7% | 687 | 680 | 0 | ▅██▇▅▅▃▅▅▃▅▄ |
 | 18 | <a href="https://github.com/wendigo"><img src="https://avatars.githubusercontent.com/u/66972?s=48" width="24" height="24" alt=""></a> [wendigo](https://github.com/wendigo)<br><sub>Mateusz "Serafin" Gajewski</sub> | **874** | 4,725 | 6,965 | 64 | +2% | 2,091 | 497 | · | ▂▅▅▄▁▅▇▃▃▄▇█ |
@@ -337,11 +337,12 @@
 | 4 | <a href="https://github.com/StefanMaron"><img src="https://avatars.githubusercontent.com/u/24838311?s=48" width="24" height="24" alt=""></a> [StefanMaron](https://github.com/StefanMaron)<br><sub>Stefan Maroń</sub> | **281 <sub>0.9%</sub>** | ▁▁▁▂▁▁▁▁▃▆█▅ |
 | 5 | <a href="https://github.com/Blaizzy"><img src="https://avatars.githubusercontent.com/u/23445657?s=48" width="24" height="24" alt=""></a> [Blaizzy](https://github.com/Blaizzy)<br><sub>Prince Canuma</sub> | **199 <sub>4.8%</sub>** | ▅▆▄▅▅▅█▄▄▅▇▂ |
 | 6 | <a href="https://github.com/kamilmysliwiec"><img src="https://avatars.githubusercontent.com/u/23244943?s=48" width="24" height="24" alt=""></a> [kamilmysliwiec](https://github.com/kamilmysliwiec)<br><sub>Kamil Mysliwiec</sub> | **175 <sub>1.2%</sub>** | ▂▃▂▅▃▃▂▅▆▇█▃ |
-| 7 | <a href="https://github.com/okwasniewski"><img src="https://avatars.githubusercontent.com/u/52801365?s=48" width="24" height="24" alt=""></a> [okwasniewski](https://github.com/okwasniewski)<br><sub>Oskar Kwaśniewski</sub> | **21 <sub>0.9%</sub>** | ▃▄▃▂▂▂▂▃▆▄▆█ |
-| 8 | <a href="https://github.com/mrexodia"><img src="https://avatars.githubusercontent.com/u/2458265?s=48" width="24" height="24" alt=""></a> [mrexodia](https://github.com/mrexodia)<br><sub>Duncan Ogilvie</sub> | **14 <sub>0.1%</sub>** | ▅▄▄▆█▄▆▆▆▄▃█ |
-| 9 | <a href="https://github.com/josevalim"><img src="https://avatars.githubusercontent.com/u/9582?s=48" width="24" height="24" alt=""></a> [josevalim](https://github.com/josevalim)<br><sub>José Valim</sub> | **6 <sub>0.2%</sub>** | ▃▃▂▃▂▂▃▂▃▄█▅ |
-| 10 | <a href="https://github.com/satya164"><img src="https://avatars.githubusercontent.com/u/1174278?s=48" width="24" height="24" alt=""></a> [satya164](https://github.com/satya164)<br><sub>Satyajit Sahoo</sub> | **2 <sub>0.1%</sub>** | ▇█▇▅▇█▆▃▅▆▅█ |
-| 11 | <a href="https://github.com/mrholek"><img src="https://avatars.githubusercontent.com/u/3524167?s=48" width="24" height="24" alt=""></a> [mrholek](https://github.com/mrholek)<br><sub>Łukasz Holeczek</sub> | **2 <sub>0.2%</sub>** | ▁▁▁▁▁▃▃▄▇▆▇█ |
+| 7 | <a href="https://github.com/stalniy"><img src="https://avatars.githubusercontent.com/u/1159966?s=48" width="24" height="24" alt=""></a> [stalniy](https://github.com/stalniy)<br><sub>Serhii Stotskyi</sub> | **140 <sub>11.6%</sub>** | ▃▅▄▄▅▅▃▄█▄▆▅ |
+| 8 | <a href="https://github.com/okwasniewski"><img src="https://avatars.githubusercontent.com/u/52801365?s=48" width="24" height="24" alt=""></a> [okwasniewski](https://github.com/okwasniewski)<br><sub>Oskar Kwaśniewski</sub> | **21 <sub>0.9%</sub>** | ▃▄▃▂▂▂▂▃▆▄▆█ |
+| 9 | <a href="https://github.com/mrexodia"><img src="https://avatars.githubusercontent.com/u/2458265?s=48" width="24" height="24" alt=""></a> [mrexodia](https://github.com/mrexodia)<br><sub>Duncan Ogilvie</sub> | **14 <sub>0.1%</sub>** | ▅▄▄▆█▄▆▆▆▄▃█ |
+| 10 | <a href="https://github.com/josevalim"><img src="https://avatars.githubusercontent.com/u/9582?s=48" width="24" height="24" alt=""></a> [josevalim](https://github.com/josevalim)<br><sub>José Valim</sub> | **6 <sub>0.2%</sub>** | ▃▃▂▃▂▂▃▂▃▄█▅ |
+| 11 | <a href="https://github.com/satya164"><img src="https://avatars.githubusercontent.com/u/1174278?s=48" width="24" height="24" alt=""></a> [satya164](https://github.com/satya164)<br><sub>Satyajit Sahoo</sub> | **2 <sub>0.1%</sub>** | ▇█▇▅▇█▆▃▅▆▅█ |
+| 12 | <a href="https://github.com/mrholek"><img src="https://avatars.githubusercontent.com/u/3524167?s=48" width="24" height="24" alt=""></a> [mrholek](https://github.com/mrholek)<br><sub>Łukasz Holeczek</sub> | **2 <sub>0.2%</sub>** | ▁▁▁▁▁▃▃▄▇▆▇█ |
 
 </details>
 

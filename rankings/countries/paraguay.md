@@ -2,7 +2,7 @@
 
 102 ranked out of 4,784 developers who list Paraguay on GitHub. Entry needs about 39 followers. Updated 2026-12-25.
 
-8 of the 14 people checked so far published commits co-authored with Claude in the past year.
+8 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/juanhuttemann"><img src="https://avatars.githubusercontent.com/u/6674725?s=48" width="24" height="24" alt=""></a> [juanhuttemann](https://github.com/juanhuttemann)<br><sub>Juan Hüttemann</sub> | **609** | 1,218 | 3,441 | 16 | +54% | 0 | 82 | 10 <sub>0.9%</sub> | ▃▄▅▂▂▅▄▆▄▆█▇ |
 | 13 | <a href="https://github.com/kennym"><img src="https://avatars.githubusercontent.com/u/160117?s=48" width="24" height="24" alt=""></a> [kennym](https://github.com/kennym)<br><sub>Kenny Meyer</sub> | **605** | 54 | 6,968 | 4 | +1% | 3 | 193 | 0 | ▂▃▄▄▃▃▅▄▆▅█▄ |
 | 14 | <a href="https://github.com/emilioeduardob"><img src="https://avatars.githubusercontent.com/u/18532?s=48" width="24" height="24" alt=""></a> [emilioeduardob](https://github.com/emilioeduardob)<br><sub>Emilio Blanco</sub> | **594** | 119 | 4,367 | 0 | +5% | 1 | 51 | 10 <sub>12.8%</sub> | ▂▂▁▃▅█▄▄█▄▆▆ |
-| 15 | <a href="https://github.com/lexzer42"><img src="https://avatars.githubusercontent.com/u/134535937?s=48" width="24" height="24" alt=""></a> [lexzer42](https://github.com/lexzer42)<br><sub>Oscar Rojas</sub> | **572** | 310 | 1,007 | 16 | -23% | 0 | 573 | · | ▄▅█▅▄▄▃▄█▅▄▂ |
+| 15 | <a href="https://github.com/lexzer42"><img src="https://avatars.githubusercontent.com/u/134535937?s=48" width="24" height="24" alt=""></a> [lexzer42](https://github.com/lexzer42)<br><sub>Oscar Rojas</sub> | **572** | 310 | 1,007 | 16 | -23% | 0 | 573 | 0 | ▄▅█▅▄▄▃▄█▅▄▂ |
 | 16 | <a href="https://github.com/blasferna"><img src="https://avatars.githubusercontent.com/u/8385910?s=48" width="24" height="24" alt=""></a> [blasferna](https://github.com/blasferna)<br><sub>Blas Isaias Fernández</sub> | **559** | 97 | 2,851 | 0 | +1% | 0 | 44 | · | ▃▂▂▄▄▄▃▄▄▃█▁ |
 | 17 | <a href="https://github.com/jordanbuildsio"><img src="https://avatars.githubusercontent.com/u/6710350?s=48" width="24" height="24" alt=""></a> [jordanbuildsio](https://github.com/jordanbuildsio)<br><sub>Jordan Ayala</sub> | **556** | 114 | 1,951 | 0 | +57% | 1 | 47 | · | ▂▂▂▃▅▃▃▂▄█▂▂ |
 | 18 | <a href="https://github.com/cabupy"><img src="https://avatars.githubusercontent.com/u/6757009?s=48" width="24" height="24" alt=""></a> [cabupy](https://github.com/cabupy)<br><sub>Carlos Vallejos</sub> | **539** | 126 | 2,508 | 0 | +9% | 0 | 78 | · | ▁▄▆▄▂▅▂▂▄▃█▁ |

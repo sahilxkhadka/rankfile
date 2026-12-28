@@ -2,7 +2,7 @@
 
 100 ranked out of 2,644 developers who list Malawi on GitHub. Entry needs about 33 followers. Updated 2026-12-25.
 
-5 of the 14 people checked so far published commits co-authored with Claude in the past year.
+5 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/uniquedj95"><img src="https://avatars.githubusercontent.com/u/20181125?s=48" width="24" height="24" alt=""></a> [uniquedj95](https://github.com/uniquedj95)<br><sub>Daniel Justin</sub> | **553** | 924 | 924 | 0 | +139% | 211 | 51 | 0 | ▁▂▁▁▄▂▃▂▃▁█▆ |
 | 13 | <a href="https://github.com/dnlmgwi"><img src="https://avatars.githubusercontent.com/u/54575392?s=48" width="24" height="24" alt=""></a> [dnlmgwi](https://github.com/dnlmgwi)<br><sub>Daniel P. Mgawi</sub> | **541** | 54 | 3,868 | 2 | -29% | 0 | 78 | 0 | ▁▂▃▃▃▃▃▃▄▂▄█ |
 | 14 | <a href="https://github.com/TgkCapture"><img src="https://avatars.githubusercontent.com/u/71700867?s=48" width="24" height="24" alt=""></a> [TgkCapture](https://github.com/TgkCapture)<br><sub>tgkcapture</sub> | **540** | 1,126 | 2,923 | 3 | +786% | 13 | 197 | 412 <sub>44.1%</sub> | ▁▂▃▆▂▁▁▁▁▁█▅ |
-| 15 | <a href="https://github.com/i-christian"><img src="https://avatars.githubusercontent.com/u/111076892?s=48" width="24" height="24" alt=""></a> [i-christian](https://github.com/i-christian)<br><sub>Christian</sub> | **528** | 127 | 2,324 | 3 | -16% | 0 | 210 | · | ▇█▇▆▄▅▃▄▅▃▃▃ |
+| 15 | <a href="https://github.com/i-christian"><img src="https://avatars.githubusercontent.com/u/111076892?s=48" width="24" height="24" alt=""></a> [i-christian](https://github.com/i-christian)<br><sub>Christian</sub> | **528** | 127 | 2,324 | 3 | -16% | 0 | 210 | 0 | ▇█▇▆▄▅▃▄▅▃▃▃ |
 | 16 | <a href="https://github.com/RodgerCodes"><img src="https://avatars.githubusercontent.com/u/51970312?s=48" width="24" height="24" alt=""></a> [RodgerCodes](https://github.com/RodgerCodes)<br><sub>Rodger Kumwanje</sub> | **524** | 79 | 1,944 | 0 | -70% | 0 | 128 | · | ▃▅▄▄▃▆█▆▅▂▂▂ |
 | 17 | <a href="https://github.com/Benjamin-Manjolo"><img src="https://avatars.githubusercontent.com/u/167353098?s=48" width="24" height="24" alt=""></a> [Benjamin-Manjolo](https://github.com/Benjamin-Manjolo)<br><sub>Benjamin Manjolo</sub> | **518** | 304 | 1,076 | 1 | -29% | 0 | 41 | · | ▁▁▂█▂▆▅▂▁▂▃▂ |
 | 18 | <a href="https://github.com/byamasu-patrick"><img src="https://avatars.githubusercontent.com/u/43136469?s=48" width="24" height="24" alt=""></a> [byamasu-patrick](https://github.com/byamasu-patrick)<br><sub>Byamasu Patrick Paul</sub> | **514** | 120 | 4,465 | 0 | +82% | 0 | 45 | · | ▁▁▂▂▂▃▁▂▄▃█▅ |

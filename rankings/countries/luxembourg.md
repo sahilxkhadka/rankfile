@@ -2,7 +2,7 @@
 
 100 ranked out of 4,667 developers who list Luxembourg on GitHub. Entry needs about 58 followers. Updated 2026-12-25.
 
-11 of the 14 people checked so far published commits co-authored with Claude in the past year.
+12 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/bwoebi"><img src="https://avatars.githubusercontent.com/u/3154871?s=48" width="24" height="24" alt=""></a> [bwoebi](https://github.com/bwoebi)<br><sub>Bob Weinand</sub> | **745** | 1,158 | 1,158 | 0 | 0% | 516 | 191 | unclear | ▃▃▃▇▅▇▅▅█▇█▁ |
 | 13 | <a href="https://github.com/morteza"><img src="https://avatars.githubusercontent.com/u/222198?s=48" width="24" height="24" alt=""></a> [morteza](https://github.com/morteza)<br><sub>Morteza Ansarinia</sub> | **743** | 1,514 | 2,333 | 9 | +53% | 0 | 301 | 883 <sub>59.9%</sub> | ▂▃▂▁▃▂▂▂▆█▄▂ |
 | 14 | <a href="https://github.com/255kb"><img src="https://avatars.githubusercontent.com/u/7489814?s=48" width="24" height="24" alt=""></a> [255kb](https://github.com/255kb)<br><sub>Guillaume</sub> | **740** | 747 | 1,156 | 15 | +199% | 96 | 396 | 0 | ▂▄▃▄▂▄▂▂▃▅▇█ |
-| 15 | <a href="https://github.com/Sn0wAlice"><img src="https://avatars.githubusercontent.com/u/38856824?s=48" width="24" height="24" alt=""></a> [Sn0wAlice](https://github.com/Sn0wAlice)<br><sub>Alice Snow</sub> | **708** | 1,273 | 7,458 | 101 | +24% | 1 | 259 | · | ▂▂▃▃▂▂▃▃▄▇██ |
+| 15 | <a href="https://github.com/Sn0wAlice"><img src="https://avatars.githubusercontent.com/u/38856824?s=48" width="24" height="24" alt=""></a> [Sn0wAlice](https://github.com/Sn0wAlice)<br><sub>Alice Snow</sub> | **708** | 1,273 | 7,458 | 101 | +24% | 1 | 259 | 11 <sub>0.8%</sub> | ▂▂▃▃▂▂▃▃▄▇██ |
 | 16 | <a href="https://github.com/KoStard"><img src="https://avatars.githubusercontent.com/u/30292877?s=48" width="24" height="24" alt=""></a> [KoStard](https://github.com/KoStard)<br><sub>Ruben Kostandyan</sub> | **695** | 1,314 | 17,719 | 8 | -2% | 1 | 124 | · | ▁▂▃▃▂▃▂▂▃▄█▂ |
 | 17 | <a href="https://github.com/kimwalisch"><img src="https://avatars.githubusercontent.com/u/4656219?s=48" width="24" height="24" alt=""></a> [kimwalisch](https://github.com/kimwalisch)<br><sub>Kim Walisch</sub> | **677** | 1,005 | 1,005 | 0 | -21% | 0 | 279 | · | ▃▃▃▅▅▂▇▆█▆▄▂ |
 | 18 | <a href="https://github.com/AndrejOrsula"><img src="https://avatars.githubusercontent.com/u/22929099?s=48" width="24" height="24" alt=""></a> [AndrejOrsula](https://github.com/AndrejOrsula)<br><sub>Andrej Orsula</sub> | **670** | 2,598 | 2,598 | 0 | +94% | 26 | 228 | · | ▁▁▂▁▁▁▂▂▂▆█▁ |
@@ -189,8 +189,9 @@
 | 6 | <a href="https://github.com/dbarzin"><img src="https://avatars.githubusercontent.com/u/43208232?s=48" width="24" height="24" alt=""></a> [dbarzin](https://github.com/dbarzin)<br><sub>Didier Barzin</sub> | **50 <sub>1.6%</sub>** | ▄▆▆▇▄█▄▅▅▇▇▃ |
 | 7 | <a href="https://github.com/geoffreycrofte"><img src="https://avatars.githubusercontent.com/u/452767?s=48" width="24" height="24" alt=""></a> [geoffreycrofte](https://github.com/geoffreycrofte)<br><sub>Geoffrey Crofte</sub> | **43 <sub>4.6%</sub>** | ▁▂▃▅▃▂▂▁▂▄█▄ |
 | 8 | <a href="https://github.com/joewdavies"><img src="https://avatars.githubusercontent.com/u/25485293?s=48" width="24" height="24" alt=""></a> [joewdavies](https://github.com/joewdavies)<br><sub>Joe Davies</sub> | **12 <sub>0.5%</sub>** | ▁▂▂▁▂▂▃▄▂▃▆█ |
-| 9 | <a href="https://github.com/fmind"><img src="https://avatars.githubusercontent.com/u/3929438?s=48" width="24" height="24" alt=""></a> [fmind](https://github.com/fmind)<br><sub>Médéric Hurier &#40;Fmind&#41;</sub> | **3 <sub>0.1%</sub>** | ▁▁▁▁▁▁▅▃▅█▄▃ |
-| 10 | <a href="https://github.com/mvo5"><img src="https://avatars.githubusercontent.com/u/914418?s=48" width="24" height="24" alt=""></a> [mvo5](https://github.com/mvo5)<br><sub>Michael Vogt</sub> | **3 <sub>0.2%</sub>** | ▂▃▄▆▄▄▅▄▆▄█▆ |
+| 9 | <a href="https://github.com/Sn0wAlice"><img src="https://avatars.githubusercontent.com/u/38856824?s=48" width="24" height="24" alt=""></a> [Sn0wAlice](https://github.com/Sn0wAlice)<br><sub>Alice Snow</sub> | **11 <sub>0.8%</sub>** | ▂▂▃▃▂▂▃▃▄▇██ |
+| 10 | <a href="https://github.com/fmind"><img src="https://avatars.githubusercontent.com/u/3929438?s=48" width="24" height="24" alt=""></a> [fmind](https://github.com/fmind)<br><sub>Médéric Hurier &#40;Fmind&#41;</sub> | **3 <sub>0.1%</sub>** | ▁▁▁▁▁▁▅▃▅█▄▃ |
+| 11 | <a href="https://github.com/mvo5"><img src="https://avatars.githubusercontent.com/u/914418?s=48" width="24" height="24" alt=""></a> [mvo5](https://github.com/mvo5)<br><sub>Michael Vogt</sub> | **3 <sub>0.2%</sub>** | ▂▃▄▆▄▄▅▄▆▄█▆ |
 
 </details>
 

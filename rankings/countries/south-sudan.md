@@ -2,7 +2,7 @@
 
 100 ranked out of 544 developers who list South Sudan on GitHub. Entry needs about 2 followers. Updated 2026-12-25.
 
-3 of the 14 people checked so far published commits co-authored with Claude in the past year.
+4 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/nhial-cham"><img src="https://avatars.githubusercontent.com/u/138439688?s=48" width="24" height="24" alt=""></a> [nhial-cham](https://github.com/nhial-cham)<br><sub>Nhial Cham</sub> | **356** | 296 | 296 | 0 | -51% | 0 | 4 | 0 | ▁▃▄▆▂██▁▂▁▃▁ |
 | 13 | <a href="https://github.com/John-Tongun"><img src="https://avatars.githubusercontent.com/u/99638425?s=48" width="24" height="24" alt=""></a> [John-Tongun](https://github.com/John-Tongun)<br><sub>John Tongun Wani</sub> | **318** | 343 | 343 | 0 | -29% | 0 | 2 | 0 | ▁▃▂▅█▃▁▂▂▁▂▁ |
 | 14 | <a href="https://github.com/Dengtiel"><img src="https://avatars.githubusercontent.com/u/174359994?s=48" width="24" height="24" alt=""></a> [Dengtiel](https://github.com/Dengtiel)<br><sub>Deng Mayen Deng Akol</sub> | **288** | 328 | 328 | 0 | -19% | 0 | 35 | 0 | ▂▇▆▂▅▅█▁▂▅▂▂ |
-| 15 | <a href="https://github.com/kembe699"><img src="https://avatars.githubusercontent.com/u/99461838?s=48" width="24" height="24" alt=""></a> [kembe699](https://github.com/kembe699)<br><sub>Levi Mark Kembe</sub> | **271** | 497 | 497 | 0 | -32% | 0 | 3 | · | ▁▁▁█▃▁▂▄▂▂▃▁ |
+| 15 | <a href="https://github.com/kembe699"><img src="https://avatars.githubusercontent.com/u/99461838?s=48" width="24" height="24" alt=""></a> [kembe699](https://github.com/kembe699)<br><sub>Levi Mark Kembe</sub> | **271** | 497 | 497 | 0 | -32% | 0 | 3 | 147 <sub>30.3%</sub> | ▁▁▁█▃▁▂▄▂▂▃▁ |
 | 16 | <a href="https://github.com/dutkulang"><img src="https://avatars.githubusercontent.com/u/69721309?s=48" width="24" height="24" alt=""></a> [dutkulang](https://github.com/dutkulang)<br><sub>Dut Kulang</sub> | **266** | 95 | 206 | 0 | -38% | 0 | 135 | · | █▂▁▇▂▂▃▁▁▁▁▁ |
 | 17 | <a href="https://github.com/garango123"><img src="https://avatars.githubusercontent.com/u/216372077?s=48" width="24" height="24" alt=""></a> [garango123](https://github.com/garango123)<br><sub>Garang Makuach Deng</sub> | **265** | 233 | 233 | 0 | +46% | 1 | 10 | · | ▁▂▁▁▇▇▁▃▆▁█▇ |
 | 18 | <a href="https://github.com/cholkany"><img src="https://avatars.githubusercontent.com/u/73144638?s=48" width="24" height="24" alt=""></a> [cholkany](https://github.com/cholkany)<br><sub>Digital</sub> | **258** | 74 | 167 | 0 | -46% | 0 | 17 | · | ▂▃▄▇▂█▇▂▃▂▁▁ |
@@ -183,7 +183,8 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Maiz27"><img src="https://avatars.githubusercontent.com/u/91534137?s=48" width="24" height="24" alt=""></a> [Maiz27](https://github.com/Maiz27)<br><sub>Maged Faiz</sub> | **415 <sub>35.6%</sub>** | ▂▁▁▁▂▃▁▂▅█▁▁ |
 | 2 | <a href="https://github.com/stephen-morlex"><img src="https://avatars.githubusercontent.com/u/27579780?s=48" width="24" height="24" alt=""></a> [stephen-morlex](https://github.com/stephen-morlex)<br><sub>Stephen Victor</sub> | **238 <sub>55.6%</sub>** | ▁▁▁▁▁▁▁▁█▅▂▂ |
-| 3 | <a href="https://github.com/Konson22"><img src="https://avatars.githubusercontent.com/u/76453981?s=48" width="24" height="24" alt=""></a> [Konson22](https://github.com/Konson22)<br><sub>Kon Akech</sub> | **35 <sub>22.2%</sub>** | ▂▃▂▃▃▄▅▇█▇▃▂ |
+| 3 | <a href="https://github.com/kembe699"><img src="https://avatars.githubusercontent.com/u/99461838?s=48" width="24" height="24" alt=""></a> [kembe699](https://github.com/kembe699)<br><sub>Levi Mark Kembe</sub> | **147 <sub>30.3%</sub>** | ▁▁▁█▃▁▂▄▂▂▃▁ |
+| 4 | <a href="https://github.com/Konson22"><img src="https://avatars.githubusercontent.com/u/76453981?s=48" width="24" height="24" alt=""></a> [Konson22](https://github.com/Konson22)<br><sub>Kon Akech</sub> | **35 <sub>22.2%</sub>** | ▂▃▂▃▃▄▅▇█▇▃▂ |
 
 </details>
 

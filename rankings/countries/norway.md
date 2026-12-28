@@ -2,7 +2,7 @@
 
 102 ranked out of 45,161 developers who list Norway on GitHub. Entry needs about 344 followers. Updated 2026-12-25.
 
-13 of the 14 people checked so far published commits co-authored with Claude in the past year.
+14 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/alexeyzimarev"><img src="https://avatars.githubusercontent.com/u/2821205?s=48" width="24" height="24" alt=""></a> [alexeyzimarev](https://github.com/alexeyzimarev)<br><sub>Alexey Zimarev</sub> | **860** | 2,960 | 8,900 | 1 | +2% | 80 | 609 | 1,002 <sub>75.2%</sub> | ▁▁▇▇▄▆█▆█▇█▃ |
 | 13 | <a href="https://github.com/chrfalch"><img src="https://avatars.githubusercontent.com/u/875252?s=48" width="24" height="24" alt=""></a> [chrfalch](https://github.com/chrfalch)<br><sub>Christian Falch</sub> | **860** | 2,798 | 17,352 | 47 | +152% | 435 | 648 | 147 <sub>8.3%</sub> | ▁▁▂▂▁▁▁▁▁▁▃█ |
 | 14 | <a href="https://github.com/onmyway133"><img src="https://avatars.githubusercontent.com/u/2284279?s=48" width="24" height="24" alt=""></a> [onmyway133](https://github.com/onmyway133)<br><sub>Khoa</sub> | **850** | 2,503 | 9,653 | 61 | +208% | 0 | 2,438 | 6 <sub>0.4%</sub> | ▁▂▁▃▂▁▁▂▂██▇ |
-| 15 | <a href="https://github.com/marcusramberg"><img src="https://avatars.githubusercontent.com/u/5526?s=48" width="24" height="24" alt=""></a> [marcusramberg](https://github.com/marcusramberg)<br><sub>Marcus Ramberg</sub> | **843** | 46,642 | 48,640 | 1 | -0% | 171 | 374 | · | █▄▃▃▃▂▂▃▃▃▃▁ |
+| 15 | <a href="https://github.com/marcusramberg"><img src="https://avatars.githubusercontent.com/u/5526?s=48" width="24" height="24" alt=""></a> [marcusramberg](https://github.com/marcusramberg)<br><sub>Marcus Ramberg</sub> | **843** | 46,642 | 48,640 | 1 | -0% | 171 | 374 | 95 <sub>3.7%</sub> | █▄▃▃▃▂▂▃▃▃▃▁ |
 | 16 | <a href="https://github.com/coderbyheart"><img src="https://avatars.githubusercontent.com/u/188915?s=48" width="24" height="24" alt=""></a> [coderbyheart](https://github.com/coderbyheart)<br><sub>Markus Tacker</sub> | **840** | 2,061 | 8,699 | 3 | +34% | 494 | 363 | · | ▁▃▂▂▃▅▃█▆▆█▄ |
 | 17 | <a href="https://github.com/shinokada"><img src="https://avatars.githubusercontent.com/u/147320?s=48" width="24" height="24" alt=""></a> [shinokada](https://github.com/shinokada)<br><sub>Shinichi Okada</sub> | **839** | 5,362 | 5,714 | 1 | -25% | 6 | 366 | · | ▁▃▃▃▃█▄▃▄▃▂▂ |
 | 18 | <a href="https://github.com/jodal"><img src="https://avatars.githubusercontent.com/u/43726?s=48" width="24" height="24" alt=""></a> [jodal](https://github.com/jodal)<br><sub>Stein Magnus Jodal</sub> | **829** | 2,310 | 9,164 | 33 | +27% | 45 | 344 | · | ▂▂▃▄▃▃▄▂▄▆▆█ |
@@ -189,11 +189,12 @@
 | 4 | <a href="https://github.com/ludeeus"><img src="https://avatars.githubusercontent.com/u/15093472?s=48" width="24" height="24" alt=""></a> [ludeeus](https://github.com/ludeeus)<br><sub>Joakim Sørensen</sub> | **180 <sub>30.3%</sub>** | ▄█▆▄▃▃▅▃▃▄▄▃ |
 | 5 | <a href="https://github.com/mifi"><img src="https://avatars.githubusercontent.com/u/402547?s=48" width="24" height="24" alt=""></a> [mifi](https://github.com/mifi)<br><sub>Mikael Finstad</sub> | **178 <sub>9.8%</sub>** | ▁▂▂▁▁▂▁▂▃▆█▆ |
 | 6 | <a href="https://github.com/chrfalch"><img src="https://avatars.githubusercontent.com/u/875252?s=48" width="24" height="24" alt=""></a> [chrfalch](https://github.com/chrfalch)<br><sub>Christian Falch</sub> | **147 <sub>8.3%</sub>** | ▁▁▂▂▁▁▁▁▁▁▃█ |
-| 7 | <a href="https://github.com/eonist"><img src="https://avatars.githubusercontent.com/u/11816788?s=48" width="24" height="24" alt=""></a> [eonist](https://github.com/eonist)<br><sub>André J</sub> | **77 <sub>0.8%</sub>** | ▅▁▁▇▄▇█▄▁▅▇▇ |
-| 8 | <a href="https://github.com/Starefossen"><img src="https://avatars.githubusercontent.com/u/968267?s=48" width="24" height="24" alt=""></a> [Starefossen](https://github.com/Starefossen)<br><sub>Hans Kristian Flaatten</sub> | **74 <sub>0.8%</sub>** | ▁▁▁▂▂▂▂▂▃▄██ |
-| 9 | <a href="https://github.com/raphw"><img src="https://avatars.githubusercontent.com/u/4489328?s=48" width="24" height="24" alt=""></a> [raphw](https://github.com/raphw)<br><sub>Rafael Winterhalter</sub> | **18 <sub>0.3%</sub>** | ▁▁▁▁▁▂▄▄█▆▂▁ |
-| 10 | <a href="https://github.com/onmyway133"><img src="https://avatars.githubusercontent.com/u/2284279?s=48" width="24" height="24" alt=""></a> [onmyway133](https://github.com/onmyway133)<br><sub>Khoa</sub> | **6 <sub>0.4%</sub>** | ▁▂▁▃▂▁▁▂▂██▇ |
-| 11 | <a href="https://github.com/antonbabenko"><img src="https://avatars.githubusercontent.com/u/393243?s=48" width="24" height="24" alt=""></a> [antonbabenko](https://github.com/antonbabenko)<br><sub>Anton Babenko</sub> | **2 <sub>0.1%</sub>** | ▁▁▁▂▂▃▁▂▅▆█▅ |
+| 7 | <a href="https://github.com/marcusramberg"><img src="https://avatars.githubusercontent.com/u/5526?s=48" width="24" height="24" alt=""></a> [marcusramberg](https://github.com/marcusramberg)<br><sub>Marcus Ramberg</sub> | **95 <sub>3.7%</sub>** | █▄▃▃▃▂▂▃▃▃▃▁ |
+| 8 | <a href="https://github.com/eonist"><img src="https://avatars.githubusercontent.com/u/11816788?s=48" width="24" height="24" alt=""></a> [eonist](https://github.com/eonist)<br><sub>André J</sub> | **77 <sub>0.8%</sub>** | ▅▁▁▇▄▇█▄▁▅▇▇ |
+| 9 | <a href="https://github.com/Starefossen"><img src="https://avatars.githubusercontent.com/u/968267?s=48" width="24" height="24" alt=""></a> [Starefossen](https://github.com/Starefossen)<br><sub>Hans Kristian Flaatten</sub> | **74 <sub>0.8%</sub>** | ▁▁▁▂▂▂▂▂▃▄██ |
+| 10 | <a href="https://github.com/raphw"><img src="https://avatars.githubusercontent.com/u/4489328?s=48" width="24" height="24" alt=""></a> [raphw](https://github.com/raphw)<br><sub>Rafael Winterhalter</sub> | **18 <sub>0.3%</sub>** | ▁▁▁▁▁▂▄▄█▆▂▁ |
+| 11 | <a href="https://github.com/onmyway133"><img src="https://avatars.githubusercontent.com/u/2284279?s=48" width="24" height="24" alt=""></a> [onmyway133](https://github.com/onmyway133)<br><sub>Khoa</sub> | **6 <sub>0.4%</sub>** | ▁▂▁▃▂▁▁▂▂██▇ |
+| 12 | <a href="https://github.com/antonbabenko"><img src="https://avatars.githubusercontent.com/u/393243?s=48" width="24" height="24" alt=""></a> [antonbabenko](https://github.com/antonbabenko)<br><sub>Anton Babenko</sub> | **2 <sub>0.1%</sub>** | ▁▁▁▂▂▃▁▂▅▆█▅ |
 
 </details>
 

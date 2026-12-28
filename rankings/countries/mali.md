@@ -2,7 +2,7 @@
 
 96 ranked out of 823 developers who list Mali on GitHub. Entry needs about 6 followers. Updated 2026-12-25.
 
-8 of the 14 people checked so far published commits co-authored with Claude in the past year.
+8 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/kdiawara96"><img src="https://avatars.githubusercontent.com/u/101529749?s=48" width="24" height="24" alt=""></a> [kdiawara96](https://github.com/kdiawara96)<br><sub>Karim Diawara</sub> | **497** | 86 | 2,950 | 2 | -56% | 0 | 33 | 18 <sub>21.4%</sub> | ▃▃▂▇▇▃█▇█▂▄▃ |
 | 13 | <a href="https://github.com/Dayifour"><img src="https://avatars.githubusercontent.com/u/123929396?s=48" width="24" height="24" alt=""></a> [Dayifour](https://github.com/Dayifour)<br><sub>Sékou Dayifourou KEITA</sub> | **489** | 316 | 714 | 0 | +67% | 2 | 31 | 5 <sub>2%</sub> | ▃▄▅▃▂▃▂▂▅█▂▃ |
 | 14 | <a href="https://github.com/THIOYE97"><img src="https://avatars.githubusercontent.com/u/140411803?s=48" width="24" height="24" alt=""></a> [THIOYE97](https://github.com/THIOYE97)<br><sub>Thy</sub> | **479** | 315 | 2,665 | 0 | +52% | 0 | 31 | 94 <sub>35.9%</sub> | ▁▁▂▂▂▃▂▃▃▄█▂ |
-| 15 | <a href="https://github.com/flyBoy667"><img src="https://avatars.githubusercontent.com/u/172265230?s=48" width="24" height="24" alt=""></a> [flyBoy667](https://github.com/flyBoy667)<br><sub>Salifou Dembélé</sub> | **456** | 12 | 6,352 | 0 | -38% | 0 | 10 | · | ▃▃▂▂▃█▅▃▂▂▂▁ |
+| 15 | <a href="https://github.com/flyBoy667"><img src="https://avatars.githubusercontent.com/u/172265230?s=48" width="24" height="24" alt=""></a> [flyBoy667](https://github.com/flyBoy667)<br><sub>Salifou Dembélé</sub> | **456** | 12 | 6,352 | 0 | -38% | 0 | 10 | 0 | ▃▃▂▂▃█▅▃▂▂▂▁ |
 | 16 | <a href="https://github.com/mkantem"><img src="https://avatars.githubusercontent.com/u/17012616?s=48" width="24" height="24" alt=""></a> [mkantem](https://github.com/mkantem)<br><sub>Kante Mahamadou</sub> | **444** | 108 | 455 | 2 | -65% | 0 | 118 | · | ▂▂▂▃▃▃█▄▆▂▂▃ |
 | 17 | <a href="https://github.com/minato223"><img src="https://avatars.githubusercontent.com/u/71100950?s=48" width="24" height="24" alt=""></a> [minato223](https://github.com/minato223)<br><sub>Lamine Diarra</sub> | **440** | 19 | 1,680 | 4 | +47% | 0 | 8 | · | ▁▃▃▄▃▄▄▄▅▆█▇ |
 | 18 | <a href="https://github.com/MrSakine"><img src="https://avatars.githubusercontent.com/u/115190839?s=48" width="24" height="24" alt=""></a> [MrSakine](https://github.com/MrSakine) | **436** | 13 | 4,380 | 10 | -7% | 0 | 14 | · | ▆▄▃▄▂▅▅▄██▄▄ |

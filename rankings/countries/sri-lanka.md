@@ -2,7 +2,7 @@
 
 100 ranked out of 39,651 developers who list Sri Lanka on GitHub. Entry needs about 184 followers. Updated 2026-12-25.
 
-10 of the 14 people checked so far published commits co-authored with Claude in the past year.
+10 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/SadeeshaJayaweera"><img src="https://avatars.githubusercontent.com/u/132116738?s=48" width="24" height="24" alt=""></a> [SadeeshaJayaweera](https://github.com/SadeeshaJayaweera)<br><sub>Sadeesha Jayaweera</sub> | **670** | 4,848 | 6,788 | 5 | +52% | 1 | 989 | 0 | ▁▂▁▁▁▁▁▇█▄▄▄ |
 | 13 | <a href="https://github.com/ChanithaAbey"><img src="https://avatars.githubusercontent.com/u/88194333?s=48" width="24" height="24" alt=""></a> [ChanithaAbey](https://github.com/ChanithaAbey)<br><sub>Chanitha Abeygunawardena </sub> | **655** | 431 | 1,090 | 69 | +192% | 0 | 632 | unclear | ▁▂▁▂▃▂▁▂▂▂▄█ |
 | 14 | <a href="https://github.com/kakopappa"><img src="https://avatars.githubusercontent.com/u/7474406?s=48" width="24" height="24" alt=""></a> [kakopappa](https://github.com/kakopappa)<br><sub>Aruna Tennakoon</sub> | **642** | 486 | 1,099 | 1 | +77% | 0 | 354 | 1 <sub>0.3%</sub> | ▅▂▂▂▂▂▁▁█▄▃▂ |
-| 15 | <a href="https://github.com/mnpsnuwan"><img src="https://avatars.githubusercontent.com/u/13162846?s=48" width="24" height="24" alt=""></a> [mnpsnuwan](https://github.com/mnpsnuwan)<br><sub>Nuwan Samarasinghe</sub> | **636** | 1,405 | 3,181 | 69 | +81% | 0 | 1,239 | · | ▄▅▃▄▄▄▃▂▇▆▇█ |
+| 15 | <a href="https://github.com/mnpsnuwan"><img src="https://avatars.githubusercontent.com/u/13162846?s=48" width="24" height="24" alt=""></a> [mnpsnuwan](https://github.com/mnpsnuwan)<br><sub>Nuwan Samarasinghe</sub> | **636** | 1,405 | 3,181 | 69 | +81% | 0 | 1,239 | 0 | ▄▅▃▄▄▄▃▂▇▆▇█ |
 | 16 | <a href="https://github.com/lakinduakash"><img src="https://avatars.githubusercontent.com/u/12690013?s=48" width="24" height="24" alt=""></a> [lakinduakash](https://github.com/lakinduakash)<br><sub>Lakindu Akash</sub> | **628** | 37 | 3,041 | 0 | +23% | 6 | 201 | · | ▃▆▄▅▇█▄▃▄▃▇▅ |
 | 17 | <a href="https://github.com/R-Tharanka"><img src="https://avatars.githubusercontent.com/u/150226449?s=48" width="24" height="24" alt=""></a> [R-Tharanka](https://github.com/R-Tharanka)<br><sub>Ruchira Tharanka</sub> | **628** | 1,202 | 1,351 | 1 | +169% | 43 | 239 | · | ▅▅█▅▃▁▁▁▄█▁▂ |
 | 18 | <a href="https://github.com/Suvink"><img src="https://avatars.githubusercontent.com/u/10671497?s=48" width="24" height="24" alt=""></a> [Suvink](https://github.com/Suvink)<br><sub>Suvin Nimnaka</sub> | **628** | 148 | 1,250 | 0 | +15% | 10 | 537 | · | ▄▅▇▇▇█▄▃▂▃▃▅ |

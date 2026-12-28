@@ -2,7 +2,7 @@
 
 100 ranked out of 27,428 developers who list Saudi Arabia on GitHub. Entry needs about 125 followers. Updated 2026-12-25.
 
-8 of the 14 people checked so far published commits co-authored with Claude in the past year.
+9 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/SEAbdulbasit"><img src="https://avatars.githubusercontent.com/u/33172684?s=48" width="24" height="24" alt=""></a> [SEAbdulbasit](https://github.com/SEAbdulbasit)<br><sub>Abdul Basit</sub> | **653** | 96 | 2,750 | 40 | -21% | 4 | 751 | 0 | ▄▄▄▄▂▃▄█▇▄▄▅ |
 | 13 | <a href="https://github.com/Almo7aya"><img src="https://avatars.githubusercontent.com/u/17254073?s=48" width="24" height="24" alt=""></a> [Almo7aya](https://github.com/Almo7aya)<br><sub>Ali Almohaya</sub> | **635** | 335 | 1,234 | 4 | +154% | 0 | 176 | 33 <sub>5%</sub> | ▂▂▂▃▂▂▃▂▃▄█▄ |
 | 14 | <a href="https://github.com/Eng-Fouad"><img src="https://avatars.githubusercontent.com/u/1194488?s=48" width="24" height="24" alt=""></a> [Eng-Fouad](https://github.com/Eng-Fouad)<br><sub>Fouad Almalki</sub> | **631** | 2,543 | 2,727 | 0 | +288% | 1 | 156 | 2 <sub>0.1%</sub> | ▁▁▁▁▁▁▁▂▃▄█▇ |
-| 15 | <a href="https://github.com/obahareth"><img src="https://avatars.githubusercontent.com/u/3428118?s=48" width="24" height="24" alt=""></a> [obahareth](https://github.com/obahareth)<br><sub>Omar Bahareth</sub> | **625** | 53 | 5,946 | 27 | +18% | 0 | 479 | · | ▂▂▂▂▂▂▃▃▅▇█▇ |
+| 15 | <a href="https://github.com/obahareth"><img src="https://avatars.githubusercontent.com/u/3428118?s=48" width="24" height="24" alt=""></a> [obahareth](https://github.com/obahareth)<br><sub>Omar Bahareth</sub> | **625** | 53 | 5,946 | 27 | +18% | 0 | 479 | 4 <sub>6%</sub> | ▂▂▂▂▂▂▃▃▅▇█▇ |
 | 16 | <a href="https://github.com/Saleh7"><img src="https://avatars.githubusercontent.com/u/5176469?s=48" width="24" height="24" alt=""></a> [Saleh7](https://github.com/Saleh7)<br><sub>&#126;&#47;Saleh</sub> | **616** | 141,454 | 232,455 | 1 | -64% | 0 | 162 | · | ▆█▇█▆▅▁▁▁▁▁▁ |
 | 17 | <a href="https://github.com/ketch"><img src="https://avatars.githubusercontent.com/u/697763?s=48" width="24" height="24" alt=""></a> [ketch](https://github.com/ketch)<br><sub>David Ketcheson</sub> | **591** | 1,186 | 1,782 | 0 | +625% | 2 | 239 | · | ▁▁▁▁▁▁▁▁▁▁▂█ |
 | 18 | <a href="https://github.com/salkhwlani"><img src="https://avatars.githubusercontent.com/u/10876587?s=48" width="24" height="24" alt=""></a> [salkhwlani](https://github.com/salkhwlani)<br><sub>Salah Alkhwlani</sub> | **583** | 33 | 8,972 | 132 | +8% | 0 | 182 | · | ▁▃▂▂▃▄▂▅█▆▆▃ |
@@ -186,8 +186,9 @@
 | 3 | <a href="https://github.com/sja-thedude"><img src="https://avatars.githubusercontent.com/u/70269507?s=48" width="24" height="24" alt=""></a> [sja-thedude](https://github.com/sja-thedude)<br><sub>Syeda Juveria Afreen</sub> | **54 <sub>10.1%</sub>** | ▁▁▂▂▂▂▁▁▂▂██ |
 | 4 | <a href="https://github.com/Almo7aya"><img src="https://avatars.githubusercontent.com/u/17254073?s=48" width="24" height="24" alt=""></a> [Almo7aya](https://github.com/Almo7aya)<br><sub>Ali Almohaya</sub> | **33 <sub>5%</sub>** | ▂▂▂▃▂▂▃▂▃▄█▄ |
 | 5 | <a href="https://github.com/FarisHijazi"><img src="https://avatars.githubusercontent.com/u/47270244?s=48" width="24" height="24" alt=""></a> [FarisHijazi](https://github.com/FarisHijazi)<br><sub>Faris Hijazi</sub> | **14 <sub>1.6%</sub>** | ▁▁▁▁▂▁▁▂▃▄██ |
-| 6 | <a href="https://github.com/Eng-Fouad"><img src="https://avatars.githubusercontent.com/u/1194488?s=48" width="24" height="24" alt=""></a> [Eng-Fouad](https://github.com/Eng-Fouad)<br><sub>Fouad Almalki</sub> | **2 <sub>0.1%</sub>** | ▁▁▁▁▁▁▁▂▃▄█▇ |
-| 7 | <a href="https://github.com/anqorithm"><img src="https://avatars.githubusercontent.com/u/61029571?s=48" width="24" height="24" alt=""></a> [anqorithm](https://github.com/anqorithm)<br><sub>Abdullah Alqahtani </sub> | **1 <sub>0.2%</sub>** | ▁▁▁▁▁▁▁▁▁▂█▆ |
+| 6 | <a href="https://github.com/obahareth"><img src="https://avatars.githubusercontent.com/u/3428118?s=48" width="24" height="24" alt=""></a> [obahareth](https://github.com/obahareth)<br><sub>Omar Bahareth</sub> | **4 <sub>6%</sub>** | ▂▂▂▂▂▂▃▃▅▇█▇ |
+| 7 | <a href="https://github.com/Eng-Fouad"><img src="https://avatars.githubusercontent.com/u/1194488?s=48" width="24" height="24" alt=""></a> [Eng-Fouad](https://github.com/Eng-Fouad)<br><sub>Fouad Almalki</sub> | **2 <sub>0.1%</sub>** | ▁▁▁▁▁▁▁▂▃▄█▇ |
+| 8 | <a href="https://github.com/anqorithm"><img src="https://avatars.githubusercontent.com/u/61029571?s=48" width="24" height="24" alt=""></a> [anqorithm](https://github.com/anqorithm)<br><sub>Abdullah Alqahtani </sub> | **1 <sub>0.2%</sub>** | ▁▁▁▁▁▁▁▁▁▂█▆ |
 
 </details>
 

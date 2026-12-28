@@ -2,7 +2,7 @@
 
 100 ranked out of 11,114 developers who list Uganda on GitHub. Entry needs about 77 followers. Updated 2026-12-25.
 
-6 of the 14 people checked so far published commits co-authored with Claude in the past year.
+6 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/jod35"><img src="https://avatars.githubusercontent.com/u/47812529?s=48" width="24" height="24" alt=""></a> [jod35](https://github.com/jod35)<br><sub>Jonathan Ssali Kiggundu</sub> | **689** | 521 | 1,321 | 18 | +217% | 2 | 738 | 0 | ▃▄▄▄█▅▁▁▂▃▂▇ |
 | 13 | <a href="https://github.com/Kaweesi-Matia"><img src="https://avatars.githubusercontent.com/u/71219070?s=48" width="24" height="24" alt=""></a> [Kaweesi-Matia](https://github.com/Kaweesi-Matia)<br><sub>Kaweesi Matia</sub> | **672** | 1,119 | 1,119 | 0 | -81% | 0 | 104 | 0 | ▅▆▆▇▅▇▅▅█▁▁▁ |
 | 14 | <a href="https://github.com/judeotine"><img src="https://avatars.githubusercontent.com/u/75664161?s=48" width="24" height="24" alt=""></a> [judeotine](https://github.com/judeotine)<br><sub>Judeotine</sub> | **646** | 882 | 8,588 | 0 | +15% | 1 | 922 | 74 <sub>10.3%</sub> | ▂▂▆▂▃▂▂▄▄██▆ |
-| 15 | <a href="https://github.com/Ronlin1"><img src="https://avatars.githubusercontent.com/u/66623378?s=48" width="24" height="24" alt=""></a> [Ronlin1](https://github.com/Ronlin1)<br><sub>Ronnie Atuhaire</sub> | **641** | 1,294 | 3,105 | 153 | +46% | 0 | 136 | · | ▁▁▁▁▁▁▁▂█▂▃▂ |
+| 15 | <a href="https://github.com/Ronlin1"><img src="https://avatars.githubusercontent.com/u/66623378?s=48" width="24" height="24" alt=""></a> [Ronlin1](https://github.com/Ronlin1)<br><sub>Ronnie Atuhaire</sub> | **641** | 1,294 | 3,105 | 153 | +46% | 0 | 136 | 0 | ▁▁▁▁▁▁▁▂█▂▃▂ |
 | 16 | <a href="https://github.com/BananaChristian"><img src="https://avatars.githubusercontent.com/u/91086239?s=48" width="24" height="24" alt=""></a> [BananaChristian](https://github.com/BananaChristian)<br><sub>Unforgivable</sub> | **636** | 491 | 848 | 5 | +22% | 0 | 114 | · | ▆▄▃▄▃▄▄▅█▇█▆ |
 | 17 | <a href="https://github.com/wkambale"><img src="https://avatars.githubusercontent.com/u/43061081?s=48" width="24" height="24" alt=""></a> [wkambale](https://github.com/wkambale)<br><sub>Wesley Kambale</sub> | **628** | 850 | 3,160 | 1 | +17% | 1 | 151 | · | ▁▁▁▁▁▂▁▂▃▁█▆ |
 | 18 | <a href="https://github.com/Absolomjr"><img src="https://avatars.githubusercontent.com/u/145746728?s=48" width="24" height="24" alt=""></a> [Absolomjr](https://github.com/Absolomjr)<br><sub>Absolom Orianga</sub> | **625** | 663 | 797 | 0 | -28% | 67 | 110 | · | ▂█▄▆▄▅▂▂▂▃▂▁ |

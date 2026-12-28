@@ -2,7 +2,7 @@
 
 97 ranked out of 2,948 developers who list Oman on GitHub. Entry needs about 23 followers. Updated 2026-12-25.
 
-12 of the 14 people checked so far published commits co-authored with Claude in the past year.
+12 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/prp-e"><img src="https://avatars.githubusercontent.com/u/1078404?s=48" width="24" height="24" alt=""></a> [prp-e](https://github.com/prp-e)<br><sub>Muhammadreza Haghiri</sub> | **562** | 17,973 | 18,884 | 0 | +60% | 0 | 398 | 0 | ▁▃▁▁▁▁▁▁▁▁▇█ |
 | 13 | <a href="https://github.com/nRafinia"><img src="https://avatars.githubusercontent.com/u/3767882?s=48" width="24" height="24" alt=""></a> [nRafinia](https://github.com/nRafinia)<br><sub>Vali &#40;naser&#41; Rafinia</sub> | **556** | 599 | 4,102 | 21 | +95% | 1 | 35 | 24 <sub>5.1%</sub> | ▁▁▁▁▁▂▁▂▅▃██ |
 | 14 | <a href="https://github.com/Sabermotamedi"><img src="https://avatars.githubusercontent.com/u/12557356?s=48" width="24" height="24" alt=""></a> [Sabermotamedi](https://github.com/Sabermotamedi)<br><sub>Saber</sub> | **554** | 409 | 2,046 | 3 | -36% | 0 | 25 | 9 <sub>2.5%</sub> | ▁▅▄█▃▄▄▂▇▂▄▃ |
-| 15 | <a href="https://github.com/miladsoft"><img src="https://avatars.githubusercontent.com/u/6504337?s=48" width="24" height="24" alt=""></a> [miladsoft](https://github.com/miladsoft)<br><sub>Milad Raeisi</sub> | **533** | 1,326 | 1,326 | 0 | -77% | 5 | 23 | · | ▅█▃█▅▃▃▃▁▁▁▁ |
+| 15 | <a href="https://github.com/miladsoft"><img src="https://avatars.githubusercontent.com/u/6504337?s=48" width="24" height="24" alt=""></a> [miladsoft](https://github.com/miladsoft)<br><sub>Milad Raeisi</sub> | **533** | 1,326 | 1,326 | 0 | -77% | 5 | 23 | 0 | ▅█▃█▅▃▃▃▁▁▁▁ |
 | 16 | <a href="https://github.com/7kylor"><img src="https://avatars.githubusercontent.com/u/20871728?s=48" width="24" height="24" alt=""></a> [7kylor](https://github.com/7kylor)<br><sub>Taher Al Kiyumi</sub> | **530** | 93 | 21,393 | 72 | +6% | 0 | 24 | · | ▂▂▂▂▃▅▆▃▄▄██ |
 | 17 | <a href="https://github.com/sweelam"><img src="https://avatars.githubusercontent.com/u/8615066?s=48" width="24" height="24" alt=""></a> [sweelam](https://github.com/sweelam)<br><sub>Sweelam</sub> | **530** | 95 | 3,451 | 27 | +724% | 1 | 386 | · | ▁▁▁▁▁▂▁▁▁▄▆█ |
 | 18 | <a href="https://github.com/dmsherazi"><img src="https://avatars.githubusercontent.com/u/6149070?s=48" width="24" height="24" alt=""></a> [dmsherazi](https://github.com/dmsherazi)<br><sub>Dost Muhammad Shah</sub> | **522** | 51 | 15,233 | 35 | 0% | 0 | 24 | · | ▁▁▁▁▃▂▃▄▃▄█▆ |

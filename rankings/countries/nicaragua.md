@@ -2,7 +2,7 @@
 
 100 ranked out of 3,199 developers who list Nicaragua on GitHub. Entry needs about 26 followers. Updated 2026-12-25.
 
-9 of the 14 people checked so far published commits co-authored with Claude in the past year.
+9 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/slzno"><img src="https://avatars.githubusercontent.com/u/44006503?s=48" width="24" height="24" alt=""></a> [slzno](https://github.com/slzno)<br><sub>Luis Solorzano</sub> | **551** | 176 | 9,760 | 5 | -3% | 0 | 35 | 48 <sub>42.1%</sub> | ▃▄▅▄▂▅██▆▅▇▃ |
 | 13 | <a href="https://github.com/pacisauctor"><img src="https://avatars.githubusercontent.com/u/30581844?s=48" width="24" height="24" alt=""></a> [pacisauctor](https://github.com/pacisauctor)<br><sub>Axel Garcia</sub> | **524** | 28 | 11,638 | 12 | 0% | 0 | 51 | 0 | ▂▂▃▆▆▇▇▇█▇██ |
 | 14 | <a href="https://github.com/reymundotenorio"><img src="https://avatars.githubusercontent.com/u/14797730?s=48" width="24" height="24" alt=""></a> [reymundotenorio](https://github.com/reymundotenorio)<br><sub>Reymundo Tenorio</sub> | **523** | 81 | 2,917 | 0 | +36% | 1 | 41 | 0 | ▂▇▂▁▂█▇▆▂▆▇▆ |
-| 15 | <a href="https://github.com/14BryanEspinoza"><img src="https://avatars.githubusercontent.com/u/252781788?s=48" width="24" height="24" alt=""></a> [14BryanEspinoza](https://github.com/14BryanEspinoza)<br><sub>Bryan Espinoza</sub> | **514** | 1,041 | 1,041 | 0 | +208% | 0 | 153 | · | ▁▁▁▂▁▁▁▂▃▄▂█ |
+| 15 | <a href="https://github.com/14BryanEspinoza"><img src="https://avatars.githubusercontent.com/u/252781788?s=48" width="24" height="24" alt=""></a> [14BryanEspinoza](https://github.com/14BryanEspinoza)<br><sub>Bryan Espinoza</sub> | **514** | 1,041 | 1,041 | 0 | +208% | 0 | 153 | 0 | ▁▁▁▂▁▁▁▂▃▄▂█ |
 | 16 | <a href="https://github.com/hosmelq"><img src="https://avatars.githubusercontent.com/u/1166143?s=48" width="24" height="24" alt=""></a> [hosmelq](https://github.com/hosmelq)<br><sub>Hosmel Quintana</sub> | **493** | 736 | 736 | 0 | +157% | 2 | 112 | · | ▁▁▁▁▁▂▁▃▂▃█▃ |
 | 17 | <a href="https://github.com/sald19"><img src="https://avatars.githubusercontent.com/u/1674971?s=48" width="24" height="24" alt=""></a> [sald19](https://github.com/sald19)<br><sub>Carlos Saldaña</sub> | **493** | 25 | 2,635 | 11 | +13% | 0 | 26 | · | ▄█▃▄▄▄▂▃▅▃▅▄ |
 | 18 | <a href="https://github.com/ArleysGatica"><img src="https://avatars.githubusercontent.com/u/74475892?s=48" width="24" height="24" alt=""></a> [ArleysGatica](https://github.com/ArleysGatica) | **486** | 70 | 3,512 | 0 | -3% | 0 | 27 | · | ▂▂▂▂▂▄▅▃█▅▇▄ |

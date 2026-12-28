@@ -2,7 +2,7 @@
 
 99 ranked out of 7,864 developers who list Myanmar on GitHub. Entry needs about 59 followers. Updated 2026-12-25.
 
-9 of the 14 people checked so far published commits co-authored with Claude in the past year.
+9 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/myat-kyaw-thu"><img src="https://avatars.githubusercontent.com/u/149857208?s=48" width="24" height="24" alt=""></a> [myat-kyaw-thu](https://github.com/myat-kyaw-thu)<br><sub>Myat Kyaw Thu</sub> | **568** | 666 | 2,613 | 1 | +15% | 0 | 72 | 0 | ▅▃▃█▇▃▂▂▂▂▄▁ |
 | 13 | <a href="https://github.com/lwinmoepaing"><img src="https://avatars.githubusercontent.com/u/49163775?s=48" width="24" height="24" alt=""></a> [lwinmoepaing](https://github.com/lwinmoepaing)<br><sub>Lwin Moe Paing</sub> | **561** | 150 | 4,208 | 8 | +938% | 34 | 693 | 93 <sub>87.7%</sub> | ▁▁▂▁▁▁▁▁▁▂██ |
 | 14 | <a href="https://github.com/HyatMyat4"><img src="https://avatars.githubusercontent.com/u/111511055?s=48" width="24" height="24" alt=""></a> [HyatMyat4](https://github.com/HyatMyat4)<br><sub>Mr.HtetMyat</sub> | **547** | 86 | 4,384 | 0 | -5% | 0 | 91 | 48 <sub>64%</sub> | ▂▃▃▃██▅▅▆▅▅▄ |
-| 15 | <a href="https://github.com/IndieCoderMM"><img src="https://avatars.githubusercontent.com/u/72640048?s=48" width="24" height="24" alt=""></a> [IndieCoderMM](https://github.com/IndieCoderMM)<br><sub>Hein Thant</sub> | **544** | 72 | 830 | 4 | +20% | 0 | 111 | · | ▇▇▂▄▄▃▄▄█▆█▆ |
+| 15 | <a href="https://github.com/IndieCoderMM"><img src="https://avatars.githubusercontent.com/u/72640048?s=48" width="24" height="24" alt=""></a> [IndieCoderMM](https://github.com/IndieCoderMM)<br><sub>Hein Thant</sub> | **544** | 72 | 830 | 4 | +20% | 0 | 111 | 0 | ▇▇▂▄▄▃▄▄█▆█▆ |
 | 16 | <a href="https://github.com/aungkoman"><img src="https://avatars.githubusercontent.com/u/19356481?s=48" width="24" height="24" alt=""></a> [aungkoman](https://github.com/aungkoman)<br><sub>Aung Ko Man</sub> | **535** | 1,579 | 1,579 | 0 | +229% | 0 | 62 | · | ▁▁▁▁▁▂▁▁▁█▂▂ |
 | 17 | <a href="https://github.com/yoon-thiri04"><img src="https://avatars.githubusercontent.com/u/152978538?s=48" width="24" height="24" alt=""></a> [yoon-thiri04](https://github.com/yoon-thiri04)<br><sub>Yoon Thiri Aung</sub> | **531** | 434 | 454 | 3 | +5% | 0 | 74 | · | ▅█▃▆▄▄▃▂▄▃▄▃ |
 | 18 | <a href="https://github.com/sithuaung"><img src="https://avatars.githubusercontent.com/u/5352704?s=48" width="24" height="24" alt=""></a> [sithuaung](https://github.com/sithuaung)<br><sub>Si Thu Aung</sub> | **514** | 82 | 3,453 | 4 | +3% | 0 | 60 | · | ▃▆▄▄▃▄▃▅█▇▅▃ |
