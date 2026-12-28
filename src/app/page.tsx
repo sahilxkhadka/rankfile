@@ -14,7 +14,7 @@ import { describe } from '@/server/seo';
 import '@/styles/home.css';
 
 const DESCRIPTION = `See where you rank on GitHub: ${num(totals().people)} developers in ${totals().countries} countries, ranked by steady work, streaks and commits with Claude.`;
-export const metadata = { ...describe({ title: 'Where do you rank on GitHub?', description: DESCRIPTION, path: '/' }), title: { absolute: 'Wander GitRank: where do you rank on GitHub?' } };
+export const metadata = { ...describe({ title: 'Where do you rank on GitHub?', description: DESCRIPTION, path: '/' }), title: { absolute: 'Rankfile: where do you rank on GitHub?' } };
 
 /** A year of weeks on a big screen. A phone shows fewer, big enough to tap (see `.squares`). */
 const SQUARES = { wide: 53 * 7, narrow: 12 * 7 };
@@ -25,7 +25,7 @@ export default function Home() {
   const badge = (slug: string) => { const { name, iso } = places.find((place) => place.slug === slug)!; return { name, src: roundFlag(iso) }; };
   return (
     <main>
-      <StructuredData graph={[{ '@type': 'WebSite', name: 'Wander GitRank', url: at('/'), description: DESCRIPTION, inLanguage: 'en' }, { '@type': 'Dataset', name: 'GitHub developer rankings by country', description: DESCRIPTION, url: at('/'), dateModified: totals().updatedAt, isAccessibleForFree: true, creator: { '@type': 'Organization', name: 'Wander GitRank', url: at('/') } }]} />
+      <StructuredData graph={[{ '@type': 'WebSite', name: 'Rankfile', url: at('/'), description: DESCRIPTION, inLanguage: 'en' }, { '@type': 'Dataset', name: 'GitHub developer rankings by country', description: DESCRIPTION, url: at('/'), dateModified: totals().updatedAt, isAccessibleForFree: true, creator: { '@type': 'Organization', name: 'Rankfile', url: at('/') } }]} />
       <Scene play="lift" className="stage">
         <div className="pitch">
           <Headline />

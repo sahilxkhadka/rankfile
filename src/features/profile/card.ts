@@ -94,7 +94,7 @@ export async function drawCard(profile: Profile) {
     g.fillStyle = tone('leaf-soft'); font(500, 17); g.fillText(label, x, y);
     g.fillStyle = tone('on-leaf'); fit(value, 800, 25, 160); g.fillText(value, x, y + 29);
   });
-  font(800, 21); g.fillText('Wander GitRank', 68, 560);
+  font(800, 21); g.fillText('Rankfile', 68, 560);
 
   // Their year.
   const [left, right, floor] = [652, 1122, card.stamps.length ? 430 : 530];
@@ -122,5 +122,5 @@ export async function drawCard(profile: Profile) {
   });
 
   const blob = await new Promise<Blob>((resolve, reject) => canvas.toBlob((b) => (b ? resolve(b) : reject(new Error('No image'))), 'image/png'));
-  return new File([blob], `${card.login}-wander-gitrank.png`, { type: 'image/png' });
+  return new File([blob], `${card.login}-rankfile.png`, { type: 'image/png' });
 }

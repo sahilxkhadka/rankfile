@@ -37,8 +37,8 @@ There is no server. `npm run build` writes every country and developer as its ow
 
 | Variable | Example | Needed when |
 |:--|:--|:--|
-| `SITE_URL` | `https://you.github.io/wander-gitrank` | Always, for the sitemap and link previews |
-| `BASE_PATH` | `/wander-gitrank` | The site is served from a folder |
+| `SITE_URL` | `https://you.github.io/rankfile` | Always, for the sitemap and link previews |
+| `BASE_PATH` | `/rankfile` | The site is served from a folder |
 
 GitHub Pages allows 1 GB, and developer pages are most of it, so check `du -sh out` after adding to them.
 

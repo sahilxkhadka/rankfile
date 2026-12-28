@@ -35,13 +35,13 @@ export function Actions({ profile }: { profile: Profile }) {
     try {
       const { drawCard } = await import('./card');
       const file = await drawCard(profile);
-      if (shares) await share(file, `${user.name} is #${rank} ${inside(country.name)} on Wander GitRank`, location.href); else save(file);
+      if (shares) await share(file, `${user.name} is #${rank} ${inside(country.name)} on Rankfile`, location.href); else save(file);
     } catch { toast("The picture couldn't be made in this browser."); } finally { setDrawing(false); }
   };
   const copyBadge = async () => {
     const base = `${location.origin}${process.env.BASE_PATH}`;
     try {
-      await navigator.clipboard.writeText(`[![Wander GitRank](${base}/badge/${id}.svg)](${base}/dev/${id}/)`);
+      await navigator.clipboard.writeText(`[![Rankfile](${base}/badge/${id}.svg)](${base}/dev/${id}/)`);
       toast('Badge copied. Paste it in your README.');
     } catch { toast('Your browser blocked copying.'); }
   };

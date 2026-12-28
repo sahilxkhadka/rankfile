@@ -4,6 +4,7 @@ import * as m from 'motion/react-m';
 import { useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { Link } from '@/components/Link';
+import { Logo } from '@/components/Logo';
 import { Button } from '@/components/ui/button';
 import { openSearch } from '@/features/search/open';
 import { toTop } from '@/lib/smooth';
@@ -27,9 +28,9 @@ export function Nav() {
     <>
       <header className="nav">
         <Back path={path} />
-        <Link href="/" className="brand" aria-label="Wander GitRank, home">
-          <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="7" fill="var(--signal)" /><path d="M6 11l4.2 12L16 11l5.8 12L26 11" fill="none" stroke="var(--on-signal)" strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" /></svg>
-          <span>Wander GitRank</span>
+        <Link href="/" className="brand" aria-label="Rankfile, home">
+          <Logo />
+          <span>Rankfile</span>
         </Link>
         <nav aria-label="Main">
           {MAIN.map(({ to, label }) => <Link key={to} href={to} {...state(to)}>{label}{lit(to) && <m.i layoutId="here" className="here" />}</Link>)}

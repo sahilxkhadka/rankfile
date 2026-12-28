@@ -4,7 +4,7 @@ const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 export class GitHub {
   constructor(token, deadline) {
     if (!token) throw new Error('Set GITHUB_TOKEN. A token without any scopes is enough.');
-    this.headers = { authorization: `Bearer ${token}`, 'user-agent': 'wander-gitrank', accept: 'application/vnd.github+json' };
+    this.headers = { authorization: `Bearer ${token}`, 'user-agent': 'rankfile', accept: 'application/vnd.github+json' };
     this.deadline = deadline;
   }
 

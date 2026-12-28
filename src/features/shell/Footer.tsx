@@ -7,7 +7,7 @@ export function Footer({ updatedAt }: { updatedAt: string }) {
   const refreshed = new Date(updatedAt);
   return (
     <footer className="footer">
-      <p>Wander GitRank is open source and built on GitHub's public data. Last refreshed {day(refreshed)} {refreshed.getUTCFullYear()}.</p>
+      <p>Rankfile is open source and built on GitHub's public data. Last refreshed {day(refreshed)} {refreshed.getUTCFullYear()}.</p>
       <p><Link href="/how">How it works</Link> <Link href="/how#join">Add yourself</Link> <Link href="/how#opt-out">Remove yourself</Link> <a href={REPO}>GitHub repository</a></p>
     </footer>
   );

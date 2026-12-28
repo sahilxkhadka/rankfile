@@ -65,5 +65,5 @@ Add your username to [`config/guests.json`](../config/guests.json) in a pull req
 Open an issue from your account. We add a hash of your login to `config/opt-out.json`, so the list doesn't name you:
 
 ```sh
-printf %s "wander-gitrank-$(echo YOUR_LOGIN | tr A-Z a-z)" | sha256sum
+printf %s "rankfile-$(echo YOUR_LOGIN | tr A-Z a-z)" | sha256sum
 ```

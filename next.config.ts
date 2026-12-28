@@ -7,7 +7,7 @@ const config: NextConfig = {
   basePath: process.env.BASE_PATH || undefined,
   env: {
     BASE_PATH: process.env.BASE_PATH ?? '',
-    SITE_URL: (process.env.SITE_URL || 'https://sahilxkhadka.github.io/wander-gitrank').replace(/\/$/, ''),
+    SITE_URL: (process.env.SITE_URL || 'https://sahilxkhadka.github.io/rankfile').replace(/\/$/, ''),
   },
   // `npm run typecheck` does this, and CI runs it first.
   typescript: { ignoreBuildErrors: true },

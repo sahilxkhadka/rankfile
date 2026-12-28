@@ -1,19 +1,21 @@
 <div align="center">
 
-# Wander GitRank
+<img src="src/app/icon.svg" alt="" width="96">
+
+# Rankfile
 
 **Where do you rank on GitHub?**<br>
 GitHub developers in 150 countries, ranked by how they work.
 
 [World rankings](rankings/world/score.md) · [Countries](#countries) · [How ranking works](docs/method.md) · [Contributing](CONTRIBUTING.md)
 
-<img src="docs/images/home.jpg" alt="The Wander GitRank home page: a search box under the headline Where do you rank on GitHub, beside the top ten, with their pictures, flags and scores" width="100%">
+<img src="docs/images/home.jpg" alt="The Rankfile home page: a search box under the headline Where do you rank on GitHub, beside the top ten, with their pictures, flags and scores" width="100%">
 
 <img src="docs/images/country.jpg" alt="Japan's ranking, with tabs for each way to rank and a picker to change country" width="32%"> <img src="docs/images/claude.jpg" alt="A contribution graph with a square for each top developer, darker the more they commit with Claude" width="32%"> <img src="docs/images/passport.jpg" alt="An open passport with a developer's photo, rank, and year as a bar chart" width="32%">
 
 </div>
 
-Most GitHub rankings sort by one number, and automated commits win. Wander GitRank looks at steady days, code review and teamwork, and shows how much of someone's public work is co-authored with Claude.
+Most GitHub rankings sort by one number, and automated commits win. Rankfile looks at steady days, code review and teamwork, and shows how much of someone's public work is co-authored with Claude.
 
 - **Seven rankings**: overall, contributions (public or total), commits with Claude, streak, rising, code reviews and followers.
 - **Country and city rankings**, all readable right here as Markdown.

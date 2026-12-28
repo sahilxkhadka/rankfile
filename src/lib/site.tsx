@@ -1,6 +1,6 @@
 /** Where the site lives. Search engines and link previews need full addresses. */
 export const SITE = process.env.SITE_URL!;
-export const REPO = 'https://github.com/sahilxkhadka/wander-gitrank';
+export const REPO = 'https://github.com/sahilxkhadka/rankfile';
 export const at = (path: string) => `${SITE}${path}`;
 
 type Crumb = [path: string, name: string];

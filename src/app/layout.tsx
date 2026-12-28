@@ -18,10 +18,10 @@ const mona = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: { template: '%s | Wander GitRank', default: 'Wander GitRank' },
-  applicationName: 'Wander GitRank',
+  title: { template: '%s | Rankfile', default: 'Rankfile' },
+  applicationName: 'Rankfile',
   manifest: `${process.env.BASE_PATH}/manifest.webmanifest`,
-  appleWebApp: { capable: true, title: 'GitRank' },
+  appleWebApp: { capable: true, title: 'Rankfile' },
 };
 export const viewport: Viewport = {
   width: 'device-width', initialScale: 1, viewportFit: 'cover', interactiveWidget: 'resizes-content',

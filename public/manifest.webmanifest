@@ -1,6 +1,6 @@
 {
-  "name": "Wander GitRank",
-  "short_name": "GitRank",
+  "name": "Rankfile",
+  "short_name": "Rankfile",
   "description": "See where you rank on GitHub.",
   "start_url": "./",
   "scope": "./",

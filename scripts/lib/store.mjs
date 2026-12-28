@@ -16,7 +16,7 @@ export const guests = read('config/guests.json', []);
 const optedOut = new Set(read('config/opt-out.json', []));
 
 /** Opt-outs are stored as hashes so that the list itself names nobody. */
-export const optOutHash = (login) => createHash('sha256').update(`wander-gitrank-${login.toLowerCase()}`).digest('hex');
+export const optOutHash = (login) => createHash('sha256').update(`rankfile-${login.toLowerCase()}`).digest('hex');
 export const isOptedOut = (login) => optedOut.has(optOutHash(login));
 
 /** Whether someone may appear in a country's ranking. */

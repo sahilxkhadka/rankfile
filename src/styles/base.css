@@ -1,5 +1,5 @@
 @layer components {
-  /* Wander GitRank borrows its colours, type and contribution squares from GitHub, and its profiles from passports. The colours and the typeface are in themes.css. */
+  /* Rankfile borrows its colours, type and contribution squares from GitHub, and its profiles from passports. The colours and the typeface are in themes.css. */
   :root {
     --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
     --gutter: clamp(18px, 5vw, 80px);
