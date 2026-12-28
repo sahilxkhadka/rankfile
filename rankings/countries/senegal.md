@@ -2,7 +2,7 @@
 
 250 ranked out of 3,442 developers who list Senegal on GitHub. Entry needs about 19 followers. Updated 2026-12-28.
 
-14 of the 21 people checked so far published commits co-authored with Claude in the past year.
+15 of the 22 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/khossdev"><img src="https://avatars.githubusercontent.com/u/90140491?s=48" width="24" height="24" alt=""></a> [khossdev](https://github.com/khossdev)<br><sub>Alpha Diop</sub> | **648** | 664 | 1,693 | 0 | -89% | 1 | 48 | 0 | ▅█▆█▄▆▅▆▁▁▁▁ |
 | 13 | <a href="https://github.com/tonux"><img src="https://avatars.githubusercontent.com/u/882254?s=48" width="24" height="24" alt=""></a> [tonux](https://github.com/tonux)<br><sub>Tonux SAMB</sub> | **633** | 171 | 2,399 | 2 | +89% | 1 | 129 | 6 <sub>6%</sub> | ▂▆█▆▃▂▃▃▆▇█▅ |
 | 14 | <a href="https://github.com/sibylassana95"><img src="https://avatars.githubusercontent.com/u/103085452?s=48" width="24" height="24" alt=""></a> [sibylassana95](https://github.com/sibylassana95)<br><sub>Lassana siby</sub> | **628** | 158 | 3,630 | 12 | +36% | 0 | 120 | 0 | ▃▃▂▃▂▃▂▄▂█▃▅ |
-| 15 | <a href="https://github.com/maimounadiallo4"><img src="https://avatars.githubusercontent.com/u/172182026?s=48" width="24" height="24" alt=""></a> [maimounadiallo4](https://github.com/maimounadiallo4)<br><sub>Maïmouna DIALLO</sub> | **620** | 214 | 3,790 | 157 | +2% | 1 | 33 | · | █▅▃▅▄▃▄▇▅▆▆▂ |
+| 15 | <a href="https://github.com/maimounadiallo4"><img src="https://avatars.githubusercontent.com/u/172182026?s=48" width="24" height="24" alt=""></a> [maimounadiallo4](https://github.com/maimounadiallo4)<br><sub>Maïmouna DIALLO</sub> | **620** | 214 | 3,790 | 157 | +2% | 1 | 33 | 2 <sub>1.1%</sub> | █▅▃▅▄▃▄▇▅▆▆▂ |
 | 16 | <a href="https://github.com/khadimmbaye0"><img src="https://avatars.githubusercontent.com/u/158775626?s=48" width="24" height="24" alt=""></a> [khadimmbaye0](https://github.com/khadimmbaye0)<br><sub>Khadim MBAYE</sub> | **615** | 1,802 | 2,932 | 0 | -2% | 0 | 27 | · | ▁▁▁▃▂▂▅▂▅█▄▁ |
 | 17 | <a href="https://github.com/dofbi"><img src="https://avatars.githubusercontent.com/u/84446?s=48" width="24" height="24" alt=""></a> [dofbi](https://github.com/dofbi)<br><sub>dofbi.eth</sub> | **611** | 580 | 1,447 | 1 | +30% | 0 | 189 | 102 <sub>25.6%</sub> | ▁▂▂▂▁█▃▃▃▃▅▅ |
 | 18 | <a href="https://github.com/99mass"><img src="https://avatars.githubusercontent.com/u/88273908?s=48" width="24" height="24" alt=""></a> [99mass](https://github.com/99mass)<br><sub>Samba Diop</sub> | **608** | 260 | 2,618 | 1 | +55% | 0 | 30 | · | ▂▂▂▃▂▃▃▃▃▃█▅ |
@@ -345,6 +345,7 @@
 | 12 | <a href="https://github.com/Denver-sn"><img src="https://avatars.githubusercontent.com/u/50638006?s=48" width="24" height="24" alt=""></a> [Denver-sn](https://github.com/Denver-sn)<br><sub>DℰℕVℰℛ</sub> | **5 <sub>6.4%</sub>** | ▂▃▂▃▃▂▂▃▄▅█▇ |
 | 13 | <a href="https://github.com/soulesidibe"><img src="https://avatars.githubusercontent.com/u/936370?s=48" width="24" height="24" alt=""></a> [soulesidibe](https://github.com/soulesidibe)<br><sub>Souleymane Sidibe</sub> | **4 <sub>0.2%</sub>** | ▁▁▁▁▂▂▁▁▃▃█▆ |
 | 14 | <a href="https://github.com/takanome-dev"><img src="https://avatars.githubusercontent.com/u/79809121?s=48" width="24" height="24" alt=""></a> [takanome-dev](https://github.com/takanome-dev)<br><sub>El Hadji Malick Seck</sub> | **4 <sub>5.5%</sub>** | ▂▄▂▃▂▁▂▄▃█▄▂ |
+| 15 | <a href="https://github.com/maimounadiallo4"><img src="https://avatars.githubusercontent.com/u/172182026?s=48" width="24" height="24" alt=""></a> [maimounadiallo4](https://github.com/maimounadiallo4)<br><sub>Maïmouna DIALLO</sub> | **2 <sub>1.1%</sub>** | █▅▃▅▄▃▄▇▅▆▆▂ |
 
 </details>
 

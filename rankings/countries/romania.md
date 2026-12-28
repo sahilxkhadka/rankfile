@@ -2,7 +2,7 @@
 
 250 ranked out of 42,908 developers who list Romania on GitHub. Entry needs about 92 followers. Updated 2026-12-28.
 
-23 of the 24 people checked so far published commits co-authored with Claude in the past year.
+23 of the 25 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/alexgrozav"><img src="https://avatars.githubusercontent.com/u/6179477?s=48" width="24" height="24" alt=""></a> [alexgrozav](https://github.com/alexgrozav)<br><sub>Alex Grozav</sub> | **835** | 4,208 | 5,905 | 22 | +50% | 187 | 190 | unclear | ▁▂▂▂▂▂▃▂▂▃█▆ |
 | 13 | <a href="https://github.com/danielgafni"><img src="https://avatars.githubusercontent.com/u/49863538?s=48" width="24" height="24" alt=""></a> [danielgafni](https://github.com/danielgafni)<br><sub>Daniel Gafni</sub> | **823** | 2,079 | 8,827 | 49 | +20% | 106 | 147 | 7 <sub>0.8%</sub> | ▂▃▂▂▃▂▂▃▇▃█▃ |
 | 14 | <a href="https://github.com/DavidHDev"><img src="https://avatars.githubusercontent.com/u/48634587?s=48" width="24" height="24" alt=""></a> [DavidHDev](https://github.com/DavidHDev)<br><sub>David</sub> | **817** | 1,075 | 2,042 | 14 | -20% | 108 | 3,365 | 20 <sub>0.4%</sub> | ▅▃▂▂▃▃▄▄█▂▄▆ |
-| 15 | <a href="https://github.com/Franklindot04"><img src="https://avatars.githubusercontent.com/u/244808567?s=48" width="24" height="24" alt=""></a> [Franklindot04](https://github.com/Franklindot04)<br><sub>Ajero Franklin</sub> | **813** | 3,234 | 6,187 | 123 | +56% | 5 | 132 | · | ▁▂▁▂▁▃▂▃▃▄█▄ |
+| 15 | <a href="https://github.com/Franklindot04"><img src="https://avatars.githubusercontent.com/u/244808567?s=48" width="24" height="24" alt=""></a> [Franklindot04](https://github.com/Franklindot04)<br><sub>Ajero Franklin</sub> | **813** | 3,234 | 6,187 | 123 | +56% | 5 | 132 | 0 | ▁▂▁▂▁▃▂▃▃▄█▄ |
 | 16 | <a href="https://github.com/ilg-ul"><img src="https://avatars.githubusercontent.com/u/362732?s=48" width="24" height="24" alt=""></a> [ilg-ul](https://github.com/ilg-ul)<br><sub>Liviu Grigore Ionescu</sub> | **813** | 5,643 | 5,643 | 2 | +48% | 1 | 401 | 1,280 <sub>26.1%</sub> | ▃▄▃▄▃▃▄▃▅▆██ |
 | 17 | <a href="https://github.com/vladfrangu"><img src="https://avatars.githubusercontent.com/u/17960496?s=48" width="24" height="24" alt=""></a> [vladfrangu](https://github.com/vladfrangu)<br><sub>Vlad Frangu</sub> | **806** | 915 | 2,128 | 20 | +28% | 447 | 468 | 4 <sub>1.6%</sub> | ▂▂▂▂▂▁▂▃▃▂▃█ |
 | 18 | <a href="https://github.com/craciunoiuc"><img src="https://avatars.githubusercontent.com/u/46280801?s=48" width="24" height="24" alt=""></a> [craciunoiuc](https://github.com/craciunoiuc)<br><sub>Cezar Craciunoiu</sub> | **803** | 2,111 | 5,781 | 0 | +11% | 809 | 99 | · | ▂▃▄▄▄▃▄▅▅▇█▄ |

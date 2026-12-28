@@ -2,7 +2,7 @@
 
 250 ranked out of 11,140 developers who list Uganda on GitHub. Entry needs about 40 followers. Updated 2026-12-28.
 
-9 of the 23 people checked so far published commits co-authored with Claude in the past year.
+10 of the 24 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/ma-za-kpe"><img src="https://avatars.githubusercontent.com/u/28810111?s=48" width="24" height="24" alt=""></a> [ma-za-kpe](https://github.com/ma-za-kpe)<br><sub>Maku Mazakpe</sub> | **757** | 1,249 | 6,031 | 29 | +93% | 25 | 60 | 188 <sub>27.9%</sub> | ▂▁▁▂▃▄▃▂▃▆█▅ |
 | 12 | <a href="https://github.com/mozzy11"><img src="https://avatars.githubusercontent.com/u/29783151?s=48" width="24" height="24" alt=""></a> [mozzy11](https://github.com/mozzy11)<br><sub>Mutesasira Moses</sub> | **750** | 3,152 | 3,152 | 15 | +108% | 934 | 103 | 189 <sub>11.6%</sub> | ▁▂▂▂▂▂▃▂▃▃█▇ |
 | 13 | <a href="https://github.com/KubanjaElijahEldred"><img src="https://avatars.githubusercontent.com/u/185238919?s=48" width="24" height="24" alt=""></a> [KubanjaElijahEldred](https://github.com/KubanjaElijahEldred)<br><sub>KUBANJA ELIJAH ELDRED</sub> | **740** | 754 | 5,287 | 4 | -22% | 1 | 322 | 0 | ▁▂▂▁▂▂█▃▃▅▃▁ |
-| 14 | <a href="https://github.com/allannuwamanya"><img src="https://avatars.githubusercontent.com/u/262063102?s=48" width="24" height="24" alt=""></a> [allannuwamanya](https://github.com/allannuwamanya)<br><sub>Allan Nuwamanya</sub> | **734** | 2,311 | 6,885 | 0 | -32% | 2 | 54 | · | ▄▆▅█▁▂▄▄▇▆▅▁ |
+| 14 | <a href="https://github.com/allannuwamanya"><img src="https://avatars.githubusercontent.com/u/262063102?s=48" width="24" height="24" alt=""></a> [allannuwamanya](https://github.com/allannuwamanya)<br><sub>Allan Nuwamanya</sub> | **734** | 2,311 | 6,885 | 0 | -32% | 2 | 54 | 240 <sub>13.8%</sub> | ▄▆▅█▁▂▄▄▇▆▅▁ |
 | 15 | <a href="https://github.com/HassanBahati"><img src="https://avatars.githubusercontent.com/u/65954740?s=48" width="24" height="24" alt=""></a> [HassanBahati](https://github.com/HassanBahati)<br><sub>Hassan Bahati</sub> | **722** | 756 | 1,322 | 3 | -15% | 78 | 158 | 0 | ▄█▅▇▅▅▅▇▅▆▄▄ |
 | 16 | <a href="https://github.com/pirupius"><img src="https://avatars.githubusercontent.com/u/15266028?s=48" width="24" height="24" alt=""></a> [pirupius](https://github.com/pirupius)<br><sub>Pius Rubangakene</sub> | **718** | 603 | 3,905 | 2 | -16% | 84 | 48 | · | ▂▄▃▃▃▅▅██▆▇█ |
 | 17 | <a href="https://github.com/codebender828"><img src="https://avatars.githubusercontent.com/u/21237954?s=48" width="24" height="24" alt=""></a> [codebender828](https://github.com/codebender828)<br><sub>Jonathan Bakebwa</sub> | **706** | 172 | 6,144 | 10 | +6% | 56 | 591 | 0 | ▂▃▄▇▆▇▅▄▄█▃▃ |
@@ -332,14 +332,15 @@
 | # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/MUKE-coder"><img src="https://avatars.githubusercontent.com/u/64189841?s=48" width="24" height="24" alt=""></a> [MUKE-coder](https://github.com/MUKE-coder)<br><sub>MUKE JOHNBAPTIST</sub> | **454 <sub>10.8%</sub>** | ▂▄▆▆▇▇▇▆▇▅█▅ |
-| 2 | <a href="https://github.com/mozzy11"><img src="https://avatars.githubusercontent.com/u/29783151?s=48" width="24" height="24" alt=""></a> [mozzy11](https://github.com/mozzy11)<br><sub>Mutesasira Moses</sub> | **189 <sub>11.6%</sub>** | ▁▂▂▂▂▂▃▂▃▃█▇ |
-| 3 | <a href="https://github.com/ma-za-kpe"><img src="https://avatars.githubusercontent.com/u/28810111?s=48" width="24" height="24" alt=""></a> [ma-za-kpe](https://github.com/ma-za-kpe)<br><sub>Maku Mazakpe</sub> | **188 <sub>27.9%</sub>** | ▂▁▁▂▃▄▃▂▃▆█▅ |
-| 4 | <a href="https://github.com/Hussseinkizz"><img src="https://avatars.githubusercontent.com/u/59565430?s=48" width="24" height="24" alt=""></a> [Hussseinkizz](https://github.com/Hussseinkizz)<br><sub>Hussein Kizz ★</sub> | **132 <sub>14.1%</sub>** | ▂▃▃▃▃█▆▃▇▅▆▄ |
-| 5 | <a href="https://github.com/jabahum"><img src="https://avatars.githubusercontent.com/u/24471994?s=48" width="24" height="24" alt=""></a> [jabahum](https://github.com/jabahum)<br><sub>Jabar Jeremy</sub> | **127 <sub>6.8%</sub>** | ▂▂▂▁▁▂▂▂▃▂█▆ |
-| 6 | <a href="https://github.com/judeotine"><img src="https://avatars.githubusercontent.com/u/75664161?s=48" width="24" height="24" alt=""></a> [judeotine](https://github.com/judeotine)<br><sub>Judeotine</sub> | **74 <sub>10.3%</sub>** | ▂▇▁▃▃▂▂▄▆▆█▇ |
-| 7 | <a href="https://github.com/shawal-mbalire"><img src="https://avatars.githubusercontent.com/u/99623436?s=48" width="24" height="24" alt=""></a> [shawal-mbalire](https://github.com/shawal-mbalire)<br><sub>Shawal Mbalire</sub> | **63 <sub>9.3%</sub>** | ▂▄▅█▂▃▂▃█▄▅▇ |
-| 8 | <a href="https://github.com/mherman22"><img src="https://avatars.githubusercontent.com/u/47120265?s=48" width="24" height="24" alt=""></a> [mherman22](https://github.com/mherman22)<br><sub>Herman Muhereza</sub> | **39 <sub>4.9%</sub>** | ▁▁▃▃▁▄▂▃▅█▇▂ |
-| 9 | <a href="https://github.com/danielmarv"><img src="https://avatars.githubusercontent.com/u/103020028?s=48" width="24" height="24" alt=""></a> [danielmarv](https://github.com/danielmarv)<br><sub>Daniel Ntege</sub> | **31 <sub>2.5%</sub>** | ▁▂▂▂▂▂▂▂▃▂▄█ |
+| 2 | <a href="https://github.com/allannuwamanya"><img src="https://avatars.githubusercontent.com/u/262063102?s=48" width="24" height="24" alt=""></a> [allannuwamanya](https://github.com/allannuwamanya)<br><sub>Allan Nuwamanya</sub> | **240 <sub>13.8%</sub>** | ▄▆▅█▁▂▄▄▇▆▅▁ |
+| 3 | <a href="https://github.com/mozzy11"><img src="https://avatars.githubusercontent.com/u/29783151?s=48" width="24" height="24" alt=""></a> [mozzy11](https://github.com/mozzy11)<br><sub>Mutesasira Moses</sub> | **189 <sub>11.6%</sub>** | ▁▂▂▂▂▂▃▂▃▃█▇ |
+| 4 | <a href="https://github.com/ma-za-kpe"><img src="https://avatars.githubusercontent.com/u/28810111?s=48" width="24" height="24" alt=""></a> [ma-za-kpe](https://github.com/ma-za-kpe)<br><sub>Maku Mazakpe</sub> | **188 <sub>27.9%</sub>** | ▂▁▁▂▃▄▃▂▃▆█▅ |
+| 5 | <a href="https://github.com/Hussseinkizz"><img src="https://avatars.githubusercontent.com/u/59565430?s=48" width="24" height="24" alt=""></a> [Hussseinkizz](https://github.com/Hussseinkizz)<br><sub>Hussein Kizz ★</sub> | **132 <sub>14.1%</sub>** | ▂▃▃▃▃█▆▃▇▅▆▄ |
+| 6 | <a href="https://github.com/jabahum"><img src="https://avatars.githubusercontent.com/u/24471994?s=48" width="24" height="24" alt=""></a> [jabahum](https://github.com/jabahum)<br><sub>Jabar Jeremy</sub> | **127 <sub>6.8%</sub>** | ▂▂▂▁▁▂▂▂▃▂█▆ |
+| 7 | <a href="https://github.com/judeotine"><img src="https://avatars.githubusercontent.com/u/75664161?s=48" width="24" height="24" alt=""></a> [judeotine](https://github.com/judeotine)<br><sub>Judeotine</sub> | **74 <sub>10.3%</sub>** | ▂▇▁▃▃▂▂▄▆▆█▇ |
+| 8 | <a href="https://github.com/shawal-mbalire"><img src="https://avatars.githubusercontent.com/u/99623436?s=48" width="24" height="24" alt=""></a> [shawal-mbalire](https://github.com/shawal-mbalire)<br><sub>Shawal Mbalire</sub> | **63 <sub>9.3%</sub>** | ▂▄▅█▂▃▂▃█▄▅▇ |
+| 9 | <a href="https://github.com/mherman22"><img src="https://avatars.githubusercontent.com/u/47120265?s=48" width="24" height="24" alt=""></a> [mherman22](https://github.com/mherman22)<br><sub>Herman Muhereza</sub> | **39 <sub>4.9%</sub>** | ▁▁▃▃▁▄▂▃▅█▇▂ |
+| 10 | <a href="https://github.com/danielmarv"><img src="https://avatars.githubusercontent.com/u/103020028?s=48" width="24" height="24" alt=""></a> [danielmarv](https://github.com/danielmarv)<br><sub>Daniel Ntege</sub> | **31 <sub>2.5%</sub>** | ▁▂▂▂▂▂▂▂▃▂▄█ |
 
 </details>
 

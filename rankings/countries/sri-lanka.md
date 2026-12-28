@@ -2,7 +2,7 @@
 
 250 ranked out of 39,716 developers who list Sri Lanka on GitHub. Entry needs about 102 followers. Updated 2026-12-28.
 
-14 of the 20 people checked so far published commits co-authored with Claude in the past year.
+14 of the 22 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,8 +20,8 @@
 | 10 | <a href="https://github.com/Dinil-Thilakarathne"><img src="https://avatars.githubusercontent.com/u/126305123?s=48" width="24" height="24" alt=""></a> [Dinil-Thilakarathne](https://github.com/Dinil-Thilakarathne)<br><sub>Dinil Thilakarathne</sub> | **773** | 795 | 2,680 | 8 | +20% | 9 | 946 | 100 <sub>14.3%</sub> | ▄▄▂▃▂▅▄▂▃▂█▇ |
 | 11 | <a href="https://github.com/arunoda"><img src="https://avatars.githubusercontent.com/u/50838?s=48" width="24" height="24" alt=""></a> [arunoda](https://github.com/arunoda)<br><sub>Arunoda Susiripala</sub> | **763** | 3,715 | 5,952 | 37 | +64% | 0 | 2,625 | 558 <sub>18.3%</sub> | ▃▄▃▃▂▄▂▄▄▅▆█ |
 | 12 | <a href="https://github.com/ivantha"><img src="https://avatars.githubusercontent.com/u/14804283?s=48" width="24" height="24" alt=""></a> [ivantha](https://github.com/ivantha)<br><sub>Oshan Mudannayake</sub> | **763** | 1,297 | 28,950 | 107 | +8% | 211 | 195 | 151 <sub>19.5%</sub> | ▁▁▁▂▁▁▁▂▄▆█▃ |
-| 13 | <a href="https://github.com/lahiruudayakumara"><img src="https://avatars.githubusercontent.com/u/79270918?s=48" width="24" height="24" alt=""></a> [lahiruudayakumara](https://github.com/lahiruudayakumara)<br><sub>LAHIRU UDAYAKUMARA</sub> | **759** | 1,122 | 7,555 | 365+ | -0% | 58 | 132 | · | ▅▅▅▄▅▆██▇█▇▅ |
-| 14 | <a href="https://github.com/SuhasDissa"><img src="https://avatars.githubusercontent.com/u/64766434?s=48" width="24" height="24" alt=""></a> [SuhasDissa](https://github.com/SuhasDissa)<br><sub>Suhas Dissanayake</sub> | **759** | 3,327 | 4,880 | 12 | +18% | 1 | 156 | · | ▂▂▂▄▃▅▃▄▅▅▆█ |
+| 13 | <a href="https://github.com/lahiruudayakumara"><img src="https://avatars.githubusercontent.com/u/79270918?s=48" width="24" height="24" alt=""></a> [lahiruudayakumara](https://github.com/lahiruudayakumara)<br><sub>LAHIRU UDAYAKUMARA</sub> | **759** | 1,122 | 7,555 | 365+ | -0% | 58 | 132 | 0 | ▅▅▅▄▅▆██▇█▇▅ |
+| 14 | <a href="https://github.com/SuhasDissa"><img src="https://avatars.githubusercontent.com/u/64766434?s=48" width="24" height="24" alt=""></a> [SuhasDissa](https://github.com/SuhasDissa)<br><sub>Suhas Dissanayake</sub> | **759** | 3,327 | 4,880 | 12 | +18% | 1 | 156 | 0 | ▂▂▂▄▃▅▃▄▅▅▆█ |
 | 15 | <a href="https://github.com/shenald-dev"><img src="https://avatars.githubusercontent.com/u/245350826?s=48" width="24" height="24" alt=""></a> [shenald-dev](https://github.com/shenald-dev)<br><sub>Shenal Diluksha</sub> | **755** | 6,082 | 6,082 | 67 | +960% | 0 | 745 | 0 | ▁▁▂▄█▃▁▁▁▂▂▁ |
 | 16 | <a href="https://github.com/nuuuwan"><img src="https://avatars.githubusercontent.com/u/1114457?s=48" width="24" height="24" alt=""></a> [nuuuwan](https://github.com/nuuuwan)<br><sub>Nuwan I. Senaratna</sub> | **754** | 117,787 | 117,787 | 365+ | 0% | 4 | 302 | 0 | ██▆▇▅▅▅▅▇▅▆▄ |
 | 17 | <a href="https://github.com/sahithyandev"><img src="https://avatars.githubusercontent.com/u/29434759?s=48" width="24" height="24" alt=""></a> [sahithyandev](https://github.com/sahithyandev)<br><sub>Sahithyan Kandathasan</sub> | **754** | 2,224 | 4,973 | 6 | -18% | 13 | 151 | · | ▂▆▄▄▄█▄▅▇▆▄▂ |

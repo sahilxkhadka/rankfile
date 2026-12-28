@@ -2,7 +2,7 @@
 
 250 ranked out of 8,318 developers who list Tanzania on GitHub. Entry needs about 33 followers. Updated 2026-12-28.
 
-11 of the 22 people checked so far published commits co-authored with Claude in the past year.
+11 of the 24 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,9 +20,9 @@
 | 10 | <a href="https://github.com/alobit21"><img src="https://avatars.githubusercontent.com/u/142274009?s=48" width="24" height="24" alt=""></a> [alobit21](https://github.com/alobit21)<br><sub>Aloyce Mtavangu</sub> | **680** | 7,192 | 10,895 | 25 | -2% | 0 | 37 | 0 | ▁▁▅▅▅▆▅▅▆█▆▄ |
 | 11 | <a href="https://github.com/KaReeeeeeeeEM"><img src="https://avatars.githubusercontent.com/u/129178005?s=48" width="24" height="24" alt=""></a> [KaReeeeeeeeEM](https://github.com/KaReeeeeeeeEM)<br><sub>&#95;running&#95;program</sub> | **679** | 567 | 130,669 | 1 | -34% | 0 | 41 | 3 <sub>0.7%</sub> | ▆▆█▇▆▆▅▂▂▂▁▁ |
 | 12 | <a href="https://github.com/ronaldchaula"><img src="https://avatars.githubusercontent.com/u/97618088?s=48" width="24" height="24" alt=""></a> [ronaldchaula](https://github.com/ronaldchaula)<br><sub>RONALD HENRY CHAULA</sub> | **677** | 515 | 7,120 | 1 | -10% | 42 | 46 | 2 <sub>0.5%</sub> | ▂▅▃▄▅▆▅███▄▅ |
-| 13 | <a href="https://github.com/bcmmbaga"><img src="https://avatars.githubusercontent.com/u/8535888?s=48" width="24" height="24" alt=""></a> [bcmmbaga](https://github.com/bcmmbaga)<br><sub>Bethuel Mmbaga</sub> | **676** | 412 | 941 | 0 | -10% | 166 | 47 | · | ▅▇▅█▄▇▇▅██▆▃ |
+| 13 | <a href="https://github.com/bcmmbaga"><img src="https://avatars.githubusercontent.com/u/8535888?s=48" width="24" height="24" alt=""></a> [bcmmbaga](https://github.com/bcmmbaga)<br><sub>Bethuel Mmbaga</sub> | **676** | 412 | 941 | 0 | -10% | 166 | 47 | 0 | ▅▇▅█▄▇▇▅██▆▃ |
 | 14 | <a href="https://github.com/nnkogift"><img src="https://avatars.githubusercontent.com/u/30342309?s=48" width="24" height="24" alt=""></a> [nnkogift](https://github.com/nnkogift)<br><sub>Gift Nnko</sub> | **675** | 423 | 2,385 | 0 | -43% | 9 | 82 | 57 <sub>19.3%</sub> | ▃▃▃█▄▄▅▄▄▃▂▂ |
-| 15 | <a href="https://github.com/abdulqadirmsingi"><img src="https://avatars.githubusercontent.com/u/133521025?s=48" width="24" height="24" alt=""></a> [abdulqadirmsingi](https://github.com/abdulqadirmsingi)<br><sub>Abdulqadir Mohammed</sub> | **672** | 716 | 11,687 | 1 | -2% | 0 | 37 | · | ▄▇▅██▇▄▇▇▅█▆ |
+| 15 | <a href="https://github.com/abdulqadirmsingi"><img src="https://avatars.githubusercontent.com/u/133521025?s=48" width="24" height="24" alt=""></a> [abdulqadirmsingi](https://github.com/abdulqadirmsingi)<br><sub>Abdulqadir Mohammed</sub> | **672** | 716 | 11,687 | 1 | -2% | 0 | 37 | 0 | ▄▇▅██▇▄▇▇▅█▆ |
 | 16 | <a href="https://github.com/neicore"><img src="https://avatars.githubusercontent.com/u/28825727?s=48" width="24" height="24" alt=""></a> [neicore](https://github.com/neicore) | **671** | 503 | 3,430 | 0 | +6% | 9 | 143 | 0 | ▁▃▃▃▂▃▂▂▃▂█▁ |
 | 17 | <a href="https://github.com/Bulalu"><img src="https://avatars.githubusercontent.com/u/71330824?s=48" width="24" height="24" alt=""></a> [Bulalu](https://github.com/Bulalu) | **670** | 377 | 8,218 | 0 | -33% | 0 | 43 | · | ▄▅▃▅▅▃▆█▄▆▂▂ |
 | 18 | <a href="https://github.com/nassdaq"><img src="https://avatars.githubusercontent.com/u/130301357?s=48" width="24" height="24" alt=""></a> [nassdaq](https://github.com/nassdaq)<br><sub>Suleiman Nassdaq</sub> | **654** | 681 | 6,893 | 5 | -10% | 2 | 197 | 125 <sub>19%</sub> | ▃▇▆██▇▆▇█▇▇▂ |

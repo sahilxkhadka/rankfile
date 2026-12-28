@@ -2,7 +2,7 @@
 
 250 ranked out of 633 developers who list Turkmenistan on GitHub. Entry needs about 4 followers. Updated 2026-12-28.
 
-11 of the 19 people checked so far published commits co-authored with Claude in the past year.
+11 of the 21 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,8 +20,8 @@
 | 10 | <a href="https://github.com/bridgecoresystems-cmd"><img src="https://avatars.githubusercontent.com/u/236211990?s=48" width="24" height="24" alt=""></a> [bridgecoresystems-cmd](https://github.com/bridgecoresystems-cmd)<br><sub>BridgeCore SYSTEMS</sub> | **532** | 88 | 3,970 | 190 | -15% | 0 | 118 | 64 <sub>66%</sub> | ▁▁▁▂▃▄█▄▄▄▅▂ |
 | 11 | <a href="https://github.com/agamyratchariyev"><img src="https://avatars.githubusercontent.com/u/65080855?s=48" width="24" height="24" alt=""></a> [agamyratchariyev](https://github.com/agamyratchariyev)<br><sub>Agamyrat</sub> | **531** | 111 | 825 | 0 | -2% | 0 | 50 | 34 <sub>33.3%</sub> | ▄█▄▆▄▅▄▄▇▄▅▃ |
 | 12 | <a href="https://github.com/berdimyradov"><img src="https://avatars.githubusercontent.com/u/11317096?s=48" width="24" height="24" alt=""></a> [berdimyradov](https://github.com/berdimyradov)<br><sub>Berdimyradov Kerim</sub> | **530** | 229 | 1,457 | 0 | -48% | 0 | 24 | 0 | ▆█▇▄▃▄▃▂▁▁▃▁ |
-| 13 | <a href="https://github.com/Jemsit0300"><img src="https://avatars.githubusercontent.com/u/214248884?s=48" width="24" height="24" alt=""></a> [Jemsit0300](https://github.com/Jemsit0300)<br><sub>Jemşit BAHADUROW</sub> | **528** | 259 | 2,315 | 36 | +107% | 0 | 9 | · | ▁▁█▇▆▃▂▂▃▂▅█ |
-| 14 | <a href="https://github.com/yusup-rd"><img src="https://avatars.githubusercontent.com/u/71926209?s=48" width="24" height="24" alt=""></a> [yusup-rd](https://github.com/yusup-rd)<br><sub>Yusup</sub> | **528** | 1,209 | 1,362 | 0 | +90% | 0 | 7 | · | ▃▃▁▁▁▂▁▁█▄▇▃ |
+| 13 | <a href="https://github.com/Jemsit0300"><img src="https://avatars.githubusercontent.com/u/214248884?s=48" width="24" height="24" alt=""></a> [Jemsit0300](https://github.com/Jemsit0300)<br><sub>Jemşit BAHADUROW</sub> | **528** | 259 | 2,315 | 36 | +107% | 0 | 9 | 0 | ▁▁█▇▆▃▂▂▃▂▅█ |
+| 14 | <a href="https://github.com/yusup-rd"><img src="https://avatars.githubusercontent.com/u/71926209?s=48" width="24" height="24" alt=""></a> [yusup-rd](https://github.com/yusup-rd)<br><sub>Yusup</sub> | **528** | 1,209 | 1,362 | 0 | +90% | 0 | 7 | 0 | ▃▃▁▁▁▂▁▁█▄▇▃ |
 | 15 | <a href="https://github.com/orazchollaev"><img src="https://avatars.githubusercontent.com/u/163140593?s=48" width="24" height="24" alt=""></a> [orazchollaev](https://github.com/orazchollaev)<br><sub>Oraznyýaz Çollaýew</sub> | **527** | 1,198 | 1,258 | 1 | +221% | 0 | 115 | 492 <sub>17.4%</sub> | ▁▂▂▂▁▁▁▁▆▄█▅ |
 | 16 | <a href="https://github.com/bruno-keiko"><img src="https://avatars.githubusercontent.com/u/93909709?s=48" width="24" height="24" alt=""></a> [bruno-keiko](https://github.com/bruno-keiko)<br><sub>Bruno</sub> | **519** | 33 | 9,127 | 16 | 0% | 2 | 17 | 0 | ▂▃▃▃▃▄▄▆▅▆█▇ |
 | 17 | <a href="https://github.com/noxur05"><img src="https://avatars.githubusercontent.com/u/149511416?s=48" width="24" height="24" alt=""></a> [noxur05](https://github.com/noxur05)<br><sub>Bagtyyar Rejepov</sub> | **516** | 193 | 4,365 | 31 | -20% | 0 | 21 | 0 | ▄▅▄█▅▇▅▅▅▄▄▃ |

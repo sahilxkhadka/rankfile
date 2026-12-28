@@ -2,7 +2,7 @@
 
 250 ranked out of 10,806 developers who list Slovakia on GitHub. Entry needs about 37 followers. Updated 2026-12-28.
 
-10 of the 20 people checked so far published commits co-authored with Claude in the past year.
+12 of the 22 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,9 +20,9 @@
 | 10 | <a href="https://github.com/zdila"><img src="https://avatars.githubusercontent.com/u/636095?s=48" width="24" height="24" alt=""></a> [zdila](https://github.com/zdila)<br><sub>Martin Ždila</sub> | **762** | 4,018 | 4,942 | 19 | +7% | 5 | 41 | 2,790 <sub>77%</sub> | ▃▄▃▃▃█▅▇█▅█▅ |
 | 11 | <a href="https://github.com/reneklacan"><img src="https://avatars.githubusercontent.com/u/1935686?s=48" width="24" height="24" alt=""></a> [reneklacan](https://github.com/reneklacan)<br><sub>René Klačan</sub> | **758** | 996 | 11,350 | 31 | -13% | 13 | 117 | 0 | ▂▅▃▇▅▆▅▄▆█▃█ |
 | 12 | <a href="https://github.com/zaggino"><img src="https://avatars.githubusercontent.com/u/1067319?s=48" width="24" height="24" alt=""></a> [zaggino](https://github.com/zaggino)<br><sub>Martin Zagora</sub> | **757** | 688 | 10,160 | 36 | 0% | 1 | 122 | 0 | ▁▃▃▂▄▅▄▃▄▅▇█ |
-| 13 | <a href="https://github.com/bkontur"><img src="https://avatars.githubusercontent.com/u/8159517?s=48" width="24" height="24" alt=""></a> [bkontur](https://github.com/bkontur)<br><sub>Branislav Kontur</sub> | **756** | 1,887 | 2,025 | 2 | -1% | 875 | 38 | · | ▃▆▄▆▇█▆▃▆▃█▅ |
+| 13 | <a href="https://github.com/bkontur"><img src="https://avatars.githubusercontent.com/u/8159517?s=48" width="24" height="24" alt=""></a> [bkontur](https://github.com/bkontur)<br><sub>Branislav Kontur</sub> | **756** | 1,887 | 2,025 | 2 | -1% | 875 | 38 | 18 <sub>7.9%</sub> | ▃▆▄▆▇█▆▃▆▃█▅ |
 | 14 | <a href="https://github.com/deathbeam"><img src="https://avatars.githubusercontent.com/u/5115805?s=48" width="24" height="24" alt=""></a> [deathbeam](https://github.com/deathbeam)<br><sub>Tomas Slusny</sub> | **755** | 2,125 | 3,900 | 287 | -10% | 10 | 153 | 0 | ▅▃▂▇█▄▄▅▇▅▅▄ |
-| 15 | <a href="https://github.com/Sibyx"><img src="https://avatars.githubusercontent.com/u/2022531?s=48" width="24" height="24" alt=""></a> [Sibyx](https://github.com/Sibyx)<br><sub>Jakub Dubec</sub> | **754** | 1,008 | 4,575 | 1 | +5% | 5 | 46 | · | ▂▃▂▅▄▃▃▃▄▃█▂ |
+| 15 | <a href="https://github.com/Sibyx"><img src="https://avatars.githubusercontent.com/u/2022531?s=48" width="24" height="24" alt=""></a> [Sibyx](https://github.com/Sibyx)<br><sub>Jakub Dubec</sub> | **754** | 1,008 | 4,575 | 1 | +5% | 5 | 46 | 19 <sub>3.8%</sub> | ▂▃▂▅▄▃▃▃▄▃█▂ |
 | 16 | <a href="https://github.com/michaltakac"><img src="https://avatars.githubusercontent.com/u/6513576?s=48" width="24" height="24" alt=""></a> [michaltakac](https://github.com/michaltakac)<br><sub>Michal Takac</sub> | **746** | 1,458 | 17,854 | 89 | +74% | 0 | 99 | 279 <sub>22.1%</sub> | ▁▁▁▁▁▁▁▁▂▄██ |
 | 17 | <a href="https://github.com/xseman"><img src="https://avatars.githubusercontent.com/u/9111485?s=48" width="24" height="24" alt=""></a> [xseman](https://github.com/xseman)<br><sub>Filip Seman</sub> | **745** | 1,990 | 4,501 | 71 | +161% | 15 | 52 | · | ▁▁▁▂▁▁▁▁▃▄▅█ |
 | 18 | <a href="https://github.com/Burgyn"><img src="https://avatars.githubusercontent.com/u/5930822?s=48" width="24" height="24" alt=""></a> [Burgyn](https://github.com/Burgyn)<br><sub>Miňo Martiniak</sub> | **743** | 3,597 | 7,943 | 0 | +3% | 13 | 49 | · | ▁▁▁▁▁▁▂▂▆█▆▁ |
@@ -337,10 +337,12 @@
 | 4 | <a href="https://github.com/michaltakac"><img src="https://avatars.githubusercontent.com/u/6513576?s=48" width="24" height="24" alt=""></a> [michaltakac](https://github.com/michaltakac)<br><sub>Michal Takac</sub> | **279 <sub>22.1%</sub>** | ▁▁▁▁▁▁▁▁▂▄██ |
 | 5 | <a href="https://github.com/tkislan"><img src="https://avatars.githubusercontent.com/u/5370798?s=48" width="24" height="24" alt=""></a> [tkislan](https://github.com/tkislan)<br><sub>Tomas Kislan</sub> | **162 <sub>33.3%</sub>** | ▃▃▃▃▃▄▄▃▄▇▇█ |
 | 6 | <a href="https://github.com/jozefizso"><img src="https://avatars.githubusercontent.com/u/287778?s=48" width="24" height="24" alt=""></a> [jozefizso](https://github.com/jozefizso)<br><sub>Jozef Izso</sub> | **57 <sub>5.8%</sub>** | ▃▄▃▅▃▂▃▂▆▇█▃ |
-| 7 | <a href="https://github.com/ChmaraX"><img src="https://avatars.githubusercontent.com/u/32128755?s=48" width="24" height="24" alt=""></a> [ChmaraX](https://github.com/ChmaraX)<br><sub>Adam Chmara</sub> | **13 <sub>0.6%</sub>** | ▂▃▃▄▅▃▆▆▇▅█▃ |
-| 8 | <a href="https://github.com/mrshu"><img src="https://avatars.githubusercontent.com/u/461491?s=48" width="24" height="24" alt=""></a> [mrshu](https://github.com/mrshu)<br><sub>Marek Šuppa</sub> | **6 <sub>0.1%</sub>** | ▂▂▃▄▂▃▄▃█▇▅▃ |
-| 9 | <a href="https://github.com/lalinsky"><img src="https://avatars.githubusercontent.com/u/220839?s=48" width="24" height="24" alt=""></a> [lalinsky](https://github.com/lalinsky)<br><sub>Lukáš Lalinský</sub> | **4 <sub>0.1%</sub>** | ▄▅▁▂▂█▇▆▅▆█▃ |
-| 10 | <a href="https://github.com/samuelpatro"><img src="https://avatars.githubusercontent.com/u/3110002?s=48" width="24" height="24" alt=""></a> [samuelpatro](https://github.com/samuelpatro)<br><sub>Samuel</sub> | **1 <sub>0.2%</sub>** | ▁▁▂▂▂▃▃▄▃▅█▅ |
+| 7 | <a href="https://github.com/Sibyx"><img src="https://avatars.githubusercontent.com/u/2022531?s=48" width="24" height="24" alt=""></a> [Sibyx](https://github.com/Sibyx)<br><sub>Jakub Dubec</sub> | **19 <sub>3.8%</sub>** | ▂▃▂▅▄▃▃▃▄▃█▂ |
+| 8 | <a href="https://github.com/bkontur"><img src="https://avatars.githubusercontent.com/u/8159517?s=48" width="24" height="24" alt=""></a> [bkontur](https://github.com/bkontur)<br><sub>Branislav Kontur</sub> | **18 <sub>7.9%</sub>** | ▃▆▄▆▇█▆▃▆▃█▅ |
+| 9 | <a href="https://github.com/ChmaraX"><img src="https://avatars.githubusercontent.com/u/32128755?s=48" width="24" height="24" alt=""></a> [ChmaraX](https://github.com/ChmaraX)<br><sub>Adam Chmara</sub> | **13 <sub>0.6%</sub>** | ▂▃▃▄▅▃▆▆▇▅█▃ |
+| 10 | <a href="https://github.com/mrshu"><img src="https://avatars.githubusercontent.com/u/461491?s=48" width="24" height="24" alt=""></a> [mrshu](https://github.com/mrshu)<br><sub>Marek Šuppa</sub> | **6 <sub>0.1%</sub>** | ▂▂▃▄▂▃▄▃█▇▅▃ |
+| 11 | <a href="https://github.com/lalinsky"><img src="https://avatars.githubusercontent.com/u/220839?s=48" width="24" height="24" alt=""></a> [lalinsky](https://github.com/lalinsky)<br><sub>Lukáš Lalinský</sub> | **4 <sub>0.1%</sub>** | ▄▅▁▂▂█▇▆▅▆█▃ |
+| 12 | <a href="https://github.com/samuelpatro"><img src="https://avatars.githubusercontent.com/u/3110002?s=48" width="24" height="24" alt=""></a> [samuelpatro](https://github.com/samuelpatro)<br><sub>Samuel</sub> | **1 <sub>0.2%</sub>** | ▁▁▂▂▂▃▃▄▃▅█▅ |
 
 </details>
 

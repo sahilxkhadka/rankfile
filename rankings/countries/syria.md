@@ -2,7 +2,7 @@
 
 250 ranked out of 4,993 developers who list Syria on GitHub. Entry needs about 11 followers. Updated 2026-12-28.
 
-6 of the 20 people checked so far published commits co-authored with Claude in the past year.
+7 of the 21 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/Eng-Hasan-Hajjar"><img src="https://avatars.githubusercontent.com/u/110938732?s=48" width="24" height="24" alt=""></a> [Eng-Hasan-Hajjar](https://github.com/Eng-Hasan-Hajjar)<br><sub>Eng Hasan Hajjar</sub> | **596** | 698 | 698 | 2 | +10% | 1 | 123 | 0 | ▁▂▂▅▄▅▅▃█▇▅▄ |
 | 13 | <a href="https://github.com/ahmed-alnassif"><img src="https://avatars.githubusercontent.com/u/106261231?s=48" width="24" height="24" alt=""></a> [ahmed-alnassif](https://github.com/ahmed-alnassif)<br><sub>Ahmed Al-Nassif</sub> | **595** | 956 | 956 | 0 | -73% | 0 | 142 | 0 | ▂▄▃▂▂▂▂▅█▂▁▁ |
 | 14 | <a href="https://github.com/moh-bash"><img src="https://avatars.githubusercontent.com/u/218136962?s=48" width="24" height="24" alt=""></a> [moh-bash](https://github.com/moh-bash)<br><sub>Mohamad Bashir</sub> | **562** | 550 | 555 | 1 | +66% | 3 | 64 | 0 | ▁▆▃▃▂▃▄▄▇▇█▆ |
-| 15 | <a href="https://github.com/Hakam-aldeen-Kh"><img src="https://avatars.githubusercontent.com/u/129962033?s=48" width="24" height="24" alt=""></a> [Hakam-aldeen-Kh](https://github.com/Hakam-aldeen-Kh)<br><sub>Hakam aldeen Alkhadraa</sub> | **553** | 818 | 1,287 | 1 | +67% | 0 | 11 | · | ▆█▅▄▃▁▂▃▄▅▃▂ |
+| 15 | <a href="https://github.com/Hakam-aldeen-Kh"><img src="https://avatars.githubusercontent.com/u/129962033?s=48" width="24" height="24" alt=""></a> [Hakam-aldeen-Kh](https://github.com/Hakam-aldeen-Kh)<br><sub>Hakam aldeen Alkhadraa</sub> | **553** | 818 | 1,287 | 1 | +67% | 0 | 11 | 16 <sub>2.6%</sub> | ▆█▅▄▃▁▂▃▄▅▃▂ |
 | 16 | <a href="https://github.com/muhammedelsami"><img src="https://avatars.githubusercontent.com/u/69201829?s=48" width="24" height="24" alt=""></a> [muhammedelsami](https://github.com/muhammedelsami)<br><sub>Muhammed Elşami</sub> | **533** | 134 | 2,356 | 0 | +2% | 0 | 101 | 0 | ▃▄▆█▆▆▄▅█▅▇▂ |
 | 17 | <a href="https://github.com/z44d"><img src="https://avatars.githubusercontent.com/u/162994967?s=48" width="24" height="24" alt=""></a> [z44d](https://github.com/z44d)<br><sub>Za¡d</sub> | **504** | 463 | 842 | 0 | +218% | 0 | 53 | 2 <sub>0.5%</sub> | ▅▄▃▂▁▂▁▁▃█▄▂ |
 | 18 | <a href="https://github.com/Mahmoud217TR"><img src="https://avatars.githubusercontent.com/u/54012843?s=48" width="24" height="24" alt=""></a> [Mahmoud217TR](https://github.com/Mahmoud217TR)<br><sub>Mahmoud Mahmoud &#40;Marlo&#41;</sub> | **491** | 74 | 1,598 | 87 | +754% | 0 | 18 | · | ▂▂▃▃▂▂▁▁▁▅▇█ |
@@ -333,10 +333,11 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/AbdulrahmanNahhas"><img src="https://avatars.githubusercontent.com/u/91866837?s=48" width="24" height="24" alt=""></a> [AbdulrahmanNahhas](https://github.com/AbdulrahmanNahhas)<br><sub>Abdulrahman Nahhas</sub> | **149 <sub>14.1%</sub>** | ▁▂▄▃▂▃▆▅▇▇█▅ |
 | 2 | <a href="https://github.com/Mounir-Almzayek"><img src="https://avatars.githubusercontent.com/u/171086291?s=48" width="24" height="24" alt=""></a> [Mounir-Almzayek](https://github.com/Mounir-Almzayek) | **101 <sub>17.7%</sub>** | ▁▁▁▁▂▁▁▁▁▁█▃ |
-| 3 | <a href="https://github.com/abdnh"><img src="https://avatars.githubusercontent.com/u/41397710?s=48" width="24" height="24" alt=""></a> [abdnh](https://github.com/abdnh)<br><sub>Abdo</sub> | **10 <sub>0.3%</sub>** | ▆▄▃▄▇▇▄█▇▆█▂ |
-| 4 | <a href="https://github.com/amurru"><img src="https://avatars.githubusercontent.com/u/680105?s=48" width="24" height="24" alt=""></a> [amurru](https://github.com/amurru)<br><sub>Ammar Zerouk</sub> | **5 <sub>0.5%</sub>** | ▂▄▃▄▄▆▅▃▆▆▄█ |
-| 5 | <a href="https://github.com/SedrAlex"><img src="https://avatars.githubusercontent.com/u/145951659?s=48" width="24" height="24" alt=""></a> [SedrAlex](https://github.com/SedrAlex)<br><sub>Sedra Mhanna</sub> | **3 <sub>1.6%</sub>** | ▁▂▃▄▆█▂▄▂▁▁▂ |
-| 6 | <a href="https://github.com/z44d"><img src="https://avatars.githubusercontent.com/u/162994967?s=48" width="24" height="24" alt=""></a> [z44d](https://github.com/z44d)<br><sub>Za¡d</sub> | **2 <sub>0.5%</sub>** | ▅▄▃▂▁▂▁▁▃█▄▂ |
+| 3 | <a href="https://github.com/Hakam-aldeen-Kh"><img src="https://avatars.githubusercontent.com/u/129962033?s=48" width="24" height="24" alt=""></a> [Hakam-aldeen-Kh](https://github.com/Hakam-aldeen-Kh)<br><sub>Hakam aldeen Alkhadraa</sub> | **16 <sub>2.6%</sub>** | ▆█▅▄▃▁▂▃▄▅▃▂ |
+| 4 | <a href="https://github.com/abdnh"><img src="https://avatars.githubusercontent.com/u/41397710?s=48" width="24" height="24" alt=""></a> [abdnh](https://github.com/abdnh)<br><sub>Abdo</sub> | **10 <sub>0.3%</sub>** | ▆▄▃▄▇▇▄█▇▆█▂ |
+| 5 | <a href="https://github.com/amurru"><img src="https://avatars.githubusercontent.com/u/680105?s=48" width="24" height="24" alt=""></a> [amurru](https://github.com/amurru)<br><sub>Ammar Zerouk</sub> | **5 <sub>0.5%</sub>** | ▂▄▃▄▄▆▅▃▆▆▄█ |
+| 6 | <a href="https://github.com/SedrAlex"><img src="https://avatars.githubusercontent.com/u/145951659?s=48" width="24" height="24" alt=""></a> [SedrAlex](https://github.com/SedrAlex)<br><sub>Sedra Mhanna</sub> | **3 <sub>1.6%</sub>** | ▁▂▃▄▆█▂▄▂▁▁▂ |
+| 7 | <a href="https://github.com/z44d"><img src="https://avatars.githubusercontent.com/u/162994967?s=48" width="24" height="24" alt=""></a> [z44d](https://github.com/z44d)<br><sub>Za¡d</sub> | **2 <sub>0.5%</sub>** | ▅▄▃▂▁▂▁▁▃█▄▂ |
 
 </details>
 

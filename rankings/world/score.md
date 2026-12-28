@@ -2,7 +2,7 @@
 
 **Overall** · [Contributions](contributions.md) · [Total contributions](total.md) · [With Claude](claude.md) · [Streak](streak.md) · [Rising](momentum.md) · [Reviews](reviews.md) · [Followers](followers.md)
 
-Top 100 of 34,535 ranked developers in 150 countries.
+Top 100 of 36,767 ranked developers in 150 countries.
 
 | # | Developer | Country | Score | Year |
 |--:|:--|:--|--:|:--|

@@ -2,7 +2,7 @@
 
 250 ranked out of 3,229 developers who list Somalia on GitHub. Entry needs about 11 followers. Updated 2026-12-28.
 
-11 of the 22 people checked so far published commits co-authored with Claude in the past year.
+11 of the 24 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,8 +21,8 @@
 | 11 | <a href="https://github.com/injineerdaacad"><img src="https://avatars.githubusercontent.com/u/197463939?s=48" width="24" height="24" alt=""></a> [injineerdaacad](https://github.com/injineerdaacad)<br><sub>Eng. Mohamed Ahmed Yusuf &#40;Engineer Honest&#41;</sub> | **591** | 184 | 3,569 | 17 | +68% | 0 | 16 | 2 <sub>2.1%</sub> | ▁▂▂▂▂▂▂▂▂▂▃█ |
 | 12 | <a href="https://github.com/sadaqhassan"><img src="https://avatars.githubusercontent.com/u/190603625?s=48" width="24" height="24" alt=""></a> [sadaqhassan](https://github.com/sadaqhassan)<br><sub>Sadak Hassan Ahmed</sub> | **587** | 362 | 1,932 | 0 | -70% | 0 | 225 | 0 | ▅▇▆▆▅▇▆█▇▄▁▁ |
 | 13 | <a href="https://github.com/mohaaosman"><img src="https://avatars.githubusercontent.com/u/21177710?s=48" width="24" height="24" alt=""></a> [mohaaosman](https://github.com/mohaaosman)<br><sub>Mohamed Osman</sub> | **577** | 92 | 8,160 | 1 | +7% | 0 | 36 | 11 <sub>15.9%</sub> | ▃▃▅█▅▆▄▃▆▇▅▃ |
-| 14 | <a href="https://github.com/guuly05"><img src="https://avatars.githubusercontent.com/u/149082373?s=48" width="24" height="24" alt=""></a> [guuly05](https://github.com/guuly05)<br><sub>Guuleed Maxamuud</sub> | **568** | 897 | 2,617 | 86 | +36% | 1 | 17 | · | ▁▁▁▁▁▂▂▄█▅▇▆ |
-| 15 | <a href="https://github.com/hafsahassan23"><img src="https://avatars.githubusercontent.com/u/121978708?s=48" width="24" height="24" alt=""></a> [hafsahassan23](https://github.com/hafsahassan23)<br><sub>Hafsa Hassan Ahmed</sub> | **567** | 584 | 689 | 365+ | +12% | 0 | 17 | · | ▂▃▂▃▂█▂▂▃▃▃▂ |
+| 14 | <a href="https://github.com/guuly05"><img src="https://avatars.githubusercontent.com/u/149082373?s=48" width="24" height="24" alt=""></a> [guuly05](https://github.com/guuly05)<br><sub>Guuleed Maxamuud</sub> | **568** | 897 | 2,617 | 86 | +36% | 1 | 17 | 0 | ▁▁▁▁▁▂▂▄█▅▇▆ |
+| 15 | <a href="https://github.com/hafsahassan23"><img src="https://avatars.githubusercontent.com/u/121978708?s=48" width="24" height="24" alt=""></a> [hafsahassan23](https://github.com/hafsahassan23)<br><sub>Hafsa Hassan Ahmed</sub> | **567** | 584 | 689 | 365+ | +12% | 0 | 17 | 0 | ▂▃▂▃▂█▂▂▃▃▃▂ |
 | 16 | <a href="https://github.com/abdifitahaa"><img src="https://avatars.githubusercontent.com/u/82603475?s=48" width="24" height="24" alt=""></a> [abdifitahaa](https://github.com/abdifitahaa)<br><sub>Abdifitah Abdulkadir</sub> | **558** | 176 | 3,321 | 3 | +45% | 3 | 27 | · | ▂▄▄▆▄▄▂▄█▆█▆ |
 | 17 | <a href="https://github.com/Adam-Elmi"><img src="https://avatars.githubusercontent.com/u/121925340?s=48" width="24" height="24" alt=""></a> [Adam-Elmi](https://github.com/Adam-Elmi)<br><sub>Adam Elmi Eid</sub> | **554** | 3,416 | 3,416 | 1 | +181% | 0 | 26 | · | ▄█▄▃▁▂▁▁▁▂▂▃ |
 | 18 | <a href="https://github.com/abdulsalamhassan"><img src="https://avatars.githubusercontent.com/u/204730603?s=48" width="24" height="24" alt=""></a> [abdulsalamhassan](https://github.com/abdulsalamhassan)<br><sub>Abdulsalam H. Shiikhow</sub> | **553** | 276 | 5,518 | 1 | +118% | 0 | 28 | · | ▁▂▂▂▁▁▂▂▂▇▅█ |

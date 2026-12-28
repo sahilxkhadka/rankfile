@@ -2,7 +2,7 @@
 
 250 ranked out of 7,165 developers who list Slovenia on GitHub. Entry needs about 33 followers. Updated 2026-12-28.
 
-13 of the 19 people checked so far published commits co-authored with Claude in the past year.
+15 of the 21 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,8 +21,8 @@
 | 11 | <a href="https://github.com/itechdom"><img src="https://avatars.githubusercontent.com/u/12499719?s=48" width="24" height="24" alt=""></a> [itechdom](https://github.com/itechdom)<br><sub>Osama Alghanmi</sub> | **772** | 10,360 | 33,543 | 32 | +7% | 6 | 189 | 6,781 <sub>79.4%</sub> | ▃█▃▂▃▃▃▁▂▂▄▅ |
 | 12 | <a href="https://github.com/eriknovak"><img src="https://avatars.githubusercontent.com/u/9943382?s=48" width="24" height="24" alt=""></a> [eriknovak](https://github.com/eriknovak)<br><sub>Erik Novak</sub> | **760** | 2,745 | 7,191 | 14 | +29% | 20 | 38 | 0 | ▁▂▂▁▁▄▂▆█▄▇█ |
 | 13 | <a href="https://github.com/KlemenDEV"><img src="https://avatars.githubusercontent.com/u/16374228?s=48" width="24" height="24" alt=""></a> [KlemenDEV](https://github.com/KlemenDEV)<br><sub>Klemen</sub> | **758** | 1,667 | 2,383 | 5 | -15% | 305 | 70 | 0 | ▃▄▄▄▄▅▃▄█▅▃▄ |
-| 14 | <a href="https://github.com/dhawton"><img src="https://avatars.githubusercontent.com/u/1330566?s=48" width="24" height="24" alt=""></a> [dhawton](https://github.com/dhawton)<br><sub>Daniel Šori &#40;Hawton&#41;</sub> | **755** | 1,040 | 11,364 | 84 | +18% | 404 | 33 | · | ▁▂▂▂▂▂▂▂▂▄▇█ |
-| 15 | <a href="https://github.com/landomen"><img src="https://avatars.githubusercontent.com/u/16841324?s=48" width="24" height="24" alt=""></a> [landomen](https://github.com/landomen)<br><sub>Domen Lanišnik</sub> | **755** | 670 | 3,765 | 3 | +44% | 266 | 46 | · | ▂▂▂▂▂▄▄▃▅▇█▅ |
+| 14 | <a href="https://github.com/dhawton"><img src="https://avatars.githubusercontent.com/u/1330566?s=48" width="24" height="24" alt=""></a> [dhawton](https://github.com/dhawton)<br><sub>Daniel Šori &#40;Hawton&#41;</sub> | **755** | 1,040 | 11,364 | 84 | +18% | 404 | 33 | 1 <sub>0.3%</sub> | ▁▂▂▂▂▂▂▂▂▄▇█ |
+| 15 | <a href="https://github.com/landomen"><img src="https://avatars.githubusercontent.com/u/16841324?s=48" width="24" height="24" alt=""></a> [landomen](https://github.com/landomen)<br><sub>Domen Lanišnik</sub> | **755** | 670 | 3,765 | 3 | +44% | 266 | 46 | 1 <sub>0.4%</sub> | ▂▂▂▂▂▄▄▃▅▇█▅ |
 | 16 | <a href="https://github.com/matejdro"><img src="https://avatars.githubusercontent.com/u/507922?s=48" width="24" height="24" alt=""></a> [matejdro](https://github.com/matejdro)<br><sub>Matej Drobnič</sub> | **745** | 2,841 | 2,841 | 0 | -20% | 26 | 87 | 0 | ▅█▇▄▄▄▄▃▄▂▄▂ |
 | 17 | <a href="https://github.com/iredmail"><img src="https://avatars.githubusercontent.com/u/2048991?s=48" width="24" height="24" alt=""></a> [iredmail](https://github.com/iredmail)<br><sub>iRedMail</sub> | **741** | 640 | 4,844 | 43 | +11% | 3 | 501 | 0 | ▃▃▃▃▃▃▃▃▃▃▆█ |
 | 18 | <a href="https://github.com/lynxlynxlynx"><img src="https://avatars.githubusercontent.com/u/121515?s=48" width="24" height="24" alt=""></a> [lynxlynxlynx](https://github.com/lynxlynxlynx)<br><sub>Jaka Kranjc</sub> | **741** | 1,658 | 1,658 | 11 | +14% | 56 | 120 | 0 | ▃▃▆█▃▂▂▂▄▂▃▄ |
@@ -343,6 +343,8 @@
 | 10 | <a href="https://github.com/igorpecovnik"><img src="https://avatars.githubusercontent.com/u/6281704?s=48" width="24" height="24" alt=""></a> [igorpecovnik](https://github.com/igorpecovnik)<br><sub>Igor</sub> | **8 <sub>0.1%</sub>** | ▃▂▂▃▂▄▂▄▆▅█▄ |
 | 11 | <a href="https://github.com/Legoless"><img src="https://avatars.githubusercontent.com/u/1434530?s=48" width="24" height="24" alt=""></a> [Legoless](https://github.com/Legoless)<br><sub>Dal Rupnik</sub> | **5 <sub>0.3%</sub>** | ▂▁▁▁▂▃▂▆▄█▅▄ |
 | 12 | <a href="https://github.com/SkBlaz"><img src="https://avatars.githubusercontent.com/u/10035780?s=48" width="24" height="24" alt=""></a> [SkBlaz](https://github.com/SkBlaz) | **5 <sub>1%</sub>** | ▃▂▃▂▃▂▂▄▃▆█▂ |
+| 13 | <a href="https://github.com/dhawton"><img src="https://avatars.githubusercontent.com/u/1330566?s=48" width="24" height="24" alt=""></a> [dhawton](https://github.com/dhawton)<br><sub>Daniel Šori &#40;Hawton&#41;</sub> | **1 <sub>0.3%</sub>** | ▁▂▂▂▂▂▂▂▂▄▇█ |
+| 14 | <a href="https://github.com/landomen"><img src="https://avatars.githubusercontent.com/u/16841324?s=48" width="24" height="24" alt=""></a> [landomen](https://github.com/landomen)<br><sub>Domen Lanišnik</sub> | **1 <sub>0.4%</sub>** | ▂▂▂▂▂▄▄▃▅▇█▅ |
 
 </details>
 

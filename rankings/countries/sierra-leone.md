@@ -2,7 +2,7 @@
 
 250 ranked out of 1,052 developers who list Sierra Leone on GitHub. Entry needs about 2 followers. Updated 2026-12-28.
 
-8 of the 16 people checked so far published commits co-authored with Claude in the past year.
+8 of the 17 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/Mmah-Zombo"><img src="https://avatars.githubusercontent.com/u/110876378?s=48" width="24" height="24" alt=""></a> [Mmah-Zombo](https://github.com/Mmah-Zombo)<br><sub>M'mah Zombo</sub> | **503** | 124 | 1,997 | 0 | -13% | 0 | 54 | 0 | ▃▆▇▅▄█▅▄▆▄▇▁ |
 | 13 | <a href="https://github.com/mmsesay"><img src="https://avatars.githubusercontent.com/u/39523312?s=48" width="24" height="24" alt=""></a> [mmsesay](https://github.com/mmsesay)<br><sub>Muhammad Sesay</sub> | **483** | 105 | 1,699 | 1 | -44% | 0 | 227 | 0 | ▂▁▁▂▂██▆▂▃▄▃ |
 | 14 | <a href="https://github.com/TheLoneWulf-WA"><img src="https://avatars.githubusercontent.com/u/75126769?s=48" width="24" height="24" alt=""></a> [TheLoneWulf-WA](https://github.com/TheLoneWulf-WA)<br><sub>Theodore Rogers</sub> | **481** | 90 | 3,977 | 0 | +39% | 1 | 8 | 56 <sub>87.5%</sub> | ▁▁▂▂▂▄▃▃▄▆█▁ |
-| 15 | <a href="https://github.com/Mabel007"><img src="https://avatars.githubusercontent.com/u/55857580?s=48" width="24" height="24" alt=""></a> [Mabel007](https://github.com/Mabel007)<br><sub>Christiana Mabel Nyuma</sub> | **480** | 514 | 1,321 | 1 | -12% | 0 | 5 | · | ▁▂▁▁▄▆▇▆▄█▅▂ |
+| 15 | <a href="https://github.com/Mabel007"><img src="https://avatars.githubusercontent.com/u/55857580?s=48" width="24" height="24" alt=""></a> [Mabel007](https://github.com/Mabel007)<br><sub>Christiana Mabel Nyuma</sub> | **480** | 514 | 1,321 | 1 | -12% | 0 | 5 | 0 | ▁▂▁▁▄▆▇▆▄█▅▂ |
 | 16 | <a href="https://github.com/mjames21"><img src="https://avatars.githubusercontent.com/u/11080309?s=48" width="24" height="24" alt=""></a> [mjames21](https://github.com/mjames21)<br><sub>Mohamed James</sub> | **475** | 63 | 2,696 | 1 | +63% | 0 | 21 | 0 | ▂▁▁▁▁▂▂▃▂▄█▂ |
 | 17 | <a href="https://github.com/eponkratova"><img src="https://avatars.githubusercontent.com/u/11039207?s=48" width="24" height="24" alt=""></a> [eponkratova](https://github.com/eponkratova)<br><sub>Eka Ponkratova</sub> | **456** | 14 | 4,177 | 1 | +20% | 0 | 42 | 0 | ▃▅▅▄▅▅▄▃▆▆█▃ |
 | 18 | <a href="https://github.com/pythonnelson"><img src="https://avatars.githubusercontent.com/u/77267910?s=48" width="24" height="24" alt=""></a> [pythonnelson](https://github.com/pythonnelson)<br><sub>Isaac NSB Kargbo</sub> | **454** | 41 | 3,669 | 34 | +127% | 0 | 33 | · | ▂▂▁▁▂▂▁▁▂▁▆█ |

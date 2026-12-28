@@ -2,7 +2,7 @@
 
 250 ranked out of 18,194 developers who list Tunisia on GitHub. Entry needs about 61 followers. Updated 2026-12-28.
 
-12 of the 21 people checked so far published commits co-authored with Claude in the past year.
+14 of the 24 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,9 +19,9 @@
 | 9 | <a href="https://github.com/mohamed-adhd"><img src="https://avatars.githubusercontent.com/u/154617033?s=48" width="24" height="24" alt=""></a> [mohamed-adhd](https://github.com/mohamed-adhd)<br><sub>mohamed amdouni</sub> | **735** | 2,382 | 2,501 | 7 | -45% | 0 | 62 | 0 | ▁▁▂▂▃█▅▅▆▃▄▃ |
 | 10 | <a href="https://github.com/azizbecha"><img src="https://avatars.githubusercontent.com/u/63454940?s=48" width="24" height="24" alt=""></a> [azizbecha](https://github.com/azizbecha)<br><sub>Aziz Becha</sub> | **729** | 610 | 5,395 | 1 | -5% | 0 | 151 | 20 <sub>4.5%</sub> | ▃▅▃▅▅▅▆▇▆▇█▄ |
 | 11 | <a href="https://github.com/Loukious"><img src="https://avatars.githubusercontent.com/u/24696530?s=48" width="24" height="24" alt=""></a> [Loukious](https://github.com/Loukious) | **728** | 1,208 | 1,836 | 10 | +51% | 0 | 254 | 2 <sub>0.2%</sub> | ▂▂▂▄▃▅▃▃▅▅█▇ |
-| 12 | <a href="https://github.com/Mohamed-Amine-Slama"><img src="https://avatars.githubusercontent.com/u/143910977?s=48" width="24" height="24" alt=""></a> [Mohamed-Amine-Slama](https://github.com/Mohamed-Amine-Slama) | **727** | 1,461 | 31,848 | 1 | -35% | 0 | 68 | · | ▂▂▂▂▂▃▅▇█▁▂▁ |
-| 13 | <a href="https://github.com/sigmaSd"><img src="https://avatars.githubusercontent.com/u/22427111?s=48" width="24" height="24" alt=""></a> [sigmaSd](https://github.com/sigmaSd)<br><sub>Bedis Nbiba</sub> | **725** | 2,393 | 2,393 | 21 | +134% | 3 | 101 | · | ▄▄▃▂▂▂▂▁▂▂▇█ |
-| 14 | <a href="https://github.com/Goodnight77"><img src="https://avatars.githubusercontent.com/u/117648012?s=48" width="24" height="24" alt=""></a> [Goodnight77](https://github.com/Goodnight77)<br><sub>Mohamed Arbi</sub> | **715** | 858 | 1,884 | 4 | -51% | 1 | 110 | · | ▅█▆▆▃▄▅▆▇▃▃▃ |
+| 12 | <a href="https://github.com/Mohamed-Amine-Slama"><img src="https://avatars.githubusercontent.com/u/143910977?s=48" width="24" height="24" alt=""></a> [Mohamed-Amine-Slama](https://github.com/Mohamed-Amine-Slama) | **727** | 1,461 | 31,848 | 1 | -35% | 0 | 68 | 322 <sub>24.1%</sub> | ▂▂▂▂▂▃▅▇█▁▂▁ |
+| 13 | <a href="https://github.com/sigmaSd"><img src="https://avatars.githubusercontent.com/u/22427111?s=48" width="24" height="24" alt=""></a> [sigmaSd](https://github.com/sigmaSd)<br><sub>Bedis Nbiba</sub> | **725** | 2,393 | 2,393 | 21 | +134% | 3 | 101 | 86 <sub>4%</sub> | ▄▄▃▂▂▂▂▁▂▂▇█ |
+| 14 | <a href="https://github.com/Goodnight77"><img src="https://avatars.githubusercontent.com/u/117648012?s=48" width="24" height="24" alt=""></a> [Goodnight77](https://github.com/Goodnight77)<br><sub>Mohamed Arbi</sub> | **715** | 858 | 1,884 | 4 | -51% | 1 | 110 | 0 | ▅█▆▆▃▄▅▆▇▃▃▃ |
 | 15 | <a href="https://github.com/chahe-dridi"><img src="https://avatars.githubusercontent.com/u/91032735?s=48" width="24" height="24" alt=""></a> [chahe-dridi](https://github.com/chahe-dridi)<br><sub>chaher dridi</sub> | **713** | 710 | 4,085 | 0 | -33% | 18 | 3,637 | 7 <sub>1.3%</sub> | ▁▃▃▂▄▆▂▆▆██▁ |
 | 16 | <a href="https://github.com/mehdibha"><img src="https://avatars.githubusercontent.com/u/12223900?s=48" width="24" height="24" alt=""></a> [mehdibha](https://github.com/mehdibha)<br><sub>mehdi</sub> | **711** | 1,683 | 1,970 | 0 | -47% | 2 | 205 | 265 <sub>39.7%</sub> | ▂▁▁▁▁▅▅▃▄█▁▁ |
 | 17 | <a href="https://github.com/anas1412"><img src="https://avatars.githubusercontent.com/u/29773651?s=48" width="24" height="24" alt=""></a> [anas1412](https://github.com/anas1412)<br><sub>Anas B.</sub> | **706** | 3,896 | 5,573 | 7 | +3% | 1 | 262 | 28 <sub>0.8%</sub> | ▁▆▄▂▂▄▃▃▅█▄▃ |
@@ -332,17 +332,19 @@
 | # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/anis-marrouchi"><img src="https://avatars.githubusercontent.com/u/3036133?s=48" width="24" height="24" alt=""></a> [anis-marrouchi](https://github.com/anis-marrouchi)<br><sub>Anis Marrouchi</sub> | **1,653 <sub>45.6%</sub>** | ▁▂▁▃▂▁▂▂▆▇█▅ |
-| 2 | <a href="https://github.com/mehdibha"><img src="https://avatars.githubusercontent.com/u/12223900?s=48" width="24" height="24" alt=""></a> [mehdibha](https://github.com/mehdibha)<br><sub>mehdi</sub> | **265 <sub>39.7%</sub>** | ▂▁▁▁▁▅▅▃▄█▁▁ |
-| 3 | <a href="https://github.com/YassWorks"><img src="https://avatars.githubusercontent.com/u/166346524?s=48" width="24" height="24" alt=""></a> [YassWorks](https://github.com/YassWorks)<br><sub>Mohamed Yassine Kallel</sub> | **155 <sub>12%</sub>** | ▂▅▃▃▂▄▃▃▄▃█▅ |
-| 4 | <a href="https://github.com/yosrikhiari"><img src="https://avatars.githubusercontent.com/u/148056014?s=48" width="24" height="24" alt=""></a> [yosrikhiari](https://github.com/yosrikhiari)<br><sub>Yosri Khiari</sub> | **144 <sub>12.3%</sub>** | ▁▁▁▁▂▃▄▅█▄▅▂ |
-| 5 | <a href="https://github.com/thevpc"><img src="https://avatars.githubusercontent.com/u/10106809?s=48" width="24" height="24" alt=""></a> [thevpc](https://github.com/thevpc) | **138 <sub>2.2%</sub>** | █▆▃▂▂▂▂▂▂▂▄▅ |
-| 6 | <a href="https://github.com/FindMalek"><img src="https://avatars.githubusercontent.com/u/74460583?s=48" width="24" height="24" alt=""></a> [FindMalek](https://github.com/FindMalek)<br><sub>Malek Gara-Hellal</sub> | **70 <sub>3.6%</sub>** | ▁▂▁▂▁▁▂▂▂▅█▂ |
-| 7 | <a href="https://github.com/anas1412"><img src="https://avatars.githubusercontent.com/u/29773651?s=48" width="24" height="24" alt=""></a> [anas1412](https://github.com/anas1412)<br><sub>Anas B.</sub> | **28 <sub>0.8%</sub>** | ▁▆▄▂▂▄▃▃▅█▄▃ |
-| 8 | <a href="https://github.com/azizbecha"><img src="https://avatars.githubusercontent.com/u/63454940?s=48" width="24" height="24" alt=""></a> [azizbecha](https://github.com/azizbecha)<br><sub>Aziz Becha</sub> | **20 <sub>4.5%</sub>** | ▃▅▃▅▅▅▆▇▆▇█▄ |
-| 9 | <a href="https://github.com/SectionTN"><img src="https://avatars.githubusercontent.com/u/73752904?s=48" width="24" height="24" alt=""></a> [SectionTN](https://github.com/SectionTN)<br><sub>Rayen Sbai</sub> | **8 <sub>0.4%</sub>** | ▁▁▂▂▂▂▂▂▂▄██ |
-| 10 | <a href="https://github.com/chahe-dridi"><img src="https://avatars.githubusercontent.com/u/91032735?s=48" width="24" height="24" alt=""></a> [chahe-dridi](https://github.com/chahe-dridi)<br><sub>chaher dridi</sub> | **7 <sub>1.3%</sub>** | ▁▃▃▂▄▆▂▆▆██▁ |
-| 11 | <a href="https://github.com/MohamedRejeb"><img src="https://avatars.githubusercontent.com/u/41842296?s=48" width="24" height="24" alt=""></a> [MohamedRejeb](https://github.com/MohamedRejeb)<br><sub>Mohamed Rejeb</sub> | **2 <sub>0.1%</sub>** | ▂▂▃▅▂▃▄▃▆▅▆█ |
-| 12 | <a href="https://github.com/Loukious"><img src="https://avatars.githubusercontent.com/u/24696530?s=48" width="24" height="24" alt=""></a> [Loukious](https://github.com/Loukious) | **2 <sub>0.2%</sub>** | ▂▂▂▄▃▅▃▃▅▅█▇ |
+| 2 | <a href="https://github.com/Mohamed-Amine-Slama"><img src="https://avatars.githubusercontent.com/u/143910977?s=48" width="24" height="24" alt=""></a> [Mohamed-Amine-Slama](https://github.com/Mohamed-Amine-Slama) | **322 <sub>24.1%</sub>** | ▂▂▂▂▂▃▅▇█▁▂▁ |
+| 3 | <a href="https://github.com/mehdibha"><img src="https://avatars.githubusercontent.com/u/12223900?s=48" width="24" height="24" alt=""></a> [mehdibha](https://github.com/mehdibha)<br><sub>mehdi</sub> | **265 <sub>39.7%</sub>** | ▂▁▁▁▁▅▅▃▄█▁▁ |
+| 4 | <a href="https://github.com/YassWorks"><img src="https://avatars.githubusercontent.com/u/166346524?s=48" width="24" height="24" alt=""></a> [YassWorks](https://github.com/YassWorks)<br><sub>Mohamed Yassine Kallel</sub> | **155 <sub>12%</sub>** | ▂▅▃▃▂▄▃▃▄▃█▅ |
+| 5 | <a href="https://github.com/yosrikhiari"><img src="https://avatars.githubusercontent.com/u/148056014?s=48" width="24" height="24" alt=""></a> [yosrikhiari](https://github.com/yosrikhiari)<br><sub>Yosri Khiari</sub> | **144 <sub>12.3%</sub>** | ▁▁▁▁▂▃▄▅█▄▅▂ |
+| 6 | <a href="https://github.com/thevpc"><img src="https://avatars.githubusercontent.com/u/10106809?s=48" width="24" height="24" alt=""></a> [thevpc](https://github.com/thevpc) | **138 <sub>2.2%</sub>** | █▆▃▂▂▂▂▂▂▂▄▅ |
+| 7 | <a href="https://github.com/sigmaSd"><img src="https://avatars.githubusercontent.com/u/22427111?s=48" width="24" height="24" alt=""></a> [sigmaSd](https://github.com/sigmaSd)<br><sub>Bedis Nbiba</sub> | **86 <sub>4%</sub>** | ▄▄▃▂▂▂▂▁▂▂▇█ |
+| 8 | <a href="https://github.com/FindMalek"><img src="https://avatars.githubusercontent.com/u/74460583?s=48" width="24" height="24" alt=""></a> [FindMalek](https://github.com/FindMalek)<br><sub>Malek Gara-Hellal</sub> | **70 <sub>3.6%</sub>** | ▁▂▁▂▁▁▂▂▂▅█▂ |
+| 9 | <a href="https://github.com/anas1412"><img src="https://avatars.githubusercontent.com/u/29773651?s=48" width="24" height="24" alt=""></a> [anas1412](https://github.com/anas1412)<br><sub>Anas B.</sub> | **28 <sub>0.8%</sub>** | ▁▆▄▂▂▄▃▃▅█▄▃ |
+| 10 | <a href="https://github.com/azizbecha"><img src="https://avatars.githubusercontent.com/u/63454940?s=48" width="24" height="24" alt=""></a> [azizbecha](https://github.com/azizbecha)<br><sub>Aziz Becha</sub> | **20 <sub>4.5%</sub>** | ▃▅▃▅▅▅▆▇▆▇█▄ |
+| 11 | <a href="https://github.com/SectionTN"><img src="https://avatars.githubusercontent.com/u/73752904?s=48" width="24" height="24" alt=""></a> [SectionTN](https://github.com/SectionTN)<br><sub>Rayen Sbai</sub> | **8 <sub>0.4%</sub>** | ▁▁▂▂▂▂▂▂▂▄██ |
+| 12 | <a href="https://github.com/chahe-dridi"><img src="https://avatars.githubusercontent.com/u/91032735?s=48" width="24" height="24" alt=""></a> [chahe-dridi](https://github.com/chahe-dridi)<br><sub>chaher dridi</sub> | **7 <sub>1.3%</sub>** | ▁▃▃▂▄▆▂▆▆██▁ |
+| 13 | <a href="https://github.com/MohamedRejeb"><img src="https://avatars.githubusercontent.com/u/41842296?s=48" width="24" height="24" alt=""></a> [MohamedRejeb](https://github.com/MohamedRejeb)<br><sub>Mohamed Rejeb</sub> | **2 <sub>0.1%</sub>** | ▂▂▃▅▂▃▄▃▆▅▆█ |
+| 14 | <a href="https://github.com/Loukious"><img src="https://avatars.githubusercontent.com/u/24696530?s=48" width="24" height="24" alt=""></a> [Loukious](https://github.com/Loukious) | **2 <sub>0.2%</sub>** | ▂▂▂▄▃▅▃▃▅▅█▇ |
 
 </details>
 
