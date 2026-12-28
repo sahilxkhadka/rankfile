@@ -2,7 +2,7 @@
 
 **Overall** · [Contributions](contributions.md) · [Total contributions](total.md) · [With Claude](claude.md) · [Streak](streak.md) · [Rising](momentum.md) · [Reviews](reviews.md) · [Followers](followers.md)
 
-Top 100 of 31,995 ranked developers in 150 countries.
+Top 100 of 34,535 ranked developers in 150 countries.
 
 | # | Developer | Country | Score | Year |
 |--:|:--|:--|--:|:--|
@@ -86,7 +86,7 @@ Top 100 of 31,995 ranked developers in 150 countries.
 | 78 | <a href="https://github.com/geerlingguy"><img src="https://avatars.githubusercontent.com/u/481677?s=48" width="24" height="24" alt=""></a> [geerlingguy](https://github.com/geerlingguy)<br><sub>Jeff Geerling</sub> | 🇺🇸 [United States](../countries/united-states.md) | **941** | ▂▁▂▁▁▁▁▁▂▂▄█ |
 | 79 | <a href="https://github.com/lidge-jun"><img src="https://avatars.githubusercontent.com/u/243035832?s=48" width="24" height="24" alt=""></a> [lidge-jun](https://github.com/lidge-jun)<br><sub>JUN</sub> | 🇰🇷 [South Korea](../countries/south-korea.md) | **941** | ▁▁▁▂▂▆▅▅█▅▇█ |
 | 80 | <a href="https://github.com/taylorotwell"><img src="https://avatars.githubusercontent.com/u/463230?s=48" width="24" height="24" alt=""></a> [taylorotwell](https://github.com/taylorotwell)<br><sub>Taylor Otwell</sub> | 🇺🇸 [United States](../countries/united-states.md) | **941** | ▃▃▃▂▂▂▂▂▂▄█▃ |
-| 81 | <a href="https://github.com/jserv"><img src="https://avatars.githubusercontent.com/u/478921?s=48" width="24" height="24" alt=""></a> [jserv](https://github.com/jserv)<br><sub>Jim Huang</sub> | 🇹🇼 [Taiwan](../countries/taiwan.md) | **940** | ▃▃▂▃▃▂▃▄█▆█▇ |
+| 81 | <a href="https://github.com/jserv"><img src="https://avatars.githubusercontent.com/u/478921?s=48" width="24" height="24" alt=""></a> [jserv](https://github.com/jserv)<br><sub>Jim Huang</sub> | 🇹🇼 [Taiwan](../countries/taiwan.md) | **940** | ▃▃▃▃▃▃▃▅█▇█▇ |
 | 82 | <a href="https://github.com/mitsuhiko"><img src="https://avatars.githubusercontent.com/u/7396?s=48" width="24" height="24" alt=""></a> [mitsuhiko](https://github.com/mitsuhiko)<br><sub>Armin Ronacher</sub> | 🇦🇹 [Austria](../countries/austria.md) | **940** | ▂▂▂▂▂▂▂▂▃▃█▃ |
 | 83 | <a href="https://github.com/ripienaar"><img src="https://avatars.githubusercontent.com/u/82342?s=48" width="24" height="24" alt=""></a> [ripienaar](https://github.com/ripienaar)<br><sub>R.I.Pienaar</sub> | 🇲🇹 [Malta](../countries/malta.md) | **940** | ▃▄▄▄▃▃▃▅▆▄█▂ |
 | 84 | <a href="https://github.com/amatsuda"><img src="https://avatars.githubusercontent.com/u/11493?s=48" width="24" height="24" alt=""></a> [amatsuda](https://github.com/amatsuda)<br><sub>Akira Matsuda</sub> | 🇯🇵 [Japan](../countries/japan.md) | **939** | ▄▂▁▂▂▂▁▁▂▄▇█ |

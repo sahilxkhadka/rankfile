@@ -2,7 +2,7 @@
 
 [Overall](score.md) · [Contributions](contributions.md) · [Total contributions](total.md) · [With Claude](claude.md) · [Streak](streak.md) · [Rising](momentum.md) · [Reviews](reviews.md) · **Followers**
 
-Top 100 of 31,995 ranked developers in 150 countries.
+Top 100 of 34,535 ranked developers in 150 countries.
 
 | # | Developer | Country | Followers | Year |
 |--:|:--|:--|--:|:--|
@@ -56,7 +56,7 @@ Top 100 of 31,995 ranked developers in 150 countries.
 | 48 | <a href="https://github.com/jadijadi"><img src="https://avatars.githubusercontent.com/u/1290639?s=48" width="24" height="24" alt=""></a> [jadijadi](https://github.com/jadijadi)<br><sub>Jadi</sub> | 🇨🇦 [Canada](../countries/canada.md) | **25,594** | ▄▃▅▃▂█▆▂▇▃▂▂ |
 | 49 | <a href="https://github.com/mojombo"><img src="https://avatars.githubusercontent.com/u/1?s=48" width="24" height="24" alt=""></a> [mojombo](https://github.com/mojombo)<br><sub>Tom Preston-Werner</sub> | 🇺🇸 [United States](../countries/united-states.md) | **25,495** | ▃▆▁█▂▁▃▄▅▃▁▁ |
 | 50 | <a href="https://github.com/chiphuyen"><img src="https://avatars.githubusercontent.com/u/11997567?s=48" width="24" height="24" alt=""></a> [chiphuyen](https://github.com/chiphuyen)<br><sub>Chip Huyen</sub> | 🇺🇸 [United States](../countries/united-states.md) | **25,404** | ▁▁▁▁▁▁▂▂▂▃█▇ |
-| 51 | <a href="https://github.com/techwithtim"><img src="https://avatars.githubusercontent.com/u/35348871?s=48" width="24" height="24" alt=""></a> [techwithtim](https://github.com/techwithtim)<br><sub>Tim Ruscica</sub> | 🇦🇪 [United Arab Emirates](../countries/united-arab-emirates.md) | **25,334** | ▂▃▂▁▁▂▁▂▁▂█▅ |
+| 51 | <a href="https://github.com/techwithtim"><img src="https://avatars.githubusercontent.com/u/35348871?s=48" width="24" height="24" alt=""></a> [techwithtim](https://github.com/techwithtim)<br><sub>Tim Ruscica</sub> | 🇦🇪 [United Arab Emirates](../countries/united-arab-emirates.md) | **25,339** | ▂▂▂▁▁▁▁▁▁▁█▃ |
 | 52 | <a href="https://github.com/liyupi"><img src="https://avatars.githubusercontent.com/u/26037703?s=48" width="24" height="24" alt=""></a> [liyupi](https://github.com/liyupi)<br><sub>程序员鱼皮</sub> | 🇨🇳 [China](../countries/china.md) | **25,277** | ▂▅▂▆▁▃▂▃▆▃██ |
 | 53 | <a href="https://github.com/kelseyhightower"><img src="https://avatars.githubusercontent.com/u/1123322?s=48" width="24" height="24" alt=""></a> [kelseyhightower](https://github.com/kelseyhightower)<br><sub>Kelsey Hightower</sub> | 🇺🇸 [United States](../countries/united-states.md) | **25,089** | ▁▁█▁▁▁▁▁▁▁▁▁ |
 | 54 | <a href="https://github.com/donnemartin"><img src="https://avatars.githubusercontent.com/u/5458997?s=48" width="24" height="24" alt=""></a> [donnemartin](https://github.com/donnemartin)<br><sub>Donne Martin</sub> | 🇺🇸 [United States](../countries/united-states.md) | **25,011** | ▁▁█▁▁▁▁▁▁▁▁▁ |
