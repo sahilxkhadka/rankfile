@@ -28,21 +28,19 @@
   .ranks tbody th a { display: flex; align-items: center; gap: 14px; text-decoration: none; }
   .ranks tbody th b { display: block; line-height: 1.25; overflow-wrap: anywhere; }
   .ranks tbody th small { display: block; color: var(--soft); line-height: 1.25; overflow-wrap: anywhere; }
-  .ranks .face { transition: transform 0.35s var(--ease); }
   .ranks tbody tr { transition: background 0.2s; }
   @media (hover: hover) {
     .ranks tbody tr:hover { background: var(--card); }
-    .ranks tbody tr:hover .face { transform: scale(1.1); }
   }
   .ranks .value { font-size: 1.3rem; font-weight: var(--strong); }
   .ranks .value small { display: block; font-size: 0.8rem; font-weight: 500; color: var(--soft); }
   .narrow { display: none !important; }
   .clay-text { color: var(--clay-text); font-weight: 700; }
   .spark { overflow: visible; }
-  .spark polyline { fill: none; stroke: var(--soft); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+  .spark polyline { fill: none; stroke: var(--soft); stroke-width: 1.5; vector-effect: non-scaling-stroke; transition: stroke 0.2s; }
   .spark polygon { fill: color-mix(in srgb, var(--soft) 16%, transparent); }
   @media (hover: hover) {
-    tr:hover .spark polyline { stroke: var(--signal-ink); stroke-width: 2.5; }
+    tr:hover .spark polyline { stroke: var(--text); }
   }
 
   .arrival { padding: 26px var(--gutter) 28px; border-bottom: 1px solid var(--stage-line); background: var(--stage); color: var(--on-stage); overflow: hidden; }

@@ -4,10 +4,6 @@
   .corner, .corner a { display: grid; justify-items: start; text-decoration: none; }
   .corner.b, .corner.b a { justify-items: end; text-align: right; }
   .corner [data-slot='button'] { margin-top: 12px; }
-  .corner .face { transition: transform 0.4s var(--ease); }
-  @media (hover: hover) {
-    .corner a:hover .face { transform: scale(1.06); }
-  }
   .corner b { margin-top: 12px; font-size: clamp(1.3rem, 3.4vw, 2.8rem); font-weight: var(--heavy); line-height: 1.05; letter-spacing: -0.03em; overflow-wrap: anywhere; }
   .corner > span { color: var(--soft); }
   .empty-corner { display: grid; justify-items: center; gap: 8px; padding: 34px 14px 28px; border: 1px dashed color-mix(in srgb, var(--text) 35%, transparent); border-radius: 12px; background: none; color: inherit; transition: border-color 0.2s, background 0.2s; }

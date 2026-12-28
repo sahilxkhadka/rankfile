@@ -32,11 +32,10 @@
   .leaders ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); transition: opacity 0.2s; }
   .leaders[aria-busy='true'] ol { opacity: 0.45; }
   .leaders li { grid-column: 1 / -1; border-top: 1px solid var(--line); animation: rise 0.45s calc(var(--i) * 0.035s) var(--ease) backwards; }
-  .leaders li a { --under: var(--lift); display: grid; grid-template-columns: 1.6em auto minmax(0, 1fr) auto; align-items: center; gap: 14px; padding: 6px 20px 6px 16px; background: var(--under); text-decoration: none; }
+  .leaders li a { --under: var(--lift); display: grid; grid-template-columns: 1.6em auto minmax(0, 1fr) auto; align-items: center; gap: 14px; padding: 6px 20px 6px 16px; background: var(--under); text-decoration: none; transition: background 0.2s; }
   .leaders li > a > i { color: var(--soft); font-style: normal; font-weight: 600; text-align: center; }
   .leaders li b { max-width: 100%; overflow: hidden; font-weight: var(--strong); text-overflow: ellipsis; white-space: nowrap; }
   .leaders strong { font-weight: var(--strong); text-align: right; }
-  .leaders .flagged { transition: scale 0.3s var(--ease); }
   .leaders li:nth-child(n + 4) .flagged > img { --ring: 1.5px; right: -3%; bottom: -3%; width: 34%; height: 34%; }
   .leaders li:nth-child(-n + 3) { grid-column: auto; border-top: 0; }
   .leaders li:nth-child(-n + 3) + li:nth-child(-n + 3) { border-left: 1px solid var(--line); }
@@ -49,7 +48,6 @@
   .leaders footer a { color: var(--text); font-weight: 600; }
   @media (hover: hover) {
     .leaders li a:hover { --under: var(--card); }
-    .leaders li a:hover .flagged { scale: 1.06; }
   }
   .leaders li a:active { --under: var(--card); }
 
