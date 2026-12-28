@@ -16,9 +16,8 @@
     /* The first screen and its search field. */
     --stage: #ffc61a; --on-stage: #0f1c24; --stage-line: transparent;
     --field: #ffffff; --on-field: #4b5b64; --field-line: transparent; --go: #0f1c24; --on-go: #ffffff;
-    /* The flap board, and the dark band under a profile. */
+    /* The flap board. */
     --board: #0f1c24; --on-board: #f4f1e6; --board-soft: #9fb3be; --flap: #1c2d38; --slit: #050b0f;
-    --dusk: #0f1c24; --on-dusk: #ffffff; --dusk-mark: var(--signal);
     /* The passport: the desk under it, its cover, the page about the person and the page about their year. */
     --desk: #0f1c24; --desk-glow: #29495a; --on-desk: #f4f1e6; --cover: #35596b; --cover-end: #142833;
     --leaf: #ffffff; --leaf-end: #fff6d8; --on-leaf: #0f1c24; --leaf-soft: #55616a; --print: #ffc61a; --print-back: #d4603a;
@@ -43,7 +42,6 @@
     --stage: #f6f8fa; --on-stage: #1f2328; --stage-line: #d1d9e0;
     --on-field: #59636e; --field-line: #d1d9e0; --go: #1f883d;
     --board: #25292e; --on-board: #f0f6fc; --board-soft: #9198a1; --flap: #3d444d; --slit: #1f2328;
-    --dusk: #25292e; --dusk-mark: #4ac26b;
     --desk: #eff2f5; --desk-glow: #ffffff; --on-desk: #1f2328; --cover: #3d444d; --cover-end: #1f2328;
     --leaf-end: #f6f8fa; --on-leaf: #1f2328; --leaf-soft: #59636e; --print: #4ac26b; --print-back: #0969da;
     --visa: #dafbe1; --visa-end: #aceebb; --on-visa: #1f2328; --week: #116329; --stamp: #1a7f37; --stamp-clay: #bc4c00;
@@ -56,7 +54,7 @@
     --heat-0: #212830; --heat-1: #632f0d; --heat-2: #984b10; --heat-3: #ed8326; --heat-4: #fac68f;
     --stage: #0d1117; --on-stage: #f0f6fc; --stage-line: #3d444d;
     --field: #151b23; --on-field: #9198a1; --field-line: #3d444d; --go: #238636;
-    --board: #010409; --flap: #212830; --slit: #010409; --dusk: #010409; --dusk-mark: #3fb950;
+    --board: #010409; --flap: #212830; --slit: #010409;
     --desk: #010409; --desk-glow: #212830; --on-desk: #f0f6fc; --cover: #3d444d; --cover-end: #212830;
     --leaf: #151b23; --leaf-end: #0d1117; --on-leaf: #f0f6fc; --leaf-soft: #9198a1; --print: #196c2e; --print-back: #1f6feb;
     --visa: #04260f; --visa-end: #0f5323; --on-visa: #f0f6fc; --week: #56d364; --stamp: #7ee787; --stamp-clay: #ffa657;

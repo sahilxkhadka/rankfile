@@ -6,6 +6,7 @@ import type { ReactNode } from 'react';
 import { Footer } from '@/features/shell/Footer';
 import { Shell } from '@/features/shell/Shell';
 import { SITE } from '@/lib/site';
+import { HIDE_BROKEN } from '@/components/Face';
 import { DRESS } from '@/lib/theme';
 import { totals } from '@/server/atlas';
 
@@ -30,7 +31,7 @@ export const viewport: Viewport = {
 export default function Layout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" data-look="github" data-theme="day" data-scroll-behavior="smooth" className={overpass.variable} suppressHydrationWarning>
-      <head><script dangerouslySetInnerHTML={{ __html: DRESS }} /></head>
+      <head><script dangerouslySetInnerHTML={{ __html: `${DRESS};${HIDE_BROKEN}` }} /></head>
       <body><Shell>{children}<Footer updatedAt={totals().updatedAt} /></Shell></body>
     </html>
   );

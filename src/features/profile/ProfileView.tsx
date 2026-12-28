@@ -27,8 +27,7 @@ export function ProfileView(profile: Profile) {
         <Actions profile={profile} />
       </section>
       <Ranks {...profile} />
-      <section className="halves"><Points user={u} />{u.claude && <WithClaude user={u} />}</section>
-      <Beside {...profile} />
+      <div className="halves"><Points user={u} />{u.claude && <WithClaude user={u} />}<Beside {...profile} /></div>
     </main>
   );
 }

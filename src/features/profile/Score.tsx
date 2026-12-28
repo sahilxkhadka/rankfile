@@ -2,26 +2,35 @@ import { SCORE_PARTS, claudeCommits, claudeShare } from '@pipeline/metrics.mjs';
 import type { CSSProperties } from 'react';
 import { Link } from '@/components/Link';
 import { Seen } from '@/components/Seen';
-import { num } from '@/lib/format';
+import { num, plural } from '@/lib/format';
 import type { User } from '@/lib/types';
 
-/** Each part is as tall as the points it can give and as full as the points earned, so the filled area is the score. */
+/** What each part of the score counts, in this person's own numbers. */
+const BEHIND: Record<string, (u: User) => string> = {
+  consistency: (u) => plural(u.activeDays, 'active day'),
+  volume: (u) => plural(u.contributions, 'public contribution'),
+  collaboration: (u) => [plural(u.prs, 'PR'), plural(u.reviews, 'review'), plural(u.issues, 'issue')].join(', '),
+  reach: (u) => plural(u.followers, 'follower'),
+  craft: (u) => (u.stars ? `${plural(u.stars, 'star')} on their top repositories` : 'No stars on their own repositories'),
+};
+
+/** The score as squares of ten points, a row for each part. The last one is as solid as the points that are left for it. */
 export const Points = ({ user: u }: { user: User }) => (
   <Seen className="points">
     <h2>Where the {num(u.score)} comes from</h2>
     <ul>
       {SCORE_PARTS.map((part, i) => {
-        const full = part.of(u);
+        const points = part.of(u) * part.weight;
         return (
-          <li key={part.key} style={{ flexGrow: part.weight }}>
-            <span>{part.label}</span>
-            <span className="tank" aria-hidden="true"><i style={{ '--full': full.toFixed(3), '--i': i } as CSSProperties} /></span>
-            <b>{Math.round(full * part.weight)}<small> of {part.weight}</small></b>
+          <li key={part.key}>
+            <span className="counted">{part.label}<small>{BEHIND[part.key](u)}</small></span>
+            <b>{Math.round(points)}<small> of {part.weight}</small></b>
+            <span className="tens" aria-hidden="true" style={{ '--of': part.weight / 10, '--tens': +(points / 10).toFixed(2), '--i': i } as CSSProperties} />
           </li>
         );
       })}
     </ul>
-    <Link href="/how">How the score works</Link>
+    <p>Each square is 10 points. <Link href="/how">How the score works</Link></p>
   </Seen>
 );
 

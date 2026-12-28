@@ -61,8 +61,6 @@ const standings = perCountry((c) => LENSES.map((lens) => {
   return { lens, of: list.length, places: new Map(list.map((u, i) => [u.login, i + 1])) };
 }));
 
-const neighbour = (u?: User) => u && { login: u.login, id: u.id, score: u.score };
-
 export type Profile = NonNullable<ReturnType<typeof profile>>;
 export function profile(slug: string, login: string) {
   const c = stored().get(slug);
@@ -72,8 +70,9 @@ export function profile(slug: string, login: string) {
   return {
     user, rank: at + 1, world: worldPlaces().get(login)!, updatedAt: c.updatedAt,
     country: { slug, name: c.name, iso: c.iso },
-    above: neighbour(c.users[at - 1]),
-    below: neighbour(c.users[at + 1]),
+    /** The four people closest to them in the ranking: two on each side, except at its ends. */
+    near: c.users.map(({ login, id, score }, i) => ({ login, id, score, place: i + 1 }))
+      .slice(Math.max(0, Math.min(at - 2, c.users.length - 5))).slice(0, 5).filter(({ place }) => place !== at + 1),
     /** Their place in every ranking but Overall, where they have one. */
     ranks: standings(c).slice(1).flatMap(({ lens, of, places }) => {
       const place = places.get(login);

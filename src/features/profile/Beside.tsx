@@ -1,27 +1,26 @@
-import { ArrowDownIcon, ArrowUpIcon } from 'lucide-react';
 import { Face } from '@/components/Face';
 import { Link } from '@/components/Link';
 import { inside, plural } from '@/lib/format';
 import type { Profile } from '@/server/atlas';
 
-/** Who is just ahead and just behind, and by how much. */
-export function Beside({ user, rank, country, above, below }: Profile) {
-  const sides = [
-    { Icon: ArrowUpIcon, other: above, place: rank - 1, word: 'ahead', end: ['Nobody is ahead', `Number one ${inside(country.name)}`] },
-    { Icon: ArrowDownIcon, other: below, place: rank + 1, word: 'behind', end: ['End of the list', `Everyone ${inside(country.name)}`] },
-  ];
+/** Their own few lines of the country's ranking: who is closest, and by how much. */
+export function Beside({ user, rank, country, near }: Profile) {
+  if (!near.length) return null;
+  const rows = [...near, { login: user.login, id: user.id, score: user.score, place: rank }].sort((a, b) => a.place - b.place);
+  // Where there is only room for three lines, these are the three.
+  const first = Math.max(0, Math.min(rows.findIndex((row) => row.place === rank) - 1, rows.length - 3));
   return (
-    <nav className="beside" aria-label={`Next to ${user.login} in the ranking`}>
-      {sides.map(({ Icon, other, place, word, end: [note, title] }) => {
-        const gap = other ? Math.abs(other.score - user.score) : 0;
-        return (
-          <Link key={word} href={other ? `/dev/${country.slug}/${other.login}` : `/country/${country.slug}`}>
-            <Icon />
-            {other && <Face id={other.id} login={other.login} size={64} />}
-            <span><small>{other ? `#${place}, ${gap ? `${plural(gap, 'point')} ${word}` : 'level on points'}` : note}</small><b>{other?.login ?? title}</b></span>
-          </Link>
-        );
-      })}
-    </nav>
+    <section className="beside">
+      <div>
+        <header><h2>Closest {inside(country.name)}</h2><Link href={`/country/${country.slug}`}>See all</Link></header>
+        <ol>
+          {rows.map(({ login, id, score, place }, i) => {
+            const gap = Math.abs(score - user.score);
+            const row = <><span>#{place}</span><Face id={id} login={login} size={40} /><b>{login}{place !== rank && <small>{gap ? `${plural(gap, 'point')} ${place < rank ? 'ahead' : 'behind'}` : 'Level on points'}</small>}</b><strong>{score}</strong></>;
+            return <li key={login} className={i < first || i > first + 2 ? 'far' : undefined}>{place === rank ? <div aria-current="true">{row}</div> : <Link href={`/dev/${country.slug}/${login}`}>{row}</Link>}</li>;
+          })}
+        </ol>
+      </div>
+    </section>
   );
 }

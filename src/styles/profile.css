@@ -87,14 +87,22 @@
 
   .halves { display: grid; grid-template-columns: 1fr 1fr; }
   .halves > * { padding: clamp(40px, 5vw, 76px) var(--gutter); }
+  .halves > * > h2 { font-size: clamp(1.8rem, 3vw, 2.9rem); }
   .halves > :only-child { grid-column: 1 / -1; }
-  .points { display: flex; flex-direction: column; gap: 26px; }
-  .points ul { display: flex; flex: 1; flex-direction: column; gap: 5px; min-height: 330px; }
-  .points li { display: grid; grid-template-columns: 7.4em minmax(0, 1fr) 6.6em; align-items: center; gap: 14px; flex-basis: 0; font-weight: 600; }
-  .points li b { font-size: 1.35rem; font-weight: 900; letter-spacing: -0.03em; white-space: nowrap; font-variant-numeric: tabular-nums; }
-  .points small { font-size: 0.88rem; font-weight: 500; letter-spacing: 0; color: var(--soft); }
-  .tank { align-self: stretch; min-height: 26px; border-radius: 6px; background: var(--card); overflow: hidden; }
-  .tank i { display: block; height: 100%; background: var(--signal); transform-origin: 0 50%; scale: var(--full) 1; transition: scale 0.9s calc(var(--i) * 0.08s) var(--ease); }
+  .points { display: flex; flex-direction: column; gap: clamp(22px, 2.4vw, 34px); container-type: inline-size; }
+  .points ul { display: grid; gap: clamp(16px, 1.6vw, 22px); max-width: 50rem; }
+  .points li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 7px 14px; }
+  .counted { font-size: 1.05rem; font-weight: 700; line-height: 1.25; }
+  .counted small { display: block; font-size: 0.9rem; font-weight: 500; color: var(--soft); }
+  .points b { font-size: 1.35rem; font-weight: 900; line-height: 1; letter-spacing: -0.03em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .points b small { font-size: 0.88rem; font-weight: 500; letter-spacing: 0; color: var(--soft); }
+  .points p { color: var(--soft); }
+  .points p a { color: var(--text); }
+  @container (min-width: 460px) { .counted small { display: inline; margin-left: 10px; } }
+  /* A row of squares in one element: the mask cuts them out. The first part covers the full squares, the second the last, partly earned one. */
+  .tens { --lit: var(--tens); --one: calc(100% / var(--of)); position: relative; grid-column: 1 / -1; width: calc(var(--of) / 29.8 * 100%); aspect-ratio: calc(var(--of) * 26 / 21); background: var(--heat-0); clip-path: inset(0 1px 0 0); mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 21'%3E%3Crect width='21' height='21' rx='4.5'/%3E%3C/svg%3E") 0 0 / var(--one) 100%; transition: --lit 0.9s calc(var(--i) * 0.1s) var(--ease); }
+  .tens::before, .tens::after { content: ''; position: absolute; inset: 0 auto 0 0; width: calc(round(down, var(--lit)) * var(--one)); background: var(--signal); }
+  .tens::after { left: calc(round(down, var(--lit)) * var(--one)); width: var(--one); opacity: mod(var(--lit), 1); }
   .with-claude { display: flex; flex-direction: column; background: var(--clay-deep); color: #fff; }
   .with-claude > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 30px clamp(30px, 4vw, 60px); align-items: center; flex: 1; margin-top: 20px; }
   .with-claude strong { display: block; font-size: clamp(4.4rem, 6vw, 6.6rem); font-weight: 900; line-height: 0.95; letter-spacing: -0.065em; }
@@ -104,20 +112,30 @@
   .hundred::before { --full: calc(round(down, var(--lit) / var(--per)) * var(--row)); --part: calc(mod(round(down, var(--lit)), var(--per)) * 100% / var(--per)); content: ''; position: absolute; inset: 0; background: #fff; clip-path: polygon(0 0, 100% 0, 100% var(--full), var(--part) var(--full), var(--part) calc(var(--full) + var(--row)), 0 calc(var(--full) + var(--row))); }
   /* Both fill up when they scroll into view. Without scripts they are simply full. */
   @media (scripting: enabled) {
-    .points:not([data-seen]) .tank i { scale: 0 1; }
+    .points:not([data-seen]) .tens { --lit: 0; }
     .with-claude:not([data-seen]) .hundred { --lit: 0; }
   }
 
-  .beside { display: grid; grid-template-columns: 1fr 1fr; background: var(--dusk); color: var(--on-dusk); }
-  .beside a { display: flex; align-items: center; gap: 18px; padding: clamp(26px, 3.2vw, 46px) var(--gutter); text-decoration: none; transition: background 0.25s, color 0.25s; }
-  .beside a + a { border-left: 1px solid rgb(255 255 255 / 0.16); }
-  .beside svg { flex: none; width: 30px; height: 30px; color: var(--dusk-mark); }
-  .beside a > span:last-child { min-width: 0; }
-  .beside small { display: block; font-size: 0.98rem; }
-  .beside b { display: block; font-size: clamp(1.2rem, 2.4vw, 1.9rem); font-weight: 900; line-height: 1.1; letter-spacing: -0.04em; overflow-wrap: anywhere; }
-  @media (hover: hover) {
-    .beside a:hover { background: var(--signal); color: var(--on-signal); }
-    .beside a:hover svg { color: var(--on-signal); }
+  /* A few lines cut out of the ranking. They stand next to the score, or three of them side by side under it where Claude takes that place. */
+  .with-claude + .beside { grid-column: 1 / -1; }
+  .with-claude + .beside .far { display: none; }
+  .beside > div { border: 1px solid var(--line); border-radius: 14px; background: var(--lift); overflow: hidden; }
+  .beside header { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 13px 18px 11px; background: var(--card); }
+  .beside h2 { font-size: 1.1rem; font-weight: 800; line-height: 1.2; letter-spacing: -0.015em; }
+  .beside header a { flex: none; }
+  .beside li { border-top: 1px solid var(--line); }
+  .beside li > * { display: grid; grid-template-columns: 2.5em auto minmax(0, 1fr) auto; align-items: center; gap: 12px; height: 100%; padding: 12px 18px; text-decoration: none; transition: background 0.2s; }
+  .beside li span:first-child { color: var(--soft); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .beside li b { font-size: 1.1rem; font-weight: 800; line-height: 1.2; letter-spacing: -0.015em; overflow-wrap: anywhere; }
+  .beside li small { display: block; font-size: 0.9rem; font-weight: 500; letter-spacing: 0; color: var(--soft); }
+  .beside li strong { font-size: 1.35rem; font-weight: 900; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+  .beside [aria-current] { background: color-mix(in srgb, var(--signal) 14%, transparent); }
+  @media (hover: hover) { .beside li a:hover { background: var(--card); } }
+  .beside a:active { background: var(--card); }
+  @media (min-width: 1000px) {
+    .with-claude + .beside ol { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); }
+    .with-claude + .beside li { border-top: 0; }
+    .with-claude + .beside li + li { border-left: 1px solid var(--line); }
   }
   @media (max-width: 860px) {
     .routes a:active { background: color-mix(in srgb, var(--soft) 22%, var(--card)); }
@@ -132,6 +150,8 @@
     .visa::after { inset: 0 0 auto; width: auto; height: 40px; background: linear-gradient(transparent, var(--fold)); rotate: 180deg; }
     .shine { display: none; }
     .halves { grid-template-columns: minmax(0, 1fr); }
+    .points + .beside { padding-top: 0; }
+    .beside .far { display: none; }
   }
   @media (max-width: 760px) {
     .holder h1 { font-size: 1.65rem; }
@@ -154,16 +174,12 @@
     .figures { grid-template-columns: repeat(4, auto); gap: 10px; }
     .figures dd { font-size: clamp(1.3rem, 6.6vw, 1.7rem); }
     .figures dt { font-size: 0.8rem; }
-    .points li { grid-template-columns: 6.6em minmax(0, 1fr) 5.8em; gap: 10px; }
-    .points ul { min-height: 230px; }
     .with-claude > div { grid-template-columns: minmax(0, 1fr); }
     .hundred { --per: 20; width: 100%; }
-    .beside { grid-template-columns: minmax(0, 1fr); }
-    .beside a + a { border-left: 0; border-top: 1px solid rgb(255 255 255 / 0.16); }
-    .beside a { padding-block: 18px; }
   }
   @media (max-width: 350px) {
     .photo { width: 92px; }
     .holder h1, .holder h1.long { font-size: 1.4rem; }
+    .beside li > * { gap: 9px; padding-inline: 13px; }
   }
 }
