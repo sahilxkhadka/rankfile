@@ -3,6 +3,7 @@ import type { Row } from '@pipeline/metrics.mjs';
 import { claudeCommits, claudeShare } from '@pipeline/metrics.mjs';
 import { Scene } from '@/components/Scene';
 import { Graph, type Square } from '@/features/home/Graph';
+import { Headline } from '@/features/home/Headline';
 import { Leaders } from '@/features/home/Leaders';
 import { SearchButton } from '@/features/search/SearchButton';
 import { num } from '@/lib/format';
@@ -27,9 +28,9 @@ export default function Home() {
       <StructuredData graph={[{ '@type': 'WebSite', name: 'Wander GitRank', url: at('/'), description: DESCRIPTION, inLanguage: 'en' }, { '@type': 'Dataset', name: 'GitHub developer rankings by country', description: DESCRIPTION, url: at('/'), dateModified: totals().updatedAt, isAccessibleForFree: true, creator: { '@type': 'Organization', name: 'Wander GitRank', url: at('/') } }]} />
       <Scene play="lift" className="stage">
         <div className="pitch">
-          <h1 aria-label="Where do you rank on GitHub?"><em><span>Where do you</span></em><em><span>rank on GitHub?</span></em></h1>
-          <p>{num(totals().people)} developers in {places.length} countries, ranked by a year of public work.</p>
-          <SearchButton className="finder" aria-label="Search by username or country"><span><SearchIcon /><span>Username or country</span></span><b>Search</b></SearchButton>
+          <Headline places={places} />
+          <SearchButton className="finder" aria-label="Search by username or country"><SearchIcon /><span>Username or country</span></SearchButton>
+          <ul className="glance"><li>{num(totals().people)} developers</li><li>{places.length} countries</li><li>Updated monthly</li></ul>
         </div>
         <Leaders places={places} world={world.slice(0, 10).map(({ login, id, country, score }) => ({ login, id, country, score, badge: badge(country!) }))} />
       </Scene>

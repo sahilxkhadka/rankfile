@@ -3,11 +3,26 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
 gsap.registerPlugin(ScrollTrigger);
 
-/** Scroll-driven motion, by name. A `Scene` picks one and downloads this file once its page is on screen. */
+/** Motion that needs GSAP, by name. A `Scene` picks one and downloads this file once its page is on screen. */
 const plays = {
   /** The first screen lifts away like a page. */
   lift(root: HTMLElement) {
     if (matchMedia('(min-width: 1181px)').matches) gsap.to(root, { borderBottomLeftRadius: 90, borderBottomRightRadius: 90, scaleX: 0.95, ease: 'none', scrollTrigger: { trigger: root, start: 'top top', end: 'bottom top', scrub: 0.4 } });
+  },
+  /** The end of the headline turns through the countries that fit on its line and comes back. Pointing at the headline turns it again. */
+  turn(root: HTMLElement) {
+    const edge = root.getBoundingClientRect().right;
+    const [rest, ...stops] = gsap.utils.toArray<HTMLElement>('.turn > span', root);
+    const round = [rest, ...stops.filter((stop) => stop.getBoundingClientRect().right <= edge).slice(0, 3), rest];
+    const timeline = gsap.timeline({ delay: 1.7, defaults: { duration: 0.6, ease: 'power3.inOut', stagger: 0.024 } });
+    round.slice(1).forEach((next, i) => {
+      const at = i * 1.55;
+      timeline.to(round[i].children, { yPercent: -125 }, at).set(next, { visibility: 'visible' }, at).set(next.children, { yPercent: 125, stagger: 0 }, at)
+        .to(next.children, { yPercent: 0 }, at + 0.07);
+    });
+    const again = () => { if (!timeline.isActive()) timeline.restart(); };
+    root.addEventListener('pointerenter', again);
+    return () => root.removeEventListener('pointerenter', again);
   },
   /** The contribution graph fills up week by week. */
   commit(root: HTMLElement) {
