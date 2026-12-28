@@ -9,8 +9,25 @@
     line-height: 1.5;
   }
   * { -webkit-tap-highlight-color: transparent; }
-  html { background: var(--sky); color: var(--text); scrollbar-color: var(--soft) transparent; }
+  html { background: var(--sky); color: var(--text); scrollbar-gutter: stable; }
   html { -webkit-text-size-adjust: 100%; }
+
+  /* Scrollbars: a slim line at the very edge that thickens under the pointer. Touch screens keep their own. */
+  @media (hover: hover) and (pointer: fine) {
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { margin-block: 4px; }
+    ::-webkit-scrollbar-thumb { min-height: 44px; border: solid transparent; border-width: 0 2px; border-radius: 4px / 2px; background: var(--thumb) padding-box; }
+    ::-webkit-scrollbar-thumb:hover, ::-webkit-scrollbar-thumb:active { border-left-width: 0; border-radius: 3px 5px 5px 3px / 3px; background-color: var(--thumb-on); }
+    [data-slot]::-webkit-scrollbar-track { margin-block: 6px 10px; }
+    /* The page's own scrollbar is outside what a dialog can shade, so it is shaded with it. Browsers take its look from the body. */
+    html:has([data-slot='dialog-overlay']) { --edge: color-mix(in srgb, var(--sky) 40%, rgb(1 4 9)); --edge-thumb: color-mix(in srgb, var(--thumb) 40%, rgb(1 4 9)); }
+    body::-webkit-scrollbar { background: var(--edge, var(--sky)); }
+    body::-webkit-scrollbar-thumb { background-color: var(--edge-thumb, var(--thumb)); }
+    body::-webkit-scrollbar-thumb:hover, body::-webkit-scrollbar-thumb:active { background-color: var(--edge-thumb, var(--thumb-on)); }
+    @supports not selector(::-webkit-scrollbar) {
+      * { scrollbar-width: thin; scrollbar-color: var(--thumb) transparent; }
+    }
+  }
   body { position: relative; overflow-x: clip; min-height: 100dvh; }
   a { color: inherit; text-decoration: underline; text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
   button { cursor: pointer; }

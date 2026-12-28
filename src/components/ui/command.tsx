@@ -19,7 +19,7 @@ function CommandInput({ className, children, ...props }: Omit<ComponentProps<typ
 }
 
 function CommandList({ className, ...props }: ComponentProps<typeof CommandPrimitive.List>) {
-  return <CommandPrimitive.List data-slot="command-list" data-lenis-prevent className={cn('max-h-[56vh] min-h-0 scroll-py-2 overflow-x-hidden overflow-y-auto overscroll-contain p-2 outline-none', className)} {...props} />;
+  return <CommandPrimitive.List data-slot="command-list" data-lenis-prevent className={cn('scroller max-h-[56vh] min-h-0 scroll-py-2 py-2 pl-2 outline-none', className)} {...props} />;
 }
 
 function CommandEmpty({ className, ...props }: ComponentProps<typeof CommandPrimitive.Empty>) {

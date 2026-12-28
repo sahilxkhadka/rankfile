@@ -34,7 +34,7 @@ function ComboboxContent({ className, ...props }: ComboboxPrimitive.Popup.Props)
 }
 
 function ComboboxList({ className, ...props }: ComboboxPrimitive.List.Props) {
-  return <ComboboxPrimitive.List data-slot="combobox-list" data-lenis-prevent className={cn('min-h-0 flex-1 scroll-py-1.5 overflow-y-auto overscroll-contain pt-1.5 outline-none data-empty:p-0', className)} {...props} />;
+  return <ComboboxPrimitive.List data-slot="combobox-list" data-lenis-prevent className={cn('scroller -mr-1.5 -mb-1.5 min-h-0 flex-1 scroll-py-1.5 py-1.5 outline-none data-empty:p-0', className)} {...props} />;
 }
 
 function ComboboxItem({ className, children, ...props }: ComboboxPrimitive.Item.Props) {
