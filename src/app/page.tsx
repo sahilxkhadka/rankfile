@@ -27,7 +27,7 @@ export default function Home() {
         <div className="pitch">
           <h1 aria-label="Where do you rank on GitHub?"><em><span>Where do you</span></em><em><span>rank on GitHub?</span></em></h1>
           <p>{num(totals().people)} developers in {places.length} countries, ranked by a year of public work.</p>
-          <SearchButton className="finder"><span><SearchIcon /><span>Username or country</span></span><b>Search</b></SearchButton>
+          <SearchButton className="finder" aria-label="Search by username or country"><span><SearchIcon /><span>Username or country</span></span><b>Search</b></SearchButton>
         </div>
         <Leaders places={places} world={world.slice(0, 10).map(({ login, id, name, country, score }) => ({ login, id, name, country, score }))} />
       </Scene>
