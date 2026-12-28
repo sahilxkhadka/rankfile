@@ -1,7 +1,8 @@
 import 'server-only';
-import { LENSES, claudeCommits, cityBoards, rankBy, type Row, type User } from '@pipeline/metrics.mjs';
+import { cityBoards, rankBy, type Row, type User } from '@pipeline/metrics.mjs';
 import { loadAll, uniqueUsers, type StoredCountry } from '@pipeline/store.mjs';
 import colors from '../../config/language-colors.json';
+import { OVERALL, RANKINGS, lensOf } from '@/lib/lenses';
 import { languagesOf } from '@/lib/tally';
 import type { City, Country, Language, SearchIndex } from '@/lib/types';
 
@@ -27,7 +28,7 @@ const PAGES = 100;
 
 const stored = once(() => new Map(loadAll().map((c) => [c.slug, { ...c, users: c.users.map((u, i) => (i < PAGES ? u : { ...u, late: true })) }])));
 const people = once(() => uniqueUsers([...stored().values()]));
-const worldPlaces = once(() => new Map(rankBy(people(), LENSES[0]).map((u, i) => [u.login, i + 1])));
+const worldPlaces = once(() => new Map(rankBy(people(), OVERALL).map((u, i) => [u.login, i + 1])));
 
 const slim = (u: User, country = u.country): Row => ({
   login: u.login, id: u.id, name: u.name, country, location: u.location, language: u.language,
@@ -36,47 +37,38 @@ const slim = (u: User, country = u.country): Row => ({
   claude: u.claude && { commits: u.claude.commits, total: u.claude.total }, before: u.before, late: u.late,
 });
 
-/** How many have been checked for commits with Claude, and how many of those have any. */
-const withClaude = (users: User[]) => ({ checked: users.filter((u) => u.claude).length, withClaude: users.filter((u) => claudeCommits(u) > 0).length });
-
 /** Every covered country, by name. */
-export const countries = once((): Country[] => [...stored().values()].map((c) => {
-  const { slug, name, iso, region, developers, users } = c;
-  return { slug, name, iso, region, developers, ranked: users.length, ...withClaude(users) };
-}).sort((a, b) => a.name.localeCompare(b.name)));
+export const countries = once((): Country[] => [...stored().values()].map(({ slug, name, iso, developers, users }) => (
+  { slug, name, iso, developers, ranked: users.length }
+)).sort((a, b) => a.name.localeCompare(b.name)));
 
 export const totals = once(() => ({
   people: people().length,
-  ...withClaude(people()),
   countries: stored().size,
   updatedAt: [...stored().values()].map((c) => c.updatedAt).sort().at(-1) ?? new Date(0).toISOString(),
 }));
 
 /** The top of the world for one way of ranking. */
 export const WORLD = 200;
-export const worldBoard = (key: string, count = WORLD) => rankBy(people(), LENSES.find((lens) => lens.key === key)!).slice(0, count).map((u) => slim(u));
+export const worldBoard = (key: string, count = WORLD) => rankBy(people(), lensOf(key)).slice(0, count).map((u) => slim(u));
 
 export const rowsOf = (slug: string) => stored().get(slug)?.users.map((u) => slim(u, slug)) ?? [];
 
-const speak = (users: User[]): Language[] => languagesOf(users).map(([name, count]) => ({ name, count, color: (colors as Record<string, string>)[name] ?? '#8b949e' }));
-/** What everyone ranked mostly writes, most common first. */
-export const worldLanguages = once(() => speak(people()));
+/** What people mostly write, most common first. */
+export const languages = (users: Row[]): Language[] => languagesOf(users).map(([name, count]) => ({ name, count, color: (colors as Record<string, string>)[name] ?? '#8b949e' }));
 
 /** How many of a ranking come with the page. The rest download behind it. */
 const FIRST = 25;
-
-/** A country's place in the world by how many developers it has. */
-const bySize = once(() => new Map([...countries()].sort((a, b) => b.developers - a.developers).map((c, i) => [c.slug, i + 1])));
 
 export function countryPage(slug: string) {
   const c = stored().get(slug);
   const country = countries().find((entry) => entry.slug === slug);
   if (!c || !country) return undefined;
   const cities: City[] = cityBoards(c.users, c.cities).slice(0, 12);
-  return { country, cities, languages: speak(c.users), size: bySize().get(slug)!, rows: rowsOf(slug).slice(0, FIRST), entryFollowers: c.entryFollowers, updatedAt: c.updatedAt };
+  return { country, cities, languages: languages(c.users), rows: rowsOf(slug).slice(0, FIRST), entryFollowers: c.entryFollowers, updatedAt: c.updatedAt };
 }
 
-const standings = perCountry((c) => LENSES.map((lens) => {
+const standings = perCountry((c) => RANKINGS.map((lens) => {
   const list = rankBy(c.users, lens);
   return { lens, of: list.length, places: new Map(list.map((u, i) => [u.login, i + 1])) };
 }));
@@ -111,7 +103,7 @@ export const searchIndex = once((): SearchIndex => {
   const at = new Map(countries().map((c, i) => [c.slug, i]));
   return {
     countries: countries().map((c) => [c.slug, c.name, c.iso, c.ranked, c.developers]),
-    people: rankBy(people(), LENSES[0]).map((u) => {
+    people: rankBy(people(), OVERALL).map((u) => {
       const hit = [u.login, u.name === u.login ? '' : u.name, at.get(u.country)!, u.id] as const;
       return u.late ? [...hit, 1] : [...hit];
     }),

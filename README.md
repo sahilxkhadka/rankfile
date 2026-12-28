@@ -9,14 +9,14 @@ GitHub developers in 150 countries, ranked by how they work.
 
 <img src="docs/images/home.jpg" alt="The Rankfile home page: a search box under the headline Where do you rank on GitHub, beside the top ten, with their pictures, flags and scores" width="100%">
 
-<img src="docs/images/country.jpg" alt="Japan's ranking, with a few facts and its languages above a tab for each way to rank" width="32%"> <img src="docs/images/claude.jpg" alt="A contribution graph with a square for each top developer, darker the more they commit with Claude" width="32%"> <img src="docs/images/passport.jpg" alt="An open passport with a developer's photo, rank, and year as a bar chart" width="32%">
+<img src="docs/images/country.jpg" alt="Japan's ranking: its languages as a coloured bar, a tab for each way to rank, and the list" width="32%"> <img src="docs/images/claude.jpg" alt="A contribution graph with a square for each top developer, darker the more they commit with Claude" width="32%"> <img src="docs/images/passport.jpg" alt="An open passport with a developer's photo, rank, and year as a bar chart" width="32%">
 
 </div>
 
 Most GitHub rankings sort by one number, and automated commits win. Rankfile looks at steady days, code review and teamwork, and shows how much of someone's public work is co-authored with Claude.
 
-- **Seven rankings**: overall, contributions (public or total), commits with Claude, streak, rising, code reviews and followers.
-- **Country and city rankings**: up to 250 developers per country, all readable right here as Markdown. On the website, narrow them down by language or city, and download any of them as a spreadsheet.
+- **Four rankings on the website**: overall, contributions (public or total), commits with Claude, and followers. The lists in this repository add streak, rising and code reviews.
+- **Country and city rankings**: up to 250 developers per country, all readable right here as Markdown. On the website, narrow them down by language or city.
 - **Anyone can join**: add your username to [`config/guests.json`](config/guests.json), no following needed.
 - **Passports**: a page per developer, with their ranks, their year and where their score comes from. Comes with a picture to share and a README badge.
 - **Who codes with Claude**: a contribution graph of the world's top developers, a square each, darker the more they commit with Claude.

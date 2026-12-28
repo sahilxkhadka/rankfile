@@ -10,5 +10,5 @@ export function CountryPicker({ places, here = '' }: { places: Place[]; here?: s
     const by = new URLSearchParams(location.search).get('by');
     go((slug ? `/country/${slug}` : '/rankings') + (by ? `?by=${by}` : ''));
   };
-  return <Picker label="Country" text={here ? 'Change country' : 'Pick a country'} value={here} onChange={pick} options={[{ value: '', label: 'The world' }, ...places.map(({ slug, name, iso }) => ({ value: slug, label: name, iso }))]} />;
+  return <Picker label="Country" text={here ? <>Change<span className="wide-only"> country</span></> : 'Pick a country'} value={here} onChange={pick} options={[{ value: '', label: 'The world' }, ...places.map(({ slug, name, iso }) => ({ value: slug, label: name, iso }))]} />;
 }

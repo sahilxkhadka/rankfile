@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { LENSES, totalContributions, cityBoards, claudeCommits, livesIn, SCORE_PARTS, claudeShare, momentum, parseCalendar, rankBy, sparkline, streaks, overallScore } from '../scripts/lib/metrics.mjs';
+import { LENSES, totalContributions, cityBoards, claudeCommits, livesIn, SCORE_PARTS, claudeShare, momentum, parseCalendar, rankBy, sparkline, streaks, overallScore, toRow } from '../scripts/lib/metrics.mjs';
 
 test('an empty today does not break a streak, an empty yesterday does', () => {
   assert.deepEqual(streaks([1, 1, 0, 1, 1, 1, 0]), { current: 3, longest: 3 });
@@ -21,6 +21,15 @@ test('calendar: weekday totals start on Sunday', () => {
   assert.deepEqual(parsed.weekdays, [4, 0, 0, 0, 0, 0, 0]);
   assert.equal(parsed.activeDays, 1);
   assert.deepEqual(parsed.weeks, [4]);
+});
+
+test('stray spaces in a name are tidied, and a blank name falls back to the username', () => {
+  const node = (name) => ({
+    login: 'ada', databaseId: 1, name, createdAt: '2020-01-01T00:00:00Z', followers: { totalCount: 1 }, repositories: { nodes: [] },
+    contributionsCollection: { contributionCalendar: { totalContributions: 0, weeks: [] } },
+  });
+  assert.equal(toRow(node('Ada  Lovelace ')).name, 'Ada Lovelace');
+  assert.equal(toRow(node('  ')).name, 'ada');
 });
 
 test('the score tops out at 1000 and volume alone cannot win', () => {

@@ -38,7 +38,9 @@ function Lookup({ slug, login }: { slug: string; login: string }) {
 function useTitle(title: string | undefined) {
   useLayoutEffect(() => {
     if (!title) return;
-    const name = () => { if (document.title !== title) document.title = title; };
+    // The browser tidies the spaces in a title, so this compares with what it kept, never with what was asked for.
+    let kept: string | undefined;
+    const name = () => { if (document.title !== kept) { document.title = title; kept = document.title; } };
     name();
     const watcher = new MutationObserver(name);
     watcher.observe(document.head, { childList: true, subtree: true, characterData: true });

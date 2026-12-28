@@ -99,7 +99,7 @@ export function toRow(node) {
   return derive({
     login: node.login,
     id: node.databaseId,
-    name: node.name || node.login,
+    name: node.name?.replace(/\s+/g, ' ').trim() || node.login,
     location: node.location ?? '',
     company: node.company ?? '',
     since: Number(node.createdAt.slice(0, 4)),
@@ -149,9 +149,9 @@ export const LENSES = [
   { key: 'contributions', title: 'Contributions', column: 'Contributions', value: (u) => u.contributions },
   { key: 'total', within: 'contributions', title: 'Total contributions', column: 'Total', value: totalContributions },
   { key: 'claude', title: 'With Claude', column: 'Commits with Claude', value: claudeCommits, keep: (u) => (claudeShare(u) ?? 0) > 0 },
-  { key: 'streak', title: 'Streak', column: 'Streak', value: (u) => u.streak, keep: (u) => u.streak > 0 },
-  { key: 'momentum', title: 'Rising', column: 'Change', value: (u) => u.momentum, keep: (u) => u.momentum > 0 && u.contributions >= 100 && quarter(u.weeks, 1) >= 100 },
-  { key: 'reviews', title: 'Reviews', column: 'Reviews', value: (u) => u.reviews, keep: (u) => u.reviews > 0 },
+  { key: 'streak', listed: true, title: 'Streak', column: 'Streak', value: (u) => u.streak, keep: (u) => u.streak > 0 },
+  { key: 'momentum', listed: true, title: 'Rising', column: 'Change', value: (u) => u.momentum, keep: (u) => u.momentum > 0 && u.contributions >= 100 && quarter(u.weeks, 1) >= 100 },
+  { key: 'reviews', listed: true, title: 'Reviews', column: 'Reviews', value: (u) => u.reviews, keep: (u) => u.reviews > 0 },
   { key: 'followers', title: 'Followers', column: 'Followers', value: (u) => u.followers },
 ];
 

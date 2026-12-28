@@ -3,9 +3,9 @@ import { CheckIcon, ChevronsUpDownIcon } from 'lucide-react';
 import { useState } from 'react';
 import { Combobox, ComboboxContent, ComboboxEmpty, ComboboxInput, ComboboxItem, ComboboxList, ComboboxTrigger } from '@/components/ui/combobox';
 import { Drawer, DrawerClose, DrawerContent, DrawerHeader, DrawerTitle, DrawerTrigger } from '@/components/ui/drawer';
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
+import { Select, SelectContent, SelectItem, SelectTrigger } from '@/components/ui/select';
 import { usePhone } from '@/lib/media';
-import { Current, Row, look, type Option, type PickerProps } from './Picker';
+import { Current, Row, labelOf, look, type Option, type PickerProps } from './Picker';
 
 /** The list behind a `Picker`, already open: a menu on a desktop, a bottom sheet on a phone. Long lists can be searched. */
 export default function PickerMenu(props: PickerProps) {
@@ -18,8 +18,8 @@ function Short(props: PickerProps) {
   const { label, value, options, onChange } = props;
   return (
     <Select defaultOpen modal={false} items={options} value={value} onValueChange={(next) => onChange(next ?? '')}>
-      <SelectTrigger aria-label={label} className={look(props)}><SelectValue /></SelectTrigger>
-      <SelectContent>{options.map((o) => <SelectItem key={o.value} value={o.value}>{o.label}</SelectItem>)}</SelectContent>
+      <SelectTrigger aria-label={`${label}: ${labelOf(props)}`} className={look(props)}><Current {...props} /></SelectTrigger>
+      <SelectContent>{options.map((o) => <SelectItem key={o.value} value={o.value}><Row option={o} /></SelectItem>)}</SelectContent>
     </Select>
   );
 }

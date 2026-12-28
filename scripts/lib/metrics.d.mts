@@ -12,7 +12,7 @@ export type User = Row & {
   company: string; since: number; prs: number; issues: number; longestStreak: number;
   weekdays: number[]; topRepo: { name: string; stars: number } | null; guest?: boolean;
 };
-export type Lens = { key: string; title: string; column: string; value: (u: Row) => number; keep?: (u: Row) => boolean; within?: string };
+export type Lens = { key: string; title: string; column: string; value: (u: Row) => number; keep?: (u: Row) => boolean; within?: string; /** Only in the repository's lists. On the website, fewer choices are easier. */ listed?: boolean };
 export type ScorePart = { key: string; weight: number; ceiling: number; label: string; of: (u: User) => number };
 
 export const LENSES: Lens[];

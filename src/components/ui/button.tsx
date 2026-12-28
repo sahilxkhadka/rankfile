@@ -13,6 +13,7 @@ const buttonVariants = cva('btn', {
       ghost: 'btn-ghost',
       /** Sits in a row of tabs. */
       tab: 'line-tab',
+      /** Looks however the place it sits in says. */
     },
     size: {
       default: '',

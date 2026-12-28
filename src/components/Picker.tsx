@@ -1,6 +1,6 @@
 'use client';
 import { ChevronsUpDownIcon } from 'lucide-react';
-import { Suspense, lazy, useState } from 'react';
+import { Suspense, lazy, useState, type ReactNode } from 'react';
 import { buttonVariants } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import { Flag } from './Flag';
@@ -10,7 +10,7 @@ export type PickerProps = {
   label: string; value: string; options: Option[]; onChange: (value: string) => void;
   variant?: 'secondary' | 'tab'; className?: string;
   /** What the button says, when it isn't the current choice. */
-  text?: string;
+  text?: ReactNode;
 };
 
 const menu = () => import('./PickerMenu');
@@ -31,7 +31,7 @@ const chosen = ({ options, value }: PickerProps) => options.find((o) => o.value 
 export const labelOf = (props: PickerProps) => chosen(props)?.label ?? '';
 export const look = ({ variant = 'secondary', className }: PickerProps) => cn(buttonVariants({ variant }), 'min-w-0', className);
 
-export const Row = ({ option }: { option?: Option }) => (
+export const Row = ({ option }: { option?: Omit<Option, 'label'> & { label: ReactNode } }) => (
   <>
     {option?.iso && <Flag iso={option.iso} />}
     <span className="min-w-0 flex-1 truncate text-left">{option?.label}</span>
