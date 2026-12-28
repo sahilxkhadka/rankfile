@@ -2,7 +2,7 @@
 
 99 ranked out of 37,990 developers who list Malaysia on GitHub. Entry needs about 152 followers. Updated 2026-12-25.
 
-10 of the 15 people checked so far published commits co-authored with Claude in the past year.
+11 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/MOHAMMEDFAHD"><img src="https://avatars.githubusercontent.com/u/93455327?s=48" width="24" height="24" alt=""></a> [MOHAMMEDFAHD](https://github.com/MOHAMMEDFAHD)<br><sub>Mohammed Fahd Abrah</sub> | **719** | 1,712 | 1,818 | 0 | +30% | 0 | 156 | 0 | ▅▅▆▆▇▇▅▂▃▄▃█ |
 | 14 | <a href="https://github.com/rc-chuah"><img src="https://avatars.githubusercontent.com/u/44928288?s=48" width="24" height="24" alt=""></a> [rc-chuah](https://github.com/rc-chuah)<br><sub>RC Chuah</sub> | **719** | 1,112 | 1,112 | 0 | -11% | 20 | 1,789 | 0 | ▃▂▃▄▂▅▆▄▃▄█▂ |
 | 15 | <a href="https://github.com/MuhammadLuqman-99"><img src="https://avatars.githubusercontent.com/u/92778267?s=48" width="24" height="24" alt=""></a> [MuhammadLuqman-99](https://github.com/MuhammadLuqman-99)<br><sub>Muhammad Luqman</sub> | **704** | 591 | 21,619 | 47 | +15% | 1 | 159 | 353 <sub>61.1%</sub> | ▂▂▂▁▂▁▂▂▅▅█▇ |
-| 16 | <a href="https://github.com/farhan-helmy"><img src="https://avatars.githubusercontent.com/u/59960562?s=48" width="24" height="24" alt=""></a> [farhan-helmy](https://github.com/farhan-helmy)<br><sub>Farhan Helmy</sub> | **689** | 201 | 4,434 | 90 | +86% | 7 | 386 | · | ▂▃▄▂▂█▂▄▄▇█▇ |
+| 16 | <a href="https://github.com/farhan-helmy"><img src="https://avatars.githubusercontent.com/u/59960562?s=48" width="24" height="24" alt=""></a> [farhan-helmy](https://github.com/farhan-helmy)<br><sub>Farhan Helmy</sub> | **689** | 201 | 4,434 | 90 | +86% | 7 | 386 | 117 <sub>54.7%</sub> | ▂▃▄▂▂█▂▄▄▇█▇ |
 | 17 | <a href="https://github.com/jzbz"><img src="https://avatars.githubusercontent.com/u/4731927?s=48" width="24" height="24" alt=""></a> [jzbz](https://github.com/jzbz)<br><sub>Jonathan Zeppettini</sub> | **687** | 3,045 | 3,045 | 143 | +29% | 1 | 255 | · | ▁▁▁▁▁▁▃▃▄▂▃█ |
 | 18 | <a href="https://github.com/MoH-Malaysia"><img src="https://avatars.githubusercontent.com/u/87315214?s=48" width="24" height="24" alt=""></a> [MoH-Malaysia](https://github.com/MoH-Malaysia)<br><sub>Ministry of Health Malaysia</sub> | **677** | 1,780 | 1,780 | 0 | -61% | 0 | 699 | · | ▆█▇█▆█▆▆▇▅▂▁ |
 | 19 | <a href="https://github.com/zishaan1911"><img src="https://avatars.githubusercontent.com/u/180066371?s=48" width="24" height="24" alt=""></a> [zishaan1911](https://github.com/zishaan1911)<br><sub>Zishaan Ahmed</sub> | **676** | 3,787 | 7,460 | 0 | +77% | 1 | 162 | · | ▁▁▁▁▁▁▁▁▅▆█▅ |
@@ -184,9 +184,10 @@
 | 2 | <a href="https://github.com/MuhammadLuqman-99"><img src="https://avatars.githubusercontent.com/u/92778267?s=48" width="24" height="24" alt=""></a> [MuhammadLuqman-99](https://github.com/MuhammadLuqman-99)<br><sub>Muhammad Luqman</sub> | **353 <sub>61.1%</sub>** | ▂▂▂▁▂▁▂▂▅▅█▇ |
 | 3 | <a href="https://github.com/shuvonsec"><img src="https://avatars.githubusercontent.com/u/83355567?s=48" width="24" height="24" alt=""></a> [shuvonsec](https://github.com/shuvonsec)<br><sub>Md Shariar Shanaz Shuvon</sub> | **307 <sub>18%</sub>** | ▂▂▂▂▂▂▂▂█▁▁▁ |
 | 4 | <a href="https://github.com/crynobone"><img src="https://avatars.githubusercontent.com/u/172966?s=48" width="24" height="24" alt=""></a> [crynobone](https://github.com/crynobone)<br><sub>Mior Muhammad Zaki</sub> | **237 <sub>6%</sub>** | ▂▃▃▃▂▂▂▂▂▂▂█ |
-| 5 | <a href="https://github.com/mkhairi"><img src="https://avatars.githubusercontent.com/u/7901659?s=48" width="24" height="24" alt=""></a> [mkhairi](https://github.com/mkhairi)<br><sub>Khairi Adnan</sub> | **70 <sub>8.7%</sub>** | ▁▁▁▂▂▃▄▃▄▇█▇ |
-| 6 | <a href="https://github.com/alextanhongpin"><img src="https://avatars.githubusercontent.com/u/6033638?s=48" width="24" height="24" alt=""></a> [alextanhongpin](https://github.com/alextanhongpin)<br><sub>Alex Tan Hong Pin</sub> | **8 <sub>1.3%</sub>** | ▃▄▄▅▂▃▃▄▅▆█▅ |
-| 7 | <a href="https://github.com/rob0pup"><img src="https://avatars.githubusercontent.com/u/38285616?s=48" width="24" height="24" alt=""></a> [rob0pup](https://github.com/rob0pup)<br><sub>Robin</sub> | **3 <sub>0.7%</sub>** | ▄█▇▇▆▄▄▂▂▄▂▁ |
+| 5 | <a href="https://github.com/farhan-helmy"><img src="https://avatars.githubusercontent.com/u/59960562?s=48" width="24" height="24" alt=""></a> [farhan-helmy](https://github.com/farhan-helmy)<br><sub>Farhan Helmy</sub> | **117 <sub>54.7%</sub>** | ▂▃▄▂▂█▂▄▄▇█▇ |
+| 6 | <a href="https://github.com/mkhairi"><img src="https://avatars.githubusercontent.com/u/7901659?s=48" width="24" height="24" alt=""></a> [mkhairi](https://github.com/mkhairi)<br><sub>Khairi Adnan</sub> | **70 <sub>8.7%</sub>** | ▁▁▁▂▂▃▄▃▄▇█▇ |
+| 7 | <a href="https://github.com/alextanhongpin"><img src="https://avatars.githubusercontent.com/u/6033638?s=48" width="24" height="24" alt=""></a> [alextanhongpin](https://github.com/alextanhongpin)<br><sub>Alex Tan Hong Pin</sub> | **8 <sub>1.3%</sub>** | ▃▄▄▅▂▃▃▄▅▆█▅ |
+| 8 | <a href="https://github.com/rob0pup"><img src="https://avatars.githubusercontent.com/u/38285616?s=48" width="24" height="24" alt=""></a> [rob0pup](https://github.com/rob0pup)<br><sub>Robin</sub> | **3 <sub>0.7%</sub>** | ▄█▇▇▆▄▄▂▂▄▂▁ |
 
 </details>
 

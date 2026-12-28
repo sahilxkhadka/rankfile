@@ -2,7 +2,7 @@
 
 100 ranked out of 4,757 developers who list Kyrgyzstan on GitHub. Entry needs about 38 followers. Updated 2026-12-25.
 
-11 of the 15 people checked so far published commits co-authored with Claude in the past year.
+12 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/Eldar2021"><img src="https://avatars.githubusercontent.com/u/76556278?s=48" width="24" height="24" alt=""></a> [Eldar2021](https://github.com/Eldar2021)<br><sub>Eldiiar Almazbek</sub> | **576** | 1,177 | 1,368 | 0 | -47% | 19 | 80 | 117 <sub>13.3%</sub> | ▃▄▂▃█▂▁▁▃▁▁▂ |
 | 14 | <a href="https://github.com/soffokl"><img src="https://avatars.githubusercontent.com/u/8612618?s=48" width="24" height="24" alt=""></a> [soffokl](https://github.com/soffokl)<br><sub>Dmitry Shihovtsev</sub> | **546** | 305 | 1,944 | 5 | +180% | 37 | 50 | 8 <sub>3.7%</sub> | ▁▂▁▂▁▂▂▂▂▃▄█ |
 | 15 | <a href="https://github.com/songhee24"><img src="https://avatars.githubusercontent.com/u/44497623?s=48" width="24" height="24" alt=""></a> [songhee24](https://github.com/songhee24)<br><sub>Azamat</sub> | **543** | 216 | 14,078 | 88 | +44% | 0 | 132 | 41 <sub>26.5%</sub> | ▁▁▁▁▁▁▂▁▁▂▆█ |
-| 16 | <a href="https://github.com/bilolidin-dev"><img src="https://avatars.githubusercontent.com/u/230121896?s=48" width="24" height="24" alt=""></a> [bilolidin-dev](https://github.com/bilolidin-dev)<br><sub>BILOLIDIN</sub> | **534** | 1,393 | 1,753 | 0 | -44% | 0 | 43 | · | ▁▁▁▁▁▂▃▃█▄▁▁ |
+| 16 | <a href="https://github.com/bilolidin-dev"><img src="https://avatars.githubusercontent.com/u/230121896?s=48" width="24" height="24" alt=""></a> [bilolidin-dev](https://github.com/bilolidin-dev)<br><sub>BILOLIDIN</sub> | **534** | 1,393 | 1,753 | 0 | -44% | 0 | 43 | 2 <sub>0.2%</sub> | ▁▁▁▁▁▂▃▃█▄▁▁ |
 | 17 | <a href="https://github.com/Elkhan2003"><img src="https://avatars.githubusercontent.com/u/98739225?s=48" width="24" height="24" alt=""></a> [Elkhan2003](https://github.com/Elkhan2003)<br><sub>Elkhan Sharshenbekov</sub> | **531** | 76 | 12,315 | 60 | -3% | 0 | 101 | · | ▂▃▃▅█▇▅▃▄▃▆▇ |
 | 18 | <a href="https://github.com/esen"><img src="https://avatars.githubusercontent.com/u/150481?s=48" width="24" height="24" alt=""></a> [esen](https://github.com/esen)<br><sub>Esenbek Kydyr uulu</sub> | **526** | 360 | 360 | 0 | -30% | 111 | 49 | · | ▄▆▅█▅▆▅█▂▅▃▃ |
 | 19 | <a href="https://github.com/hellohelldar"><img src="https://avatars.githubusercontent.com/u/61784200?s=48" width="24" height="24" alt=""></a> [hellohelldar](https://github.com/hellohelldar)<br><sub>Eldar Azamatov</sub> | **517** | 55 | 4,042 | 2 | -5% | 0 | 50 | · | ▂▃▂▃▂▅▆▄█▅▅▃ |
@@ -191,6 +191,7 @@
 | 8 | <a href="https://github.com/ilkhom19"><img src="https://avatars.githubusercontent.com/u/70379907?s=48" width="24" height="24" alt=""></a> [ilkhom19](https://github.com/ilkhom19)<br><sub>Ilkhom Sidikov</sub> | **24 <sub>3.5%</sub>** | ▁▂▂▄▂▃▂▂▇█▆▆ |
 | 9 | <a href="https://github.com/soffokl"><img src="https://avatars.githubusercontent.com/u/8612618?s=48" width="24" height="24" alt=""></a> [soffokl](https://github.com/soffokl)<br><sub>Dmitry Shihovtsev</sub> | **8 <sub>3.7%</sub>** | ▁▂▁▂▁▂▂▂▂▃▄█ |
 | 10 | <a href="https://github.com/bashu"><img src="https://avatars.githubusercontent.com/u/144783?s=48" width="24" height="24" alt=""></a> [bashu](https://github.com/bashu)<br><sub>Basil Sh.</sub> | **6 <sub>0.7%</sub>** | ▄▄▂▂▂▂▂▅▇▃█▆ |
+| 11 | <a href="https://github.com/bilolidin-dev"><img src="https://avatars.githubusercontent.com/u/230121896?s=48" width="24" height="24" alt=""></a> [bilolidin-dev](https://github.com/bilolidin-dev)<br><sub>BILOLIDIN</sub> | **2 <sub>0.2%</sub>** | ▁▁▁▁▁▂▃▃█▄▁▁ |
 
 </details>
 

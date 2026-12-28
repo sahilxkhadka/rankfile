@@ -2,7 +2,7 @@
 
 100 ranked out of 8,205 developers who list Latvia on GitHub. Entry needs about 55 followers. Updated 2026-12-25.
 
-9 of the 15 people checked so far published commits co-authored with Claude in the past year.
+9 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/lafriks"><img src="https://avatars.githubusercontent.com/u/165205?s=48" width="24" height="24" alt=""></a> [lafriks](https://github.com/lafriks)<br><sub>Lauris B</sub> | **688** | 662 | 718 | 1 | -7% | 248 | 107 | 0 | ▅▄▂▅▃█▆▄█▅█▅ |
 | 14 | <a href="https://github.com/DEgITx"><img src="https://avatars.githubusercontent.com/u/207785?s=48" width="24" height="24" alt=""></a> [DEgITx](https://github.com/DEgITx)<br><sub>Alexey Kasyanchuk</sub> | **673** | 1,640 | 2,711 | 14 | +15% | 3 | 103 | 0 | ▂█▂▅▅▆▄▄▄▅▅▆ |
 | 15 | <a href="https://github.com/EriksRemess"><img src="https://avatars.githubusercontent.com/u/176241?s=48" width="24" height="24" alt=""></a> [EriksRemess](https://github.com/EriksRemess)<br><sub>Ēriks</sub> | **673** | 747 | 2,098 | 11 | -50% | 1 | 97 | 0 | ▂█▆▄▂▃▆▅▅▃▄▂ |
-| 16 | <a href="https://github.com/attenzione"><img src="https://avatars.githubusercontent.com/u/284987?s=48" width="24" height="24" alt=""></a> [attenzione](https://github.com/attenzione)<br><sub>Sergey Margaritov</sub> | **665** | 227 | 2,939 | 1 | +22% | 0 | 67 | · | ▃▄▂▂▃▂▃▄▅▄▆█ |
+| 16 | <a href="https://github.com/attenzione"><img src="https://avatars.githubusercontent.com/u/284987?s=48" width="24" height="24" alt=""></a> [attenzione](https://github.com/attenzione)<br><sub>Sergey Margaritov</sub> | **665** | 227 | 2,939 | 1 | +22% | 0 | 67 | 0 | ▃▄▂▂▃▂▃▄▅▄▆█ |
 | 17 | <a href="https://github.com/wonderwhy-er"><img src="https://avatars.githubusercontent.com/u/1150639?s=48" width="24" height="24" alt=""></a> [wonderwhy-er](https://github.com/wonderwhy-er)<br><sub>Eduard Ruzga</sub> | **651** | 629 | 629 | 1 | +52% | 15 | 499 | · | ▃▄▂█▂▂▁▁▃▂▂▃ |
 | 18 | <a href="https://github.com/aivars"><img src="https://avatars.githubusercontent.com/u/774359?s=48" width="24" height="24" alt=""></a> [aivars](https://github.com/aivars)<br><sub>Aivars</sub> | **643** | 140 | 8,237 | 5 | +3% | 1 | 478 | · | ▁▁█▂▂▂▂▂▃▂▂▂ |
 | 19 | <a href="https://github.com/aivarsk"><img src="https://avatars.githubusercontent.com/u/103240?s=48" width="24" height="24" alt=""></a> [aivarsk](https://github.com/aivarsk)<br><sub>Aivars Kalvāns</sub> | **628** | 1,063 | 1,643 | 0 | +293% | 0 | 98 | · | ▁▁▂▁▁▁▁▁▂▃▄█ |

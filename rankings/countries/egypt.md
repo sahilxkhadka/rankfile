@@ -2,7 +2,7 @@
 
 250 ranked out of 83,454 developers who list Egypt on GitHub. Entry needs about 201 followers. Updated 2026-12-28.
 
-12 of the 22 people checked so far published commits co-authored with Claude in the past year.
+13 of the 23 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/SamyShaawat"><img src="https://avatars.githubusercontent.com/u/99166913?s=48" width="24" height="24" alt=""></a> [SamyShaawat](https://github.com/SamyShaawat)<br><sub>Samy Shaawat</sub> | **761** | 2,246 | 4,434 | 4 | +692% | 1 | 299 | 0 | ▂▂▂▃▂▃▁▁▁▃▇█ |
 | 14 | <a href="https://github.com/30omda"><img src="https://avatars.githubusercontent.com/u/74777795?s=48" width="24" height="24" alt=""></a> [30omda](https://github.com/30omda)<br><sub>Mohamed ShamsEldeen</sub> | **757** | 575 | 4,289 | 3 | +22% | 7 | 343 | 12 <sub>15.6%</sub> | ▂▆▇▄▅▆▄▄▃▅█▅ |
 | 15 | <a href="https://github.com/AhmadIbrahiim"><img src="https://avatars.githubusercontent.com/u/17949497?s=48" width="24" height="24" alt=""></a> [AhmadIbrahiim](https://github.com/AhmadIbrahiim)<br><sub>Ahmed Ibrahim</sub> | **754** | 621 | 16,342 | 36 | 0% | 2 | 375 | 0 | ▃▄▃▃▃▃▄▅▅██▆ |
-| 16 | <a href="https://github.com/harryadel"><img src="https://avatars.githubusercontent.com/u/6644545?s=48" width="24" height="24" alt=""></a> [harryadel](https://github.com/harryadel)<br><sub>Harry Adel</sub> | **750** | 567 | 3,991 | 3 | +74% | 17 | 208 | · | ▂▃▃▃▃▃▂▂▄▃▅█ |
+| 16 | <a href="https://github.com/harryadel"><img src="https://avatars.githubusercontent.com/u/6644545?s=48" width="24" height="24" alt=""></a> [harryadel](https://github.com/harryadel)<br><sub>Harry Adel</sub> | **750** | 567 | 3,991 | 3 | +74% | 17 | 208 | 45 <sub>3.9%</sub> | ▂▃▃▃▃▃▂▂▄▃▅█ |
 | 17 | <a href="https://github.com/hatemhosny"><img src="https://avatars.githubusercontent.com/u/10176547?s=48" width="24" height="24" alt=""></a> [hatemhosny](https://github.com/hatemhosny)<br><sub>Hatem Hosny</sub> | **748** | 1,784 | 1,996 | 1 | +19% | 5 | 514 | 0 | ▁▂▃▇▃▄▄▁▇█▃▂ |
 | 18 | <a href="https://github.com/mo-hossam-stack"><img src="https://avatars.githubusercontent.com/u/203466594?s=48" width="24" height="24" alt=""></a> [mo-hossam-stack](https://github.com/mo-hossam-stack)<br><sub>Mohamed Hossam</sub> | **742** | 3,054 | 3,192 | 365+ | -10% | 0 | 254 | · | ▆▇▆▆▅██▆▇▅▆▅ |
 | 19 | <a href="https://github.com/xmonader"><img src="https://avatars.githubusercontent.com/u/64129?s=48" width="24" height="24" alt=""></a> [xmonader](https://github.com/xmonader) | **741** | 4,695 | 12,240 | 24 | +45% | 13 | 283 | · | ▁▁▁▁▃▂▂▂▇▅▃█ |
@@ -336,13 +336,14 @@
 | 3 | <a href="https://github.com/amElnagdy"><img src="https://avatars.githubusercontent.com/u/7650147?s=48" width="24" height="24" alt=""></a> [amElnagdy](https://github.com/amElnagdy)<br><sub>Ahmed Nagdy</sub> | **230 <sub>33.7%</sub>** | ▁▁▁▁▁▁▁▄█▇▇█ |
 | 4 | <a href="https://github.com/yshalsager"><img src="https://avatars.githubusercontent.com/u/17043808?s=48" width="24" height="24" alt=""></a> [yshalsager](https://github.com/yshalsager)<br><sub>Youssif Shaaban Alsager</sub> | **216 <sub>11.4%</sub>** | ▂▂▂█▃▂▂▃▂▁▆█ |
 | 5 | <a href="https://github.com/MohabMohie"><img src="https://avatars.githubusercontent.com/u/19201898?s=48" width="24" height="24" alt=""></a> [MohabMohie](https://github.com/MohabMohie)<br><sub>Mohab Mohie</sub> | **85 <sub>1.7%</sub>** | ▁▁▂▂▂▂▄▆▅▅▄█ |
-| 6 | <a href="https://github.com/noorgx"><img src="https://avatars.githubusercontent.com/u/61813444?s=48" width="24" height="24" alt=""></a> [noorgx](https://github.com/noorgx)<br><sub>Noor Zakaria</sub> | **40 <sub>2.8%</sub>** | ▁▁▁▂▁▁▁▂▂▂▄█ |
-| 7 | <a href="https://github.com/m-abdelwahab"><img src="https://avatars.githubusercontent.com/u/27310414?s=48" width="24" height="24" alt=""></a> [m-abdelwahab](https://github.com/m-abdelwahab)<br><sub>Mahmoud Abdelwahab</sub> | **39 <sub>19.2%</sub>** | ▂▃▂▂▃▅█▄▆▃█▅ |
-| 8 | <a href="https://github.com/30omda"><img src="https://avatars.githubusercontent.com/u/74777795?s=48" width="24" height="24" alt=""></a> [30omda](https://github.com/30omda)<br><sub>Mohamed ShamsEldeen</sub> | **12 <sub>15.6%</sub>** | ▂▆▇▄▅▆▄▄▃▅█▅ |
-| 9 | <a href="https://github.com/khaledhosny"><img src="https://avatars.githubusercontent.com/u/93914?s=48" width="24" height="24" alt=""></a> [khaledhosny](https://github.com/khaledhosny)<br><sub>Khaled Hosny</sub> | **8 <sub>0.3%</sub>** | ▁▂▂▂▃▂▂▂▃▇█▃ |
-| 10 | <a href="https://github.com/AhmedNassar7"><img src="https://avatars.githubusercontent.com/u/119369731?s=48" width="24" height="24" alt=""></a> [AhmedNassar7](https://github.com/AhmedNassar7)<br><sub>Ahmed Nassar</sub> | **6 <sub>0.3%</sub>** | ▁▁▁▁▃▃▅█▅▃▃▂ |
-| 11 | <a href="https://github.com/SamoTech"><img src="https://avatars.githubusercontent.com/u/5285768?s=48" width="24" height="24" alt=""></a> [SamoTech](https://github.com/SamoTech)<br><sub>Ossama Hashim</sub> | **5 <sub>0.1%</sub>** | ▁▄▂▅▁▂▁▁█▄▄▃ |
-| 12 | <a href="https://github.com/amrbashir"><img src="https://avatars.githubusercontent.com/u/48618675?s=48" width="24" height="24" alt=""></a> [amrbashir](https://github.com/amrbashir)<br><sub>Amr Bashir</sub> | **1 <sub>0.1%</sub>** | ▅▆▆▆▂▄▇▂▆▆█▄ |
+| 6 | <a href="https://github.com/harryadel"><img src="https://avatars.githubusercontent.com/u/6644545?s=48" width="24" height="24" alt=""></a> [harryadel](https://github.com/harryadel)<br><sub>Harry Adel</sub> | **45 <sub>3.9%</sub>** | ▂▃▃▃▃▃▂▂▄▃▅█ |
+| 7 | <a href="https://github.com/noorgx"><img src="https://avatars.githubusercontent.com/u/61813444?s=48" width="24" height="24" alt=""></a> [noorgx](https://github.com/noorgx)<br><sub>Noor Zakaria</sub> | **40 <sub>2.8%</sub>** | ▁▁▁▂▁▁▁▂▂▂▄█ |
+| 8 | <a href="https://github.com/m-abdelwahab"><img src="https://avatars.githubusercontent.com/u/27310414?s=48" width="24" height="24" alt=""></a> [m-abdelwahab](https://github.com/m-abdelwahab)<br><sub>Mahmoud Abdelwahab</sub> | **39 <sub>19.2%</sub>** | ▂▃▂▂▃▅█▄▆▃█▅ |
+| 9 | <a href="https://github.com/30omda"><img src="https://avatars.githubusercontent.com/u/74777795?s=48" width="24" height="24" alt=""></a> [30omda](https://github.com/30omda)<br><sub>Mohamed ShamsEldeen</sub> | **12 <sub>15.6%</sub>** | ▂▆▇▄▅▆▄▄▃▅█▅ |
+| 10 | <a href="https://github.com/khaledhosny"><img src="https://avatars.githubusercontent.com/u/93914?s=48" width="24" height="24" alt=""></a> [khaledhosny](https://github.com/khaledhosny)<br><sub>Khaled Hosny</sub> | **8 <sub>0.3%</sub>** | ▁▂▂▂▃▂▂▂▃▇█▃ |
+| 11 | <a href="https://github.com/AhmedNassar7"><img src="https://avatars.githubusercontent.com/u/119369731?s=48" width="24" height="24" alt=""></a> [AhmedNassar7](https://github.com/AhmedNassar7)<br><sub>Ahmed Nassar</sub> | **6 <sub>0.3%</sub>** | ▁▁▁▁▃▃▅█▅▃▃▂ |
+| 12 | <a href="https://github.com/SamoTech"><img src="https://avatars.githubusercontent.com/u/5285768?s=48" width="24" height="24" alt=""></a> [SamoTech](https://github.com/SamoTech)<br><sub>Ossama Hashim</sub> | **5 <sub>0.1%</sub>** | ▁▄▂▅▁▂▁▁█▄▄▃ |
+| 13 | <a href="https://github.com/amrbashir"><img src="https://avatars.githubusercontent.com/u/48618675?s=48" width="24" height="24" alt=""></a> [amrbashir](https://github.com/amrbashir)<br><sub>Amr Bashir</sub> | **1 <sub>0.1%</sub>** | ▅▆▆▆▂▄▇▂▆▆█▄ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 98 ranked out of 1,454 developers who list Macau on GitHub. Entry needs about 18 followers. Updated 2026-12-25.
 
-7 of the 15 people checked so far published commits co-authored with Claude in the past year.
+8 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/ygqygq2"><img src="https://avatars.githubusercontent.com/u/17672440?s=48" width="24" height="24" alt=""></a> [ygqygq2](https://github.com/ygqygq2)<br><sub>Chinge Yang</sub> | **595** | 582 | 1,858 | 0 | +625% | 0 | 29 | 0 | ▇▆▇▆▆▃▁▁▃▆██ |
 | 14 | <a href="https://github.com/samyycX"><img src="https://avatars.githubusercontent.com/u/60744529?s=48" width="24" height="24" alt=""></a> [samyycX](https://github.com/samyycX)<br><sub>samyyc</sub> | **580** | 480 | 864 | 0 | -11% | 14 | 31 | 0 | ▃▃▂▃▅▄▂██▅▂█ |
 | 15 | <a href="https://github.com/layumi"><img src="https://avatars.githubusercontent.com/u/8390471?s=48" width="24" height="24" alt=""></a> [layumi](https://github.com/layumi)<br><sub>Zhedong Zheng</sub> | **576** | 644 | 653 | 9 | -35% | 0 | 2,084 | 0 | ▂▄▂▃▂█▅▃▄▃▅▃ |
-| 16 | <a href="https://github.com/Boom5426"><img src="https://avatars.githubusercontent.com/u/83391363?s=48" width="24" height="24" alt=""></a> [Boom5426](https://github.com/Boom5426)<br><sub>Bo li &#40;李波&#41;</sub> | **574** | 841 | 841 | 1 | +215% | 2 | 77 | · | ▂▂▅▃▂▁▂▂▆▆█▇ |
+| 16 | <a href="https://github.com/Boom5426"><img src="https://avatars.githubusercontent.com/u/83391363?s=48" width="24" height="24" alt=""></a> [Boom5426](https://github.com/Boom5426)<br><sub>Bo li &#40;李波&#41;</sub> | **574** | 841 | 841 | 1 | +215% | 2 | 77 | 61 <sub>7.9%</sub> | ▂▂▅▃▂▁▂▂▆▆█▇ |
 | 17 | <a href="https://github.com/LunchBox"><img src="https://avatars.githubusercontent.com/u/37430?s=48" width="24" height="24" alt=""></a> [LunchBox](https://github.com/LunchBox)<br><sub>Daniel</sub> | **533** | 471 | 8,135 | 15 | +19% | 0 | 18 | · | ▁▁▁▁▄▃▁▃▂▂█▆ |
 | 18 | <a href="https://github.com/hominsu"><img src="https://avatars.githubusercontent.com/u/14991225?s=48" width="24" height="24" alt=""></a> [hominsu](https://github.com/hominsu)<br><sub>Homing So</sub> | **524** | 253 | 581 | 4 | +45% | 0 | 44 | · | ▁▅▃▂▂▄▅▂▅▄▄█ |
 | 19 | <a href="https://github.com/simoniong"><img src="https://avatars.githubusercontent.com/u/131174?s=48" width="24" height="24" alt=""></a> [simoniong](https://github.com/simoniong)<br><sub>Simon Iong</sub> | **477** | 1,322 | 1,322 | 0 | -67% | 0 | 27 | · | ▁▁▁█▂▄▅▁▁▂▁▁ |
@@ -183,9 +183,10 @@
 | 2 | <a href="https://github.com/mugpeng"><img src="https://avatars.githubusercontent.com/u/52995448?s=48" width="24" height="24" alt=""></a> [mugpeng](https://github.com/mugpeng)<br><sub>Peng</sub> | **361 <sub>13.5%</sub>** | ▁▁▁▂▃▃▁▃█▃▆▂ |
 | 3 | <a href="https://github.com/wahengchang"><img src="https://avatars.githubusercontent.com/u/5538753?s=48" width="24" height="24" alt=""></a> [wahengchang](https://github.com/wahengchang)<br><sub>peterchang</sub> | **204 <sub>34.9%</sub>** | ▁▂▂█▂▃▁▁▅▁▃▄ |
 | 4 | <a href="https://github.com/K4Lok"><img src="https://avatars.githubusercontent.com/u/82365010?s=48" width="24" height="24" alt=""></a> [K4Lok](https://github.com/K4Lok)<br><sub>KaLok Sam</sub> | **75 <sub>48.4%</sub>** | ▁▂▂▂▃▄▄▅▇▅█▇ |
-| 5 | <a href="https://github.com/sou350121"><img src="https://avatars.githubusercontent.com/u/26254602?s=48" width="24" height="24" alt=""></a> [sou350121](https://github.com/sou350121)<br><sub>KenSou</sub> | **28 <sub>0.5%</sub>** | ▅▄█▆▄▅▄▄▅▅▆▆ |
-| 6 | <a href="https://github.com/yyyyyyounger"><img src="https://avatars.githubusercontent.com/u/55580370?s=48" width="24" height="24" alt=""></a> [yyyyyyounger](https://github.com/yyyyyyounger)<br><sub>Rookie, LIN</sub> | **23 <sub>1.4%</sub>** | ▂▃▂▃▁▁▂█▃▃█▇ |
-| 7 | <a href="https://github.com/HaroldHuanrongLIU"><img src="https://avatars.githubusercontent.com/u/83053555?s=48" width="24" height="24" alt=""></a> [HaroldHuanrongLIU](https://github.com/HaroldHuanrongLIU) | **4 <sub>1.1%</sub>** | ▁▄▇▃▄▃▆▇▄▆▅█ |
+| 5 | <a href="https://github.com/Boom5426"><img src="https://avatars.githubusercontent.com/u/83391363?s=48" width="24" height="24" alt=""></a> [Boom5426](https://github.com/Boom5426)<br><sub>Bo li &#40;李波&#41;</sub> | **61 <sub>7.9%</sub>** | ▂▂▅▃▂▁▂▂▆▆█▇ |
+| 6 | <a href="https://github.com/sou350121"><img src="https://avatars.githubusercontent.com/u/26254602?s=48" width="24" height="24" alt=""></a> [sou350121](https://github.com/sou350121)<br><sub>KenSou</sub> | **28 <sub>0.5%</sub>** | ▅▄█▆▄▅▄▄▅▅▆▆ |
+| 7 | <a href="https://github.com/yyyyyyounger"><img src="https://avatars.githubusercontent.com/u/55580370?s=48" width="24" height="24" alt=""></a> [yyyyyyounger](https://github.com/yyyyyyounger)<br><sub>Rookie, LIN</sub> | **23 <sub>1.4%</sub>** | ▂▃▂▃▁▁▂█▃▃█▇ |
+| 8 | <a href="https://github.com/HaroldHuanrongLIU"><img src="https://avatars.githubusercontent.com/u/83053555?s=48" width="24" height="24" alt=""></a> [HaroldHuanrongLIU](https://github.com/HaroldHuanrongLIU) | **4 <sub>1.1%</sub>** | ▁▄▇▃▄▃▆▇▄▆▅█ |
 
 </details>
 

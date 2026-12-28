@@ -2,7 +2,7 @@
 
 **Overall** · [Contributions](contributions.md) · [Total contributions](total.md) · [With Claude](claude.md) · [Streak](streak.md) · [Rising](momentum.md) · [Reviews](reviews.md) · [Followers](followers.md)
 
-Top 100 of 24,960 ranked developers in 150 countries.
+Top 100 of 26,593 ranked developers in 150 countries.
 
 | # | Developer | Country | Score | Year |
 |--:|:--|:--|--:|:--|
@@ -42,7 +42,7 @@ Top 100 of 24,960 ranked developers in 150 countries.
 | 34 | <a href="https://github.com/bbatsov"><img src="https://avatars.githubusercontent.com/u/103882?s=48" width="24" height="24" alt=""></a> [bbatsov](https://github.com/bbatsov)<br><sub>Bozhidar Batsov</sub> | 🇧🇬 [Bulgaria](../countries/bulgaria.md) | **958** | ▁▅▅▃▂█▆▃▄▄▆▃ |
 | 35 | <a href="https://github.com/bee-san"><img src="https://avatars.githubusercontent.com/u/10378052?s=48" width="24" height="24" alt=""></a> [bee-san](https://github.com/bee-san)<br><sub>Autumn &#40;Bee&#41;</sub> | 🇯🇵 [Japan](../countries/japan.md) | **958** | ▁▁▁▁▅▃▂▂█▅▇▅ |
 | 36 | <a href="https://github.com/frenck"><img src="https://avatars.githubusercontent.com/u/195327?s=48" width="24" height="24" alt=""></a> [frenck](https://github.com/frenck)<br><sub>Franck Nijhof</sub> | 🇳🇱 [Netherlands](../countries/netherlands.md) | **958** | ▁▂▂▂▃▅▃▃▄█▅▃ |
-| 37 | <a href="https://github.com/elie222"><img src="https://avatars.githubusercontent.com/u/3090527?s=48" width="24" height="24" alt=""></a> [elie222](https://github.com/elie222)<br><sub>Elie Steinbock</sub> | 🇮🇱 [Israel](../countries/israel.md) | **957** | ▃▃▃▃▂▃▂▃▄▄██ |
+| 37 | <a href="https://github.com/elie222"><img src="https://avatars.githubusercontent.com/u/3090527?s=48" width="24" height="24" alt=""></a> [elie222](https://github.com/elie222)<br><sub>Elie Steinbock</sub> | 🇮🇱 [Israel](../countries/israel.md) | **957** | ▄▄▃▃▂▃▂▃▄▅█▇ |
 | 38 | <a href="https://github.com/hiyouga"><img src="https://avatars.githubusercontent.com/u/16256802?s=48" width="24" height="24" alt=""></a> [hiyouga](https://github.com/hiyouga)<br><sub>Yaowei Zheng</sub> | 🇨🇳 [China](../countries/china.md) | **957** | ▁▁▁▁▁▁▃▄▄▅█▃ |
 | 39 | <a href="https://github.com/sorrycc"><img src="https://avatars.githubusercontent.com/u/35128?s=48" width="24" height="24" alt=""></a> [sorrycc](https://github.com/sorrycc)<br><sub>chencheng &#40;云谦&#41;</sub> | 🇨🇳 [China](../countries/china.md) | **956** | ▃▂▃▂▃▃▂▂▂▇█▅ |
 | 40 | <a href="https://github.com/devxoul"><img src="https://avatars.githubusercontent.com/u/931655?s=48" width="24" height="24" alt=""></a> [devxoul](https://github.com/devxoul)<br><sub>Jeon Suyeol</sub> | 🇰🇷 [South Korea](../countries/south-korea.md) | **955** | ▂▃▃▃▃▅▂▃▆▄█▅ |
@@ -70,7 +70,7 @@ Top 100 of 24,960 ranked developers in 150 countries.
 | 62 | <a href="https://github.com/avelino"><img src="https://avatars.githubusercontent.com/u/31996?s=48" width="24" height="24" alt=""></a> [avelino](https://github.com/avelino)<br><sub>Avelino</sub> | 🇧🇷 [Brazil](../countries/brazil.md) | **945** | ▃▃▃▃▃▃▃▄▃▆█▆ |
 | 63 | <a href="https://github.com/justjavac"><img src="https://avatars.githubusercontent.com/u/359395?s=48" width="24" height="24" alt=""></a> [justjavac](https://github.com/justjavac)<br><sub>迷渡</sub> | 🇨🇳 [China](../countries/china.md) | **945** | ▁▁▂▄▁▆█▄▃▂▇▇ |
 | 64 | <a href="https://github.com/kazupon"><img src="https://avatars.githubusercontent.com/u/72989?s=48" width="24" height="24" alt=""></a> [kazupon](https://github.com/kazupon)<br><sub>kazuya kawaguchi</sub> | 🇯🇵 [Japan](../countries/japan.md) | **945** | ▂▂▂▂▄▄▃▂▄▄█▅ |
-| 65 | <a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=48" width="24" height="24" alt=""></a> [lirantal](https://github.com/lirantal)<br><sub>Liran Tal</sub> | 🇮🇱 [Israel](../countries/israel.md) | **945** | ▂▂▂▂█▆▃▃▂▂▅▃ |
+| 65 | <a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=48" width="24" height="24" alt=""></a> [lirantal](https://github.com/lirantal)<br><sub>Liran Tal</sub> | 🇮🇱 [Israel](../countries/israel.md) | **945** | ▂▂▂▃█▅▃▃▂▃▅▃ |
 | 66 | <a href="https://github.com/ljharb"><img src="https://avatars.githubusercontent.com/u/45469?s=48" width="24" height="24" alt=""></a> [ljharb](https://github.com/ljharb)<br><sub>Jordan Harband</sub> | 🇺🇸 [United States](../countries/united-states.md) | **945** | ▆▄▄▄▄▅▄▂▄▅█▅ |
 | 67 | <a href="https://github.com/luizomf"><img src="https://avatars.githubusercontent.com/u/553862?s=48" width="24" height="24" alt=""></a> [luizomf](https://github.com/luizomf)<br><sub>Otávio Miranda</sub> | 🇧🇷 [Brazil](../countries/brazil.md) | **945** | ▂▂▂▂▂▂▃▂▃▂▄█ |
 | 68 | <a href="https://github.com/samber"><img src="https://avatars.githubusercontent.com/u/2951285?s=48" width="24" height="24" alt=""></a> [samber](https://github.com/samber)<br><sub>Samuel Berthe</sub> | 🇫🇷 [France](../countries/france.md) | **945** | ▃▅▆▅▂▂▂▃█▄▆▃ |

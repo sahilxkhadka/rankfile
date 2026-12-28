@@ -2,7 +2,7 @@
 
 250 ranked out of 16,517 developers who list Ethiopia on GitHub. Entry needs about 62 followers. Updated 2026-12-28.
 
-11 of the 21 people checked so far published commits co-authored with Claude in the past year.
+11 of the 22 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/sifenfisaha"><img src="https://avatars.githubusercontent.com/u/190786260?s=48" width="24" height="24" alt=""></a> [sifenfisaha](https://github.com/sifenfisaha)<br><sub>Sifen Fisaha</sub> | **698** | 736 | 5,602 | 2 | +14% | 0 | 116 | 96 <sub>13.6%</sub> | ▂▅▄▃▄▄▅▃▅▅█▆ |
 | 14 | <a href="https://github.com/Leta-Kasahun"><img src="https://avatars.githubusercontent.com/u/193022391?s=48" width="24" height="24" alt=""></a> [Leta-Kasahun](https://github.com/Leta-Kasahun)<br><sub>&#42;&#42;Leta Kasahun&#42;&#42;</sub> | **688** | 1,702 | 2,249 | 0 | +20% | 0 | 78 | 0 | ▁▃▃▆▂▂▂▃█▆▂▄ |
 | 15 | <a href="https://github.com/iamTadaeltadi"><img src="https://avatars.githubusercontent.com/u/109872251?s=48" width="24" height="24" alt=""></a> [iamTadaeltadi](https://github.com/iamTadaeltadi)<br><sub>Tadaeel Shewarega</sub> | **674** | 2,517 | 13,642 | 1 | +2% | 0 | 131 | 0 | ▁▂▁▁▂▆█▅▁▁▂▁ |
-| 16 | <a href="https://github.com/ubeyidah"><img src="https://avatars.githubusercontent.com/u/159727076?s=48" width="24" height="24" alt=""></a> [ubeyidah](https://github.com/ubeyidah)<br><sub>Ubeyidah</sub> | **673** | 507 | 2,460 | 11 | +43% | 7 | 103 | · | ▅▃▃▃▄█▄▅▄▃▆▇ |
+| 16 | <a href="https://github.com/ubeyidah"><img src="https://avatars.githubusercontent.com/u/159727076?s=48" width="24" height="24" alt=""></a> [ubeyidah](https://github.com/ubeyidah)<br><sub>Ubeyidah</sub> | **673** | 507 | 2,460 | 11 | +43% | 7 | 103 | 0 | ▅▃▃▃▄█▄▅▄▃▆▇ |
 | 17 | <a href="https://github.com/Tommy-devgit"><img src="https://avatars.githubusercontent.com/u/201990122?s=48" width="24" height="24" alt=""></a> [Tommy-devgit](https://github.com/Tommy-devgit)<br><sub>Tomas Melesse</sub> | **669** | 724 | 3,220 | 35 | +16% | 0 | 83 | · | ▁▂▂▁▁▂▂▆█▃▄▅ |
 | 18 | <a href="https://github.com/yofabr"><img src="https://avatars.githubusercontent.com/u/169093816?s=48" width="24" height="24" alt=""></a> [yofabr](https://github.com/yofabr)<br><sub>Yoftahe Abraham</sub> | **669** | 953 | 1,295 | 0 | +6% | 37 | 257 | 0 | ▄▄█▅▄▆▄▂▃█▂▁ |
 | 19 | <a href="https://github.com/YosephSE"><img src="https://avatars.githubusercontent.com/u/88291669?s=48" width="24" height="24" alt=""></a> [YosephSE](https://github.com/YosephSE)<br><sub>Yoseph Kedir</sub> | **661** | 1,032 | 2,083 | 0 | +85% | 1 | 371 | 0 | ▁▆▇█▂▃▃▂▄▆▂▁ |

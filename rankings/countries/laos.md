@@ -2,7 +2,7 @@
 
 98 ranked out of 720 developers who list Laos on GitHub. Entry needs about 5 followers. Updated 2026-12-25.
 
-9 of the 15 people checked so far published commits co-authored with Claude in the past year.
+9 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/tinbotu"><img src="https://avatars.githubusercontent.com/u/666730?s=48" width="24" height="24" alt=""></a> [tinbotu](https://github.com/tinbotu)<br><sub>Akira KUMAGAI</sub> | **363** | 19 | 966 | 1 | +150% | 0 | 27 | 0 | ▃▆▄▂█▇▂▁▄▅█▂ |
 | 14 | <a href="https://github.com/med1213"><img src="https://avatars.githubusercontent.com/u/68408358?s=48" width="24" height="24" alt=""></a> [med1213](https://github.com/med1213)<br><sub>Med</sub> | **349** | 118 | 561 | 1 | 0% | 0 | 7 | 0 | ▄▅▂▄▄▆▄▆█▄▄▅ |
 | 15 | <a href="https://github.com/Dan16ssd"><img src="https://avatars.githubusercontent.com/u/91204027?s=48" width="24" height="24" alt=""></a> [Dan16ssd](https://github.com/Dan16ssd)<br><sub>Sinthanavanh Sinsamphanh</sub> | **346** | 429 | 429 | 0 | +171% | 0 | 35 | 201 <sub>53.2%</sub> | ▁▁▁▁▁▇▃▁▁▂█▄ |
-| 16 | <a href="https://github.com/Pitpy"><img src="https://avatars.githubusercontent.com/u/20512489?s=48" width="24" height="24" alt=""></a> [Pitpy](https://github.com/Pitpy)<br><sub>Pitpy BPSS</sub> | **342** | 13 | 4,220 | 1 | -13% | 0 | 7 | · | ▁▄▄▅▃▇▂▄█▂▄▅ |
+| 16 | <a href="https://github.com/Pitpy"><img src="https://avatars.githubusercontent.com/u/20512489?s=48" width="24" height="24" alt=""></a> [Pitpy](https://github.com/Pitpy)<br><sub>Pitpy BPSS</sub> | **342** | 13 | 4,220 | 1 | -13% | 0 | 7 | 0 | ▁▄▄▅▃▇▂▄█▂▄▅ |
 | 17 | <a href="https://github.com/Khamfai"><img src="https://avatars.githubusercontent.com/u/61783889?s=48" width="24" height="24" alt=""></a> [Khamfai](https://github.com/Khamfai)<br><sub>Txam &#40;Mini Bug&#41;</sub> | **339** | 91 | 1,357 | 0 | +270% | 0 | 6 | · | ▁▁▂▂▂▂▁▁▂▁▃█ |
 | 18 | <a href="https://github.com/Sengkue"><img src="https://avatars.githubusercontent.com/u/82859778?s=48" width="24" height="24" alt=""></a> [Sengkue](https://github.com/Sengkue)<br><sub>SengKueVang</sub> | **339** | 71 | 2,917 | 0 | +115% | 0 | 14 | · | ▇▂▁▁▁▁▁▁▂▂█▁ |
 | 19 | <a href="https://github.com/soulinmaikadua"><img src="https://avatars.githubusercontent.com/u/24851850?s=48" width="24" height="24" alt=""></a> [soulinmaikadua](https://github.com/soulinmaikadua)<br><sub>Soulin MAIKADUA</sub> | **325** | 12 | 679 | 0 | +39% | 0 | 7 | · | ▁▂▆▇▆▅▂▆██▆▃ |

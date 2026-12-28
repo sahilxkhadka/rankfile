@@ -2,7 +2,7 @@
 
 100 ranked out of 492 developers who list Mauritania on GitHub. Entry needs about 5 followers. Updated 2026-12-25.
 
-9 of the 15 people checked so far published commits co-authored with Claude in the past year.
+10 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/aadeina"><img src="https://avatars.githubusercontent.com/u/100243770?s=48" width="24" height="24" alt=""></a> [aadeina](https://github.com/aadeina)<br><sub>Amar</sub> | **470** | 145 | 936 | 2 | -55% | 1 | 15 | 0 | ▄▅▄▃▁▃█▅▂▂▄▃ |
 | 14 | <a href="https://github.com/deidine"><img src="https://avatars.githubusercontent.com/u/92623952?s=48" width="24" height="24" alt=""></a> [deidine](https://github.com/deidine)<br><sub>deidine&#47;cheigeur</sub> | **450** | 39 | 2,368 | 6 | +59% | 0 | 13 | 1 <sub>2.6%</sub> | ▄▇▃▅▅▅▄▃▅▅▆█ |
 | 15 | <a href="https://github.com/sons-of-titus"><img src="https://avatars.githubusercontent.com/u/43900700?s=48" width="24" height="24" alt=""></a> [sons-of-titus](https://github.com/sons-of-titus)<br><sub>Mourad Abdellahi</sub> | **445** | 1,146 | 2,751 | 0 | -13% | 0 | 9 | 42 <sub>3.7%</sub> | ▁▃▁▃▂▂▇▇▆▅█▆ |
-| 16 | <a href="https://github.com/FOFANA12"><img src="https://avatars.githubusercontent.com/u/31351331?s=48" width="24" height="24" alt=""></a> [FOFANA12](https://github.com/FOFANA12)<br><sub>FOFANA BAKARY</sub> | **441** | 185 | 1,654 | 0 | +95% | 2 | 12 | · | ▃▂▁▃▂▄▂▂▂█▃▂ |
+| 16 | <a href="https://github.com/FOFANA12"><img src="https://avatars.githubusercontent.com/u/31351331?s=48" width="24" height="24" alt=""></a> [FOFANA12](https://github.com/FOFANA12)<br><sub>FOFANA BAKARY</sub> | **441** | 185 | 1,654 | 0 | +95% | 2 | 12 | 1 <sub>0.7%</sub> | ▃▂▁▃▂▄▂▂▂█▃▂ |
 | 17 | <a href="https://github.com/myeljoud"><img src="https://avatars.githubusercontent.com/u/25517176?s=48" width="24" height="24" alt=""></a> [myeljoud](https://github.com/myeljoud)<br><sub>Mohamed Yahye El Joud</sub> | **420** | 17 | 7,222 | 5 | +17% | 0 | 16 | · | ▁▁▁▁▂▂▂▂▂▅█▄ |
 | 18 | <a href="https://github.com/medmahmoudhdaya"><img src="https://avatars.githubusercontent.com/u/192469611?s=48" width="24" height="24" alt=""></a> [medmahmoudhdaya](https://github.com/medmahmoudhdaya)<br><sub>med mahmoud hdaya</sub> | **416** | 155 | 714 | 0 | -15% | 0 | 11 | · | ▄▂▂▃█▆▂▁▁▁▂▂ |
 | 19 | <a href="https://github.com/AymanMady"><img src="https://avatars.githubusercontent.com/u/126827455?s=48" width="24" height="24" alt=""></a> [AymanMady](https://github.com/AymanMady)<br><sub>Bechir Mady</sub> | **400** | 521 | 521 | 0 | +247% | 0 | 159 | · | ▁▁▁▁▁▁▁▂▅▄▄█ |
@@ -190,6 +190,7 @@
 | 7 | <a href="https://github.com/babasahi"><img src="https://avatars.githubusercontent.com/u/77709362?s=48" width="24" height="24" alt=""></a> [babasahi](https://github.com/babasahi)<br><sub>Babe Saleh Dahi</sub> | **2 <sub>2%</sub>** | ▃▇▆█▆▅▃▃▆▅▅▅ |
 | 8 | <a href="https://github.com/mohameden19961"><img src="https://avatars.githubusercontent.com/u/205305118?s=48" width="24" height="24" alt=""></a> [mohameden19961](https://github.com/mohameden19961)<br><sub>abdy mohameden</sub> | **1 <sub>0.1%</sub>** | ▁▁▁▁▂█▁▁▁▁▁▁ |
 | 9 | <a href="https://github.com/deidine"><img src="https://avatars.githubusercontent.com/u/92623952?s=48" width="24" height="24" alt=""></a> [deidine](https://github.com/deidine)<br><sub>deidine&#47;cheigeur</sub> | **1 <sub>2.6%</sub>** | ▄▇▃▅▅▅▄▃▅▅▆█ |
+| 10 | <a href="https://github.com/FOFANA12"><img src="https://avatars.githubusercontent.com/u/31351331?s=48" width="24" height="24" alt=""></a> [FOFANA12](https://github.com/FOFANA12)<br><sub>FOFANA BAKARY</sub> | **1 <sub>0.7%</sub>** | ▃▂▁▃▂▄▂▂▂█▃▂ |
 
 </details>
 

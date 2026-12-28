@@ -2,7 +2,7 @@
 
 250 ranked out of 148,553 developers who list Japan on GitHub. Entry needs about 678 followers. Updated 2026-12-28.
 
-19 of the 19 people checked so far published commits co-authored with Claude in the past year.
+20 of the 20 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/matz"><img src="https://avatars.githubusercontent.com/u/30733?s=48" width="24" height="24" alt=""></a> [matz](https://github.com/matz)<br><sub>Yukihiro "Matz" Matsumoto</sub> | **924** | 28,255 | 28,259 | 365+ | 0% | 11 | 10,784 | 10,468 <sub>36.7%</sub> | ▁▁▁▁▂▂▂▂▄▅▅█ |
 | 14 | <a href="https://github.com/azu"><img src="https://avatars.githubusercontent.com/u/19714?s=48" width="24" height="24" alt=""></a> [azu](https://github.com/azu) | **923** | 6,605 | 6,605 | 365+ | +21% | 186 | 2,856 | 1,403 <sub>31.3%</sub> | ▄▅▄▅▄▃▃▃▃▃█▃ |
 | 15 | <a href="https://github.com/rsasaki0109"><img src="https://avatars.githubusercontent.com/u/18298605?s=48" width="24" height="24" alt=""></a> [rsasaki0109](https://github.com/rsasaki0109)<br><sub>Ryohei Sasaki</sub> | **921** | 42,734 | 42,734 | 113 | 0% | 12 | 859 | 2,320 <sub>11.2%</sub> | ▁▁▃▄▅█▃▂▃▇▂▃ |
-| 16 | <a href="https://github.com/babarot"><img src="https://avatars.githubusercontent.com/u/4442708?s=48" width="24" height="24" alt=""></a> [babarot](https://github.com/babarot)<br><sub>Masaki ISHIYAMA</sub> | **918** | 8,710 | 27,060 | 120 | +14% | 93 | 739 | · | ▁▃▃▃▂▂▂▁▅▅█▆ |
+| 16 | <a href="https://github.com/babarot"><img src="https://avatars.githubusercontent.com/u/4442708?s=48" width="24" height="24" alt=""></a> [babarot](https://github.com/babarot)<br><sub>Masaki ISHIYAMA</sub> | **918** | 8,710 | 27,060 | 120 | +14% | 93 | 739 | 1 | ▁▃▃▃▂▂▂▁▅▅█▆ |
 | 17 | <a href="https://github.com/cpojer"><img src="https://avatars.githubusercontent.com/u/13352?s=48" width="24" height="24" alt=""></a> [cpojer](https://github.com/cpojer)<br><sub>Christoph Nakazawa</sub> | **918** | 6,754 | 11,022 | 37 | +74% | 1,280 | 5,301 | unclear | ▂▂▂▂▃▂▁▁█▃▅▆ |
 | 18 | <a href="https://github.com/100yenadmin"><img src="https://avatars.githubusercontent.com/u/239388517?s=48" width="24" height="24" alt=""></a> [100yenadmin](https://github.com/100yenadmin)<br><sub>EVA</sub> | **917** | 23,861 | 60,601 | 149 | 0% | 867 | 972 | · | ▁▁▃▂▃▃▃▃▂▄██ |
 | 19 | <a href="https://github.com/taiki-e"><img src="https://avatars.githubusercontent.com/u/43724913?s=48" width="24" height="24" alt=""></a> [taiki-e](https://github.com/taiki-e)<br><sub>Taiki Endo</sub> | **916** | 9,465 | 11,231 | 46 | -12% | 291 | 1,034 | · | ▅▇▅▇▅▅▃▄▄▂█▆ |

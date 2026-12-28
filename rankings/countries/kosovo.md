@@ -2,7 +2,7 @@
 
 97 ranked out of 2,010 developers who list Kosovo on GitHub. Entry needs about 18 followers. Updated 2026-12-25.
 
-6 of the 15 people checked so far published commits co-authored with Claude in the past year.
+7 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/altinukshini"><img src="https://avatars.githubusercontent.com/u/1146789?s=48" width="24" height="24" alt=""></a> [altinukshini](https://github.com/altinukshini)<br><sub>Altin Ukshini</sub> | **532** | 36 | 2,556 | 0 | +2% | 1 | 53 | 0 | ▂▃▄▆█▅▅▅▂▃▃▆ |
 | 14 | <a href="https://github.com/ledjon-behluli"><img src="https://avatars.githubusercontent.com/u/46324828?s=48" width="24" height="24" alt=""></a> [ledjon-behluli](https://github.com/ledjon-behluli)<br><sub>Ledjon Behluli</sub> | **512** | 125 | 566 | 1 | -30% | 0 | 71 | 0 | ▆█▆▄▅▇▅▃█▃▃▃ |
 | 15 | <a href="https://github.com/Johnson-Berisha"><img src="https://avatars.githubusercontent.com/u/66844751?s=48" width="24" height="24" alt=""></a> [Johnson-Berisha](https://github.com/Johnson-Berisha)<br><sub>Johnson</sub> | **498** | 687 | 700 | 1 | -12% | 1 | 37 | 0 | █▄▂▅▂▁▁▁▁▁▁▁ |
-| 16 | <a href="https://github.com/lazineziri"><img src="https://avatars.githubusercontent.com/u/69989227?s=48" width="24" height="24" alt=""></a> [lazineziri](https://github.com/lazineziri)<br><sub>Iljas Neziri</sub> | **483** | 106 | 5,657 | 0 | -3% | 0 | 23 | · | ▁▁▁▅▅▃▃▅▃▃█▄ |
+| 16 | <a href="https://github.com/lazineziri"><img src="https://avatars.githubusercontent.com/u/69989227?s=48" width="24" height="24" alt=""></a> [lazineziri](https://github.com/lazineziri)<br><sub>Iljas Neziri</sub> | **483** | 106 | 5,657 | 0 | -3% | 0 | 23 | 6 <sub>5.9%</sub> | ▁▁▁▅▅▃▃▅▃▃█▄ |
 | 17 | <a href="https://github.com/adnit"><img src="https://avatars.githubusercontent.com/u/29920325?s=48" width="24" height="24" alt=""></a> [adnit](https://github.com/adnit)<br><sub>Adnit Kamberi</sub> | **479** | 142 | 1,872 | 0 | +242% | 0 | 38 | · | ▁▁▁▂▁▁▁▂▂▃█▃ |
 | 18 | <a href="https://github.com/Leart2003"><img src="https://avatars.githubusercontent.com/u/113311081?s=48" width="24" height="24" alt=""></a> [Leart2003](https://github.com/Leart2003)<br><sub>Leart Maloku</sub> | **453** | 768 | 875 | 0 | +40% | 0 | 62 | · | ▂▁▁▂▂▁▁▅█▆█▅ |
 | 19 | <a href="https://github.com/vjanz"><img src="https://avatars.githubusercontent.com/u/25842655?s=48" width="24" height="24" alt=""></a> [vjanz](https://github.com/vjanz)<br><sub>Valon Januzaj</sub> | **451** | 1 | 4,245 | 4 | +54% | 0 | 8,973 | · | ▂▂▂▂▂▃▂▂▅█▄▄ |
@@ -180,9 +180,10 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/amiranagram"><img src="https://avatars.githubusercontent.com/u/38536188?s=48" width="24" height="24" alt=""></a> [amiranagram](https://github.com/amiranagram)<br><sub>Amir Rami</sub> | **161 <sub>94.2%</sub>** | ▂▆▂▂▂▄▄▇▇█▆▇ |
 | 2 | <a href="https://github.com/gezibash"><img src="https://avatars.githubusercontent.com/u/14827660?s=48" width="24" height="24" alt=""></a> [gezibash](https://github.com/gezibash)<br><sub>Gezim Basha</sub> | **7 <sub>1.1%</sub>** | ▁▁▁▂▁▁▂▂▅█▃▁ |
-| 3 | <a href="https://github.com/arberiii"><img src="https://avatars.githubusercontent.com/u/8199285?s=48" width="24" height="24" alt=""></a> [arberiii](https://github.com/arberiii)<br><sub>Arber</sub> | **5 <sub>22.7%</sub>** | ▂▃▅▄▃▃▆▄▂▅█▃ |
-| 4 | <a href="https://github.com/vigan-abd"><img src="https://avatars.githubusercontent.com/u/20401969?s=48" width="24" height="24" alt=""></a> [vigan-abd](https://github.com/vigan-abd)<br><sub>Vigan Abdurrahmani</sub> | **1 <sub>0.1%</sub>** | ▁▂▃▃▄▃▃▅▅▅█▄ |
-| 5 | <a href="https://github.com/egzonpllana"><img src="https://avatars.githubusercontent.com/u/27929436?s=48" width="24" height="24" alt=""></a> [egzonpllana](https://github.com/egzonpllana)<br><sub>Egzon Pllana</sub> | **1 <sub>0.6%</sub>** | ▂▃▄▃▂▄▄▅▄▃▄█ |
+| 3 | <a href="https://github.com/lazineziri"><img src="https://avatars.githubusercontent.com/u/69989227?s=48" width="24" height="24" alt=""></a> [lazineziri](https://github.com/lazineziri)<br><sub>Iljas Neziri</sub> | **6 <sub>5.9%</sub>** | ▁▁▁▅▅▃▃▅▃▃█▄ |
+| 4 | <a href="https://github.com/arberiii"><img src="https://avatars.githubusercontent.com/u/8199285?s=48" width="24" height="24" alt=""></a> [arberiii](https://github.com/arberiii)<br><sub>Arber</sub> | **5 <sub>22.7%</sub>** | ▂▃▅▄▃▃▆▄▂▅█▃ |
+| 5 | <a href="https://github.com/vigan-abd"><img src="https://avatars.githubusercontent.com/u/20401969?s=48" width="24" height="24" alt=""></a> [vigan-abd](https://github.com/vigan-abd)<br><sub>Vigan Abdurrahmani</sub> | **1 <sub>0.1%</sub>** | ▁▂▃▃▄▃▃▅▅▅█▄ |
+| 6 | <a href="https://github.com/egzonpllana"><img src="https://avatars.githubusercontent.com/u/27929436?s=48" width="24" height="24" alt=""></a> [egzonpllana](https://github.com/egzonpllana)<br><sub>Egzon Pllana</sub> | **1 <sub>0.6%</sub>** | ▂▃▄▃▂▄▄▅▄▃▄█ |
 
 </details>
 

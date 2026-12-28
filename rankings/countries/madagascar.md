@@ -2,7 +2,7 @@
 
 100 ranked out of 4,625 developers who list Madagascar on GitHub. Entry needs about 46 followers. Updated 2026-12-25.
 
-5 of the 15 people checked so far published commits co-authored with Claude in the past year.
+6 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/andostronaut"><img src="https://avatars.githubusercontent.com/u/65276708?s=48" width="24" height="24" alt=""></a> [andostronaut](https://github.com/andostronaut)<br><sub>Ando</sub> | **662** | 256 | 8,217 | 0 | +11% | 0 | 102 | 0 | ▂▂▁▂▃▂▄▃▅▆██ |
 | 14 | <a href="https://github.com/NajoroRabiaza"><img src="https://avatars.githubusercontent.com/u/152031478?s=48" width="24" height="24" alt=""></a> [NajoroRabiaza](https://github.com/NajoroRabiaza)<br><sub>Amboara RAJAONARILALA</sub> | **648** | 881 | 1,659 | 0 | +25% | 0 | 211 | 0 | ▁▂▅▇▄▄▄▅▅▄▆█ |
 | 15 | <a href="https://github.com/Hery0019"><img src="https://avatars.githubusercontent.com/u/153767421?s=48" width="24" height="24" alt=""></a> [Hery0019](https://github.com/Hery0019)<br><sub>Hery RAKOTONARIVO</sub> | **645** | 699 | 9,821 | 4 | +1% | 0 | 69 | 22 <sub>5.7%</sub> | ▁▁▁▂▂▃▃▃▆█▅▄ |
-| 16 | <a href="https://github.com/kenny516"><img src="https://avatars.githubusercontent.com/u/126701465?s=48" width="24" height="24" alt=""></a> [kenny516](https://github.com/kenny516)<br><sub>Chan Kenny</sub> | **644** | 331 | 1,843 | 3 | +63% | 1 | 72 | · | ▃▅▄▆██▃▄▃▇▇▄ |
+| 16 | <a href="https://github.com/kenny516"><img src="https://avatars.githubusercontent.com/u/126701465?s=48" width="24" height="24" alt=""></a> [kenny516](https://github.com/kenny516)<br><sub>Chan Kenny</sub> | **644** | 331 | 1,843 | 3 | +63% | 1 | 72 | 21 <sub>8%</sub> | ▃▅▄▆██▃▄▃▇▇▄ |
 | 17 | <a href="https://github.com/tiavina-mika"><img src="https://avatars.githubusercontent.com/u/42656064?s=48" width="24" height="24" alt=""></a> [tiavina-mika](https://github.com/tiavina-mika)<br><sub>Tiavina Michael Ralainirina</sub> | **641** | 165 | 10,075 | 5 | +5% | 0 | 57 | · | ▇▇▇█▆▆▆▃▃▂▆▄ |
 | 18 | <a href="https://github.com/AmigosKazz"><img src="https://avatars.githubusercontent.com/u/127631298?s=48" width="24" height="24" alt=""></a> [AmigosKazz](https://github.com/AmigosKazz)<br><sub>Kaznarah Andrinarivo</sub> | **632** | 154 | 4,853 | 13 | +23% | 3 | 130 | · | ▁▂▂▂▂▃▂▃▂▄█▃ |
 | 19 | <a href="https://github.com/valisoa01"><img src="https://avatars.githubusercontent.com/u/167887165?s=48" width="24" height="24" alt=""></a> [valisoa01](https://github.com/valisoa01)<br><sub>Valisoa Tolotriniaina</sub> | **628** | 1,031 | 1,031 | 0 | -83% | 3 | 161 | · | ▁▃▃▄▄█▇▇▅▂▁▂ |
@@ -184,8 +184,9 @@
 | 1 | <a href="https://github.com/GasyCoder"><img src="https://avatars.githubusercontent.com/u/34341565?s=48" width="24" height="24" alt=""></a> [GasyCoder](https://github.com/GasyCoder)<br><sub>BEZARA Florent</sub> | **109 <sub>6%</sub>** | ▂▂▂▁▁▁▂▂▁█▃▃ |
 | 2 | <a href="https://github.com/tsirysndr"><img src="https://avatars.githubusercontent.com/u/15877106?s=48" width="24" height="24" alt=""></a> [tsirysndr](https://github.com/tsirysndr)<br><sub>Tsiry Sandratraina</sub> | **87 <sub>1%</sub>** | ▂▂▃▄▂▃▄▇▅▆█▂ |
 | 3 | <a href="https://github.com/Hery0019"><img src="https://avatars.githubusercontent.com/u/153767421?s=48" width="24" height="24" alt=""></a> [Hery0019](https://github.com/Hery0019)<br><sub>Hery RAKOTONARIVO</sub> | **22 <sub>5.7%</sub>** | ▁▁▁▂▂▃▃▃▆█▅▄ |
-| 4 | <a href="https://github.com/Mathieu-bot"><img src="https://avatars.githubusercontent.com/u/199898191?s=48" width="24" height="24" alt=""></a> [Mathieu-bot](https://github.com/Mathieu-bot)<br><sub>Tafita Mathieu</sub> | **7 <sub>0.4%</sub>** | ▂▃▂▄▃▃▃▂▃▂▇█ |
-| 5 | <a href="https://github.com/GhosTHaise"><img src="https://avatars.githubusercontent.com/u/68249758?s=48" width="24" height="24" alt=""></a> [GhosTHaise](https://github.com/GhosTHaise)<br><sub>Fitiavana Sambatra</sub> | **1 <sub>0.2%</sub>** | ▁▁▁▁▁▁▂▂▄▃▆█ |
+| 4 | <a href="https://github.com/kenny516"><img src="https://avatars.githubusercontent.com/u/126701465?s=48" width="24" height="24" alt=""></a> [kenny516](https://github.com/kenny516)<br><sub>Chan Kenny</sub> | **21 <sub>8%</sub>** | ▃▅▄▆██▃▄▃▇▇▄ |
+| 5 | <a href="https://github.com/Mathieu-bot"><img src="https://avatars.githubusercontent.com/u/199898191?s=48" width="24" height="24" alt=""></a> [Mathieu-bot](https://github.com/Mathieu-bot)<br><sub>Tafita Mathieu</sub> | **7 <sub>0.4%</sub>** | ▂▃▂▄▃▃▃▂▃▂▇█ |
+| 6 | <a href="https://github.com/GhosTHaise"><img src="https://avatars.githubusercontent.com/u/68249758?s=48" width="24" height="24" alt=""></a> [GhosTHaise](https://github.com/GhosTHaise)<br><sub>Fitiavana Sambatra</sub> | **1 <sub>0.2%</sub>** | ▁▁▁▁▁▁▂▂▄▃▆█ |
 
 </details>
 

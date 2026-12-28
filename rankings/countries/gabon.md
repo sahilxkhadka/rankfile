@@ -2,7 +2,7 @@
 
 250 ranked out of 548 developers who list Gabon on GitHub. Entry needs about 1 followers. Updated 2026-12-28.
 
-8 of the 18 people checked so far published commits co-authored with Claude in the past year.
+9 of the 19 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/Crazynotdev"><img src="https://avatars.githubusercontent.com/u/186198574?s=48" width="24" height="24" alt=""></a> [Crazynotdev](https://github.com/Crazynotdev)<br><sub>ZynXx</sub> | **354** | 670 | 670 | 0 | +23% | 0 | 16 | 0 | ▂██▂▇▂▁▁▁▁▂▁ |
 | 14 | <a href="https://github.com/kouimaexecutif-hub"><img src="https://avatars.githubusercontent.com/u/256216953?s=48" width="24" height="24" alt=""></a> [kouimaexecutif-hub](https://github.com/kouimaexecutif-hub)<br><sub>Michael KOUIMA M</sub> | **330** | 225 | 2,797 | 0 | +27% | 0 | 1 | 98 <sub>44.3%</sub> | ▆▃▁▁▁▇▃▆▇▇█▂ |
 | 15 | <a href="https://github.com/dynamo63"><img src="https://avatars.githubusercontent.com/u/47111998?s=48" width="24" height="24" alt=""></a> [dynamo63](https://github.com/dynamo63)<br><sub>Mouckeytou Moulongui</sub> | **323** | 1 | 918 | 0 | +40% | 0 | 28 | 0 | ▄▂▂▄▃▃▄▂▅▄█▃ |
-| 16 | <a href="https://github.com/jealife"><img src="https://avatars.githubusercontent.com/u/83034287?s=48" width="24" height="24" alt=""></a> [jealife](https://github.com/jealife)<br><sub>JEaLiFe</sub> | **323** | 440 | 440 | 1 | -60% | 0 | 8 | · | ▄▂▂▂▄▁▄█▃▃▁▁ |
+| 16 | <a href="https://github.com/jealife"><img src="https://avatars.githubusercontent.com/u/83034287?s=48" width="24" height="24" alt=""></a> [jealife](https://github.com/jealife)<br><sub>JEaLiFe</sub> | **323** | 440 | 440 | 1 | -60% | 0 | 8 | 78 <sub>17.7%</sub> | ▄▂▂▂▄▁▄█▃▃▁▁ |
 | 17 | <a href="https://github.com/waly2020"><img src="https://avatars.githubusercontent.com/u/73435658?s=48" width="24" height="24" alt=""></a> [waly2020](https://github.com/waly2020)<br><sub>waly le dev</sub> | **322** | 146 | 146 | 0 | -65% | 0 | 11 | 3 <sub>3.1%</sub> | ▃▁▁▁▁▆█▃▂▁▁▁ |
 | 18 | <a href="https://github.com/MeylandMan"><img src="https://avatars.githubusercontent.com/u/125752061?s=48" width="24" height="24" alt=""></a> [MeylandMan](https://github.com/MeylandMan)<br><sub>M.Meyland</sub> | **321** | 262 | 1,258 | 0 | +419% | 0 | 7 | 12 <sub>4.7%</sub> | ▂▃▂▁▁▂▂▁▁▄█▁ |
 | 19 | <a href="https://github.com/mgncodewave"><img src="https://avatars.githubusercontent.com/u/340637235?s=48" width="24" height="24" alt=""></a> [mgncodewave](https://github.com/mgncodewave)<br><sub>M.G.N CodeWave</sub> | **321** | 291 | 291 | 0 | +562% | 0 | 1 | · | ▁▁▁▁▁▁▁▁▁▁▂█ |
@@ -334,11 +334,12 @@
 | 1 | <a href="https://github.com/EbenEzer-MOMBO"><img src="https://avatars.githubusercontent.com/u/120035192?s=48" width="24" height="24" alt=""></a> [EbenEzer-MOMBO](https://github.com/EbenEzer-MOMBO)<br><sub>MOMBO Eben</sub> | **202 <sub>40.2%</sub>** | ▂▂▁▁▁▂▁▃▄█▂▂ |
 | 2 | <a href="https://github.com/Marseven"><img src="https://avatars.githubusercontent.com/u/18088746?s=48" width="24" height="24" alt=""></a> [Marseven](https://github.com/Marseven)<br><sub>Aristide Mebodo</sub> | **108 <sub>10.9%</sub>** | ▃▇▇▂▅▆▅▁▁▁█▂ |
 | 3 | <a href="https://github.com/kouimaexecutif-hub"><img src="https://avatars.githubusercontent.com/u/256216953?s=48" width="24" height="24" alt=""></a> [kouimaexecutif-hub](https://github.com/kouimaexecutif-hub)<br><sub>Michael KOUIMA M</sub> | **98 <sub>44.3%</sub>** | ▆▃▁▁▁▇▃▆▇▇█▂ |
-| 4 | <a href="https://github.com/glennNTM"><img src="https://avatars.githubusercontent.com/u/183907649?s=48" width="24" height="24" alt=""></a> [glennNTM](https://github.com/glennNTM)<br><sub>Glenn Ntoutoume</sub> | **13 <sub>4.4%</sub>** | ▃▂▅▁▁█▅▃▂▃▃▁ |
-| 5 | <a href="https://github.com/MeylandMan"><img src="https://avatars.githubusercontent.com/u/125752061?s=48" width="24" height="24" alt=""></a> [MeylandMan](https://github.com/MeylandMan)<br><sub>M.Meyland</sub> | **12 <sub>4.7%</sub>** | ▂▃▂▁▁▂▂▁▁▄█▁ |
-| 6 | <a href="https://github.com/Yusufibin"><img src="https://avatars.githubusercontent.com/u/71589435?s=48" width="24" height="24" alt=""></a> [Yusufibin](https://github.com/Yusufibin)<br><sub>Youssouf ⚜️</sub> | **3 <sub>1.2%</sub>** | ▂▂▄▅▂▅▂▃▅█▇▂ |
-| 7 | <a href="https://github.com/waly2020"><img src="https://avatars.githubusercontent.com/u/73435658?s=48" width="24" height="24" alt=""></a> [waly2020](https://github.com/waly2020)<br><sub>waly le dev</sub> | **3 <sub>3.1%</sub>** | ▃▁▁▁▁▆█▃▂▁▁▁ |
-| 8 | <a href="https://github.com/Ggboykxz"><img src="https://avatars.githubusercontent.com/u/178436499?s=48" width="24" height="24" alt=""></a> [Ggboykxz](https://github.com/Ggboykxz)<br><sub>Mr. ROBOT</sub> | **2 <sub>0.1%</sub>** | ▁▂▂▁▂▁▁▁▁▃█▁ |
+| 4 | <a href="https://github.com/jealife"><img src="https://avatars.githubusercontent.com/u/83034287?s=48" width="24" height="24" alt=""></a> [jealife](https://github.com/jealife)<br><sub>JEaLiFe</sub> | **78 <sub>17.7%</sub>** | ▄▂▂▂▄▁▄█▃▃▁▁ |
+| 5 | <a href="https://github.com/glennNTM"><img src="https://avatars.githubusercontent.com/u/183907649?s=48" width="24" height="24" alt=""></a> [glennNTM](https://github.com/glennNTM)<br><sub>Glenn Ntoutoume</sub> | **13 <sub>4.4%</sub>** | ▃▂▅▁▁█▅▃▂▃▃▁ |
+| 6 | <a href="https://github.com/MeylandMan"><img src="https://avatars.githubusercontent.com/u/125752061?s=48" width="24" height="24" alt=""></a> [MeylandMan](https://github.com/MeylandMan)<br><sub>M.Meyland</sub> | **12 <sub>4.7%</sub>** | ▂▃▂▁▁▂▂▁▁▄█▁ |
+| 7 | <a href="https://github.com/Yusufibin"><img src="https://avatars.githubusercontent.com/u/71589435?s=48" width="24" height="24" alt=""></a> [Yusufibin](https://github.com/Yusufibin)<br><sub>Youssouf ⚜️</sub> | **3 <sub>1.2%</sub>** | ▂▂▄▅▂▅▂▃▅█▇▂ |
+| 8 | <a href="https://github.com/waly2020"><img src="https://avatars.githubusercontent.com/u/73435658?s=48" width="24" height="24" alt=""></a> [waly2020](https://github.com/waly2020)<br><sub>waly le dev</sub> | **3 <sub>3.1%</sub>** | ▃▁▁▁▁▆█▃▂▁▁▁ |
+| 9 | <a href="https://github.com/Ggboykxz"><img src="https://avatars.githubusercontent.com/u/178436499?s=48" width="24" height="24" alt=""></a> [Ggboykxz](https://github.com/Ggboykxz)<br><sub>Mr. ROBOT</sub> | **2 <sub>0.1%</sub>** | ▁▂▂▁▂▁▁▁▁▃█▁ |
 
 </details>
 
