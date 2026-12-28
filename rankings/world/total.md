@@ -2,7 +2,7 @@
 
 [Overall](score.md) · [Contributions](contributions.md) · **Total contributions** · [With Claude](claude.md) · [Streak](streak.md) · [Rising](momentum.md) · [Reviews](reviews.md) · [Followers](followers.md)
 
-Top 100 of 15,002 ranked developers in 150 countries.
+Top 100 of 15,152 ranked developers in 150 countries.
 
 | # | Developer | Country | Total | Public | Private | Year |
 |--:|:--|:--|--:|--:|--:|:--|
@@ -81,10 +81,10 @@ Top 100 of 15,002 ranked developers in 150 countries.
 | 73 | <a href="https://github.com/Timtech4u"><img src="https://avatars.githubusercontent.com/u/11256481?s=48" width="24" height="24" alt=""></a> [Timtech4u](https://github.com/Timtech4u)<br><sub>Timothy Olaleke</sub> | 🇷🇼 [Rwanda](../countries/rwanda.md) | **47,890** | 89 | 47,801 | ▂▂▂▃▃▄▄▄▅█▅▄ |
 | 74 | <a href="https://github.com/danielmiessler"><img src="https://avatars.githubusercontent.com/u/50654?s=48" width="24" height="24" alt=""></a> [danielmiessler](https://github.com/danielmiessler)<br><sub>Daniel Miessler 🛡️</sub> | 🇺🇸 [United States](../countries/united-states.md) | **47,797** | 804 | 46,993 | ▂▁▁▁▁▂▃▃▄▇██ |
 | 75 | <a href="https://github.com/gakonst"><img src="https://avatars.githubusercontent.com/u/17802178?s=48" width="24" height="24" alt=""></a> [gakonst](https://github.com/gakonst)<br><sub>Georgios Konstantopoulos</sub> | 🇬🇷 [Greece](../countries/greece.md) | **47,755** | 24,506 | 23,249 | ▁▃▂▁▁▁▁▁▂▃█▄ |
-| 76 | <a href="https://github.com/horsicq"><img src="https://avatars.githubusercontent.com/u/7762949?s=48" width="24" height="24" alt=""></a> [horsicq](https://github.com/horsicq)<br><sub>Hors</sub> | 🇩🇪 [Germany](../countries/germany.md) | **47,637** | 47,637 | 0 | ▆▄▅█▆▃▃▄▄▃▄▇ |
-| 77 | <a href="https://github.com/1995parham"><img src="https://avatars.githubusercontent.com/u/8181240?s=48" width="24" height="24" alt=""></a> [1995parham](https://github.com/1995parham)<br><sub>Parham Alvani</sub> | 🇪🇸 [Spain](../countries/spain.md) | **47,129** | 9,224 | 37,905 | ▂▃▂▂▂▃▃▄▄▆█▆ |
-| 78 | <a href="https://github.com/tuanpmt"><img src="https://avatars.githubusercontent.com/u/1904924?s=48" width="24" height="24" alt=""></a> [tuanpmt](https://github.com/tuanpmt)<br><sub>Tuan</sub> | 🇻🇳 [Vietnam](../countries/vietnam.md) | **46,736** | 299 | 46,437 | ▁▁▁▁▁▁▁▁▁▁▂█ |
-| 79 | <a href="https://github.com/Azathothas"><img src="https://avatars.githubusercontent.com/u/58171889?s=48" width="24" height="24" alt=""></a> [Azathothas](https://github.com/Azathothas)<br><sub>Ajam</sub> | 🇳🇵 [Nepal](../countries/nepal.md) | **46,624** | 36,393 | 10,231 | ▂▂▂▂▂▂▂▂▂▃█▅ |
+| 76 | <a href="https://github.com/Azathothas"><img src="https://avatars.githubusercontent.com/u/58171889?s=48" width="24" height="24" alt=""></a> [Azathothas](https://github.com/Azathothas)<br><sub>Ajam</sub> | 🇳🇵 [Nepal](../countries/nepal.md) | **47,673** | 37,419 | 10,254 | ▂▂▂▂▂▂▂▂▂▃█▄ |
+| 77 | <a href="https://github.com/horsicq"><img src="https://avatars.githubusercontent.com/u/7762949?s=48" width="24" height="24" alt=""></a> [horsicq](https://github.com/horsicq)<br><sub>Hors</sub> | 🇩🇪 [Germany](../countries/germany.md) | **47,637** | 47,637 | 0 | ▆▄▅█▆▃▃▄▄▃▄▇ |
+| 78 | <a href="https://github.com/1995parham"><img src="https://avatars.githubusercontent.com/u/8181240?s=48" width="24" height="24" alt=""></a> [1995parham](https://github.com/1995parham)<br><sub>Parham Alvani</sub> | 🇪🇸 [Spain](../countries/spain.md) | **47,129** | 9,224 | 37,905 | ▂▃▂▂▂▃▃▄▄▆█▆ |
+| 79 | <a href="https://github.com/tuanpmt"><img src="https://avatars.githubusercontent.com/u/1904924?s=48" width="24" height="24" alt=""></a> [tuanpmt](https://github.com/tuanpmt)<br><sub>Tuan</sub> | 🇻🇳 [Vietnam](../countries/vietnam.md) | **46,736** | 299 | 46,437 | ▁▁▁▁▁▁▁▁▁▁▂█ |
 | 80 | <a href="https://github.com/fordimalanda"><img src="https://avatars.githubusercontent.com/u/131183274?s=48" width="24" height="24" alt=""></a> [fordimalanda](https://github.com/fordimalanda)<br><sub>Fordi Malanda</sub> | 🇨🇩 [DR Congo](../countries/dr-congo.md) | **45,754** | 2,744 | 43,010 | ▅▆▆▆▆▆▆▆▇▆█▇ |
 | 81 | <a href="https://github.com/lidge-jun"><img src="https://avatars.githubusercontent.com/u/243035832?s=48" width="24" height="24" alt=""></a> [lidge-jun](https://github.com/lidge-jun)<br><sub>JUN</sub> | 🇰🇷 [South Korea](../countries/south-korea.md) | **45,451** | 45,451 | 0 | ▁▁▁▂▂▄▄▅▆▄▄█ |
 | 82 | <a href="https://github.com/junhoyeo"><img src="https://avatars.githubusercontent.com/u/32605822?s=48" width="24" height="24" alt=""></a> [junhoyeo](https://github.com/junhoyeo)<br><sub>Junho Yeo</sub> | 🇰🇷 [South Korea](../countries/south-korea.md) | **45,053** | 11,556 | 33,497 | ▂▂▂▃▂▂▃▄▆▅▇█ |

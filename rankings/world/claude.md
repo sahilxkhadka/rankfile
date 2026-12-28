@@ -2,7 +2,7 @@
 
 [Overall](score.md) · [Contributions](contributions.md) · [Total contributions](total.md) · **With Claude** · [Streak](streak.md) · [Rising](momentum.md) · [Reviews](reviews.md) · [Followers](followers.md)
 
-Top 100 of 15,002 ranked developers in 150 countries.
+Top 100 of 15,152 ranked developers in 150 countries.
 
 | # | Developer | Country | Commits with Claude | Year |
 |--:|:--|:--|--:|:--|
@@ -34,7 +34,7 @@ Top 100 of 15,002 ranked developers in 150 countries.
 | 26 | <a href="https://github.com/spantaleev"><img src="https://avatars.githubusercontent.com/u/388669?s=48" width="24" height="24" alt=""></a> [spantaleev](https://github.com/spantaleev)<br><sub>Slavi Pantaleev</sub> | 🇧🇬 [Bulgaria](../countries/bulgaria.md) | **6,321 <sub>69.9%</sub>** | ▁▄▅▅▃▂▂▄█▆▆▆ |
 | 27 | <a href="https://github.com/code-yeongyu"><img src="https://avatars.githubusercontent.com/u/11153873?s=48" width="24" height="24" alt=""></a> [code-yeongyu](https://github.com/code-yeongyu)<br><sub>YeonGyu-Kim</sub> | 🇰🇷 [South Korea](../countries/south-korea.md) | **5,943 <sub>1.8%</sub>** | ▁▁▁▁▂▂▂▃▃▅█▅ |
 | 28 | <a href="https://github.com/lahma"><img src="https://avatars.githubusercontent.com/u/171892?s=48" width="24" height="24" alt=""></a> [lahma](https://github.com/lahma)<br><sub>Marko Lahma</sub> | 🇫🇮 [Finland](../countries/finland.md) | **5,572 <sub>93.7%</sub>** | ▁▁▂▂▁▁▂▅█▃▅▇ |
-| 29 | <a href="https://github.com/lohanidamodar"><img src="https://avatars.githubusercontent.com/u/6360216?s=48" width="24" height="24" alt=""></a> [lohanidamodar](https://github.com/lohanidamodar)<br><sub>Damodar Lohani</sub> | 🇳🇵 [Nepal](../countries/nepal.md) | **5,051 <sub>50.4%</sub>** | ▁▂▂▃▃▃▃▂█▄▅▆ |
+| 29 | <a href="https://github.com/lohanidamodar"><img src="https://avatars.githubusercontent.com/u/6360216?s=48" width="24" height="24" alt=""></a> [lohanidamodar](https://github.com/lohanidamodar)<br><sub>Damodar Lohani</sub> | 🇳🇵 [Nepal](../countries/nepal.md) | **5,051 <sub>50.4%</sub>** | ▁▁▂▃▃▂▂▂█▃▅▅ |
 | 30 | <a href="https://github.com/DIYgod"><img src="https://avatars.githubusercontent.com/u/8266075?s=48" width="24" height="24" alt=""></a> [DIYgod](https://github.com/DIYgod) | 🇸🇬 [Singapore](../countries/singapore.md) | **5,033 <sub>57.4%</sub>** | ▂▃▂▂▂▁▁▁▂█▆▇ |
 | 31 | <a href="https://github.com/apiad"><img src="https://avatars.githubusercontent.com/u/1778204?s=48" width="24" height="24" alt=""></a> [apiad](https://github.com/apiad)<br><sub>Alejandro Piad</sub> | 🇨🇺 [Cuba](../countries/cuba.md) | **4,832 <sub>41.5%</sub>** | ▁▁▂▂▃▃▃▃▃▅█▃ |
 | 32 | <a href="https://github.com/tschm"><img src="https://avatars.githubusercontent.com/u/2046079?s=48" width="24" height="24" alt=""></a> [tschm](https://github.com/tschm)<br><sub>Thomas Schmelzer</sub> | 🇦🇪 [United Arab Emirates](../countries/united-arab-emirates.md) | **4,817 <sub>39.6%</sub>** | ▅▆▅▆▄▇▆█▇▄▄▇ |

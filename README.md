@@ -27,7 +27,7 @@ Most GitHub rankings sort by one number, and automated commits win. Rankfile loo
 
 <!-- rankings:start -->
 
-**15,002 developers** ranked across **150 countries**. Last refresh: 2026-12-26.
+**15,152 developers** ranked across **150 countries**. Last refresh: 2026-12-28.
 
 ### World rankings
 
@@ -171,7 +171,7 @@ Most GitHub rankings sort by one number, and automated commits win. Rankfile loo
 | 🇲🇾 [Malaysia](rankings/countries/malaysia.md) | 37,990 | [bluwy](https://github.com/bluwy) | 845 | 8 of 11 |
 | 🇲🇳 [Mongolia](rankings/countries/mongolia.md) | 2,585 | [tortuvshin](https://github.com/tortuvshin) | 863 | 8 of 11 |
 | 🇲🇲 [Myanmar](rankings/countries/myanmar.md) | 7,864 | [mixin27](https://github.com/mixin27) | 781 | 7 of 11 |
-| 🇳🇵 [Nepal](rankings/countries/nepal.md) | 30,688 | [lohanidamodar](https://github.com/lohanidamodar) | 905 | 8 of 16 |
+| 🇳🇵 [Nepal](rankings/countries/nepal.md) | 30,752 | [lohanidamodar](https://github.com/lohanidamodar) | 905 | 55 of 109 |
 | 🇴🇲 [Oman](rankings/countries/oman.md) | 2,948 | [shm379](https://github.com/shm379) | 762 | 10 of 11 |
 | 🇵🇰 [Pakistan](rankings/countries/pakistan.md) | 176,351 | [AhmadHassan-BTed](https://github.com/AhmadHassan-BTed) | 878 | 7 of 15 |
 | 🇵🇸 [Palestine](rankings/countries/palestine.md) | 8,080 | [bennypowers](https://github.com/bennypowers) | 872 | 13 of 18 |

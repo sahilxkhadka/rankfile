@@ -2,7 +2,7 @@
 
 [Overall](score.md) · [Contributions](contributions.md) · [Total contributions](total.md) · [With Claude](claude.md) · **Streak** · [Rising](momentum.md) · [Reviews](reviews.md) · [Followers](followers.md)
 
-Top 100 of 15,002 ranked developers in 150 countries.
+Top 100 of 15,152 ranked developers in 150 countries.
 
 | # | Developer | Country | Streak | Year |
 |--:|:--|:--|--:|:--|
@@ -42,7 +42,7 @@ Top 100 of 15,002 ranked developers in 150 countries.
 | 34 | <a href="https://github.com/edoardottt"><img src="https://avatars.githubusercontent.com/u/35783570?s=48" width="24" height="24" alt=""></a> [edoardottt](https://github.com/edoardottt)<br><sub>Edoardo Ottavianelli</sub> | 🇮🇹 [Italy](../countries/italy.md) | **365+ days** | ▄█▄█▅▆▃▃▅▇▇█ |
 | 35 | <a href="https://github.com/Wealthometer"><img src="https://avatars.githubusercontent.com/u/184154682?s=48" width="24" height="24" alt=""></a> [Wealthometer](https://github.com/Wealthometer)<br><sub>Wealth Hajoh</sub> | 🇳🇬 [Nigeria](../countries/nigeria.md) | **365+ days** | ▂▂▁▂▂▃▁▁▇▃▅█ |
 | 36 | <a href="https://github.com/onuralpszr"><img src="https://avatars.githubusercontent.com/u/1688848?s=48" width="24" height="24" alt=""></a> [onuralpszr](https://github.com/onuralpszr)<br><sub>Onuralp SEZER</sub> | 🇹🇷 [Türkiye](../countries/turkiye.md) | **365+ days** | ▁▂▂▂▂▂▂▂▅▇█▇ |
-| 37 | <a href="https://github.com/Azathothas"><img src="https://avatars.githubusercontent.com/u/58171889?s=48" width="24" height="24" alt=""></a> [Azathothas](https://github.com/Azathothas)<br><sub>Ajam</sub> | 🇳🇵 [Nepal](../countries/nepal.md) | **365+ days** | ▂▂▂▂▂▂▂▂▂▃█▅ |
+| 37 | <a href="https://github.com/Azathothas"><img src="https://avatars.githubusercontent.com/u/58171889?s=48" width="24" height="24" alt=""></a> [Azathothas](https://github.com/Azathothas)<br><sub>Ajam</sub> | 🇳🇵 [Nepal](../countries/nepal.md) | **365+ days** | ▂▂▂▂▂▂▂▂▂▃█▄ |
 | 38 | <a href="https://github.com/dtinth"><img src="https://avatars.githubusercontent.com/u/193136?s=48" width="24" height="24" alt=""></a> [dtinth](https://github.com/dtinth)<br><sub>Thai Pangsakulyanont</sub> | 🇹🇭 [Thailand](../countries/thailand.md) | **365+ days** | ▂▂▃▃▃▃▃▂▅▄▆█ |
 | 39 | <a href="https://github.com/jwulf"><img src="https://avatars.githubusercontent.com/u/406975?s=48" width="24" height="24" alt=""></a> [jwulf](https://github.com/jwulf)<br><sub>Josh Wulf</sub> | 🇳🇿 [New Zealand](../countries/new-zealand.md) | **365+ days** | ▁▁▁▂▂▂▂▃▂▂▄█ |
 | 40 | <a href="https://github.com/jennybc"><img src="https://avatars.githubusercontent.com/u/599454?s=48" width="24" height="24" alt=""></a> [jennybc](https://github.com/jennybc)<br><sub>Jennifer &#40;Jenny&#41; Bryan</sub> | 🇨🇦 [Canada](../countries/canada.md) | **365+ days** | ▄█▆▇▆▅▃▄▇▆▆▃ |
@@ -78,7 +78,7 @@ Top 100 of 15,002 ranked developers in 150 countries.
 | 70 | <a href="https://github.com/mehd-io"><img src="https://avatars.githubusercontent.com/u/19834862?s=48" width="24" height="24" alt=""></a> [mehd-io](https://github.com/mehd-io)<br><sub>Mehdi OUAZZA</sub> | 🇧🇪 [Belgium](../countries/belgium.md) | **365+ days** | ▂▂▄▇▆▅▄▃▆▄█▄ |
 | 71 | <a href="https://github.com/nschloe"><img src="https://avatars.githubusercontent.com/u/181628?s=48" width="24" height="24" alt=""></a> [nschloe](https://github.com/nschloe)<br><sub>Nico Schlömer</sub> | 🇩🇪 [Germany](../countries/germany.md) | **365+ days** | ▄▄▅▆▆▇▄▃▆▇█▄ |
 | 72 | <a href="https://github.com/Obraims"><img src="https://avatars.githubusercontent.com/u/194851135?s=48" width="24" height="24" alt=""></a> [Obraims](https://github.com/Obraims)<br><sub>Stephen Baraka</sub> | 🇰🇪 [Kenya](../countries/kenya.md) | **365+ days** | ▇█▇▇▆▇██▃▆▃▅ |
-| 73 | <a href="https://github.com/Roshan-Metrix"><img src="https://avatars.githubusercontent.com/u/79070796?s=48" width="24" height="24" alt=""></a> [Roshan-Metrix](https://github.com/Roshan-Metrix)<br><sub>Roshan Patel</sub> | 🇳🇵 [Nepal](../countries/nepal.md) | **365+ days** | ▆▅▅▃▃█▅▄▅▃▅▄ |
+| 73 | <a href="https://github.com/Roshan-Metrix"><img src="https://avatars.githubusercontent.com/u/79070796?s=48" width="24" height="24" alt=""></a> [Roshan-Metrix](https://github.com/Roshan-Metrix)<br><sub>Roshan Patel</sub> | 🇳🇵 [Nepal](../countries/nepal.md) | **365+ days** | █▆▆▃▆█▆▅▅▅▅▄ |
 | 74 | <a href="https://github.com/limbopro"><img src="https://avatars.githubusercontent.com/u/53378607?s=48" width="24" height="24" alt=""></a> [limbopro](https://github.com/limbopro)<br><sub>毒奶博主  🌈🌝🐳🏳️‍🌈</sub> | 🇿🇦 [South Africa](../countries/south-africa.md) | **365+ days** | ▇█▇█▆█▆▇▇▆█▆ |
 | 75 | <a href="https://github.com/Jamkris"><img src="https://avatars.githubusercontent.com/u/82251632?s=48" width="24" height="24" alt=""></a> [Jamkris](https://github.com/Jamkris)<br><sub>SeungHyun</sub> | 🇰🇷 [South Korea](../countries/south-korea.md) | **365+ days** | ▂▃▃█▅▂▃▂▂▂▂▂ |
 | 76 | <a href="https://github.com/jojoldu"><img src="https://avatars.githubusercontent.com/u/7760496?s=48" width="24" height="24" alt=""></a> [jojoldu](https://github.com/jojoldu)<br><sub>DongUk Lee</sub> | 🇰🇷 [South Korea](../countries/south-korea.md) | **365+ days** | ▂▂▄▇▃▃▂▆▄▅█▄ |

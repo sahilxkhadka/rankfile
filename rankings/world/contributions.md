@@ -2,7 +2,7 @@
 
 [Overall](score.md) · **Contributions** · [Total contributions](total.md) · [With Claude](claude.md) · [Streak](streak.md) · [Rising](momentum.md) · [Reviews](reviews.md) · [Followers](followers.md)
 
-Top 100 of 15,002 ranked developers in 150 countries.
+Top 100 of 15,152 ranked developers in 150 countries.
 
 | # | Developer | Country | Contributions | Private | Year |
 |--:|:--|:--|--:|--:|:--|
@@ -39,10 +39,10 @@ Top 100 of 15,002 ranked developers in 150 countries.
 | 31 | <a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=48" width="24" height="24" alt=""></a> [xiaolai](https://github.com/xiaolai) | 🇨🇳 [China](../countries/china.md) | **39,357** | 9,620 | ▃▄▄▇▅▄▃▅▆█▄▅ |
 | 32 | <a href="https://github.com/datlechin"><img src="https://avatars.githubusercontent.com/u/56961917?s=48" width="24" height="24" alt=""></a> [datlechin](https://github.com/datlechin)<br><sub>Ngô Quốc Đạt</sub> | 🇻🇳 [Vietnam](../countries/vietnam.md) | **38,752** | 38,728 | ▂▂▃▃▂▂▁▂▃▃▄█ |
 | 33 | <a href="https://github.com/mizchi"><img src="https://avatars.githubusercontent.com/u/73962?s=48" width="24" height="24" alt=""></a> [mizchi](https://github.com/mizchi)<br><sub>Kotaro Chikuba</sub> | 🇯🇵 [Japan](../countries/japan.md) | **37,852** | 5,933 | ▂▃▃▄▄▃▂▃▄▂▃█ |
-| 34 | <a href="https://github.com/DiogoRibeiro7"><img src="https://avatars.githubusercontent.com/u/15965640?s=48" width="24" height="24" alt=""></a> [DiogoRibeiro7](https://github.com/DiogoRibeiro7)<br><sub>Diogo Ribeiro</sub> | 🇵🇹 [Portugal](../countries/portugal.md) | **37,196** | 14,854 | ▁▁▂▂▁▂▂▂█▄▄▄ |
-| 35 | <a href="https://github.com/SimonCropp"><img src="https://avatars.githubusercontent.com/u/122666?s=48" width="24" height="24" alt=""></a> [SimonCropp](https://github.com/SimonCropp)<br><sub>Simon Cropp</sub> | 🇦🇺 [Australia](../countries/australia.md) | **36,736** | 281 | ▃▄▃▅▃▄▄▄█▆▅▇ |
-| 36 | <a href="https://github.com/rafageist"><img src="https://avatars.githubusercontent.com/u/25892480?s=48" width="24" height="24" alt=""></a> [rafageist](https://github.com/rafageist)<br><sub>Rafa Rodríguez</sub> | 🇸🇷 [Suriname](../countries/suriname.md) | **36,558** | 14,594 | ▇█▆▄▃▄▂▃▄▄▆▆ |
-| 37 | <a href="https://github.com/Azathothas"><img src="https://avatars.githubusercontent.com/u/58171889?s=48" width="24" height="24" alt=""></a> [Azathothas](https://github.com/Azathothas)<br><sub>Ajam</sub> | 🇳🇵 [Nepal](../countries/nepal.md) | **36,393** | 10,231 | ▂▂▂▂▂▂▂▂▂▃█▅ |
+| 34 | <a href="https://github.com/Azathothas"><img src="https://avatars.githubusercontent.com/u/58171889?s=48" width="24" height="24" alt=""></a> [Azathothas](https://github.com/Azathothas)<br><sub>Ajam</sub> | 🇳🇵 [Nepal](../countries/nepal.md) | **37,419** | 10,254 | ▂▂▂▂▂▂▂▂▂▃█▄ |
+| 35 | <a href="https://github.com/DiogoRibeiro7"><img src="https://avatars.githubusercontent.com/u/15965640?s=48" width="24" height="24" alt=""></a> [DiogoRibeiro7](https://github.com/DiogoRibeiro7)<br><sub>Diogo Ribeiro</sub> | 🇵🇹 [Portugal](../countries/portugal.md) | **37,196** | 14,854 | ▁▁▂▂▁▂▂▂█▄▄▄ |
+| 36 | <a href="https://github.com/SimonCropp"><img src="https://avatars.githubusercontent.com/u/122666?s=48" width="24" height="24" alt=""></a> [SimonCropp](https://github.com/SimonCropp)<br><sub>Simon Cropp</sub> | 🇦🇺 [Australia](../countries/australia.md) | **36,736** | 281 | ▃▄▃▅▃▄▄▄█▆▅▇ |
+| 37 | <a href="https://github.com/rafageist"><img src="https://avatars.githubusercontent.com/u/25892480?s=48" width="24" height="24" alt=""></a> [rafageist](https://github.com/rafageist)<br><sub>Rafa Rodríguez</sub> | 🇸🇷 [Suriname](../countries/suriname.md) | **36,558** | 14,594 | ▇█▆▄▃▄▂▃▄▄▆▆ |
 | 38 | <a href="https://github.com/rich-iannone"><img src="https://avatars.githubusercontent.com/u/5612024?s=48" width="24" height="24" alt=""></a> [rich-iannone](https://github.com/rich-iannone)<br><sub>Richard Iannone</sub> | 🇨🇦 [Canada](../countries/canada.md) | **35,365** | 2,232 | ▁▂▂▂▂▂▂▂▂▃▆█ |
 | 39 | <a href="https://github.com/jeffersongoncalves"><img src="https://avatars.githubusercontent.com/u/411493?s=48" width="24" height="24" alt=""></a> [jeffersongoncalves](https://github.com/jeffersongoncalves)<br><sub>Jefferson Gonçalves</sub> | 🇧🇷 [Brazil](../countries/brazil.md) | **35,193** | 4,553 | ▂▂▃▃▂▂▂▂█▄▆▇ |
 | 40 | <a href="https://github.com/rizonesoft"><img src="https://avatars.githubusercontent.com/u/8640728?s=48" width="24" height="24" alt=""></a> [rizonesoft](https://github.com/rizonesoft)<br><sub>Derick Payne</sub> | 🇿🇦 [South Africa](../countries/south-africa.md) | **34,746** | 0 | ▁▁▂▃▁▁▁▁▂▂▆█ |
