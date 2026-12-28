@@ -12,7 +12,7 @@ import { useHomeCountry } from '@/lib/home-country';
 import { loadCountry } from '@/lib/load';
 import type { Place } from '@/lib/types';
 
-export type Leader = Pick<Row, 'login' | 'id' | 'name' | 'country' | 'score' | 'weeks'>;
+export type Leader = Pick<Row, 'login' | 'id' | 'name' | 'country' | 'score'>;
 type Board = { place?: Place; rows: Leader[] };
 
 /** The top ten of the world, of the visitor's own country, or of any other. */
@@ -46,21 +46,13 @@ export function Leaders({ world, places }: { world: Leader[]; places: Place[] })
               <i>{i + 1}</i>
               <Face id={u.id} login={u.login} size={i < 3 ? 68 : 34} eager />
               <span className="who"><b>{u.login}</b>{u.name !== u.login && <small>{u.name}</small>}</span>
-              <Year weeks={u.weeks} />
               {place ? <span /> : <Flag iso={flags.get(u.country!)!} />}
               <strong>{num(u.score)}</strong>
             </Link>
           </li>
         ))}
       </ol>
-      <footer><span>Out of 1,000. Squares show the past year.</span><Link href={place ? `/country/${place.slug}` : '/rankings'}>{place ? `See everyone ${inside(place.name)}` : 'See the world rankings'}</Link></footer>
+      <footer><span>Scored out of 1,000.</span><Link href={place ? `/country/${place.slug}` : '/rankings'}>{place ? `See everyone ${inside(place.name)}` : 'See the world rankings'}</Link></footer>
     </section>
   );
-}
-
-/** Their past year as contribution squares, four weeks each, shaded against their own best. */
-function Year({ weeks }: { weeks: number[] }) {
-  const months = Array.from({ length: 13 }, (_, i) => weeks.slice(i * 4, i * 4 + 4).reduce((sum, n) => sum + n, 0));
-  const most = Math.max(...months, 1);
-  return <span className="year" aria-hidden="true">{months.map((n, i) => <span key={i} style={n ? { background: `var(--grow-${Math.ceil((n / most) * 4)})` } : undefined} />)}</span>;
 }

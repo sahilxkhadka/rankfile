@@ -20,7 +20,6 @@
     /* Someone's share of commits with Claude in five shades, from none up. */
     --heat-0: #e5ebec; --heat-1: #f6cdbb; --heat-2: #ea9a79; --heat-3: #d4603a; --heat-4: #8f3413;
     /* Someone's activity in four shades, as on their GitHub profile. */
-    --grow-1: #ffe39a; --grow-2: #ffcf4d; --grow-3: #f0a800; --grow-4: #b87400;
     /* The first screen and its search field. */
     --stage: #ffc61a; --on-stage: #0f1c24; --stage-line: transparent;
     --field: #ffffff; --on-field: #4b5b64; --field-line: transparent; --go: #0f1c24; --on-go: #ffffff;
@@ -36,7 +35,6 @@
     --sky: #0c1820; --card: #182c38; --lift: #182c38; --text: #eaf1f4; --soft: #9fb3be; --line: #2b4250;
     --key: #182c38; --signal-ink: #ffc61a; --clay-text: #f08a63; --up: #4fcfa7; --down: #f08a63;
     --heat-0: #20343f; --heat-1: #5c2f22; --heat-2: #96452a; --heat-3: #d4603a; --heat-4: #ffb594;
-    --grow-1: #4d4118; --grow-2: #8a6d10; --grow-3: #d19f0f; --grow-4: #ffd75c;
     --stage: #0c1820; --on-stage: #ffc61a; --field: #182c38; --on-field: #9fb3be; --field-line: #2b4250; --go: #ffc61a; --on-go: #0f1c24;
   }
 
@@ -48,7 +46,6 @@
     --signal: #1f883d; --on-signal: #ffffff; --signal-ink: #0969da; --mark: #fd8c73;
     --clay: #bc4c00; --clay-text: #bc4c00; --clay-deep: #bc4c00; --up: #1a7f37; --down: #d1242f;
     --heat-0: #eff2f5; --heat-1: #fecfaa; --heat-2: #f68c41; --heat-3: #b8500f; --heat-4: #70300f;
-    --grow-1: #aceebb; --grow-2: #4ac26b; --grow-3: #2da44e; --grow-4: #116329;
     --stage: #f6f8fa; --on-stage: #1f2328; --stage-line: #d1d9e0;
     --on-field: #59636e; --field-line: #d1d9e0; --go: #1f883d;
     --desk: #eff2f5; --desk-glow: #ffffff; --desk-key: #ffffff; --on-desk: #1f2328; --cover: #3d444d; --cover-end: #1f2328;
@@ -61,7 +58,6 @@
     --signal: #238636; --signal-ink: #4493f8; --mark: #f78166;
     --clay: #db6d28; --clay-text: #db6d28; --clay-deep: #9b4215; --up: #3fb950; --down: #f85149;
     --heat-0: #212830; --heat-1: #632f0d; --heat-2: #984b10; --heat-3: #ed8326; --heat-4: #fac68f;
-    --grow-1: #033a16; --grow-2: #196c2e; --grow-3: #2ea043; --grow-4: #56d364;
     --stage: #0d1117; --on-stage: #f0f6fc; --stage-line: #3d444d;
     --field: #151b23; --on-field: #9198a1; --field-line: #3d444d; --go: #238636; --on-go: #ffffff;
     --desk: #010409; --desk-glow: #212830; --desk-key: #212830; --on-desk: #f0f6fc; --cover: #3d444d; --cover-end: #212830;

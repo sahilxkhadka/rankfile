@@ -29,7 +29,7 @@ export default function Home() {
           <p>{num(totals().people)} developers in {places.length} countries, ranked by a year of public work.</p>
           <SearchButton className="finder"><span><SearchIcon /><span>Username or country</span></span><b>Search</b></SearchButton>
         </div>
-        <Leaders places={places} world={world.slice(0, 10).map(({ login, id, name, country, score, weeks }) => ({ login, id, name, country, score, weeks }))} />
+        <Leaders places={places} world={world.slice(0, 10).map(({ login, id, name, country, score }) => ({ login, id, name, country, score }))} />
       </Scene>
       <Scene play="commit" className="band coders">
         <div className="lead">
