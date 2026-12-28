@@ -3,7 +3,7 @@ import { Fragment, type CSSProperties } from 'react';
 import { Face } from '@/components/Face';
 import { Facts } from '@/components/Facts';
 import { Flag } from '@/components/Flag';
-import { inside, num } from '@/lib/format';
+import { inside, num, plural } from '@/lib/format';
 import type { Profile } from '@/server/atlas';
 import { Booklet, Print } from './Booklet';
 import { Skyline } from './Skyline';
@@ -54,6 +54,7 @@ function Year({ user: u, updatedAt }: Profile) {
   return (
     <div className="leaf visa">
       <h2>{yearTitle(u.weeks, updatedAt)}</h2>
+      {!quiet && <p>{u.private > 0 ? `${num(u.contributions)} public, ${num(u.private)} private contributions` : plural(u.contributions, 'public contribution')}</p>}
       {quiet ? <p>GitHub shows no contributions from {u.login} in the last twelve months.</p> : <>
         <Skyline weeks={u.weeks} updatedAt={updatedAt} />
         <Facts className="figures" facts={[['active days', num(u.activeDays)], ['days in the longest streak', streakDays(u.longestStreak)], [u.prs === 1 ? 'pull request' : 'pull requests', num(u.prs)], [u.reviews === 1 ? 'code review' : 'code reviews', num(u.reviews)]]} />

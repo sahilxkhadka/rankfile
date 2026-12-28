@@ -2,7 +2,7 @@
 // Writes the rankings as Markdown: README.md's generated part and rankings/.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { LENSES, cityBoards, claudeCommits, claudeShare, livesIn, rankBy, sparkline, streakDays, streakText } from './lib/metrics.mjs';
+import { LENSES, totalContributions, cityBoards, claudeCommits, claudeShare, livesIn, rankBy, sparkline, streakDays, streakText } from './lib/metrics.mjs';
 import { ROOT, countries, loadAll, uniqueUsers, write } from './lib/store.mjs';
 
 const all = loadAll();
@@ -34,12 +34,13 @@ const day = (iso) => iso.slice(0, 10);
 function lensTable(users, lens, limit, withCountry) {
   const rows = rankBy([...users], lens).slice(0, limit);
   if (!rows.length) return '_Nobody in this ranking yet._\n';
+  const counts = (lens.within ?? lens.key) === 'contributions';
   return [
-    `| # | Developer |${withCountry ? ' Country |' : ''} ${lens.column} | Year |`,
-    `|--:|:--|${withCountry ? ':--|' : ''}--:|:--|`,
+    `| # | Developer |${withCountry ? ' Country |' : ''} ${lens.column} |${counts ? ` ${lens.within ? 'Public | ' : ''}Private |` : ''} Year |`,
+    `|--:|:--|${withCountry ? ':--|' : ''}--:|${counts ? (lens.within ? '--:|--:|' : '--:|') : ''}:--|`,
     ...rows.map((u, i) => {
       const c = byName.get(u.country);
-      return `| ${i + 1} | ${person(u)} |${withCountry ? ` ${flag(c.iso)} [${c.name}](${withCountry}${c.slug}.md) |` : ''} **${show(lens, u)}** | ${sparkline(u.weeks)} |`;
+      return `| ${i + 1} | ${person(u)} |${withCountry ? ` ${flag(c.iso)} [${c.name}](${withCountry}${c.slug}.md) |` : ''} **${show(lens, u)}** |${counts ? ` ${lens.within ? `${n(u.contributions)} | ` : ''}${n(u.private)} |` : ''} ${sparkline(u.weeks)} |`;
     }),
   ].join('\n') + '\n';
 }
@@ -55,11 +56,11 @@ ${n(c.users.length)} ranked out of ${n(c.developers)} developers who list ${c.na
 ${scanned.length ? `\n${using} of the ${scanned.length} people checked so far published commits co-authored with Claude in the past year.\n` : ''}
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
-| # | Developer | Score | Contributions | Streak (days) | Change | Reviews | Followers | With Claude | Year |
-|--:|:--|--:|--:|--:|--:|--:|--:|--:|:--|
-${c.users.map((u, i) => `| ${i + 1}${moveCell(u, i + 1)} | ${person(u)} | **${u.score}** | ${n(u.contributions)} | ${streakDays(u.streak)} | ${signed(u.momentum)} | ${n(u.reviews)} | ${n(u.followers)} | ${claudeCell(u)} | ${sparkline(u.weeks)} |`).join('\n')}
+| # | Developer | Score | Public contributions | Total | Streak (days) | Change | Reviews | Followers | With Claude | Year |
+|--:|:--|--:|--:|--:|--:|--:|--:|--:|--:|:--|
+${c.users.map((u, i) => `| ${i + 1}${moveCell(u, i + 1)} | ${person(u)} | **${u.score}** | ${n(u.contributions)} | ${n(totalContributions(u))} | ${streakDays(u.streak)} | ${signed(u.momentum)} | ${n(u.reviews)} | ${n(u.followers)} | ${claudeCell(u)} | ${sparkline(u.weeks)} |`).join('\n')}
 
-"Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
+"Total" adds the private contributions that people choose to share on GitHub. "Change" compares the last 13 weeks with the 13 before. "With Claude" counts public commits from the past year that carry Claude's co-author trailer. A dot means not checked yet, and "unclear" means other people's copies of the commits drown out the real number.
 
 ## Other rankings
 

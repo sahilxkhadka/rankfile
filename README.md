@@ -15,7 +15,7 @@ GitHub developers in 150 countries, ranked by how they work.
 
 Most GitHub rankings sort by one number, and automated commits win. Wander GitRank looks at steady days, code review and teamwork, and shows how much of someone's public work is co-authored with Claude.
 
-- **Seven rankings**: overall, contributions, commits with Claude, streak, rising, code reviews and followers.
+- **Seven rankings**: overall, contributions (public or total), commits with Claude, streak, rising, code reviews and followers.
 - **Country and city rankings**, all readable right here as Markdown.
 - **Anyone can join**: add your username to [`config/guests.json`](config/guests.json), no following needed.
 - **Passports**: a page per developer, with their ranks, their year and where their score comes from. Comes with a picture to share and a README badge.
@@ -31,7 +31,7 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 
 ### World rankings
 
-[Overall](rankings/world/score.md) · [Contributions](rankings/world/contributions.md) · [With Claude](rankings/world/claude.md) · [Streak](rankings/world/streak.md) · [Rising](rankings/world/momentum.md) · [Reviews](rankings/world/reviews.md) · [Followers](rankings/world/followers.md)
+[Overall](rankings/world/score.md) · [Contributions](rankings/world/contributions.md) · [Total contributions](rankings/world/total.md) · [With Claude](rankings/world/claude.md) · [Streak](rankings/world/streak.md) · [Rising](rankings/world/momentum.md) · [Reviews](rankings/world/reviews.md) · [Followers](rankings/world/followers.md)
 
 ### Top 10 in the world
 

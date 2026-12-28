@@ -1,6 +1,6 @@
 # 🌍 World rankings: Followers
 
-[Overall](score.md) · [Contributions](contributions.md) · [With Claude](claude.md) · [Streak](streak.md) · [Rising](momentum.md) · [Reviews](reviews.md) · **Followers**
+[Overall](score.md) · [Contributions](contributions.md) · [Total contributions](total.md) · [With Claude](claude.md) · [Streak](streak.md) · [Rising](momentum.md) · [Reviews](reviews.md) · **Followers**
 
 Top 100 of 15,002 ranked developers in 150 countries.
 

@@ -1,5 +1,5 @@
 'use client';
-import { claudeCommits, streakDays, type Row } from '@pipeline/metrics.mjs';
+import { totalContributions, claudeCommits, streakDays, type Row } from '@pipeline/metrics.mjs';
 import * as m from 'motion/react-m';
 import { Face } from '@/components/Face';
 import { Link } from '@/components/Link';
@@ -7,7 +7,7 @@ import { Button } from '@/components/ui/button';
 import { claudeUnclear, num, signed } from '@/lib/format';
 
 const ROUNDS: [string, (u: Row) => number, ((n: number) => string)?][] = [
-  ['Overall score', (u) => u.score], ['Contributions', (u) => u.contributions], ['Active days', (u) => u.activeDays], ['Current streak', (u) => u.streak, streakDays],
+  ['Overall score', (u) => u.score], ['Public contributions', (u) => u.contributions], ['Total contributions', totalContributions], ['Active days', (u) => u.activeDays], ['Current streak', (u) => u.streak, streakDays],
   ['Change in 13 weeks', (u) => u.momentum, signed], ['Code reviews', (u) => u.reviews], ['Stars', (u) => u.stars], ['Followers', (u) => u.followers],
 ];
 

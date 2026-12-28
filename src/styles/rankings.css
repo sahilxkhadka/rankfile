@@ -83,7 +83,12 @@
   }
   @media (max-width: 380px) {
     .ranks .rank { width: 42px; }
-    .ranks tbody th a { gap: 10px; }
-    .ranks tbody th b { font-size: 0.94rem; }
+    .ranks tbody th a { gap: 9px; }
+    .ranks tbody th b { font-size: 0.92rem; }
+    .ranks tbody th, .ranks thead th { padding-right: 8px; }
+    .ranks thead th { font-size: 0.8rem; }
+    .ranks .face { width: 34px !important; height: 34px !important; }
+    .ranks .value { font-size: 1.15rem; }
+    .ranks .value small { font-size: 0.74rem; }
   }
 }

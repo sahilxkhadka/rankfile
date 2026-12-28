@@ -23,7 +23,7 @@ const worldPlaces = once(() => new Map(rankBy(people(), LENSES[0]).map((u, i) =>
 
 const slim = (u: User, country = u.country): Row => ({
   login: u.login, id: u.id, name: u.name, country, location: u.location, language: u.language,
-  weeks: u.weeks, activeDays: u.activeDays, streak: u.streak, momentum: u.momentum, contributions: u.contributions, commits: u.commits,
+  weeks: u.weeks, activeDays: u.activeDays, streak: u.streak, momentum: u.momentum, contributions: u.contributions, private: u.private, commits: u.commits,
   reviews: u.reviews, stars: u.stars, followers: u.followers, score: u.score,
   claude: u.claude && { commits: u.claude.commits, total: u.claude.total }, before: u.before,
 });
@@ -73,10 +73,10 @@ export function profile(slug: string, login: string) {
     /** The four people closest to them in the ranking: two on each side, except at its ends. */
     near: c.users.map(({ login, id, score }, i) => ({ login, id, score, place: i + 1 }))
       .slice(Math.max(0, Math.min(at - 2, c.users.length - 5))).slice(0, 5).filter(({ place }) => place !== at + 1),
-    /** Their place in every ranking but Overall, where they have one. */
+    /** Their place in every ranking but Overall, where they have one. Without shared private work, counting it changes nothing for them. */
     ranks: standings(c).slice(1).flatMap(({ lens, of, places }) => {
       const place = places.get(login);
-      return place ? [{ key: lens.key, place, of }] : [];
+      return place && (lens.key !== 'total' || user.private) ? [{ key: lens.key, place, of }] : [];
     }),
   };
 }

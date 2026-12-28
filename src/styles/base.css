@@ -53,7 +53,10 @@
   .line-tabs i { position: absolute; inset: auto 12px -1px; height: 3px; border-radius: 3px 3px 0 0; background: var(--mark); }
   .line-tabs .clay i { background: var(--clay); }
   .line-tab:focus-visible { outline-offset: -4px; }
-  @media (hover: hover) { .line-tab:hover { color: var(--text); } }
+  .segments { display: flex; flex: none; padding: 2px; border-radius: var(--round); background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+  .segments button { min-width: 62px; height: 36px; padding: var(--sit) 14px 0; border: 1px solid transparent; border-radius: calc(var(--round) - 2px); background: none; color: var(--soft); font-weight: 600; cursor: pointer; touch-action: manipulation; user-select: none; transition: background 0.15s, color 0.15s; }
+  .segments [aria-pressed='true'] { border-color: var(--line); background: var(--sky); color: var(--text); }
+  @media (hover: hover) { .line-tab:hover, .segments button:hover { color: var(--text); } }
   .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 
   /* Navigation */
@@ -79,7 +82,8 @@
   .lead h2 { font-size: clamp(2.1rem, 5vw, 4.2rem); letter-spacing: calc(-0.045em * var(--tight)); }
   .lead p { max-width: 32em; font-size: 1.1rem; color: var(--soft); }
   .lead p b { color: var(--clay-text); }
-  .lens-note { margin: 12px 0 26px; color: var(--soft); }
+  .lens-note { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; min-height: 38px; margin: 10px 0 20px; color: var(--soft); }
+  .lens-note p { min-width: 0; }
 
   /* Footer */
   .footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 40px; padding: 30px var(--gutter) 36px; color: var(--soft); font-size: 0.92rem; }

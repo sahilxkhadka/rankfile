@@ -34,11 +34,15 @@ The search allows 30 requests a minute, so each refresh checks as many people as
 
 The Rising ranking compares the last 13 full weeks with the 13 before: `(recent - before) / (before + 50)`. The 50 keeps a jump from 1 to 10 from reading as 900%. Each week counts up to 100 contributions, so a script that commits in bulk can't fake a surge. The ranking lists people with at least 100 in the earlier 13 weeks. A current streak survives an empty today, because today isn't over yet. GitHub shows one year, so the longest streak we can see is "365+".
 
+## Private contributions
+
+GitHub shows how many private contributions someone made only if they chose to share that. For those who did, private days count towards active days, streaks, Rising and the yearly charts, because GitHub's calendar mixes them in. The Contributions ranking and the Volume score count public work only. The Total contributions ranking adds the private work people share. Nobody else can check private work, so that list is easier to inflate, and it never touches the score.
+
 ## What this can't see
 
 - Location is free text, so some people are missed and some land in the wrong country.
 - GitHub can't list people by contributions. Someone with few followers is missing until they add themselves.
-- Private contributions don't count, because not everyone shares theirs.
+- Private contributions of people who haven't shared them on GitHub.
 
 ## Keeping the data fresh
 

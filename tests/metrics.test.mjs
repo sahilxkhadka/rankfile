@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { LENSES, cityBoards, claudeCommits, livesIn, SCORE_PARTS, claudeShare, momentum, parseCalendar, rankBy, sparkline, streaks, overallScore } from '../scripts/lib/metrics.mjs';
+import { LENSES, totalContributions, cityBoards, claudeCommits, livesIn, SCORE_PARTS, claudeShare, momentum, parseCalendar, rankBy, sparkline, streaks, overallScore } from '../scripts/lib/metrics.mjs';
 
 test('an empty today does not break a streak, an empty yesterday does', () => {
   assert.deepEqual(streaks([1, 1, 0, 1, 1, 1, 0]), { current: 3, longest: 3 });
@@ -57,4 +57,14 @@ test('cities match whole words, whatever the accents', () => {
 test('sparkline always has twelve bars', () => {
   assert.equal([...sparkline(Array(53).fill(0))].length, 12);
   assert.equal([...sparkline([...Array(52).fill(0), 9])].at(-1), '█');
+});
+
+test('counting private work is a second way to rank contributions, and never touches the score', () => {
+  const lens = LENSES.find((l) => l.key === 'total');
+  assert.equal(lens.within, 'contributions');
+  const quiet = { login: 'quiet', contributions: 46, private: 1800, score: 5 }, open = { login: 'open', contributions: 900, private: 0, score: 5 };
+  assert.equal(totalContributions(quiet), 1846);
+  assert.deepEqual(rankBy([open, quiet], lens).map((u) => u.login), ['quiet', 'open']);
+  assert.deepEqual(rankBy([quiet, open], LENSES.find((l) => l.key === 'contributions')).map((u) => u.login), ['open', 'quiet']);
+  assert.equal(overallScore({ ...quiet, activeDays: 10, prs: 0, reviews: 0, issues: 0, followers: 0, stars: 0 }), overallScore({ ...quiet, private: 0, activeDays: 10, prs: 0, reviews: 0, issues: 0, followers: 0, stars: 0 }));
 });

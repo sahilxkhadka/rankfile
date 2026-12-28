@@ -7,7 +7,7 @@ import '@/styles/how.css';
 export const metadata = describe({ title: 'How the GitHub rankings work', description: 'Where the data comes from, what the overall score is made of, how commits with Claude are counted, and how to join or leave the rankings.', path: '/how/' });
 
 const HOW: Record<string, string> = {
-  consistency: 'Days with at least one contribution. Full marks at 260, about every working day.',
+  consistency: 'Days with at least one contribution, shared private ones included. Full marks at 260, about every working day.',
   volume: 'Public contributions on a log scale. Full marks at 10,000, so automated commits stop paying off.',
   collaboration: 'Pull requests, issues, and reviews counted twice, on a log scale.',
   reach: 'Followers, on a log scale.',
@@ -30,7 +30,9 @@ export default function How() {
       <h2>Rising and streaks</h2>
       <p>Rising compares the last 13 full weeks with the 13 before. Each week counts up to 100 contributions, so a script can't fake a surge. A current streak survives an empty today, because today isn't over yet.</p>
       <h2>What this can't see</h2>
-      <p>Location is free text, so some people are missed and some land in the wrong country. GitHub can't list people by contributions, so someone with few followers is missing until they add themselves. Private contributions don't count, because not everyone shares theirs.</p>
+      <p>Location is free text, so some people are missed and some land in the wrong country. GitHub can't list people by contributions, so someone with few followers is missing until they add themselves.</p>
+      <h2 id="private">Private contributions</h2>
+      <p>GitHub shows how many private contributions someone made only if they chose to share that. For those who did, private days count towards active days, streaks, Rising and the yearly charts, because GitHub's calendar mixes them in. The Contributions ranking and the Volume score count public work only. On that ranking, Total adds the private work people share. Nobody else can check private work, so that list is easier to inflate, and it never touches the score.</p>
       <h2 id="join">Not on the list?</h2>
       <p>You don't need a following. Add your username to <code>config/guests.json</code> in <a href={REPO}>the repository</a>, make sure your GitHub location names one country, and the next monthly refresh ranks you with everyone else.</p>
       <h2 id="opt-out">Leaving the rankings</h2>

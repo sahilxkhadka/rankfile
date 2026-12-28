@@ -47,7 +47,7 @@
   .profile .band { padding-block: clamp(46px, 5.4vw, 84px); }
   .profile h2 { font-size: clamp(1.8rem, 3.6vw, 3.1rem); letter-spacing: calc(-0.045em * var(--tight)); }
   .profile .visa h2 { font-size: clamp(1.4rem, 2.1vw, 2rem); }
-  .visa > p { margin-top: 10px; font-weight: 600; }
+  .visa > p { margin-top: 6px; font-size: 0.94rem; font-weight: 600; text-wrap: balance; }
   .routes h2 { margin-bottom: clamp(14px, 1.8vw, 26px); }
   .routes li { border-top: 1px solid var(--line); }
   .routes li:last-child { border-bottom: 1px solid var(--line); }

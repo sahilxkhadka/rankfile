@@ -137,10 +137,17 @@ export function claudeShare(user) {
   return Math.min(100, Math.round((claude.commits / claude.total) * 1000) / 10);
 }
 
-/** The rankings: a title for the tab and a heading for the number. `keep` drops people the board says nothing about. */
+/** Everything GitHub counts for someone. The private part is there only if they chose to share it. */
+export const totalContributions = (user) => user.contributions + user.private;
+
+/**
+ * The rankings: a title for the tab and a heading for the number. `keep` drops people the board says nothing about.
+ * One that is `within` another is a second way to count it, so it shares that one's tab.
+ */
 export const LENSES = [
   { key: 'score', title: 'Overall', column: 'Score', value: (u) => u.score },
   { key: 'contributions', title: 'Contributions', column: 'Contributions', value: (u) => u.contributions },
+  { key: 'total', within: 'contributions', title: 'Total contributions', column: 'Total', value: totalContributions },
   { key: 'claude', title: 'With Claude', column: 'Commits with Claude', value: claudeCommits, keep: (u) => (claudeShare(u) ?? 0) > 0 },
   { key: 'streak', title: 'Streak', column: 'Streak', value: (u) => u.streak, keep: (u) => u.streak > 0 },
   { key: 'momentum', title: 'Rising', column: 'Change', value: (u) => u.momentum, keep: (u) => u.momentum > 0 && u.contributions >= 100 && quarter(u.weeks, 1) >= 100 },
