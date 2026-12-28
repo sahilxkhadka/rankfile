@@ -2,7 +2,7 @@
 
 250 ranked out of 4,807 developers who list Afghanistan on GitHub. Entry needs about 18 followers. Updated 2026-12-28.
 
-5 of the 21 people checked so far published commits co-authored with Claude in the past year.
+5 of the 23 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,8 +20,8 @@
 | 10 | <a href="https://github.com/banosarwari8928"><img src="https://avatars.githubusercontent.com/u/244779870?s=48" width="24" height="24" alt=""></a> [banosarwari8928](https://github.com/banosarwari8928)<br><sub>Mahjabin Sarwari</sub> | **612** | 393 | 1,975 | 0 | -18% | 4 | 49 | 0 | ▃▂▂▇▇▆█▇▆█▇▂ |
 | 11 | <a href="https://github.com/basirkhan1995"><img src="https://avatars.githubusercontent.com/u/84018858?s=48" width="24" height="24" alt=""></a> [basirkhan1995](https://github.com/basirkhan1995)<br><sub>Basir Hashimi</sub> | **611** | 4,093 | 4,093 | 0 | +50% | 0 | 37 | 0 | ▇█▅▆▃▂▂▁▁▁▂▁ |
 | 12 | <a href="https://github.com/najibullahjafari"><img src="https://avatars.githubusercontent.com/u/121656832?s=48" width="24" height="24" alt=""></a> [najibullahjafari](https://github.com/najibullahjafari)<br><sub>Najibullah Jafari</sub> | **606** | 76 | 2,877 | 45 | +55% | 7 | 65 | 0 | ▃▅▃█▆▃▄▄▅▆▆▅ |
-| 13 | <a href="https://github.com/nazisharifi2025"><img src="https://avatars.githubusercontent.com/u/197357604?s=48" width="24" height="24" alt=""></a> [nazisharifi2025](https://github.com/nazisharifi2025)<br><sub>Nazi Sharifi</sub> | **602** | 1,264 | 1,830 | 1 | -18% | 0 | 33 | · | ▂▄█▅▂▂▁▁▁▁▁▁ |
-| 14 | <a href="https://github.com/AbdulQaharRahmani"><img src="https://avatars.githubusercontent.com/u/72060828?s=48" width="24" height="24" alt=""></a> [AbdulQaharRahmani](https://github.com/AbdulQaharRahmani) | **596** | 233 | 1,348 | 2 | +15% | 77 | 22 | · | █▇▂▃▂▃▃▄▅▄▄▂ |
+| 13 | <a href="https://github.com/nazisharifi2025"><img src="https://avatars.githubusercontent.com/u/197357604?s=48" width="24" height="24" alt=""></a> [nazisharifi2025](https://github.com/nazisharifi2025)<br><sub>Nazi Sharifi</sub> | **602** | 1,264 | 1,830 | 1 | -18% | 0 | 33 | 0 | ▂▄█▅▂▂▁▁▁▁▁▁ |
+| 14 | <a href="https://github.com/AbdulQaharRahmani"><img src="https://avatars.githubusercontent.com/u/72060828?s=48" width="24" height="24" alt=""></a> [AbdulQaharRahmani](https://github.com/AbdulQaharRahmani) | **596** | 233 | 1,348 | 2 | +15% | 77 | 22 | 0 | █▇▂▃▂▃▃▄▅▄▄▂ |
 | 15 | <a href="https://github.com/emadrasooli"><img src="https://avatars.githubusercontent.com/u/155413103?s=48" width="24" height="24" alt=""></a> [emadrasooli](https://github.com/emadrasooli)<br><sub>Emad Rasooli</sub> | **596** | 133 | 1,920 | 3 | -28% | 0 | 70 | 3 <sub>3.1%</sub> | ▁▄▃▅▅▅█▆▇▄▆▆ |
 | 16 | <a href="https://github.com/sulimanshams"><img src="https://avatars.githubusercontent.com/u/155476691?s=48" width="24" height="24" alt=""></a> [sulimanshams](https://github.com/sulimanshams)<br><sub>Soliman Shams</sub> | **594** | 238 | 1,344 | 68 | +143% | 0 | 68 | 0 | ▁▁▁▁▂▃▃▂▃▂█▅ |
 | 17 | <a href="https://github.com/Satayesh-Esmaily"><img src="https://avatars.githubusercontent.com/u/206318544?s=48" width="24" height="24" alt=""></a> [Satayesh-Esmaily](https://github.com/Satayesh-Esmaily)<br><sub>Satayesh Esmaily</sub> | **587** | 1,339 | 1,339 | 5 | -9% | 52 | 69 | 0 | ▄▄▄▆▇▄▃█▁▂▇▅ |

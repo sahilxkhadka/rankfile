@@ -2,7 +2,7 @@
 
 250 ranked out of 409 developers who list Bahamas on GitHub. Entry needs about 1 followers. Updated 2026-12-28.
 
-7 of the 15 people checked so far published commits co-authored with Claude in the past year.
+7 of the 17 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -17,10 +17,10 @@
 | 7 | <a href="https://github.com/ivoinestrachan"><img src="https://avatars.githubusercontent.com/u/70272280?s=48" width="24" height="24" alt=""></a> [ivoinestrachan](https://github.com/ivoinestrachan)<br><sub>Ivoine Strachan</sub> | **423** | 392 | 1,365 | 0 | -79% | 0 | 66 | 22 <sub>6.5%</sub> | ▁▁▃▂█▄▂▃▂▁▁▁ |
 | 8 | <a href="https://github.com/ryaustin"><img src="https://avatars.githubusercontent.com/u/4359874?s=48" width="24" height="24" alt=""></a> [ryaustin](https://github.com/ryaustin)<br><sub>Ryan</sub> | **416** | 5 | 2,818 | 0 | -36% | 0 | 12 | 0 | ▂▃▃▂▂▃▂█▇▄▃▁ |
 | 9 | <a href="https://github.com/Johndiddles"><img src="https://avatars.githubusercontent.com/u/48492384?s=48" width="24" height="24" alt=""></a> [Johndiddles](https://github.com/Johndiddles) | **376** | 77 | 866 | 0 | +18% | 0 | 37 | 0 | ▃▃▄▇▅▄▅▄█▆█▄ |
-| 10 | <a href="https://github.com/bondjacobbond"><img src="https://avatars.githubusercontent.com/u/162178853?s=48" width="24" height="24" alt=""></a> [bondjacobbond](https://github.com/bondjacobbond)<br><sub>Jacob Bond</sub> | **356** | 29 | 2,883 | 0 | -95% | 0 | 2 | · | ▄█▅▆▃█▆▇▄▁▁▁ |
+| 10 | <a href="https://github.com/bondjacobbond"><img src="https://avatars.githubusercontent.com/u/162178853?s=48" width="24" height="24" alt=""></a> [bondjacobbond](https://github.com/bondjacobbond)<br><sub>Jacob Bond</sub> | **356** | 29 | 2,883 | 0 | -95% | 0 | 2 | 0 | ▄█▅▆▃█▆▇▄▁▁▁ |
 | 11 | <a href="https://github.com/carlswann"><img src="https://avatars.githubusercontent.com/u/11665573?s=48" width="24" height="24" alt=""></a> [carlswann](https://github.com/carlswann)<br><sub>Carl Swann</sub> | **356** | 1 | 54,050 | 3 | 0% | 0 | 6 | 0 | ▁▁▁▁▁▂▄▃▄▅█▄ |
 | 12 | <a href="https://github.com/dorson755"><img src="https://avatars.githubusercontent.com/u/68614535?s=48" width="24" height="24" alt=""></a> [dorson755](https://github.com/dorson755)<br><sub>Dorson Williams</sub> | **355** | 187 | 715 | 0 | -47% | 0 | 7 | 0 | ▅▃▄█▂▃▅▆▇▃▅▂ |
-| 13 | <a href="https://github.com/tamarpinder"><img src="https://avatars.githubusercontent.com/u/116103464?s=48" width="24" height="24" alt=""></a> [tamarpinder](https://github.com/tamarpinder)<br><sub>Tamar Pinder</sub> | **350** | 8 | 3,347 | 3 | +68% | 0 | 3 | · | ▁▂▂▃▄▅▃▃▄█▅▃ |
+| 13 | <a href="https://github.com/tamarpinder"><img src="https://avatars.githubusercontent.com/u/116103464?s=48" width="24" height="24" alt=""></a> [tamarpinder](https://github.com/tamarpinder)<br><sub>Tamar Pinder</sub> | **350** | 8 | 3,347 | 3 | +68% | 0 | 3 | 0 | ▁▂▂▃▄▅▃▃▄█▅▃ |
 | 14 | <a href="https://github.com/Clearwood"><img src="https://avatars.githubusercontent.com/u/11144110?s=48" width="24" height="24" alt=""></a> [Clearwood](https://github.com/Clearwood) | **343** | 6 | 647 | 0 | +42% | 3 | 87 | 0 | ▃█▄▆▁▁▂▃▅▅▄▂ |
 | 15 | <a href="https://github.com/JayRKyd"><img src="https://avatars.githubusercontent.com/u/63754188?s=48" width="24" height="24" alt=""></a> [JayRKyd](https://github.com/JayRKyd)<br><sub>Jay Knowles</sub> | **323** | 566 | 566 | 0 | -38% | 0 | 6 | 436 <sub>84.8%</sub> | ▁▁▁▁▃█▅▂▄▃▃▂ |
 | 16 | <a href="https://github.com/jsphpndr"><img src="https://avatars.githubusercontent.com/u/30876622?s=48" width="24" height="24" alt=""></a> [jsphpndr](https://github.com/jsphpndr)<br><sub>Joseph Pinder</sub> | **318** | 56 | 1,764 | 0 | -45% | 0 | 38 | 0 | ▁▁▁▁▁▂▄█▁▁▅▃ |

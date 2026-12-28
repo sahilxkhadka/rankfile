@@ -2,7 +2,7 @@
 
 102 ranked out of 12,721 developers who list Uruguay on GitHub. Entry needs about 68 followers. Updated 2026-12-25.
 
-13 of the 14 people checked so far published commits co-authored with Claude in the past year.
+13 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/def"><img src="https://avatars.githubusercontent.com/u/194465?s=48" width="24" height="24" alt=""></a> [def](https://github.com/def)<br><sub>Nikolay Sivko</sub> | **744** | 1,634 | 1,634 | 15 | -10% | 64 | 68 | 96 <sub>8.7%</sub> | ▃▄▄▅▃▄▃▇█▅▆▄ |
 | 13 | <a href="https://github.com/sebastianlujan"><img src="https://avatars.githubusercontent.com/u/1333184?s=48" width="24" height="24" alt=""></a> [sebastianlujan](https://github.com/sebastianlujan)<br><sub>Sebastian</sub> | **742** | 2,405 | 4,965 | 2 | +25% | 0 | 97 | 86 <sub>5.6%</sub> | ▂▄▁▁▂▄▃▂▂▃█▆ |
 | 14 | <a href="https://github.com/leog"><img src="https://avatars.githubusercontent.com/u/467258?s=48" width="24" height="24" alt=""></a> [leog](https://github.com/leog)<br><sub>Leo Giovanetti</sub> | **740** | 849 | 2,747 | 3 | +24% | 13 | 80 | 406 <sub>73.4%</sub> | ▂▄▂▃▄█▄▄▅▄██ |
-| 15 | <a href="https://github.com/maadeval"><img src="https://avatars.githubusercontent.com/u/55862658?s=48" width="24" height="24" alt=""></a> [maadeval](https://github.com/maadeval)<br><sub>Mateo Álvarez</sub> | **738** | 1,194 | 7,213 | 5 | +18% | 0 | 95 | · | ▂▄▃▂▃▃▂▂▃▃▇█ |
+| 15 | <a href="https://github.com/maadeval"><img src="https://avatars.githubusercontent.com/u/55862658?s=48" width="24" height="24" alt=""></a> [maadeval](https://github.com/maadeval)<br><sub>Mateo Álvarez</sub> | **738** | 1,194 | 7,213 | 5 | +18% | 0 | 95 | 0 | ▂▄▃▂▃▃▂▂▃▃▇█ |
 | 16 | <a href="https://github.com/devnacho"><img src="https://avatars.githubusercontent.com/u/623766?s=48" width="24" height="24" alt=""></a> [devnacho](https://github.com/devnacho)<br><sub>Ignacio Gutierrez</sub> | **715** | 500 | 3,193 | 0 | +74% | 0 | 107 | · | ▁▃▃▅▄▅▂▃▆█▄▄ |
 | 17 | <a href="https://github.com/titoBouzout"><img src="https://avatars.githubusercontent.com/u/64156?s=48" width="24" height="24" alt=""></a> [titoBouzout](https://github.com/titoBouzout)<br><sub>Tito</sub> | **710** | 2,541 | 8,791 | 6 | +46% | 1 | 227 | · | ▁▁▁▂▂▁▂▅▁██▃ |
 | 18 | <a href="https://github.com/IonesioJunior"><img src="https://avatars.githubusercontent.com/u/26658472?s=48" width="24" height="24" alt=""></a> [IonesioJunior](https://github.com/IonesioJunior)<br><sub>Ionésio Junior</sub> | **707** | 1,785 | 2,768 | 0 | +76% | 48 | 116 | · | ▁▃▂▁▂▁▁▂▂█▂▁ |

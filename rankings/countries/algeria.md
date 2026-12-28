@@ -2,7 +2,7 @@
 
 250 ranked out of 13,519 developers who list Algeria on GitHub. Entry needs about 71 followers. Updated 2026-12-28.
 
-14 of the 21 people checked so far published commits co-authored with Claude in the past year.
+14 of the 23 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,9 +20,9 @@
 | 10 | <a href="https://github.com/edaywalid"><img src="https://avatars.githubusercontent.com/u/103851402?s=48" width="24" height="24" alt=""></a> [edaywalid](https://github.com/edaywalid)<br><sub>Bechar Walid</sub> | **742** | 1,329 | 6,106 | 3 | +71% | 9 | 100 | 16 <sub>1.7%</sub> | ▂▂▂▃▃▄▃▂▂▅▇█ |
 | 11 | <a href="https://github.com/mhdcodes"><img src="https://avatars.githubusercontent.com/u/9967336?s=48" width="24" height="24" alt=""></a> [mhdcodes](https://github.com/mhdcodes)<br><sub>MHD</sub> | **734** | 446 | 1,226 | 8 | +6% | 182 | 149 | 3 <sub>1.7%</sub> | ▆█▄▅▄▄▅▅▂▄▆▄ |
 | 12 | <a href="https://github.com/hexxt-git"><img src="https://avatars.githubusercontent.com/u/88392191?s=48" width="24" height="24" alt=""></a> [hexxt-git](https://github.com/hexxt-git)<br><sub>Salah Zeghdani</sub> | **716** | 621 | 4,422 | 11 | +27% | 5 | 155 | 6 <sub>0.7%</sub> | ▂▂▂▃▂▃▃▃▃▃█▃ |
-| 13 | <a href="https://github.com/MehdiChinoune"><img src="https://avatars.githubusercontent.com/u/79349457?s=48" width="24" height="24" alt=""></a> [MehdiChinoune](https://github.com/MehdiChinoune)<br><sub>مهدي شينون &#40;Mehdi Chinoune&#41;</sub> | **695** | 1,012 | 1,012 | 29 | +36% | 24 | 88 | · | ▆▂▃▄▃▅█▂▂▅▅▆ |
+| 13 | <a href="https://github.com/MehdiChinoune"><img src="https://avatars.githubusercontent.com/u/79349457?s=48" width="24" height="24" alt=""></a> [MehdiChinoune](https://github.com/MehdiChinoune)<br><sub>مهدي شينون &#40;Mehdi Chinoune&#41;</sub> | **695** | 1,012 | 1,012 | 29 | +36% | 24 | 88 | 0 | ▆▂▃▄▃▅█▂▂▅▅▆ |
 | 14 | <a href="https://github.com/aimen08"><img src="https://avatars.githubusercontent.com/u/32209952?s=48" width="24" height="24" alt=""></a> [aimen08](https://github.com/aimen08)<br><sub>Aymen Hamza</sub> | **689** | 486 | 12,021 | 99 | 0% | 0 | 396 | 385 <sub>49%</sub> | ▂▃▂▃▃▄▄▄▆▅▇█ |
-| 15 | <a href="https://github.com/phantekzy"><img src="https://avatars.githubusercontent.com/u/177600277?s=48" width="24" height="24" alt=""></a> [phantekzy](https://github.com/phantekzy)<br><sub>Maini Lotfi</sub> | **689** | 3,763 | 3,764 | 8 | +66% | 1 | 89 | · | ▂▅▅▇▂▂▃▃▃▆█▂ |
+| 15 | <a href="https://github.com/phantekzy"><img src="https://avatars.githubusercontent.com/u/177600277?s=48" width="24" height="24" alt=""></a> [phantekzy](https://github.com/phantekzy)<br><sub>Maini Lotfi</sub> | **689** | 3,763 | 3,764 | 8 | +66% | 1 | 89 | 0 | ▂▅▅▇▂▂▃▃▃▆█▂ |
 | 16 | <a href="https://github.com/bkader"><img src="https://avatars.githubusercontent.com/u/4732702?s=48" width="24" height="24" alt=""></a> [bkader](https://github.com/bkader)<br><sub>Kader Bouyakoub</sub> | **682** | 10,090 | 12,677 | 14 | +284% | 0 | 227 | 0 | ▃▅▂▄▃▁▁▁▇█▄▁ |
 | 17 | <a href="https://github.com/splimter"><img src="https://avatars.githubusercontent.com/u/11891837?s=48" width="24" height="24" alt=""></a> [splimter](https://github.com/splimter)<br><sub>Merah Soheyb</sub> | **680** | 511 | 4,426 | 6 | +67% | 1 | 76 | · | ▃▃▂▄▂▄▃▃▃▄▇█ |
 | 18 | <a href="https://github.com/Adel-Ayoub"><img src="https://avatars.githubusercontent.com/u/169463921?s=48" width="24" height="24" alt=""></a> [Adel-Ayoub](https://github.com/Adel-Ayoub)<br><sub>MAAZIZ Adel Ayoub</sub> | **675** | 1,312 | 2,132 | 4 | -45% | 4 | 90 | · | ▂▇▆▃▅█▃▂▁▂▁▁ |

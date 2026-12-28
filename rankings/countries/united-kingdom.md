@@ -2,7 +2,7 @@
 
 250 ranked out of 321,055 developers who list United Kingdom on GitHub. Entry needs about 1,151 followers. Updated 2026-12-28.
 
-17 of the 19 people checked so far published commits co-authored with Claude in the past year.
+18 of the 20 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/benaadams"><img src="https://avatars.githubusercontent.com/u/1142958?s=48" width="24" height="24" alt=""></a> [benaadams](https://github.com/benaadams)<br><sub>Ben {chmark} Adams</sub> | **924** | 7,378 | 21,982 | 129 | +15% | 2,559 | 2,033 | 12 <sub>0.3%</sub> | ▁▁▁▁▁▂▂▁▂▃▄█ |
 | 13 | <a href="https://github.com/trueadm"><img src="https://avatars.githubusercontent.com/u/1519870?s=48" width="24" height="24" alt=""></a> [trueadm](https://github.com/trueadm)<br><sub>Dominic Gannaway</sub> | **915** | 4,771 | 5,381 | 8 | +33% | 261 | 5,079 | 35 <sub>1.6%</sub> | ▂▃▂▄▂▄▆▂██▅▄ |
 | 14 | <a href="https://github.com/championswimmer"><img src="https://avatars.githubusercontent.com/u/1327050?s=48" width="24" height="24" alt=""></a> [championswimmer](https://github.com/championswimmer)<br><sub>Arnav Gupta</sub> | **913** | 5,276 | 6,527 | 117 | +72% | 61 | 5,161 | 46 <sub>0.8%</sub> | ▂▅▄▇▅▄▂▂▆▅▇█ |
-| 15 | <a href="https://github.com/ascorbic"><img src="https://avatars.githubusercontent.com/u/213306?s=48" width="24" height="24" alt=""></a> [ascorbic](https://github.com/ascorbic)<br><sub>Matt Kane</sub> | **912** | 5,328 | 39,043 | 0 | -3% | 1,316 | 1,488 | · | ▂▂▁█▃▄▂▃▅▃▂▂ |
+| 15 | <a href="https://github.com/ascorbic"><img src="https://avatars.githubusercontent.com/u/213306?s=48" width="24" height="24" alt=""></a> [ascorbic](https://github.com/ascorbic)<br><sub>Matt Kane</sub> | **912** | 5,328 | 39,043 | 0 | -3% | 1,316 | 1,488 | 234 <sub>2.5%</sub> | ▂▂▁█▃▄▂▃▅▃▂▂ |
 | 16 | <a href="https://github.com/steveruizok"><img src="https://avatars.githubusercontent.com/u/23072548?s=48" width="24" height="24" alt=""></a> [steveruizok](https://github.com/steveruizok)<br><sub>Steve Ruiz</sub> | **912** | 2,532 | 17,010 | 211 | +1% | 116 | 3,529 | 186 <sub>15.4%</sub> | ▂▂▁▂▁▂▂▄▃▅█▂ |
 | 17 | <a href="https://github.com/danharrin"><img src="https://avatars.githubusercontent.com/u/41773797?s=48" width="24" height="24" alt=""></a> [danharrin](https://github.com/danharrin)<br><sub>Dan Harrin</sub> | **910** | 7,439 | 11,627 | 8 | +11% | 1,833 | 2,058 | 3 | ▄▅▃▃▃▄▃▂▅▇█▇ |
 | 18 | <a href="https://github.com/BYK"><img src="https://avatars.githubusercontent.com/u/126780?s=48" width="24" height="24" alt=""></a> [BYK](https://github.com/BYK)<br><sub>Burak Yigit Kaya</sub> | **909** | 13,565 | 13,847 | 15 | +13% | 2,891 | 1,701 | · | ▃▃▃▅▄▆▄▂▃▃█▄ |
@@ -335,15 +335,16 @@
 | 2 | <a href="https://github.com/AlexsJones"><img src="https://avatars.githubusercontent.com/u/1235925?s=48" width="24" height="24" alt=""></a> [AlexsJones](https://github.com/AlexsJones)<br><sub>Alex Jones</sub> | **1,842 <sub>21.6%</sub>** | ▁▃▃▃▂▃▄▃█▃▃▄ |
 | 3 | <a href="https://github.com/MaggieAppleton"><img src="https://avatars.githubusercontent.com/u/5599295?s=48" width="24" height="24" alt=""></a> [MaggieAppleton](https://github.com/MaggieAppleton)<br><sub>Maggie Appleton</sub> | **1,764 <sub>42.4%</sub>** | ▂▃▂▄▂▃▂▅▃█▅▄ |
 | 4 | <a href="https://github.com/yunwei37"><img src="https://avatars.githubusercontent.com/u/34985212?s=48" width="24" height="24" alt=""></a> [yunwei37](https://github.com/yunwei37)<br><sub>云微</sub> | **261 <sub>0.9%</sub>** | ▁▁▁▁▁▁▁▁▂▆█▂ |
-| 5 | <a href="https://github.com/steveruizok"><img src="https://avatars.githubusercontent.com/u/23072548?s=48" width="24" height="24" alt=""></a> [steveruizok](https://github.com/steveruizok)<br><sub>Steve Ruiz</sub> | **186 <sub>15.4%</sub>** | ▂▂▁▂▁▂▂▄▃▅█▂ |
-| 6 | <a href="https://github.com/remy"><img src="https://avatars.githubusercontent.com/u/13700?s=48" width="24" height="24" alt=""></a> [remy](https://github.com/remy)<br><sub>Remy Sharp</sub> | **182 <sub>11%</sub>** | ▄▆▄▆▅█▅▄▅▂▃▁ |
-| 7 | <a href="https://github.com/chrisbanes"><img src="https://avatars.githubusercontent.com/u/227486?s=48" width="24" height="24" alt=""></a> [chrisbanes](https://github.com/chrisbanes)<br><sub>Chris Banes</sub> | **155 <sub>5.6%</sub>** | ▁▄▂▂▁▂▃▃▃█▇▇ |
-| 8 | <a href="https://github.com/championswimmer"><img src="https://avatars.githubusercontent.com/u/1327050?s=48" width="24" height="24" alt=""></a> [championswimmer](https://github.com/championswimmer)<br><sub>Arnav Gupta</sub> | **46 <sub>0.8%</sub>** | ▂▅▄▇▅▄▂▂▆▅▇█ |
-| 9 | <a href="https://github.com/trueadm"><img src="https://avatars.githubusercontent.com/u/1519870?s=48" width="24" height="24" alt=""></a> [trueadm](https://github.com/trueadm)<br><sub>Dominic Gannaway</sub> | **35 <sub>1.6%</sub>** | ▂▃▂▄▂▄▆▂██▅▄ |
-| 10 | <a href="https://github.com/cortinico"><img src="https://avatars.githubusercontent.com/u/3001957?s=48" width="24" height="24" alt=""></a> [cortinico](https://github.com/cortinico)<br><sub>Nicola Corti</sub> | **32 <sub>2.9%</sub>** | ▃▆▅▄▆▆▇▅█▅█▆ |
-| 11 | <a href="https://github.com/andrew"><img src="https://avatars.githubusercontent.com/u/1060?s=48" width="24" height="24" alt=""></a> [andrew](https://github.com/andrew)<br><sub>Andrew Nesbitt</sub> | **21 <sub>0.1%</sub>** | ▄▄▄▄▄▄▄▅▅▅██ |
-| 12 | <a href="https://github.com/maziyarpanahi"><img src="https://avatars.githubusercontent.com/u/5762953?s=48" width="24" height="24" alt=""></a> [maziyarpanahi](https://github.com/maziyarpanahi)<br><sub>Maziyar Panahi</sub> | **14 <sub>0.1%</sub>** | ▁▂▂▂▃▃▃▄▇▄█▃ |
-| 13 | <a href="https://github.com/benaadams"><img src="https://avatars.githubusercontent.com/u/1142958?s=48" width="24" height="24" alt=""></a> [benaadams](https://github.com/benaadams)<br><sub>Ben {chmark} Adams</sub> | **12 <sub>0.3%</sub>** | ▁▁▁▁▁▂▂▁▂▃▄█ |
+| 5 | <a href="https://github.com/ascorbic"><img src="https://avatars.githubusercontent.com/u/213306?s=48" width="24" height="24" alt=""></a> [ascorbic](https://github.com/ascorbic)<br><sub>Matt Kane</sub> | **234 <sub>2.5%</sub>** | ▂▂▁█▃▄▂▃▅▃▂▂ |
+| 6 | <a href="https://github.com/steveruizok"><img src="https://avatars.githubusercontent.com/u/23072548?s=48" width="24" height="24" alt=""></a> [steveruizok](https://github.com/steveruizok)<br><sub>Steve Ruiz</sub> | **186 <sub>15.4%</sub>** | ▂▂▁▂▁▂▂▄▃▅█▂ |
+| 7 | <a href="https://github.com/remy"><img src="https://avatars.githubusercontent.com/u/13700?s=48" width="24" height="24" alt=""></a> [remy](https://github.com/remy)<br><sub>Remy Sharp</sub> | **182 <sub>11%</sub>** | ▄▆▄▆▅█▅▄▅▂▃▁ |
+| 8 | <a href="https://github.com/chrisbanes"><img src="https://avatars.githubusercontent.com/u/227486?s=48" width="24" height="24" alt=""></a> [chrisbanes](https://github.com/chrisbanes)<br><sub>Chris Banes</sub> | **155 <sub>5.6%</sub>** | ▁▄▂▂▁▂▃▃▃█▇▇ |
+| 9 | <a href="https://github.com/championswimmer"><img src="https://avatars.githubusercontent.com/u/1327050?s=48" width="24" height="24" alt=""></a> [championswimmer](https://github.com/championswimmer)<br><sub>Arnav Gupta</sub> | **46 <sub>0.8%</sub>** | ▂▅▄▇▅▄▂▂▆▅▇█ |
+| 10 | <a href="https://github.com/trueadm"><img src="https://avatars.githubusercontent.com/u/1519870?s=48" width="24" height="24" alt=""></a> [trueadm](https://github.com/trueadm)<br><sub>Dominic Gannaway</sub> | **35 <sub>1.6%</sub>** | ▂▃▂▄▂▄▆▂██▅▄ |
+| 11 | <a href="https://github.com/cortinico"><img src="https://avatars.githubusercontent.com/u/3001957?s=48" width="24" height="24" alt=""></a> [cortinico](https://github.com/cortinico)<br><sub>Nicola Corti</sub> | **32 <sub>2.9%</sub>** | ▃▆▅▄▆▆▇▅█▅█▆ |
+| 12 | <a href="https://github.com/andrew"><img src="https://avatars.githubusercontent.com/u/1060?s=48" width="24" height="24" alt=""></a> [andrew](https://github.com/andrew)<br><sub>Andrew Nesbitt</sub> | **21 <sub>0.1%</sub>** | ▄▄▄▄▄▄▄▅▅▅██ |
+| 13 | <a href="https://github.com/maziyarpanahi"><img src="https://avatars.githubusercontent.com/u/5762953?s=48" width="24" height="24" alt=""></a> [maziyarpanahi](https://github.com/maziyarpanahi)<br><sub>Maziyar Panahi</sub> | **14 <sub>0.1%</sub>** | ▁▂▂▂▃▃▃▄▇▄█▃ |
+| 14 | <a href="https://github.com/benaadams"><img src="https://avatars.githubusercontent.com/u/1142958?s=48" width="24" height="24" alt=""></a> [benaadams](https://github.com/benaadams)<br><sub>Ben {chmark} Adams</sub> | **12 <sub>0.3%</sub>** | ▁▁▁▁▁▂▂▁▂▃▄█ |
 
 </details>
 
