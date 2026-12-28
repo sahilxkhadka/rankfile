@@ -2,7 +2,7 @@
 
 98 ranked out of 42,368 developers who list Austria on GitHub. Entry needs about 379 followers. Updated 2026-12-25.
 
-12 of the 14 people checked so far published commits co-authored with Claude in the past year.
+13 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/rstropek"><img src="https://avatars.githubusercontent.com/u/2341573?s=48" width="24" height="24" alt=""></a> [rstropek](https://github.com/rstropek)<br><sub>Rainer Stropek</sub> | **840** | 3,176 | 3,487 | 6 | +31% | 4 | 1,124 | 970 <sub>34.1%</sub> | ▄▆▅▅▃▄▄▆▇█▆▇ |
 | 13 | <a href="https://github.com/michael"><img src="https://avatars.githubusercontent.com/u/2931?s=48" width="24" height="24" alt=""></a> [michael](https://github.com/michael)<br><sub>Michael Aufreiter</sub> | **839** | 2,190 | 10,810 | 6 | -8% | 2 | 838 | 230 <sub>7.3%</sub> | ▁█▃▅▁▄▃▂▄▂▂▂ |
 | 14 | <a href="https://github.com/norbusan"><img src="https://avatars.githubusercontent.com/u/1735589?s=48" width="24" height="24" alt=""></a> [norbusan](https://github.com/norbusan)<br><sub>Norbert Preining</sub> | **838** | 1,975 | 4,047 | 365+ | +33% | 107 | 769 | 28 <sub>1.6%</sub> | ▃▅▄▅▄▆▄▄▆███ |
-| 15 | <a href="https://github.com/ahocevar"><img src="https://avatars.githubusercontent.com/u/211514?s=48" width="24" height="24" alt=""></a> [ahocevar](https://github.com/ahocevar)<br><sub>Andreas Hocevar</sub> | **835** | 2,599 | 3,439 | 2 | +13% | 513 | 428 | · | ▂▆▅▇▃▃▄▄▆▅█▅ |
+| 15 | <a href="https://github.com/ahocevar"><img src="https://avatars.githubusercontent.com/u/211514?s=48" width="24" height="24" alt=""></a> [ahocevar](https://github.com/ahocevar)<br><sub>Andreas Hocevar</sub> | **835** | 2,599 | 3,439 | 2 | +13% | 513 | 428 | 6 <sub>0.3%</sub> | ▂▆▅▇▃▃▄▄▆▅█▅ |
 | 16 | <a href="https://github.com/kevinpapst"><img src="https://avatars.githubusercontent.com/u/533162?s=48" width="24" height="24" alt=""></a> [kevinpapst](https://github.com/kevinpapst)<br><sub>Kevin Papst</sub> | **835** | 1,756 | 1,756 | 16 | +21% | 241 | 706 | · | ▄▄▂▄▄█▃▅▄▅▅▅ |
 | 17 | <a href="https://github.com/mfussenegger"><img src="https://avatars.githubusercontent.com/u/38700?s=48" width="24" height="24" alt=""></a> [mfussenegger](https://github.com/mfussenegger)<br><sub>Mathias Fußenegger</sub> | **827** | 1,544 | 2,276 | 0 | 0% | 527 | 1,089 | · | ▄▇▆▆▅█▅▄▇▆▆▄ |
 | 18 | <a href="https://github.com/nikgraf"><img src="https://avatars.githubusercontent.com/u/223045?s=48" width="24" height="24" alt=""></a> [nikgraf](https://github.com/nikgraf)<br><sub>Nik Graf</sub> | **822** | 1,726 | 1,726 | 10 | +107% | 22 | 1,572 | · | ▂▆▂▂▂▂▄▄▃▇▇█ |
@@ -189,7 +189,8 @@
 | 8 | <a href="https://github.com/phax"><img src="https://avatars.githubusercontent.com/u/196219?s=48" width="24" height="24" alt=""></a> [phax](https://github.com/phax)<br><sub>Philip Helger</sub> | **42 <sub>0.3%</sub>** | ▂▃▄▃▃▃▃▃▅▄█▆ |
 | 9 | <a href="https://github.com/michaelbromley"><img src="https://avatars.githubusercontent.com/u/6275952?s=48" width="24" height="24" alt=""></a> [michaelbromley](https://github.com/michaelbromley)<br><sub>Michael Bromley</sub> | **39 <sub>1.5%</sub>** | ▂▄▄▄▃▅▄▄█▅██ |
 | 10 | <a href="https://github.com/norbusan"><img src="https://avatars.githubusercontent.com/u/1735589?s=48" width="24" height="24" alt=""></a> [norbusan](https://github.com/norbusan)<br><sub>Norbert Preining</sub> | **28 <sub>1.6%</sub>** | ▃▅▄▅▄▆▄▄▆███ |
-| 11 | <a href="https://github.com/mrousavy"><img src="https://avatars.githubusercontent.com/u/15199031?s=48" width="24" height="24" alt=""></a> [mrousavy](https://github.com/mrousavy)<br><sub>Marc Rousavy</sub> | **2 <sub>0.1%</sub>** | ▁▂▂▂▁▂▁▂▃▃▇█ |
+| 11 | <a href="https://github.com/ahocevar"><img src="https://avatars.githubusercontent.com/u/211514?s=48" width="24" height="24" alt=""></a> [ahocevar](https://github.com/ahocevar)<br><sub>Andreas Hocevar</sub> | **6 <sub>0.3%</sub>** | ▂▆▅▇▃▃▄▄▆▅█▅ |
+| 12 | <a href="https://github.com/mrousavy"><img src="https://avatars.githubusercontent.com/u/15199031?s=48" width="24" height="24" alt=""></a> [mrousavy](https://github.com/mrousavy)<br><sub>Marc Rousavy</sub> | **2 <sub>0.1%</sub>** | ▁▂▂▂▁▂▁▂▃▃▇█ |
 
 </details>
 

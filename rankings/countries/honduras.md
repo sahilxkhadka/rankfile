@@ -2,7 +2,7 @@
 
 100 ranked out of 3,416 developers who list Honduras on GitHub. Entry needs about 19 followers. Updated 2026-12-25.
 
-8 of the 14 people checked so far published commits co-authored with Claude in the past year.
+8 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/GDriem"><img src="https://avatars.githubusercontent.com/u/34953083?s=48" width="24" height="24" alt=""></a> [GDriem](https://github.com/GDriem)<br><sub>Gadi Orellana</sub> | **609** | 323 | 2,226 | 2 | +34% | 18 | 21 | 0 | ▃▄▅▄▂▂▃▄▃█▅▁ |
 | 13 | <a href="https://github.com/jehielmartinez"><img src="https://avatars.githubusercontent.com/u/38274012?s=48" width="24" height="24" alt=""></a> [jehielmartinez](https://github.com/jehielmartinez)<br><sub>Jehiel Martinez</sub> | **608** | 108 | 4,139 | 0 | -32% | 0 | 20 | 0 | ▁▅▂▃▅▅▅█▇▄▃▄ |
 | 14 | <a href="https://github.com/aalvrz"><img src="https://avatars.githubusercontent.com/u/6859247?s=48" width="24" height="24" alt=""></a> [aalvrz](https://github.com/aalvrz)<br><sub>Andrés Álvarez</sub> | **575** | 106 | 2,583 | 0 | +38% | 0 | 88 | 0 | ▆█▅▅▄▇▆▅▄▇█▅ |
-| 15 | <a href="https://github.com/antoniolocandro"><img src="https://avatars.githubusercontent.com/u/4627073?s=48" width="24" height="24" alt=""></a> [antoniolocandro](https://github.com/antoniolocandro)<br><sub>Antonio Locandro</sub> | **565** | 967 | 967 | 0 | -42% | 0 | 33 | · | ▁▁▃█▃▄▅▇█▅▃▇ |
+| 15 | <a href="https://github.com/antoniolocandro"><img src="https://avatars.githubusercontent.com/u/4627073?s=48" width="24" height="24" alt=""></a> [antoniolocandro](https://github.com/antoniolocandro)<br><sub>Antonio Locandro</sub> | **565** | 967 | 967 | 0 | -42% | 0 | 33 | 0 | ▁▁▃█▃▄▅▇█▅▃▇ |
 | 16 | <a href="https://github.com/ulisesedu7"><img src="https://avatars.githubusercontent.com/u/77795294?s=48" width="24" height="24" alt=""></a> [ulisesedu7](https://github.com/ulisesedu7)<br><sub>Ulises Largaespada</sub> | **529** | 103 | 1,686 | 0 | -28% | 0 | 31 | · | ▃█▇▅▆█▆▅▅▃▅▄ |
 | 17 | <a href="https://github.com/ciriast"><img src="https://avatars.githubusercontent.com/u/129349826?s=48" width="24" height="24" alt=""></a> [ciriast](https://github.com/ciriast)<br><sub>Carlos Irias</sub> | **525** | 648 | 659 | 116 | -33% | 0 | 35 | · | ▄▄▄▅▄█▅▃▃▃▃▃ |
 | 18 | <a href="https://github.com/darwin-luque"><img src="https://avatars.githubusercontent.com/u/50032250?s=48" width="24" height="24" alt=""></a> [darwin-luque](https://github.com/darwin-luque)<br><sub>Darwin Luque</sub> | **523** | 43 | 2,687 | 4 | +36% | 0 | 20 | · | ▁▂▃▃▂▂▂▄█▄▇▃ |

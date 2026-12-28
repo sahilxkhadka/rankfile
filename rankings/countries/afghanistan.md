@@ -2,7 +2,7 @@
 
 100 ranked out of 4,796 developers who list Afghanistan on GitHub. Entry needs about 45 followers. Updated 2026-12-25.
 
-5 of the 14 people checked so far published commits co-authored with Claude in the past year.
+5 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/ahmadjoya"><img src="https://avatars.githubusercontent.com/u/35627961?s=48" width="24" height="24" alt=""></a> [ahmadjoya](https://github.com/ahmadjoya)<br><sub>Ahmad Joya</sub> | **552** | 23 | 11,924 | 103 | +63% | 0 | 94 | 5 <sub>35.7%</sub> | ▁▁▁▁▁▁▁▂▄▅█▃ |
 | 13 | <a href="https://github.com/FatemaAhm4di"><img src="https://avatars.githubusercontent.com/u/161871547?s=48" width="24" height="24" alt=""></a> [FatemaAhm4di](https://github.com/FatemaAhm4di)<br><sub>Fatema Ahmadi</sub> | **551** | 377 | 377 | 0 | -42% | 0 | 80 | 0 | ▁▃▅█▆▆▇▄▆▄▄▁ |
 | 14 | <a href="https://github.com/M-Anwar-Hussaini"><img src="https://avatars.githubusercontent.com/u/131291114?s=48" width="24" height="24" alt=""></a> [M-Anwar-Hussaini](https://github.com/M-Anwar-Hussaini)<br><sub>Anwar Hussaini</sub> | **546** | 77 | 17,148 | 6 | +3% | 0 | 52 | 2 <sub>2.8%</sub> | ▂▂█▄▂▂▃▂▃▂▄▂ |
-| 15 | <a href="https://github.com/MahdiRezaeiDev"><img src="https://avatars.githubusercontent.com/u/50738922?s=48" width="24" height="24" alt=""></a> [MahdiRezaeiDev](https://github.com/MahdiRezaeiDev)<br><sub>Mahdi Rezaei</sub> | **545** | 128 | 3,984 | 40 | +13% | 0 | 51 | · | ▁▂▂▃▄▃▃▄▅▅█▆ |
+| 15 | <a href="https://github.com/MahdiRezaeiDev"><img src="https://avatars.githubusercontent.com/u/50738922?s=48" width="24" height="24" alt=""></a> [MahdiRezaeiDev](https://github.com/MahdiRezaeiDev)<br><sub>Mahdi Rezaei</sub> | **545** | 128 | 3,984 | 40 | +13% | 0 | 51 | 0 | ▁▂▂▃▄▃▃▄▅▅█▆ |
 | 16 | <a href="https://github.com/Hussain-hamim"><img src="https://avatars.githubusercontent.com/u/94266855?s=48" width="24" height="24" alt=""></a> [Hussain-hamim](https://github.com/Hussain-hamim)<br><sub>Hussain Hamim</sub> | **543** | 265 | 1,581 | 112 | +51% | 0 | 99 | · | ▅▆▅▃▅▅▃▄███▄ |
 | 17 | <a href="https://github.com/WajihaNiazi"><img src="https://avatars.githubusercontent.com/u/42426067?s=48" width="24" height="24" alt=""></a> [WajihaNiazi](https://github.com/WajihaNiazi)<br><sub>Wajiha Niazi</sub> | **534** | 28 | 1,411 | 2 | -39% | 0 | 163 | · | ▂▆▃▄▅█▄▅▃▃▂▂ |
 | 18 | <a href="https://github.com/danishyarkhwork"><img src="https://avatars.githubusercontent.com/u/131935615?s=48" width="24" height="24" alt=""></a> [danishyarkhwork](https://github.com/danishyarkhwork)<br><sub>Khalid Danishyar</sub> | **528** | 61 | 8,361 | 51 | -4% | 0 | 93 | · | ▅█▆▇▆▅▆▃▃▃▃▂ |

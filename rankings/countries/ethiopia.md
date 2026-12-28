@@ -2,7 +2,7 @@
 
 100 ranked out of 16,467 developers who list Ethiopia on GitHub. Entry needs about 137 followers. Updated 2026-12-25.
 
-6 of the 14 people checked so far published commits co-authored with Claude in the past year.
+7 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/dagmawibabi"><img src="https://avatars.githubusercontent.com/u/44819176?s=48" width="24" height="24" alt=""></a> [dagmawibabi](https://github.com/dagmawibabi)<br><sub>Dagmawi Babi</sub> | **653** | 489 | 1,173 | 11 | +88% | 0 | 803 | 88 <sub>23.2%</sub> | ▂▂▂▃▃▆▄▃▃▄██ |
 | 13 | <a href="https://github.com/dawitlabs"><img src="https://avatars.githubusercontent.com/u/144016968?s=48" width="24" height="24" alt=""></a> [dawitlabs](https://github.com/dawitlabs)<br><sub>Dawit Worku</sub> | **627** | 798 | 5,680 | 40 | +222% | 0 | 336 | unclear | ▁▁▁▁▁▁▁▁▁▂▃█ |
 | 14 | <a href="https://github.com/amxson"><img src="https://avatars.githubusercontent.com/u/91834366?s=48" width="24" height="24" alt=""></a> [amxson](https://github.com/amxson)<br><sub>Amar Asfaw</sub> | **611** | 1,279 | 1,488 | 14 | +97% | 0 | 141 | 0 | ▂▅█▆▂▂▂▂▁▃▃▆ |
-| 15 | <a href="https://github.com/yadi09"><img src="https://avatars.githubusercontent.com/u/140100340?s=48" width="24" height="24" alt=""></a> [yadi09](https://github.com/yadi09)<br><sub>Yadamzer Terefe</sub> | **609** | 476 | 2,480 | 0 | +107% | 0 | 294 | · | ▂▂▂▁▂▃▁▂▂▃▄█ |
+| 15 | <a href="https://github.com/yadi09"><img src="https://avatars.githubusercontent.com/u/140100340?s=48" width="24" height="24" alt=""></a> [yadi09](https://github.com/yadi09)<br><sub>Yadamzer Terefe</sub> | **609** | 476 | 2,480 | 0 | +107% | 0 | 294 | 192 <sub>44.7%</sub> | ▂▂▂▁▂▃▁▂▂▃▄█ |
 | 16 | <a href="https://github.com/melaku2402"><img src="https://avatars.githubusercontent.com/u/200127809?s=48" width="24" height="24" alt=""></a> [melaku2402](https://github.com/melaku2402)<br><sub>Melaku Adane</sub> | **605** | 269 | 6,340 | 0 | -20% | 1 | 647 | · | ▆▇▄▅▂▁▄█▆▅▆▃ |
 | 17 | <a href="https://github.com/bonatolasa"><img src="https://avatars.githubusercontent.com/u/146835715?s=48" width="24" height="24" alt=""></a> [bonatolasa](https://github.com/bonatolasa)<br><sub>BonaTolasa</sub> | **598** | 350 | 689 | 94 | +166% | 0 | 201 | · | ▆▃▆▅█▄▁▂▃▅▅▃ |
 | 18 | <a href="https://github.com/zacktam12"><img src="https://avatars.githubusercontent.com/u/152074229?s=48" width="24" height="24" alt=""></a> [zacktam12](https://github.com/zacktam12)<br><sub>Zekarias Tamiru</sub> | **591** | 568 | 1,869 | 0 | +10% | 0 | 490 | · | ▄▄▄█▂▁▁▅▄▂▄▄ |
@@ -182,10 +182,11 @@
 | # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/vernu"><img src="https://avatars.githubusercontent.com/u/7479824?s=48" width="24" height="24" alt=""></a> [vernu](https://github.com/vernu) | **2,170 <sub>58.7%</sub>** | ▁▁▂▁▁▁▂▂▃▃██ |
-| 2 | <a href="https://github.com/dagmawibabi"><img src="https://avatars.githubusercontent.com/u/44819176?s=48" width="24" height="24" alt=""></a> [dagmawibabi](https://github.com/dagmawibabi)<br><sub>Dagmawi Babi</sub> | **88 <sub>23.2%</sub>** | ▂▂▂▃▃▆▄▃▃▄██ |
-| 3 | <a href="https://github.com/frectonz"><img src="https://avatars.githubusercontent.com/u/53809656?s=48" width="24" height="24" alt=""></a> [frectonz](https://github.com/frectonz)<br><sub>Fraol Lemecha</sub> | **75 <sub>4.8%</sub>** | ▄█▅▆▅▆▅▇▇▆█▅ |
-| 4 | <a href="https://github.com/MohammedIbrahim8887"><img src="https://avatars.githubusercontent.com/u/95257247?s=48" width="24" height="24" alt=""></a> [MohammedIbrahim8887](https://github.com/MohammedIbrahim8887)<br><sub>Mohammed Ibrahim</sub> | **37 <sub>7.4%</sub>** | ▂▄▃▄▂▂▃▄▃▄█▆ |
-| 5 | <a href="https://github.com/mikilezen"><img src="https://avatars.githubusercontent.com/u/87323234?s=48" width="24" height="24" alt=""></a> [mikilezen](https://github.com/mikilezen)<br><sub>Mikiyas Zenebe</sub> | **3 <sub>0.4%</sub>** | ▃▄▃▇▄▃▂▄▂█▆█ |
+| 2 | <a href="https://github.com/yadi09"><img src="https://avatars.githubusercontent.com/u/140100340?s=48" width="24" height="24" alt=""></a> [yadi09](https://github.com/yadi09)<br><sub>Yadamzer Terefe</sub> | **192 <sub>44.7%</sub>** | ▂▂▂▁▂▃▁▂▂▃▄█ |
+| 3 | <a href="https://github.com/dagmawibabi"><img src="https://avatars.githubusercontent.com/u/44819176?s=48" width="24" height="24" alt=""></a> [dagmawibabi](https://github.com/dagmawibabi)<br><sub>Dagmawi Babi</sub> | **88 <sub>23.2%</sub>** | ▂▂▂▃▃▆▄▃▃▄██ |
+| 4 | <a href="https://github.com/frectonz"><img src="https://avatars.githubusercontent.com/u/53809656?s=48" width="24" height="24" alt=""></a> [frectonz](https://github.com/frectonz)<br><sub>Fraol Lemecha</sub> | **75 <sub>4.8%</sub>** | ▄█▅▆▅▆▅▇▇▆█▅ |
+| 5 | <a href="https://github.com/MohammedIbrahim8887"><img src="https://avatars.githubusercontent.com/u/95257247?s=48" width="24" height="24" alt=""></a> [MohammedIbrahim8887](https://github.com/MohammedIbrahim8887)<br><sub>Mohammed Ibrahim</sub> | **37 <sub>7.4%</sub>** | ▂▄▃▄▂▂▃▄▃▄█▆ |
+| 6 | <a href="https://github.com/mikilezen"><img src="https://avatars.githubusercontent.com/u/87323234?s=48" width="24" height="24" alt=""></a> [mikilezen](https://github.com/mikilezen)<br><sub>Mikiyas Zenebe</sub> | **3 <sub>0.4%</sub>** | ▃▄▃▇▄▃▂▄▂█▆█ |
 
 </details>
 

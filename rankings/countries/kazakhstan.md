@@ -2,7 +2,7 @@
 
 100 ranked out of 15,736 developers who list Kazakhstan on GitHub. Entry needs about 72 followers. Updated 2026-12-25.
 
-11 of the 14 people checked so far published commits co-authored with Claude in the past year.
+11 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/SapphoSys"><img src="https://avatars.githubusercontent.com/u/22654782?s=48" width="24" height="24" alt=""></a> [SapphoSys](https://github.com/SapphoSys)<br><sub>Chloe</sub> | **697** | 2,387 | 2,393 | 1 | -69% | 9 | 391 | 0 | ▅▃▆▅▄█▅▅▁▂▂▁ |
 | 13 | <a href="https://github.com/kekekeks"><img src="https://avatars.githubusercontent.com/u/1067584?s=48" width="24" height="24" alt=""></a> [kekekeks](https://github.com/kekekeks)<br><sub>Nikita Tsukanov</sub> | **693** | 578 | 578 | 0 | -6% | 87 | 530 | 206 <sub>32.9%</sub> | ▁▄▇▇▅█▇▃▅▄▅▄ |
 | 14 | <a href="https://github.com/artemnovichkov"><img src="https://avatars.githubusercontent.com/u/5051597?s=48" width="24" height="24" alt=""></a> [artemnovichkov](https://github.com/artemnovichkov)<br><sub>Artem Novichkov</sub> | **679** | 1,178 | 1,807 | 4 | +83% | 3 | 619 | 9 <sub>0.8%</sub> | █▄▂▁▂▂▂▂▅█▃▃ |
-| 15 | <a href="https://github.com/ScriptedSnark"><img src="https://avatars.githubusercontent.com/u/51358194?s=48" width="24" height="24" alt=""></a> [ScriptedSnark](https://github.com/ScriptedSnark)<br><sub>Bogdan Shevchenko</sub> | **676** | 604 | 1,599 | 3 | +32% | 0 | 118 | · | ▃▂▂▁▂▃▃▂▃▂▃█ |
+| 15 | <a href="https://github.com/ScriptedSnark"><img src="https://avatars.githubusercontent.com/u/51358194?s=48" width="24" height="24" alt=""></a> [ScriptedSnark](https://github.com/ScriptedSnark)<br><sub>Bogdan Shevchenko</sub> | **676** | 604 | 1,599 | 3 | +32% | 0 | 118 | 0 | ▃▂▂▁▂▃▃▂▃▂▃█ |
 | 16 | <a href="https://github.com/anfragment"><img src="https://avatars.githubusercontent.com/u/63124320?s=48" width="24" height="24" alt=""></a> [anfragment](https://github.com/anfragment)<br><sub>Ansar Smagul</sub> | **662** | 806 | 956 | 4 | +70% | 42 | 83 | · | ▃█▅▅▅▅▃▃▃▅█▄ |
 | 17 | <a href="https://github.com/adilkhash"><img src="https://avatars.githubusercontent.com/u/357685?s=48" width="24" height="24" alt=""></a> [adilkhash](https://github.com/adilkhash)<br><sub>Adyl Khashtamov</sub> | **656** | 109 | 3,076 | 12 | +76% | 0 | 466 | · | ▄▅▃▃▄▃▂▄▃▆█▅ |
 | 18 | <a href="https://github.com/azamxvit"><img src="https://avatars.githubusercontent.com/u/172853600?s=48" width="24" height="24" alt=""></a> [azamxvit](https://github.com/azamxvit)<br><sub>Azamat</sub> | **631** | 472 | 1,354 | 1 | +41% | 0 | 383 | · | ▂▄▄▃▂▄▃▂▇█▅▃ |

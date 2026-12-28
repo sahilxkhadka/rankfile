@@ -2,7 +2,7 @@
 
 99 ranked out of 352 developers who list Chad on GitHub. Entry needs about 3 followers. Updated 2026-12-25.
 
-2 of the 14 people checked so far published commits co-authored with Claude in the past year.
+2 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/Mbaigo"><img src="https://avatars.githubusercontent.com/u/16645019?s=48" width="24" height="24" alt=""></a> [Mbaigo](https://github.com/Mbaigo)<br><sub>Evrard</sub> | **219** | 94 | 94 | 0 | +3% | 0 | 3 | 10 <sub>12.7%</sub> | ▃▁▂█▂▂▄▂▁▂▄▁ |
 | 13 | <a href="https://github.com/TomkerDev"><img src="https://avatars.githubusercontent.com/u/168757921?s=48" width="24" height="24" alt=""></a> [TomkerDev](https://github.com/TomkerDev)<br><sub>TOMTE Hassane</sub> | **213** | 259 | 259 | 0 | +96% | 0 | 3 | 0 | ▁▃▃▄▅▁▄▁▅█▁▁ |
 | 14 | <a href="https://github.com/chupacker"><img src="https://avatars.githubusercontent.com/u/91909231?s=48" width="24" height="24" alt=""></a> [chupacker](https://github.com/chupacker)<br><sub>chu pack</sub> | **211** | 54 | 54 | 0 | -20% | 0 | 9 | 0 | ▁▁▂▁▅█▄▆▁▄▁▁ |
-| 15 | <a href="https://github.com/koubra-gaby"><img src="https://avatars.githubusercontent.com/u/164637552?s=48" width="24" height="24" alt=""></a> [koubra-gaby](https://github.com/koubra-gaby)<br><sub>Koubra Gaby</sub> | **210** | 161 | 164 | 0 | +216% | 0 | 4 | · | ▁▁▁▁▁▁▁▁▂▃█▂ |
+| 15 | <a href="https://github.com/koubra-gaby"><img src="https://avatars.githubusercontent.com/u/164637552?s=48" width="24" height="24" alt=""></a> [koubra-gaby](https://github.com/koubra-gaby)<br><sub>Koubra Gaby</sub> | **210** | 161 | 164 | 0 | +216% | 0 | 4 | 0 | ▁▁▁▁▁▁▁▁▂▃█▂ |
 | 16 | <a href="https://github.com/ABAKAR5"><img src="https://avatars.githubusercontent.com/u/190851678?s=48" width="24" height="24" alt=""></a> [ABAKAR5](https://github.com/ABAKAR5)<br><sub>ABAKAR MAHAMAT BRAHIM</sub> | **209** | 62 | 62 | 0 | -5% | 0 | 7 | · | ▁▁▄▂█▁▆▁▁▁▅▁ |
 | 17 | <a href="https://github.com/jethro-dev235"><img src="https://avatars.githubusercontent.com/u/283422151?s=48" width="24" height="24" alt=""></a> [jethro-dev235](https://github.com/jethro-dev235)<br><sub>BAOLEDJI DINGAM JETHRO</sub> | **190** | 71 | 71 | 0 | -15% | 0 | 8 | · | ▁▁▁▁▅▇█▁▁▁▂▄ |
 | 18 | <a href="https://github.com/malachieborohoul"><img src="https://avatars.githubusercontent.com/u/80067657?s=48" width="24" height="24" alt=""></a> [malachieborohoul](https://github.com/malachieborohoul)<br><sub>BOROHOUL Soguelni Malachie</sub> | **187** | 17 | 22 | 0 | +10% | 0 | 14 | · | ▁▄▂▁█▁▁▁▁▁▁▄ |

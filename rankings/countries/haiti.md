@@ -2,7 +2,7 @@
 
 98 ranked out of 833 developers who list Haiti on GitHub. Entry needs about 7 followers. Updated 2026-12-25.
 
-10 of the 14 people checked so far published commits co-authored with Claude in the past year.
+10 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/EdManDev"><img src="https://avatars.githubusercontent.com/u/29899463?s=48" width="24" height="24" alt=""></a> [EdManDev](https://github.com/EdManDev) | **454** | 118 | 949 | 0 | -30% | 0 | 44 | 6 <sub>6.6%</sub> | ▄█▅█▅▃▆▆▃▅▅▂ |
 | 13 | <a href="https://github.com/FalandyJEAN"><img src="https://avatars.githubusercontent.com/u/128002258?s=48" width="24" height="24" alt=""></a> [FalandyJEAN](https://github.com/FalandyJEAN)<br><sub>Falandy Jean</sub> | **444** | 181 | 3,302 | 0 | +26% | 0 | 7 | 34 <sub>29.8%</sub> | ▁▁▂▁▂█▅▃▂▆▂▆ |
 | 14 | <a href="https://github.com/KeitelDOG"><img src="https://avatars.githubusercontent.com/u/14042152?s=48" width="24" height="24" alt=""></a> [KeitelDOG](https://github.com/KeitelDOG)<br><sub>Keitel Jovin</sub> | **436** | 37 | 744 | 0 | +94% | 1 | 32 | 15 <sub>55.6%</sub> | ▁▂▂▃▄▂▃▄▃▇█▃ |
-| 15 | <a href="https://github.com/Doberto555"><img src="https://avatars.githubusercontent.com/u/235633378?s=48" width="24" height="24" alt=""></a> [Doberto555](https://github.com/Doberto555)<br><sub>DOBERTO MRLIT DEV</sub> | **422** | 1,076 | 1,076 | 1 | +31% | 0 | 54 | · | ▁▅▅▂▂▂▂▁▅█▂▁ |
+| 15 | <a href="https://github.com/Doberto555"><img src="https://avatars.githubusercontent.com/u/235633378?s=48" width="24" height="24" alt=""></a> [Doberto555](https://github.com/Doberto555)<br><sub>DOBERTO MRLIT DEV</sub> | **422** | 1,076 | 1,076 | 1 | +31% | 0 | 54 | 0 | ▁▅▅▂▂▂▂▁▅█▂▁ |
 | 16 | <a href="https://github.com/dolphfi"><img src="https://avatars.githubusercontent.com/u/101019163?s=48" width="24" height="24" alt=""></a> [dolphfi](https://github.com/dolphfi)<br><sub>Fidele Delon Phayendy Rodolph</sub> | **374** | 296 | 875 | 0 | +32% | 0 | 23 | · | ▃▄▄▅▄▃▃▂▅▃█▃ |
 | 17 | <a href="https://github.com/CeloHaiTiFreClean"><img src="https://avatars.githubusercontent.com/u/225712036?s=48" width="24" height="24" alt=""></a> [CeloHaiTiFreClean](https://github.com/CeloHaiTiFreClean)<br><sub>Celo-HaiTi &#38; FreClean</sub> | **371** | 416 | 416 | 0 | -56% | 0 | 7 | · | ▁▁▁▁▁▁▁▆█▁▃▂ |
 | 18 | <a href="https://github.com/dukenst2006"><img src="https://avatars.githubusercontent.com/u/7965394?s=48" width="24" height="24" alt=""></a> [dukenst2006](https://github.com/dukenst2006)<br><sub>Thelemaque</sub> | **330** | 1 | 1,141 | 3 | +16% | 0 | 61 | · | ▂▃▂▂▃▂▃▄█▆▅▄ |

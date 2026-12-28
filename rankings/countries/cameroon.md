@@ -2,7 +2,7 @@
 
 100 ranked out of 6,546 developers who list Cameroon on GitHub. Entry needs about 52 followers. Updated 2026-12-25.
 
-9 of the 14 people checked so far published commits co-authored with Claude in the past year.
+9 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/na2axl"><img src="https://avatars.githubusercontent.com/u/14062034?s=48" width="24" height="24" alt=""></a> [na2axl](https://github.com/na2axl)<br><sub>Nana Axel</sub> | **683** | 1,476 | 4,202 | 7 | +91% | 3 | 65 | 96 <sub>7.4%</sub> | ▁▂▂▂▄▃▃▂▂▄█▃ |
 | 13 | <a href="https://github.com/Valsuh45"><img src="https://avatars.githubusercontent.com/u/148695389?s=48" width="24" height="24" alt=""></a> [Valsuh45](https://github.com/Valsuh45)<br><sub>Valantine Suh</sub> | **680** | 361 | 2,596 | 6 | -5% | 33 | 68 | 15 <sub>8.5%</sub> | ▂▂▂▃▅▃▄▅▆█▃▇ |
 | 14 | <a href="https://github.com/andrew21-mch"><img src="https://avatars.githubusercontent.com/u/58951422?s=48" width="24" height="24" alt=""></a> [andrew21-mch](https://github.com/andrew21-mch)<br><sub>Nfon Andrew</sub> | **678** | 659 | 6,086 | 1 | +46% | 1 | 88 | 3 <sub>0.7%</sub> | ▂█▆▇▇▆▃▂▄▃▆▄ |
-| 15 | <a href="https://github.com/DipandaAser"><img src="https://avatars.githubusercontent.com/u/54457328?s=48" width="24" height="24" alt=""></a> [DipandaAser](https://github.com/DipandaAser)<br><sub>Dipanda Aser</sub> | **673** | 242 | 4,079 | 39 | -30% | 1 | 69 | · | ▂▂▃▃▃▃▃▃▄▂▃█ |
+| 15 | <a href="https://github.com/DipandaAser"><img src="https://avatars.githubusercontent.com/u/54457328?s=48" width="24" height="24" alt=""></a> [DipandaAser](https://github.com/DipandaAser)<br><sub>Dipanda Aser</sub> | **673** | 242 | 4,079 | 39 | -30% | 1 | 69 | 0 | ▂▂▃▃▃▃▃▃▄▂▃█ |
 | 16 | <a href="https://github.com/dilane3"><img src="https://avatars.githubusercontent.com/u/68383483?s=48" width="24" height="24" alt=""></a> [dilane3](https://github.com/dilane3)<br><sub>kombou dilane</sub> | **669** | 1,074 | 2,470 | 0 | +55% | 1 | 82 | · | ▂▂▁▂▃▃▃▃▄█▆▃ |
 | 17 | <a href="https://github.com/Nkwenti-Severian-Ndongtsop"><img src="https://avatars.githubusercontent.com/u/180976800?s=48" width="24" height="24" alt=""></a> [Nkwenti-Severian-Ndongtsop](https://github.com/Nkwenti-Severian-Ndongtsop)<br><sub>&#64;Nkwenti &#64;Severian</sub> | **659** | 493 | 1,592 | 0 | -48% | 61 | 355 | · | ▁▃▃▂▂▁▃▆█▃▃▂ |
 | 18 | <a href="https://github.com/Kanjo-Elkamira-Ndi"><img src="https://avatars.githubusercontent.com/u/97769140?s=48" width="24" height="24" alt=""></a> [Kanjo-Elkamira-Ndi](https://github.com/Kanjo-Elkamira-Ndi)<br><sub>Alchemy Codes</sub> | **658** | 1,736 | 1,785 | 0 | -72% | 0 | 237 | · | ▁▁▂▁▇█▂▃▁▁▁▁ |

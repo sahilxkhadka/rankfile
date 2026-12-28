@@ -2,7 +2,7 @@
 
 100 ranked out of 46,602 developers who list Ireland on GitHub. Entry needs about 314 followers. Updated 2026-12-25.
 
-10 of the 14 people checked so far published commits co-authored with Claude in the past year.
+11 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/arp242"><img src="https://avatars.githubusercontent.com/u/1032692?s=48" width="24" height="24" alt=""></a> [arp242](https://github.com/arp242)<br><sub>Martin Tournoij</sub> | **806** | 787 | 2,358 | 4 | -3% | 3 | 1,061 | 0 | ▃▂▄▃▃█▅▄▅▄▆▄ |
 | 13 | <a href="https://github.com/sipsorcery"><img src="https://avatars.githubusercontent.com/u/197660?s=48" width="24" height="24" alt=""></a> [sipsorcery](https://github.com/sipsorcery)<br><sub>Aaron Clauson</sub> | **806** | 1,368 | 2,476 | 32 | -17% | 198 | 334 | 271 <sub>40.3%</sub> | ▂▂▄▂▃▄▅▆▆▃▅█ |
 | 14 | <a href="https://github.com/filipesilva"><img src="https://avatars.githubusercontent.com/u/4172079?s=48" width="24" height="24" alt=""></a> [filipesilva](https://github.com/filipesilva)<br><sub>Filipe Silva</sub> | **794** | 854 | 2,990 | 3 | +48% | 31 | 1,158 | 0 | ▂▄▂▇▃█▄▃▄▅▇▅ |
-| 15 | <a href="https://github.com/wsdo"><img src="https://avatars.githubusercontent.com/u/9738969?s=48" width="24" height="24" alt=""></a> [wsdo](https://github.com/wsdo)<br><sub>Xishu</sub> | **791** | 2,959 | 38,500 | 246 | 0% | 5 | 355 | · | ▃▁▁▂▃▅▆▃▃▆█▄ |
+| 15 | <a href="https://github.com/wsdo"><img src="https://avatars.githubusercontent.com/u/9738969?s=48" width="24" height="24" alt=""></a> [wsdo](https://github.com/wsdo)<br><sub>Xishu</sub> | **791** | 2,959 | 38,500 | 246 | 0% | 5 | 355 | 227 <sub>9.1%</sub> | ▃▁▁▂▃▅▆▃▃▆█▄ |
 | 16 | <a href="https://github.com/lmammino"><img src="https://avatars.githubusercontent.com/u/205629?s=48" width="24" height="24" alt=""></a> [lmammino](https://github.com/lmammino)<br><sub>Luciano Mammino</sub> | **781** | 424 | 2,479 | 0 | -2% | 20 | 1,633 | · | ▂▃▃▆▄▃▇▆▅▆█▃ |
 | 17 | <a href="https://github.com/tunetheweb"><img src="https://avatars.githubusercontent.com/u/10931297?s=48" width="24" height="24" alt=""></a> [tunetheweb](https://github.com/tunetheweb)<br><sub>Barry Pollard</sub> | **780** | 1,185 | 1,210 | 0 | +3% | 361 | 525 | · | █▆▅▆▃▄▄▃▇▄▅▄ |
 | 18 | <a href="https://github.com/purcell"><img src="https://avatars.githubusercontent.com/u/5636?s=48" width="24" height="24" alt=""></a> [purcell](https://github.com/purcell)<br><sub>Steve Purcell</sub> | **774** | 456 | 861 | 3 | -36% | 66 | 3,276 | · | ▅▄▃▄▃▇▇▄█▆▅▃ |
@@ -186,10 +186,11 @@
 | 3 | <a href="https://github.com/joestump"><img src="https://avatars.githubusercontent.com/u/37667?s=48" width="24" height="24" alt=""></a> [joestump](https://github.com/joestump)<br><sub>Joe Stump</sub> | **1,834 <sub>81.1%</sub>** | ▂▇▅▃▃▂█▂▂▂▁▃ |
 | 4 | <a href="https://github.com/guibranco"><img src="https://avatars.githubusercontent.com/u/3362854?s=48" width="24" height="24" alt=""></a> [guibranco](https://github.com/guibranco)<br><sub>Guilherme Branco Stracini</sub> | **503 <sub>17.4%</sub>** | ▂▃▄▆▅▅▆▄▄▄█▃ |
 | 5 | <a href="https://github.com/sipsorcery"><img src="https://avatars.githubusercontent.com/u/197660?s=48" width="24" height="24" alt=""></a> [sipsorcery](https://github.com/sipsorcery)<br><sub>Aaron Clauson</sub> | **271 <sub>40.3%</sub>** | ▂▂▄▂▃▄▅▆▆▃▅█ |
-| 6 | <a href="https://github.com/orta"><img src="https://avatars.githubusercontent.com/u/49038?s=48" width="24" height="24" alt=""></a> [orta](https://github.com/orta)<br><sub>Orta Therox</sub> | **186 <sub>23.8%</sub>** | ▄▅▅▅▅▇▅▄▆▇▇█ |
-| 7 | <a href="https://github.com/mdibaiee"><img src="https://avatars.githubusercontent.com/u/2807772?s=48" width="24" height="24" alt=""></a> [mdibaiee](https://github.com/mdibaiee)<br><sub>Mahdi Dibaiee</sub> | **8 <sub>1.1%</sub>** | ▁▁▁▂▂▂▂▂▂▃█▂ |
-| 8 | <a href="https://github.com/ematipico"><img src="https://avatars.githubusercontent.com/u/602478?s=48" width="24" height="24" alt=""></a> [ematipico](https://github.com/ematipico)<br><sub>Emanuele Stoppa</sub> | **7 <sub>0.2%</sub>** | ▃▆▇█▇▆▅▅▇▆▆▃ |
-| 9 | <a href="https://github.com/urschrei"><img src="https://avatars.githubusercontent.com/u/131862?s=48" width="24" height="24" alt=""></a> [urschrei](https://github.com/urschrei)<br><sub>Stephan Hügel</sub> | **6 <sub>0.2%</sub>** | ▂▄▁▃▆▅█▅▅█▇▅ |
+| 6 | <a href="https://github.com/wsdo"><img src="https://avatars.githubusercontent.com/u/9738969?s=48" width="24" height="24" alt=""></a> [wsdo](https://github.com/wsdo)<br><sub>Xishu</sub> | **227 <sub>9.1%</sub>** | ▃▁▁▂▃▅▆▃▃▆█▄ |
+| 7 | <a href="https://github.com/orta"><img src="https://avatars.githubusercontent.com/u/49038?s=48" width="24" height="24" alt=""></a> [orta](https://github.com/orta)<br><sub>Orta Therox</sub> | **186 <sub>23.8%</sub>** | ▄▅▅▅▅▇▅▄▆▇▇█ |
+| 8 | <a href="https://github.com/mdibaiee"><img src="https://avatars.githubusercontent.com/u/2807772?s=48" width="24" height="24" alt=""></a> [mdibaiee](https://github.com/mdibaiee)<br><sub>Mahdi Dibaiee</sub> | **8 <sub>1.1%</sub>** | ▁▁▁▂▂▂▂▂▂▃█▂ |
+| 9 | <a href="https://github.com/ematipico"><img src="https://avatars.githubusercontent.com/u/602478?s=48" width="24" height="24" alt=""></a> [ematipico](https://github.com/ematipico)<br><sub>Emanuele Stoppa</sub> | **7 <sub>0.2%</sub>** | ▃▆▇█▇▆▅▅▇▆▆▃ |
+| 10 | <a href="https://github.com/urschrei"><img src="https://avatars.githubusercontent.com/u/131862?s=48" width="24" height="24" alt=""></a> [urschrei](https://github.com/urschrei)<br><sub>Stephan Hügel</sub> | **6 <sub>0.2%</sub>** | ▂▄▁▃▆▅█▅▅█▇▅ |
 
 </details>
 

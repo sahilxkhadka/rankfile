@@ -2,7 +2,7 @@
 
 250 ranked out of 244,081 developers who list France on GitHub. Entry needs about 735 followers. Updated 2026-12-28.
 
-13 of the 17 people checked so far published commits co-authored with Claude in the past year.
+14 of the 18 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/p0dalirius"><img src="https://avatars.githubusercontent.com/u/79218792?s=48" width="24" height="24" alt=""></a> [p0dalirius](https://github.com/p0dalirius)<br><sub>Rémi GASCOU &#40;Podalirius&#41;</sub> | **919** | 8,920 | 12,300 | 2 | +14% | 28 | 2,350 | 70 <sub>1.5%</sub> | ▁▁▂▂▁▄▂▂▃▃█▅ |
 | 13 | <a href="https://github.com/jedisct1"><img src="https://avatars.githubusercontent.com/u/124872?s=48" width="24" height="24" alt=""></a> [jedisct1](https://github.com/jedisct1)<br><sub>Frank Denis</sub> | **917** | 8,722 | 9,235 | 63 | +7% | 95 | 4,488 | 0 | ▆▅▅█▅▅▃▃▆▄█▇ |
 | 14 | <a href="https://github.com/dunglas"><img src="https://avatars.githubusercontent.com/u/57224?s=48" width="24" height="24" alt=""></a> [dunglas](https://github.com/dunglas)<br><sub>Kévin Dunglas</sub> | **907** | 2,092 | 9,667 | 1 | +41% | 228 | 4,671 | 95 <sub>3%</sub> | ▂▃▃▅▄▂▄▂█▇█▅ |
-| 15 | <a href="https://github.com/dgageot"><img src="https://avatars.githubusercontent.com/u/153495?s=48" width="24" height="24" alt=""></a> [dgageot](https://github.com/dgageot)<br><sub>David Gageot</sub> | **906** | 9,235 | 23,224 | 7 | +2% | 835 | 864 | · | ▅▆▅▆▅▇▆▂█▅█▂ |
+| 15 | <a href="https://github.com/dgageot"><img src="https://avatars.githubusercontent.com/u/153495?s=48" width="24" height="24" alt=""></a> [dgageot](https://github.com/dgageot)<br><sub>David Gageot</sub> | **906** | 9,235 | 23,224 | 7 | +2% | 835 | 864 | 18 <sub>0.1%</sub> | ▅▆▅▆▅▇▆▂█▅█▂ |
 | 16 | <a href="https://github.com/jeromeetienne"><img src="https://avatars.githubusercontent.com/u/252962?s=48" width="24" height="24" alt=""></a> [jeromeetienne](https://github.com/jeromeetienne)<br><sub>Jerome Etienne</sub> | **906** | 6,818 | 6,818 | 0 | +10% | 2 | 2,823 | 58 <sub>1.3%</sub> | ▁▁▁▂▂▃▃▃▁█▃▁ |
 | 17 | <a href="https://github.com/Calinou"><img src="https://avatars.githubusercontent.com/u/180032?s=48" width="24" height="24" alt=""></a> [Calinou](https://github.com/Calinou)<br><sub>Hugo Locurcio</sub> | **905** | 2,570 | 2,686 | 1 | -21% | 1,167 | 1,677 | 0 | ▅█▆▇▄▇▅▅▆▅▅▃ |
 | 18 | <a href="https://github.com/emersion"><img src="https://avatars.githubusercontent.com/u/506932?s=48" width="24" height="24" alt=""></a> [emersion](https://github.com/emersion)<br><sub>Simon Ser</sub> | **904** | 2,204 | 2,209 | 4 | -24% | 1,103 | 2,202 | 0 | ▅▅▅▆▆▆▆▇▅▂█▅ |
@@ -340,8 +340,9 @@
 | 7 | <a href="https://github.com/samber"><img src="https://avatars.githubusercontent.com/u/2951285?s=48" width="24" height="24" alt=""></a> [samber](https://github.com/samber)<br><sub>Samuel Berthe</sub> | **71 <sub>1%</sub>** | ▃▅▆▅▂▂▂▃█▄▆▃ |
 | 8 | <a href="https://github.com/p0dalirius"><img src="https://avatars.githubusercontent.com/u/79218792?s=48" width="24" height="24" alt=""></a> [p0dalirius](https://github.com/p0dalirius)<br><sub>Rémi GASCOU &#40;Podalirius&#41;</sub> | **70 <sub>1.5%</sub>** | ▁▁▂▂▁▄▂▂▃▃█▅ |
 | 9 | <a href="https://github.com/jeromeetienne"><img src="https://avatars.githubusercontent.com/u/252962?s=48" width="24" height="24" alt=""></a> [jeromeetienne](https://github.com/jeromeetienne)<br><sub>Jerome Etienne</sub> | **58 <sub>1.3%</sub>** | ▁▁▁▂▂▃▃▃▁█▃▁ |
-| 10 | <a href="https://github.com/maziyarpanahi"><img src="https://avatars.githubusercontent.com/u/5762953?s=48" width="24" height="24" alt=""></a> [maziyarpanahi](https://github.com/maziyarpanahi)<br><sub>Maziyar Panahi</sub> | **14 <sub>0.1%</sub>** | ▁▂▂▂▃▃▃▄▇▄█▃ |
-| 11 | <a href="https://github.com/fasterthanlime"><img src="https://avatars.githubusercontent.com/u/7998310?s=48" width="24" height="24" alt=""></a> [fasterthanlime](https://github.com/fasterthanlime)<br><sub>Amos Wenger</sub> | **10 <sub>0.1%</sub>** | ▄▃▅▄▄█▅▂▂▂▄▁ |
+| 10 | <a href="https://github.com/dgageot"><img src="https://avatars.githubusercontent.com/u/153495?s=48" width="24" height="24" alt=""></a> [dgageot](https://github.com/dgageot)<br><sub>David Gageot</sub> | **18 <sub>0.1%</sub>** | ▅▆▅▆▅▇▆▂█▅█▂ |
+| 11 | <a href="https://github.com/maziyarpanahi"><img src="https://avatars.githubusercontent.com/u/5762953?s=48" width="24" height="24" alt=""></a> [maziyarpanahi](https://github.com/maziyarpanahi)<br><sub>Maziyar Panahi</sub> | **14 <sub>0.1%</sub>** | ▁▂▂▂▃▃▃▄▇▄█▃ |
+| 12 | <a href="https://github.com/fasterthanlime"><img src="https://avatars.githubusercontent.com/u/7998310?s=48" width="24" height="24" alt=""></a> [fasterthanlime](https://github.com/fasterthanlime)<br><sub>Amos Wenger</sub> | **10 <sub>0.1%</sub>** | ▄▃▅▄▄█▅▂▂▂▄▁ |
 
 </details>
 

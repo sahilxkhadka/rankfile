@@ -2,7 +2,7 @@
 
 250 ranked out of 1,993,343 developers who list United States on GitHub. Entry needs about 4,716 followers. Updated 2026-12-28.
 
-15 of the 18 people checked so far published commits co-authored with Claude in the past year.
+16 of the 19 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/mitchellh"><img src="https://avatars.githubusercontent.com/u/1299?s=48" width="24" height="24" alt=""></a> [mitchellh](https://github.com/mitchellh)<br><sub>Mitchell Hashimoto</sub> | **967** | 4,721 | 10,735 | 365+ | +7% | 450 | 26,361 | unclear | ▃▄▄▄▃▄▃▅█▄▆▅ |
 | 12 | <a href="https://github.com/davidfowl"><img src="https://avatars.githubusercontent.com/u/95136?s=48" width="24" height="24" alt=""></a> [davidfowl](https://github.com/davidfowl)<br><sub>David Fowler</sub> | **962** | 6,614 | 14,917 | 121 | +181% | 845 | 14,522 | 391 <sub>16.3%</sub> | ▂▂▁▂▂▂▁▁▂▅██ |
 | 13 | <a href="https://github.com/hadley"><img src="https://avatars.githubusercontent.com/u/4196?s=48" width="24" height="24" alt=""></a> [hadley](https://github.com/hadley)<br><sub>Hadley Wickham</sub> | **962** | 5,036 | 5,411 | 365+ | -4% | 285 | 26,854 | 27 <sub>0.9%</sub> | ▅▄▆▅▅█▇▆▆▇▇▄ |
-| 14 | <a href="https://github.com/giswqs"><img src="https://avatars.githubusercontent.com/u/5016453?s=48" width="24" height="24" alt=""></a> [giswqs](https://github.com/giswqs)<br><sub>Qiusheng Wu</sub> | **954** | 23,376 | 29,746 | 365+ | 0% | 2,244 | 8,571 | · | ▂▃▂▂▂▄▄▃▃▆█▇ |
+| 14 | <a href="https://github.com/giswqs"><img src="https://avatars.githubusercontent.com/u/5016453?s=48" width="24" height="24" alt=""></a> [giswqs](https://github.com/giswqs)<br><sub>Qiusheng Wu</sub> | **954** | 23,376 | 29,746 | 365+ | 0% | 2,244 | 8,571 | 167 <sub>0.6%</sub> | ▂▃▂▂▂▄▄▃▃▆█▇ |
 | 15 | <a href="https://github.com/JakeWharton"><img src="https://avatars.githubusercontent.com/u/66577?s=48" width="24" height="24" alt=""></a> [JakeWharton](https://github.com/JakeWharton)<br><sub>Jake Wharton</sub> | **952** | 1,686 | 5,249 | 9 | -2% | 717 | 68,890 | 1 <sub>0.2%</sub> | ▂▃▆▇▆▇▆█▇▆▇▇ |
 | 16 | <a href="https://github.com/mattt"><img src="https://avatars.githubusercontent.com/u/7659?s=48" width="24" height="24" alt=""></a> [mattt](https://github.com/mattt)<br><sub>Mattt</sub> | **949** | 3,841 | 17,058 | 91 | +36% | 55 | 19,357 | 0 | ▁▁▁▁▁▁▁▂▂▅█▆ |
 | 17 | <a href="https://github.com/benbalter"><img src="https://avatars.githubusercontent.com/u/282759?s=48" width="24" height="24" alt=""></a> [benbalter](https://github.com/benbalter)<br><sub>Ben Balter</sub> | **948** | 7,273 | 16,559 | 27 | +6% | 69 | 10,389 | · | ▅▇▅▆▂▄▃▃█▇▅▃ |
@@ -337,9 +337,10 @@
 | 4 | <a href="https://github.com/simonw"><img src="https://avatars.githubusercontent.com/u/9599?s=48" width="24" height="24" alt=""></a> [simonw](https://github.com/simonw)<br><sub>Simon Willison</sub> | **3,219 <sub>31.3%</sub>** | ▂▄▃▃▆█▃▂▄▂▇▃ |
 | 5 | <a href="https://github.com/isaacs"><img src="https://avatars.githubusercontent.com/u/9287?s=48" width="24" height="24" alt=""></a> [isaacs](https://github.com/isaacs) | **1,106 <sub>42.3%</sub>** | ▂▃▂▂▂▂▂▁▂▃██ |
 | 6 | <a href="https://github.com/davidfowl"><img src="https://avatars.githubusercontent.com/u/95136?s=48" width="24" height="24" alt=""></a> [davidfowl](https://github.com/davidfowl)<br><sub>David Fowler</sub> | **391 <sub>16.3%</sub>** | ▂▂▁▂▂▂▁▁▂▅██ |
-| 7 | <a href="https://github.com/kentcdodds"><img src="https://avatars.githubusercontent.com/u/1500684?s=48" width="24" height="24" alt=""></a> [kentcdodds](https://github.com/kentcdodds)<br><sub>Kent C. Dodds</sub> | **31 <sub>0.2%</sub>** | ▄▄▃▃▂▃▅▆▆█▆▄ |
-| 8 | <a href="https://github.com/hadley"><img src="https://avatars.githubusercontent.com/u/4196?s=48" width="24" height="24" alt=""></a> [hadley](https://github.com/hadley)<br><sub>Hadley Wickham</sub> | **27 <sub>0.9%</sub>** | ▅▄▆▅▅█▇▆▆▇▇▄ |
-| 9 | <a href="https://github.com/JakeWharton"><img src="https://avatars.githubusercontent.com/u/66577?s=48" width="24" height="24" alt=""></a> [JakeWharton](https://github.com/JakeWharton)<br><sub>Jake Wharton</sub> | **1 <sub>0.2%</sub>** | ▂▃▆▇▆▇▆█▇▆▇▇ |
+| 7 | <a href="https://github.com/giswqs"><img src="https://avatars.githubusercontent.com/u/5016453?s=48" width="24" height="24" alt=""></a> [giswqs](https://github.com/giswqs)<br><sub>Qiusheng Wu</sub> | **167 <sub>0.6%</sub>** | ▂▃▂▂▂▄▄▃▃▆█▇ |
+| 8 | <a href="https://github.com/kentcdodds"><img src="https://avatars.githubusercontent.com/u/1500684?s=48" width="24" height="24" alt=""></a> [kentcdodds](https://github.com/kentcdodds)<br><sub>Kent C. Dodds</sub> | **31 <sub>0.2%</sub>** | ▄▄▃▃▂▃▅▆▆█▆▄ |
+| 9 | <a href="https://github.com/hadley"><img src="https://avatars.githubusercontent.com/u/4196?s=48" width="24" height="24" alt=""></a> [hadley](https://github.com/hadley)<br><sub>Hadley Wickham</sub> | **27 <sub>0.9%</sub>** | ▅▄▆▅▅█▇▆▆▇▇▄ |
+| 10 | <a href="https://github.com/JakeWharton"><img src="https://avatars.githubusercontent.com/u/66577?s=48" width="24" height="24" alt=""></a> [JakeWharton](https://github.com/JakeWharton)<br><sub>Jake Wharton</sub> | **1 <sub>0.2%</sub>** | ▂▃▆▇▆▇▆█▇▆▇▇ |
 
 </details>
 

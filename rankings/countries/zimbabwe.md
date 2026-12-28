@@ -2,7 +2,7 @@
 
 100 ranked out of 5,023 developers who list Zimbabwe on GitHub. Entry needs about 35 followers. Updated 2026-12-25.
 
-11 of the 13 people checked so far published commits co-authored with Claude in the past year.
+11 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/farmhutsoftwareteam"><img src="https://avatars.githubusercontent.com/u/108745208?s=48" width="24" height="24" alt=""></a> [farmhutsoftwareteam](https://github.com/farmhutsoftwareteam)<br><sub>Munyaradzi Makosa</sub> | **688** | 646 | 13,345 | 4 | -5% | 0 | 46 | 82 <sub>16.2%</sub> | ▁▂▂▂▃▄▃▄▅▆██ |
 | 12 | <a href="https://github.com/xeroxzen"><img src="https://avatars.githubusercontent.com/u/40607507?s=48" width="24" height="24" alt=""></a> [xeroxzen](https://github.com/xeroxzen)<br><sub>Andile Jaden Mbele</sub> | **687** | 516 | 5,097 | 0 | -8% | 0 | 96 | 119 <sub>29.8%</sub> | ▅▇▅▅▄█▆▇▄▃█▅ |
 | 13 | <a href="https://github.com/mrfr8nk"><img src="https://avatars.githubusercontent.com/u/206129473?s=48" width="24" height="24" alt=""></a> [mrfr8nk](https://github.com/mrfr8nk)<br><sub>𝐃𝐀𝐑𝐑𝐄𝐋𝐋 𝐌𝐔𝐂𝐇𝐄𝐑𝐈 ⚡</sub> | **621** | 4,421 | 4,421 | 10 | -29% | 0 | 626 | 0 | ▁▁▁▂▃▄█▂▁▁▃▁ |
-| 14 | <a href="https://github.com/cliffordgama"><img src="https://avatars.githubusercontent.com/u/53076065?s=48" width="24" height="24" alt=""></a> [cliffordgama](https://github.com/cliffordgama)<br><sub>Clifford Gama</sub> | **609** | 132 | 2,439 | 1 | -36% | 68 | 46 | · | ▂▃▆█▅▅▃█▃▄▂▂ |
+| 14 | <a href="https://github.com/cliffordgama"><img src="https://avatars.githubusercontent.com/u/53076065?s=48" width="24" height="24" alt=""></a> [cliffordgama](https://github.com/cliffordgama)<br><sub>Clifford Gama</sub> | **609** | 132 | 2,439 | 1 | -36% | 68 | 46 | 0 | ▂▃▆█▅▅▃█▃▄▂▂ |
 | 15 | <a href="https://github.com/CyprianTinasheAarons"><img src="https://avatars.githubusercontent.com/u/46295223?s=48" width="24" height="24" alt=""></a> [CyprianTinasheAarons](https://github.com/CyprianTinasheAarons)<br><sub>Cyprian Tinashe Aarons</sub> | **597** | 172 | 3,771 | 0 | -8% | 0 | 39 | · | ▃█▅▃▃▃▂▃▇▃▅▃ |
 | 16 | <a href="https://github.com/VincentMugondora"><img src="https://avatars.githubusercontent.com/u/166591818?s=48" width="24" height="24" alt=""></a> [VincentMugondora](https://github.com/VincentMugondora)<br><sub>Vincent Mugondora</sub> | **591** | 1,848 | 4,148 | 2 | +24% | 0 | 46 | · | ▂██▃▃▃▃▃▇▃▆▄ |
 | 17 | <a href="https://github.com/tonderaikawere"><img src="https://avatars.githubusercontent.com/u/176799652?s=48" width="24" height="24" alt=""></a> [tonderaikawere](https://github.com/tonderaikawere)<br><sub>Tonderai Kawere</sub> | **586** | 2,036 | 3,998 | 0 | -60% | 0 | 40 | · | ▁▁▁▁▁▂▅█▂▂▂▁ |

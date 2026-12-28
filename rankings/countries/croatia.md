@@ -2,7 +2,7 @@
 
 104 ranked out of 13,186 developers who list Croatia on GitHub. Entry needs about 95 followers. Updated 2026-12-25.
 
-10 of the 14 people checked so far published commits co-authored with Claude in the past year.
+11 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/ivpusic"><img src="https://avatars.githubusercontent.com/u/450140?s=48" width="24" height="24" alt=""></a> [ivpusic](https://github.com/ivpusic)<br><sub>Ivan Pusic</sub> | **715** | 243 | 2,876 | 0 | +33% | 16 | 261 | 2 <sub>1.7%</sub> | ▁▄▅▄▃▄▄▄▆▅▆█ |
 | 13 | <a href="https://github.com/dpavlin"><img src="https://avatars.githubusercontent.com/u/15665?s=48" width="24" height="24" alt=""></a> [dpavlin](https://github.com/dpavlin)<br><sub>Dobrica Pavlinušić</sub> | **711** | 874 | 3,035 | 1 | +7% | 0 | 162 | 0 | ▁▃▆▅▄▃▇▂█▄▅▇ |
 | 14 | <a href="https://github.com/Tinche"><img src="https://avatars.githubusercontent.com/u/1909233?s=48" width="24" height="24" alt=""></a> [Tinche](https://github.com/Tinche)<br><sub>Tin Tvrtković</sub> | **708** | 155 | 2,779 | 0 | +41% | 17 | 203 | 1 <sub>0.9%</sub> | ▂▄▄▄▄▅▂▃▅█▅▂ |
-| 15 | <a href="https://github.com/moljac"><img src="https://avatars.githubusercontent.com/u/1768576?s=48" width="24" height="24" alt=""></a> [moljac](https://github.com/moljac) | **706** | 2,702 | 6,055 | 62 | -0% | 2 | 157 | · | ▄▅▄▅▄▅▆▆█▆▇▇ |
+| 15 | <a href="https://github.com/moljac"><img src="https://avatars.githubusercontent.com/u/1768576?s=48" width="24" height="24" alt=""></a> [moljac](https://github.com/moljac) | **706** | 2,702 | 6,055 | 62 | -0% | 2 | 157 | 4 <sub>0.2%</sub> | ▄▅▄▅▄▅▆▆█▆▇▇ |
 | 16 | <a href="https://github.com/allixsenos"><img src="https://avatars.githubusercontent.com/u/752893?s=48" width="24" height="24" alt=""></a> [allixsenos](https://github.com/allixsenos)<br><sub>Luka Kladarić</sub> | **705** | 1,004 | 4,418 | 4 | -7% | 9 | 100 | · | ▂▂██▂▁▂▄▃▅▆▂ |
 | 17 | <a href="https://github.com/ivanmeler"><img src="https://avatars.githubusercontent.com/u/4472273?s=48" width="24" height="24" alt=""></a> [ivanmeler](https://github.com/ivanmeler)<br><sub>Ivan Meler</sub> | **693** | 5,825 | 6,162 | 365+ | -43% | 0 | 327 | · | ██▆▅▄▃▃▅▃▂▃▂ |
 | 18 | <a href="https://github.com/mkruselj"><img src="https://avatars.githubusercontent.com/u/2393720?s=48" width="24" height="24" alt=""></a> [mkruselj](https://github.com/mkruselj)<br><sub>EvilDragon</sub> | **690** | 1,187 | 1,187 | 0 | -5% | 6 | 105 | · | ▁▂▂▃▃▃▃▄█▆▄▃ |
@@ -191,9 +191,10 @@
 | 4 | <a href="https://github.com/monorkin"><img src="https://avatars.githubusercontent.com/u/1655218?s=48" width="24" height="24" alt=""></a> [monorkin](https://github.com/monorkin)<br><sub>Stanko Krtalić</sub> | **14 <sub>0.5%</sub>** | ▁▂▁▁▁▂▁▂▄▃▅█ |
 | 5 | <a href="https://github.com/dkorunic"><img src="https://avatars.githubusercontent.com/u/3041939?s=48" width="24" height="24" alt=""></a> [dkorunic](https://github.com/dkorunic)<br><sub>Dinko Korunic</sub> | **7 <sub>0.4%</sub>** | ▂▂▄▃▃▃▂▁▃█▆▅ |
 | 6 | <a href="https://github.com/Swader"><img src="https://avatars.githubusercontent.com/u/1430603?s=48" width="24" height="24" alt=""></a> [Swader](https://github.com/Swader)<br><sub>Bruno Škvorc</sub> | **7 <sub>0.6%</sub>** | ▁▃▁▁▁▂▂▂▄▆▇█ |
-| 7 | <a href="https://github.com/ivpusic"><img src="https://avatars.githubusercontent.com/u/450140?s=48" width="24" height="24" alt=""></a> [ivpusic](https://github.com/ivpusic)<br><sub>Ivan Pusic</sub> | **2 <sub>1.7%</sub>** | ▁▄▅▄▃▄▄▄▆▅▆█ |
-| 8 | <a href="https://github.com/infomiho"><img src="https://avatars.githubusercontent.com/u/2223680?s=48" width="24" height="24" alt=""></a> [infomiho](https://github.com/infomiho)<br><sub>Mihovil Ilakovac</sub> | **1 <sub>0.1%</sub>** | ▃▄▂▂▂▃▅█▅▃▃▄ |
-| 9 | <a href="https://github.com/Tinche"><img src="https://avatars.githubusercontent.com/u/1909233?s=48" width="24" height="24" alt=""></a> [Tinche](https://github.com/Tinche)<br><sub>Tin Tvrtković</sub> | **1 <sub>0.9%</sub>** | ▂▄▄▄▄▅▂▃▅█▅▂ |
+| 7 | <a href="https://github.com/moljac"><img src="https://avatars.githubusercontent.com/u/1768576?s=48" width="24" height="24" alt=""></a> [moljac](https://github.com/moljac) | **4 <sub>0.2%</sub>** | ▄▅▄▅▄▅▆▆█▆▇▇ |
+| 8 | <a href="https://github.com/ivpusic"><img src="https://avatars.githubusercontent.com/u/450140?s=48" width="24" height="24" alt=""></a> [ivpusic](https://github.com/ivpusic)<br><sub>Ivan Pusic</sub> | **2 <sub>1.7%</sub>** | ▁▄▅▄▃▄▄▄▆▅▆█ |
+| 9 | <a href="https://github.com/infomiho"><img src="https://avatars.githubusercontent.com/u/2223680?s=48" width="24" height="24" alt=""></a> [infomiho](https://github.com/infomiho)<br><sub>Mihovil Ilakovac</sub> | **1 <sub>0.1%</sub>** | ▃▄▂▂▂▃▅█▅▃▃▄ |
+| 10 | <a href="https://github.com/Tinche"><img src="https://avatars.githubusercontent.com/u/1909233?s=48" width="24" height="24" alt=""></a> [Tinche](https://github.com/Tinche)<br><sub>Tin Tvrtković</sub> | **1 <sub>0.9%</sub>** | ▂▄▄▄▄▅▂▃▅█▅▂ |
 
 </details>
 

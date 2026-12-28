@@ -2,7 +2,7 @@
 
 99 ranked out of 43,291 developers who list United Arab Emirates on GitHub. Entry needs about 282 followers. Updated 2026-12-25.
 
-12 of the 13 people checked so far published commits co-authored with Claude in the past year.
+12 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/waterplea"><img src="https://avatars.githubusercontent.com/u/11832552?s=48" width="24" height="24" alt=""></a> [waterplea](https://github.com/waterplea)<br><sub>Alex Inkin</sub> | **817** | 1,949 | 1,949 | 0 | -5% | 889 | 419 | 0 | ▂▇▆▅▄▇▄▄█▄▆▅ |
 | 12 | <a href="https://github.com/anefzaoui"><img src="https://avatars.githubusercontent.com/u/1832078?s=48" width="24" height="24" alt=""></a> [anefzaoui](https://github.com/anefzaoui)<br><sub>Ahmed Nefzaoui</sub> | **779** | 9,261 | 14,655 | 52 | +426% | 20 | 678 | 7,227 <sub>87.4%</sub> | ▁▁▁▁▁▁▁▁▁▁▄█ |
 | 13 | <a href="https://github.com/anmol098"><img src="https://avatars.githubusercontent.com/u/15426564?s=48" width="24" height="24" alt=""></a> [anmol098](https://github.com/anmol098)<br><sub>Anmol Singh</sub> | **779** | 661 | 5,313 | 9 | +150% | 6 | 623 | 423 <sub>91.8%</sub> | ▁▁▁▂▂▁▁▂▃▅█▃ |
-| 14 | <a href="https://github.com/faisal0rakzai"><img src="https://avatars.githubusercontent.com/u/176455968?s=48" width="24" height="24" alt=""></a> [faisal0rakzai](https://github.com/faisal0rakzai)<br><sub>Faisal Orakzai</sub> | **756** | 5,022 | 5,189 | 11 | -57% | 0 | 692 | · | ▁▁▁▁▃█▄▂▂▁▁▁ |
+| 14 | <a href="https://github.com/faisal0rakzai"><img src="https://avatars.githubusercontent.com/u/176455968?s=48" width="24" height="24" alt=""></a> [faisal0rakzai](https://github.com/faisal0rakzai)<br><sub>Faisal Orakzai</sub> | **756** | 5,022 | 5,189 | 11 | -57% | 0 | 692 | 0 | ▁▁▁▁▃█▄▂▂▁▁▁ |
 | 15 | <a href="https://github.com/artf"><img src="https://avatars.githubusercontent.com/u/11614725?s=48" width="24" height="24" alt=""></a> [artf](https://github.com/artf)<br><sub>Artur Arseniev</sub> | **750** | 233 | 1,868 | 5 | -36% | 48 | 1,612 | · | ▃▄▄▅▅█▆▃▄▃▄▂ |
 | 16 | <a href="https://github.com/nihalpasham"><img src="https://avatars.githubusercontent.com/u/20253082?s=48" width="24" height="24" alt=""></a> [nihalpasham](https://github.com/nihalpasham) | **747** | 1,785 | 3,167 | 1 | -29% | 545 | 381 | · | ▁▁▁▁▃█▃▇▄▂▄▂ |
 | 17 | <a href="https://github.com/FrayxRulez"><img src="https://avatars.githubusercontent.com/u/8152849?s=48" width="24" height="24" alt=""></a> [FrayxRulez](https://github.com/FrayxRulez)<br><sub>Fela</sub> | **743** | 4,075 | 4,798 | 18 | +41% | 12 | 407 | · | ▁▁▁▁▁▁▁▄▄▄▄█ |

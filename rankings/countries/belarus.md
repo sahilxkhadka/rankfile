@@ -2,7 +2,7 @@
 
 100 ranked out of 25,915 developers who list Belarus on GitHub. Entry needs about 58 followers. Updated 2026-12-25.
 
-4 of the 14 people checked so far published commits co-authored with Claude in the past year.
+4 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/basiliscos"><img src="https://avatars.githubusercontent.com/u/3630048?s=48" width="24" height="24" alt=""></a> [basiliscos](https://github.com/basiliscos)<br><sub>Ivan Baidakou</sub> | **647** | 791 | 791 | 0 | -5% | 0 | 88 | 0 | █▅▅▇▇▄▄▃▃▁▄▃ |
 | 13 | <a href="https://github.com/SecondThundeR"><img src="https://avatars.githubusercontent.com/u/36604233?s=48" width="24" height="24" alt=""></a> [SecondThundeR](https://github.com/SecondThundeR)<br><sub>Uladzislau Hramyka</sub> | **627** | 831 | 1,207 | 0 | -38% | 3 | 65 | 0 | ▂█▅▇█▇█▇▇▃▅▇ |
 | 14 | <a href="https://github.com/yzh44yzh"><img src="https://avatars.githubusercontent.com/u/460032?s=48" width="24" height="24" alt=""></a> [yzh44yzh](https://github.com/yzh44yzh)<br><sub>Yuri Zhloba</sub> | **625** | 218 | 1,009 | 55 | +82% | 1 | 266 | 0 | ▁▁▁▁▂▄▃▃▅▆█▅ |
-| 15 | <a href="https://github.com/DmitryScaletta"><img src="https://avatars.githubusercontent.com/u/5096735?s=48" width="24" height="24" alt=""></a> [DmitryScaletta](https://github.com/DmitryScaletta) | **614** | 381 | 1,390 | 0 | +133% | 1 | 60 | · | ▃▂▂▃▃▅▁▃▄█▇▃ |
+| 15 | <a href="https://github.com/DmitryScaletta"><img src="https://avatars.githubusercontent.com/u/5096735?s=48" width="24" height="24" alt=""></a> [DmitryScaletta](https://github.com/DmitryScaletta) | **614** | 381 | 1,390 | 0 | +133% | 1 | 60 | 0 | ▃▂▂▃▃▅▁▃▄█▇▃ |
 | 16 | <a href="https://github.com/zarazaex69"><img src="https://avatars.githubusercontent.com/u/231401743?s=48" width="24" height="24" alt=""></a> [zarazaex69](https://github.com/zarazaex69)<br><sub>zarazaex</sub> | **613** | 2,799 | 3,006 | 0 | -31% | 6 | 84 | · | ▂▃▄█▇▃▂▁▁▁▁▁ |
 | 17 | <a href="https://github.com/wobqqq"><img src="https://avatars.githubusercontent.com/u/31685258?s=48" width="24" height="24" alt=""></a> [wobqqq](https://github.com/wobqqq)<br><sub>Sergey Zakharevich</sub> | **601** | 1,960 | 1,960 | 1 | +1,664% | 0 | 265 | · | ▁▁▁▁▁▁▁▁▁█▇▇ |
 | 18 | <a href="https://github.com/AVP-Dev"><img src="https://avatars.githubusercontent.com/u/22177737?s=48" width="24" height="24" alt=""></a> [AVP-Dev](https://github.com/AVP-Dev)<br><sub>Aliaksei Patskevich</sub> | **579** | 1,960 | 1,960 | 1 | +127% | 0 | 66 | · | ▁▂▂▁▁▁▁▂▄█▆█ |

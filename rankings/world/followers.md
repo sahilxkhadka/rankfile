@@ -2,7 +2,7 @@
 
 [Overall](score.md) · [Contributions](contributions.md) · [Total contributions](total.md) · [With Claude](claude.md) · [Streak](streak.md) · [Rising](momentum.md) · [Reviews](reviews.md) · **Followers**
 
-Top 100 of 17,628 ranked developers in 150 countries.
+Top 100 of 18,220 ranked developers in 150 countries.
 
 | # | Developer | Country | Followers | Year |
 |--:|:--|:--|--:|:--|
@@ -19,7 +19,7 @@ Top 100 of 17,628 ranked developers in 150 countries.
 | 11 | <a href="https://github.com/addyosmani"><img src="https://avatars.githubusercontent.com/u/110953?s=48" width="24" height="24" alt=""></a> [addyosmani](https://github.com/addyosmani)<br><sub>Addy Osmani</sub> | 🇺🇸 [United States](../countries/united-states.md) | **57,265** | █▇▆▅▃▇▄▇▃▄▃▂ |
 | 12 | <a href="https://github.com/steipete"><img src="https://avatars.githubusercontent.com/u/58493?s=48" width="24" height="24" alt=""></a> [steipete](https://github.com/steipete)<br><sub>Peter Steinberger</sub> | 🇬🇧 [United Kingdom](../countries/united-kingdom.md) | **53,987** | ▅▄▄█▆▂▅▄█▆▂▁ |
 | 13 | <a href="https://github.com/geohot"><img src="https://avatars.githubusercontent.com/u/72895?s=48" width="24" height="24" alt=""></a> [geohot](https://github.com/geohot)<br><sub>George Hotz</sub> | 🇺🇸 [United States](../countries/united-states.md) | **48,327** | ▃▅▃▅▃▃▃▃▄█▇▁ |
-| 14 | <a href="https://github.com/JohnMwendwa"><img src="https://avatars.githubusercontent.com/u/72663882?s=48" width="24" height="24" alt=""></a> [JohnMwendwa](https://github.com/JohnMwendwa)<br><sub>John Mwendwa</sub> | 🇰🇪 [Kenya](../countries/kenya.md) | **46,375** | ▁█▁▃▁▃▁▃▁▃▃▁ |
+| 14 | <a href="https://github.com/JohnMwendwa"><img src="https://avatars.githubusercontent.com/u/72663882?s=48" width="24" height="24" alt=""></a> [JohnMwendwa](https://github.com/JohnMwendwa)<br><sub>John Mwendwa</sub> | 🇰🇪 [Kenya](../countries/kenya.md) | **46,452** | ▁█▁▃▁▃▁▃▃▁▃▁ |
 | 15 | <a href="https://github.com/getify"><img src="https://avatars.githubusercontent.com/u/150330?s=48" width="24" height="24" alt=""></a> [getify](https://github.com/getify)<br><sub>Kyle Simpson</sub> | 🇺🇸 [United States](../countries/united-states.md) | **45,536** | ▃▂▁▂█▄▁▅▁▂▁▁ |
 | 16 | <a href="https://github.com/krishnaik06"><img src="https://avatars.githubusercontent.com/u/20041231?s=48" width="24" height="24" alt=""></a> [krishnaik06](https://github.com/krishnaik06)<br><sub>Krish C Naik</sub> | 🇮🇳 [India](../countries/india.md) | **43,638** | ▁▁▁▂▂▂▁▁▁▁▃█ |
 | 17 | <a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=48" width="24" height="24" alt=""></a> [antfu](https://github.com/antfu)<br><sub>Anthony Fu</sub> | 🇯🇵 [Japan](../countries/japan.md) | **41,485** | ▃▅▄▄▅▂▄▄▅▅▅█ |

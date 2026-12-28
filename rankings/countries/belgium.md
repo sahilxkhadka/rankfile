@@ -2,7 +2,7 @@
 
 102 ranked out of 40,267 developers who list Belgium on GitHub. Entry needs about 356 followers. Updated 2026-12-25.
 
-11 of the 14 people checked so far published commits co-authored with Claude in the past year.
+12 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/ja7ad"><img src="https://avatars.githubusercontent.com/u/56496801?s=48" width="24" height="24" alt=""></a> [ja7ad](https://github.com/ja7ad)<br><sub>Javad Rajabzadeh</sub> | **840** | 2,798 | 7,879 | 1 | -10% | 126 | 571 | 2 <sub>0.1%</sub> | ▁▁▁▂▁▂▂▂▃▂▃█ |
 | 13 | <a href="https://github.com/sleeyax"><img src="https://avatars.githubusercontent.com/u/30344294?s=48" width="24" height="24" alt=""></a> [sleeyax](https://github.com/sleeyax)<br><sub>Sleeyax</sub> | **837** | 1,877 | 6,225 | 5 | +32% | 16 | 507 | 599 <sub>44%</sub> | ▂▃▂▄▄▂▃▃▆▇█▆ |
 | 14 | <a href="https://github.com/wardpeet"><img src="https://avatars.githubusercontent.com/u/1120926?s=48" width="24" height="24" alt=""></a> [wardpeet](https://github.com/wardpeet)<br><sub>Ward Peeters</sub> | **837** | 2,791 | 2,791 | 4 | +53% | 991 | 399 | 36 <sub>2.9%</sub> | ▂▄▅▅▄▆▄▃▆▅█▆ |
-| 15 | <a href="https://github.com/burtenshaw"><img src="https://avatars.githubusercontent.com/u/19620375?s=48" width="24" height="24" alt=""></a> [burtenshaw](https://github.com/burtenshaw) | **836** | 2,229 | 4,703 | 1 | +127% | 310 | 731 | · | ▄█▆▇▆▆▂▁▂▃█▃ |
+| 15 | <a href="https://github.com/burtenshaw"><img src="https://avatars.githubusercontent.com/u/19620375?s=48" width="24" height="24" alt=""></a> [burtenshaw](https://github.com/burtenshaw) | **836** | 2,229 | 4,703 | 1 | +127% | 310 | 731 | 142 <sub>3.6%</sub> | ▄█▆▇▆▆▂▁▂▃█▃ |
 | 16 | <a href="https://github.com/riasvdv"><img src="https://avatars.githubusercontent.com/u/3626559?s=48" width="24" height="24" alt=""></a> [riasvdv](https://github.com/riasvdv)<br><sub>Rias</sub> | **836** | 2,241 | 10,333 | 75 | +7% | 196 | 398 | · | ▁▁▁▂▂▂▁▂▂▂▄█ |
 | 17 | <a href="https://github.com/RobinMalfait"><img src="https://avatars.githubusercontent.com/u/1834413?s=48" width="24" height="24" alt=""></a> [RobinMalfait](https://github.com/RobinMalfait)<br><sub>Robin Malfait</sub> | **832** | 1,017 | 6,100 | 7 | +104% | 162 | 2,213 | · | ▂▃▂▃▂▂▂▁▁▂█▄ |
 | 18 | <a href="https://github.com/brendt"><img src="https://avatars.githubusercontent.com/u/6905297?s=48" width="24" height="24" alt=""></a> [brendt](https://github.com/brendt)<br><sub>Brent Roose</sub> | **825** | 6,096 | 6,316 | 0 | -31% | 103 | 2,073 | · | ▁▄█▅▂▅▄▂▂▂▃▂ |
@@ -191,9 +191,10 @@
 | 6 | <a href="https://github.com/maleadt"><img src="https://avatars.githubusercontent.com/u/383068?s=48" width="24" height="24" alt=""></a> [maleadt](https://github.com/maleadt)<br><sub>Tim Besard</sub> | **1,002 <sub>12.6%</sub>** | ▂▂▂▃▂▃▂▂▄█▇▅ |
 | 7 | <a href="https://github.com/estruyf"><img src="https://avatars.githubusercontent.com/u/2900833?s=48" width="24" height="24" alt=""></a> [estruyf](https://github.com/estruyf)<br><sub>Elio Struyf</sub> | **952 <sub>27.6%</sub>** | ▂▄▃▃▂▃▂▄▄▇█▅ |
 | 8 | <a href="https://github.com/sleeyax"><img src="https://avatars.githubusercontent.com/u/30344294?s=48" width="24" height="24" alt=""></a> [sleeyax](https://github.com/sleeyax)<br><sub>Sleeyax</sub> | **599 <sub>44%</sub>** | ▂▃▂▄▄▂▃▃▆▇█▆ |
-| 9 | <a href="https://github.com/wardpeet"><img src="https://avatars.githubusercontent.com/u/1120926?s=48" width="24" height="24" alt=""></a> [wardpeet](https://github.com/wardpeet)<br><sub>Ward Peeters</sub> | **36 <sub>2.9%</sub>** | ▂▄▅▅▄▆▄▃▆▅█▆ |
-| 10 | <a href="https://github.com/ja7ad"><img src="https://avatars.githubusercontent.com/u/56496801?s=48" width="24" height="24" alt=""></a> [ja7ad](https://github.com/ja7ad)<br><sub>Javad Rajabzadeh</sub> | **2 <sub>0.1%</sub>** | ▁▁▁▂▁▂▂▂▃▂▃█ |
-| 11 | <a href="https://github.com/maartenba"><img src="https://avatars.githubusercontent.com/u/485230?s=48" width="24" height="24" alt=""></a> [maartenba](https://github.com/maartenba)<br><sub>Maarten Balliauw</sub> | **1 <sub>0.1%</sub>** | ▂▂▃▄▃▄▂▂▃▃▇█ |
+| 9 | <a href="https://github.com/burtenshaw"><img src="https://avatars.githubusercontent.com/u/19620375?s=48" width="24" height="24" alt=""></a> [burtenshaw](https://github.com/burtenshaw) | **142 <sub>3.6%</sub>** | ▄█▆▇▆▆▂▁▂▃█▃ |
+| 10 | <a href="https://github.com/wardpeet"><img src="https://avatars.githubusercontent.com/u/1120926?s=48" width="24" height="24" alt=""></a> [wardpeet](https://github.com/wardpeet)<br><sub>Ward Peeters</sub> | **36 <sub>2.9%</sub>** | ▂▄▅▅▄▆▄▃▆▅█▆ |
+| 11 | <a href="https://github.com/ja7ad"><img src="https://avatars.githubusercontent.com/u/56496801?s=48" width="24" height="24" alt=""></a> [ja7ad](https://github.com/ja7ad)<br><sub>Javad Rajabzadeh</sub> | **2 <sub>0.1%</sub>** | ▁▁▁▂▁▂▂▂▃▂▃█ |
+| 12 | <a href="https://github.com/maartenba"><img src="https://avatars.githubusercontent.com/u/485230?s=48" width="24" height="24" alt=""></a> [maartenba](https://github.com/maartenba)<br><sub>Maarten Balliauw</sub> | **1 <sub>0.1%</sub>** | ▂▂▃▄▃▄▂▂▃▃▇█ |
 
 </details>
 

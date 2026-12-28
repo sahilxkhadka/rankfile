@@ -2,7 +2,7 @@
 
 100 ranked out of 360 developers who list Guinea on GitHub. Entry needs about 2 followers. Updated 2026-12-25.
 
-7 of the 14 people checked so far published commits co-authored with Claude in the past year.
+7 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/Aristide-Dev"><img src="https://avatars.githubusercontent.com/u/75383139?s=48" width="24" height="24" alt=""></a> [Aristide-Dev](https://github.com/Aristide-Dev)<br><sub>Aristide Gnimassou</sub> | **369** | 165 | 746 | 0 | -37% | 0 | 3 | 0 | █▅▄▄▁▅▇▄▄▇▂▁ |
 | 13 | <a href="https://github.com/mrrootc"><img src="https://avatars.githubusercontent.com/u/113844422?s=48" width="24" height="24" alt=""></a> [mrrootc](https://github.com/mrrootc)<br><sub>Abdoulaye Camara</sub> | **350** | 15 | 1,371 | 3 | +25% | 0 | 21 | 0 | ▂▂▄▄▅█▃▁▅▁▆▆ |
 | 14 | <a href="https://github.com/Foula34"><img src="https://avatars.githubusercontent.com/u/156424509?s=48" width="24" height="24" alt=""></a> [Foula34](https://github.com/Foula34)<br><sub>Foula Fofana</sub> | **316** | 52 | 787 | 2 | +80% | 0 | 5 | 28 <sub>57.1%</sub> | ▁▁▁▁▃▁▃▂▇▆█▃ |
-| 15 | <a href="https://github.com/BenUsmane"><img src="https://avatars.githubusercontent.com/u/105869663?s=48" width="24" height="24" alt=""></a> [BenUsmane](https://github.com/BenUsmane)<br><sub>Ousmane Sylla</sub> | **315** | 36 | 422 | 0 | -15% | 0 | 4 | · | ▁▃█▅▄▃▂▂█▂▃▂ |
+| 15 | <a href="https://github.com/BenUsmane"><img src="https://avatars.githubusercontent.com/u/105869663?s=48" width="24" height="24" alt=""></a> [BenUsmane](https://github.com/BenUsmane)<br><sub>Ousmane Sylla</sub> | **315** | 36 | 422 | 0 | -15% | 0 | 4 | 0 | ▁▃█▅▄▃▂▂█▂▃▂ |
 | 16 | <a href="https://github.com/Cellou404"><img src="https://avatars.githubusercontent.com/u/59032243?s=48" width="24" height="24" alt=""></a> [Cellou404](https://github.com/Cellou404)<br><sub>Cellou Cisse</sub> | **312** | 0 | 2,308 | 0 | +86% | 0 | 10 | · | ▂▂▁▃▃▂▂▂▃█▅▁ |
 | 17 | <a href="https://github.com/Keira224"><img src="https://avatars.githubusercontent.com/u/172331424?s=48" width="24" height="24" alt=""></a> [Keira224](https://github.com/Keira224)<br><sub>Ousmane Keira </sub> | **307** | 108 | 519 | 0 | +155% | 0 | 2 | · | ▄▃▁▁▄▃▁▁▃█▃▂ |
 | 18 | <a href="https://github.com/kantecellou70-hub"><img src="https://avatars.githubusercontent.com/u/227260530?s=48" width="24" height="24" alt=""></a> [kantecellou70-hub](https://github.com/kantecellou70-hub)<br><sub>CelKa</sub> | **305** | 185 | 185 | 0 | +106% | 0 | 5 | · | ▁▁▁▃▂▄▂▁▁▁█▁ |

@@ -2,7 +2,7 @@
 
 104 ranked out of 96,210 developers who list Vietnam on GitHub. Entry needs about 308 followers. Updated 2026-12-25.
 
-13 of the 13 people checked so far published commits co-authored with Claude in the past year.
+14 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/vinhnx"><img src="https://avatars.githubusercontent.com/u/1097578?s=48" width="24" height="24" alt=""></a> [vinhnx](https://github.com/vinhnx)<br><sub>Vinh Nguyen</sub> | **837** | 8,084 | 54,014 | 2 | 0% | 3 | 627 | 4 | ▃▄▄▃▁▃▃▂▅▅█▄ |
 | 12 | <a href="https://github.com/maxrave-dev"><img src="https://avatars.githubusercontent.com/u/113747128?s=48" width="24" height="24" alt=""></a> [maxrave-dev](https://github.com/maxrave-dev)<br><sub>Nguyễn Đức Tuấn Minh</sub> | **830** | 1,488 | 1,488 | 0 | +25% | 21 | 1,793 | unclear | ▂▃▄▂▃▃▃▆█▆▆▅ |
 | 13 | <a href="https://github.com/dopaemon"><img src="https://avatars.githubusercontent.com/u/43093213?s=48" width="24" height="24" alt=""></a> [dopaemon](https://github.com/dopaemon)<br><sub>Trần Nguyễn Tuấn Anh</sub> | **826** | 4,833 | 7,364 | 2 | +36% | 27 | 1,173 | 10 <sub>0.3%</sub> | ▁▁▁▃▂▃█▄▄▅▄▄ |
-| 14 | <a href="https://github.com/hunghg255"><img src="https://avatars.githubusercontent.com/u/42096908?s=48" width="24" height="24" alt=""></a> [hunghg255](https://github.com/hunghg255)<br><sub>Hung Hoang</sub> | **812** | 2,054 | 5,523 | 365+ | +86% | 1 | 379 | · | ▂▁▁▂▂▃▁▂▂▃██ |
+| 14 | <a href="https://github.com/hunghg255"><img src="https://avatars.githubusercontent.com/u/42096908?s=48" width="24" height="24" alt=""></a> [hunghg255](https://github.com/hunghg255)<br><sub>Hung Hoang</sub> | **812** | 2,054 | 5,523 | 365+ | +86% | 1 | 379 | 109 <sub>5.3%</sub> | ▂▁▁▂▂▃▁▂▂▃██ |
 | 15 | <a href="https://github.com/vietanhdev"><img src="https://avatars.githubusercontent.com/u/18329471?s=48" width="24" height="24" alt=""></a> [vietanhdev](https://github.com/vietanhdev)<br><sub>Viet-Anh NGUYEN</sub> | **809** | 1,347 | 8,120 | 71 | -0% | 4 | 754 | · | ▂▁▂▃▃▄▄▄▂▂▇█ |
 | 16 | <a href="https://github.com/rain1024"><img src="https://avatars.githubusercontent.com/u/1780281?s=48" width="24" height="24" alt=""></a> [rain1024](https://github.com/rain1024)<br><sub>Vu Anh</sub> | **807** | 2,302 | 10,209 | 38 | -10% | 1 | 384 | · | ▁▂▃▁▂▆▃▃▄▂▅█ |
 | 17 | <a href="https://github.com/viettranx"><img src="https://avatars.githubusercontent.com/u/3197896?s=48" width="24" height="24" alt=""></a> [viettranx](https://github.com/viettranx)<br><sub>Viet Tran</sub> | **798** | 1,443 | 18,836 | 15 | +28% | 30 | 1,015 | · | ▁▁▄▆▃▁▂▂▅▆██ |
@@ -189,12 +189,13 @@
 | 2 | <a href="https://github.com/hathach"><img src="https://avatars.githubusercontent.com/u/249515?s=48" width="24" height="24" alt=""></a> [hathach](https://github.com/hathach)<br><sub>Ha Thach</sub> | **558 <sub>12.3%</sub>** | ▂▂▄▃▂▄▃▂▅█▇▅ |
 | 3 | <a href="https://github.com/tamnd"><img src="https://avatars.githubusercontent.com/u/1218621?s=48" width="24" height="24" alt=""></a> [tamnd](https://github.com/tamnd)<br><sub>Tam Nguyen Duc</sub> | **158 <sub>0.2%</sub>** | ▁▁▁▃▃█▆▃▆▄▆█ |
 | 4 | <a href="https://github.com/hoangvu12"><img src="https://avatars.githubusercontent.com/u/68330291?s=48" width="24" height="24" alt=""></a> [hoangvu12](https://github.com/hoangvu12)<br><sub>Vu Nguyen</sub> | **120 <sub>1.6%</sub>** | ▁▁▂▁▁▁▂▁▂▅▅█ |
-| 5 | <a href="https://github.com/AskAlexSharov"><img src="https://avatars.githubusercontent.com/u/46885206?s=48" width="24" height="24" alt=""></a> [AskAlexSharov](https://github.com/AskAlexSharov)<br><sub>Alex Sharov</sub> | **75 <sub>2.3%</sub>** | ▂▃▃▄▃▂▄▄▅▄█▇ |
-| 6 | <a href="https://github.com/hoangsvit"><img src="https://avatars.githubusercontent.com/u/11882322?s=48" width="24" height="24" alt=""></a> [hoangsvit](https://github.com/hoangsvit)<br><sub>David Nguyen</sub> | **60 <sub>0.1%</sub>** | ██▆▇▃▄▃▄▃▄▇▃ |
-| 7 | <a href="https://github.com/datlechin"><img src="https://avatars.githubusercontent.com/u/56961917?s=48" width="24" height="24" alt=""></a> [datlechin](https://github.com/datlechin)<br><sub>Ngô Quốc Đạt</sub> | **31 <sub>0.1%</sub>** | ▂▂▃▃▂▂▁▂▃▃▄█ |
-| 8 | <a href="https://github.com/dopaemon"><img src="https://avatars.githubusercontent.com/u/43093213?s=48" width="24" height="24" alt=""></a> [dopaemon](https://github.com/dopaemon)<br><sub>Trần Nguyễn Tuấn Anh</sub> | **10 <sub>0.3%</sub>** | ▁▁▁▃▂▃█▄▄▅▄▄ |
-| 9 | <a href="https://github.com/tuanductran"><img src="https://avatars.githubusercontent.com/u/69758022?s=48" width="24" height="24" alt=""></a> [tuanductran](https://github.com/tuanductran)<br><sub>Tuan Duc Tran</sub> | **8 <sub>0.3%</sub>** | ▂▄▂▃▂▃▅▆█▆▇▆ |
-| 10 | <a href="https://github.com/tanbaycu"><img src="https://avatars.githubusercontent.com/u/166855109?s=48" width="24" height="24" alt=""></a> [tanbaycu](https://github.com/tanbaycu)<br><sub>Tran Minh Tan</sub> | **8 <sub>0.1%</sub>** | ▁▁▁▁▁▁▂▆█▇▆▅ |
+| 5 | <a href="https://github.com/hunghg255"><img src="https://avatars.githubusercontent.com/u/42096908?s=48" width="24" height="24" alt=""></a> [hunghg255](https://github.com/hunghg255)<br><sub>Hung Hoang</sub> | **109 <sub>5.3%</sub>** | ▂▁▁▂▂▃▁▂▂▃██ |
+| 6 | <a href="https://github.com/AskAlexSharov"><img src="https://avatars.githubusercontent.com/u/46885206?s=48" width="24" height="24" alt=""></a> [AskAlexSharov](https://github.com/AskAlexSharov)<br><sub>Alex Sharov</sub> | **75 <sub>2.3%</sub>** | ▂▃▃▄▃▂▄▄▅▄█▇ |
+| 7 | <a href="https://github.com/hoangsvit"><img src="https://avatars.githubusercontent.com/u/11882322?s=48" width="24" height="24" alt=""></a> [hoangsvit](https://github.com/hoangsvit)<br><sub>David Nguyen</sub> | **60 <sub>0.1%</sub>** | ██▆▇▃▄▃▄▃▄▇▃ |
+| 8 | <a href="https://github.com/datlechin"><img src="https://avatars.githubusercontent.com/u/56961917?s=48" width="24" height="24" alt=""></a> [datlechin](https://github.com/datlechin)<br><sub>Ngô Quốc Đạt</sub> | **31 <sub>0.1%</sub>** | ▂▂▃▃▂▂▁▂▃▃▄█ |
+| 9 | <a href="https://github.com/dopaemon"><img src="https://avatars.githubusercontent.com/u/43093213?s=48" width="24" height="24" alt=""></a> [dopaemon](https://github.com/dopaemon)<br><sub>Trần Nguyễn Tuấn Anh</sub> | **10 <sub>0.3%</sub>** | ▁▁▁▃▂▃█▄▄▅▄▄ |
+| 10 | <a href="https://github.com/tuanductran"><img src="https://avatars.githubusercontent.com/u/69758022?s=48" width="24" height="24" alt=""></a> [tuanductran](https://github.com/tuanductran)<br><sub>Tuan Duc Tran</sub> | **8 <sub>0.3%</sub>** | ▂▄▂▃▂▃▅▆█▆▇▆ |
+| 11 | <a href="https://github.com/tanbaycu"><img src="https://avatars.githubusercontent.com/u/166855109?s=48" width="24" height="24" alt=""></a> [tanbaycu](https://github.com/tanbaycu)<br><sub>Tran Minh Tan</sub> | **8 <sub>0.1%</sub>** | ▁▁▁▁▁▁▂▆█▇▆▅ |
 
 </details>
 

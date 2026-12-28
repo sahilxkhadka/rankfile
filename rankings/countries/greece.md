@@ -2,7 +2,7 @@
 
 102 ranked out of 32,414 developers who list Greece on GitHub. Entry needs about 220 followers. Updated 2026-12-25.
 
-10 of the 14 people checked so far published commits co-authored with Claude in the past year.
+10 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/daviwil"><img src="https://avatars.githubusercontent.com/u/79405?s=48" width="24" height="24" alt=""></a> [daviwil](https://github.com/daviwil)<br><sub>David Wilson</sub> | **756** | 2,211 | 3,985 | 4 | +160% | 0 | 1,980 | 0 | ▁▁▁▁▁▂▂▁▇█▄▃ |
 | 13 | <a href="https://github.com/mandarini"><img src="https://avatars.githubusercontent.com/u/6603745?s=48" width="24" height="24" alt=""></a> [mandarini](https://github.com/mandarini)<br><sub>Katerina Skroumpelou</sub> | **748** | 2,138 | 2,309 | 0 | -71% | 773 | 547 | 37 <sub>3.1%</sub> | ▃▆▄▇▅▄▆▄█▃▁▁ |
 | 14 | <a href="https://github.com/skmp"><img src="https://avatars.githubusercontent.com/u/393266?s=48" width="24" height="24" alt=""></a> [skmp](https://github.com/skmp)<br><sub>Stefanos Kornilios Mitsis Poiitidis</sub> | **747** | 3,307 | 5,557 | 39 | +163% | 0 | 253 | 2,266 <sub>73.2%</sub> | ▁▂▂▂▁▁▂▁▁█▄▅ |
-| 15 | <a href="https://github.com/maldevel"><img src="https://avatars.githubusercontent.com/u/3490557?s=48" width="24" height="24" alt=""></a> [maldevel](https://github.com/maldevel) | **724** | 201 | 7,224 | 26 | +67% | 0 | 1,410 | · | ▁▁▁▁▁▂▁▂▂▂█▇ |
+| 15 | <a href="https://github.com/maldevel"><img src="https://avatars.githubusercontent.com/u/3490557?s=48" width="24" height="24" alt=""></a> [maldevel](https://github.com/maldevel) | **724** | 201 | 7,224 | 26 | +67% | 0 | 1,410 | 0 | ▁▁▁▁▁▂▁▂▂▂█▇ |
 | 16 | <a href="https://github.com/sgoudelis"><img src="https://avatars.githubusercontent.com/u/4840328?s=48" width="24" height="24" alt=""></a> [sgoudelis](https://github.com/sgoudelis)<br><sub>Efstratios Goudelis</sub> | **722** | 2,249 | 2,513 | 0 | +44% | 1 | 250 | · | ▆▅▂▆▅▅▅▃▄▅█▆ |
 | 17 | <a href="https://github.com/annakrystalli"><img src="https://avatars.githubusercontent.com/u/5583057?s=48" width="24" height="24" alt=""></a> [annakrystalli](https://github.com/annakrystalli)<br><sub>Anna Krystalli</sub> | **711** | 2,347 | 2,349 | 0 | +78% | 146 | 292 | · | ▃▂▂▅▅▅▅▃▃▇█▄ |
 | 18 | <a href="https://github.com/dspinellis"><img src="https://avatars.githubusercontent.com/u/1212716?s=48" width="24" height="24" alt=""></a> [dspinellis](https://github.com/dspinellis)<br><sub>Diomidis Spinellis</sub> | **691** | 642 | 642 | 0 | -48% | 67 | 1,709 | · | ▃▃▄▄▄█▄▇▄▃▂▂ |

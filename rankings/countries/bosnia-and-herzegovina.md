@@ -2,7 +2,7 @@
 
 100 ranked out of 4,675 developers who list Bosnia and Herzegovina on GitHub. Entry needs about 30 followers. Updated 2026-12-25.
 
-8 of the 14 people checked so far published commits co-authored with Claude in the past year.
+9 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/penumbra23"><img src="https://avatars.githubusercontent.com/u/27889599?s=48" width="24" height="24" alt=""></a> [penumbra23](https://github.com/penumbra23)<br><sub>Branimir Malesevic</sub> | **643** | 131 | 4,644 | 5 | +102% | 32 | 45 | 9 <sub>27.3%</sub> | ▁▂▂▂▁▁▂▃▃▄█▅ |
 | 13 | <a href="https://github.com/esensar"><img src="https://avatars.githubusercontent.com/u/2764831?s=48" width="24" height="24" alt=""></a> [esensar](https://github.com/esensar)<br><sub>Ensar Sarajčić</sub> | **625** | 656 | 707 | 4 | -1% | 5 | 67 | 0 | ▃█▃▆▇▄▄▅▇▃▄▅ |
 | 14 | <a href="https://github.com/elvircrn"><img src="https://avatars.githubusercontent.com/u/5296734?s=48" width="24" height="24" alt=""></a> [elvircrn](https://github.com/elvircrn)<br><sub>Elvir Crnčević</sub> | **611** | 643 | 989 | 0 | +45% | 3 | 48 | unclear | ▅▃▃▂▃▄▃█▄▃█▇ |
-| 15 | <a href="https://github.com/Aldin-SXR"><img src="https://avatars.githubusercontent.com/u/24822460?s=48" width="24" height="24" alt=""></a> [Aldin-SXR](https://github.com/Aldin-SXR)<br><sub>Aldin Kovačević</sub> | **579** | 321 | 2,696 | 12 | -10% | 0 | 147 | · | ▁▁▂▂▂▄█▁█▆▅▄ |
+| 15 | <a href="https://github.com/Aldin-SXR"><img src="https://avatars.githubusercontent.com/u/24822460?s=48" width="24" height="24" alt=""></a> [Aldin-SXR](https://github.com/Aldin-SXR)<br><sub>Aldin Kovačević</sub> | **579** | 321 | 2,696 | 12 | -10% | 0 | 147 | 1 <sub>0.3%</sub> | ▁▁▂▂▂▄█▁█▆▅▄ |
 | 16 | <a href="https://github.com/ribice"><img src="https://avatars.githubusercontent.com/u/5403700?s=48" width="24" height="24" alt=""></a> [ribice](https://github.com/ribice)<br><sub>Emir Ribić</sub> | **570** | 87 | 11,324 | 13 | -1% | 0 | 221 | · | ▂▂▂▂▂▄▃▂▅▄██ |
 | 17 | <a href="https://github.com/mirzap"><img src="https://avatars.githubusercontent.com/u/991967?s=48" width="24" height="24" alt=""></a> [mirzap](https://github.com/mirzap)<br><sub>Mirza Pasic</sub> | **547** | 113 | 24,776 | 10 | +4% | 0 | 102 | · | ▁▁▁▁▁▁▂▃▃▅▆█ |
 | 18 | <a href="https://github.com/EnisMulic"><img src="https://avatars.githubusercontent.com/u/17247763?s=48" width="24" height="24" alt=""></a> [EnisMulic](https://github.com/EnisMulic)<br><sub>Enis Mulić</sub> | **543** | 421 | 930 | 4 | +15% | 4 | 40 | · | ▁▄▄▇▅▅▅▃▄▅█▂ |
@@ -188,6 +188,7 @@
 | 5 | <a href="https://github.com/mstijak"><img src="https://avatars.githubusercontent.com/u/433394?s=48" width="24" height="24" alt=""></a> [mstijak](https://github.com/mstijak)<br><sub>Marko Stijak</sub> | **8 <sub>1.7%</sub>** | ▁▂▁▂▂▂▁▄█▅▆▅ |
 | 6 | <a href="https://github.com/AleksaMCode"><img src="https://avatars.githubusercontent.com/u/23129943?s=48" width="24" height="24" alt=""></a> [AleksaMCode](https://github.com/AleksaMCode)<br><sub>Aleksa Majkić</sub> | **2 <sub>0.1%</sub>** | ▄▃▃▃▃▃▃▂▁▂█▇ |
 | 7 | <a href="https://github.com/enisdenjo"><img src="https://avatars.githubusercontent.com/u/11807600?s=48" width="24" height="24" alt=""></a> [enisdenjo](https://github.com/enisdenjo)<br><sub>Denis Badurina</sub> | **1 <sub>0.1%</sub>** | ▂▃▃▅▂▄▃▃▄▄▇█ |
+| 8 | <a href="https://github.com/Aldin-SXR"><img src="https://avatars.githubusercontent.com/u/24822460?s=48" width="24" height="24" alt=""></a> [Aldin-SXR](https://github.com/Aldin-SXR)<br><sub>Aldin Kovačević</sub> | **1 <sub>0.3%</sub>** | ▁▁▂▂▂▄█▁█▆▅▄ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 101 ranked out of 2,666 developers who list Ivory Coast on GitHub. Entry needs about 20 followers. Updated 2026-12-25.
 
-7 of the 14 people checked so far published commits co-authored with Claude in the past year.
+7 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/Yaya12085"><img src="https://avatars.githubusercontent.com/u/63175231?s=48" width="24" height="24" alt=""></a> [Yaya12085](https://github.com/Yaya12085)<br><sub>Yaya Mohamed</sub> | **620** | 283 | 2,056 | 12 | +13% | 5 | 90 | 0 | ▃▅▄▅▅▅▅▅▆▆█▃ |
 | 13 | <a href="https://github.com/elysee15"><img src="https://avatars.githubusercontent.com/u/54010836?s=48" width="24" height="24" alt=""></a> [elysee15](https://github.com/elysee15)<br><sub>Elysee Bleu</sub> | **610** | 228 | 2,205 | 6 | +26% | 0 | 22 | 27 <sub>17%</sub> | ▂▂▃▄▃▄▃▃█▄█▅ |
 | 14 | <a href="https://github.com/juniorbrindou"><img src="https://avatars.githubusercontent.com/u/35270982?s=48" width="24" height="24" alt=""></a> [juniorbrindou](https://github.com/juniorbrindou)<br><sub>Junior Brindou</sub> | **598** | 622 | 7,614 | 5 | +12% | 0 | 21 | 52 <sub>11.4%</sub> | ▁▁▂▂▁▄▂▃▄▇█▄ |
-| 15 | <a href="https://github.com/adrielzimbril"><img src="https://avatars.githubusercontent.com/u/109924237?s=48" width="24" height="24" alt=""></a> [adrielzimbril](https://github.com/adrielzimbril)<br><sub>Adriel Zimbril</sub> | **594** | 3,092 | 7,699 | 0 | -73% | 1 | 27 | · | ▂▂▄█▃▁▂▅▅▁▁▁ |
+| 15 | <a href="https://github.com/adrielzimbril"><img src="https://avatars.githubusercontent.com/u/109924237?s=48" width="24" height="24" alt=""></a> [adrielzimbril](https://github.com/adrielzimbril)<br><sub>Adriel Zimbril</sub> | **594** | 3,092 | 7,699 | 0 | -73% | 1 | 27 | 0 | ▂▂▄█▃▁▂▅▅▁▁▁ |
 | 16 | <a href="https://github.com/agazinakou"><img src="https://avatars.githubusercontent.com/u/22053891?s=48" width="24" height="24" alt=""></a> [agazinakou](https://github.com/agazinakou)<br><sub>Lamine AZINAKOU</sub> | **591** | 124 | 14,432 | 2 | +1% | 0 | 65 | · | ▁▂▁▂▂▂▃▄▄▇█▄ |
 | 17 | <a href="https://github.com/kone-issa"><img src="https://avatars.githubusercontent.com/u/167043658?s=48" width="24" height="24" alt=""></a> [kone-issa](https://github.com/kone-issa)<br><sub>Kone Issa</sub> | **555** | 112 | 2,974 | 52 | +38% | 1 | 22 | · | ▃▂▂▂▂▂▂▃▄▂█▇ |
 | 18 | <a href="https://github.com/soophoo"><img src="https://avatars.githubusercontent.com/u/53824344?s=48" width="24" height="24" alt=""></a> [soophoo](https://github.com/soophoo)<br><sub>Sophonie Bouye</sub> | **533** | 228 | 3,813 | 1 | -14% | 0 | 39 | · | ▁▁▂▄▇█▄▆▆▇▄█ |

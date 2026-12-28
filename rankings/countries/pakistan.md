@@ -2,7 +2,7 @@
 
 250 ranked out of 176,830 developers who list Pakistan on GitHub. Entry needs about 264 followers. Updated 2026-12-28.
 
-9 of the 18 people checked so far published commits co-authored with Claude in the past year.
+10 of the 20 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,8 +19,8 @@
 | 9 | <a href="https://github.com/thecodrr"><img src="https://avatars.githubusercontent.com/u/7473959?s=48" width="24" height="24" alt=""></a> [thecodrr](https://github.com/thecodrr)<br><sub>Abdullah Atta</sub> | **821** | 1,118 | 6,749 | 6 | +320% | 269 | 384 | 7 <sub>0.4%</sub> | ▁▁▁▁▁▁▁▁▁▂█▆ |
 | 10 | <a href="https://github.com/farhanashrafdev"><img src="https://avatars.githubusercontent.com/u/53370109?s=48" width="24" height="24" alt=""></a> [farhanashrafdev](https://github.com/farhanashrafdev)<br><sub>Farhan Ashraf</sub> | **802** | 544 | 5,744 | 7 | -20% | 14 | 2,335 | 0 | ▂██▂▂▂▂▁▂▁▁▁ |
 | 11 | <a href="https://github.com/syed-ghufran-hassan"><img src="https://avatars.githubusercontent.com/u/20126545?s=48" width="24" height="24" alt=""></a> [syed-ghufran-hassan](https://github.com/syed-ghufran-hassan)<br><sub>Syed Ghufran Hassan</sub> | **801** | 1,368 | 2,239 | 1 | -59% | 11 | 1,439 | 0 | ▃▇▂▃▂▃▄▃█▂▃▂ |
-| 12 | <a href="https://github.com/mubaidr"><img src="https://avatars.githubusercontent.com/u/2222702?s=48" width="24" height="24" alt=""></a> [mubaidr](https://github.com/mubaidr)<br><sub>Muhammad Ubaid Raza</sub> | **785** | 1,613 | 7,792 | 79 | -5% | 0 | 490 | · | ▃▅▃▃▅▆▄▅▇▅█▅ |
-| 13 | <a href="https://github.com/mashhoodr"><img src="https://avatars.githubusercontent.com/u/890800?s=48" width="24" height="24" alt=""></a> [mashhoodr](https://github.com/mashhoodr)<br><sub>Mashhood Rastgar</sub> | **779** | 1,393 | 9,557 | 49 | +17% | 0 | 454 | · | ▁▃▅▃▂▂▃▃▄██▄ |
+| 12 | <a href="https://github.com/mubaidr"><img src="https://avatars.githubusercontent.com/u/2222702?s=48" width="24" height="24" alt=""></a> [mubaidr](https://github.com/mubaidr)<br><sub>Muhammad Ubaid Raza</sub> | **785** | 1,613 | 7,792 | 79 | -5% | 0 | 490 | 0 | ▃▅▃▃▅▆▄▅▇▅█▅ |
+| 13 | <a href="https://github.com/mashhoodr"><img src="https://avatars.githubusercontent.com/u/890800?s=48" width="24" height="24" alt=""></a> [mashhoodr](https://github.com/mashhoodr)<br><sub>Mashhood Rastgar</sub> | **779** | 1,393 | 9,557 | 49 | +17% | 0 | 454 | 845 <sub>72.3%</sub> | ▁▃▅▃▂▂▃▃▄██▄ |
 | 14 | <a href="https://github.com/RizwanMunawar"><img src="https://avatars.githubusercontent.com/u/62513924?s=48" width="24" height="24" alt=""></a> [RizwanMunawar](https://github.com/RizwanMunawar)<br><sub>Muhammad Rizwan Munawar</sub> | **775** | 399 | 1,092 | 5 | -23% | 1 | 1,119 | unclear | ▂▃▃▃▂▅▇█▇▅▇▅ |
 | 15 | <a href="https://github.com/faisal0rakzai"><img src="https://avatars.githubusercontent.com/u/176455968?s=48" width="24" height="24" alt=""></a> [faisal0rakzai](https://github.com/faisal0rakzai)<br><sub>Faisal Orakzai</sub> | **760** | 5,025 | 5,192 | 14 | -55% | 0 | 691 | 0 | ▁▁▁▁▄█▂▂▁▁▁▁ |
 | 16 | <a href="https://github.com/Rubix982"><img src="https://avatars.githubusercontent.com/u/41635766?s=48" width="24" height="24" alt=""></a> [Rubix982](https://github.com/Rubix982)<br><sub>Saif Ul Islam</sub> | **758** | 3,200 | 8,180 | 93 | +10% | 8 | 470 | · | ▁▁▁▂▁▂▃▄▃▆█▆ |
@@ -331,12 +331,13 @@
 
 | # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/osamaayub"><img src="https://avatars.githubusercontent.com/u/77015981?s=48" width="24" height="24" alt=""></a> [osamaayub](https://github.com/osamaayub)<br><sub>Osama Ayub</sub> | **164 <sub>10.1%</sub>** | ▃▂▂▃▃▂▂▂▃▅█▃ |
-| 2 | <a href="https://github.com/AsharibAli"><img src="https://avatars.githubusercontent.com/u/102221198?s=48" width="24" height="24" alt=""></a> [AsharibAli](https://github.com/AsharibAli)<br><sub>Asharib Ali</sub> | **67 <sub>16.5%</sub>** | ▂▂▁▃▂▂▂▂▂▃▂█ |
-| 3 | <a href="https://github.com/AhmadHassan-BTed"><img src="https://avatars.githubusercontent.com/u/123323526?s=48" width="24" height="24" alt=""></a> [AhmadHassan-BTed](https://github.com/AhmadHassan-BTed)<br><sub>Ahmad Hassan &#40;B-Ted&#41;</sub> | **46 <sub>1.9%</sub>** | ▁▁▁▁▂▃▄▂▃█▅▅ |
-| 4 | <a href="https://github.com/evildevill"><img src="https://avatars.githubusercontent.com/u/66058079?s=48" width="24" height="24" alt=""></a> [evildevill](https://github.com/evildevill)<br><sub>Waseem Akram</sub> | **15 <sub>4.3%</sub>** | ▂▂▂▂▁▂▂▂▃█▂▅ |
-| 5 | <a href="https://github.com/ammarahm-ed"><img src="https://avatars.githubusercontent.com/u/40239442?s=48" width="24" height="24" alt=""></a> [ammarahm-ed](https://github.com/ammarahm-ed)<br><sub>Ammar Ahmed</sub> | **11 <sub>0.2%</sub>** | ▂▂▂▂▂▂▂▂▄▇█▇ |
-| 6 | <a href="https://github.com/thecodrr"><img src="https://avatars.githubusercontent.com/u/7473959?s=48" width="24" height="24" alt=""></a> [thecodrr](https://github.com/thecodrr)<br><sub>Abdullah Atta</sub> | **7 <sub>0.4%</sub>** | ▁▁▁▁▁▁▁▁▁▂█▆ |
+| 1 | <a href="https://github.com/mashhoodr"><img src="https://avatars.githubusercontent.com/u/890800?s=48" width="24" height="24" alt=""></a> [mashhoodr](https://github.com/mashhoodr)<br><sub>Mashhood Rastgar</sub> | **845 <sub>72.3%</sub>** | ▁▃▅▃▂▂▃▃▄██▄ |
+| 2 | <a href="https://github.com/osamaayub"><img src="https://avatars.githubusercontent.com/u/77015981?s=48" width="24" height="24" alt=""></a> [osamaayub](https://github.com/osamaayub)<br><sub>Osama Ayub</sub> | **164 <sub>10.1%</sub>** | ▃▂▂▃▃▂▂▂▃▅█▃ |
+| 3 | <a href="https://github.com/AsharibAli"><img src="https://avatars.githubusercontent.com/u/102221198?s=48" width="24" height="24" alt=""></a> [AsharibAli](https://github.com/AsharibAli)<br><sub>Asharib Ali</sub> | **67 <sub>16.5%</sub>** | ▂▂▁▃▂▂▂▂▂▃▂█ |
+| 4 | <a href="https://github.com/AhmadHassan-BTed"><img src="https://avatars.githubusercontent.com/u/123323526?s=48" width="24" height="24" alt=""></a> [AhmadHassan-BTed](https://github.com/AhmadHassan-BTed)<br><sub>Ahmad Hassan &#40;B-Ted&#41;</sub> | **46 <sub>1.9%</sub>** | ▁▁▁▁▂▃▄▂▃█▅▅ |
+| 5 | <a href="https://github.com/evildevill"><img src="https://avatars.githubusercontent.com/u/66058079?s=48" width="24" height="24" alt=""></a> [evildevill](https://github.com/evildevill)<br><sub>Waseem Akram</sub> | **15 <sub>4.3%</sub>** | ▂▂▂▂▁▂▂▂▃█▂▅ |
+| 6 | <a href="https://github.com/ammarahm-ed"><img src="https://avatars.githubusercontent.com/u/40239442?s=48" width="24" height="24" alt=""></a> [ammarahm-ed](https://github.com/ammarahm-ed)<br><sub>Ammar Ahmed</sub> | **11 <sub>0.2%</sub>** | ▂▂▂▂▂▂▂▂▄▇█▇ |
+| 7 | <a href="https://github.com/thecodrr"><img src="https://avatars.githubusercontent.com/u/7473959?s=48" width="24" height="24" alt=""></a> [thecodrr](https://github.com/thecodrr)<br><sub>Abdullah Atta</sub> | **7 <sub>0.4%</sub>** | ▁▁▁▁▁▁▁▁▁▂█▆ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 250 ranked out of 586,686 developers who list Brazil on GitHub. Entry needs about 1,000 followers. Updated 2026-12-28.
 
-21 of the 21 people checked so far published commits co-authored with Claude in the past year.
+22 of the 22 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/RafaelGSS"><img src="https://avatars.githubusercontent.com/u/26234614?s=48" width="24" height="24" alt=""></a> [RafaelGSS](https://github.com/RafaelGSS)<br><sub>Rafael Gonzaga</sub> | **842** | 1,024 | 9,694 | 176 | +5% | 431 | 1,631 | 2 <sub>0.2%</sub> | ▂▂▂▂▂▂▂▄█▇▅▄ |
 | 13 | <a href="https://github.com/cassiobotaro"><img src="https://avatars.githubusercontent.com/u/3127847?s=48" width="24" height="24" alt=""></a> [cassiobotaro](https://github.com/cassiobotaro)<br><sub>Cássio Botaro</sub> | **841** | 4,152 | 4,488 | 1 | +16% | 10 | 1,206 | 2,281 <sub>62.3%</sub> | ▁▂▂▅█▅▄▄▄▅▆▃ |
 | 14 | <a href="https://github.com/suissa"><img src="https://avatars.githubusercontent.com/u/75607?s=48" width="24" height="24" alt=""></a> [suissa](https://github.com/suissa)<br><sub>suissAI</sub> | **828** | 7,223 | 14,457 | 6 | +40% | 2 | 2,558 | 4 <sub>0.1%</sub> | ▂▂▂▂▂▂▁▂▇▆▄█ |
-| 15 | <a href="https://github.com/racerxdl"><img src="https://avatars.githubusercontent.com/u/578310?s=48" width="24" height="24" alt=""></a> [racerxdl](https://github.com/racerxdl)<br><sub>Lucas Teske</sub> | **824** | 1,074 | 3,185 | 8 | +53% | 122 | 1,075 | · | ▂▂▂▄▄▅▃▂▂▃██ |
+| 15 | <a href="https://github.com/racerxdl"><img src="https://avatars.githubusercontent.com/u/578310?s=48" width="24" height="24" alt=""></a> [racerxdl](https://github.com/racerxdl)<br><sub>Lucas Teske</sub> | **824** | 1,074 | 3,185 | 8 | +53% | 122 | 1,075 | 8 <sub>1.2%</sub> | ▂▂▂▄▄▅▃▂▂▃██ |
 | 16 | <a href="https://github.com/lucianodiisouza"><img src="https://avatars.githubusercontent.com/u/10830068?s=48" width="24" height="24" alt=""></a> [lucianodiisouza](https://github.com/lucianodiisouza)<br><sub>Luciano dii Souza</sub> | **821** | 3,573 | 17,172 | 1 | 0% | 7 | 1,077 | · | ▁▂▁▁▁▄▂▃█▇▅▄ |
 | 17 | <a href="https://github.com/argentinaluiz"><img src="https://avatars.githubusercontent.com/u/4926329?s=48" width="24" height="24" alt=""></a> [argentinaluiz](https://github.com/argentinaluiz)<br><sub>Luiz Carlos</sub> | **820** | 1,918 | 3,205 | 365+ | +40% | 5 | 2,617 | 1,739 <sub>55.6%</sub> | ▁▂▂▂▂▂▂▃▃▆█▂ |
 | 18 | <a href="https://github.com/ErickWendel"><img src="https://avatars.githubusercontent.com/u/8060102?s=48" width="24" height="24" alt=""></a> [ErickWendel](https://github.com/ErickWendel)<br><sub>Erick Wendel</sub> | **813** | 1,226 | 2,241 | 2 | +77% | 46 | 11,428 | 250 <sub>21.9%</sub> | ▂▅▂▂▂▆▄▂▂▄▇█ |
@@ -343,10 +343,11 @@
 | 10 | <a href="https://github.com/birobirobiro"><img src="https://avatars.githubusercontent.com/u/22185823?s=48" width="24" height="24" alt=""></a> [birobirobiro](https://github.com/birobirobiro)<br><sub>João Inácio Neto</sub> | **62 <sub>13.5%</sub>** | ▃▅▄▆▇▆▃▅█▄▅▃ |
 | 11 | <a href="https://github.com/avelino"><img src="https://avatars.githubusercontent.com/u/31996?s=48" width="24" height="24" alt=""></a> [avelino](https://github.com/avelino)<br><sub>Avelino</sub> | **24 <sub>1.2%</sub>** | ▃▃▃▃▃▃▃▄▃▆█▆ |
 | 12 | <a href="https://github.com/caarlos0"><img src="https://avatars.githubusercontent.com/u/245435?s=48" width="24" height="24" alt=""></a> [caarlos0](https://github.com/caarlos0)<br><sub>Carlos Alexandro Becker</sub> | **10 <sub>0.1%</sub>** | ▂▃▂▃▂▃▂▃▅▃█▄ |
-| 13 | <a href="https://github.com/suissa"><img src="https://avatars.githubusercontent.com/u/75607?s=48" width="24" height="24" alt=""></a> [suissa](https://github.com/suissa)<br><sub>suissAI</sub> | **4 <sub>0.1%</sub>** | ▂▂▂▂▂▂▁▂▇▆▄█ |
-| 14 | <a href="https://github.com/RafaelGSS"><img src="https://avatars.githubusercontent.com/u/26234614?s=48" width="24" height="24" alt=""></a> [RafaelGSS](https://github.com/RafaelGSS)<br><sub>Rafael Gonzaga</sub> | **2 <sub>0.2%</sub>** | ▂▂▂▂▂▂▂▄█▇▅▄ |
-| 15 | <a href="https://github.com/insidegui"><img src="https://avatars.githubusercontent.com/u/67184?s=48" width="24" height="24" alt=""></a> [insidegui](https://github.com/insidegui)<br><sub>Guilherme Rambo</sub> | **1 <sub>0.2%</sub>** | ▃▅▃▇▅▆▆█▆▅█▅ |
-| 16 | <a href="https://github.com/giggio"><img src="https://avatars.githubusercontent.com/u/334958?s=48" width="24" height="24" alt=""></a> [giggio](https://github.com/giggio)<br><sub>Giovanni Bassi</sub> | **1 <sub>0.1%</sub>** | █▄▂▂▂▂▂▂▃▂▂▂ |
+| 13 | <a href="https://github.com/racerxdl"><img src="https://avatars.githubusercontent.com/u/578310?s=48" width="24" height="24" alt=""></a> [racerxdl](https://github.com/racerxdl)<br><sub>Lucas Teske</sub> | **8 <sub>1.2%</sub>** | ▂▂▂▄▄▅▃▂▂▃██ |
+| 14 | <a href="https://github.com/suissa"><img src="https://avatars.githubusercontent.com/u/75607?s=48" width="24" height="24" alt=""></a> [suissa](https://github.com/suissa)<br><sub>suissAI</sub> | **4 <sub>0.1%</sub>** | ▂▂▂▂▂▂▁▂▇▆▄█ |
+| 15 | <a href="https://github.com/RafaelGSS"><img src="https://avatars.githubusercontent.com/u/26234614?s=48" width="24" height="24" alt=""></a> [RafaelGSS](https://github.com/RafaelGSS)<br><sub>Rafael Gonzaga</sub> | **2 <sub>0.2%</sub>** | ▂▂▂▂▂▂▂▄█▇▅▄ |
+| 16 | <a href="https://github.com/insidegui"><img src="https://avatars.githubusercontent.com/u/67184?s=48" width="24" height="24" alt=""></a> [insidegui](https://github.com/insidegui)<br><sub>Guilherme Rambo</sub> | **1 <sub>0.2%</sub>** | ▃▅▃▇▅▆▆█▆▅█▅ |
+| 17 | <a href="https://github.com/giggio"><img src="https://avatars.githubusercontent.com/u/334958?s=48" width="24" height="24" alt=""></a> [giggio](https://github.com/giggio)<br><sub>Giovanni Bassi</sub> | **1 <sub>0.1%</sub>** | █▄▂▂▂▂▂▂▃▂▂▂ |
 
 </details>
 

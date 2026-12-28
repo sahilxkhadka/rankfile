@@ -2,7 +2,7 @@
 
 99 ranked out of 83,396 developers who list Colombia on GitHub. Entry needs about 194 followers. Updated 2026-12-25.
 
-9 of the 14 people checked so far published commits co-authored with Claude in the past year.
+9 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/DiegoRBaquero"><img src="https://avatars.githubusercontent.com/u/2006839?s=48" width="24" height="24" alt=""></a> [DiegoRBaquero](https://github.com/DiegoRBaquero)<br><sub>Diego Rodríguez Baquero</sub> | **714** | 289 | 1,939 | 0 | +41% | 220 | 515 | 0 | ▃▅▆█▄▆▃▃▃▃▅▅ |
 | 13 | <a href="https://github.com/gndx"><img src="https://avatars.githubusercontent.com/u/10554486?s=48" width="24" height="24" alt=""></a> [gndx](https://github.com/gndx)<br><sub>Oscar Barajas Tavares</sub> | **703** | 186 | 6,302 | 26 | +16% | 1 | 3,270 | 5 <sub>2.3%</sub> | ▁▂▂▃▂▃▂▄▇▆█▆ |
 | 14 | <a href="https://github.com/lporras"><img src="https://avatars.githubusercontent.com/u/232293?s=48" width="24" height="24" alt=""></a> [lporras](https://github.com/lporras)<br><sub>Luis Alfredo Porras Páez</sub> | **689** | 535 | 2,004 | 2 | -33% | 0 | 205 | 15 <sub>3.2%</sub> | ▃▃▂▄▃▂▂▂█▃▂▂ |
-| 15 | <a href="https://github.com/NietoDeveloper"><img src="https://avatars.githubusercontent.com/u/135185791?s=48" width="24" height="24" alt=""></a> [NietoDeveloper](https://github.com/NietoDeveloper)<br><sub>Manuel Nieto</sub> | **678** | 19,737 | 28,078 | 208 | 0% | 0 | 503 | · | ▄▃▃▃▃▃▃▄▃▃█▅ |
+| 15 | <a href="https://github.com/NietoDeveloper"><img src="https://avatars.githubusercontent.com/u/135185791?s=48" width="24" height="24" alt=""></a> [NietoDeveloper](https://github.com/NietoDeveloper)<br><sub>Manuel Nieto</sub> | **678** | 19,737 | 28,078 | 208 | 0% | 0 | 503 | 0 | ▄▃▃▃▃▃▃▄▃▃█▅ |
 | 16 | <a href="https://github.com/Quoriss"><img src="https://avatars.githubusercontent.com/u/209478815?s=48" width="24" height="24" alt=""></a> [Quoriss](https://github.com/Quoriss) | **663** | 717 | 717 | 1 | -29% | 0 | 1,161 | · | ▁▁▁▁▁█▂▁▁▁▁▁ |
 | 17 | <a href="https://github.com/MauricioRobayo"><img src="https://avatars.githubusercontent.com/u/2121481?s=48" width="24" height="24" alt=""></a> [MauricioRobayo](https://github.com/MauricioRobayo)<br><sub>Mauricio Robayo</sub> | **651** | 191 | 6,849 | 110 | +6% | 2 | 200 | · | ▂▂▁▁▁▁▃▃▄▄▇█ |
 | 18 | <a href="https://github.com/HectorPulido"><img src="https://avatars.githubusercontent.com/u/30538313?s=48" width="24" height="24" alt=""></a> [HectorPulido](https://github.com/HectorPulido)<br><sub>Hector Pulido</sub> | **637** | 459 | 2,574 | 2 | -4% | 0 | 424 | · | ▁▁▂▂▂▁▄▃█▃▃▂ |

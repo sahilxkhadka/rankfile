@@ -2,7 +2,7 @@
 
 99 ranked out of 83,164 developers who list Egypt on GitHub. Entry needs about 383 followers. Updated 2026-12-25.
 
-7 of the 14 people checked so far published commits co-authored with Claude in the past year.
+7 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/m-abdelwahab"><img src="https://avatars.githubusercontent.com/u/27310414?s=48" width="24" height="24" alt=""></a> [m-abdelwahab](https://github.com/m-abdelwahab)<br><sub>Mahmoud Abdelwahab</sub> | **705** | 316 | 1,986 | 1 | -1% | 14 | 403 | 39 <sub>19.2%</sub> | ▂▂▂▂▃▅▆▇▆▂█▇ |
 | 13 | <a href="https://github.com/SoftEng-Islam"><img src="https://avatars.githubusercontent.com/u/142545372?s=48" width="24" height="24" alt=""></a> [SoftEng-Islam](https://github.com/SoftEng-Islam)<br><sub>Islam Ahmed</sub> | **696** | 1,983 | 2,148 | 8 | -41% | 0 | 485 | 0 | ▄█▅▃▄▃▂▂▇▁▂▃ |
 | 14 | <a href="https://github.com/noorgx"><img src="https://avatars.githubusercontent.com/u/61813444?s=48" width="24" height="24" alt=""></a> [noorgx](https://github.com/noorgx)<br><sub>Noor Zakaria</sub> | **691** | 2,908 | 11,672 | 20 | +19% | 0 | 1,977 | 40 <sub>2.8%</sub> | ▁▁▁▂▂▁▂▂▃▂▃█ |
-| 15 | <a href="https://github.com/bakrianoo"><img src="https://avatars.githubusercontent.com/u/14326057?s=48" width="24" height="24" alt=""></a> [bakrianoo](https://github.com/bakrianoo)<br><sub>Abu Bakr Soliman</sub> | **682** | 269 | 1,996 | 2 | +14% | 0 | 1,231 | · | ▅█▃▅▅▅▄▄▃▃▄▅ |
+| 15 | <a href="https://github.com/bakrianoo"><img src="https://avatars.githubusercontent.com/u/14326057?s=48" width="24" height="24" alt=""></a> [bakrianoo](https://github.com/bakrianoo)<br><sub>Abu Bakr Soliman</sub> | **682** | 269 | 1,996 | 2 | +14% | 0 | 1,231 | 0 | ▅█▃▅▅▅▄▄▃▃▄▅ |
 | 16 | <a href="https://github.com/Mo7ammedd"><img src="https://avatars.githubusercontent.com/u/128194288?s=48" width="24" height="24" alt=""></a> [Mo7ammedd](https://github.com/Mo7ammedd)<br><sub>Mohammed Mostafa </sub> | **670** | 280 | 2,156 | 6 | +2% | 1 | 423 | · | ▄▆██▄▃▄▃▆▂▄▆ |
 | 17 | <a href="https://github.com/helghareeb"><img src="https://avatars.githubusercontent.com/u/1383487?s=48" width="24" height="24" alt=""></a> [helghareeb](https://github.com/helghareeb)<br><sub>Haitham El-Ghareeb</sub> | **660** | 711 | 23,729 | 14 | 0% | 4 | 628 | · | ▁▁▁▁▂▂▂▃▄▅█▇ |
 | 18 | <a href="https://github.com/dodyg"><img src="https://avatars.githubusercontent.com/u/1761249?s=48" width="24" height="24" alt=""></a> [dodyg](https://github.com/dodyg)<br><sub>Dody Gunawinata</sub> | **645** | 1,706 | 1,706 | 3 | +83% | 0 | 1,237 | · | ▁▂▂▄▁▁▁▂▄▁██ |

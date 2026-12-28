@@ -2,7 +2,7 @@
 
 100 ranked out of 44,261 developers who list Denmark on GitHub. Entry needs about 331 followers. Updated 2026-12-25.
 
-8 of the 14 people checked so far published commits co-authored with Claude in the past year.
+9 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/FrederikBolding"><img src="https://avatars.githubusercontent.com/u/1561200?s=48" width="24" height="24" alt=""></a> [FrederikBolding](https://github.com/FrederikBolding)<br><sub>Frederik Bolding</sub> | **857** | 2,193 | 2,382 | 0 | +43% | 947 | 483 | 0 | ▃▆▄▆▅▆▅▄▅▅█▅ |
 | 13 | <a href="https://github.com/maxandersen"><img src="https://avatars.githubusercontent.com/u/54129?s=48" width="24" height="24" alt=""></a> [maxandersen](https://github.com/maxandersen)<br><sub>Max Rydahl Andersen</sub> | **853** | 3,599 | 3,599 | 106 | +20% | 402 | 430 | 52 <sub>2.3%</sub> | ▅▇▂▆▆▆▆▄▅▅██ |
 | 14 | <a href="https://github.com/LayZeeDK"><img src="https://avatars.githubusercontent.com/u/6364586?s=48" width="24" height="24" alt=""></a> [LayZeeDK](https://github.com/LayZeeDK)<br><sub>Lars Gyrup Brink Nielsen</sub> | **848** | 27,173 | 32,062 | 0 | 0% | 15 | 553 | 110 <sub>0.5%</sub> | ▁▁▂▂▁▂▃▅▁▂█▄ |
-| 15 | <a href="https://github.com/watson"><img src="https://avatars.githubusercontent.com/u/10602?s=48" width="24" height="24" alt=""></a> [watson](https://github.com/watson)<br><sub>Thomas Watson</sub> | **847** | 1,682 | 2,334 | 0 | +302% | 121 | 1,977 | · | ▂▄▄▂▃▄▁▁▆█▃▃ |
+| 15 | <a href="https://github.com/watson"><img src="https://avatars.githubusercontent.com/u/10602?s=48" width="24" height="24" alt=""></a> [watson](https://github.com/watson)<br><sub>Thomas Watson</sub> | **847** | 1,682 | 2,334 | 0 | +302% | 121 | 1,977 | 383 <sub>38.5%</sub> | ▂▄▄▂▃▄▁▁▆█▃▃ |
 | 16 | <a href="https://github.com/Darksonn"><img src="https://avatars.githubusercontent.com/u/928074?s=48" width="24" height="24" alt=""></a> [Darksonn](https://github.com/Darksonn)<br><sub>Alice Ryhl</sub> | **844** | 1,172 | 1,174 | 11 | +62% | 619 | 2,769 | · | ▃▃▂▄▃▃▄▃▅█▄▆ |
 | 17 | <a href="https://github.com/mikker"><img src="https://avatars.githubusercontent.com/u/2819?s=48" width="24" height="24" alt=""></a> [mikker](https://github.com/mikker)<br><sub>Mikkel Malmberg</sub> | **835** | 4,430 | 10,262 | 27 | +6% | 16 | 973 | · | ▂▂▂▂▂▂▂▄▃▃██ |
 | 18 | <a href="https://github.com/AJenbo"><img src="https://avatars.githubusercontent.com/u/204594?s=48" width="24" height="24" alt=""></a> [AJenbo](https://github.com/AJenbo)<br><sub>Anders Jenbo</sub> | **834** | 5,455 | 5,455 | 3 | +10% | 222 | 405 | · | ▂▃▄▅▇█▅▆▄▅▅█ |
@@ -182,13 +182,14 @@
 | # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/davsclaus"><img src="https://avatars.githubusercontent.com/u/477100?s=48" width="24" height="24" alt=""></a> [davsclaus](https://github.com/davsclaus)<br><sub>Claus Ibsen</sub> | **4,503 <sub>52.3%</sub>** | ▂▂▂▁▂▃▃▂▃▅█▅ |
-| 2 | <a href="https://github.com/larshp"><img src="https://avatars.githubusercontent.com/u/5888506?s=48" width="24" height="24" alt=""></a> [larshp](https://github.com/larshp)<br><sub>Lars Hvam</sub> | **169 <sub>7.2%</sub>** | ▂▃▃▅▄▃▄▃▄▅▇█ |
-| 3 | <a href="https://github.com/LayZeeDK"><img src="https://avatars.githubusercontent.com/u/6364586?s=48" width="24" height="24" alt=""></a> [LayZeeDK](https://github.com/LayZeeDK)<br><sub>Lars Gyrup Brink Nielsen</sub> | **110 <sub>0.5%</sub>** | ▁▁▂▂▁▂▃▅▁▂█▄ |
-| 4 | <a href="https://github.com/Daniele-Cangi"><img src="https://avatars.githubusercontent.com/u/217463740?s=48" width="24" height="24" alt=""></a> [Daniele-Cangi](https://github.com/Daniele-Cangi)<br><sub>DaC</sub> | **68 <sub>1.6%</sub>** | ▁▁▂▁▂▄▂▆▅▇▄█ |
-| 5 | <a href="https://github.com/maxandersen"><img src="https://avatars.githubusercontent.com/u/54129?s=48" width="24" height="24" alt=""></a> [maxandersen](https://github.com/maxandersen)<br><sub>Max Rydahl Andersen</sub> | **52 <sub>2.3%</sub>** | ▅▇▂▆▆▆▆▄▅▅██ |
-| 6 | <a href="https://github.com/davidpdrsn"><img src="https://avatars.githubusercontent.com/u/718941?s=48" width="24" height="24" alt=""></a> [davidpdrsn](https://github.com/davidpdrsn)<br><sub>David Pedersen</sub> | **38 <sub>0.6%</sub>** | ▁▂▂▂▁▁▁▁▂▃▅█ |
-| 7 | <a href="https://github.com/klauspost"><img src="https://avatars.githubusercontent.com/u/5663952?s=48" width="24" height="24" alt=""></a> [klauspost](https://github.com/klauspost)<br><sub>Klaus Post</sub> | **38 <sub>3.5%</sub>** | ▃▃▃▄▄▃▄▃▄▅█▆ |
-| 8 | <a href="https://github.com/ErikEJ"><img src="https://avatars.githubusercontent.com/u/4169187?s=48" width="24" height="24" alt=""></a> [ErikEJ](https://github.com/ErikEJ)<br><sub>Erik Ejlskov Jensen</sub> | **3 <sub>0.5%</sub>** | ▃▄▃█▅▅▃▃▃▃▅▄ |
+| 2 | <a href="https://github.com/watson"><img src="https://avatars.githubusercontent.com/u/10602?s=48" width="24" height="24" alt=""></a> [watson](https://github.com/watson)<br><sub>Thomas Watson</sub> | **383 <sub>38.5%</sub>** | ▂▄▄▂▃▄▁▁▆█▃▃ |
+| 3 | <a href="https://github.com/larshp"><img src="https://avatars.githubusercontent.com/u/5888506?s=48" width="24" height="24" alt=""></a> [larshp](https://github.com/larshp)<br><sub>Lars Hvam</sub> | **169 <sub>7.2%</sub>** | ▂▃▃▅▄▃▄▃▄▅▇█ |
+| 4 | <a href="https://github.com/LayZeeDK"><img src="https://avatars.githubusercontent.com/u/6364586?s=48" width="24" height="24" alt=""></a> [LayZeeDK](https://github.com/LayZeeDK)<br><sub>Lars Gyrup Brink Nielsen</sub> | **110 <sub>0.5%</sub>** | ▁▁▂▂▁▂▃▅▁▂█▄ |
+| 5 | <a href="https://github.com/Daniele-Cangi"><img src="https://avatars.githubusercontent.com/u/217463740?s=48" width="24" height="24" alt=""></a> [Daniele-Cangi](https://github.com/Daniele-Cangi)<br><sub>DaC</sub> | **68 <sub>1.6%</sub>** | ▁▁▂▁▂▄▂▆▅▇▄█ |
+| 6 | <a href="https://github.com/maxandersen"><img src="https://avatars.githubusercontent.com/u/54129?s=48" width="24" height="24" alt=""></a> [maxandersen](https://github.com/maxandersen)<br><sub>Max Rydahl Andersen</sub> | **52 <sub>2.3%</sub>** | ▅▇▂▆▆▆▆▄▅▅██ |
+| 7 | <a href="https://github.com/davidpdrsn"><img src="https://avatars.githubusercontent.com/u/718941?s=48" width="24" height="24" alt=""></a> [davidpdrsn](https://github.com/davidpdrsn)<br><sub>David Pedersen</sub> | **38 <sub>0.6%</sub>** | ▁▂▂▂▁▁▁▁▂▃▅█ |
+| 8 | <a href="https://github.com/klauspost"><img src="https://avatars.githubusercontent.com/u/5663952?s=48" width="24" height="24" alt=""></a> [klauspost](https://github.com/klauspost)<br><sub>Klaus Post</sub> | **38 <sub>3.5%</sub>** | ▃▃▃▄▄▃▄▃▄▅█▆ |
+| 9 | <a href="https://github.com/ErikEJ"><img src="https://avatars.githubusercontent.com/u/4169187?s=48" width="24" height="24" alt=""></a> [ErikEJ](https://github.com/ErikEJ)<br><sub>Erik Ejlskov Jensen</sub> | **3 <sub>0.5%</sub>** | ▃▄▃█▅▅▃▃▃▃▅▄ |
 
 </details>
 

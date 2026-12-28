@@ -2,7 +2,7 @@
 
 100 ranked out of 3,799 developers who list Zambia on GitHub. Entry needs about 42 followers. Updated 2026-12-25.
 
-6 of the 13 people checked so far published commits co-authored with Claude in the past year.
+6 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/AaronMk44"><img src="https://avatars.githubusercontent.com/u/77462566?s=48" width="24" height="24" alt=""></a> [AaronMk44](https://github.com/AaronMk44)<br><sub>Aaron Mkandawire</sub> | **538** | 486 | 6,598 | 0 | +50% | 0 | 51 | 0 | ▁▂▂▂▂▄▂▁▄▃█▄ |
 | 12 | <a href="https://github.com/kondwani0099"><img src="https://avatars.githubusercontent.com/u/101860589?s=48" width="24" height="24" alt=""></a> [kondwani0099](https://github.com/kondwani0099)<br><sub>Kondwani Nyirenda</sub> | **526** | 77 | 2,833 | 10 | +148% | 0 | 61 | 0 | ▂▂▂▃▂▃▂▃▄▄▆█ |
 | 13 | <a href="https://github.com/chandachewe10"><img src="https://avatars.githubusercontent.com/u/82529756?s=48" width="24" height="24" alt=""></a> [chandachewe10](https://github.com/chandachewe10)<br><sub>Chanda Chewe</sub> | **525** | 394 | 715 | 0 | -55% | 0 | 74 | 0 | ▆▆▄▁▁█▇▄▄▂▂▃ |
-| 14 | <a href="https://github.com/madlabs-ally"><img src="https://avatars.githubusercontent.com/u/55710867?s=48" width="24" height="24" alt=""></a> [madlabs-ally](https://github.com/madlabs-ally)<br><sub>Madalitso Simbeye</sub> | **522** | 58 | 1,251 | 2 | +115% | 0 | 44 | · | █▄▃▅▆▆▄▂▃▅█▇ |
+| 14 | <a href="https://github.com/madlabs-ally"><img src="https://avatars.githubusercontent.com/u/55710867?s=48" width="24" height="24" alt=""></a> [madlabs-ally](https://github.com/madlabs-ally)<br><sub>Madalitso Simbeye</sub> | **522** | 58 | 1,251 | 2 | +115% | 0 | 44 | 0 | █▄▃▅▆▆▄▂▃▅█▇ |
 | 15 | <a href="https://github.com/Chizzoz"><img src="https://avatars.githubusercontent.com/u/17289498?s=48" width="24" height="24" alt=""></a> [Chizzoz](https://github.com/Chizzoz)<br><sub>Chizzo Cheese</sub> | **512** | 153 | 2,287 | 0 | -18% | 0 | 64 | · | ▄▂▁▂▇█▇█▇▆▄▄ |
 | 16 | <a href="https://github.com/pumulo-mufalali"><img src="https://avatars.githubusercontent.com/u/110940686?s=48" width="24" height="24" alt=""></a> [pumulo-mufalali](https://github.com/pumulo-mufalali)<br><sub>Pumulo Mufalali</sub> | **512** | 352 | 3,701 | 1 | +65% | 0 | 45 | · | ▂▄█▇▇█▃▂▃▅█▄ |
 | 17 | <a href="https://github.com/swengineermwi"><img src="https://avatars.githubusercontent.com/u/40128242?s=48" width="24" height="24" alt=""></a> [swengineermwi](https://github.com/swengineermwi)<br><sub>Mwila B.K.</sub> | **507** | 106 | 1,121 | 0 | -23% | 0 | 120 | · | ▃▃▁▄▄▄██▄█▃▄ |

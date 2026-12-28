@@ -2,7 +2,7 @@
 
 250 ranked out of 148,553 developers who list Japan on GitHub. Entry needs about 678 followers. Updated 2026-12-28.
 
-18 of the 18 people checked so far published commits co-authored with Claude in the past year.
+19 of the 19 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/k1LoW"><img src="https://avatars.githubusercontent.com/u/57114?s=48" width="24" height="24" alt=""></a> [k1LoW](https://github.com/k1LoW)<br><sub>Ken’ichiro Oyama</sub> | **926** | 9,629 | 9,629 | 22 | +12% | 358 | 759 | 1 | ▂▃▅▅▃▄▃▂▆█▃▄ |
 | 13 | <a href="https://github.com/matz"><img src="https://avatars.githubusercontent.com/u/30733?s=48" width="24" height="24" alt=""></a> [matz](https://github.com/matz)<br><sub>Yukihiro "Matz" Matsumoto</sub> | **924** | 28,255 | 28,259 | 365+ | 0% | 11 | 10,784 | 10,468 <sub>36.7%</sub> | ▁▁▁▁▂▂▂▂▄▅▅█ |
 | 14 | <a href="https://github.com/azu"><img src="https://avatars.githubusercontent.com/u/19714?s=48" width="24" height="24" alt=""></a> [azu](https://github.com/azu) | **923** | 6,605 | 6,605 | 365+ | +21% | 186 | 2,856 | 1,403 <sub>31.3%</sub> | ▄▅▄▅▄▃▃▃▃▃█▃ |
-| 15 | <a href="https://github.com/rsasaki0109"><img src="https://avatars.githubusercontent.com/u/18298605?s=48" width="24" height="24" alt=""></a> [rsasaki0109](https://github.com/rsasaki0109)<br><sub>Ryohei Sasaki</sub> | **921** | 42,734 | 42,734 | 113 | 0% | 12 | 859 | · | ▁▁▃▄▅█▃▂▃▇▂▃ |
+| 15 | <a href="https://github.com/rsasaki0109"><img src="https://avatars.githubusercontent.com/u/18298605?s=48" width="24" height="24" alt=""></a> [rsasaki0109](https://github.com/rsasaki0109)<br><sub>Ryohei Sasaki</sub> | **921** | 42,734 | 42,734 | 113 | 0% | 12 | 859 | 2,320 <sub>11.2%</sub> | ▁▁▃▄▅█▃▂▃▇▂▃ |
 | 16 | <a href="https://github.com/babarot"><img src="https://avatars.githubusercontent.com/u/4442708?s=48" width="24" height="24" alt=""></a> [babarot](https://github.com/babarot)<br><sub>Masaki ISHIYAMA</sub> | **918** | 8,710 | 27,060 | 120 | +14% | 93 | 739 | · | ▁▃▃▃▂▂▂▁▅▅█▆ |
 | 17 | <a href="https://github.com/cpojer"><img src="https://avatars.githubusercontent.com/u/13352?s=48" width="24" height="24" alt=""></a> [cpojer](https://github.com/cpojer)<br><sub>Christoph Nakazawa</sub> | **918** | 6,754 | 11,022 | 37 | +74% | 1,280 | 5,301 | unclear | ▂▂▂▂▃▂▁▁█▃▅▆ |
 | 18 | <a href="https://github.com/100yenadmin"><img src="https://avatars.githubusercontent.com/u/239388517?s=48" width="24" height="24" alt=""></a> [100yenadmin](https://github.com/100yenadmin)<br><sub>EVA</sub> | **917** | 23,861 | 60,601 | 149 | 0% | 867 | 972 | · | ▁▁▃▂▃▃▃▃▂▄██ |
@@ -335,17 +335,18 @@
 | 2 | <a href="https://github.com/mizchi"><img src="https://avatars.githubusercontent.com/u/73962?s=48" width="24" height="24" alt=""></a> [mizchi](https://github.com/mizchi)<br><sub>Kotaro Chikuba</sub> | **10,241 <sub>39.2%</sub>** | ▂▃▃▄▄▃▂▃▄▂▆█ |
 | 3 | <a href="https://github.com/hajimehoshi"><img src="https://avatars.githubusercontent.com/u/16950?s=48" width="24" height="24" alt=""></a> [hajimehoshi](https://github.com/hajimehoshi)<br><sub>Hajime Hoshi</sub> | **2,922 <sub>46.8%</sub>** | ▃▃▄▄▃▃▃▃▄▃█▇ |
 | 4 | <a href="https://github.com/bokuweb"><img src="https://avatars.githubusercontent.com/u/10220449?s=48" width="24" height="24" alt=""></a> [bokuweb](https://github.com/bokuweb) | **2,657 <sub>26.9%</sub>** | ▁▂▂▂▃▂▂▃▅▆█▅ |
-| 5 | <a href="https://github.com/unhappychoice"><img src="https://avatars.githubusercontent.com/u/5608948?s=48" width="24" height="24" alt=""></a> [unhappychoice](https://github.com/unhappychoice)<br><sub>Yuji Ueki</sub> | **1,653 <sub>5.3%</sub>** | ▁▂▂▂▂▁▂▁▂▂█▄ |
-| 6 | <a href="https://github.com/azu"><img src="https://avatars.githubusercontent.com/u/19714?s=48" width="24" height="24" alt=""></a> [azu](https://github.com/azu) | **1,403 <sub>31.3%</sub>** | ▄▅▄▅▄▃▃▃▃▃█▃ |
-| 7 | <a href="https://github.com/bee-san"><img src="https://avatars.githubusercontent.com/u/10378052?s=48" width="24" height="24" alt=""></a> [bee-san](https://github.com/bee-san)<br><sub>Autumn &#40;Bee&#41;</sub> | **1,283 <sub>16.8%</sub>** | ▁▁▁▁▅▃▂▂█▅▇▅ |
-| 8 | <a href="https://github.com/mattn"><img src="https://avatars.githubusercontent.com/u/10111?s=48" width="24" height="24" alt=""></a> [mattn](https://github.com/mattn) | **921 <sub>8.4%</sub>** | ▄▄▃▄▃▄█▅▇▃▂▄ |
-| 9 | <a href="https://github.com/gkjohnson"><img src="https://avatars.githubusercontent.com/u/734200?s=48" width="24" height="24" alt=""></a> [gkjohnson](https://github.com/gkjohnson)<br><sub>Garrett Johnson</sub> | **861 <sub>16.7%</sub>** | ▃▄▃▂▂▃▃▄▄▄█▆ |
-| 10 | <a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=48" width="24" height="24" alt=""></a> [antfu](https://github.com/antfu)<br><sub>Anthony Fu</sub> | **345 <sub>8.5%</sub>** | ▃▅▄▄▅▂▄▄▅▅▅█ |
-| 11 | <a href="https://github.com/onevcat"><img src="https://avatars.githubusercontent.com/u/1019875?s=48" width="24" height="24" alt=""></a> [onevcat](https://github.com/onevcat)<br><sub>Wei Wang</sub> | **288 <sub>3.3%</sub>** | ▃▅▄▅▄▄▄▄▄▄▅█ |
-| 12 | <a href="https://github.com/dai-shi"><img src="https://avatars.githubusercontent.com/u/490574?s=48" width="24" height="24" alt=""></a> [dai-shi](https://github.com/dai-shi)<br><sub>Daishi Kato</sub> | **188 <sub>19.9%</sub>** | ▄▅▃▅▆▆▄▄▄▄▇█ |
-| 13 | <a href="https://github.com/wkentaro"><img src="https://avatars.githubusercontent.com/u/4310419?s=48" width="24" height="24" alt=""></a> [wkentaro](https://github.com/wkentaro)<br><sub>Kentaro Wada</sub> | **104 <sub>0.6%</sub>** | ▁▁▁▂▁▂▂▂▃▅██ |
-| 14 | <a href="https://github.com/kazupon"><img src="https://avatars.githubusercontent.com/u/72989?s=48" width="24" height="24" alt=""></a> [kazupon](https://github.com/kazupon)<br><sub>kazuya kawaguchi</sub> | **7 <sub>0.1%</sub>** | ▂▂▂▂▄▄▃▂▄▄█▅ |
-| 15 | <a href="https://github.com/privatenumber"><img src="https://avatars.githubusercontent.com/u/1075694?s=48" width="24" height="24" alt=""></a> [privatenumber](https://github.com/privatenumber)<br><sub>Hiroki Osame</sub> | **2 <sub>0.1%</sub>** | ▂▂▂▂▂▃▂▂▂▃█▃ |
+| 5 | <a href="https://github.com/rsasaki0109"><img src="https://avatars.githubusercontent.com/u/18298605?s=48" width="24" height="24" alt=""></a> [rsasaki0109](https://github.com/rsasaki0109)<br><sub>Ryohei Sasaki</sub> | **2,320 <sub>11.2%</sub>** | ▁▁▃▄▅█▃▂▃▇▂▃ |
+| 6 | <a href="https://github.com/unhappychoice"><img src="https://avatars.githubusercontent.com/u/5608948?s=48" width="24" height="24" alt=""></a> [unhappychoice](https://github.com/unhappychoice)<br><sub>Yuji Ueki</sub> | **1,653 <sub>5.3%</sub>** | ▁▂▂▂▂▁▂▁▂▂█▄ |
+| 7 | <a href="https://github.com/azu"><img src="https://avatars.githubusercontent.com/u/19714?s=48" width="24" height="24" alt=""></a> [azu](https://github.com/azu) | **1,403 <sub>31.3%</sub>** | ▄▅▄▅▄▃▃▃▃▃█▃ |
+| 8 | <a href="https://github.com/bee-san"><img src="https://avatars.githubusercontent.com/u/10378052?s=48" width="24" height="24" alt=""></a> [bee-san](https://github.com/bee-san)<br><sub>Autumn &#40;Bee&#41;</sub> | **1,283 <sub>16.8%</sub>** | ▁▁▁▁▅▃▂▂█▅▇▅ |
+| 9 | <a href="https://github.com/mattn"><img src="https://avatars.githubusercontent.com/u/10111?s=48" width="24" height="24" alt=""></a> [mattn](https://github.com/mattn) | **921 <sub>8.4%</sub>** | ▄▄▃▄▃▄█▅▇▃▂▄ |
+| 10 | <a href="https://github.com/gkjohnson"><img src="https://avatars.githubusercontent.com/u/734200?s=48" width="24" height="24" alt=""></a> [gkjohnson](https://github.com/gkjohnson)<br><sub>Garrett Johnson</sub> | **861 <sub>16.7%</sub>** | ▃▄▃▂▂▃▃▄▄▄█▆ |
+| 11 | <a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=48" width="24" height="24" alt=""></a> [antfu](https://github.com/antfu)<br><sub>Anthony Fu</sub> | **345 <sub>8.5%</sub>** | ▃▅▄▄▅▂▄▄▅▅▅█ |
+| 12 | <a href="https://github.com/onevcat"><img src="https://avatars.githubusercontent.com/u/1019875?s=48" width="24" height="24" alt=""></a> [onevcat](https://github.com/onevcat)<br><sub>Wei Wang</sub> | **288 <sub>3.3%</sub>** | ▃▅▄▅▄▄▄▄▄▄▅█ |
+| 13 | <a href="https://github.com/dai-shi"><img src="https://avatars.githubusercontent.com/u/490574?s=48" width="24" height="24" alt=""></a> [dai-shi](https://github.com/dai-shi)<br><sub>Daishi Kato</sub> | **188 <sub>19.9%</sub>** | ▄▅▃▅▆▆▄▄▄▄▇█ |
+| 14 | <a href="https://github.com/wkentaro"><img src="https://avatars.githubusercontent.com/u/4310419?s=48" width="24" height="24" alt=""></a> [wkentaro](https://github.com/wkentaro)<br><sub>Kentaro Wada</sub> | **104 <sub>0.6%</sub>** | ▁▁▁▂▁▂▂▂▃▅██ |
+| 15 | <a href="https://github.com/kazupon"><img src="https://avatars.githubusercontent.com/u/72989?s=48" width="24" height="24" alt=""></a> [kazupon](https://github.com/kazupon)<br><sub>kazuya kawaguchi</sub> | **7 <sub>0.1%</sub>** | ▂▂▂▂▄▄▃▂▄▄█▅ |
+| 16 | <a href="https://github.com/privatenumber"><img src="https://avatars.githubusercontent.com/u/1075694?s=48" width="24" height="24" alt=""></a> [privatenumber](https://github.com/privatenumber)<br><sub>Hiroki Osame</sub> | **2 <sub>0.1%</sub>** | ▂▂▂▂▂▃▂▂▂▃█▃ |
 
 </details>
 

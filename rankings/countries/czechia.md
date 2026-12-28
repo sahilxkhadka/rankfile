@@ -2,7 +2,7 @@
 
 100 ranked out of 37,740 developers who list Czechia on GitHub. Entry needs about 298 followers. Updated 2026-12-25.
 
-10 of the 14 people checked so far published commits co-authored with Claude in the past year.
+11 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/Meldiron"><img src="https://avatars.githubusercontent.com/u/19310830?s=48" width="24" height="24" alt=""></a> [Meldiron](https://github.com/Meldiron)<br><sub>Matej Bačo</sub> | **860** | 4,201 | 9,507 | 10 | +7% | 495 | 298 | 2,316 <sub>22.8%</sub> | ▃▄▄▆▅▃▄▇██▆▆ |
 | 13 | <a href="https://github.com/honzajavorek"><img src="https://avatars.githubusercontent.com/u/283441?s=48" width="24" height="24" alt=""></a> [honzajavorek](https://github.com/honzajavorek)<br><sub>Honza Javorek</sub> | **855** | 4,526 | 5,346 | 128 | +50% | 161 | 316 | 404 <sub>12.4%</sub> | ▂▃▃▃▂▃▂▃▃▃▅█ |
 | 14 | <a href="https://github.com/scholzj"><img src="https://avatars.githubusercontent.com/u/5658439?s=48" width="24" height="24" alt=""></a> [scholzj](https://github.com/scholzj)<br><sub>Jakub Scholz</sub> | **854** | 1,965 | 2,365 | 365+ | +12% | 851 | 543 | 0 | ▅▆▇▇▅█▆▅▆▆▇▆ |
-| 15 | <a href="https://github.com/webknjaz"><img src="https://avatars.githubusercontent.com/u/578543?s=48" width="24" height="24" alt=""></a> [webknjaz](https://github.com/webknjaz)<br><sub>🇺🇦 Sviatoslav Sydorenko &#40;Святослав Сидоренко&#41;</sub> | **854** | 2,734 | 4,143 | 1 | +43% | 788 | 1,095 | · | ▁▃▃▂▂▃▂▄▃▄█▂ |
+| 15 | <a href="https://github.com/webknjaz"><img src="https://avatars.githubusercontent.com/u/578543?s=48" width="24" height="24" alt=""></a> [webknjaz](https://github.com/webknjaz)<br><sub>🇺🇦 Sviatoslav Sydorenko &#40;Святослав Сидоренко&#41;</sub> | **854** | 2,734 | 4,143 | 1 | +43% | 788 | 1,095 | 9 <sub>0.5%</sub> | ▁▃▃▂▂▃▂▄▃▄█▂ |
 | 16 | <a href="https://github.com/B4nan"><img src="https://avatars.githubusercontent.com/u/615580?s=48" width="24" height="24" alt=""></a> [B4nan](https://github.com/B4nan)<br><sub>Martin Adámek</sub> | **845** | 5,238 | 5,689 | 1 | +25% | 1,737 | 541 | · | ▂▄▄▅▅▄▂▅▄▄█▄ |
 | 17 | <a href="https://github.com/Youssef1313"><img src="https://avatars.githubusercontent.com/u/31348972?s=48" width="24" height="24" alt=""></a> [Youssef1313](https://github.com/Youssef1313)<br><sub>Youssef Fahmy</sub> | **834** | 2,221 | 2,525 | 0 | -64% | 674 | 432 | · | █▆█▇▃▅▄▄▄▂▂▂ |
 | 18 | <a href="https://github.com/martinfleis"><img src="https://avatars.githubusercontent.com/u/36797143?s=48" width="24" height="24" alt=""></a> [martinfleis](https://github.com/martinfleis)<br><sub>Martin Fleischmann</sub> | **831** | 1,425 | 1,645 | 1 | +73% | 334 | 676 | · | █▆▅▆▆▅▄▂▃▅▇▄ |
@@ -190,6 +190,7 @@
 | 7 | <a href="https://github.com/vonovak"><img src="https://avatars.githubusercontent.com/u/1566403?s=48" width="24" height="24" alt=""></a> [vonovak](https://github.com/vonovak)<br><sub>Vojtech Novak</sub> | **323 <sub>27.9%</sub>** | ▂▃▄▄▃▂▁▃▄▄█▅ |
 | 8 | <a href="https://github.com/TomasVotruba"><img src="https://avatars.githubusercontent.com/u/924196?s=48" width="24" height="24" alt=""></a> [TomasVotruba](https://github.com/TomasVotruba)<br><sub>Tomas Votruba</sub> | **26 <sub>0.2%</sub>** | ▁▁▁▁▁▂▂▃▃▃▃█ |
 | 9 | <a href="https://github.com/Crauzer"><img src="https://avatars.githubusercontent.com/u/18646077?s=48" width="24" height="24" alt=""></a> [Crauzer](https://github.com/Crauzer) | **15 <sub>0.4%</sub>** | ▂▂▂▂▁▁▂▂█▅▆▂ |
+| 10 | <a href="https://github.com/webknjaz"><img src="https://avatars.githubusercontent.com/u/578543?s=48" width="24" height="24" alt=""></a> [webknjaz](https://github.com/webknjaz)<br><sub>🇺🇦 Sviatoslav Sydorenko &#40;Святослав Сидоренко&#41;</sub> | **9 <sub>0.5%</sub>** | ▁▃▃▂▂▃▂▄▃▄█▂ |
 
 </details>
 

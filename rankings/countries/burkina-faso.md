@@ -2,7 +2,7 @@
 
 99 ranked out of 1,114 developers who list Burkina Faso on GitHub. Entry needs about 8 followers. Updated 2026-12-25.
 
-8 of the 14 people checked so far published commits co-authored with Claude in the past year.
+9 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -22,7 +22,7 @@
 | 12 | <a href="https://github.com/ArielShadrac"><img src="https://avatars.githubusercontent.com/u/155587622?s=48" width="24" height="24" alt=""></a> [ArielShadrac](https://github.com/ArielShadrac)<br><sub>Ouedraogo Fildouindé Ariel Shadrac</sub> | **569** | 1,360 | 2,426 | 0 | -15% | 6 | 39 | 0 | ▁▂▅▄█▄▂▁▂▃▁▂ |
 | 13 | <a href="https://github.com/NockiDevTech"><img src="https://avatars.githubusercontent.com/u/178903818?s=48" width="24" height="24" alt=""></a> [NockiDevTech](https://github.com/NockiDevTech)<br><sub>Lankoande  Enock</sub> | **553** | 314 | 1,744 | 1 | +62% | 0 | 57 | 2 <sub>0.7%</sub> | ▁▁▂▂▃▃▄▄▄▆█▅ |
 | 14 | <a href="https://github.com/Will-create"><img src="https://avatars.githubusercontent.com/u/58294883?s=48" width="24" height="24" alt=""></a> [Will-create](https://github.com/Will-create)<br><sub>Louis Bertson</sub> | **550** | 73 | 708 | 0 | -24% | 0 | 177 | 0 | ▅█▇▂▃▄▄▄▄▃▄▂ |
-| 15 | <a href="https://github.com/kulturman"><img src="https://avatars.githubusercontent.com/u/11850979?s=48" width="24" height="24" alt=""></a> [kulturman](https://github.com/kulturman)<br><sub>Arnaud Bakyono </sub> | **547** | 128 | 5,259 | 365+ | -8% | 0 | 38 | · | ▅▅▆█▂▆▅▅▆▅▆█ |
+| 15 | <a href="https://github.com/kulturman"><img src="https://avatars.githubusercontent.com/u/11850979?s=48" width="24" height="24" alt=""></a> [kulturman](https://github.com/kulturman)<br><sub>Arnaud Bakyono </sub> | **547** | 128 | 5,259 | 365+ | -8% | 0 | 38 | 64 <sub>59.3%</sub> | ▅▅▆█▂▆▅▅▆▅▆█ |
 | 16 | <a href="https://github.com/sokevinjonas"><img src="https://avatars.githubusercontent.com/u/142751744?s=48" width="24" height="24" alt=""></a> [sokevinjonas](https://github.com/sokevinjonas)<br><sub>SO Kevin Jonas Gningnabe</sub> | **545** | 1,420 | 4,339 | 2 | -46% | 0 | 40 | · | ▁▁▁▁▁▁▃▄█▁▂▁ |
 | 17 | <a href="https://github.com/Zangafigue"><img src="https://avatars.githubusercontent.com/u/205786929?s=48" width="24" height="24" alt=""></a> [Zangafigue](https://github.com/Zangafigue)<br><sub>Zangafigué Mathias TRAORE</sub> | **531** | 639 | 1,060 | 0 | -48% | 6 | 61 | · | ▁▁▄▃▄█▇▅▆▂▄▅ |
 | 18 | <a href="https://github.com/KGMA74"><img src="https://avatars.githubusercontent.com/u/94307587?s=48" width="24" height="24" alt=""></a> [KGMA74](https://github.com/KGMA74)<br><sub>GOMBSON MODESTE ARMEL KAMBOU</sub> | **523** | 686 | 2,188 | 4 | +107% | 0 | 8 | · | ▁▂▁▁▁▁▅▂▃▆▆█ |
@@ -180,13 +180,14 @@
 
 | # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/mibienpanjoe"><img src="https://avatars.githubusercontent.com/u/221641553?s=48" width="24" height="24" alt=""></a> [mibienpanjoe](https://github.com/mibienpanjoe)<br><sub>PARE Mibienpan Joseph</sub> | **44 <sub>2.9%</sub>** | ▁▂▁▂▁▁▂▂▂▅██ |
-| 2 | <a href="https://github.com/traoreera"><img src="https://avatars.githubusercontent.com/u/68350805?s=48" width="24" height="24" alt=""></a> [traoreera](https://github.com/traoreera)<br><sub>Eliezer Traore</sub> | **39 <sub>2.9%</sub>** | ▁▂▃█▄▃▂▃▄▆▇▆ |
-| 3 | <a href="https://github.com/Y4NN777"><img src="https://avatars.githubusercontent.com/u/171065166?s=48" width="24" height="24" alt=""></a> [Y4NN777](https://github.com/Y4NN777)<br><sub>Ragnang-Newende Yanis Axel DABO</sub> | **14 <sub>0.4%</sub>** | ▂▂▁▁▁▃▁▂█▂▇█ |
-| 4 | <a href="https://github.com/nanaelie"><img src="https://avatars.githubusercontent.com/u/91574567?s=48" width="24" height="24" alt=""></a> [nanaelie](https://github.com/nanaelie)<br><sub>Nana Elie </sub> | **4 <sub>0.7%</sub>** | ▆▄▂▃▅▇▇▇█▂██ |
-| 5 | <a href="https://github.com/NICE-DEV226"><img src="https://avatars.githubusercontent.com/u/218308544?s=48" width="24" height="24" alt=""></a> [NICE-DEV226](https://github.com/NICE-DEV226)<br><sub>Azaël Wend-panga SAWADOGO </sub> | **3 <sub>0.3%</sub>** | ▁▁▁▁▁▁▁▃▃▆█▄ |
-| 6 | <a href="https://github.com/NockiDevTech"><img src="https://avatars.githubusercontent.com/u/178903818?s=48" width="24" height="24" alt=""></a> [NockiDevTech](https://github.com/NockiDevTech)<br><sub>Lankoande  Enock</sub> | **2 <sub>0.7%</sub>** | ▁▁▂▂▃▃▄▄▄▆█▅ |
-| 7 | <a href="https://github.com/jomvick"><img src="https://avatars.githubusercontent.com/u/217502378?s=48" width="24" height="24" alt=""></a> [jomvick](https://github.com/jomvick)<br><sub>koanda chekib</sub> | **1 <sub>0.1%</sub>** | ▁▁▁▁▂▃▁▃▅▆█▆ |
+| 1 | <a href="https://github.com/kulturman"><img src="https://avatars.githubusercontent.com/u/11850979?s=48" width="24" height="24" alt=""></a> [kulturman](https://github.com/kulturman)<br><sub>Arnaud Bakyono </sub> | **64 <sub>59.3%</sub>** | ▅▅▆█▂▆▅▅▆▅▆█ |
+| 2 | <a href="https://github.com/mibienpanjoe"><img src="https://avatars.githubusercontent.com/u/221641553?s=48" width="24" height="24" alt=""></a> [mibienpanjoe](https://github.com/mibienpanjoe)<br><sub>PARE Mibienpan Joseph</sub> | **44 <sub>2.9%</sub>** | ▁▂▁▂▁▁▂▂▂▅██ |
+| 3 | <a href="https://github.com/traoreera"><img src="https://avatars.githubusercontent.com/u/68350805?s=48" width="24" height="24" alt=""></a> [traoreera](https://github.com/traoreera)<br><sub>Eliezer Traore</sub> | **39 <sub>2.9%</sub>** | ▁▂▃█▄▃▂▃▄▆▇▆ |
+| 4 | <a href="https://github.com/Y4NN777"><img src="https://avatars.githubusercontent.com/u/171065166?s=48" width="24" height="24" alt=""></a> [Y4NN777](https://github.com/Y4NN777)<br><sub>Ragnang-Newende Yanis Axel DABO</sub> | **14 <sub>0.4%</sub>** | ▂▂▁▁▁▃▁▂█▂▇█ |
+| 5 | <a href="https://github.com/nanaelie"><img src="https://avatars.githubusercontent.com/u/91574567?s=48" width="24" height="24" alt=""></a> [nanaelie](https://github.com/nanaelie)<br><sub>Nana Elie </sub> | **4 <sub>0.7%</sub>** | ▆▄▂▃▅▇▇▇█▂██ |
+| 6 | <a href="https://github.com/NICE-DEV226"><img src="https://avatars.githubusercontent.com/u/218308544?s=48" width="24" height="24" alt=""></a> [NICE-DEV226](https://github.com/NICE-DEV226)<br><sub>Azaël Wend-panga SAWADOGO </sub> | **3 <sub>0.3%</sub>** | ▁▁▁▁▁▁▁▃▃▆█▄ |
+| 7 | <a href="https://github.com/NockiDevTech"><img src="https://avatars.githubusercontent.com/u/178903818?s=48" width="24" height="24" alt=""></a> [NockiDevTech](https://github.com/NockiDevTech)<br><sub>Lankoande  Enock</sub> | **2 <sub>0.7%</sub>** | ▁▁▂▂▃▃▄▄▄▆█▅ |
+| 8 | <a href="https://github.com/jomvick"><img src="https://avatars.githubusercontent.com/u/217502378?s=48" width="24" height="24" alt=""></a> [jomvick](https://github.com/jomvick)<br><sub>koanda chekib</sub> | **1 <sub>0.1%</sub>** | ▁▁▁▁▂▃▁▃▅▆█▆ |
 
 </details>
 
