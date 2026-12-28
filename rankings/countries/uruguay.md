@@ -2,7 +2,7 @@
 
 102 ranked out of 12,721 developers who list Uruguay on GitHub. Entry needs about 68 followers. Updated 2026-12-25.
 
-11 of the 12 people checked so far published commits co-authored with Claude in the past year.
+12 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/RodrigoEspinosa"><img src="https://avatars.githubusercontent.com/u/1685621?s=48" width="24" height="24" alt=""></a> [RodrigoEspinosa](https://github.com/RodrigoEspinosa)<br><sub>rec</sub> | **768** | 1,022 | 4,014 | 9 | -18% | 1 | 89 | 416 <sub>67.8%</sub> | ▃█▃▆▁▂▃▂▃▇▂▃ |
 | 11 | <a href="https://github.com/dangra"><img src="https://avatars.githubusercontent.com/u/37369?s=48" width="24" height="24" alt=""></a> [dangra](https://github.com/dangra)<br><sub>Daniel Graña</sub> | **750** | 702 | 2,827 | 5 | +10% | 51 | 401 | 2 <sub>0.5%</sub> | ▂▃▃▂▃▂▃▅▆▄█▁ |
 | 12 | <a href="https://github.com/def"><img src="https://avatars.githubusercontent.com/u/194465?s=48" width="24" height="24" alt=""></a> [def](https://github.com/def)<br><sub>Nikolay Sivko</sub> | **744** | 1,634 | 1,634 | 15 | -10% | 64 | 68 | 96 <sub>8.7%</sub> | ▃▄▄▅▃▄▃▇█▅▆▄ |
-| 13 | <a href="https://github.com/sebastianlujan"><img src="https://avatars.githubusercontent.com/u/1333184?s=48" width="24" height="24" alt=""></a> [sebastianlujan](https://github.com/sebastianlujan)<br><sub>Sebastian</sub> | **742** | 2,405 | 4,965 | 2 | +25% | 0 | 97 | · | ▂▄▁▁▂▄▃▂▂▃█▆ |
+| 13 | <a href="https://github.com/sebastianlujan"><img src="https://avatars.githubusercontent.com/u/1333184?s=48" width="24" height="24" alt=""></a> [sebastianlujan](https://github.com/sebastianlujan)<br><sub>Sebastian</sub> | **742** | 2,405 | 4,965 | 2 | +25% | 0 | 97 | 86 <sub>5.6%</sub> | ▂▄▁▁▂▄▃▂▂▃█▆ |
 | 14 | <a href="https://github.com/leog"><img src="https://avatars.githubusercontent.com/u/467258?s=48" width="24" height="24" alt=""></a> [leog](https://github.com/leog)<br><sub>Leo Giovanetti</sub> | **740** | 849 | 2,747 | 3 | +24% | 13 | 80 | · | ▂▄▂▃▄█▄▄▅▄██ |
 | 15 | <a href="https://github.com/maadeval"><img src="https://avatars.githubusercontent.com/u/55862658?s=48" width="24" height="24" alt=""></a> [maadeval](https://github.com/maadeval)<br><sub>Mateo Álvarez</sub> | **738** | 1,194 | 7,213 | 5 | +18% | 0 | 95 | · | ▂▄▃▂▃▃▂▂▃▃▇█ |
 | 16 | <a href="https://github.com/devnacho"><img src="https://avatars.githubusercontent.com/u/623766?s=48" width="24" height="24" alt=""></a> [devnacho](https://github.com/devnacho)<br><sub>Ignacio Gutierrez</sub> | **715** | 500 | 3,193 | 0 | +74% | 0 | 107 | · | ▁▃▃▅▄▅▂▃▆█▄▄ |
@@ -187,11 +187,12 @@
 | 2 | <a href="https://github.com/fzipi"><img src="https://avatars.githubusercontent.com/u/3012076?s=48" width="24" height="24" alt=""></a> [fzipi](https://github.com/fzipi)<br><sub>Felipe Zipitría</sub> | **879 <sub>43.5%</sub>** | ▂▃▆▇▁▂▂▃▅█▆▃ |
 | 3 | <a href="https://github.com/RodrigoEspinosa"><img src="https://avatars.githubusercontent.com/u/1685621?s=48" width="24" height="24" alt=""></a> [RodrigoEspinosa](https://github.com/RodrigoEspinosa)<br><sub>rec</sub> | **416 <sub>67.8%</sub>** | ▃█▃▆▁▂▃▂▃▇▂▃ |
 | 4 | <a href="https://github.com/def"><img src="https://avatars.githubusercontent.com/u/194465?s=48" width="24" height="24" alt=""></a> [def](https://github.com/def)<br><sub>Nikolay Sivko</sub> | **96 <sub>8.7%</sub>** | ▃▄▄▅▃▄▃▇█▅▆▄ |
-| 5 | <a href="https://github.com/diegomura"><img src="https://avatars.githubusercontent.com/u/5600341?s=48" width="24" height="24" alt=""></a> [diegomura](https://github.com/diegomura)<br><sub>Diego Muracciole</sub> | **72 <sub>17.9%</sub>** | ▂▃▂▃▂▅▅▄▃▃█▆ |
-| 6 | <a href="https://github.com/itaybre"><img src="https://avatars.githubusercontent.com/u/860036?s=48" width="24" height="24" alt=""></a> [itaybre](https://github.com/itaybre)<br><sub>Itay Brenner</sub> | **50 <sub>9.5%</sub>** | ▂▄▃▄▃▃▃▄▆▄██ |
-| 7 | <a href="https://github.com/daedalus"><img src="https://avatars.githubusercontent.com/u/115175?s=48" width="24" height="24" alt=""></a> [daedalus](https://github.com/daedalus)<br><sub>Darío Clavijo</sub> | **10 <sub>0.2%</sub>** | ▁▂▃▇▇▆▄▄▅▄▇█ |
-| 8 | <a href="https://github.com/dcadenas"><img src="https://avatars.githubusercontent.com/u/18184?s=48" width="24" height="24" alt=""></a> [dcadenas](https://github.com/dcadenas)<br><sub>Daniel Cadenas</sub> | **9 <sub>0.6%</sub>** | ▁▂▃█▄▃▅▇▆▃▅▅ |
-| 9 | <a href="https://github.com/dangra"><img src="https://avatars.githubusercontent.com/u/37369?s=48" width="24" height="24" alt=""></a> [dangra](https://github.com/dangra)<br><sub>Daniel Graña</sub> | **2 <sub>0.5%</sub>** | ▂▃▃▂▃▂▃▅▆▄█▁ |
+| 5 | <a href="https://github.com/sebastianlujan"><img src="https://avatars.githubusercontent.com/u/1333184?s=48" width="24" height="24" alt=""></a> [sebastianlujan](https://github.com/sebastianlujan)<br><sub>Sebastian</sub> | **86 <sub>5.6%</sub>** | ▂▄▁▁▂▄▃▂▂▃█▆ |
+| 6 | <a href="https://github.com/diegomura"><img src="https://avatars.githubusercontent.com/u/5600341?s=48" width="24" height="24" alt=""></a> [diegomura](https://github.com/diegomura)<br><sub>Diego Muracciole</sub> | **72 <sub>17.9%</sub>** | ▂▃▂▃▂▅▅▄▃▃█▆ |
+| 7 | <a href="https://github.com/itaybre"><img src="https://avatars.githubusercontent.com/u/860036?s=48" width="24" height="24" alt=""></a> [itaybre](https://github.com/itaybre)<br><sub>Itay Brenner</sub> | **50 <sub>9.5%</sub>** | ▂▄▃▄▃▃▃▄▆▄██ |
+| 8 | <a href="https://github.com/daedalus"><img src="https://avatars.githubusercontent.com/u/115175?s=48" width="24" height="24" alt=""></a> [daedalus](https://github.com/daedalus)<br><sub>Darío Clavijo</sub> | **10 <sub>0.2%</sub>** | ▁▂▃▇▇▆▄▄▅▄▇█ |
+| 9 | <a href="https://github.com/dcadenas"><img src="https://avatars.githubusercontent.com/u/18184?s=48" width="24" height="24" alt=""></a> [dcadenas](https://github.com/dcadenas)<br><sub>Daniel Cadenas</sub> | **9 <sub>0.6%</sub>** | ▁▂▃█▄▃▅▇▆▃▅▅ |
+| 10 | <a href="https://github.com/dangra"><img src="https://avatars.githubusercontent.com/u/37369?s=48" width="24" height="24" alt=""></a> [dangra](https://github.com/dangra)<br><sub>Daniel Graña</sub> | **2 <sub>0.5%</sub>** | ▂▃▃▂▃▂▃▅▆▄█▁ |
 
 </details>
 

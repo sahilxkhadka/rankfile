@@ -2,7 +2,7 @@
 
 98 ranked out of 3,904 developers who list Qatar on GitHub. Entry needs about 24 followers. Updated 2026-12-25.
 
-9 of the 12 people checked so far published commits co-authored with Claude in the past year.
+9 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/muhammadqazi"><img src="https://avatars.githubusercontent.com/u/86423826?s=48" width="24" height="24" alt=""></a> [muhammadqazi](https://github.com/muhammadqazi)<br><sub>Muhammad Qazi</sub> | **621** | 760 | 5,404 | 5 | +53% | 0 | 60 | 57 <sub>8.2%</sub> | ▁▁▁▁▁▃▂▂█▆▅▆ |
 | 11 | <a href="https://github.com/andrewheiss"><img src="https://avatars.githubusercontent.com/u/73663?s=48" width="24" height="24" alt=""></a> [andrewheiss](https://github.com/andrewheiss)<br><sub>Andrew Heiss</sub> | **612** | 742 | 794 | 0 | +101% | 0 | 1,233 | 0 | ▄█▃▃▄▄▂▁▂▁▂▄ |
 | 12 | <a href="https://github.com/abdulwaarith0"><img src="https://avatars.githubusercontent.com/u/90446405?s=48" width="24" height="24" alt=""></a> [abdulwaarith0](https://github.com/abdulwaarith0)<br><sub>Abdulwaarith</sub> | **610** | 762 | 6,881 | 0 | +63% | 1 | 74 | 18 <sub>2.4%</sub> | ▁▁▁▂▂▁▂▂▂█▄▃ |
-| 13 | <a href="https://github.com/BlockNotes-4515"><img src="https://avatars.githubusercontent.com/u/137479629?s=48" width="24" height="24" alt=""></a> [BlockNotes-4515](https://github.com/BlockNotes-4515)<br><sub>Dhruv Dhayal&#95;</sub> | **586** | 1,926 | 1,950 | 6 | -19% | 0 | 39 | · | ▃▂▁▁▄▂▇██▅▇▅ |
+| 13 | <a href="https://github.com/BlockNotes-4515"><img src="https://avatars.githubusercontent.com/u/137479629?s=48" width="24" height="24" alt=""></a> [BlockNotes-4515](https://github.com/BlockNotes-4515)<br><sub>Dhruv Dhayal&#95;</sub> | **586** | 1,926 | 1,950 | 6 | -19% | 0 | 39 | 0 | ▃▂▁▁▄▂▇██▅▇▅ |
 | 14 | <a href="https://github.com/kattaliraees"><img src="https://avatars.githubusercontent.com/u/574396?s=48" width="24" height="24" alt=""></a> [kattaliraees](https://github.com/kattaliraees)<br><sub>Raees</sub> | **564** | 90 | 1,827 | 15 | -17% | 0 | 33 | · | ▁▄▃▂▂▅▄▅█▄▅▄ |
 | 15 | <a href="https://github.com/niyazrazak"><img src="https://avatars.githubusercontent.com/u/76736615?s=48" width="24" height="24" alt=""></a> [niyazrazak](https://github.com/niyazrazak)<br><sub>NIYAZ RAZAK</sub> | **564** | 79 | 5,043 | 4 | +73% | 0 | 27 | · | ▂▃▄▅▄▄▂▂▅▆█▄ |
 | 16 | <a href="https://github.com/ilhamsyahids"><img src="https://avatars.githubusercontent.com/u/19968375?s=48" width="24" height="24" alt=""></a> [ilhamsyahids](https://github.com/ilhamsyahids)<br><sub>Ilham Syahid S</sub> | **551** | 30 | 7,264 | 365+ | +5% | 1 | 47 | · | ▃▃▂▃▃▃▃▃▄▅█▇ |

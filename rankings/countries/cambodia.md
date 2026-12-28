@@ -2,7 +2,7 @@
 
 100 ranked out of 7,455 developers who list Cambodia on GitHub. Entry needs about 44 followers. Updated 2026-12-25.
 
-8 of the 13 people checked so far published commits co-authored with Claude in the past year.
+9 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/chantouchsek"><img src="https://avatars.githubusercontent.com/u/26726287?s=48" width="24" height="24" alt=""></a> [chantouchsek](https://github.com/chantouchsek)<br><sub>Chantouch Sek</sub> | **648** | 225 | 1,867 | 3 | +52% | 2 | 56 | 0 | ▂▄▃▇█▃▃▄▅▇▇▄ |
 | 12 | <a href="https://github.com/tochratana"><img src="https://avatars.githubusercontent.com/u/159990218?s=48" width="24" height="24" alt=""></a> [tochratana](https://github.com/tochratana)<br><sub>Toch Ratana</sub> | **620** | 940 | 2,258 | 0 | -66% | 0 | 108 | 0 | ▂▅▆█▇▅▃▅▅▂▁▂ |
 | 13 | <a href="https://github.com/shiliaiwei"><img src="https://avatars.githubusercontent.com/u/70220432?s=48" width="24" height="24" alt=""></a> [shiliaiwei](https://github.com/shiliaiwei)<br><sub>史力爱卫</sub> | **600** | 2,019 | 2,019 | 5 | -8% | 19 | 60 | 188 <sub>9.6%</sub> | ▁▁▃▅▄█▁▂▁▁▂▃ |
-| 14 | <a href="https://github.com/Mengsreang-Chhoeung"><img src="https://avatars.githubusercontent.com/u/63326252?s=48" width="24" height="24" alt=""></a> [Mengsreang-Chhoeung](https://github.com/Mengsreang-Chhoeung)<br><sub>Mengsreang Chhoeung</sub> | **595** | 322 | 1,560 | 5 | -20% | 13 | 103 | · | ▂▁▂▂▂▁▄▄▆█▅▂ |
+| 14 | <a href="https://github.com/Mengsreang-Chhoeung"><img src="https://avatars.githubusercontent.com/u/63326252?s=48" width="24" height="24" alt=""></a> [Mengsreang-Chhoeung](https://github.com/Mengsreang-Chhoeung)<br><sub>Mengsreang Chhoeung</sub> | **595** | 322 | 1,560 | 5 | -20% | 13 | 103 | 40 <sub>21.9%</sub> | ▂▁▂▂▂▁▄▄▆█▅▂ |
 | 15 | <a href="https://github.com/rin-yato"><img src="https://avatars.githubusercontent.com/u/106462074?s=48" width="24" height="24" alt=""></a> [rin-yato](https://github.com/rin-yato)<br><sub>Yato</sub> | **592** | 398 | 4,060 | 70 | +460% | 0 | 70 | · | ▁▁▁▁▁▁▁▁▁▂▄█ |
 | 16 | <a href="https://github.com/rimsila"><img src="https://avatars.githubusercontent.com/u/51617383?s=48" width="24" height="24" alt=""></a> [rimsila](https://github.com/rimsila)<br><sub>Sila Rim</sub> | **591** | 759 | 2,531 | 0 | +53% | 0 | 72 | · | ▅▂▁▃▅▃▃▃▇▇▅█ |
 | 17 | <a href="https://github.com/yuuslokrobjakkroval"><img src="https://avatars.githubusercontent.com/u/108858022?s=48" width="24" height="24" alt=""></a> [yuuslokrobjakkroval](https://github.com/yuuslokrobjakkroval)<br><sub>iiTzKyuuu</sub> | **586** | 252 | 3,064 | 10 | +24% | 0 | 58 | · | ▂▂▁▂▂▃▃▄▃▄█▄ |
@@ -187,8 +187,9 @@
 | 4 | <a href="https://github.com/seanghay"><img src="https://avatars.githubusercontent.com/u/15277233?s=48" width="24" height="24" alt=""></a> [seanghay](https://github.com/seanghay)<br><sub>Seanghay Yath</sub> | **159 <sub>27.5%</sub>** | ▄▃▃▆█▄▅▆▆▂▆▄ |
 | 5 | <a href="https://github.com/theachoem"><img src="https://avatars.githubusercontent.com/u/29684683?s=48" width="24" height="24" alt=""></a> [theachoem](https://github.com/theachoem)<br><sub>Thea Choem</sub> | **110 <sub>13.2%</sub>** | ▄▅▄▅▃▆▅▅█▆█▇ |
 | 6 | <a href="https://github.com/KimangKhenng"><img src="https://avatars.githubusercontent.com/u/27796486?s=48" width="24" height="24" alt=""></a> [KimangKhenng](https://github.com/KimangKhenng)<br><sub>Kheang Kimang</sub> | **50 <sub>11.1%</sub>** | ▃▄▃▄▃▂▂▃▅█▆▄ |
-| 7 | <a href="https://github.com/socheatsok78"><img src="https://avatars.githubusercontent.com/u/4363857?s=48" width="24" height="24" alt=""></a> [socheatsok78](https://github.com/socheatsok78)<br><sub>Socheat</sub> | **37 <sub>1.7%</sub>** | ▅▅▇▄▄▅▆█▆▇▆▇ |
-| 8 | <a href="https://github.com/cbrunnkvist"><img src="https://avatars.githubusercontent.com/u/34006?s=48" width="24" height="24" alt=""></a> [cbrunnkvist](https://github.com/cbrunnkvist)<br><sub>Conny Brunnkvist</sub> | **8 <sub>0.3%</sub>** | ▂▄▇▅█▄▁▅▅▅▄▁ |
+| 7 | <a href="https://github.com/Mengsreang-Chhoeung"><img src="https://avatars.githubusercontent.com/u/63326252?s=48" width="24" height="24" alt=""></a> [Mengsreang-Chhoeung](https://github.com/Mengsreang-Chhoeung)<br><sub>Mengsreang Chhoeung</sub> | **40 <sub>21.9%</sub>** | ▂▁▂▂▂▁▄▄▆█▅▂ |
+| 8 | <a href="https://github.com/socheatsok78"><img src="https://avatars.githubusercontent.com/u/4363857?s=48" width="24" height="24" alt=""></a> [socheatsok78](https://github.com/socheatsok78)<br><sub>Socheat</sub> | **37 <sub>1.7%</sub>** | ▅▅▇▄▄▅▆█▆▇▆▇ |
+| 9 | <a href="https://github.com/cbrunnkvist"><img src="https://avatars.githubusercontent.com/u/34006?s=48" width="24" height="24" alt=""></a> [cbrunnkvist](https://github.com/cbrunnkvist)<br><sub>Conny Brunnkvist</sub> | **8 <sub>0.3%</sub>** | ▂▄▇▅█▄▁▅▅▅▄▁ |
 
 </details>
 

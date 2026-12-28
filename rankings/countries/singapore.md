@@ -2,7 +2,7 @@
 
 102 ranked out of 56,591 developers who list Singapore on GitHub. Entry needs about 748 followers. Updated 2026-12-25.
 
-11 of the 12 people checked so far published commits co-authored with Claude in the past year.
+12 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/hyfdev"><img src="https://avatars.githubusercontent.com/u/49502170?s=48" width="24" height="24" alt=""></a> [hyfdev](https://github.com/hyfdev)<br><sub>Yunfei He</sub> | **881** | 4,833 | 4,833 | 61 | -5% | 1,133 | 1,181 | 553 <sub>22.9%</sub> | ▃▃▃▂▁█▇▄▂▂▅▆ |
 | 11 | <a href="https://github.com/BugenZhao"><img src="https://avatars.githubusercontent.com/u/25862682?s=48" width="24" height="24" alt=""></a> [BugenZhao](https://github.com/BugenZhao)<br><sub>Bugen Zhao</sub> | **872** | 3,565 | 16,669 | 26 | +2% | 800 | 756 | unclear | ▁▁▁▂▂▅▄▃▅▆█▄ |
 | 12 | <a href="https://github.com/airingursb"><img src="https://avatars.githubusercontent.com/u/10513408?s=48" width="24" height="24" alt=""></a> [airingursb](https://github.com/airingursb)<br><sub>Airing</sub> | **870** | 3,601 | 8,673 | 95 | +198% | 52 | 1,910 | 1,453 <sub>62.6%</sub> | ▁▁▂█▇▄▁▁▂▃█▇ |
-| 13 | <a href="https://github.com/rustdesk"><img src="https://avatars.githubusercontent.com/u/71636191?s=48" width="24" height="24" alt=""></a> [rustdesk](https://github.com/rustdesk)<br><sub>RustDesk</sub> | **869** | 1,034 | 1,034 | 59 | +3% | 55 | 10,465 | · | ▂▂▃▂▂▃▄▅▇▃▅█ |
+| 13 | <a href="https://github.com/rustdesk"><img src="https://avatars.githubusercontent.com/u/71636191?s=48" width="24" height="24" alt=""></a> [rustdesk](https://github.com/rustdesk)<br><sub>RustDesk</sub> | **869** | 1,034 | 1,034 | 59 | +3% | 55 | 10,465 | unclear | ▂▂▃▂▂▃▄▅▇▃▅█ |
 | 14 | <a href="https://github.com/cmliu"><img src="https://avatars.githubusercontent.com/u/24787744?s=48" width="24" height="24" alt=""></a> [cmliu](https://github.com/cmliu)<br><sub>CMLiussss</sub> | **865** | 1,440 | 2,653 | 3 | -29% | 0 | 7,453 | · | ▆█▄▆▅▆▄▆▄▃▄▅ |
 | 15 | <a href="https://github.com/doodlewind"><img src="https://avatars.githubusercontent.com/u/7312949?s=48" width="24" height="24" alt=""></a> [doodlewind](https://github.com/doodlewind)<br><sub>Evan &#40;Yifeng&#41; Wang</sub> | **865** | 4,385 | 4,385 | 36 | +10% | 49 | 4,797 | · | ▁▁▁▂▁▄█▇▄██▇ |
 | 16 | <a href="https://github.com/mithi"><img src="https://avatars.githubusercontent.com/u/1670421?s=48" width="24" height="24" alt=""></a> [mithi](https://github.com/mithi)<br><sub>Mithi Sevilla</sub> | **838** | 2,473 | 4,866 | 8 | -10% | 1 | 1,946 | · | ▃▄▄▃▂▄▅▃▇█▃▄ |

@@ -2,7 +2,7 @@
 
 100 ranked out of 9,649 developers who list Azerbaijan on GitHub. Entry needs about 85 followers. Updated 2026-12-25.
 
-7 of the 13 people checked so far published commits co-authored with Claude in the past year.
+7 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/MuradIsazade777"><img src="https://avatars.githubusercontent.com/u/202436042?s=48" width="24" height="24" alt=""></a> [MuradIsazade777](https://github.com/MuradIsazade777)<br><sub>Murad </sub> | **669** | 579 | 579 | 1 | -9% | 0 | 535 | 0 | ▄█▄▄▄▃▃▂▃▂▃▂ |
 | 12 | <a href="https://github.com/KhanbalaRashidov"><img src="https://avatars.githubusercontent.com/u/50279392?s=48" width="24" height="24" alt=""></a> [KhanbalaRashidov](https://github.com/KhanbalaRashidov)<br><sub>Khanbala Rashidov</sub> | **625** | 221 | 3,002 | 12 | -3% | 1 | 364 | 110 <sub>85.9%</sub> | ▃█▅▇▆▃▅▅▄█▅▄ |
 | 13 | <a href="https://github.com/rahimasalman"><img src="https://avatars.githubusercontent.com/u/64548507?s=48" width="24" height="24" alt=""></a> [rahimasalman](https://github.com/rahimasalman)<br><sub>Rahima Salmanova</sub> | **611** | 306 | 2,259 | 5 | +27% | 0 | 104 | 5 <sub>1.9%</sub> | ▄▆▄▆▇▃█▅▃▇▇▆ |
-| 14 | <a href="https://github.com/Maharramoff"><img src="https://avatars.githubusercontent.com/u/9804406?s=48" width="24" height="24" alt=""></a> [Maharramoff](https://github.com/Maharramoff) | **567** | 79 | 4,771 | 4 | +350% | 0 | 127 | · | ▁▂▂▁▃▂▁▁▁▅█▃ |
+| 14 | <a href="https://github.com/Maharramoff"><img src="https://avatars.githubusercontent.com/u/9804406?s=48" width="24" height="24" alt=""></a> [Maharramoff](https://github.com/Maharramoff) | **567** | 79 | 4,771 | 4 | +350% | 0 | 127 | 0 | ▁▂▂▁▃▂▁▁▁▅█▃ |
 | 15 | <a href="https://github.com/nihatxp"><img src="https://avatars.githubusercontent.com/u/87497469?s=48" width="24" height="24" alt=""></a> [nihatxp](https://github.com/nihatxp)<br><sub>Nihat Aliyev</sub> | **534** | 26 | 5,317 | 12 | +45% | 0 | 155 | · | ▂▂▁▁▁▂▂▂▄▆█▃ |
 | 16 | <a href="https://github.com/riadelimemmedov"><img src="https://avatars.githubusercontent.com/u/79299168?s=48" width="24" height="24" alt=""></a> [riadelimemmedov](https://github.com/riadelimemmedov)<br><sub>Riad Elimemmedov</sub> | **511** | 60 | 2,389 | 4 | +28% | 0 | 140 | · | ▄▆▆█▆▅▃▃▃▅▄▂ |
 | 17 | <a href="https://github.com/kerimovscreations"><img src="https://avatars.githubusercontent.com/u/10672530?s=48" width="24" height="24" alt=""></a> [kerimovscreations](https://github.com/kerimovscreations)<br><sub>Karim Karimov</sub> | **510** | 25 | 3,721 | 13 | +2% | 0 | 135 | · | ▂▂▄▅▃▂▄█▇▇▆▆ |

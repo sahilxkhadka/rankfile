@@ -2,7 +2,7 @@
 
 100 ranked out of 11,114 developers who list Uganda on GitHub. Entry needs about 77 followers. Updated 2026-12-25.
 
-5 of the 12 people checked so far published commits co-authored with Claude in the past year.
+5 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/Hussseinkizz"><img src="https://avatars.githubusercontent.com/u/59565430?s=48" width="24" height="24" alt=""></a> [Hussseinkizz](https://github.com/Hussseinkizz)<br><sub>Hussein Kizz ★</sub> | **695** | 1,060 | 3,102 | 15 | -11% | 1 | 128 | 132 <sub>14.1%</sub> | ▂▃▃▃▃█▆▄▇▅▇▄ |
 | 11 | <a href="https://github.com/shawal-mbalire"><img src="https://avatars.githubusercontent.com/u/99623436?s=48" width="24" height="24" alt=""></a> [shawal-mbalire](https://github.com/shawal-mbalire)<br><sub>Shawal Mbalire</sub> | **695** | 803 | 3,076 | 5 | +35% | 1 | 109 | 63 <sub>9.3%</sub> | ▁▅▅▆▆▃▂▃█▄▄█ |
 | 12 | <a href="https://github.com/jod35"><img src="https://avatars.githubusercontent.com/u/47812529?s=48" width="24" height="24" alt=""></a> [jod35](https://github.com/jod35)<br><sub>Jonathan Ssali Kiggundu</sub> | **689** | 521 | 1,321 | 18 | +217% | 2 | 738 | 0 | ▃▄▄▄█▅▁▁▂▃▂▇ |
-| 13 | <a href="https://github.com/Kaweesi-Matia"><img src="https://avatars.githubusercontent.com/u/71219070?s=48" width="24" height="24" alt=""></a> [Kaweesi-Matia](https://github.com/Kaweesi-Matia)<br><sub>Kaweesi Matia</sub> | **672** | 1,119 | 1,119 | 0 | -81% | 0 | 104 | · | ▅▆▆▇▅▇▅▅█▁▁▁ |
+| 13 | <a href="https://github.com/Kaweesi-Matia"><img src="https://avatars.githubusercontent.com/u/71219070?s=48" width="24" height="24" alt=""></a> [Kaweesi-Matia](https://github.com/Kaweesi-Matia)<br><sub>Kaweesi Matia</sub> | **672** | 1,119 | 1,119 | 0 | -81% | 0 | 104 | 0 | ▅▆▆▇▅▇▅▅█▁▁▁ |
 | 14 | <a href="https://github.com/judeotine"><img src="https://avatars.githubusercontent.com/u/75664161?s=48" width="24" height="24" alt=""></a> [judeotine](https://github.com/judeotine)<br><sub>Judeotine</sub> | **646** | 882 | 8,588 | 0 | +15% | 1 | 922 | · | ▂▂▆▂▃▂▂▄▄██▆ |
 | 15 | <a href="https://github.com/Ronlin1"><img src="https://avatars.githubusercontent.com/u/66623378?s=48" width="24" height="24" alt=""></a> [Ronlin1](https://github.com/Ronlin1)<br><sub>Ronnie Atuhaire</sub> | **641** | 1,294 | 3,105 | 153 | +46% | 0 | 136 | · | ▁▁▁▁▁▁▁▂█▂▃▂ |
 | 16 | <a href="https://github.com/BananaChristian"><img src="https://avatars.githubusercontent.com/u/91086239?s=48" width="24" height="24" alt=""></a> [BananaChristian](https://github.com/BananaChristian)<br><sub>Unforgivable</sub> | **636** | 491 | 848 | 5 | +22% | 0 | 114 | · | ▆▄▃▄▃▄▄▅█▇█▆ |

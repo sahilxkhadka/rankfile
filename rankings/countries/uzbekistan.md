@@ -2,7 +2,7 @@
 
 100 ranked out of 21,464 developers who list Uzbekistan on GitHub. Entry needs about 122 followers. Updated 2026-12-25.
 
-8 of the 12 people checked so far published commits co-authored with Claude in the past year.
+8 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/bexgboost"><img src="https://avatars.githubusercontent.com/u/56342698?s=48" width="24" height="24" alt=""></a> [bexgboost](https://github.com/bexgboost)<br><sub>Bex Tuychiev</sub> | **593** | 203 | 9,110 | 5 | +7% | 0 | 230 | 4 <sub>2.1%</sub> | ▂▄██▅▃▂▂▄▂▃▄ |
 | 11 | <a href="https://github.com/ibragimov-owner"><img src="https://avatars.githubusercontent.com/u/233426522?s=48" width="24" height="24" alt=""></a> [ibragimov-owner](https://github.com/ibragimov-owner)<br><sub>Ibragimov Muhammadali</sub> | **583** | 54 | 6,892 | 365+ | 0% | 0 | 254 | 0 | ▅▆▅█▇█▇▇█▇█▆ |
 | 12 | <a href="https://github.com/Azizbek432"><img src="https://avatars.githubusercontent.com/u/217930423?s=48" width="24" height="24" alt=""></a> [Azizbek432](https://github.com/Azizbek432)<br><sub>Azizbek Abdullayev</sub> | **573** | 780 | 918 | 0 | -59% | 6 | 267 | 0 | ▅▄▅▆▃▂▂█▄▁▃▂ |
-| 13 | <a href="https://github.com/Xushnudd"><img src="https://avatars.githubusercontent.com/u/107742731?s=48" width="24" height="24" alt=""></a> [Xushnudd](https://github.com/Xushnudd)<br><sub>Xushnud</sub> | **546** | 582 | 582 | 0 | +172% | 0 | 519 | · | ▅▂▁▄▁▄▂▂▂▆█▂ |
+| 13 | <a href="https://github.com/Xushnudd"><img src="https://avatars.githubusercontent.com/u/107742731?s=48" width="24" height="24" alt=""></a> [Xushnudd](https://github.com/Xushnudd)<br><sub>Xushnud</sub> | **546** | 582 | 582 | 0 | +172% | 0 | 519 | 0 | ▅▂▁▄▁▄▂▂▂▆█▂ |
 | 14 | <a href="https://github.com/yunuscode"><img src="https://avatars.githubusercontent.com/u/69850756?s=48" width="24" height="24" alt=""></a> [yunuscode](https://github.com/yunuscode)<br><sub>Yunusjon Yusupov</sub> | **546** | 93 | 5,188 | 1 | -44% | 0 | 306 | · | ▂▂▂▃▃▅██▅▅▃▂ |
 | 15 | <a href="https://github.com/ElbekDeveloper"><img src="https://avatars.githubusercontent.com/u/52498074?s=48" width="24" height="24" alt=""></a> [ElbekDeveloper](https://github.com/ElbekDeveloper)<br><sub>Elbek</sub> | **543** | 77 | 2,322 | 1 | -51% | 0 | 258 | · | ▃▂▁▂█▄▆▅▄▇▂▂ |
 | 16 | <a href="https://github.com/anfixit"><img src="https://avatars.githubusercontent.com/u/15155982?s=48" width="24" height="24" alt=""></a> [anfixit](https://github.com/anfixit)<br><sub>Anfisa Kovganyuk</sub> | **541** | 1,241 | 1,241 | 0 | -43% | 0 | 149 | · | ▁▁▂▂▁▃▆█▄▄▃▁ |

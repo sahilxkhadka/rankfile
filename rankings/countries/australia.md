@@ -2,7 +2,7 @@
 
 250 ranked out of 163,665 developers who list Australia on GitHub. Entry needs about 501 followers. Updated 2026-12-28.
 
-15 of the 18 people checked so far published commits co-authored with Claude in the past year.
+15 of the 19 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/merill"><img src="https://avatars.githubusercontent.com/u/1288081?s=48" width="24" height="24" alt=""></a> [merill](https://github.com/merill)<br><sub>Merill Fernando</sub> | **904** | 6,620 | 12,812 | 365+ | -4% | 488 | 963 | 732 <sub>13.7%</sub> | ▂▃▂▃▂▃▄▃▄█▄▄ |
 | 12 | <a href="https://github.com/aaronpowell"><img src="https://avatars.githubusercontent.com/u/434140?s=48" width="24" height="24" alt=""></a> [aaronpowell](https://github.com/aaronpowell)<br><sub>Aaron Powell</sub> | **903** | 4,598 | 4,598 | 0 | +35% | 1,842 | 1,544 | 0 | ▄▇▅▄▄▄▄▃▅▆█▆ |
 | 13 | <a href="https://github.com/GrahamDumpleton"><img src="https://avatars.githubusercontent.com/u/507637?s=48" width="24" height="24" alt=""></a> [GrahamDumpleton](https://github.com/GrahamDumpleton)<br><sub>Graham Dumpleton</sub> | **903** | 6,068 | 6,585 | 7 | +54% | 2 | 715 | 0 | ▁▃▂▃▂▂▁▂▃▃█▄ |
-| 14 | <a href="https://github.com/Hona"><img src="https://avatars.githubusercontent.com/u/10430890?s=48" width="24" height="24" alt=""></a> [Hona](https://github.com/Hona)<br><sub>Luke Parker</sub> | **903** | 30,023 | 37,816 | 56 | +28% | 83 | 809 | · | ▁▁▁▁▁▁▁▁▁▂▄█ |
+| 14 | <a href="https://github.com/Hona"><img src="https://avatars.githubusercontent.com/u/10430890?s=48" width="24" height="24" alt=""></a> [Hona](https://github.com/Hona)<br><sub>Luke Parker</sub> | **903** | 30,023 | 37,816 | 56 | +28% | 83 | 809 | 0 | ▁▁▁▁▁▁▁▁▁▂▄█ |
 | 15 | <a href="https://github.com/mithro"><img src="https://avatars.githubusercontent.com/u/21212?s=48" width="24" height="24" alt=""></a> [mithro](https://github.com/mithro)<br><sub>Tim 'mithro' Ansell</sub> | **903** | 35,552 | 46,418 | 46 | 0% | 37 | 1,019 | · | ▁▂▂▂▂▂▂▂█▆▆█ |
 | 16 | <a href="https://github.com/atomiks"><img src="https://avatars.githubusercontent.com/u/22450188?s=48" width="24" height="24" alt=""></a> [atomiks](https://github.com/atomiks) | **902** | 1,808 | 2,106 | 16 | -13% | 453 | 2,554 | 3 <sub>0.2%</sub> | ▄▇▅▆▄▇█▅▄▅▃█ |
 | 17 | <a href="https://github.com/SamSaffron"><img src="https://avatars.githubusercontent.com/u/5213?s=48" width="24" height="24" alt=""></a> [SamSaffron](https://github.com/SamSaffron)<br><sub>Sam</sub> | **894** | 3,708 | 3,708 | 52 | +22% | 307 | 1,474 | 26 <sub>0.4%</sub> | ▅█▅▅▄▅▃▅▆▄█▆ |

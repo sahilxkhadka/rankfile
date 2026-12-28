@@ -2,7 +2,7 @@
 
 100 ranked out of 1,980 developers who list Bahrain on GitHub. Entry needs about 11 followers. Updated 2026-12-25.
 
-10 of the 13 people checked so far published commits co-authored with Claude in the past year.
+10 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/halalgami"><img src="https://avatars.githubusercontent.com/u/136950?s=48" width="24" height="24" alt=""></a> [halalgami](https://github.com/halalgami)<br><sub>Algam</sub> | **579** | 330 | 8,775 | 1 | +11% | 0 | 15 | 141 <sub>73.8%</sub> | ▁▁▁▂▂▂▃▂▅▆█▄ |
 | 12 | <a href="https://github.com/amali01"><img src="https://avatars.githubusercontent.com/u/140966242?s=48" width="24" height="24" alt=""></a> [amali01](https://github.com/amali01)<br><sub>Amjad Ali</sub> | **559** | 352 | 6,674 | 0 | -4% | 1 | 25 | 2 <sub>0.6%</sub> | ▁▁▁▂▂▁▂▂▄▆█▂ |
 | 13 | <a href="https://github.com/kelvindecosta"><img src="https://avatars.githubusercontent.com/u/38982451?s=48" width="24" height="24" alt=""></a> [kelvindecosta](https://github.com/kelvindecosta)<br><sub>Kelvin DeCosta</sub> | **547** | 72 | 6,606 | 10 | +7% | 0 | 91 | 16 <sub>88.9%</sub> | ▁▃▁▂▄▄▄▃▃▄▄█ |
-| 14 | <a href="https://github.com/Maaz-24503"><img src="https://avatars.githubusercontent.com/u/103533417?s=48" width="24" height="24" alt=""></a> [Maaz-24503](https://github.com/Maaz-24503)<br><sub>Maaz Karim</sub> | **545** | 991 | 991 | 0 | -15% | 0 | 16 | · | ██▆▄▇▆▆▄▄▅▅▃ |
+| 14 | <a href="https://github.com/Maaz-24503"><img src="https://avatars.githubusercontent.com/u/103533417?s=48" width="24" height="24" alt=""></a> [Maaz-24503](https://github.com/Maaz-24503)<br><sub>Maaz Karim</sub> | **545** | 991 | 991 | 0 | -15% | 0 | 16 | 0 | ██▆▄▇▆▆▄▄▅▅▃ |
 | 15 | <a href="https://github.com/masterde"><img src="https://avatars.githubusercontent.com/u/96039?s=48" width="24" height="24" alt=""></a> [masterde](https://github.com/masterde)<br><sub>Baker</sub> | **532** | 1,664 | 1,664 | 1 | -30% | 0 | 37 | · | ▁▄▅▁▂▃▅▆▃█▃▁ |
 | 16 | <a href="https://github.com/mufarrah"><img src="https://avatars.githubusercontent.com/u/67714308?s=48" width="24" height="24" alt=""></a> [mufarrah](https://github.com/mufarrah)<br><sub>A.Rahman Mufarrah</sub> | **517** | 35 | 4,062 | 7 | +15% | 0 | 99 | · | ▆▅▆▄▄▆▄▆▆▅█▄ |
 | 17 | <a href="https://github.com/iMythms"><img src="https://avatars.githubusercontent.com/u/87649218?s=48" width="24" height="24" alt=""></a> [iMythms](https://github.com/iMythms)<br><sub>Mytham Jasim</sub> | **511** | 66 | 4,583 | 5 | -71% | 0 | 14 | · | ▇▄▆▇▇▇▆█▆▂▂▄ |

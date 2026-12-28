@@ -2,7 +2,7 @@
 
 102 ranked out of 4,784 developers who list Paraguay on GitHub. Entry needs about 39 followers. Updated 2026-12-25.
 
-7 of the 12 people checked so far published commits co-authored with Claude in the past year.
+7 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/garyservin"><img src="https://avatars.githubusercontent.com/u/475165?s=48" width="24" height="24" alt=""></a> [garyservin](https://github.com/garyservin)<br><sub>Gary Servin</sub> | **639** | 149 | 1,405 | 0 | +105% | 78 | 154 | 0 | ▂▂▇▃▃▄▂▃▄▄█▂ |
 | 11 | <a href="https://github.com/tchx84"><img src="https://avatars.githubusercontent.com/u/481418?s=48" width="24" height="24" alt=""></a> [tchx84](https://github.com/tchx84)<br><sub>Martin Abente Lahaye</sub> | **618** | 378 | 519 | 0 | +82% | 105 | 266 | 0 | ▃▇██▅▂▁▂▄▃▄▄ |
 | 12 | <a href="https://github.com/juanhuttemann"><img src="https://avatars.githubusercontent.com/u/6674725?s=48" width="24" height="24" alt=""></a> [juanhuttemann](https://github.com/juanhuttemann)<br><sub>Juan Hüttemann</sub> | **609** | 1,218 | 3,441 | 16 | +54% | 0 | 82 | 10 <sub>0.9%</sub> | ▃▄▅▂▂▅▄▆▄▆█▇ |
-| 13 | <a href="https://github.com/kennym"><img src="https://avatars.githubusercontent.com/u/160117?s=48" width="24" height="24" alt=""></a> [kennym](https://github.com/kennym)<br><sub>Kenny Meyer</sub> | **605** | 54 | 6,968 | 4 | +1% | 3 | 193 | · | ▂▃▄▄▃▃▅▄▆▅█▄ |
+| 13 | <a href="https://github.com/kennym"><img src="https://avatars.githubusercontent.com/u/160117?s=48" width="24" height="24" alt=""></a> [kennym](https://github.com/kennym)<br><sub>Kenny Meyer</sub> | **605** | 54 | 6,968 | 4 | +1% | 3 | 193 | 0 | ▂▃▄▄▃▃▅▄▆▅█▄ |
 | 14 | <a href="https://github.com/emilioeduardob"><img src="https://avatars.githubusercontent.com/u/18532?s=48" width="24" height="24" alt=""></a> [emilioeduardob](https://github.com/emilioeduardob)<br><sub>Emilio Blanco</sub> | **594** | 119 | 4,367 | 0 | +5% | 1 | 51 | · | ▂▂▁▃▅█▄▄█▄▆▆ |
 | 15 | <a href="https://github.com/lexzer42"><img src="https://avatars.githubusercontent.com/u/134535937?s=48" width="24" height="24" alt=""></a> [lexzer42](https://github.com/lexzer42)<br><sub>Oscar Rojas</sub> | **572** | 310 | 1,007 | 16 | -23% | 0 | 573 | · | ▄▅█▅▄▄▃▄█▅▄▂ |
 | 16 | <a href="https://github.com/blasferna"><img src="https://avatars.githubusercontent.com/u/8385910?s=48" width="24" height="24" alt=""></a> [blasferna](https://github.com/blasferna)<br><sub>Blas Isaias Fernández</sub> | **559** | 97 | 2,851 | 0 | +1% | 0 | 44 | · | ▃▂▂▄▄▄▃▄▄▃█▁ |

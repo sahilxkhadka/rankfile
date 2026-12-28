@@ -2,7 +2,7 @@
 
 100 ranked out of 6,346 developers who list Angola on GitHub. Entry needs about 52 followers. Updated 2026-12-25.
 
-4 of the 13 people checked so far published commits co-authored with Claude in the past year.
+5 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/ortizdavid"><img src="https://avatars.githubusercontent.com/u/70776057?s=48" width="24" height="24" alt=""></a> [ortizdavid](https://github.com/ortizdavid)<br><sub>Ortiz David</sub> | **527** | 502 | 1,800 | 0 | +16% | 0 | 66 | 0 | ▂▄▅▆▂▃▂▃▆█▃▃ |
 | 12 | <a href="https://github.com/goncalveshigino"><img src="https://avatars.githubusercontent.com/u/62660875?s=48" width="24" height="24" alt=""></a> [goncalveshigino](https://github.com/goncalveshigino)<br><sub>Gonçalves  Higino </sub> | **511** | 34 | 1,817 | 5 | +113% | 0 | 86 | 0 | ▁▂▂▃▃▂▃▂▂▂█▅ |
 | 13 | <a href="https://github.com/PedroMakengo"><img src="https://avatars.githubusercontent.com/u/61626420?s=48" width="24" height="24" alt=""></a> [PedroMakengo](https://github.com/PedroMakengo)<br><sub>Pedro Makengo</sub> | **509** | 209 | 1,162 | 2 | +18% | 0 | 90 | 1 <sub>0.6%</sub> | ▃█▆█▅▅▂▃▃▃▃▂ |
-| 14 | <a href="https://github.com/Nicasiomarques"><img src="https://avatars.githubusercontent.com/u/16815826?s=48" width="24" height="24" alt=""></a> [Nicasiomarques](https://github.com/Nicasiomarques)<br><sub>Nicasio Silva</sub> | **506** | 336 | 3,102 | 6 | -2% | 0 | 56 | · | ▄▃▁▄▂▃▇▃▅█▃▆ |
+| 14 | <a href="https://github.com/Nicasiomarques"><img src="https://avatars.githubusercontent.com/u/16815826?s=48" width="24" height="24" alt=""></a> [Nicasiomarques](https://github.com/Nicasiomarques)<br><sub>Nicasio Silva</sub> | **506** | 336 | 3,102 | 6 | -2% | 0 | 56 | 7 <sub>4.1%</sub> | ▄▃▁▄▂▃▇▃▅█▃▆ |
 | 15 | <a href="https://github.com/ivandro-neto"><img src="https://avatars.githubusercontent.com/u/64737334?s=48" width="24" height="24" alt=""></a> [ivandro-neto](https://github.com/ivandro-neto)<br><sub>Ivandro Neto</sub> | **489** | 89 | 2,410 | 0 | +83% | 0 | 52 | · | ▂▃▃▅█▅▃▂▂▅▃▃ |
 | 16 | <a href="https://github.com/felixdomingos1"><img src="https://avatars.githubusercontent.com/u/97100392?s=48" width="24" height="24" alt=""></a> [felixdomingos1](https://github.com/felixdomingos1)<br><sub> Félix Domingos</sub> | **478** | 103 | 1,734 | 0 | -13% | 2 | 54 | · | ▁▂▁▇█▄▆▃▂▃▆▃ |
 | 17 | <a href="https://github.com/tchiinhemba"><img src="https://avatars.githubusercontent.com/u/46297161?s=48" width="24" height="24" alt=""></a> [tchiinhemba](https://github.com/tchiinhemba)<br><sub>Eládio Tchiinhemba</sub> | **474** | 269 | 1,523 | 5 | +234% | 0 | 181 | · | ▁▂▁▃▂▁▂▂▃█▄█ |
@@ -182,9 +182,10 @@
 | # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/ithustle"><img src="https://avatars.githubusercontent.com/u/5114680?s=48" width="24" height="24" alt=""></a> [ithustle](https://github.com/ithustle)<br><sub>Célio Garcia</sub> | **29 <sub>37.2%</sub>** | ▁▂▂▃▂▄▃▃▁▃█▅ |
-| 2 | <a href="https://github.com/jedin01"><img src="https://avatars.githubusercontent.com/u/147453866?s=48" width="24" height="24" alt=""></a> [jedin01](https://github.com/jedin01)<br><sub>Abner Lourenço</sub> | **2 <sub>0.8%</sub>** | ▂▂▁▁▁▂▁▂▁█▇█ |
-| 3 | <a href="https://github.com/noejunior299"><img src="https://avatars.githubusercontent.com/u/153394025?s=48" width="24" height="24" alt=""></a> [noejunior299](https://github.com/noejunior299)<br><sub>Noé Idagi</sub> | **1 <sub>0.3%</sub>** | ▁▁▁▁▁▁▁▁▁▁▂█ |
-| 4 | <a href="https://github.com/PedroMakengo"><img src="https://avatars.githubusercontent.com/u/61626420?s=48" width="24" height="24" alt=""></a> [PedroMakengo](https://github.com/PedroMakengo)<br><sub>Pedro Makengo</sub> | **1 <sub>0.6%</sub>** | ▃█▆█▅▅▂▃▃▃▃▂ |
+| 2 | <a href="https://github.com/Nicasiomarques"><img src="https://avatars.githubusercontent.com/u/16815826?s=48" width="24" height="24" alt=""></a> [Nicasiomarques](https://github.com/Nicasiomarques)<br><sub>Nicasio Silva</sub> | **7 <sub>4.1%</sub>** | ▄▃▁▄▂▃▇▃▅█▃▆ |
+| 3 | <a href="https://github.com/jedin01"><img src="https://avatars.githubusercontent.com/u/147453866?s=48" width="24" height="24" alt=""></a> [jedin01](https://github.com/jedin01)<br><sub>Abner Lourenço</sub> | **2 <sub>0.8%</sub>** | ▂▂▁▁▁▂▁▂▁█▇█ |
+| 4 | <a href="https://github.com/noejunior299"><img src="https://avatars.githubusercontent.com/u/153394025?s=48" width="24" height="24" alt=""></a> [noejunior299](https://github.com/noejunior299)<br><sub>Noé Idagi</sub> | **1 <sub>0.3%</sub>** | ▁▁▁▁▁▁▁▁▁▁▂█ |
+| 5 | <a href="https://github.com/PedroMakengo"><img src="https://avatars.githubusercontent.com/u/61626420?s=48" width="24" height="24" alt=""></a> [PedroMakengo](https://github.com/PedroMakengo)<br><sub>Pedro Makengo</sub> | **1 <sub>0.6%</sub>** | ▃█▆█▅▅▂▃▃▃▃▂ |
 
 </details>
 

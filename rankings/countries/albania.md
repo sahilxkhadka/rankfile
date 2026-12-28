@@ -2,7 +2,7 @@
 
 100 ranked out of 2,892 developers who list Albania on GitHub. Entry needs about 23 followers. Updated 2026-12-25.
 
-11 of the 13 people checked so far published commits co-authored with Claude in the past year.
+12 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/kukalajet"><img src="https://avatars.githubusercontent.com/u/20740821?s=48" width="24" height="24" alt=""></a> [kukalajet](https://github.com/kukalajet)<br><sub>Jeton Kukalaj</sub> | **592** | 226 | 2,941 | 3 | +162% | 0 | 29 | 82 <sub>46.9%</sub> | ▃▂▂▂▄▁▁▂▄▇█▂ |
 | 12 | <a href="https://github.com/deniscerri"><img src="https://avatars.githubusercontent.com/u/64997243?s=48" width="24" height="24" alt=""></a> [deniscerri](https://github.com/deniscerri)<br><sub>Denis Çerri</sub> | **590** | 575 | 575 | 3 | +73% | 0 | 764 | 0 | ▃▆▃▄▂▃▃▂▇██▅ |
 | 13 | <a href="https://github.com/ergishasani"><img src="https://avatars.githubusercontent.com/u/93652055?s=48" width="24" height="24" alt=""></a> [ergishasani](https://github.com/ergishasani)<br><sub>Ergis</sub> | **584** | 87 | 2,183 | 202 | +6% | 4 | 28 | 0 | ▃▃▂▂▂▅▂▄▃▂▄█ |
-| 14 | <a href="https://github.com/eneajaho"><img src="https://avatars.githubusercontent.com/u/25394362?s=48" width="24" height="24" alt=""></a> [eneajaho](https://github.com/eneajaho)<br><sub>Enea Jahollari</sub> | **572** | 334 | 1,536 | 0 | +83% | 32 | 462 | · | ▁▂▁▁▁▂▃▂▃▂█▆ |
+| 14 | <a href="https://github.com/eneajaho"><img src="https://avatars.githubusercontent.com/u/25394362?s=48" width="24" height="24" alt=""></a> [eneajaho](https://github.com/eneajaho)<br><sub>Enea Jahollari</sub> | **572** | 334 | 1,536 | 0 | +83% | 32 | 462 | 21 <sub>10%</sub> | ▁▂▁▁▁▂▃▂▃▂█▆ |
 | 15 | <a href="https://github.com/GentBajko"><img src="https://avatars.githubusercontent.com/u/59751573?s=48" width="24" height="24" alt=""></a> [GentBajko](https://github.com/GentBajko)<br><sub>Gent Bajko</sub> | **547** | 2,680 | 4,850 | 5 | -9% | 0 | 25 | · | ▁▁▁▁▂▂▁▃▇█▃▂ |
 | 16 | <a href="https://github.com/Rolanddoda"><img src="https://avatars.githubusercontent.com/u/18482346?s=48" width="24" height="24" alt=""></a> [Rolanddoda](https://github.com/Rolanddoda)<br><sub>Roland</sub> | **541** | 21 | 852 | 0 | +2% | 0 | 57 | · | ▄▆▄▇▆▅▃▅█▅▄▅ |
 | 17 | <a href="https://github.com/orges"><img src="https://avatars.githubusercontent.com/u/23742757?s=48" width="24" height="24" alt=""></a> [orges](https://github.com/orges) | **530** | 117 | 8,753 | 14 | -7% | 0 | 37 | · | ▂▄▃▄▄▆█▅▆▅▅█ |
@@ -189,9 +189,10 @@
 | 6 | <a href="https://github.com/flakerimi"><img src="https://avatars.githubusercontent.com/u/871482?s=48" width="24" height="24" alt=""></a> [flakerimi](https://github.com/flakerimi)<br><sub>Flakerim Ismani</sub> | **60 <sub>2.8%</sub>** | ▁▂▂▂▂▂▁▃▅▆██ |
 | 7 | <a href="https://github.com/okanerturan"><img src="https://avatars.githubusercontent.com/u/59735073?s=48" width="24" height="24" alt=""></a> [okanerturan](https://github.com/okanerturan)<br><sub>Okan Erturan</sub> | **58 <sub>3.2%</sub>** | ▁▁▂▂▅▄▄▄▄▃▅█ |
 | 8 | <a href="https://github.com/selimaj-dev"><img src="https://avatars.githubusercontent.com/u/103524696?s=48" width="24" height="24" alt=""></a> [selimaj-dev](https://github.com/selimaj-dev)<br><sub>Klesti Selimaj</sub> | **28 <sub>0.9%</sub>** | ▃█▅▆▆▅▄▄▃▁▁▂ |
-| 9 | <a href="https://github.com/orgito1015"><img src="https://avatars.githubusercontent.com/u/86354243?s=48" width="24" height="24" alt=""></a> [orgito1015](https://github.com/orgito1015)<br><sub>PR0F3550R1</sub> | **13 <sub>2.4%</sub>** | ▄█▅▆▃▂▁▁▂▁▂▁ |
-| 10 | <a href="https://github.com/AnXh3L0"><img src="https://avatars.githubusercontent.com/u/25004151?s=48" width="24" height="24" alt=""></a> [AnXh3L0](https://github.com/AnXh3L0)<br><sub>Anxhelo Lushka</sub> | **4 <sub>0.7%</sub>** | ▁▁▁▁▁▃▂▂▄▄█▇ |
-| 11 | <a href="https://github.com/ilirhushi"><img src="https://avatars.githubusercontent.com/u/10850562?s=48" width="24" height="24" alt=""></a> [ilirhushi](https://github.com/ilirhushi)<br><sub>Ilir  Hushi</sub> | **1 <sub>0.3%</sub>** | ▂▃▃▅▄▃▅▄█▅▇█ |
+| 9 | <a href="https://github.com/eneajaho"><img src="https://avatars.githubusercontent.com/u/25394362?s=48" width="24" height="24" alt=""></a> [eneajaho](https://github.com/eneajaho)<br><sub>Enea Jahollari</sub> | **21 <sub>10%</sub>** | ▁▂▁▁▁▂▃▂▃▂█▆ |
+| 10 | <a href="https://github.com/orgito1015"><img src="https://avatars.githubusercontent.com/u/86354243?s=48" width="24" height="24" alt=""></a> [orgito1015](https://github.com/orgito1015)<br><sub>PR0F3550R1</sub> | **13 <sub>2.4%</sub>** | ▄█▅▆▃▂▁▁▂▁▂▁ |
+| 11 | <a href="https://github.com/AnXh3L0"><img src="https://avatars.githubusercontent.com/u/25004151?s=48" width="24" height="24" alt=""></a> [AnXh3L0](https://github.com/AnXh3L0)<br><sub>Anxhelo Lushka</sub> | **4 <sub>0.7%</sub>** | ▁▁▁▁▁▃▂▂▄▄█▇ |
+| 12 | <a href="https://github.com/ilirhushi"><img src="https://avatars.githubusercontent.com/u/10850562?s=48" width="24" height="24" alt=""></a> [ilirhushi](https://github.com/ilirhushi)<br><sub>Ilir  Hushi</sub> | **1 <sub>0.3%</sub>** | ▂▃▃▅▄▃▅▄█▅▇█ |
 
 </details>
 

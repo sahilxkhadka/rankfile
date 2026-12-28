@@ -2,7 +2,7 @@
 
 100 ranked out of 8,295 developers who list Tanzania on GitHub. Entry needs about 71 followers. Updated 2026-12-25.
 
-5 of the 12 people checked so far published commits co-authored with Claude in the past year.
+6 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/eddiegulay"><img src="https://avatars.githubusercontent.com/u/88213379?s=48" width="24" height="24" alt=""></a> [eddiegulay](https://github.com/eddiegulay)<br><sub>Eddie Gulay</sub> | **653** | 348 | 12,888 | 33 | -5% | 3 | 77 | 16 <sub>5.2%</sub> | ▂▂▂▁▃▃▇█▅▃▅▄ |
 | 11 | <a href="https://github.com/fredygerman"><img src="https://avatars.githubusercontent.com/u/26197540?s=48" width="24" height="24" alt=""></a> [fredygerman](https://github.com/fredygerman)<br><sub>Fredy Mgimba</sub> | **646** | 357 | 17,143 | 9 | 0% | 3 | 124 | 11 <sub>3.2%</sub> | ▁▁▁▁▂▄▅▄▄█▇▄ |
 | 12 | <a href="https://github.com/gilbertmunuotz"><img src="https://avatars.githubusercontent.com/u/128461895?s=48" width="24" height="24" alt=""></a> [gilbertmunuotz](https://github.com/gilbertmunuotz)<br><sub>Gilbert Munuo</sub> | **645** | 366 | 1,264 | 0 | +149% | 0 | 247 | 0 | ▁▂█▆▄▄▁▂▂▃▄▃ |
-| 13 | <a href="https://github.com/chaliiwaui"><img src="https://avatars.githubusercontent.com/u/22730819?s=48" width="24" height="24" alt=""></a> [chaliiwaui](https://github.com/chaliiwaui)<br><sub>Chalii wa UI</sub> | **614** | 338 | 9,232 | 2 | +24% | 0 | 91 | · | ▂▃▂▁▂▂▁▂▄▁█▂ |
+| 13 | <a href="https://github.com/chaliiwaui"><img src="https://avatars.githubusercontent.com/u/22730819?s=48" width="24" height="24" alt=""></a> [chaliiwaui](https://github.com/chaliiwaui)<br><sub>Chalii wa UI</sub> | **614** | 338 | 9,232 | 2 | +24% | 0 | 91 | 1 <sub>0.5%</sub> | ▂▃▂▁▂▂▁▂▄▁█▂ |
 | 14 | <a href="https://github.com/genie360s"><img src="https://avatars.githubusercontent.com/u/84270692?s=48" width="24" height="24" alt=""></a> [genie360s](https://github.com/genie360s)<br><sub>Alex Mkwizu</sub> | **614** | 1,509 | 3,005 | 1 | +76% | 0 | 92 | · | ▁▁▁▁▂▂▂▂▄▅▆█ |
 | 15 | <a href="https://github.com/mwijay12"><img src="https://avatars.githubusercontent.com/u/165444351?s=48" width="24" height="24" alt=""></a> [mwijay12](https://github.com/mwijay12)<br><sub>Mwijay Davie </sub> | **608** | 2,165 | 2,787 | 6 | +609% | 0 | 286 | · | ▁▁▁▁▁▂▁▁▁▃█▄ |
 | 16 | <a href="https://github.com/tarxemo"><img src="https://avatars.githubusercontent.com/u/183597077?s=48" width="24" height="24" alt=""></a> [tarxemo](https://github.com/tarxemo)<br><sub>TarXemo</sub> | **607** | 248 | 8,813 | 2 | -76% | 0 | 468 | · | ▇▇█▆▅▅▃▂▃▁▁▁ |
@@ -185,6 +185,7 @@
 | 2 | <a href="https://github.com/nnkogift"><img src="https://avatars.githubusercontent.com/u/30342309?s=48" width="24" height="24" alt=""></a> [nnkogift](https://github.com/nnkogift)<br><sub>Gift Nnko</sub> | **57 <sub>19.3%</sub>** | ▃▄▃█▇▄▆▄▅▃▂▃ |
 | 3 | <a href="https://github.com/eddiegulay"><img src="https://avatars.githubusercontent.com/u/88213379?s=48" width="24" height="24" alt=""></a> [eddiegulay](https://github.com/eddiegulay)<br><sub>Eddie Gulay</sub> | **16 <sub>5.2%</sub>** | ▂▂▂▁▃▃▇█▅▃▅▄ |
 | 4 | <a href="https://github.com/fredygerman"><img src="https://avatars.githubusercontent.com/u/26197540?s=48" width="24" height="24" alt=""></a> [fredygerman](https://github.com/fredygerman)<br><sub>Fredy Mgimba</sub> | **11 <sub>3.2%</sub>** | ▁▁▁▁▂▄▅▄▄█▇▄ |
+| 5 | <a href="https://github.com/chaliiwaui"><img src="https://avatars.githubusercontent.com/u/22730819?s=48" width="24" height="24" alt=""></a> [chaliiwaui](https://github.com/chaliiwaui)<br><sub>Chalii wa UI</sub> | **1 <sub>0.5%</sub>** | ▂▃▂▁▂▂▁▂▄▁█▂ |
 
 </details>
 

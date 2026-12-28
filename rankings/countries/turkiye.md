@@ -2,7 +2,7 @@
 
 100 ranked out of 138,639 developers who list Türkiye on GitHub. Entry needs about 771 followers. Updated 2026-12-25.
 
-10 of the 12 people checked so far published commits co-authored with Claude in the past year.
+10 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/bahattinyunus"><img src="https://avatars.githubusercontent.com/u/83650878?s=48" width="24" height="24" alt=""></a> [bahattinyunus](https://github.com/bahattinyunus)<br><sub>Bahattin Yunus ÇETİN</sub> | **819** | 6,415 | 9,299 | 23 | +203% | 1 | 10,047 | 0 | ▂▁▁▂▂▁▁▁▁▁▁█ |
 | 11 | <a href="https://github.com/VB10"><img src="https://avatars.githubusercontent.com/u/17102578?s=48" width="24" height="24" alt=""></a> [VB10](https://github.com/VB10)<br><sub>Veli Bacik</sub> | **812** | 617 | 5,830 | 5 | +24% | 64 | 3,427 | 26 <sub>5.7%</sub> | ▂▃▃▂▂▂▂▃▃▅█▅ |
 | 12 | <a href="https://github.com/FurkanGozukara"><img src="https://avatars.githubusercontent.com/u/19240467?s=48" width="24" height="24" alt=""></a> [FurkanGozukara](https://github.com/FurkanGozukara)<br><sub>Furkan Gözükara</sub> | **794** | 1,749 | 1,778 | 8 | +78% | 0 | 1,259 | 592 <sub>38.9%</sub> | ▃▃▂▃▂▂▃▄▅▇█▇ |
-| 13 | <a href="https://github.com/hmert"><img src="https://avatars.githubusercontent.com/u/182906?s=48" width="24" height="24" alt=""></a> [hmert](https://github.com/hmert)<br><sub>Hüseyin Mert</sub> | **770** | 877 | 13,099 | 132 | 0% | 33 | 1,777 | · | ▃▂▂▂▂▃▄▂▃▇█▆ |
+| 13 | <a href="https://github.com/hmert"><img src="https://avatars.githubusercontent.com/u/182906?s=48" width="24" height="24" alt=""></a> [hmert](https://github.com/hmert)<br><sub>Hüseyin Mert</sub> | **770** | 877 | 13,099 | 132 | 0% | 33 | 1,777 | 0 | ▃▂▂▂▂▃▄▂▃▇█▆ |
 | 14 | <a href="https://github.com/mustafacagri"><img src="https://avatars.githubusercontent.com/u/7488394?s=48" width="24" height="24" alt=""></a> [mustafacagri](https://github.com/mustafacagri)<br><sub>Mustafa Çağrı Güven</sub> | **769** | 364 | 8,355 | 47 | +24% | 0 | 14,817 | · | ▂▂▂▃▁▂▂▂▇▇▅█ |
 | 15 | <a href="https://github.com/Xetera"><img src="https://avatars.githubusercontent.com/u/24978328?s=48" width="24" height="24" alt=""></a> [Xetera](https://github.com/Xetera)<br><sub>Ali</sub> | **769** | 895 | 2,267 | 0 | -8% | 28 | 838 | · | ▄█▅▅▆▇▄▃▂▅▃▁ |
 | 16 | <a href="https://github.com/kadirnar"><img src="https://avatars.githubusercontent.com/u/36204372?s=48" width="24" height="24" alt=""></a> [kadirnar](https://github.com/kadirnar)<br><sub>Kadir Nar</sub> | **767** | 2,869 | 7,425 | 8 | +45% | 0 | 1,182 | · | ▁▁▁▁▁▁▁▂▃█▂▁ |

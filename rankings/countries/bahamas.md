@@ -2,7 +2,7 @@
 
 100 ranked out of 408 developers who list Bahamas on GitHub. Entry needs about 4 followers. Updated 2026-12-25.
 
-6 of the 13 people checked so far published commits co-authored with Claude in the past year.
+6 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/carlswann"><img src="https://avatars.githubusercontent.com/u/11665573?s=48" width="24" height="24" alt=""></a> [carlswann](https://github.com/carlswann)<br><sub>Carl Swann</sub> | **352** | 1 | 54,023 | 95 | 0% | 0 | 6 | 0 | ▁▁▁▁▁▂▄▃▃▅█▆ |
 | 12 | <a href="https://github.com/Clearwood"><img src="https://avatars.githubusercontent.com/u/11144110?s=48" width="24" height="24" alt=""></a> [Clearwood](https://github.com/Clearwood) | **343** | 6 | 647 | 0 | +63% | 3 | 87 | 0 | ▃█▃▆▃▁▂▂▅▆▄▂ |
 | 13 | <a href="https://github.com/JayRKyd"><img src="https://avatars.githubusercontent.com/u/63754188?s=48" width="24" height="24" alt=""></a> [JayRKyd](https://github.com/JayRKyd)<br><sub>Jay Knowles</sub> | **323** | 566 | 566 | 0 | -51% | 0 | 6 | 436 <sub>84.8%</sub> | ▁▁▁▁▃█▅▂▄▂▃▂ |
-| 14 | <a href="https://github.com/jsphpndr"><img src="https://avatars.githubusercontent.com/u/30876622?s=48" width="24" height="24" alt=""></a> [jsphpndr](https://github.com/jsphpndr)<br><sub>Joseph Pinder</sub> | **318** | 56 | 1,739 | 6 | -53% | 0 | 38 | · | ▁▁▁▁▁▁▅█▃▁▂▇ |
+| 14 | <a href="https://github.com/jsphpndr"><img src="https://avatars.githubusercontent.com/u/30876622?s=48" width="24" height="24" alt=""></a> [jsphpndr](https://github.com/jsphpndr)<br><sub>Joseph Pinder</sub> | **318** | 56 | 1,739 | 6 | -53% | 0 | 38 | 0 | ▁▁▁▁▁▁▅█▃▁▂▇ |
 | 15 | <a href="https://github.com/Reheight"><img src="https://avatars.githubusercontent.com/u/49356068?s=48" width="24" height="24" alt=""></a> [Reheight](https://github.com/Reheight) | **274** | 741 | 741 | 0 | +206% | 0 | 7 | · | ▁▁▁▁▁▁▁▁▁▁▁█ |
 | 16 | <a href="https://github.com/TerryJG"><img src="https://avatars.githubusercontent.com/u/149449194?s=48" width="24" height="24" alt=""></a> [TerryJG](https://github.com/TerryJG)<br><sub>Terrance</sub> | **247** | 13 | 1,528 | 0 | +369% | 0 | 7 | · | ▂▁▁▁▂▂▂▁▃▃█▃ |
 | 17 | <a href="https://github.com/janajmccardy"><img src="https://avatars.githubusercontent.com/u/107567787?s=48" width="24" height="24" alt=""></a> [janajmccardy](https://github.com/janajmccardy)<br><sub>Jana JM</sub> | **219** | 0 | 2,441 | 0 | +105% | 0 | 5 | · | ▁▃▁▂▂▂▂▃▄█▄▆ |

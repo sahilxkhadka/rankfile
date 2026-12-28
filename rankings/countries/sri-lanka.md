@@ -2,7 +2,7 @@
 
 100 ranked out of 39,651 developers who list Sri Lanka on GitHub. Entry needs about 184 followers. Updated 2026-12-25.
 
-8 of the 12 people checked so far published commits co-authored with Claude in the past year.
+9 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/shenald-dev"><img src="https://avatars.githubusercontent.com/u/245350826?s=48" width="24" height="24" alt=""></a> [shenald-dev](https://github.com/shenald-dev)<br><sub>Shenal Diluksha</sub> | **751** | 6,079 | 6,079 | 64 | +946% | 0 | 741 | 0 | ▁▁▂▅▇█▁▁▁▁▄▁ |
 | 11 | <a href="https://github.com/sirinath"><img src="https://avatars.githubusercontent.com/u/637415?s=48" width="24" height="24" alt=""></a> [sirinath](https://github.com/sirinath)<br><sub>Suminda Sirinath Salpitikorala Dharmasena</sub> | **692** | 656 | 2,700 | 13 | +8% | 4 | 403 | 179 <sub>93.2%</sub> | ▂▁▁▂▁▁▁▂▁▁▁█ |
 | 12 | <a href="https://github.com/SadeeshaJayaweera"><img src="https://avatars.githubusercontent.com/u/132116738?s=48" width="24" height="24" alt=""></a> [SadeeshaJayaweera](https://github.com/SadeeshaJayaweera)<br><sub>Sadeesha Jayaweera</sub> | **670** | 4,848 | 6,788 | 5 | +52% | 1 | 989 | 0 | ▁▂▁▁▁▁▁▇█▄▄▄ |
-| 13 | <a href="https://github.com/ChanithaAbey"><img src="https://avatars.githubusercontent.com/u/88194333?s=48" width="24" height="24" alt=""></a> [ChanithaAbey](https://github.com/ChanithaAbey)<br><sub>Chanitha Abeygunawardena </sub> | **655** | 431 | 1,090 | 69 | +192% | 0 | 632 | · | ▁▂▁▂▃▂▁▂▂▂▄█ |
+| 13 | <a href="https://github.com/ChanithaAbey"><img src="https://avatars.githubusercontent.com/u/88194333?s=48" width="24" height="24" alt=""></a> [ChanithaAbey](https://github.com/ChanithaAbey)<br><sub>Chanitha Abeygunawardena </sub> | **655** | 431 | 1,090 | 69 | +192% | 0 | 632 | unclear | ▁▂▁▂▃▂▁▂▂▂▄█ |
 | 14 | <a href="https://github.com/kakopappa"><img src="https://avatars.githubusercontent.com/u/7474406?s=48" width="24" height="24" alt=""></a> [kakopappa](https://github.com/kakopappa)<br><sub>Aruna Tennakoon</sub> | **642** | 486 | 1,099 | 1 | +77% | 0 | 354 | · | ▅▂▂▂▂▂▁▁█▄▃▂ |
 | 15 | <a href="https://github.com/mnpsnuwan"><img src="https://avatars.githubusercontent.com/u/13162846?s=48" width="24" height="24" alt=""></a> [mnpsnuwan](https://github.com/mnpsnuwan)<br><sub>Nuwan Samarasinghe</sub> | **636** | 1,405 | 3,181 | 69 | +81% | 0 | 1,239 | · | ▄▅▃▄▄▄▃▂▇▆▇█ |
 | 16 | <a href="https://github.com/lakinduakash"><img src="https://avatars.githubusercontent.com/u/12690013?s=48" width="24" height="24" alt=""></a> [lakinduakash](https://github.com/lakinduakash)<br><sub>Lakindu Akash</sub> | **628** | 37 | 3,041 | 0 | +23% | 6 | 201 | · | ▃▆▄▅▇█▄▃▄▃▇▅ |

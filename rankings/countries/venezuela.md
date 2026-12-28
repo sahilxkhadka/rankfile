@@ -2,7 +2,7 @@
 
 100 ranked out of 17,552 developers who list Venezuela on GitHub. Entry needs about 63 followers. Updated 2026-12-25.
 
-6 of the 12 people checked so far published commits co-authored with Claude in the past year.
+7 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/asdrubalivan"><img src="https://avatars.githubusercontent.com/u/1117046?s=48" width="24" height="24" alt=""></a> [asdrubalivan](https://github.com/asdrubalivan)<br><sub>Asdrúbal Iván Suárez Rivera</sub> | **695** | 454 | 5,034 | 1 | +23% | 8 | 80 | 164 <sub>64.6%</sub> | ▄█▃▃▃▇▂▄▅▅█▂ |
 | 11 | <a href="https://github.com/mardous"><img src="https://avatars.githubusercontent.com/u/37917778?s=48" width="24" height="24" alt=""></a> [mardous](https://github.com/mardous)<br><sub>Christian</sub> | **663** | 922 | 972 | 1 | -66% | 10 | 172 | 3 <sub>0.1%</sub> | ▆▄▄▅█▅▄▅▆▂▁▂ |
 | 12 | <a href="https://github.com/wilsenhc"><img src="https://avatars.githubusercontent.com/u/13445515?s=48" width="24" height="24" alt=""></a> [wilsenhc](https://github.com/wilsenhc)<br><sub>Wilsen Hernández</sub> | **658** | 512 | 4,073 | 0 | +8% | 2 | 63 | 0 | ▃▆██▅▆▇▅▅▄█▆ |
-| 13 | <a href="https://github.com/AlexR1712"><img src="https://avatars.githubusercontent.com/u/8460736?s=48" width="24" height="24" alt=""></a> [AlexR1712](https://github.com/AlexR1712)<br><sub>Alexander J. Rodriguez D.</sub> | **654** | 192 | 6,711 | 90 | +74% | 0 | 228 | · | ▁▁▁▂▂▁▂▁▄█▃▅ |
+| 13 | <a href="https://github.com/AlexR1712"><img src="https://avatars.githubusercontent.com/u/8460736?s=48" width="24" height="24" alt=""></a> [AlexR1712](https://github.com/AlexR1712)<br><sub>Alexander J. Rodriguez D.</sub> | **654** | 192 | 6,711 | 90 | +74% | 0 | 228 | 5 <sub>3.3%</sub> | ▁▁▁▂▂▁▂▁▄█▃▅ |
 | 14 | <a href="https://github.com/rockcesar"><img src="https://avatars.githubusercontent.com/u/5984401?s=48" width="24" height="24" alt=""></a> [rockcesar](https://github.com/rockcesar)<br><sub>César Cordero Rodríguez</sub> | **649** | 2,571 | 2,571 | 4 | -36% | 0 | 143 | · | ▄█▇▃▅▆▆▄▃▄▄▂ |
 | 15 | <a href="https://github.com/edwinvrgs"><img src="https://avatars.githubusercontent.com/u/9091905?s=48" width="24" height="24" alt=""></a> [edwinvrgs](https://github.com/edwinvrgs)<br><sub>Edwin Vargas</sub> | **629** | 135 | 5,053 | 54 | +34% | 2 | 83 | · | ▂▆▂▃▂▃▂▄▃▄█▆ |
 | 16 | <a href="https://github.com/ShonnyAIO"><img src="https://avatars.githubusercontent.com/u/59207255?s=48" width="24" height="24" alt=""></a> [ShonnyAIO](https://github.com/ShonnyAIO)<br><sub>Jonathan Torres</sub> | **594** | 198 | 2,533 | 0 | -31% | 0 | 66 | · | ▄▇▄▆▃▅█▆▄▄▄▃ |
@@ -185,8 +185,9 @@
 | 2 | <a href="https://github.com/jlcarrascof"><img src="https://avatars.githubusercontent.com/u/86327867?s=48" width="24" height="24" alt=""></a> [jlcarrascof](https://github.com/jlcarrascof)<br><sub>Javier Jesus Martínez Fariñas</sub> | **273 <sub>9.3%</sub>** | █▇▆▅▃▄▃▄▂█▆▄ |
 | 3 | <a href="https://github.com/asdrubalivan"><img src="https://avatars.githubusercontent.com/u/1117046?s=48" width="24" height="24" alt=""></a> [asdrubalivan](https://github.com/asdrubalivan)<br><sub>Asdrúbal Iván Suárez Rivera</sub> | **164 <sub>64.6%</sub>** | ▄█▃▃▃▇▂▄▅▅█▂ |
 | 4 | <a href="https://github.com/danestves"><img src="https://avatars.githubusercontent.com/u/31737273?s=48" width="24" height="24" alt=""></a> [danestves](https://github.com/danestves)<br><sub>Daniel Esteves</sub> | **88 <sub>2.9%</sub>** | ▁▂▂▃▂▃▄█▄▅█▆ |
-| 5 | <a href="https://github.com/mardous"><img src="https://avatars.githubusercontent.com/u/37917778?s=48" width="24" height="24" alt=""></a> [mardous](https://github.com/mardous)<br><sub>Christian</sub> | **3 <sub>0.1%</sub>** | ▆▄▄▅█▅▄▅▆▂▁▂ |
-| 6 | <a href="https://github.com/LuisAlejandro"><img src="https://avatars.githubusercontent.com/u/324683?s=48" width="24" height="24" alt=""></a> [LuisAlejandro](https://github.com/LuisAlejandro)<br><sub>Luis Alejandro Martínez</sub> | **2 <sub>0.1%</sub>** | ▂▂▂▂▂▆▇█▄▂█▆ |
+| 5 | <a href="https://github.com/AlexR1712"><img src="https://avatars.githubusercontent.com/u/8460736?s=48" width="24" height="24" alt=""></a> [AlexR1712](https://github.com/AlexR1712)<br><sub>Alexander J. Rodriguez D.</sub> | **5 <sub>3.3%</sub>** | ▁▁▁▂▂▁▂▁▄█▃▅ |
+| 6 | <a href="https://github.com/mardous"><img src="https://avatars.githubusercontent.com/u/37917778?s=48" width="24" height="24" alt=""></a> [mardous](https://github.com/mardous)<br><sub>Christian</sub> | **3 <sub>0.1%</sub>** | ▆▄▄▅█▅▄▅▆▂▁▂ |
+| 7 | <a href="https://github.com/LuisAlejandro"><img src="https://avatars.githubusercontent.com/u/324683?s=48" width="24" height="24" alt=""></a> [LuisAlejandro](https://github.com/LuisAlejandro)<br><sub>Luis Alejandro Martínez</sub> | **2 <sub>0.1%</sub>** | ▂▂▂▂▂▆▇█▄▂█▆ |
 
 </details>
 

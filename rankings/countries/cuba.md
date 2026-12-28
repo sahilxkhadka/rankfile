@@ -2,7 +2,7 @@
 
 97 ranked out of 2,711 developers who list Cuba on GitHub. Entry needs about 24 followers. Updated 2026-12-25.
 
-5 of the 13 people checked so far published commits co-authored with Claude in the past year.
+5 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/brianpl990227"><img src="https://avatars.githubusercontent.com/u/42151736?s=48" width="24" height="24" alt=""></a> [brianpl990227](https://github.com/brianpl990227)<br><sub>Brian Pérez López</sub> | **571** | 53 | 3,547 | 5 | +99% | 4 | 29 | 0 | ▃▄▃▄▂▂▃▃▄▆▇█ |
 | 12 | <a href="https://github.com/PushoDev"><img src="https://avatars.githubusercontent.com/u/130678121?s=48" width="24" height="24" alt=""></a> [PushoDev](https://github.com/PushoDev)<br><sub>Luis A. Guisado</sub> | **570** | 169 | 1,488 | 2 | -4% | 0 | 135 | 1 <sub>0.8%</sub> | ▃▄▃▄▅▅▄█▆▇▆▂ |
 | 13 | <a href="https://github.com/blacknoize404"><img src="https://avatars.githubusercontent.com/u/43705332?s=48" width="24" height="24" alt=""></a> [blacknoize404](https://github.com/blacknoize404)<br><sub>Barnés</sub> | **556** | 874 | 4,222 | 9 | +140% | 1 | 70 | 6 <sub>0.9%</sub> | ▂▁▁▁▁▃▁▂▂▇█▃ |
-| 14 | <a href="https://github.com/Chichimokers"><img src="https://avatars.githubusercontent.com/u/87203631?s=48" width="24" height="24" alt=""></a> [Chichimokers](https://github.com/Chichimokers)<br><sub>Ernesto Rodriguez Castillo</sub> | **534** | 1,460 | 2,633 | 0 | +24% | 0 | 31 | · | ▂▆▂▅▂▃▆▂▂█▃▃ |
+| 14 | <a href="https://github.com/Chichimokers"><img src="https://avatars.githubusercontent.com/u/87203631?s=48" width="24" height="24" alt=""></a> [Chichimokers](https://github.com/Chichimokers)<br><sub>Ernesto Rodriguez Castillo</sub> | **534** | 1,460 | 2,633 | 0 | +24% | 0 | 31 | 0 | ▂▆▂▅▂▃▆▂▂█▃▃ |
 | 15 | <a href="https://github.com/MiguelAntonioRS"><img src="https://avatars.githubusercontent.com/u/159189630?s=48" width="24" height="24" alt=""></a> [MiguelAntonioRS](https://github.com/MiguelAntonioRS)<br><sub>Miguel</sub> | **509** | 3,018 | 3,065 | 0 | +38% | 0 | 29 | · | ▄█▇▅▅▁▁▁▁▁▁▁ |
 | 16 | <a href="https://github.com/cuza"><img src="https://avatars.githubusercontent.com/u/10126324?s=48" width="24" height="24" alt=""></a> [cuza](https://github.com/cuza)<br><sub>Dave Cuza</sub> | **492** | 334 | 1,669 | 0 | +627% | 14 | 50 | · | ▁▁▁▁▁▁▁▁▁▃█▂ |
 | 17 | <a href="https://github.com/Tnoob-dev"><img src="https://avatars.githubusercontent.com/u/93684341?s=48" width="24" height="24" alt=""></a> [Tnoob-dev](https://github.com/Tnoob-dev)<br><sub>Cristian Manuel de León Monzón</sub> | **488** | 424 | 488 | 2 | -63% | 0 | 57 | · | ▂▂▂▂▂▆█▆▄▄▁▂ |

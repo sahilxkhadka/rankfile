@@ -2,7 +2,7 @@
 
 100 ranked out of 13,457 developers who list Algeria on GitHub. Entry needs about 149 followers. Updated 2026-12-25.
 
-8 of the 13 people checked so far published commits co-authored with Claude in the past year.
+9 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/01walid"><img src="https://avatars.githubusercontent.com/u/983020?s=48" width="24" height="24" alt=""></a> [01walid](https://github.com/01walid)<br><sub>Walid ZIOUCHE</sub> | **650** | 112 | 3,341 | 34 | +589% | 2 | 432 | 46 <sub>50%</sub> | ▁▁▁▂▁▂▁▁▂▆▃█ |
 | 12 | <a href="https://github.com/x4nth055"><img src="https://avatars.githubusercontent.com/u/37851086?s=48" width="24" height="24" alt=""></a> [x4nth055](https://github.com/x4nth055)<br><sub>Rockikz</sub> | **644** | 199 | 1,643 | 2 | +20% | 0 | 850 | 0 | ▃▄▃▃▄▅▆▄█▆█▄ |
 | 13 | <a href="https://github.com/aladin002dz"><img src="https://avatars.githubusercontent.com/u/26669835?s=48" width="24" height="24" alt=""></a> [aladin002dz](https://github.com/aladin002dz)<br><sub>Mahfoudh Arous</sub> | **625** | 557 | 926 | 0 | +23% | 53 | 281 | 88 <sub>22.3%</sub> | ▅▄▃▂▂▂▂▄█▇▃▂ |
-| 14 | <a href="https://github.com/Kadacheahmedrami"><img src="https://avatars.githubusercontent.com/u/147886553?s=48" width="24" height="24" alt=""></a> [Kadacheahmedrami](https://github.com/Kadacheahmedrami)<br><sub>Kadache ahmed rami</sub> | **621** | 528 | 2,228 | 8 | +29% | 0 | 282 | · | ▃▅▂▂▄▆▃▃▃▄▆█ |
+| 14 | <a href="https://github.com/Kadacheahmedrami"><img src="https://avatars.githubusercontent.com/u/147886553?s=48" width="24" height="24" alt=""></a> [Kadacheahmedrami](https://github.com/Kadacheahmedrami)<br><sub>Kadache ahmed rami</sub> | **621** | 528 | 2,228 | 8 | +29% | 0 | 282 | 31 <sub>7.7%</sub> | ▃▅▂▂▄▆▃▃▃▄▆█ |
 | 15 | <a href="https://github.com/tixxdz"><img src="https://avatars.githubusercontent.com/u/1549291?s=48" width="24" height="24" alt=""></a> [tixxdz](https://github.com/tixxdz)<br><sub>Djalal Harouni</sub> | **613** | 187 | 2,114 | 0 | +42% | 6 | 231 | · | ▁▂▄▄▄▂▂▃▃▂▄█ |
 | 16 | <a href="https://github.com/Hamza5"><img src="https://avatars.githubusercontent.com/u/7011111?s=48" width="24" height="24" alt=""></a> [Hamza5](https://github.com/Hamza5)<br><sub>Hamza Abbad</sub> | **612** | 221 | 1,148 | 7 | +302% | 0 | 745 | · | ▂▂▁▂▂▁▁▁▂▁▄█ |
 | 17 | <a href="https://github.com/Samir-Guenchi"><img src="https://avatars.githubusercontent.com/u/110299280?s=48" width="24" height="24" alt=""></a> [Samir-Guenchi](https://github.com/Samir-Guenchi)<br><sub>Samir Guenchi</sub> | **605** | 665 | 5,552 | 7 | +387% | 0 | 172 | · | ▄▄▂▅▂▁▁▁▂██▂ |
@@ -186,9 +186,10 @@
 | 3 | <a href="https://github.com/youknowriad"><img src="https://avatars.githubusercontent.com/u/272444?s=48" width="24" height="24" alt=""></a> [youknowriad](https://github.com/youknowriad)<br><sub>Riad Benguella</sub> | **312 <sub>14.4%</sub>** | ▄▆▄▃▄▃▂▃▄▆▆█ |
 | 4 | <a href="https://github.com/aladin002dz"><img src="https://avatars.githubusercontent.com/u/26669835?s=48" width="24" height="24" alt=""></a> [aladin002dz](https://github.com/aladin002dz)<br><sub>Mahfoudh Arous</sub> | **88 <sub>22.3%</sub>** | ▅▄▃▂▂▂▂▄█▇▃▂ |
 | 5 | <a href="https://github.com/01walid"><img src="https://avatars.githubusercontent.com/u/983020?s=48" width="24" height="24" alt=""></a> [01walid](https://github.com/01walid)<br><sub>Walid ZIOUCHE</sub> | **46 <sub>50%</sub>** | ▁▁▁▂▁▂▁▁▂▆▃█ |
-| 6 | <a href="https://github.com/wailbentafat"><img src="https://avatars.githubusercontent.com/u/150479778?s=48" width="24" height="24" alt=""></a> [wailbentafat](https://github.com/wailbentafat)<br><sub>bentafat wail</sub> | **25 <sub>1.8%</sub>** | ▂▄▃▃▃▄▃▃▅▆█▆ |
-| 7 | <a href="https://github.com/hexxt-git"><img src="https://avatars.githubusercontent.com/u/88392191?s=48" width="24" height="24" alt=""></a> [hexxt-git](https://github.com/hexxt-git)<br><sub>Salah Zeghdani</sub> | **6 <sub>0.7%</sub>** | ▂▂▂▃▂▂▃▃▃▃█▄ |
-| 8 | <a href="https://github.com/mhdcodes"><img src="https://avatars.githubusercontent.com/u/9967336?s=48" width="24" height="24" alt=""></a> [mhdcodes](https://github.com/mhdcodes)<br><sub>MHD</sub> | **3 <sub>1.7%</sub>** | ▆█▅▅▄▄▅▆▃▃█▃ |
+| 6 | <a href="https://github.com/Kadacheahmedrami"><img src="https://avatars.githubusercontent.com/u/147886553?s=48" width="24" height="24" alt=""></a> [Kadacheahmedrami](https://github.com/Kadacheahmedrami)<br><sub>Kadache ahmed rami</sub> | **31 <sub>7.7%</sub>** | ▃▅▂▂▄▆▃▃▃▄▆█ |
+| 7 | <a href="https://github.com/wailbentafat"><img src="https://avatars.githubusercontent.com/u/150479778?s=48" width="24" height="24" alt=""></a> [wailbentafat](https://github.com/wailbentafat)<br><sub>bentafat wail</sub> | **25 <sub>1.8%</sub>** | ▂▄▃▃▃▄▃▃▅▆█▆ |
+| 8 | <a href="https://github.com/hexxt-git"><img src="https://avatars.githubusercontent.com/u/88392191?s=48" width="24" height="24" alt=""></a> [hexxt-git](https://github.com/hexxt-git)<br><sub>Salah Zeghdani</sub> | **6 <sub>0.7%</sub>** | ▂▂▂▃▂▂▃▃▃▃█▄ |
+| 9 | <a href="https://github.com/mhdcodes"><img src="https://avatars.githubusercontent.com/u/9967336?s=48" width="24" height="24" alt=""></a> [mhdcodes](https://github.com/mhdcodes)<br><sub>MHD</sub> | **3 <sub>1.7%</sub>** | ▆█▅▅▄▄▅▆▃▃█▃ |
 
 </details>
 

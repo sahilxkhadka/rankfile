@@ -2,7 +2,7 @@
 
 100 ranked out of 6,546 developers who list Cameroon on GitHub. Entry needs about 52 followers. Updated 2026-12-25.
 
-8 of the 13 people checked so far published commits co-authored with Claude in the past year.
+9 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/Level237"><img src="https://avatars.githubusercontent.com/u/84333489?s=48" width="24" height="24" alt=""></a> [Level237](https://github.com/Level237)<br><sub>Balep Martin</sub> | **721** | 1,165 | 1,228 | 3 | -10% | 1 | 252 | 0 | ▄▆▇█▃▃▅▅▅▅▄▄ |
 | 12 | <a href="https://github.com/na2axl"><img src="https://avatars.githubusercontent.com/u/14062034?s=48" width="24" height="24" alt=""></a> [na2axl](https://github.com/na2axl)<br><sub>Nana Axel</sub> | **683** | 1,476 | 4,202 | 7 | +91% | 3 | 65 | 96 <sub>7.4%</sub> | ▁▂▂▂▄▃▃▂▂▄█▃ |
 | 13 | <a href="https://github.com/Valsuh45"><img src="https://avatars.githubusercontent.com/u/148695389?s=48" width="24" height="24" alt=""></a> [Valsuh45](https://github.com/Valsuh45)<br><sub>Valantine Suh</sub> | **680** | 361 | 2,596 | 6 | -5% | 33 | 68 | 15 <sub>8.5%</sub> | ▂▂▂▃▅▃▄▅▆█▃▇ |
-| 14 | <a href="https://github.com/andrew21-mch"><img src="https://avatars.githubusercontent.com/u/58951422?s=48" width="24" height="24" alt=""></a> [andrew21-mch](https://github.com/andrew21-mch)<br><sub>Nfon Andrew</sub> | **678** | 659 | 6,086 | 1 | +46% | 1 | 88 | · | ▂█▆▇▇▆▃▂▄▃▆▄ |
+| 14 | <a href="https://github.com/andrew21-mch"><img src="https://avatars.githubusercontent.com/u/58951422?s=48" width="24" height="24" alt=""></a> [andrew21-mch](https://github.com/andrew21-mch)<br><sub>Nfon Andrew</sub> | **678** | 659 | 6,086 | 1 | +46% | 1 | 88 | 3 <sub>0.7%</sub> | ▂█▆▇▇▆▃▂▄▃▆▄ |
 | 15 | <a href="https://github.com/DipandaAser"><img src="https://avatars.githubusercontent.com/u/54457328?s=48" width="24" height="24" alt=""></a> [DipandaAser](https://github.com/DipandaAser)<br><sub>Dipanda Aser</sub> | **673** | 242 | 4,079 | 39 | -30% | 1 | 69 | · | ▂▂▃▃▃▃▃▃▄▂▃█ |
 | 16 | <a href="https://github.com/dilane3"><img src="https://avatars.githubusercontent.com/u/68383483?s=48" width="24" height="24" alt=""></a> [dilane3](https://github.com/dilane3)<br><sub>kombou dilane</sub> | **669** | 1,074 | 2,470 | 0 | +55% | 1 | 82 | · | ▂▂▁▂▃▃▃▃▄█▆▃ |
 | 17 | <a href="https://github.com/Nkwenti-Severian-Ndongtsop"><img src="https://avatars.githubusercontent.com/u/180976800?s=48" width="24" height="24" alt=""></a> [Nkwenti-Severian-Ndongtsop](https://github.com/Nkwenti-Severian-Ndongtsop)<br><sub>&#64;Nkwenti &#64;Severian</sub> | **659** | 493 | 1,592 | 0 | -48% | 61 | 355 | · | ▁▃▃▂▂▁▃▆█▃▃▂ |
@@ -187,8 +187,9 @@
 | 4 | <a href="https://github.com/iws3"><img src="https://avatars.githubusercontent.com/u/193780176?s=48" width="24" height="24" alt=""></a> [iws3](https://github.com/iws3)<br><sub>Fonyuy Gita</sub> | **38 <sub>0.5%</sub>** | ▁▂▄█▄▂▁▁▂▂▁▁ |
 | 5 | <a href="https://github.com/Arielpetit"><img src="https://avatars.githubusercontent.com/u/111531313?s=48" width="24" height="24" alt=""></a> [Arielpetit](https://github.com/Arielpetit)<br><sub>arielpetit</sub> | **22 <sub>1.9%</sub>** | ▂▇▄▃▁▃▃▄█▅█▇ |
 | 6 | <a href="https://github.com/Valsuh45"><img src="https://avatars.githubusercontent.com/u/148695389?s=48" width="24" height="24" alt=""></a> [Valsuh45](https://github.com/Valsuh45)<br><sub>Valantine Suh</sub> | **15 <sub>8.5%</sub>** | ▂▂▂▃▅▃▄▅▆█▃▇ |
-| 7 | <a href="https://github.com/AssahBismarkabah"><img src="https://avatars.githubusercontent.com/u/134822946?s=48" width="24" height="24" alt=""></a> [AssahBismarkabah](https://github.com/AssahBismarkabah)<br><sub>Assah Bismark</sub> | **1 <sub>0.1%</sub>** | ▂▃▃▅▅▆▆▆▃██▇ |
-| 8 | <a href="https://github.com/elroykanye"><img src="https://avatars.githubusercontent.com/u/68631069?s=48" width="24" height="24" alt=""></a> [elroykanye](https://github.com/elroykanye)<br><sub>Elroy Kimbi</sub> | **1 <sub>0.1%</sub>** | ▂▂▁▁▁▆█▃▇▄▄▅ |
+| 7 | <a href="https://github.com/andrew21-mch"><img src="https://avatars.githubusercontent.com/u/58951422?s=48" width="24" height="24" alt=""></a> [andrew21-mch](https://github.com/andrew21-mch)<br><sub>Nfon Andrew</sub> | **3 <sub>0.7%</sub>** | ▂█▆▇▇▆▃▂▄▃▆▄ |
+| 8 | <a href="https://github.com/AssahBismarkabah"><img src="https://avatars.githubusercontent.com/u/134822946?s=48" width="24" height="24" alt=""></a> [AssahBismarkabah](https://github.com/AssahBismarkabah)<br><sub>Assah Bismark</sub> | **1 <sub>0.1%</sub>** | ▂▃▃▅▅▆▆▆▃██▇ |
+| 9 | <a href="https://github.com/elroykanye"><img src="https://avatars.githubusercontent.com/u/68631069?s=48" width="24" height="24" alt=""></a> [elroykanye](https://github.com/elroykanye)<br><sub>Elroy Kimbi</sub> | **1 <sub>0.1%</sub>** | ▂▂▁▁▁▆█▃▇▄▄▅ |
 
 </details>
 

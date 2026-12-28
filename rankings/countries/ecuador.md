@@ -2,7 +2,7 @@
 
 100 ranked out of 16,141 developers who list Ecuador on GitHub. Entry needs about 55 followers. Updated 2026-12-25.
 
-7 of the 13 people checked so far published commits co-authored with Claude in the past year.
+8 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/devrchancay"><img src="https://avatars.githubusercontent.com/u/4138285?s=48" width="24" height="24" alt=""></a> [devrchancay](https://github.com/devrchancay)<br><sub>Ramón Chancay Ortega </sub> | **685** | 358 | 10,341 | 32 | +2% | 0 | 109 | 0 | ▁▃▅█▅▄▃▂▅▄▃▅ |
 | 12 | <a href="https://github.com/ronnypro1"><img src="https://avatars.githubusercontent.com/u/77854490?s=48" width="24" height="24" alt=""></a> [ronnypro1](https://github.com/ronnypro1)<br><sub>RN&#95;ny</sub> | **658** | 264 | 9,631 | 0 | +5% | 0 | 69 | 0 | ▄███▄▃▂▂▃▂▃▄ |
 | 13 | <a href="https://github.com/LuisReinoso"><img src="https://avatars.githubusercontent.com/u/7484215?s=48" width="24" height="24" alt=""></a> [LuisReinoso](https://github.com/LuisReinoso)<br><sub>Luis Reinoso</sub> | **641** | 620 | 7,878 | 1 | +22% | 0 | 99 | 0 | ▄▄▂▃▂▁▄▄▃▃▅█ |
-| 14 | <a href="https://github.com/cagr1"><img src="https://avatars.githubusercontent.com/u/18517357?s=48" width="24" height="24" alt=""></a> [cagr1](https://github.com/cagr1)<br><sub>Carlos Gallardo</sub> | **634** | 2,638 | 3,527 | 166 | +63% | 0 | 73 | · | ▁▂▁▂▂▃▃▃▆█▇█ |
+| 14 | <a href="https://github.com/cagr1"><img src="https://avatars.githubusercontent.com/u/18517357?s=48" width="24" height="24" alt=""></a> [cagr1](https://github.com/cagr1)<br><sub>Carlos Gallardo</sub> | **634** | 2,638 | 3,527 | 166 | +63% | 0 | 73 | 1,826 <sub>68.5%</sub> | ▁▂▁▂▂▃▃▃▆█▇█ |
 | 15 | <a href="https://github.com/elkuku"><img src="https://avatars.githubusercontent.com/u/33978?s=48" width="24" height="24" alt=""></a> [elkuku](https://github.com/elkuku)<br><sub>Nikolai Plath</sub> | **612** | 2,290 | 2,471 | 4 | +412% | 0 | 92 | · | ▃▃▃▃▁▂▂▂▁▂█▇ |
 | 16 | <a href="https://github.com/mijailr"><img src="https://avatars.githubusercontent.com/u/1911813?s=48" width="24" height="24" alt=""></a> [mijailr](https://github.com/mijailr)<br><sub>Mijaíl Rondón</sub> | **609** | 109 | 1,649 | 4 | +5% | 47 | 55 | · | ▂▄▃█▆▆▃▄▆▂▆▄ |
 | 17 | <a href="https://github.com/joselo"><img src="https://avatars.githubusercontent.com/u/4682?s=48" width="24" height="24" alt=""></a> [joselo](https://github.com/joselo)<br><sub>Jose Carrion</sub> | **597** | 134 | 2,637 | 0 | -18% | 0 | 56 | · | ▁▁▄▆▆█▂▂▅▃▃▁ |
@@ -181,12 +181,13 @@
 
 | # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/rowanseymour"><img src="https://avatars.githubusercontent.com/u/675558?s=48" width="24" height="24" alt=""></a> [rowanseymour](https://github.com/rowanseymour)<br><sub>Rowan Seymour</sub> | **202 <sub>3.2%</sub>** | ▁▂▂▂▂▂▃▄▃▂██ |
-| 2 | <a href="https://github.com/vargasjona"><img src="https://avatars.githubusercontent.com/u/23468720?s=48" width="24" height="24" alt=""></a> [vargasjona](https://github.com/vargasjona)<br><sub>Jonathan Vargas</sub> | **162 <sub>10.7%</sub>** | ▁▂▂▂▂▂▁▁▃▃█▇ |
-| 3 | <a href="https://github.com/GianniCarlo"><img src="https://avatars.githubusercontent.com/u/14112819?s=48" width="24" height="24" alt=""></a> [GianniCarlo](https://github.com/GianniCarlo)<br><sub>Gianni Carlo</sub> | **87 <sub>5.5%</sub>** | ▁▂▂▃▂▂▄▃▅▆█▂ |
-| 4 | <a href="https://github.com/stsewd"><img src="https://avatars.githubusercontent.com/u/4975310?s=48" width="24" height="24" alt=""></a> [stsewd](https://github.com/stsewd)<br><sub>Santos Gallegos</sub> | **42 <sub>11.9%</sub>** | ▂█▅▆▃▇▄▃▃▃▆▃ |
-| 5 | <a href="https://github.com/statick88"><img src="https://avatars.githubusercontent.com/u/4395506?s=48" width="24" height="24" alt=""></a> [statick88](https://github.com/statick88)<br><sub>Diego Medardo Saavedra García</sub> | **3 <sub>0.1%</sub>** | ▂▃▃▃▂▅▃▃▂▅█▆ |
-| 6 | <a href="https://github.com/sauljabin"><img src="https://avatars.githubusercontent.com/u/5039802?s=48" width="24" height="24" alt=""></a> [sauljabin](https://github.com/sauljabin)<br><sub>Saúl Piña</sub> | **2 <sub>0.3%</sub>** | ▁▂▂▂▂▄▃▁█▅▄▂ |
+| 1 | <a href="https://github.com/cagr1"><img src="https://avatars.githubusercontent.com/u/18517357?s=48" width="24" height="24" alt=""></a> [cagr1](https://github.com/cagr1)<br><sub>Carlos Gallardo</sub> | **1,826 <sub>68.5%</sub>** | ▁▂▁▂▂▃▃▃▆█▇█ |
+| 2 | <a href="https://github.com/rowanseymour"><img src="https://avatars.githubusercontent.com/u/675558?s=48" width="24" height="24" alt=""></a> [rowanseymour](https://github.com/rowanseymour)<br><sub>Rowan Seymour</sub> | **202 <sub>3.2%</sub>** | ▁▂▂▂▂▂▃▄▃▂██ |
+| 3 | <a href="https://github.com/vargasjona"><img src="https://avatars.githubusercontent.com/u/23468720?s=48" width="24" height="24" alt=""></a> [vargasjona](https://github.com/vargasjona)<br><sub>Jonathan Vargas</sub> | **162 <sub>10.7%</sub>** | ▁▂▂▂▂▂▁▁▃▃█▇ |
+| 4 | <a href="https://github.com/GianniCarlo"><img src="https://avatars.githubusercontent.com/u/14112819?s=48" width="24" height="24" alt=""></a> [GianniCarlo](https://github.com/GianniCarlo)<br><sub>Gianni Carlo</sub> | **87 <sub>5.5%</sub>** | ▁▂▂▃▂▂▄▃▅▆█▂ |
+| 5 | <a href="https://github.com/stsewd"><img src="https://avatars.githubusercontent.com/u/4975310?s=48" width="24" height="24" alt=""></a> [stsewd](https://github.com/stsewd)<br><sub>Santos Gallegos</sub> | **42 <sub>11.9%</sub>** | ▂█▅▆▃▇▄▃▃▃▆▃ |
+| 6 | <a href="https://github.com/statick88"><img src="https://avatars.githubusercontent.com/u/4395506?s=48" width="24" height="24" alt=""></a> [statick88](https://github.com/statick88)<br><sub>Diego Medardo Saavedra García</sub> | **3 <sub>0.1%</sub>** | ▂▃▃▃▂▅▃▃▂▅█▆ |
+| 7 | <a href="https://github.com/sauljabin"><img src="https://avatars.githubusercontent.com/u/5039802?s=48" width="24" height="24" alt=""></a> [sauljabin](https://github.com/sauljabin)<br><sub>Saúl Piña</sub> | **2 <sub>0.3%</sub>** | ▁▂▂▂▂▄▃▁█▅▄▂ |
 
 </details>
 

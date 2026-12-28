@@ -2,7 +2,7 @@
 
 99 ranked out of 43,291 developers who list United Arab Emirates on GitHub. Entry needs about 282 followers. Updated 2026-12-25.
 
-11 of the 12 people checked so far published commits co-authored with Claude in the past year.
+12 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/JinyangWang27"><img src="https://avatars.githubusercontent.com/u/42408214?s=48" width="24" height="24" alt=""></a> [JinyangWang27](https://github.com/JinyangWang27)<br><sub>Jinyang</sub> | **828** | 2,312 | 4,679 | 70 | +47% | 286 | 302 | 390 <sub>14.3%</sub> | ▂▂▂▆▇▆▄▂▃▃▆█ |
 | 11 | <a href="https://github.com/waterplea"><img src="https://avatars.githubusercontent.com/u/11832552?s=48" width="24" height="24" alt=""></a> [waterplea](https://github.com/waterplea)<br><sub>Alex Inkin</sub> | **817** | 1,949 | 1,949 | 0 | -5% | 889 | 419 | 0 | ▂▇▆▅▄▇▄▄█▄▆▅ |
 | 12 | <a href="https://github.com/anefzaoui"><img src="https://avatars.githubusercontent.com/u/1832078?s=48" width="24" height="24" alt=""></a> [anefzaoui](https://github.com/anefzaoui)<br><sub>Ahmed Nefzaoui</sub> | **779** | 9,261 | 14,655 | 52 | +426% | 20 | 678 | 7,227 <sub>87.4%</sub> | ▁▁▁▁▁▁▁▁▁▁▄█ |
-| 13 | <a href="https://github.com/anmol098"><img src="https://avatars.githubusercontent.com/u/15426564?s=48" width="24" height="24" alt=""></a> [anmol098](https://github.com/anmol098)<br><sub>Anmol Singh</sub> | **779** | 661 | 5,313 | 9 | +150% | 6 | 623 | · | ▁▁▁▂▂▁▁▂▃▅█▃ |
+| 13 | <a href="https://github.com/anmol098"><img src="https://avatars.githubusercontent.com/u/15426564?s=48" width="24" height="24" alt=""></a> [anmol098](https://github.com/anmol098)<br><sub>Anmol Singh</sub> | **779** | 661 | 5,313 | 9 | +150% | 6 | 623 | 423 <sub>91.8%</sub> | ▁▁▁▂▂▁▁▂▃▅█▃ |
 | 14 | <a href="https://github.com/faisal0rakzai"><img src="https://avatars.githubusercontent.com/u/176455968?s=48" width="24" height="24" alt=""></a> [faisal0rakzai](https://github.com/faisal0rakzai)<br><sub>Faisal Orakzai</sub> | **756** | 5,022 | 5,189 | 11 | -57% | 0 | 692 | · | ▁▁▁▁▃█▄▂▂▁▁▁ |
 | 15 | <a href="https://github.com/artf"><img src="https://avatars.githubusercontent.com/u/11614725?s=48" width="24" height="24" alt=""></a> [artf](https://github.com/artf)<br><sub>Artur Arseniev</sub> | **750** | 233 | 1,868 | 5 | -36% | 48 | 1,612 | · | ▃▄▄▅▅█▆▃▄▃▄▂ |
 | 16 | <a href="https://github.com/nihalpasham"><img src="https://avatars.githubusercontent.com/u/20253082?s=48" width="24" height="24" alt=""></a> [nihalpasham](https://github.com/nihalpasham) | **747** | 1,785 | 3,167 | 1 | -29% | 545 | 381 | · | ▁▁▁▁▃█▃▇▄▂▄▂ |
@@ -184,13 +184,14 @@
 | 2 | <a href="https://github.com/tschm"><img src="https://avatars.githubusercontent.com/u/2046079?s=48" width="24" height="24" alt=""></a> [tschm](https://github.com/tschm)<br><sub>Thomas Schmelzer</sub> | **4,817 <sub>39.6%</sub>** | ▅▆▅▆▄▇▆█▇▄▄▇ |
 | 3 | <a href="https://github.com/ski043"><img src="https://avatars.githubusercontent.com/u/76267404?s=48" width="24" height="24" alt=""></a> [ski043](https://github.com/ski043)<br><sub>Jan</sub> | **2,134 <sub>58.7%</sub>** | ▁▂▂▂▂▂▂▂▃▇▇█ |
 | 4 | <a href="https://github.com/saleem-hadad"><img src="https://avatars.githubusercontent.com/u/12780866?s=48" width="24" height="24" alt=""></a> [saleem-hadad](https://github.com/saleem-hadad)<br><sub>Saleem Hadad سليم حداد</sub> | **1,537 <sub>79.1%</sub>** | ▂▂▂▂▁▁▂▁▂▃█▅ |
-| 5 | <a href="https://github.com/JinyangWang27"><img src="https://avatars.githubusercontent.com/u/42408214?s=48" width="24" height="24" alt=""></a> [JinyangWang27](https://github.com/JinyangWang27)<br><sub>Jinyang</sub> | **390 <sub>14.3%</sub>** | ▂▂▂▆▇▆▄▂▃▃▆█ |
-| 6 | <a href="https://github.com/guilyx"><img src="https://avatars.githubusercontent.com/u/43545812?s=48" width="24" height="24" alt=""></a> [guilyx](https://github.com/guilyx)<br><sub>Erwin L.</sub> | **292 <sub>7.5%</sub>** | ▃▄▃▂▁▂▂█▄▄▃▃ |
-| 7 | <a href="https://github.com/NdekoCode"><img src="https://avatars.githubusercontent.com/u/85836702?s=48" width="24" height="24" alt=""></a> [NdekoCode](https://github.com/NdekoCode)<br><sub>Arick B</sub> | **129 <sub>1.9%</sub>** | ▁▁▁▁▁▁▂▁▁▂█▄ |
-| 8 | <a href="https://github.com/Gaurav-Gosain"><img src="https://avatars.githubusercontent.com/u/55647468?s=48" width="24" height="24" alt=""></a> [Gaurav-Gosain](https://github.com/Gaurav-Gosain)<br><sub>Gaurav Gosain</sub> | **56 <sub>0.2%</sub>** | ▁▁▁▁▁▁▂▃▄▇█▄ |
-| 9 | <a href="https://github.com/jpuri"><img src="https://avatars.githubusercontent.com/u/2182307?s=48" width="24" height="24" alt=""></a> [jpuri](https://github.com/jpuri)<br><sub>Jyoti Puri</sub> | **3 <sub>0.4%</sub>** | ▂▄▄▄▅▇▄▆█▄▇▂ |
-| 10 | <a href="https://github.com/ematvey"><img src="https://avatars.githubusercontent.com/u/481405?s=48" width="24" height="24" alt=""></a> [ematvey](https://github.com/ematvey)<br><sub>Matvey Ezhov</sub> | **3 <sub>0.1%</sub>** | ▁▂▂▂▁▄▆▁▆▅█▅ |
-| 11 | <a href="https://github.com/knqyf263"><img src="https://avatars.githubusercontent.com/u/2253692?s=48" width="24" height="24" alt=""></a> [knqyf263](https://github.com/knqyf263)<br><sub>Teppei Fukuda</sub> | **2 <sub>0.1%</sub>** | ▄▆▅█▇▇▄▃▄▃▂▃ |
+| 5 | <a href="https://github.com/anmol098"><img src="https://avatars.githubusercontent.com/u/15426564?s=48" width="24" height="24" alt=""></a> [anmol098](https://github.com/anmol098)<br><sub>Anmol Singh</sub> | **423 <sub>91.8%</sub>** | ▁▁▁▂▂▁▁▂▃▅█▃ |
+| 6 | <a href="https://github.com/JinyangWang27"><img src="https://avatars.githubusercontent.com/u/42408214?s=48" width="24" height="24" alt=""></a> [JinyangWang27](https://github.com/JinyangWang27)<br><sub>Jinyang</sub> | **390 <sub>14.3%</sub>** | ▂▂▂▆▇▆▄▂▃▃▆█ |
+| 7 | <a href="https://github.com/guilyx"><img src="https://avatars.githubusercontent.com/u/43545812?s=48" width="24" height="24" alt=""></a> [guilyx](https://github.com/guilyx)<br><sub>Erwin L.</sub> | **292 <sub>7.5%</sub>** | ▃▄▃▂▁▂▂█▄▄▃▃ |
+| 8 | <a href="https://github.com/NdekoCode"><img src="https://avatars.githubusercontent.com/u/85836702?s=48" width="24" height="24" alt=""></a> [NdekoCode](https://github.com/NdekoCode)<br><sub>Arick B</sub> | **129 <sub>1.9%</sub>** | ▁▁▁▁▁▁▂▁▁▂█▄ |
+| 9 | <a href="https://github.com/Gaurav-Gosain"><img src="https://avatars.githubusercontent.com/u/55647468?s=48" width="24" height="24" alt=""></a> [Gaurav-Gosain](https://github.com/Gaurav-Gosain)<br><sub>Gaurav Gosain</sub> | **56 <sub>0.2%</sub>** | ▁▁▁▁▁▁▂▃▄▇█▄ |
+| 10 | <a href="https://github.com/jpuri"><img src="https://avatars.githubusercontent.com/u/2182307?s=48" width="24" height="24" alt=""></a> [jpuri](https://github.com/jpuri)<br><sub>Jyoti Puri</sub> | **3 <sub>0.4%</sub>** | ▂▄▄▄▅▇▄▆█▄▇▂ |
+| 11 | <a href="https://github.com/ematvey"><img src="https://avatars.githubusercontent.com/u/481405?s=48" width="24" height="24" alt=""></a> [ematvey](https://github.com/ematvey)<br><sub>Matvey Ezhov</sub> | **3 <sub>0.1%</sub>** | ▁▂▂▂▁▄▆▁▆▅█▅ |
+| 12 | <a href="https://github.com/knqyf263"><img src="https://avatars.githubusercontent.com/u/2253692?s=48" width="24" height="24" alt=""></a> [knqyf263](https://github.com/knqyf263)<br><sub>Teppei Fukuda</sub> | **2 <sub>0.1%</sub>** | ▄▆▅█▇▇▄▃▄▃▂▃ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 98 ranked out of 518 developers who list Republic of the Congo on GitHub. Entry needs about 3 followers. Updated 2026-12-25.
 
-4 of the 12 people checked so far published commits co-authored with Claude in the past year.
+5 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/Osiris-Balonga"><img src="https://avatars.githubusercontent.com/u/160490248?s=48" width="24" height="24" alt=""></a> [Osiris-Balonga](https://github.com/Osiris-Balonga)<br><sub>Emmanuel Osiris Balonga</sub> | **575** | 2,208 | 2,208 | 0 | -1% | 31 | 18 | 0 | ▁▁▁▁▁▁▂▃█▃▂▂ |
 | 11 | <a href="https://github.com/babacleven"><img src="https://avatars.githubusercontent.com/u/162316044?s=48" width="24" height="24" alt=""></a> [babacleven](https://github.com/babacleven)<br><sub>BABA Aristote Cleven </sub> | **526** | 306 | 903 | 1 | -23% | 5 | 9 | 0 | ▂▁▁▂▃▂▅█▄▇▃▂ |
 | 12 | <a href="https://github.com/OrionWambert"><img src="https://avatars.githubusercontent.com/u/31405783?s=48" width="24" height="24" alt=""></a> [OrionWambert](https://github.com/OrionWambert)<br><sub>Orion WAMBERT</sub> | **525** | 93 | 3,974 | 0 | +53% | 0 | 21 | 0 | ▂▃▄▄▃▂▂▄▄▄█▄ |
-| 13 | <a href="https://github.com/JBixx"><img src="https://avatars.githubusercontent.com/u/191575966?s=48" width="24" height="24" alt=""></a> [JBixx](https://github.com/JBixx)<br><sub>HIRWA Jean Baptiste</sub> | **520** | 234 | 521 | 0 | -37% | 31 | 10 | · | ▂▂▂▂▂▂█▅▂▄▃▃ |
+| 13 | <a href="https://github.com/JBixx"><img src="https://avatars.githubusercontent.com/u/191575966?s=48" width="24" height="24" alt=""></a> [JBixx](https://github.com/JBixx)<br><sub>HIRWA Jean Baptiste</sub> | **520** | 234 | 521 | 0 | -37% | 31 | 10 | 7 <sub>4.2%</sub> | ▂▂▂▂▂▂█▅▂▄▃▃ |
 | 14 | <a href="https://github.com/Saintrick-FM"><img src="https://avatars.githubusercontent.com/u/55754974?s=48" width="24" height="24" alt=""></a> [Saintrick-FM](https://github.com/Saintrick-FM)<br><sub>Francy Saintrick Malonga</sub> | **505** | 24 | 5,438 | 4 | +1% | 0 | 3 | · | ▂▂▂▂▂▂▃▄█▃▅▅ |
 | 15 | <a href="https://github.com/sancty007"><img src="https://avatars.githubusercontent.com/u/118308514?s=48" width="24" height="24" alt=""></a> [sancty007](https://github.com/sancty007)<br><sub>sanctifier Yaw-Mensah</sub> | **500** | 23 | 3,901 | 348 | +49% | 0 | 7 | · | ▂▂▂▂▂▃▃▂▃▄█▅ |
 | 16 | <a href="https://github.com/louzolo123"><img src="https://avatars.githubusercontent.com/u/156509693?s=48" width="24" height="24" alt=""></a> [louzolo123](https://github.com/louzolo123)<br><sub>Thanos</sub> | **461** | 40 | 1,970 | 0 | -37% | 1 | 39 | · | ▂▂▂▂▄█▆▆▄▄▅▂ |
@@ -182,7 +182,8 @@
 | 1 | <a href="https://github.com/bruxx-6243"><img src="https://avatars.githubusercontent.com/u/81830567?s=48" width="24" height="24" alt=""></a> [bruxx-6243](https://github.com/bruxx-6243)<br><sub>Fariol Blondeau</sub> | **97 <sub>1.9%</sub>** | ▂▅▄▄▄▃▃▅▄▅█▃ |
 | 2 | <a href="https://github.com/josuebrunel"><img src="https://avatars.githubusercontent.com/u/1620640?s=48" width="24" height="24" alt=""></a> [josuebrunel](https://github.com/josuebrunel)<br><sub>Josue Kouka</sub> | **12 <sub>1.3%</sub>** | ▁▄▁▄▂▁▃▅█▇▄▂ |
 | 3 | <a href="https://github.com/lepresk"><img src="https://avatars.githubusercontent.com/u/10780686?s=48" width="24" height="24" alt=""></a> [lepresk](https://github.com/lepresk)<br><sub>Logan CodeMaker</sub> | **11 <sub>5.1%</sub>** | ▂▄▅▃▃▂▃▂▂█▇▄ |
-| 4 | <a href="https://github.com/Flammeduciel"><img src="https://avatars.githubusercontent.com/u/187904627?s=48" width="24" height="24" alt=""></a> [Flammeduciel](https://github.com/Flammeduciel)<br><sub>Flamme Du Ciel WASS</sub> | **4 <sub>0.9%</sub>** | ▁▁▁▁▁▁▁▂█▆█▆ |
+| 4 | <a href="https://github.com/JBixx"><img src="https://avatars.githubusercontent.com/u/191575966?s=48" width="24" height="24" alt=""></a> [JBixx](https://github.com/JBixx)<br><sub>HIRWA Jean Baptiste</sub> | **7 <sub>4.2%</sub>** | ▂▂▂▂▂▂█▅▂▄▃▃ |
+| 5 | <a href="https://github.com/Flammeduciel"><img src="https://avatars.githubusercontent.com/u/187904627?s=48" width="24" height="24" alt=""></a> [Flammeduciel](https://github.com/Flammeduciel)<br><sub>Flamme Du Ciel WASS</sub> | **4 <sub>0.9%</sub>** | ▁▁▁▁▁▁▁▂█▆█▆ |
 
 </details>
 

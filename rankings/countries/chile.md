@@ -2,7 +2,7 @@
 
 97 ranked out of 46,342 developers who list Chile on GitHub. Entry needs about 159 followers. Updated 2026-12-25.
 
-12 of the 13 people checked so far published commits co-authored with Claude in the past year.
+13 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/juanbrujo"><img src="https://avatars.githubusercontent.com/u/362186?s=48" width="24" height="24" alt=""></a> [juanbrujo](https://github.com/juanbrujo)<br><sub>Jorge Epuñan</sub> | **770** | 902 | 6,934 | 1 | +9% | 40 | 278 | 205 <sub>36.7%</sub> | ▂▃▁▂▅▄▃▆▇██▃ |
 | 12 | <a href="https://github.com/paulovillarroel"><img src="https://avatars.githubusercontent.com/u/52899164?s=48" width="24" height="24" alt=""></a> [paulovillarroel](https://github.com/paulovillarroel)<br><sub>Paulo Villarroel</sub> | **766** | 2,358 | 5,233 | 41 | +11% | 0 | 177 | 1,998 <sub>99.5%</sub> | ▁▁▂▂▂▂▂▂▂▂▅█ |
 | 13 | <a href="https://github.com/sebastianbreguel"><img src="https://avatars.githubusercontent.com/u/62109266?s=48" width="24" height="24" alt=""></a> [sebastianbreguel](https://github.com/sebastianbreguel)<br><sub>Seba Breguel</sub> | **755** | 1,129 | 25,323 | 83 | 0% | 2 | 164 | 30 <sub>1.2%</sub> | ▁▁▁▂▂▂▂▂▃▄█▇ |
-| 14 | <a href="https://github.com/CleoMenezesJr"><img src="https://avatars.githubusercontent.com/u/54215258?s=48" width="24" height="24" alt=""></a> [CleoMenezesJr](https://github.com/CleoMenezesJr)<br><sub>Cleo Menezes Jr.</sub> | **743** | 1,646 | 2,773 | 19 | -10% | 9 | 208 | · | ▂▅▃▅▃▆▄▄▄▃▅█ |
+| 14 | <a href="https://github.com/CleoMenezesJr"><img src="https://avatars.githubusercontent.com/u/54215258?s=48" width="24" height="24" alt=""></a> [CleoMenezesJr](https://github.com/CleoMenezesJr)<br><sub>Cleo Menezes Jr.</sub> | **743** | 1,646 | 2,773 | 19 | -10% | 9 | 208 | 17 <sub>0.9%</sub> | ▂▅▃▅▃▆▄▄▄▃▅█ |
 | 15 | <a href="https://github.com/nicolaslopezj"><img src="https://avatars.githubusercontent.com/u/2042567?s=48" width="24" height="24" alt=""></a> [nicolaslopezj](https://github.com/nicolaslopezj)<br><sub>Nicolás López Jullian</sub> | **728** | 503 | 23,293 | 90 | +4% | 0 | 285 | · | ▁▂▂▂▂▂▂▂▃▃▇█ |
 | 16 | <a href="https://github.com/vladimiracunadev-create"><img src="https://avatars.githubusercontent.com/u/244009933?s=48" width="24" height="24" alt=""></a> [vladimiracunadev-create](https://github.com/vladimiracunadev-create)<br><sub>Vladimir Acuña Valdebenito DEV</sub> | **727** | 6,344 | 6,578 | 6 | +19% | 1 | 176 | · | ▁▃▂▂▃▂▃▆▃▂█▆ |
 | 17 | <a href="https://github.com/bastianolea"><img src="https://avatars.githubusercontent.com/u/3477437?s=48" width="24" height="24" alt=""></a> [bastianolea](https://github.com/bastianolea)<br><sub>Bastián Olea Herera</sub> | **724** | 1,790 | 1,812 | 92 | -15% | 0 | 384 | · | ▂▃▄▅▃█▅▆▅▃▇▅ |
@@ -189,6 +189,7 @@
 | 9 | <a href="https://github.com/Axel-DaMage"><img src="https://avatars.githubusercontent.com/u/178504369?s=48" width="24" height="24" alt=""></a> [Axel-DaMage](https://github.com/Axel-DaMage)<br><sub>inop1a</sub> | **38 <sub>1.8%</sub>** | ▂▂▂▂▂▂▄█▅█▇▄ |
 | 10 | <a href="https://github.com/sebastianbreguel"><img src="https://avatars.githubusercontent.com/u/62109266?s=48" width="24" height="24" alt=""></a> [sebastianbreguel](https://github.com/sebastianbreguel)<br><sub>Seba Breguel</sub> | **30 <sub>1.2%</sub>** | ▁▁▁▂▂▂▂▂▃▄█▇ |
 | 11 | <a href="https://github.com/rodyherrera"><img src="https://avatars.githubusercontent.com/u/69746956?s=48" width="24" height="24" alt=""></a> [rodyherrera](https://github.com/rodyherrera)<br><sub>Rodolfo Herrera Hernandez</sub> | **27 <sub>0.6%</sub>** | ▁▂▂▂▁▂▂▃▃▃█▇ |
+| 12 | <a href="https://github.com/CleoMenezesJr"><img src="https://avatars.githubusercontent.com/u/54215258?s=48" width="24" height="24" alt=""></a> [CleoMenezesJr](https://github.com/CleoMenezesJr)<br><sub>Cleo Menezes Jr.</sub> | **17 <sub>0.9%</sub>** | ▂▅▃▅▃▆▄▄▄▃▅█ |
 
 </details>
 

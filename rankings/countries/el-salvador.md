@@ -2,7 +2,7 @@
 
 100 ranked out of 5,412 developers who list El Salvador on GitHub. Entry needs about 28 followers. Updated 2026-12-25.
 
-8 of the 13 people checked so far published commits co-authored with Claude in the past year.
+8 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/beihaili"><img src="https://avatars.githubusercontent.com/u/90946134?s=48" width="24" height="24" alt=""></a> [beihaili](https://github.com/beihaili)<br><sub>bhbtc1337</sub> | **648** | 990 | 1,970 | 11 | +133% | 31 | 35 | 239 <sub>39.6%</sub> | ▂▂▄█▇▂▂▃▄▄▂█ |
 | 12 | <a href="https://github.com/saulhdev"><img src="https://avatars.githubusercontent.com/u/6044050?s=48" width="24" height="24" alt=""></a> [saulhdev](https://github.com/saulhdev)<br><sub>Saul Henriquez</sub> | **642** | 683 | 2,280 | 2 | +17% | 4 | 57 | 0 | ▄▄▃▃▄▃▅▄▅▄█▃ |
 | 13 | <a href="https://github.com/eliseo-arevalo"><img src="https://avatars.githubusercontent.com/u/96401071?s=48" width="24" height="24" alt=""></a> [eliseo-arevalo](https://github.com/eliseo-arevalo)<br><sub>Eliseo Arévalo</sub> | **635** | 441 | 2,780 | 2 | +7% | 7 | 41 | 2 <sub>0.5%</sub> | ▂▄▂▃▃▂▄▃▄█▅▁ |
-| 14 | <a href="https://github.com/D3Portillo"><img src="https://avatars.githubusercontent.com/u/26236985?s=48" width="24" height="24" alt=""></a> [D3Portillo](https://github.com/D3Portillo)<br><sub>Denny Portillo</sub> | **630** | 422 | 1,965 | 0 | -2% | 3 | 200 | · | ▃▇▆█▄▃▃▅▆▃▇▄ |
+| 14 | <a href="https://github.com/D3Portillo"><img src="https://avatars.githubusercontent.com/u/26236985?s=48" width="24" height="24" alt=""></a> [D3Portillo](https://github.com/D3Portillo)<br><sub>Denny Portillo</sub> | **630** | 422 | 1,965 | 0 | -2% | 3 | 200 | 0 | ▃▇▆█▄▃▃▅▆▃▇▄ |
 | 15 | <a href="https://github.com/YonaZakkart"><img src="https://avatars.githubusercontent.com/u/181676310?s=48" width="24" height="24" alt=""></a> [YonaZakkart](https://github.com/YonaZakkart)<br><sub>Yonathan Sánchez</sub> | **609** | 1,674 | 2,144 | 0 | +286% | 33 | 56 | · | ▁▁▁▁▁▁▁▂▂▂█▇ |
 | 16 | <a href="https://github.com/davequinta"><img src="https://avatars.githubusercontent.com/u/11913893?s=48" width="24" height="24" alt=""></a> [davequinta](https://github.com/davequinta)<br><sub>David Quintanilla</sub> | **598** | 109 | 4,117 | 6 | -16% | 0 | 93 | · | ▂▃▄▃▃█▄▅▇▄▃▆ |
 | 17 | <a href="https://github.com/Alejandroq12"><img src="https://avatars.githubusercontent.com/u/95459740?s=48" width="24" height="24" alt=""></a> [Alejandroq12](https://github.com/Alejandroq12)<br><sub>Julio Quezada</sub> | **586** | 1,985 | 2,836 | 5 | +126% | 0 | 131 | · | ▁▁▁▁▁▁▁▂▂▁▃█ |

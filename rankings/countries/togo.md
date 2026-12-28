@@ -2,7 +2,7 @@
 
 98 ranked out of 1,469 developers who list Togo on GitHub. Entry needs about 16 followers. Updated 2026-12-25.
 
-5 of the 12 people checked so far published commits co-authored with Claude in the past year.
+6 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/Donchaminade"><img src="https://avatars.githubusercontent.com/u/160006595?s=48" width="24" height="24" alt=""></a> [Donchaminade](https://github.com/Donchaminade)<br><sub>chaminade Dondah Adjolou </sub> | **595** | 1,408 | 2,226 | 8 | +53% | 0 | 34 | 0 | ▁▁▁▁▁▁▂▂▃█▅▆ |
 | 11 | <a href="https://github.com/Giovidoh"><img src="https://avatars.githubusercontent.com/u/109474785?s=48" width="24" height="24" alt=""></a> [Giovidoh](https://github.com/Giovidoh)<br><sub>ICGreborns</sub> | **591** | 320 | 3,797 | 3 | +43% | 0 | 17 | 22 <sub>8.1%</sub> | ▄▄▃█▄█▂▄▃▃▄▄ |
 | 12 | <a href="https://github.com/Koj-Kyo"><img src="https://avatars.githubusercontent.com/u/122357318?s=48" width="24" height="24" alt=""></a> [Koj-Kyo](https://github.com/Koj-Kyo) | **574** | 374 | 481 | 23 | -1% | 0 | 65 | 0 | ▃▃▃█▄▄▃▃▃▂▄▃ |
-| 13 | <a href="https://github.com/sebandroidev"><img src="https://avatars.githubusercontent.com/u/80514409?s=48" width="24" height="24" alt=""></a> [sebandroidev](https://github.com/sebandroidev)<br><sub>Sebastien NOGBEDJI</sub> | **564** | 137 | 6,131 | 6 | +19% | 1 | 19 | · | ▁▁▂▃▂▃▂▂▄█▄▃ |
+| 13 | <a href="https://github.com/sebandroidev"><img src="https://avatars.githubusercontent.com/u/80514409?s=48" width="24" height="24" alt=""></a> [sebandroidev](https://github.com/sebandroidev)<br><sub>Sebastien NOGBEDJI</sub> | **564** | 137 | 6,131 | 6 | +19% | 1 | 19 | 42 <sub>37.5%</sub> | ▁▁▂▃▂▃▂▂▄█▄▃ |
 | 14 | <a href="https://github.com/JeanKouss"><img src="https://avatars.githubusercontent.com/u/70731505?s=48" width="24" height="24" alt=""></a> [JeanKouss](https://github.com/JeanKouss)<br><sub>Ekoé Jean</sub> | **558** | 119 | 1,088 | 1 | +19% | 0 | 24 | · | ▂▂▂█▅▆▃▇▅▇█▂ |
 | 15 | <a href="https://github.com/Docteur-Parfait"><img src="https://avatars.githubusercontent.com/u/77333941?s=48" width="24" height="24" alt=""></a> [Docteur-Parfait](https://github.com/Docteur-Parfait)<br><sub>Tech Pastor</sub> | **524** | 1,182 | 1,182 | 0 | 0% | 7 | 136 | · | ▁▁▁▁▁▁▁▁█▃▃▁ |
 | 16 | <a href="https://github.com/ibraum"><img src="https://avatars.githubusercontent.com/u/141491421?s=48" width="24" height="24" alt=""></a> [ibraum](https://github.com/ibraum)<br><sub>KONDO Ibrahim</sub> | **518** | 223 | 1,520 | 0 | -75% | 1 | 102 | · | ▃▆▃█▂▂▂▄▄▁▂▁ |
@@ -181,9 +181,10 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/toutpuissantged"><img src="https://avatars.githubusercontent.com/u/58160473?s=48" width="24" height="24" alt=""></a> [toutpuissantged](https://github.com/toutpuissantged)<br><sub>Gedeon AMOUSSOU</sub> | **106 <sub>35.5%</sub>** | ▃▄▄▅▂▅▅▆██▃▄ |
 | 2 | <a href="https://github.com/henocn"><img src="https://avatars.githubusercontent.com/u/147044619?s=48" width="24" height="24" alt=""></a> [henocn](https://github.com/henocn)<br><sub>Henoc N'GASAMA</sub> | **58 <sub>4.5%</sub>** | ▂▅▄▃▁▃▁▂▃▄█▄ |
-| 3 | <a href="https://github.com/Giovidoh"><img src="https://avatars.githubusercontent.com/u/109474785?s=48" width="24" height="24" alt=""></a> [Giovidoh](https://github.com/Giovidoh)<br><sub>ICGreborns</sub> | **22 <sub>8.1%</sub>** | ▄▄▃█▄█▂▄▃▃▄▄ |
-| 4 | <a href="https://github.com/gausoft"><img src="https://avatars.githubusercontent.com/u/26385667?s=48" width="24" height="24" alt=""></a> [gausoft](https://github.com/gausoft)<br><sub>Gauthier Eholoum</sub> | **8 <sub>2.1%</sub>** | ▃▆▄▇▇█▆▇▅▃▃▅ |
-| 5 | <a href="https://github.com/omarfarouk228"><img src="https://avatars.githubusercontent.com/u/35071109?s=48" width="24" height="24" alt=""></a> [omarfarouk228](https://github.com/omarfarouk228)<br><sub>Omar farouk KOUGBADA</sub> | **2 <sub>0.3%</sub>** | ▁▂▂▂▂▃▃▄█▆▅▄ |
+| 3 | <a href="https://github.com/sebandroidev"><img src="https://avatars.githubusercontent.com/u/80514409?s=48" width="24" height="24" alt=""></a> [sebandroidev](https://github.com/sebandroidev)<br><sub>Sebastien NOGBEDJI</sub> | **42 <sub>37.5%</sub>** | ▁▁▂▃▂▃▂▂▄█▄▃ |
+| 4 | <a href="https://github.com/Giovidoh"><img src="https://avatars.githubusercontent.com/u/109474785?s=48" width="24" height="24" alt=""></a> [Giovidoh](https://github.com/Giovidoh)<br><sub>ICGreborns</sub> | **22 <sub>8.1%</sub>** | ▄▄▃█▄█▂▄▃▃▄▄ |
+| 5 | <a href="https://github.com/gausoft"><img src="https://avatars.githubusercontent.com/u/26385667?s=48" width="24" height="24" alt=""></a> [gausoft](https://github.com/gausoft)<br><sub>Gauthier Eholoum</sub> | **8 <sub>2.1%</sub>** | ▃▆▄▇▇█▆▇▅▃▃▅ |
+| 6 | <a href="https://github.com/omarfarouk228"><img src="https://avatars.githubusercontent.com/u/35071109?s=48" width="24" height="24" alt=""></a> [omarfarouk228](https://github.com/omarfarouk228)<br><sub>Omar farouk KOUGBADA</sub> | **2 <sub>0.3%</sub>** | ▁▂▂▂▂▃▃▄█▆▅▄ |
 
 </details>
 

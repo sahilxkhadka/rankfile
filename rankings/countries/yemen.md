@@ -2,7 +2,7 @@
 
 99 ranked out of 3,578 developers who list Yemen on GitHub. Entry needs about 36 followers. Updated 2026-12-25.
 
-5 of the 12 people checked so far published commits co-authored with Claude in the past year.
+5 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/MokarmDev"><img src="https://avatars.githubusercontent.com/u/139019058?s=48" width="24" height="24" alt=""></a> [MokarmDev](https://github.com/MokarmDev)<br><sub>Mokarm Mohammed</sub> | **621** | 289 | 13,906 | 0 | +14% | 0 | 47 | 9 <sub>1.9%</sub> | ▂▂▂▂▂▃▁▄▄▄█▃ |
 | 11 | <a href="https://github.com/AhmadHRai"><img src="https://avatars.githubusercontent.com/u/72130324?s=48" width="24" height="24" alt=""></a> [AhmadHRai](https://github.com/AhmadHRai)<br><sub>Ahmad Alrai</sub> | **613** | 546 | 1,115 | 0 | +72% | 0 | 411 | 0 | ▃▃▂▂▃▃▃▄▅▅██ |
 | 12 | <a href="https://github.com/moatasem-alhilali"><img src="https://avatars.githubusercontent.com/u/102373038?s=48" width="24" height="24" alt=""></a> [moatasem-alhilali](https://github.com/moatasem-alhilali)<br><sub>Moatasem Alhilali</sub> | **605** | 435 | 7,737 | 0 | -9% | 0 | 40 | 8 <sub>2%</sub> | ▄▅▂▄▄▅▅▇█▅▇▂ |
-| 13 | <a href="https://github.com/ZikaZaki"><img src="https://avatars.githubusercontent.com/u/101884291?s=48" width="24" height="24" alt=""></a> [ZikaZaki](https://github.com/ZikaZaki)<br><sub>Zakariya Al-Khamisi</sub> | **604** | 242 | 2,392 | 31 | +321% | 0 | 47 | · | ▁▁▁▁▂▁▁▁▁▂▄█ |
+| 13 | <a href="https://github.com/ZikaZaki"><img src="https://avatars.githubusercontent.com/u/101884291?s=48" width="24" height="24" alt=""></a> [ZikaZaki](https://github.com/ZikaZaki)<br><sub>Zakariya Al-Khamisi</sub> | **604** | 242 | 2,392 | 31 | +321% | 0 | 47 | 0 | ▁▁▁▁▂▁▁▁▁▂▄█ |
 | 14 | <a href="https://github.com/akramghaleb"><img src="https://avatars.githubusercontent.com/u/46090581?s=48" width="24" height="24" alt=""></a> [akramghaleb](https://github.com/akramghaleb)<br><sub>Akram Ghaleb</sub> | **595** | 74 | 5,032 | 1 | -8% | 0 | 105 | · | ▅▆▅▆▇▇▆▇█▇▇▆ |
 | 15 | <a href="https://github.com/muath-ye"><img src="https://avatars.githubusercontent.com/u/34031333?s=48" width="24" height="24" alt=""></a> [muath-ye](https://github.com/muath-ye)<br><sub>Muath Alsowadi</sub> | **579** | 59 | 7,474 | 6 | +3% | 3 | 181 | · | ▇▆▇█▃▄▅█▆▇█▅ |
 | 16 | <a href="https://github.com/YacoubAl-hardari"><img src="https://avatars.githubusercontent.com/u/94101869?s=48" width="24" height="24" alt=""></a> [YacoubAl-hardari](https://github.com/YacoubAl-hardari)<br><sub>Yacoub Al-haidari</sub> | **570** | 105 | 3,310 | 116 | -5% | 0 | 42 | · | ▅▆▁▂▃▅▅▇█▄█▆ |

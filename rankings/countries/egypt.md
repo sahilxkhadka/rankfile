@@ -2,7 +2,7 @@
 
 99 ranked out of 83,164 developers who list Egypt on GitHub. Entry needs about 383 followers. Updated 2026-12-25.
 
-6 of the 13 people checked so far published commits co-authored with Claude in the past year.
+7 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/revolover00"><img src="https://avatars.githubusercontent.com/u/263253198?s=48" width="24" height="24" alt=""></a> [revolover00](https://github.com/revolover00)<br><sub>patrick jane</sub> | **717** | 3,286 | 5,141 | 0 | +65% | 0 | 666 | 0 | ▁▁▁▁▂▄▁▂▃▄█▂ |
 | 12 | <a href="https://github.com/m-abdelwahab"><img src="https://avatars.githubusercontent.com/u/27310414?s=48" width="24" height="24" alt=""></a> [m-abdelwahab](https://github.com/m-abdelwahab)<br><sub>Mahmoud Abdelwahab</sub> | **705** | 316 | 1,986 | 1 | -1% | 14 | 403 | 39 <sub>19.2%</sub> | ▂▂▂▂▃▅▆▇▆▂█▇ |
 | 13 | <a href="https://github.com/SoftEng-Islam"><img src="https://avatars.githubusercontent.com/u/142545372?s=48" width="24" height="24" alt=""></a> [SoftEng-Islam](https://github.com/SoftEng-Islam)<br><sub>Islam Ahmed</sub> | **696** | 1,983 | 2,148 | 8 | -41% | 0 | 485 | 0 | ▄█▅▃▄▃▂▂▇▁▂▃ |
-| 14 | <a href="https://github.com/noorgx"><img src="https://avatars.githubusercontent.com/u/61813444?s=48" width="24" height="24" alt=""></a> [noorgx](https://github.com/noorgx)<br><sub>Noor Zakaria</sub> | **691** | 2,908 | 11,672 | 20 | +19% | 0 | 1,977 | · | ▁▁▁▂▂▁▂▂▃▂▃█ |
+| 14 | <a href="https://github.com/noorgx"><img src="https://avatars.githubusercontent.com/u/61813444?s=48" width="24" height="24" alt=""></a> [noorgx](https://github.com/noorgx)<br><sub>Noor Zakaria</sub> | **691** | 2,908 | 11,672 | 20 | +19% | 0 | 1,977 | 40 <sub>2.8%</sub> | ▁▁▁▂▂▁▂▂▃▂▃█ |
 | 15 | <a href="https://github.com/bakrianoo"><img src="https://avatars.githubusercontent.com/u/14326057?s=48" width="24" height="24" alt=""></a> [bakrianoo](https://github.com/bakrianoo)<br><sub>Abu Bakr Soliman</sub> | **682** | 269 | 1,996 | 2 | +14% | 0 | 1,231 | · | ▅█▃▅▅▅▄▄▃▃▄▅ |
 | 16 | <a href="https://github.com/Mo7ammedd"><img src="https://avatars.githubusercontent.com/u/128194288?s=48" width="24" height="24" alt=""></a> [Mo7ammedd](https://github.com/Mo7ammedd)<br><sub>Mohammed Mostafa </sub> | **670** | 280 | 2,156 | 6 | +2% | 1 | 423 | · | ▄▆██▄▃▄▃▆▂▄▆ |
 | 17 | <a href="https://github.com/helghareeb"><img src="https://avatars.githubusercontent.com/u/1383487?s=48" width="24" height="24" alt=""></a> [helghareeb](https://github.com/helghareeb)<br><sub>Haitham El-Ghareeb</sub> | **660** | 711 | 23,729 | 14 | 0% | 4 | 628 | · | ▁▁▁▁▂▂▂▃▄▅█▇ |
@@ -183,9 +183,10 @@
 | 1 | <a href="https://github.com/MahmoudMabrok"><img src="https://avatars.githubusercontent.com/u/13488900?s=48" width="24" height="24" alt=""></a> [MahmoudMabrok](https://github.com/MahmoudMabrok)<br><sub>Mahmoud Mabrok Fouad</sub> | **443 <sub>29.1%</sub>** | ▂▂▂▄▅▄▄▄▁▂▇█ |
 | 2 | <a href="https://github.com/amElnagdy"><img src="https://avatars.githubusercontent.com/u/7650147?s=48" width="24" height="24" alt=""></a> [amElnagdy](https://github.com/amElnagdy)<br><sub>Ahmed Nagdy</sub> | **230 <sub>33.7%</sub>** | ▁▁▁▁▁▁▁▃█▇▇▇ |
 | 3 | <a href="https://github.com/yshalsager"><img src="https://avatars.githubusercontent.com/u/17043808?s=48" width="24" height="24" alt=""></a> [yshalsager](https://github.com/yshalsager)<br><sub>Youssif Shaaban Alsager</sub> | **216 <sub>11.4%</sub>** | ▂▂▂█▃▂▂▃▂▁▅█ |
-| 4 | <a href="https://github.com/m-abdelwahab"><img src="https://avatars.githubusercontent.com/u/27310414?s=48" width="24" height="24" alt=""></a> [m-abdelwahab](https://github.com/m-abdelwahab)<br><sub>Mahmoud Abdelwahab</sub> | **39 <sub>19.2%</sub>** | ▂▂▂▂▃▅▆▇▆▂█▇ |
-| 5 | <a href="https://github.com/khaledhosny"><img src="https://avatars.githubusercontent.com/u/93914?s=48" width="24" height="24" alt=""></a> [khaledhosny](https://github.com/khaledhosny)<br><sub>Khaled Hosny</sub> | **8 <sub>0.3%</sub>** | ▁▂▂▂▃▂▁▂▂▅█▃ |
-| 6 | <a href="https://github.com/amrbashir"><img src="https://avatars.githubusercontent.com/u/48618675?s=48" width="24" height="24" alt=""></a> [amrbashir](https://github.com/amrbashir)<br><sub>Amr Bashir</sub> | **1 <sub>0.1%</sub>** | ▄▆▆▇▃▄▇▂▆▅█▅ |
+| 4 | <a href="https://github.com/noorgx"><img src="https://avatars.githubusercontent.com/u/61813444?s=48" width="24" height="24" alt=""></a> [noorgx](https://github.com/noorgx)<br><sub>Noor Zakaria</sub> | **40 <sub>2.8%</sub>** | ▁▁▁▂▂▁▂▂▃▂▃█ |
+| 5 | <a href="https://github.com/m-abdelwahab"><img src="https://avatars.githubusercontent.com/u/27310414?s=48" width="24" height="24" alt=""></a> [m-abdelwahab](https://github.com/m-abdelwahab)<br><sub>Mahmoud Abdelwahab</sub> | **39 <sub>19.2%</sub>** | ▂▂▂▂▃▅▆▇▆▂█▇ |
+| 6 | <a href="https://github.com/khaledhosny"><img src="https://avatars.githubusercontent.com/u/93914?s=48" width="24" height="24" alt=""></a> [khaledhosny](https://github.com/khaledhosny)<br><sub>Khaled Hosny</sub> | **8 <sub>0.3%</sub>** | ▁▂▂▂▃▂▁▂▂▅█▃ |
+| 7 | <a href="https://github.com/amrbashir"><img src="https://avatars.githubusercontent.com/u/48618675?s=48" width="24" height="24" alt=""></a> [amrbashir](https://github.com/amrbashir)<br><sub>Amr Bashir</sub> | **1 <sub>0.1%</sub>** | ▄▆▆▇▃▄▇▂▆▅█▅ |
 
 </details>
 

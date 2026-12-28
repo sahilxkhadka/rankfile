@@ -2,7 +2,7 @@
 
 100 ranked out of 27,474 developers who list Bulgaria on GitHub. Entry needs about 187 followers. Updated 2026-12-25.
 
-9 of the 13 people checked so far published commits co-authored with Claude in the past year.
+10 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/braboj"><img src="https://avatars.githubusercontent.com/u/66906831?s=48" width="24" height="24" alt=""></a> [braboj](https://github.com/braboj)<br><sub>Branimir Georgiev</sub> | **812** | 10,000 | 10,000 | 0 | -37% | 6 | 443 | 3,441 <sub>85.2%</sub> | ▁▁▂▄▆▇▅▃█▃▃▁ |
 | 12 | <a href="https://github.com/spantaleev"><img src="https://avatars.githubusercontent.com/u/388669?s=48" width="24" height="24" alt=""></a> [spantaleev](https://github.com/spantaleev)<br><sub>Slavi Pantaleev</sub> | **809** | 9,033 | 14,744 | 12 | +10% | 7 | 301 | 6,321 <sub>69.9%</sub> | ▁▄▅▅▃▂▂▄█▆▆▆ |
 | 13 | <a href="https://github.com/erusev"><img src="https://avatars.githubusercontent.com/u/184170?s=48" width="24" height="24" alt=""></a> [erusev](https://github.com/erusev)<br><sub>Emanuil Rusev</sub> | **799** | 1,365 | 7,072 | 34 | +20% | 6 | 426 | 0 | ▃▅▃▅▄▅▄▃▃▅█▅ |
-| 14 | <a href="https://github.com/ILIYANGERMANOV"><img src="https://avatars.githubusercontent.com/u/5564499?s=48" width="24" height="24" alt=""></a> [ILIYANGERMANOV](https://github.com/ILIYANGERMANOV)<br><sub>Iliyan Germanov</sub> | **797** | 1,400 | 2,793 | 5 | +61% | 217 | 241 | · | ▄▅▄▆▅▄▃▅▄▅█▆ |
+| 14 | <a href="https://github.com/ILIYANGERMANOV"><img src="https://avatars.githubusercontent.com/u/5564499?s=48" width="24" height="24" alt=""></a> [ILIYANGERMANOV](https://github.com/ILIYANGERMANOV)<br><sub>Iliyan Germanov</sub> | **797** | 1,400 | 2,793 | 5 | +61% | 217 | 241 | 72 <sub>14.3%</sub> | ▄▅▄▆▅▄▃▅▄▅█▆ |
 | 15 | <a href="https://github.com/uixmat"><img src="https://avatars.githubusercontent.com/u/4294822?s=48" width="24" height="24" alt=""></a> [uixmat](https://github.com/uixmat)<br><sub>Matt</sub> | **794** | 1,706 | 2,435 | 3 | +209% | 10 | 187 | · | ▃▄▃▁▂▅▁▂▂▅▅█ |
 | 16 | <a href="https://github.com/hkdobrev"><img src="https://avatars.githubusercontent.com/u/506129?s=48" width="24" height="24" alt=""></a> [hkdobrev](https://github.com/hkdobrev)<br><sub>Harry Dobrev</sub> | **779** | 717 | 14,226 | 38 | -7% | 9 | 279 | · | ▂▄▃▃▆█▇▃▄▄▇▇ |
 | 17 | <a href="https://github.com/NikolayIT"><img src="https://avatars.githubusercontent.com/u/3106986?s=48" width="24" height="24" alt=""></a> [NikolayIT](https://github.com/NikolayIT)<br><sub>Nikolay Kostov</sub> | **763** | 1,141 | 9,097 | 94 | +40% | 0 | 2,070 | · | ▂▁▁▂▂▂▂▂▃▅▇█ |
@@ -185,10 +185,11 @@
 | 2 | <a href="https://github.com/spantaleev"><img src="https://avatars.githubusercontent.com/u/388669?s=48" width="24" height="24" alt=""></a> [spantaleev](https://github.com/spantaleev)<br><sub>Slavi Pantaleev</sub> | **6,321 <sub>69.9%</sub>** | ▁▄▅▅▃▂▂▄█▆▆▆ |
 | 3 | <a href="https://github.com/braboj"><img src="https://avatars.githubusercontent.com/u/66906831?s=48" width="24" height="24" alt=""></a> [braboj](https://github.com/braboj)<br><sub>Branimir Georgiev</sub> | **3,441 <sub>85.2%</sub>** | ▁▁▂▄▆▇▅▃█▃▃▁ |
 | 4 | <a href="https://github.com/presmihaylov"><img src="https://avatars.githubusercontent.com/u/7642330?s=48" width="24" height="24" alt=""></a> [presmihaylov](https://github.com/presmihaylov)<br><sub>Pres Mihaylov</sub> | **557 <sub>31.3%</sub>** | ▄▅▃▃▂▄▂▃▇▅▇█ |
-| 5 | <a href="https://github.com/bbatsov"><img src="https://avatars.githubusercontent.com/u/103882?s=48" width="24" height="24" alt=""></a> [bbatsov](https://github.com/bbatsov)<br><sub>Bozhidar Batsov</sub> | **10 <sub>0.1%</sub>** | ▁▄▅▄▃▆█▄▃▅▇▄ |
-| 6 | <a href="https://github.com/bobbyiliev"><img src="https://avatars.githubusercontent.com/u/21223421?s=48" width="24" height="24" alt=""></a> [bobbyiliev](https://github.com/bobbyiliev)<br><sub>Bobby Iliev</sub> | **7 <sub>0.6%</sub>** | ▅▆█▃▃▂▃▂▄▃▆▆ |
-| 7 | <a href="https://github.com/petyosi"><img src="https://avatars.githubusercontent.com/u/13347?s=48" width="24" height="24" alt=""></a> [petyosi](https://github.com/petyosi)<br><sub>Petyo Ivanov</sub> | **5 <sub>0.4%</sub>** | ▂▁▂▂▁▂▂▂▄▃█▄ |
-| 8 | <a href="https://github.com/martin-g"><img src="https://avatars.githubusercontent.com/u/232002?s=48" width="24" height="24" alt=""></a> [martin-g](https://github.com/martin-g)<br><sub>Martin Grigorov</sub> | **3 <sub>0.8%</sub>** | ▆█▇▇▇▇▃▂▆▅▅▃ |
+| 5 | <a href="https://github.com/ILIYANGERMANOV"><img src="https://avatars.githubusercontent.com/u/5564499?s=48" width="24" height="24" alt=""></a> [ILIYANGERMANOV](https://github.com/ILIYANGERMANOV)<br><sub>Iliyan Germanov</sub> | **72 <sub>14.3%</sub>** | ▄▅▄▆▅▄▃▅▄▅█▆ |
+| 6 | <a href="https://github.com/bbatsov"><img src="https://avatars.githubusercontent.com/u/103882?s=48" width="24" height="24" alt=""></a> [bbatsov](https://github.com/bbatsov)<br><sub>Bozhidar Batsov</sub> | **10 <sub>0.1%</sub>** | ▁▄▅▄▃▆█▄▃▅▇▄ |
+| 7 | <a href="https://github.com/bobbyiliev"><img src="https://avatars.githubusercontent.com/u/21223421?s=48" width="24" height="24" alt=""></a> [bobbyiliev](https://github.com/bobbyiliev)<br><sub>Bobby Iliev</sub> | **7 <sub>0.6%</sub>** | ▅▆█▃▃▂▃▂▄▃▆▆ |
+| 8 | <a href="https://github.com/petyosi"><img src="https://avatars.githubusercontent.com/u/13347?s=48" width="24" height="24" alt=""></a> [petyosi](https://github.com/petyosi)<br><sub>Petyo Ivanov</sub> | **5 <sub>0.4%</sub>** | ▂▁▂▂▁▂▂▂▄▃█▄ |
+| 9 | <a href="https://github.com/martin-g"><img src="https://avatars.githubusercontent.com/u/232002?s=48" width="24" height="24" alt=""></a> [martin-g](https://github.com/martin-g)<br><sub>Martin Grigorov</sub> | **3 <sub>0.8%</sub>** | ▆█▇▇▇▇▃▂▆▅▅▃ |
 
 </details>
 

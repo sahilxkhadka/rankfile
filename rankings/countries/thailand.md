@@ -2,7 +2,7 @@
 
 102 ranked out of 40,619 developers who list Thailand on GitHub. Entry needs about 219 followers. Updated 2026-12-25.
 
-10 of the 12 people checked so far published commits co-authored with Claude in the past year.
+10 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/mightyiam"><img src="https://avatars.githubusercontent.com/u/635591?s=48" width="24" height="24" alt=""></a> [mightyiam](https://github.com/mightyiam)<br><sub>Shahar "Dawn" Or</sub> | **815** | 1,596 | 1,635 | 19 | -45% | 77 | 446 | 0 | ▃▄▂▃▄█▅▆▅▂▃▆ |
 | 11 | <a href="https://github.com/katopz"><img src="https://avatars.githubusercontent.com/u/97060?s=48" width="24" height="24" alt=""></a> [katopz](https://github.com/katopz)<br><sub>Todsaporn Banjerdkit</sub> | **783** | 22,574 | 68,717 | 239 | 0% | 0 | 531 | 2,155 <sub>7.5%</sub> | ▁▂▁▁▂▃▃▄▆▄██ |
 | 12 | <a href="https://github.com/un4ckn0wl3z"><img src="https://avatars.githubusercontent.com/u/16059320?s=48" width="24" height="24" alt=""></a> [un4ckn0wl3z](https://github.com/un4ckn0wl3z)<br><sub>unacknowledged¹³³⁷</sub> | **772** | 3,056 | 3,722 | 2 | +9% | 0 | 625 | 96 <sub>5.8%</sub> | ▃█▅▃▂▃▄▃▃▄▅▂ |
-| 13 | <a href="https://github.com/satnaing"><img src="https://avatars.githubusercontent.com/u/53733092?s=48" width="24" height="24" alt=""></a> [satnaing](https://github.com/satnaing)<br><sub>Sat Naing</sub> | **770** | 206 | 2,500 | 15 | +36% | 43 | 1,221 | · | ▂▃▂▃▃▅▇▃▂▄█▆ |
+| 13 | <a href="https://github.com/satnaing"><img src="https://avatars.githubusercontent.com/u/53733092?s=48" width="24" height="24" alt=""></a> [satnaing](https://github.com/satnaing)<br><sub>Sat Naing</sub> | **770** | 206 | 2,500 | 15 | +36% | 43 | 1,221 | 0 | ▂▃▂▃▃▅▇▃▂▄█▆ |
 | 14 | <a href="https://github.com/ohmiler"><img src="https://avatars.githubusercontent.com/u/11663259?s=48" width="24" height="24" alt=""></a> [ohmiler](https://github.com/ohmiler)<br><sub>miler</sub> | **769** | 2,877 | 2,877 | 7 | +22% | 0 | 975 | · | ▃▅▁▂▂▅▇▂▆█▂▇ |
 | 15 | <a href="https://github.com/laiso"><img src="https://avatars.githubusercontent.com/u/39830?s=48" width="24" height="24" alt=""></a> [laiso](https://github.com/laiso)<br><sub>laiso&#47;Kazuya HIRASAWA</sub> | **767** | 762 | 2,282 | 12 | +28% | 19 | 273 | · | ▃▄▃▆▃▂▂▃▆▁█▅ |
 | 16 | <a href="https://github.com/insthync"><img src="https://avatars.githubusercontent.com/u/2697550?s=48" width="24" height="24" alt=""></a> [insthync](https://github.com/insthync)<br><sub>Ittipon Teerapruettikulchai</sub> | **763** | 1,379 | 5,246 | 6 | -5% | 20 | 373 | · | ▄▇▅█▅█▅▆▇█▇▆ |

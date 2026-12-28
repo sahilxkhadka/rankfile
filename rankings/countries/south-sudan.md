@@ -2,7 +2,7 @@
 
 100 ranked out of 544 developers who list South Sudan on GitHub. Entry needs about 2 followers. Updated 2026-12-25.
 
-3 of the 12 people checked so far published commits co-authored with Claude in the past year.
+3 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/uojai"><img src="https://avatars.githubusercontent.com/u/141369370?s=48" width="24" height="24" alt=""></a> [uojai](https://github.com/uojai)<br><sub>UoJ Artificial Intelligence</sub> | **374** | 366 | 366 | 0 | +49% | 0 | 34 | 0 | ▂▃▃▃▂█▄▃▆▇▅▆ |
 | 11 | <a href="https://github.com/JohnMarit"><img src="https://avatars.githubusercontent.com/u/108179310?s=48" width="24" height="24" alt=""></a> [JohnMarit](https://github.com/JohnMarit)<br><sub>John Marit</sub> | **361** | 389 | 389 | 0 | 0% | 0 | 37 | 0 | █▂▄▁▁▁▁▁▁▁▁▁ |
 | 12 | <a href="https://github.com/nhial-cham"><img src="https://avatars.githubusercontent.com/u/138439688?s=48" width="24" height="24" alt=""></a> [nhial-cham](https://github.com/nhial-cham)<br><sub>Nhial Cham</sub> | **356** | 296 | 296 | 0 | -51% | 0 | 4 | 0 | ▁▃▄▆▂██▁▂▁▃▁ |
-| 13 | <a href="https://github.com/John-Tongun"><img src="https://avatars.githubusercontent.com/u/99638425?s=48" width="24" height="24" alt=""></a> [John-Tongun](https://github.com/John-Tongun)<br><sub>John Tongun Wani</sub> | **318** | 343 | 343 | 0 | -29% | 0 | 2 | · | ▁▃▂▅█▃▁▂▂▁▂▁ |
+| 13 | <a href="https://github.com/John-Tongun"><img src="https://avatars.githubusercontent.com/u/99638425?s=48" width="24" height="24" alt=""></a> [John-Tongun](https://github.com/John-Tongun)<br><sub>John Tongun Wani</sub> | **318** | 343 | 343 | 0 | -29% | 0 | 2 | 0 | ▁▃▂▅█▃▁▂▂▁▂▁ |
 | 14 | <a href="https://github.com/Dengtiel"><img src="https://avatars.githubusercontent.com/u/174359994?s=48" width="24" height="24" alt=""></a> [Dengtiel](https://github.com/Dengtiel)<br><sub>Deng Mayen Deng Akol</sub> | **288** | 328 | 328 | 0 | -19% | 0 | 35 | · | ▂▇▆▂▅▅█▁▂▅▂▂ |
 | 15 | <a href="https://github.com/kembe699"><img src="https://avatars.githubusercontent.com/u/99461838?s=48" width="24" height="24" alt=""></a> [kembe699](https://github.com/kembe699)<br><sub>Levi Mark Kembe</sub> | **271** | 497 | 497 | 0 | -32% | 0 | 3 | · | ▁▁▁█▃▁▂▄▂▂▃▁ |
 | 16 | <a href="https://github.com/dutkulang"><img src="https://avatars.githubusercontent.com/u/69721309?s=48" width="24" height="24" alt=""></a> [dutkulang](https://github.com/dutkulang)<br><sub>Dut Kulang</sub> | **266** | 95 | 206 | 0 | -38% | 0 | 135 | · | █▂▁▇▂▂▃▁▁▁▁▁ |

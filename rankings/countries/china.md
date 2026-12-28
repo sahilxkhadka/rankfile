@@ -2,7 +2,7 @@
 
 250 ranked out of 441,648 developers who list China on GitHub. Entry needs about 2,454 followers. Updated 2026-12-28.
 
-14 of the 18 people checked so far published commits co-authored with Claude in the past year.
+15 of the 19 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/felixonmars"><img src="https://avatars.githubusercontent.com/u/1006477?s=48" width="24" height="24" alt=""></a> [felixonmars](https://github.com/felixonmars)<br><sub>Felix Yan</sub> | **948** | 257,300 | 257,355 | 288 | 0% | 6 | 3,420 | 0 | ▂▁▃▇▄█▁▂▅▇▄▆ |
 | 12 | <a href="https://github.com/justjavac"><img src="https://avatars.githubusercontent.com/u/359395?s=48" width="24" height="24" alt=""></a> [justjavac](https://github.com/justjavac)<br><sub>迷渡</sub> | **945** | 4,773 | 6,005 | 57 | -8% | 28 | 17,328 | 10 <sub>0.1%</sub> | ▁▁▂▄▁▆█▄▃▂▇▇ |
 | 13 | <a href="https://github.com/Huxpro"><img src="https://avatars.githubusercontent.com/u/5563315?s=48" width="24" height="24" alt=""></a> [Huxpro](https://github.com/Huxpro)<br><sub>Xuan Huang &#40;黄玄&#41;</sub> | **935** | 4,223 | 25,596 | 171 | +11% | 328 | 7,909 | 248 <sub>16.6%</sub> | ▁▁▂▁▁▁▁▄▄▅▅█ |
-| 14 | <a href="https://github.com/smallnest"><img src="https://avatars.githubusercontent.com/u/865763?s=48" width="24" height="24" alt=""></a> [smallnest](https://github.com/smallnest) | **933** | 3,859 | 8,864 | 59 | +3% | 68 | 5,144 | · | ▃▃▃█▅▇▆▃▆▄▆▃ |
+| 14 | <a href="https://github.com/smallnest"><img src="https://avatars.githubusercontent.com/u/865763?s=48" width="24" height="24" alt=""></a> [smallnest](https://github.com/smallnest) | **933** | 3,859 | 8,864 | 59 | +3% | 68 | 5,144 | 54 <sub>1.3%</sub> | ▃▃▃█▅▇▆▃▆▄▆▃ |
 | 15 | <a href="https://github.com/madeye"><img src="https://avatars.githubusercontent.com/u/627917?s=48" width="24" height="24" alt=""></a> [madeye](https://github.com/madeye)<br><sub>Max Lv</sub> | **931** | 5,345 | 5,581 | 25 | -71% | 33 | 5,245 | 3,359 <sub>63.5%</sub> | ▁▂▃█▇█▆▅▅▂▁▁ |
 | 16 | <a href="https://github.com/lexrus"><img src="https://avatars.githubusercontent.com/u/219689?s=48" width="24" height="24" alt=""></a> [lexrus](https://github.com/lexrus)<br><sub>Lex Tang</sub> | **927** | 3,733 | 12,486 | 15 | +14% | 6 | 3,859 | · | ▂▂▂▂▂▂▂▁▆█▆▂ |
 | 17 | <a href="https://github.com/mercyblitz"><img src="https://avatars.githubusercontent.com/u/533114?s=48" width="24" height="24" alt=""></a> [mercyblitz](https://github.com/mercyblitz)<br><sub>Mercy Ma</sub> | **927** | 5,165 | 5,184 | 2 | -17% | 7 | 8,076 | 0 | ▄▅▇▇█▇▇▄▃▃▇▂ |
@@ -343,7 +343,8 @@
 | 10 | <a href="https://github.com/crossoverJie"><img src="https://avatars.githubusercontent.com/u/15684156?s=48" width="24" height="24" alt=""></a> [crossoverJie](https://github.com/crossoverJie) | **148 <sub>6.4%</sub>** | ▁▃▃▃▂▂▁▃█▆█▅ |
 | 11 | <a href="https://github.com/overtrue"><img src="https://avatars.githubusercontent.com/u/1472352?s=48" width="24" height="24" alt=""></a> [overtrue](https://github.com/overtrue)<br><sub>Chris An</sub> | **125 <sub>0.6%</sub>** | ▁▂▂▂▂▆▅▅▅▄█▄ |
 | 12 | <a href="https://github.com/sorrycc"><img src="https://avatars.githubusercontent.com/u/35128?s=48" width="24" height="24" alt=""></a> [sorrycc](https://github.com/sorrycc)<br><sub>chencheng &#40;云谦&#41;</sub> | **55 <sub>1.3%</sub>** | ▃▂▃▂▃▃▂▂▂▇█▅ |
-| 13 | <a href="https://github.com/justjavac"><img src="https://avatars.githubusercontent.com/u/359395?s=48" width="24" height="24" alt=""></a> [justjavac](https://github.com/justjavac)<br><sub>迷渡</sub> | **10 <sub>0.1%</sub>** | ▁▁▂▄▁▆█▄▃▂▇▇ |
+| 13 | <a href="https://github.com/smallnest"><img src="https://avatars.githubusercontent.com/u/865763?s=48" width="24" height="24" alt=""></a> [smallnest](https://github.com/smallnest) | **54 <sub>1.3%</sub>** | ▃▃▃█▅▇▆▃▆▄▆▃ |
+| 14 | <a href="https://github.com/justjavac"><img src="https://avatars.githubusercontent.com/u/359395?s=48" width="24" height="24" alt=""></a> [justjavac](https://github.com/justjavac)<br><sub>迷渡</sub> | **10 <sub>0.1%</sub>** | ▁▁▂▄▁▆█▄▃▂▇▇ |
 
 </details>
 

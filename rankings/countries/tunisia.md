@@ -2,7 +2,7 @@
 
 100 ranked out of 18,137 developers who list Tunisia on GitHub. Entry needs about 142 followers. Updated 2026-12-25.
 
-8 of the 12 people checked so far published commits co-authored with Claude in the past year.
+8 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/anas1412"><img src="https://avatars.githubusercontent.com/u/29773651?s=48" width="24" height="24" alt=""></a> [anas1412](https://github.com/anas1412)<br><sub>Anas B.</sub> | **706** | 3,888 | 5,588 | 4 | +4% | 1 | 263 | 28 <sub>0.8%</sub> | ▁▅▅▂▂▄▃▃▄█▅▃ |
 | 11 | <a href="https://github.com/haythemgalelem"><img src="https://avatars.githubusercontent.com/u/26298059?s=48" width="24" height="24" alt=""></a> [haythemgalelem](https://github.com/haythemgalelem)<br><sub>HAGTIC</sub> | **689** | 25,872 | 34,142 | 6 | +32% | 0 | 183 | 0 | █▁▁▁▁▁▁▁▁▁▁▁ |
 | 12 | <a href="https://github.com/yosrikhiari"><img src="https://avatars.githubusercontent.com/u/148056014?s=48" width="24" height="24" alt=""></a> [yosrikhiari](https://github.com/yosrikhiari)<br><sub>Yosri Khiari</sub> | **674** | 1,287 | 2,004 | 1 | +9% | 1 | 258 | 144 <sub>12.3%</sub> | ▁▁▁▁▂▃▄▅█▅▆▂ |
-| 13 | <a href="https://github.com/01JAMIL"><img src="https://avatars.githubusercontent.com/u/82522763?s=48" width="24" height="24" alt=""></a> [01JAMIL](https://github.com/01JAMIL)<br><sub>Jamil Ben Brahim</sub> | **664** | 259 | 1,903 | 5 | -38% | 0 | 465 | · | ▆▆▅█▄█▄▃▄▃▂▃ |
+| 13 | <a href="https://github.com/01JAMIL"><img src="https://avatars.githubusercontent.com/u/82522763?s=48" width="24" height="24" alt=""></a> [01JAMIL](https://github.com/01JAMIL)<br><sub>Jamil Ben Brahim</sub> | **664** | 259 | 1,903 | 5 | -38% | 0 | 465 | 0 | ▆▆▅█▄█▄▃▄▃▂▃ |
 | 14 | <a href="https://github.com/ahmnouira"><img src="https://avatars.githubusercontent.com/u/31603793?s=48" width="24" height="24" alt=""></a> [ahmnouira](https://github.com/ahmnouira)<br><sub>Ahmed Nouira</sub> | **655** | 213 | 2,618 | 20 | -15% | 0 | 1,260 | · | ▃▃▄▅▅▅▃▅█▃▅▄ |
 | 15 | <a href="https://github.com/X-SLAYER"><img src="https://avatars.githubusercontent.com/u/22800380?s=48" width="24" height="24" alt=""></a> [X-SLAYER](https://github.com/X-SLAYER)<br><sub>Iheb Briki</sub> | **648** | 94 | 1,469 | 1 | +50% | 0 | 645 | · | ▄▅█▆▄▅▄▃▃▅▅▄ |
 | 16 | <a href="https://github.com/machour"><img src="https://avatars.githubusercontent.com/u/304450?s=48" width="24" height="24" alt=""></a> [machour](https://github.com/machour)<br><sub>Mehdi Achour</sub> | **628** | 48 | 3,643 | 27 | +143% | 1 | 484 | · | ▁▂▂▂▁▂▂▂▂▃█▆ |
