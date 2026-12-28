@@ -1,7 +1,7 @@
 import type { ComponentProps } from 'react';
+import { roundFlag } from '@/lib/flags';
 import { avatar } from '@/lib/format';
-
-export type Badge = { src: string; name: string };
+import type { Place } from '@/lib/types';
 
 /** Someone's picture. Their first letter shows until it arrives, or instead if it never does. */
 export const Face = ({ id, login, size = 40, eager = false }: { id: number; login: string; size?: number; eager?: boolean }) => (
@@ -11,8 +11,8 @@ export const Face = ({ id, login, size = 40, eager = false }: { id: number; logi
 );
 
 /** Someone's picture with their country's flag set into its edge. */
-export const FlaggedFace = ({ badge, ...face }: ComponentProps<typeof Face> & { badge?: Badge }) => (
-  <span className="flagged"><Face {...face} />{badge && <img src={badge.src} alt={badge.name} title={badge.name} width={24} height={24} />}</span>
+export const FlaggedFace = ({ from, ...face }: ComponentProps<typeof Face> & { from?: Place }) => (
+  <span className="flagged"><Face {...face} />{from && <img src={roundFlag(from.iso)} alt={from.name} title={from.name} width={24} height={24} />}</span>
 );
 
 /** Runs in the page's head, because a picture can fail before React starts. Hiding it leaves the letter, not the browser's broken-picture sign. */

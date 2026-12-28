@@ -9,7 +9,6 @@ export default function ComparePage() {
   return (
     <main className="page">
       <h1>Compare</h1>
-      <p className="lens-note">Pick two ranked developers to see them side by side.</p>
       <Compare slugs={countries().map((c) => c.slug)} />
     </main>
   );

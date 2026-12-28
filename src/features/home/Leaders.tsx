@@ -2,7 +2,7 @@
 import type { Row } from '@pipeline/metrics.mjs';
 import { useState, useTransition, type CSSProperties } from 'react';
 import { toast } from 'sonner';
-import { FlaggedFace, type Badge } from '@/components/Face';
+import { FlaggedFace } from '@/components/Face';
 import { Link } from '@/components/Link';
 import { Loader } from '@/components/Loader';
 import { Picker } from '@/components/Picker';
@@ -12,7 +12,7 @@ import { loadCountry } from '@/lib/load';
 import { devPath } from '@/lib/site';
 import type { Place } from '@/lib/types';
 
-export type Leader = Pick<Row, 'login' | 'id' | 'country' | 'score' | 'late'> & { badge?: Badge };
+export type Leader = Pick<Row, 'login' | 'id' | 'country' | 'score' | 'late'>;
 type Board = { place?: Place; rows: Leader[] };
 
 /** The top ten of the world or of any country. */
@@ -42,7 +42,7 @@ export function Leaders({ world, places }: { world: Leader[]; places: Place[] })
           <li key={u.login} style={{ '--i': i } as CSSProperties}>
             <Link href={devPath(place?.slug ?? u.country!, u)}>
               <i>{i + 1}</i>
-              <FlaggedFace id={u.id} login={u.login} size={i < 3 ? 72 : 36} badge={u.badge} eager />
+              <FlaggedFace id={u.id} login={u.login} size={i < 3 ? 72 : 36} from={place ? undefined : places.find(({ slug }) => slug === u.country)} eager />
               <b>{u.login}</b>
               <strong>{num(u.score)}</strong>
             </Link>

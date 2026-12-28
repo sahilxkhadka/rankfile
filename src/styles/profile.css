@@ -5,7 +5,7 @@
   /* Profile: a passport on a desk. */
   .desk { --text: var(--on-desk); padding: 26px var(--gutter) clamp(36px, 4vw, 60px); background: radial-gradient(110% 80% at 26% 0%, var(--desk-glow), transparent 70%), var(--desk); color: var(--text); overflow: hidden; }
   .desk > * { max-width: 1320px; margin-inline: auto; }
-  .desk .actions { --key: var(--desk-key); --line: color-mix(in srgb, var(--on-desk) 22%, transparent); position: relative; margin-top: clamp(30px, 3.4vw, 48px); }
+  .desk .actions { justify-content: flex-end; --key: var(--desk-key); --line: color-mix(in srgb, var(--on-desk) 22%, transparent); position: relative; margin-top: clamp(30px, 3.4vw, 48px); }
   .booklet-room { margin-top: 18px; perspective: 2200px; }
   .booklet { position: relative; display: grid; grid-template-columns: 1fr 1fr; padding: 9px; border-radius: 26px; background: linear-gradient(135deg, var(--cover), var(--cover-end)); box-shadow: 0 70px 80px -46px var(--shade), 0 14px 30px rgb(0 0 0 / 0.3), inset 0 1px 0 rgb(255 255 255 / 0.22); transform-style: preserve-3d; }
   .bio > :not(.print) { animation: rise 0.55s 0.12s var(--ease) backwards; }

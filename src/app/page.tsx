@@ -9,7 +9,6 @@ import { SearchButton } from '@/features/search/SearchButton';
 import { num } from '@/lib/format';
 import { countries, totals, worldBoard } from '@/server/atlas';
 import { StructuredData, at } from '@/lib/site';
-import { roundFlag } from '@/server/flags';
 import { describe } from '@/server/seo';
 import '@/styles/home.css';
 
@@ -22,7 +21,6 @@ const SQUARES = { wide: 53 * 7, narrow: 12 * 7 };
 export default function Home() {
   const world = worldBoard('score', SQUARES.wide);
   const places = countries().map(({ slug, name, iso }) => ({ slug, name, iso }));
-  const badge = (slug: string) => { const { name, iso } = places.find((place) => place.slug === slug)!; return { name, src: roundFlag(iso) }; };
   return (
     <main>
       <StructuredData graph={[{ '@type': 'WebSite', name: 'Rankfile', url: at('/'), description: DESCRIPTION, inLanguage: 'en' }, { '@type': 'Dataset', name: 'GitHub developer rankings by country', description: DESCRIPTION, url: at('/'), dateModified: totals().updatedAt, isAccessibleForFree: true, creator: { '@type': 'Organization', name: 'Rankfile', url: at('/') } }]} />
@@ -36,7 +34,7 @@ export default function Home() {
             <li><RefreshCwIcon /><span>Updated</span> <b>Monthly</b></li>
           </ul>
         </div>
-        <Leaders places={places} world={world.slice(0, 10).map(({ login, id, country, score, late }) => ({ login, id, country, score, late, badge: badge(country!) }))} />
+        <Leaders places={places} world={world.slice(0, 10).map(({ login, id, country, score, late }) => ({ login, id, country, score, late }))} />
       </Scene>
       <Scene play="commit" className="band coders">
         <div className="lead">

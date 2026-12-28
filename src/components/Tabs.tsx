@@ -5,7 +5,7 @@ import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
 
 export type Tab = { key: string; label: ReactNode; clay?: boolean };
 
-/** A row of tabs with a line that slides to the current one. `last` can end the row with something else, such as a picker. */
+/** A row of tabs with a line that slides to the current one. `last` puts something else at the far end of the row, such as a picker. */
 export function Tabs({ label, value, tabs, onChange, last }: { label: string; value: string; tabs: Tab[]; onChange: (key: string) => void; last?: { on: boolean; children: ReactNode } }) {
   const id = useId();
   const row = useRef<HTMLDivElement>(null);
@@ -23,7 +23,7 @@ export function Tabs({ label, value, tabs, onChange, last }: { label: string; va
           {tab.key === value && line}
         </span>
       ))}
-      {last && <span>{last.children}{last.on && line}</span>}
+      {last && <span className="last">{last.children}{last.on && line}</span>}
     </ToggleGroup>
   );
 }

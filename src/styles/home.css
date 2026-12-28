@@ -37,16 +37,15 @@
   .leaders li > a > i { color: var(--soft); font-style: normal; font-weight: 600; text-align: center; }
   .leaders li b { max-width: 100%; overflow: hidden; font-weight: var(--strong); text-overflow: ellipsis; white-space: nowrap; }
   .leaders strong { font-weight: var(--strong); text-align: right; }
-  .leaders li:nth-child(n + 4) .flagged > img { --ring: 1.5px; right: -3%; bottom: -3%; width: 34%; height: 34%; }
   .leaders li:nth-child(-n + 3) { grid-column: auto; border-top: 0; }
   .leaders li:nth-child(-n + 3) + li:nth-child(-n + 3) { border-left: 1px solid var(--line); }
   .leaders li:nth-child(-n + 3) a { position: relative; grid-template-columns: minmax(0, 1fr); align-content: start; justify-items: center; gap: 0; height: 100%; padding: 22px 12px 18px; text-align: center; }
   .leaders li:nth-child(-n + 3) a > i { position: absolute; top: 12px; left: 14px; font-size: 1.05rem; }
-  .leaders li:nth-child(-n + 3) .flagged { --ring: 2.5px; }
+  .leaders li:nth-child(-n + 3) .flagged > img { --ring: 2.5px; right: 0; bottom: 0; width: 27%; height: 27%; }
   .leaders li:nth-child(-n + 3) b { margin-top: 14px; line-height: 1.3; }
   .leaders li:nth-child(-n + 3) strong { margin-top: 4px; font-size: 1.7rem; font-weight: var(--heavy); line-height: 1.1; letter-spacing: -0.03em; }
   .leaders footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 20px; padding: 12px 20px; border-top: 1px solid var(--line); color: var(--soft); font-size: 0.92rem; }
-  .leaders footer a { color: var(--text); font-weight: 600; }
+  .leaders footer a { margin-left: auto; color: var(--text); font-weight: 600; }
   @media (hover: hover) {
     .leaders li a:hover { --under: var(--card); }
   }
@@ -93,6 +92,7 @@
     .glance b { margin-left: 6px; padding: 0 6px; }
     .leaders li:nth-child(-n + 3) .face { width: clamp(52px, 17vw, 72px) !important; height: clamp(52px, 17vw, 72px) !important; }
     .leaders li a { grid-template-columns: 1.4em auto minmax(0, 1fr) auto; gap: 12px; padding: 6px 16px 6px 12px; }
+    .leaders footer { gap: 4px 10px; padding-inline: 16px; font-size: 0.88rem; }
     .leaders li:nth-child(-n + 3) a { gap: 0; padding: 18px 4px 14px; }
     .leaders li:nth-child(-n + 3) a > i { top: 9px; left: 11px; }
     .leaders li:nth-child(-n + 3) b { margin-top: 11px; font-size: 0.86rem; }

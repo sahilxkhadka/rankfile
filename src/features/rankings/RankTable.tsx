@@ -2,8 +2,7 @@
 import { claudeShare, type Lens, type Row } from '@pipeline/metrics.mjs';
 import { AnimatePresence } from 'motion/react';
 import * as m from 'motion/react-m';
-import { Face } from '@/components/Face';
-import { Flag } from '@/components/Flag';
+import { FlaggedFace } from '@/components/Face';
 import { Link } from '@/components/Link';
 import { Spark } from '@/components/Spark';
 import { claudeUnclear, num, show } from '@/lib/format';
@@ -28,18 +27,16 @@ export function RankTable({ users, lens, places, home, moves = false }: RankTabl
   const counts = tabOf(lens) === 'contributions';
   return (
     <table className="ranks">
-      <thead><tr><th scope="col">Rank</th><th scope="col">Developer</th>{mixed && <th scope="col" className="wide">Country</th>}<th scope="col" className="wide roomy">Past year</th><th scope="col" className="n">{claude ? 'Commits' : lens.column}</th></tr></thead>
+      <thead><tr><th scope="col">Rank</th><th scope="col">Developer</th><th scope="col" className="wide roomy">Past year</th><th scope="col" className="n">{claude ? 'Commits' : lens.column}</th></tr></thead>
       <tbody>
         <AnimatePresence initial={false} mode="popLayout">
           {users.map((u, i) => {
             const rank = places.get(u.login)!;
             const place = mixed ? home.get(u.country!)! : home;
-            const where = <><Flag iso={place.iso} /> {place.name}</>;
             return (
               <m.tr key={u.login} layout={i < 30 ? 'position' : false} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0, transition: { duration: 0.08 } }} transition={{ type: 'spring', stiffness: 380, damping: 40 }}>
                 <td className="rank">{rank}{moves && <Move by={u.before ? u.before - rank : 0} />}</td>
-                <th scope="row"><Link href={devPath(place.slug, u)}><Face id={u.id} login={u.login} size={42} /><span><b>{u.login}</b><small>{u.name !== u.login ? u.name : u.language ?? ''}</small>{mixed && <small className="narrow">{where}</small>}</span></Link></th>
-                {mixed && <td className="wide where-from"><Link href={`/country/${place.slug}`}>{where}</Link></td>}
+                <th scope="row"><Link href={devPath(place.slug, u)}><FlaggedFace id={u.id} login={u.login} size={42} from={mixed ? place : undefined} /><b>{u.login}</b></Link></th>
                 <td className="wide roomy"><Spark weeks={u.weeks} /></td>
                 <td className="n value">{show(lens, u)}{claude && !claudeUnclear(u) && <small>{claudeShare(u)}% of all</small>}{counts && u.private > 0 && <small>{lens.within ? '' : '+'}{num(u.private)} private</small>}</td>
               </m.tr>

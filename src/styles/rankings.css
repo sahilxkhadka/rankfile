@@ -22,7 +22,7 @@
   .toolbar { position: sticky; z-index: 10; top: var(--bar); margin: 0 calc(-1 * var(--gutter)); background: var(--sky); }
   .toolbar .line-tabs { padding-inline: calc(var(--gutter) - 12px); overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
   .lens-note a { white-space: nowrap; }
-  .filters { display: flex; flex: none; align-items: center; gap: 10px; }
+  .filters { display: flex; flex: none; align-items: center; justify-content: flex-end; gap: 10px; margin-left: auto; }
   .filters .btn { height: 40px; }
 
   /* The list, in a box like GitHub's */
@@ -45,24 +45,20 @@
   .ranks .rank small { margin-left: 6px; font-size: 0.75rem; }
   .up { color: var(--up); }
   .down { color: var(--down); }
-  .ranks tbody tr { position: relative; transition: background 0.2s; }
+  .ranks tbody tr { --under: var(--sky); position: relative; background: var(--under); transition: background 0.2s; }
   .ranks tbody th a::after { content: ''; position: absolute; inset: 0; }
   .ranks tbody td a { position: relative; z-index: 1; }
   .ranks tbody th a { display: flex; align-items: center; gap: 14px; text-decoration: none; }
   .ranks tbody th b { display: block; line-height: 1.25; overflow-wrap: anywhere; }
-  .ranks tbody th small { display: block; color: var(--soft); line-height: 1.25; overflow-wrap: anywhere; }
-  .ranks .where-from { width: 24%; }
-  .ranks .where-from a { text-decoration: none; }
   .ranks .roomy { width: 200px; }
   .ranks .value { width: 170px; font-size: 1.2rem; font-weight: var(--strong); }
   .ranks .value small { display: block; font-size: 0.8rem; font-weight: 500; color: var(--soft); }
-  .narrow { display: none !important; }
   .spark { overflow: visible; }
   .spark polyline { fill: none; stroke: var(--soft); stroke-width: 1.5; vector-effect: non-scaling-stroke; transition: stroke 0.2s; }
   .spark polygon { fill: color-mix(in srgb, var(--soft) 16%, transparent); }
   @media (hover: hover) {
-    .board .more:hover, .ranks tbody tr:hover { background: var(--key); }
-    .ranks .where-from a:hover { text-decoration: underline; }
+    .board .more:hover { background: var(--key); }
+    .ranks tbody tr:hover { --under: var(--key); }
     tr:hover .spark polyline { stroke: var(--text); }
   }
   @media (max-width: 960px) { .roomy { display: none; } }
@@ -83,11 +79,10 @@
     .board { margin-inline: calc(-1 * var(--gutter)); border-inline: 0; border-radius: 0; }
     .ranks tr > :first-child { padding-left: var(--gutter); }
     .ranks tr > :last-child { padding-right: var(--gutter); }
-    .ranks tbody tr:active { background: color-mix(in srgb, var(--soft) 22%, var(--card)); }
+    .ranks tbody tr:active { --under: color-mix(in srgb, var(--soft) 22%, var(--card)); }
   }
   @media (max-width: 760px) {
-    .wide { display: none; }
-    .narrow { display: block !important; }
+    .mix, .wide { display: none; }
     .ranks .rank { width: 64px; }
     .ranks .rank small { display: block; margin: 0; }
     .ranks .value { width: auto; }
