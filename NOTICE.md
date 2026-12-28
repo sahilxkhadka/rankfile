@@ -28,4 +28,7 @@ The place names in `config/countries.json` started from the location presets of
 The components in `src/components/ui` are adapted from [shadcn/ui](https://github.com/shadcn-ui/ui),
 under the same MIT licence. Copyright (c) 2023 shadcn.
 
+The round flags on Home come from [circle-flags](https://github.com/HatScripts/circle-flags),
+under the same MIT licence. Copyright (c) 2026 HatScripts.
+
 Country names and codes come from [world-countries](https://github.com/mledoze/countries) (ODbL 1.0).

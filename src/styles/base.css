@@ -30,6 +30,9 @@
 
   .face { position: relative; display: inline-grid; place-items: center; flex: none; border-radius: 50%; overflow: hidden; background: var(--signal); color: var(--on-signal); font-weight: var(--strong); line-height: 1; }
   .face::before { content: attr(data-letter); }
+  /* The ring round the flag is the colour behind the picture, so the flag looks cut into it. */
+  .flagged { position: relative; display: inline-grid; flex: none; }
+  .flagged > img { position: absolute; right: -4%; bottom: -4%; width: 38%; height: 38%; border-radius: 50%; box-shadow: 0 0 0 var(--ring, 2px) var(--under, var(--lift)); }
   .face img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   /* Every button. Where the typeface sits high in its line, text gets a little space above it and icons give that space back. */
   .btn { @apply inline-flex h-11 shrink-0 cursor-pointer touch-manipulation items-center justify-center gap-2 px-4 pt-(--sit) font-semibold whitespace-nowrap no-underline select-none active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:-mt-(--sit) [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4.5; border: 1px solid transparent; border-radius: var(--round); transition: background 0.15s, border-color 0.15s, color 0.15s, scale 0.15s; }

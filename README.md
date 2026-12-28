@@ -7,7 +7,7 @@ GitHub developers in 150 countries, ranked by how they work.
 
 [World rankings](rankings/world/score.md) · [Countries](#countries) · [How ranking works](docs/method.md) · [Contributing](CONTRIBUTING.md)
 
-<img src="docs/images/home.jpg" alt="The Wander GitRank home page: a search box under the headline Where do you rank on GitHub, beside the top ten, with their faces, flags and scores" width="100%">
+<img src="docs/images/home.jpg" alt="The Wander GitRank home page: a search box under the headline Where do you rank on GitHub, beside the top ten, with their pictures, flags and scores" width="100%">
 
 <img src="docs/images/country.jpg" alt="Nepal's ranking, with tabs for each way to rank and a picker to change country" width="32%"> <img src="docs/images/claude.jpg" alt="A contribution graph with a square for each top developer, darker the more they commit with Claude" width="32%"> <img src="docs/images/passport.jpg" alt="An open passport with a developer's photo, rank, and year as a bar chart" width="32%">
 

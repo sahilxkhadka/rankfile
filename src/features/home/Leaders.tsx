@@ -2,7 +2,7 @@
 import type { Row } from '@pipeline/metrics.mjs';
 import { useState, useTransition, type CSSProperties } from 'react';
 import { toast } from 'sonner';
-import { Face } from '@/components/Face';
+import { FlaggedFace, type Badge } from '@/components/Face';
 import { Flag } from '@/components/Flag';
 import { Link } from '@/components/Link';
 import { Picker } from '@/components/Picker';
@@ -12,7 +12,7 @@ import { useHomeCountry } from '@/lib/home-country';
 import { loadCountry } from '@/lib/load';
 import type { Place } from '@/lib/types';
 
-export type Leader = Pick<Row, 'login' | 'id' | 'name' | 'country' | 'score'>;
+export type Leader = Pick<Row, 'login' | 'id' | 'country' | 'score'> & { badge?: Badge };
 type Board = { place?: Place; rows: Leader[] };
 
 /** The top ten of the world, of the visitor's own country, or of any other. */
@@ -30,7 +30,6 @@ export function Leaders({ world, places }: { world: Leader[]; places: Place[] })
     }
   });
   const elsewhere = !!place && place !== home;
-  const flags = new Map(places.map(({ slug, iso }) => [slug, iso]));
   return (
     <section className="leaders" aria-busy={pending}>
       <h2 className="sr">Top ten {place ? inside(place.name) : 'in the world'}</h2>
@@ -44,9 +43,8 @@ export function Leaders({ world, places }: { world: Leader[]; places: Place[] })
           <li key={u.login} style={{ '--i': i } as CSSProperties}>
             <Link href={`/dev/${place?.slug ?? u.country}/${u.login}`}>
               <i>{i + 1}</i>
-              <Face id={u.id} login={u.login} size={i < 3 ? 68 : 34} eager />
-              <span className="who"><b>{u.login}</b>{u.name !== u.login && <small>{u.name}</small>}</span>
-              {place ? <span /> : <Flag iso={flags.get(u.country!)!} />}
+              <FlaggedFace id={u.id} login={u.login} size={i < 3 ? 72 : 36} badge={u.badge} eager />
+              <b>{u.login}</b>
               <strong>{num(u.score)}</strong>
             </Link>
           </li>

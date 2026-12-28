@@ -8,6 +8,7 @@ import { SearchButton } from '@/features/search/SearchButton';
 import { num } from '@/lib/format';
 import { countries, totals, worldBoard } from '@/server/atlas';
 import { StructuredData, at } from '@/lib/site';
+import { roundFlag } from '@/server/flags';
 import { describe } from '@/server/seo';
 import '@/styles/home.css';
 
@@ -20,6 +21,7 @@ const SQUARES = { wide: 53 * 7, narrow: 12 * 7 };
 export default function Home() {
   const world = worldBoard('score', SQUARES.wide);
   const places = countries().map(({ slug, name, iso }) => ({ slug, name, iso }));
+  const badge = (slug: string) => { const { name, iso } = places.find((place) => place.slug === slug)!; return { name, src: roundFlag(iso) }; };
   return (
     <main>
       <StructuredData graph={[{ '@type': 'WebSite', name: 'Wander GitRank', url: at('/'), description: DESCRIPTION, inLanguage: 'en' }, { '@type': 'Dataset', name: 'GitHub developer rankings by country', description: DESCRIPTION, url: at('/'), dateModified: totals().updatedAt, isAccessibleForFree: true, creator: { '@type': 'Organization', name: 'Wander GitRank', url: at('/') } }]} />
@@ -29,7 +31,7 @@ export default function Home() {
           <p>{num(totals().people)} developers in {places.length} countries, ranked by a year of public work.</p>
           <SearchButton className="finder" aria-label="Search by username or country"><span><SearchIcon /><span>Username or country</span></span><b>Search</b></SearchButton>
         </div>
-        <Leaders places={places} world={world.slice(0, 10).map(({ login, id, name, country, score }) => ({ login, id, name, country, score }))} />
+        <Leaders places={places} world={world.slice(0, 10).map(({ login, id, country, score }) => ({ login, id, country, score, badge: badge(country!) }))} />
       </Scene>
       <Scene play="commit" className="band coders">
         <div className="lead">
