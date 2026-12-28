@@ -2,7 +2,7 @@
 
 100 ranked out of 4,667 developers who list Luxembourg on GitHub. Entry needs about 58 followers. Updated 2026-12-25.
 
-11 of the 13 people checked so far published commits co-authored with Claude in the past year.
+11 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/qdm12"><img src="https://avatars.githubusercontent.com/u/15654980?s=48" width="24" height="24" alt=""></a> [qdm12](https://github.com/qdm12)<br><sub>Quentin McGaw</sub> | **746** | 1,066 | 1,607 | 19 | +182% | 155 | 861 | 0 | ▃▄▅▄▄▂▂▃▂█▅▅ |
 | 12 | <a href="https://github.com/bwoebi"><img src="https://avatars.githubusercontent.com/u/3154871?s=48" width="24" height="24" alt=""></a> [bwoebi](https://github.com/bwoebi)<br><sub>Bob Weinand</sub> | **745** | 1,158 | 1,158 | 0 | 0% | 516 | 191 | unclear | ▃▃▃▇▅▇▅▅█▇█▁ |
 | 13 | <a href="https://github.com/morteza"><img src="https://avatars.githubusercontent.com/u/222198?s=48" width="24" height="24" alt=""></a> [morteza](https://github.com/morteza)<br><sub>Morteza Ansarinia</sub> | **743** | 1,514 | 2,333 | 9 | +53% | 0 | 301 | 883 <sub>59.9%</sub> | ▂▃▂▁▃▂▂▂▆█▄▂ |
-| 14 | <a href="https://github.com/255kb"><img src="https://avatars.githubusercontent.com/u/7489814?s=48" width="24" height="24" alt=""></a> [255kb](https://github.com/255kb)<br><sub>Guillaume</sub> | **740** | 747 | 1,156 | 15 | +199% | 96 | 396 | · | ▂▄▃▄▂▄▂▂▃▅▇█ |
+| 14 | <a href="https://github.com/255kb"><img src="https://avatars.githubusercontent.com/u/7489814?s=48" width="24" height="24" alt=""></a> [255kb](https://github.com/255kb)<br><sub>Guillaume</sub> | **740** | 747 | 1,156 | 15 | +199% | 96 | 396 | 0 | ▂▄▃▄▂▄▂▂▃▅▇█ |
 | 15 | <a href="https://github.com/Sn0wAlice"><img src="https://avatars.githubusercontent.com/u/38856824?s=48" width="24" height="24" alt=""></a> [Sn0wAlice](https://github.com/Sn0wAlice)<br><sub>Alice Snow</sub> | **708** | 1,273 | 7,458 | 101 | +24% | 1 | 259 | · | ▂▂▃▃▂▂▃▃▄▇██ |
 | 16 | <a href="https://github.com/KoStard"><img src="https://avatars.githubusercontent.com/u/30292877?s=48" width="24" height="24" alt=""></a> [KoStard](https://github.com/KoStard)<br><sub>Ruben Kostandyan</sub> | **695** | 1,314 | 17,719 | 8 | -2% | 1 | 124 | · | ▁▂▃▃▂▃▂▂▃▄█▂ |
 | 17 | <a href="https://github.com/kimwalisch"><img src="https://avatars.githubusercontent.com/u/4656219?s=48" width="24" height="24" alt=""></a> [kimwalisch](https://github.com/kimwalisch)<br><sub>Kim Walisch</sub> | **677** | 1,005 | 1,005 | 0 | -21% | 0 | 279 | · | ▃▃▃▅▅▂▇▆█▆▄▂ |

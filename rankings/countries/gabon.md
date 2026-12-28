@@ -2,7 +2,7 @@
 
 98 ranked out of 544 developers who list Gabon on GitHub. Entry needs about 3 followers. Updated 2026-12-25.
 
-6 of the 13 people checked so far published commits co-authored with Claude in the past year.
+7 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/Crazynotdev"><img src="https://avatars.githubusercontent.com/u/186198574?s=48" width="24" height="24" alt=""></a> [Crazynotdev](https://github.com/Crazynotdev)<br><sub>ZynXx</sub> | **357** | 697 | 697 | 0 | +25% | 0 | 16 | 0 | ▂▃█▃▃▄▂▁▁▁▂▁ |
 | 12 | <a href="https://github.com/Darys21"><img src="https://avatars.githubusercontent.com/u/128557939?s=48" width="24" height="24" alt=""></a> [Darys21](https://github.com/Darys21)<br><sub>Joan-Yves Darys ANGUILET</sub> | **341** | 343 | 343 | 0 | +318% | 2 | 24 | 0 | ▁▁▁▁▁▁▁▁▁▂▄█ |
 | 13 | <a href="https://github.com/MeylandMan"><img src="https://avatars.githubusercontent.com/u/125752061?s=48" width="24" height="24" alt=""></a> [MeylandMan](https://github.com/MeylandMan)<br><sub>M.Meyland</sub> | **329** | 274 | 1,277 | 0 | +300% | 0 | 7 | 12 <sub>4.7%</sub> | ▂▃▂▁▁▃▂▁▁▅█▁ |
-| 14 | <a href="https://github.com/waly2020"><img src="https://avatars.githubusercontent.com/u/73435658?s=48" width="24" height="24" alt=""></a> [waly2020](https://github.com/waly2020)<br><sub>waly le dev</sub> | **324** | 151 | 151 | 0 | -66% | 0 | 11 | · | ▃▁▁▁▁▅█▂▂▁▁▁ |
+| 14 | <a href="https://github.com/waly2020"><img src="https://avatars.githubusercontent.com/u/73435658?s=48" width="24" height="24" alt=""></a> [waly2020](https://github.com/waly2020)<br><sub>waly le dev</sub> | **324** | 151 | 151 | 0 | -66% | 0 | 11 | 3 <sub>3.1%</sub> | ▃▁▁▁▁▅█▂▂▁▁▁ |
 | 15 | <a href="https://github.com/dynamo63"><img src="https://avatars.githubusercontent.com/u/47111998?s=48" width="24" height="24" alt=""></a> [dynamo63](https://github.com/dynamo63)<br><sub>Mouckeytou Moulongui</sub> | **323** | 1 | 928 | 0 | +55% | 0 | 28 | · | ▄▂▂▃▃▃▃▃▅▃█▃ |
 | 16 | <a href="https://github.com/jealife"><img src="https://avatars.githubusercontent.com/u/83034287?s=48" width="24" height="24" alt=""></a> [jealife](https://github.com/jealife)<br><sub>JEaLiFe</sub> | **321** | 440 | 440 | 0 | -60% | 0 | 8 | · | ▁▄▁▂▃▂▂█▂▃▁▁ |
 | 17 | <a href="https://github.com/lmlouis"><img src="https://avatars.githubusercontent.com/u/80777092?s=48" width="24" height="24" alt=""></a> [lmlouis](https://github.com/lmlouis)<br><sub>WORA SOUAMY Louis Martin </sub> | **307** | 128 | 128 | 0 | -49% | 0 | 18 | · | ▁▁▁▁▁█▃▂▁▁▁▁ |
@@ -184,7 +184,8 @@
 | 3 | <a href="https://github.com/glennNTM"><img src="https://avatars.githubusercontent.com/u/183907649?s=48" width="24" height="24" alt=""></a> [glennNTM](https://github.com/glennNTM)<br><sub>Glenn Ntoutoume</sub> | **13 <sub>4.4%</sub>** | ▄▃▅▂▁██▄▁▅▄▂ |
 | 4 | <a href="https://github.com/MeylandMan"><img src="https://avatars.githubusercontent.com/u/125752061?s=48" width="24" height="24" alt=""></a> [MeylandMan](https://github.com/MeylandMan)<br><sub>M.Meyland</sub> | **12 <sub>4.7%</sub>** | ▂▃▂▁▁▃▂▁▁▅█▁ |
 | 5 | <a href="https://github.com/Yusufibin"><img src="https://avatars.githubusercontent.com/u/71589435?s=48" width="24" height="24" alt=""></a> [Yusufibin](https://github.com/Yusufibin)<br><sub>Youssouf ⚜️</sub> | **3 <sub>1.2%</sub>** | ▂▂▄▅▂▅▂▃▄█▇▃ |
-| 6 | <a href="https://github.com/Ggboykxz"><img src="https://avatars.githubusercontent.com/u/178436499?s=48" width="24" height="24" alt=""></a> [Ggboykxz](https://github.com/Ggboykxz)<br><sub>Mr. ROBOT</sub> | **2 <sub>0.1%</sub>** | ▁▂▂▁▂▁▁▁▁▂█▁ |
+| 6 | <a href="https://github.com/waly2020"><img src="https://avatars.githubusercontent.com/u/73435658?s=48" width="24" height="24" alt=""></a> [waly2020](https://github.com/waly2020)<br><sub>waly le dev</sub> | **3 <sub>3.1%</sub>** | ▃▁▁▁▁▅█▂▂▁▁▁ |
+| 7 | <a href="https://github.com/Ggboykxz"><img src="https://avatars.githubusercontent.com/u/178436499?s=48" width="24" height="24" alt=""></a> [Ggboykxz](https://github.com/Ggboykxz)<br><sub>Mr. ROBOT</sub> | **2 <sub>0.1%</sub>** | ▁▂▂▁▂▁▁▁▁▂█▁ |
 
 </details>
 

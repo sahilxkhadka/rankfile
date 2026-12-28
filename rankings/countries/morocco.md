@@ -2,7 +2,7 @@
 
 100 ranked out of 26,763 developers who list Morocco on GitHub. Entry needs about 242 followers. Updated 2026-12-25.
 
-6 of the 13 people checked so far published commits co-authored with Claude in the past year.
+6 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/Akramz"><img src="https://avatars.githubusercontent.com/u/11509740?s=48" width="24" height="24" alt=""></a> [Akramz](https://github.com/Akramz)<br><sub>Akram Zaytar</sub> | **691** | 276 | 6,334 | 12 | +12% | 5 | 290 | 167 <sub>74.6%</sub> | ▁▂▁▂▅▅▃▇█▄▇▄ |
 | 12 | <a href="https://github.com/Mohammedcha"><img src="https://avatars.githubusercontent.com/u/40530012?s=48" width="24" height="24" alt=""></a> [Mohammedcha](https://github.com/Mohammedcha)<br><sub>Mohammed cha</sub> | **684** | 7,000 | 7,048 | 365+ | -61% | 0 | 438 | 0 | █▇▅▅▃▃▃▄▃▂▂▁ |
 | 13 | <a href="https://github.com/mohammedhrima"><img src="https://avatars.githubusercontent.com/u/71414472?s=48" width="24" height="24" alt=""></a> [mohammedhrima](https://github.com/mohammedhrima)<br><sub>mohammed hrima</sub> | **683** | 3,385 | 4,779 | 50 | +134% | 0 | 316 | 1 <sub>0.1%</sub> | ▁▂▂▂▁▁▂▁▂▂▅█ |
-| 14 | <a href="https://github.com/0xm3d"><img src="https://avatars.githubusercontent.com/u/174951240?s=48" width="24" height="24" alt=""></a> [0xm3d](https://github.com/0xm3d)<br><sub>Mohamed BOUHADI</sub> | **681** | 1,019 | 1,282 | 5 | +531% | 7 | 274 | · | ▂▂▂▂▁▁▁▁▂▄█▄ |
+| 14 | <a href="https://github.com/0xm3d"><img src="https://avatars.githubusercontent.com/u/174951240?s=48" width="24" height="24" alt=""></a> [0xm3d](https://github.com/0xm3d)<br><sub>Mohamed BOUHADI</sub> | **681** | 1,019 | 1,282 | 5 | +531% | 7 | 274 | 0 | ▂▂▂▂▁▁▁▁▂▄█▄ |
 | 15 | <a href="https://github.com/Zizwar"><img src="https://avatars.githubusercontent.com/u/1431864?s=48" width="24" height="24" alt=""></a> [Zizwar](https://github.com/Zizwar)<br><sub>Ibrahim BIDI</sub> | **671** | 422 | 1,091 | 2 | -23% | 18 | 559 | · | ▄▇▃▅▄▄▅▄█▂▃▅ |
 | 16 | <a href="https://github.com/yjose"><img src="https://avatars.githubusercontent.com/u/11137944?s=48" width="24" height="24" alt=""></a> [yjose](https://github.com/yjose)<br><sub>Youssouf EL AZIZI</sub> | **646** | 85 | 2,681 | 3 | +6% | 2 | 1,133 | · | ▅▆▅█▄▆▅▂▄▂▅█ |
 | 17 | <a href="https://github.com/walidbosso"><img src="https://avatars.githubusercontent.com/u/121355412?s=48" width="24" height="24" alt=""></a> [walidbosso](https://github.com/walidbosso)<br><sub>Walid BOUSSOU</sub> | **633** | 292 | 292 | 0 | -27% | 0 | 860 | · | ▅▆▇█▅▇▆▅▇▆▂▂ |

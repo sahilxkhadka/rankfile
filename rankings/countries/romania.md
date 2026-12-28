@@ -2,7 +2,7 @@
 
 102 ranked out of 42,856 developers who list Romania on GitHub. Entry needs about 194 followers. Updated 2026-12-25.
 
-13 of the 13 people checked so far published commits co-authored with Claude in the past year.
+13 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/alexjercan"><img src="https://avatars.githubusercontent.com/u/48100248?s=48" width="24" height="24" alt=""></a> [alexjercan](https://github.com/alexjercan)<br><sub>Alexandru Jercan</sub> | **781** | 8,256 | 8,256 | 49 | 0% | 9 | 244 | 635 <sub>7.9%</sub> | ▁▁▁▁▁▁█▆▇▄▄▅ |
 | 12 | <a href="https://github.com/0-vortex"><img src="https://avatars.githubusercontent.com/u/237133?s=48" width="24" height="24" alt=""></a> [0-vortex](https://github.com/0-vortex)<br><sub>TED Vortex &#40;Teodor-Eugen Duțulescu&#41;</sub> | **777** | 15,847 | 18,148 | 167 | -23% | 0 | 379 | 18 <sub>0.1%</sub> | █▇▅▆▄▃▃▃▂▂▂▂ |
 | 13 | <a href="https://github.com/vladmihalcea"><img src="https://avatars.githubusercontent.com/u/5571399?s=48" width="24" height="24" alt=""></a> [vladmihalcea](https://github.com/vladmihalcea)<br><sub>Vlad Mihalcea</sub> | **772** | 422 | 2,466 | 6 | +1% | 2 | 4,252 | 3 <sub>1.3%</sub> | ▄█▆▆▆▆█▄▇▇▇▆ |
-| 14 | <a href="https://github.com/wmariuss"><img src="https://avatars.githubusercontent.com/u/6131115?s=48" width="24" height="24" alt=""></a> [wmariuss](https://github.com/wmariuss)<br><sub>Marius Stanca</sub> | **772** | 529 | 3,068 | 83 | +198% | 104 | 197 | · | ▁▂▃▅▂▃▁▂▂▄▄█ |
+| 14 | <a href="https://github.com/wmariuss"><img src="https://avatars.githubusercontent.com/u/6131115?s=48" width="24" height="24" alt=""></a> [wmariuss](https://github.com/wmariuss)<br><sub>Marius Stanca</sub> | **772** | 529 | 3,068 | 83 | +198% | 104 | 197 | 0 | ▁▂▃▅▂▃▁▂▂▄▄█ |
 | 15 | <a href="https://github.com/Bogdanp"><img src="https://avatars.githubusercontent.com/u/43347?s=48" width="24" height="24" alt=""></a> [Bogdanp](https://github.com/Bogdanp)<br><sub>Bogdan Popa</sub> | **771** | 747 | 8,791 | 26 | -19% | 18 | 880 | · | ▁▂▂▂▂▁▃▃▃▁█▇ |
 | 16 | <a href="https://github.com/aromanro"><img src="https://avatars.githubusercontent.com/u/16321322?s=48" width="24" height="24" alt=""></a> [aromanro](https://github.com/aromanro)<br><sub>Adrian Roman</sub> | **759** | 1,545 | 2,088 | 2 | +108% | 16 | 361 | · | ▃▄▄▃▂▂▂▃▆▄▇█ |
 | 17 | <a href="https://github.com/rklaehn"><img src="https://avatars.githubusercontent.com/u/248257?s=48" width="24" height="24" alt=""></a> [rklaehn](https://github.com/rklaehn)<br><sub>Rüdiger Klaehn</sub> | **755** | 1,721 | 2,067 | 0 | +185% | 182 | 213 | · | ▃▄▄▄▃▃▂▂▄█▇▂ |

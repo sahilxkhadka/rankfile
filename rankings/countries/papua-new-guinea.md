@@ -2,7 +2,7 @@
 
 100 ranked out of 758 developers who list Papua New Guinea on GitHub. Entry needs about 2 followers. Updated 2026-12-25.
 
-3 of the 13 people checked so far published commits co-authored with Claude in the past year.
+3 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/eugene-pande"><img src="https://avatars.githubusercontent.com/u/217696629?s=48" width="24" height="24" alt=""></a> [eugene-pande](https://github.com/eugene-pande)<br><sub>Eugene Pande</sub> | **357** | 69 | 897 | 0 | -16% | 0 | 2 | 0 | ▁▂▆█▃▆▄▆▃▄▃▄ |
 | 12 | <a href="https://github.com/NiuPay-Jason"><img src="https://avatars.githubusercontent.com/u/61810842?s=48" width="24" height="24" alt=""></a> [NiuPay-Jason](https://github.com/NiuPay-Jason)<br><sub>Jaye</sub> | **330** | 0 | 51,912 | 106 | +11% | 0 | 8 | 0 | ▁▁▁▁▁▁▁▂▂▅▇█ |
 | 13 | <a href="https://github.com/nshoresh"><img src="https://avatars.githubusercontent.com/u/179494221?s=48" width="24" height="24" alt=""></a> [nshoresh](https://github.com/nshoresh)<br><sub>Shoresh Nick Narowen</sub> | **325** | 107 | 794 | 2 | -7% | 0 | 3 | 0 | █▆▃▁▃▄▇▃▅▆▆▃ |
-| 14 | <a href="https://github.com/nessktn"><img src="https://avatars.githubusercontent.com/u/130320891?s=48" width="24" height="24" alt=""></a> [nessktn](https://github.com/nessktn)<br><sub>Johannes Kutan</sub> | **320** | 57 | 1,125 | 0 | -41% | 0 | 4 | · | ▂▁▁▆▅▄▂█▂▂▁▂ |
+| 14 | <a href="https://github.com/nessktn"><img src="https://avatars.githubusercontent.com/u/130320891?s=48" width="24" height="24" alt=""></a> [nessktn](https://github.com/nessktn)<br><sub>Johannes Kutan</sub> | **320** | 57 | 1,125 | 0 | -41% | 0 | 4 | 0 | ▂▁▁▆▅▄▂█▂▂▁▂ |
 | 15 | <a href="https://github.com/Sethsam675"><img src="https://avatars.githubusercontent.com/u/104307838?s=48" width="24" height="24" alt=""></a> [Sethsam675](https://github.com/Sethsam675)<br><sub>Seth Sam</sub> | **318** | 261 | 261 | 0 | +33% | 0 | 3 | · | ▁▁▁▃▂█▃▁▃▂▁▆ |
 | 16 | <a href="https://github.com/EzraMulaga"><img src="https://avatars.githubusercontent.com/u/140321627?s=48" width="24" height="24" alt=""></a> [EzraMulaga](https://github.com/EzraMulaga)<br><sub>Ezra Mulaga</sub> | **310** | 216 | 216 | 0 | +7% | 24 | 3 | · | ▄█▃▂▁▃▁▁▂▁▁▁ |
 | 17 | <a href="https://github.com/gideonzozingao"><img src="https://avatars.githubusercontent.com/u/126525621?s=48" width="24" height="24" alt=""></a> [gideonzozingao](https://github.com/gideonzozingao)<br><sub>Gideon Zozingao</sub> | **279** | 78 | 78 | 0 | +124% | 0 | 4 | · | ▂▁▁▂▁▂▁▁▁▃█▁ |

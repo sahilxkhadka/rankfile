@@ -2,7 +2,7 @@
 
 97 ranked out of 2,948 developers who list Oman on GitHub. Entry needs about 23 followers. Updated 2026-12-25.
 
-11 of the 13 people checked so far published commits co-authored with Claude in the past year.
+12 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/byteab"><img src="https://avatars.githubusercontent.com/u/46188784?s=48" width="24" height="24" alt=""></a> [byteab](https://github.com/byteab)<br><sub>Ehsan sarshar</sub> | **575** | 168 | 1,080 | 4 | +41% | 0 | 108 | 50 <sub>27%</sub> | ▃▆▄▅▆▅▆▃█▆▇▆ |
 | 12 | <a href="https://github.com/prp-e"><img src="https://avatars.githubusercontent.com/u/1078404?s=48" width="24" height="24" alt=""></a> [prp-e](https://github.com/prp-e)<br><sub>Muhammadreza Haghiri</sub> | **562** | 17,973 | 18,884 | 0 | +60% | 0 | 398 | 0 | ▁▃▁▁▁▁▁▁▁▁▇█ |
 | 13 | <a href="https://github.com/nRafinia"><img src="https://avatars.githubusercontent.com/u/3767882?s=48" width="24" height="24" alt=""></a> [nRafinia](https://github.com/nRafinia)<br><sub>Vali &#40;naser&#41; Rafinia</sub> | **556** | 599 | 4,102 | 21 | +95% | 1 | 35 | 24 <sub>5.1%</sub> | ▁▁▁▁▁▂▁▂▅▃██ |
-| 14 | <a href="https://github.com/Sabermotamedi"><img src="https://avatars.githubusercontent.com/u/12557356?s=48" width="24" height="24" alt=""></a> [Sabermotamedi](https://github.com/Sabermotamedi)<br><sub>Saber</sub> | **554** | 409 | 2,046 | 3 | -36% | 0 | 25 | · | ▁▅▄█▃▄▄▂▇▂▄▃ |
+| 14 | <a href="https://github.com/Sabermotamedi"><img src="https://avatars.githubusercontent.com/u/12557356?s=48" width="24" height="24" alt=""></a> [Sabermotamedi](https://github.com/Sabermotamedi)<br><sub>Saber</sub> | **554** | 409 | 2,046 | 3 | -36% | 0 | 25 | 9 <sub>2.5%</sub> | ▁▅▄█▃▄▄▂▇▂▄▃ |
 | 15 | <a href="https://github.com/miladsoft"><img src="https://avatars.githubusercontent.com/u/6504337?s=48" width="24" height="24" alt=""></a> [miladsoft](https://github.com/miladsoft)<br><sub>Milad Raeisi</sub> | **533** | 1,326 | 1,326 | 0 | -77% | 5 | 23 | · | ▅█▃█▅▃▃▃▁▁▁▁ |
 | 16 | <a href="https://github.com/7kylor"><img src="https://avatars.githubusercontent.com/u/20871728?s=48" width="24" height="24" alt=""></a> [7kylor](https://github.com/7kylor)<br><sub>Taher Al Kiyumi</sub> | **530** | 93 | 21,393 | 72 | +6% | 0 | 24 | · | ▂▂▂▂▃▅▆▃▄▄██ |
 | 17 | <a href="https://github.com/sweelam"><img src="https://avatars.githubusercontent.com/u/8615066?s=48" width="24" height="24" alt=""></a> [sweelam](https://github.com/sweelam)<br><sub>Sweelam</sub> | **530** | 95 | 3,451 | 27 | +724% | 1 | 386 | · | ▁▁▁▁▁▂▁▁▁▄▆█ |
@@ -185,8 +185,9 @@
 | 5 | <a href="https://github.com/nRafinia"><img src="https://avatars.githubusercontent.com/u/3767882?s=48" width="24" height="24" alt=""></a> [nRafinia](https://github.com/nRafinia)<br><sub>Vali &#40;naser&#41; Rafinia</sub> | **24 <sub>5.1%</sub>** | ▁▁▁▁▁▂▁▂▅▃██ |
 | 6 | <a href="https://github.com/sanjeed5"><img src="https://avatars.githubusercontent.com/u/40694326?s=48" width="24" height="24" alt=""></a> [sanjeed5](https://github.com/sanjeed5)<br><sub>Sanjeed</sub> | **13 <sub>3.6%</sub>** | ▂▂▂▂▂▂▄▅▄▃█▇ |
 | 7 | <a href="https://github.com/geek0609"><img src="https://avatars.githubusercontent.com/u/66074607?s=48" width="24" height="24" alt=""></a> [geek0609](https://github.com/geek0609)<br><sub>Ashwin Devi Srinivasan</sub> | **13 <sub>0.5%</sub>** | ▂▂▂▂▁▁▂▂▄█▅█ |
-| 8 | <a href="https://github.com/CodelineAtyab"><img src="https://avatars.githubusercontent.com/u/119934383?s=48" width="24" height="24" alt=""></a> [CodelineAtyab](https://github.com/CodelineAtyab)<br><sub>Syed Atyab Hussain</sub> | **2 <sub>0.6%</sub>** | ▂▂▂▃▃▄▂▂▂▇█▅ |
-| 9 | <a href="https://github.com/pylover"><img src="https://avatars.githubusercontent.com/u/1302253?s=48" width="24" height="24" alt=""></a> [pylover](https://github.com/pylover)<br><sub>Vahid</sub> | **1 <sub>0.2%</sub>** | ▁▃▃█▄▁▂█▆▄▄▅ |
+| 8 | <a href="https://github.com/Sabermotamedi"><img src="https://avatars.githubusercontent.com/u/12557356?s=48" width="24" height="24" alt=""></a> [Sabermotamedi](https://github.com/Sabermotamedi)<br><sub>Saber</sub> | **9 <sub>2.5%</sub>** | ▁▅▄█▃▄▄▂▇▂▄▃ |
+| 9 | <a href="https://github.com/CodelineAtyab"><img src="https://avatars.githubusercontent.com/u/119934383?s=48" width="24" height="24" alt=""></a> [CodelineAtyab](https://github.com/CodelineAtyab)<br><sub>Syed Atyab Hussain</sub> | **2 <sub>0.6%</sub>** | ▂▂▂▃▃▄▂▂▂▇█▅ |
+| 10 | <a href="https://github.com/pylover"><img src="https://avatars.githubusercontent.com/u/1302253?s=48" width="24" height="24" alt=""></a> [pylover](https://github.com/pylover)<br><sub>Vahid</sub> | **1 <sub>0.2%</sub>** | ▁▃▃█▄▁▂█▆▄▄▅ |
 
 </details>
 

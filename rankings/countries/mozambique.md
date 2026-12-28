@@ -2,7 +2,7 @@
 
 100 ranked out of 2,977 developers who list Mozambique on GitHub. Entry needs about 30 followers. Updated 2026-12-25.
 
-5 of the 13 people checked so far published commits co-authored with Claude in the past year.
+6 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/JoneBulande"><img src="https://avatars.githubusercontent.com/u/40224762?s=48" width="24" height="24" alt=""></a> [JoneBulande](https://github.com/JoneBulande)<br><sub>Jone </sub> | **518** | 42 | 6,710 | 232 | 0% | 0 | 448 | 8 <sub>21.6%</sub> | ▁▁▁▁▂▇▆▆▇▅█▅ |
 | 12 | <a href="https://github.com/Antonio-Sitoe"><img src="https://avatars.githubusercontent.com/u/72309855?s=48" width="24" height="24" alt=""></a> [Antonio-Sitoe](https://github.com/Antonio-Sitoe)<br><sub>Antonio Sitoe</sub> | **511** | 459 | 783 | 0 | +90% | 0 | 92 | 56 <sub>12.7%</sub> | ▄▅██▅█▃▂▃▄▇▄ |
 | 13 | <a href="https://github.com/Edsonjorgef1"><img src="https://avatars.githubusercontent.com/u/22245869?s=48" width="24" height="24" alt=""></a> [Edsonjorgef1](https://github.com/Edsonjorgef1)<br><sub>Edson Jorge Francisco</sub> | **509** | 99 | 3,678 | 1 | +70% | 0 | 35 | 30 <sub>37%</sub> | ▂▄█▅▂▂▂▂██▄▆ |
-| 14 | <a href="https://github.com/arnaldo-tomo"><img src="https://avatars.githubusercontent.com/u/73796385?s=48" width="24" height="24" alt=""></a> [arnaldo-tomo](https://github.com/arnaldo-tomo)<br><sub>Arnaldo tomo</sub> | **504** | 175 | 11,739 | 0 | -0% | 0 | 196 | · | ▂▅▃█▅▇▃▅▃▅▄▄ |
+| 14 | <a href="https://github.com/arnaldo-tomo"><img src="https://avatars.githubusercontent.com/u/73796385?s=48" width="24" height="24" alt=""></a> [arnaldo-tomo](https://github.com/arnaldo-tomo)<br><sub>Arnaldo tomo</sub> | **504** | 175 | 11,739 | 0 | -0% | 0 | 196 | 18 <sub>10.8%</sub> | ▂▅▃█▅▇▃▅▃▅▄▄ |
 | 15 | <a href="https://github.com/IvanBila"><img src="https://avatars.githubusercontent.com/u/13482373?s=48" width="24" height="24" alt=""></a> [IvanBila](https://github.com/IvanBila)<br><sub>Connoisseur</sub> | **497** | 10 | 4,018 | 2 | +90% | 0 | 135 | · | ▂▂▂▂▁▁▂▂▃▅█▂ |
 | 16 | <a href="https://github.com/backstageel"><img src="https://avatars.githubusercontent.com/u/1692858?s=48" width="24" height="24" alt=""></a> [backstageel](https://github.com/backstageel)<br><sub>Elísio Leonardo</sub> | **492** | 16 | 3,099 | 0 | +52% | 0 | 34 | · | ▂▄▃▄█▇▅▃▅▆█▃ |
 | 17 | <a href="https://github.com/herquiloidehele"><img src="https://avatars.githubusercontent.com/u/23740775?s=48" width="24" height="24" alt=""></a> [herquiloidehele](https://github.com/herquiloidehele)<br><sub>Herquiloide Hele</sub> | **488** | 101 | 1,586 | 7 | +301% | 0 | 83 | · | ▂▃▂█▆▅▂▁▂▅▃▅ |
@@ -185,7 +185,8 @@
 | 2 | <a href="https://github.com/rnrnshn"><img src="https://avatars.githubusercontent.com/u/26844915?s=48" width="24" height="24" alt=""></a> [rnrnshn](https://github.com/rnrnshn)<br><sub>rurushu</sub> | **74 <sub>12.2%</sub>** | ▄▆▃▃▅█▅▂▂▂▂▂ |
 | 3 | <a href="https://github.com/Antonio-Sitoe"><img src="https://avatars.githubusercontent.com/u/72309855?s=48" width="24" height="24" alt=""></a> [Antonio-Sitoe](https://github.com/Antonio-Sitoe)<br><sub>Antonio Sitoe</sub> | **56 <sub>12.7%</sub>** | ▄▅██▅█▃▂▃▄▇▄ |
 | 4 | <a href="https://github.com/Edsonjorgef1"><img src="https://avatars.githubusercontent.com/u/22245869?s=48" width="24" height="24" alt=""></a> [Edsonjorgef1](https://github.com/Edsonjorgef1)<br><sub>Edson Jorge Francisco</sub> | **30 <sub>37%</sub>** | ▂▄█▅▂▂▂▂██▄▆ |
-| 5 | <a href="https://github.com/JoneBulande"><img src="https://avatars.githubusercontent.com/u/40224762?s=48" width="24" height="24" alt=""></a> [JoneBulande](https://github.com/JoneBulande)<br><sub>Jone </sub> | **8 <sub>21.6%</sub>** | ▁▁▁▁▂▇▆▆▇▅█▅ |
+| 5 | <a href="https://github.com/arnaldo-tomo"><img src="https://avatars.githubusercontent.com/u/73796385?s=48" width="24" height="24" alt=""></a> [arnaldo-tomo](https://github.com/arnaldo-tomo)<br><sub>Arnaldo tomo</sub> | **18 <sub>10.8%</sub>** | ▂▅▃█▅▇▃▅▃▅▄▄ |
+| 6 | <a href="https://github.com/JoneBulande"><img src="https://avatars.githubusercontent.com/u/40224762?s=48" width="24" height="24" alt=""></a> [JoneBulande](https://github.com/JoneBulande)<br><sub>Jone </sub> | **8 <sub>21.6%</sub>** | ▁▁▁▁▂▇▆▆▇▅█▅ |
 
 </details>
 

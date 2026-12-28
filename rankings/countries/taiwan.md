@@ -2,7 +2,7 @@
 
 103 ranked out of 49,394 developers who list Taiwan on GitHub. Entry needs about 458 followers. Updated 2026-12-25.
 
-12 of the 13 people checked so far published commits co-authored with Claude in the past year.
+13 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/pan93412"><img src="https://avatars.githubusercontent.com/u/28441561?s=48" width="24" height="24" alt=""></a> [pan93412](https://github.com/pan93412)<br><sub>Yi-Jyun Pan</sub> | **885** | 9,405 | 16,030 | 114 | +35% | 175 | 712 | 347 <sub>8.9%</sub> | ▂▃▂▂▂▂▁▁▂▃█▆ |
 | 12 | <a href="https://github.com/weihanglo"><img src="https://avatars.githubusercontent.com/u/14314532?s=48" width="24" height="24" alt=""></a> [weihanglo](https://github.com/weihanglo)<br><sub>Weihang Lo</sub> | **873** | 3,501 | 3,501 | 104 | +18% | 718 | 643 | 11 <sub>0.1%</sub> | ▄▄▃▆▄▄▄▄▅▄▆█ |
 | 13 | <a href="https://github.com/Kudo"><img src="https://avatars.githubusercontent.com/u/46429?s=48" width="24" height="24" alt=""></a> [Kudo](https://github.com/Kudo)<br><sub>Kudo Chien</sub> | **868** | 2,213 | 2,213 | 0 | +44% | 1,185 | 793 | 18 <sub>2.4%</sub> | ▂▂▃▃▄▄▃▃▅█▇▁ |
-| 14 | <a href="https://github.com/jhen0409"><img src="https://avatars.githubusercontent.com/u/3001525?s=48" width="24" height="24" alt=""></a> [jhen0409](https://github.com/jhen0409)<br><sub>Jhen-Jie Hong</sub> | **863** | 1,890 | 16,624 | 365+ | 0% | 94 | 754 | · | ▃▃▄▄▄▇▇▆▆▆█▆ |
+| 14 | <a href="https://github.com/jhen0409"><img src="https://avatars.githubusercontent.com/u/3001525?s=48" width="24" height="24" alt=""></a> [jhen0409](https://github.com/jhen0409)<br><sub>Jhen-Jie Hong</sub> | **863** | 1,890 | 16,624 | 365+ | 0% | 94 | 754 | 100 <sub>1.9%</sub> | ▃▃▄▄▄▇▇▆▆▆█▆ |
 | 15 | <a href="https://github.com/zonble"><img src="https://avatars.githubusercontent.com/u/53011?s=48" width="24" height="24" alt=""></a> [zonble](https://github.com/zonble)<br><sub>Weizhong Yang a.k.a zonble</sub> | **862** | 5,320 | 7,804 | 34 | +8% | 157 | 694 | · | ▁▁▅▄▄▅▃█▇█▇▅ |
 | 16 | <a href="https://github.com/singyichen"><img src="https://avatars.githubusercontent.com/u/71552060?s=48" width="24" height="24" alt=""></a> [singyichen](https://github.com/singyichen)<br><sub>Ｍandy</sub> | **851** | 8,482 | 16,170 | 5 | +15% | 0 | 493 | · | ▁▁▁▁▁▁▁▂▅▄▅█ |
 | 17 | <a href="https://github.com/c9s"><img src="https://avatars.githubusercontent.com/u/50894?s=48" width="24" height="24" alt=""></a> [c9s](https://github.com/c9s) | **848** | 1,241 | 1,442 | 8 | +87% | 410 | 2,776 | · | ▂▁▂▃▂▄▂▄▃▅▅█ |
@@ -189,11 +189,12 @@
 | 3 | <a href="https://github.com/audreyt"><img src="https://avatars.githubusercontent.com/u/20723?s=48" width="24" height="24" alt=""></a> [audreyt](https://github.com/audreyt)<br><sub>唐鳳</sub> | **1,650 <sub>33.6%</sub>** | ▁▆▆▅▅▅█▄▃▃▃▄ |
 | 4 | <a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=48" width="24" height="24" alt=""></a> [appleboy](https://github.com/appleboy)<br><sub>Bo-Yi Wu</sub> | **1,174 <sub>34%</sub>** | ▃▅▆█▅▇▅▅▆▇█▆ |
 | 5 | <a href="https://github.com/pan93412"><img src="https://avatars.githubusercontent.com/u/28441561?s=48" width="24" height="24" alt=""></a> [pan93412](https://github.com/pan93412)<br><sub>Yi-Jyun Pan</sub> | **347 <sub>8.9%</sub>** | ▂▃▂▂▂▂▁▁▂▃█▆ |
-| 6 | <a href="https://github.com/narumiruna"><img src="https://avatars.githubusercontent.com/u/4680567?s=48" width="24" height="24" alt=""></a> [narumiruna](https://github.com/narumiruna)<br><sub>なるみ</sub> | **94 <sub>0.3%</sub>** | ▃▂▂▃▅▂▄▅█▅█▅ |
-| 7 | <a href="https://github.com/Kudo"><img src="https://avatars.githubusercontent.com/u/46429?s=48" width="24" height="24" alt=""></a> [Kudo](https://github.com/Kudo)<br><sub>Kudo Chien</sub> | **18 <sub>2.4%</sub>** | ▂▂▃▃▄▄▃▃▅█▇▁ |
-| 8 | <a href="https://github.com/weihanglo"><img src="https://avatars.githubusercontent.com/u/14314532?s=48" width="24" height="24" alt=""></a> [weihanglo](https://github.com/weihanglo)<br><sub>Weihang Lo</sub> | **11 <sub>0.1%</sub>** | ▄▄▃▆▄▄▄▄▅▄▆█ |
-| 9 | <a href="https://github.com/doggy8088"><img src="https://avatars.githubusercontent.com/u/88981?s=48" width="24" height="24" alt=""></a> [doggy8088](https://github.com/doggy8088)<br><sub>Will 保哥</sub> | **10 <sub>0.2%</sub>** | ▄▃▄▃▅▄▃▂▄▅█▅ |
-| 10 | <a href="https://github.com/yorukot"><img src="https://avatars.githubusercontent.com/u/107802416?s=48" width="24" height="24" alt=""></a> [yorukot](https://github.com/yorukot)<br><sub>Yorukot</sub> | **7 <sub>0.2%</sub>** | ▁▁▁▂▄▃▄▁▁▂█▂ |
+| 6 | <a href="https://github.com/jhen0409"><img src="https://avatars.githubusercontent.com/u/3001525?s=48" width="24" height="24" alt=""></a> [jhen0409](https://github.com/jhen0409)<br><sub>Jhen-Jie Hong</sub> | **100 <sub>1.9%</sub>** | ▃▃▄▄▄▇▇▆▆▆█▆ |
+| 7 | <a href="https://github.com/narumiruna"><img src="https://avatars.githubusercontent.com/u/4680567?s=48" width="24" height="24" alt=""></a> [narumiruna](https://github.com/narumiruna)<br><sub>なるみ</sub> | **94 <sub>0.3%</sub>** | ▃▂▂▃▅▂▄▅█▅█▅ |
+| 8 | <a href="https://github.com/Kudo"><img src="https://avatars.githubusercontent.com/u/46429?s=48" width="24" height="24" alt=""></a> [Kudo](https://github.com/Kudo)<br><sub>Kudo Chien</sub> | **18 <sub>2.4%</sub>** | ▂▂▃▃▄▄▃▃▅█▇▁ |
+| 9 | <a href="https://github.com/weihanglo"><img src="https://avatars.githubusercontent.com/u/14314532?s=48" width="24" height="24" alt=""></a> [weihanglo](https://github.com/weihanglo)<br><sub>Weihang Lo</sub> | **11 <sub>0.1%</sub>** | ▄▄▃▆▄▄▄▄▅▄▆█ |
+| 10 | <a href="https://github.com/doggy8088"><img src="https://avatars.githubusercontent.com/u/88981?s=48" width="24" height="24" alt=""></a> [doggy8088](https://github.com/doggy8088)<br><sub>Will 保哥</sub> | **10 <sub>0.2%</sub>** | ▄▃▄▃▅▄▃▂▄▅█▅ |
+| 11 | <a href="https://github.com/yorukot"><img src="https://avatars.githubusercontent.com/u/107802416?s=48" width="24" height="24" alt=""></a> [yorukot](https://github.com/yorukot)<br><sub>Yorukot</sub> | **7 <sub>0.2%</sub>** | ▁▁▁▂▄▃▄▁▁▂█▂ |
 
 </details>
 

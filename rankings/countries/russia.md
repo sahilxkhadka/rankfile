@@ -2,7 +2,7 @@
 
 99 ranked out of 159,864 developers who list Russia on GitHub. Entry needs about 397 followers. Updated 2026-12-25.
 
-5 of the 13 people checked so far published commits co-authored with Claude in the past year.
+5 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/the1Riddle"><img src="https://avatars.githubusercontent.com/u/125451537?s=48" width="24" height="24" alt=""></a> [the1Riddle](https://github.com/the1Riddle)<br><sub>Elvis M.</sub> | **718** | 430 | 3,718 | 2 | +37% | 15 | 1,164 | 0 | ▁█▄▁▁▂▁▁▁▁▂▁ |
 | 12 | <a href="https://github.com/klen"><img src="https://avatars.githubusercontent.com/u/90699?s=48" width="24" height="24" alt=""></a> [klen](https://github.com/klen)<br><sub>Kirill Klenov</sub> | **711** | 1,543 | 4,923 | 5 | +72% | 2 | 803 | 0 | ▁▃▄▃▂▃▂▂▂▃█▄ |
 | 13 | <a href="https://github.com/antonkomarev"><img src="https://avatars.githubusercontent.com/u/1849174?s=48" width="24" height="24" alt=""></a> [antonkomarev](https://github.com/antonkomarev)<br><sub>Anton Komarev</sub> | **708** | 291 | 3,148 | 1 | +78% | 2 | 1,060 | 0 | ▁▂▃▄█▄▃▂▇▆▆▇ |
-| 14 | <a href="https://github.com/mig1023"><img src="https://avatars.githubusercontent.com/u/45512128?s=48" width="24" height="24" alt=""></a> [mig1023](https://github.com/mig1023) | **708** | 15,735 | 16,883 | 45 | +7% | 0 | 1,525 | · | ▅█▆▇▄▅▃▂▄▃▃▅ |
+| 14 | <a href="https://github.com/mig1023"><img src="https://avatars.githubusercontent.com/u/45512128?s=48" width="24" height="24" alt=""></a> [mig1023](https://github.com/mig1023) | **708** | 15,735 | 16,883 | 45 | +7% | 0 | 1,525 | 0 | ▅█▆▇▄▅▃▂▄▃▃▅ |
 | 15 | <a href="https://github.com/Kerminator1973"><img src="https://avatars.githubusercontent.com/u/32524563?s=48" width="24" height="24" alt=""></a> [Kerminator1973](https://github.com/Kerminator1973)<br><sub>Maksim Rozhkov</sub> | **699** | 1,090 | 1,301 | 0 | -39% | 0 | 567 | · | ▅▅▄▅▄█▃▅▄▃▄▂ |
 | 16 | <a href="https://github.com/DIMFLIX"><img src="https://avatars.githubusercontent.com/u/112165977?s=48" width="24" height="24" alt=""></a> [DIMFLIX](https://github.com/DIMFLIX) | **687** | 721 | 979 | 3 | +132% | 1 | 9,122 | · | ▃█▃▂▃▃▂▁▁▂▅▄ |
 | 17 | <a href="https://github.com/adw0rd"><img src="https://avatars.githubusercontent.com/u/546889?s=48" width="24" height="24" alt=""></a> [adw0rd](https://github.com/adw0rd)<br><sub>Mikhail Andreev</sub> | **671** | 719 | 719 | 25 | +193% | 0 | 513 | · | ▁▁▄▁▁▁▁▂▃▂█▃ |

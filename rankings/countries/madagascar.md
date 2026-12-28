@@ -2,7 +2,7 @@
 
 100 ranked out of 4,625 developers who list Madagascar on GitHub. Entry needs about 46 followers. Updated 2026-12-25.
 
-4 of the 13 people checked so far published commits co-authored with Claude in the past year.
+4 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/tsanta22Kyle"><img src="https://avatars.githubusercontent.com/u/152197350?s=48" width="24" height="24" alt=""></a> [tsanta22Kyle](https://github.com/tsanta22Kyle) | **680** | 768 | 2,670 | 11 | +81% | 0 | 48 | 0 | ▂▁▂▃▂▃▂▂▃▄▅█ |
 | 12 | <a href="https://github.com/hatixntsoa"><img src="https://avatars.githubusercontent.com/u/76181981?s=48" width="24" height="24" alt=""></a> [hatixntsoa](https://github.com/hatixntsoa)<br><sub>Hatix Ntsoa</sub> | **673** | 1,088 | 1,122 | 0 | -3% | 0 | 407 | 0 | ▃█▇█▇▅▄█▆▅█▄ |
 | 13 | <a href="https://github.com/andostronaut"><img src="https://avatars.githubusercontent.com/u/65276708?s=48" width="24" height="24" alt=""></a> [andostronaut](https://github.com/andostronaut)<br><sub>Ando</sub> | **662** | 256 | 8,217 | 0 | +11% | 0 | 102 | 0 | ▂▂▁▂▃▂▄▃▅▆██ |
-| 14 | <a href="https://github.com/NajoroRabiaza"><img src="https://avatars.githubusercontent.com/u/152031478?s=48" width="24" height="24" alt=""></a> [NajoroRabiaza](https://github.com/NajoroRabiaza)<br><sub>Amboara RAJAONARILALA</sub> | **648** | 881 | 1,659 | 0 | +25% | 0 | 211 | · | ▁▂▅▇▄▄▄▅▅▄▆█ |
+| 14 | <a href="https://github.com/NajoroRabiaza"><img src="https://avatars.githubusercontent.com/u/152031478?s=48" width="24" height="24" alt=""></a> [NajoroRabiaza](https://github.com/NajoroRabiaza)<br><sub>Amboara RAJAONARILALA</sub> | **648** | 881 | 1,659 | 0 | +25% | 0 | 211 | 0 | ▁▂▅▇▄▄▄▅▅▄▆█ |
 | 15 | <a href="https://github.com/Hery0019"><img src="https://avatars.githubusercontent.com/u/153767421?s=48" width="24" height="24" alt=""></a> [Hery0019](https://github.com/Hery0019)<br><sub>Hery RAKOTONARIVO</sub> | **645** | 699 | 9,821 | 4 | +1% | 0 | 69 | · | ▁▁▁▂▂▃▃▃▆█▅▄ |
 | 16 | <a href="https://github.com/kenny516"><img src="https://avatars.githubusercontent.com/u/126701465?s=48" width="24" height="24" alt=""></a> [kenny516](https://github.com/kenny516)<br><sub>Chan Kenny</sub> | **644** | 331 | 1,843 | 3 | +63% | 1 | 72 | · | ▃▅▄▆██▃▄▃▇▇▄ |
 | 17 | <a href="https://github.com/tiavina-mika"><img src="https://avatars.githubusercontent.com/u/42656064?s=48" width="24" height="24" alt=""></a> [tiavina-mika](https://github.com/tiavina-mika)<br><sub>Tiavina Michael Ralainirina</sub> | **641** | 165 | 10,075 | 5 | +5% | 0 | 57 | · | ▇▇▇█▆▆▆▃▃▂▆▄ |

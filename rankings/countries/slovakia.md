@@ -2,7 +2,7 @@
 
 100 ranked out of 10,793 developers who list Slovakia on GitHub. Entry needs about 89 followers. Updated 2026-12-25.
 
-6 of the 13 people checked so far published commits co-authored with Claude in the past year.
+7 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/samuelpatro"><img src="https://avatars.githubusercontent.com/u/3110002?s=48" width="24" height="24" alt=""></a> [samuelpatro](https://github.com/samuelpatro)<br><sub>Samuel</sub> | **733** | 556 | 21,924 | 18 | 0% | 9 | 125 | 1 <sub>0.2%</sub> | ▁▁▂▂▂▃▃▄▃▄██ |
 | 12 | <a href="https://github.com/mostypc123"><img src="https://avatars.githubusercontent.com/u/140317448?s=48" width="24" height="24" alt=""></a> [mostypc123](https://github.com/mostypc123)<br><sub>Juraj Kollár</sub> | **710** | 1,451 | 1,482 | 0 | -62% | 5 | 105 | 0 | ▆▆▄▄▆█▅▃▄▂▂▁ |
 | 13 | <a href="https://github.com/michalkvasnicak"><img src="https://avatars.githubusercontent.com/u/174716?s=48" width="24" height="24" alt=""></a> [michalkvasnicak](https://github.com/michalkvasnicak)<br><sub>Michal Kvasničák</sub> | **708** | 688 | 3,137 | 0 | +102% | 42 | 123 | 0 | ▂▆▃▂▄▂▃▄▄▅█▄ |
-| 14 | <a href="https://github.com/vojto"><img src="https://avatars.githubusercontent.com/u/50943?s=48" width="24" height="24" alt=""></a> [vojto](https://github.com/vojto)<br><sub>Vojtech Rinik</sub> | **699** | 622 | 7,397 | 40 | +21% | 1 | 143 | · | ▃▅▂▂▂▅▅▄▅▄█▆ |
+| 14 | <a href="https://github.com/vojto"><img src="https://avatars.githubusercontent.com/u/50943?s=48" width="24" height="24" alt=""></a> [vojto](https://github.com/vojto)<br><sub>Vojtech Rinik</sub> | **699** | 622 | 7,397 | 40 | +21% | 1 | 143 | 439 <sub>83.8%</sub> | ▃▅▂▂▂▅▅▄▅▄█▆ |
 | 15 | <a href="https://github.com/misohu"><img src="https://avatars.githubusercontent.com/u/17260453?s=48" width="24" height="24" alt=""></a> [misohu](https://github.com/misohu)<br><sub>Michal Hucko</sub> | **684** | 630 | 644 | 0 | +7% | 272 | 518 | · | ▇█▃▅▃▄▄▂▃▄▄▂ |
 | 16 | <a href="https://github.com/jsarenik"><img src="https://avatars.githubusercontent.com/u/244565?s=48" width="24" height="24" alt=""></a> [jsarenik](https://github.com/jsarenik)<br><sub>Ján Sáreník</sub> | **681** | 675 | 675 | 189 | -2% | 7 | 124 | · | ▄█▄█▄▅▄▅▅▆▅▃ |
 | 17 | <a href="https://github.com/lukasvinclav"><img src="https://avatars.githubusercontent.com/u/10785882?s=48" width="24" height="24" alt=""></a> [lukasvinclav](https://github.com/lukasvinclav)<br><sub>Lukas Vinclav</sub> | **675** | 854 | 854 | 1 | -9% | 1 | 109 | · | ▅█▄▅▅▆▅▅▅▅▄▆ |
@@ -181,12 +181,13 @@
 
 | # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/michaltakac"><img src="https://avatars.githubusercontent.com/u/6513576?s=48" width="24" height="24" alt=""></a> [michaltakac](https://github.com/michaltakac)<br><sub>Michal Takac</sub> | **279 <sub>22.1%</sub>** | ▁▁▁▁▁▁▁▁▁▄▆█ |
-| 2 | <a href="https://github.com/tkislan"><img src="https://avatars.githubusercontent.com/u/5370798?s=48" width="24" height="24" alt=""></a> [tkislan](https://github.com/tkislan)<br><sub>Tomas Kislan</sub> | **162 <sub>33.3%</sub>** | ▂▄▃▃▃▄▃▄▄▆▆█ |
-| 3 | <a href="https://github.com/ChmaraX"><img src="https://avatars.githubusercontent.com/u/32128755?s=48" width="24" height="24" alt=""></a> [ChmaraX](https://github.com/ChmaraX)<br><sub>Adam Chmara</sub> | **13 <sub>0.6%</sub>** | ▁▃▃▄▅▃▅▆▇▃█▄ |
-| 4 | <a href="https://github.com/mrshu"><img src="https://avatars.githubusercontent.com/u/461491?s=48" width="24" height="24" alt=""></a> [mrshu](https://github.com/mrshu)<br><sub>Marek Šuppa</sub> | **6 <sub>0.1%</sub>** | ▂▂▂▅▃▄▄▃██▆▄ |
-| 5 | <a href="https://github.com/lalinsky"><img src="https://avatars.githubusercontent.com/u/220839?s=48" width="24" height="24" alt=""></a> [lalinsky](https://github.com/lalinsky)<br><sub>Lukáš Lalinský</sub> | **4 <sub>0.1%</sub>** | ▃▅▂▂▂█▅▇▅▆▇▄ |
-| 6 | <a href="https://github.com/samuelpatro"><img src="https://avatars.githubusercontent.com/u/3110002?s=48" width="24" height="24" alt=""></a> [samuelpatro](https://github.com/samuelpatro)<br><sub>Samuel</sub> | **1 <sub>0.2%</sub>** | ▁▁▂▂▂▃▃▄▃▄██ |
+| 1 | <a href="https://github.com/vojto"><img src="https://avatars.githubusercontent.com/u/50943?s=48" width="24" height="24" alt=""></a> [vojto](https://github.com/vojto)<br><sub>Vojtech Rinik</sub> | **439 <sub>83.8%</sub>** | ▃▅▂▂▂▅▅▄▅▄█▆ |
+| 2 | <a href="https://github.com/michaltakac"><img src="https://avatars.githubusercontent.com/u/6513576?s=48" width="24" height="24" alt=""></a> [michaltakac](https://github.com/michaltakac)<br><sub>Michal Takac</sub> | **279 <sub>22.1%</sub>** | ▁▁▁▁▁▁▁▁▁▄▆█ |
+| 3 | <a href="https://github.com/tkislan"><img src="https://avatars.githubusercontent.com/u/5370798?s=48" width="24" height="24" alt=""></a> [tkislan](https://github.com/tkislan)<br><sub>Tomas Kislan</sub> | **162 <sub>33.3%</sub>** | ▂▄▃▃▃▄▃▄▄▆▆█ |
+| 4 | <a href="https://github.com/ChmaraX"><img src="https://avatars.githubusercontent.com/u/32128755?s=48" width="24" height="24" alt=""></a> [ChmaraX](https://github.com/ChmaraX)<br><sub>Adam Chmara</sub> | **13 <sub>0.6%</sub>** | ▁▃▃▄▅▃▅▆▇▃█▄ |
+| 5 | <a href="https://github.com/mrshu"><img src="https://avatars.githubusercontent.com/u/461491?s=48" width="24" height="24" alt=""></a> [mrshu](https://github.com/mrshu)<br><sub>Marek Šuppa</sub> | **6 <sub>0.1%</sub>** | ▂▂▂▅▃▄▄▃██▆▄ |
+| 6 | <a href="https://github.com/lalinsky"><img src="https://avatars.githubusercontent.com/u/220839?s=48" width="24" height="24" alt=""></a> [lalinsky](https://github.com/lalinsky)<br><sub>Lukáš Lalinský</sub> | **4 <sub>0.1%</sub>** | ▃▅▂▂▂█▅▇▅▆▇▄ |
+| 7 | <a href="https://github.com/samuelpatro"><img src="https://avatars.githubusercontent.com/u/3110002?s=48" width="24" height="24" alt=""></a> [samuelpatro](https://github.com/samuelpatro)<br><sub>Samuel</sub> | **1 <sub>0.2%</sub>** | ▁▁▂▂▂▃▃▄▃▄██ |
 
 </details>
 

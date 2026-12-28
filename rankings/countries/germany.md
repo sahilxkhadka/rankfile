@@ -2,7 +2,7 @@
 
 250 ranked out of 352,986 developers who list Germany on GitHub. Entry needs about 1,014 followers. Updated 2026-12-28.
 
-17 of the 20 people checked so far published commits co-authored with Claude in the past year.
+18 of the 21 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/brillout"><img src="https://avatars.githubusercontent.com/u/1005638?s=48" width="24" height="24" alt=""></a> [brillout](https://github.com/brillout)<br><sub>Rom</sub> | **930** | 4,740 | 8,425 | 36 | +7% | 165 | 1,416 | 146 <sub>6.3%</sub> | ▅▅▄▄▆▆█▄▃▄▄▅ |
 | 12 | <a href="https://github.com/gunnarmorling"><img src="https://avatars.githubusercontent.com/u/28612?s=48" width="24" height="24" alt=""></a> [gunnarmorling](https://github.com/gunnarmorling)<br><sub>Gunnar Morling</sub> | **924** | 4,265 | 4,274 | 17 | +24% | 84 | 2,762 | 1 | ▂▃▂▄▂▄▂▃▇▆█▄ |
 | 13 | <a href="https://github.com/lukasmasuch"><img src="https://avatars.githubusercontent.com/u/2852129?s=48" width="24" height="24" alt=""></a> [lukasmasuch](https://github.com/lukasmasuch)<br><sub>Lukas Masuch</sub> | **924** | 4,311 | 4,386 | 1 | -18% | 1,324 | 1,459 | 695 <sub>29%</sub> | ▅▇▇▆▅▆▇███▆▅ |
-| 14 | <a href="https://github.com/Byron"><img src="https://avatars.githubusercontent.com/u/63622?s=48" width="24" height="24" alt=""></a> [Byron](https://github.com/Byron)<br><sub>Sebastian Thiel</sub> | **921** | 5,834 | 7,617 | 100 | +5% | 469 | 1,451 | · | ▆▆▄▆▄▄▇▆▆▆█▄ |
+| 14 | <a href="https://github.com/Byron"><img src="https://avatars.githubusercontent.com/u/63622?s=48" width="24" height="24" alt=""></a> [Byron](https://github.com/Byron)<br><sub>Sebastian Thiel</sub> | **921** | 5,834 | 7,617 | 100 | +5% | 469 | 1,451 | 57 <sub>0.6%</sub> | ▆▆▄▆▄▄▇▆▆▆█▄ |
 | 15 | <a href="https://github.com/johannesjo"><img src="https://avatars.githubusercontent.com/u/1456265?s=48" width="24" height="24" alt=""></a> [johannesjo](https://github.com/johannesjo)<br><sub>Johannes Millan</sub> | **919** | 13,151 | 13,151 | 91 | +6% | 415 | 1,070 | · | ▅▆▅▄▅▇▅▃▄█▆▆ |
 | 16 | <a href="https://github.com/posva"><img src="https://avatars.githubusercontent.com/u/664177?s=48" width="24" height="24" alt=""></a> [posva](https://github.com/posva)<br><sub>Eduardo San Martin Morote</sub> | **919** | 3,495 | 4,418 | 23 | +13% | 271 | 6,623 | 4 <sub>0.1%</sub> | ▅▇▄▆▄▆▄▃▇▄██ |
 | 17 | <a href="https://github.com/sebastianbergmann"><img src="https://avatars.githubusercontent.com/u/25218?s=48" width="24" height="24" alt=""></a> [sebastianbergmann](https://github.com/sebastianbergmann)<br><sub>Sebastian Bergmann</sub> | **919** | 8,236 | 8,236 | 9 | +25% | 2 | 7,674 | 0 | ▂▃▂▄▄▂▂▂▃▆█▃ |
@@ -343,8 +343,9 @@
 | 10 | <a href="https://github.com/brillout"><img src="https://avatars.githubusercontent.com/u/1005638?s=48" width="24" height="24" alt=""></a> [brillout](https://github.com/brillout)<br><sub>Rom</sub> | **146 <sub>6.3%</sub>** | ▅▅▄▄▆▆█▄▃▄▄▅ |
 | 11 | <a href="https://github.com/d4rken"><img src="https://avatars.githubusercontent.com/u/1439229?s=48" width="24" height="24" alt=""></a> [d4rken](https://github.com/d4rken)<br><sub>Matthias Urhahn</sub> | **83 <sub>0.5%</sub>** | ▁▂▂▂▂▂▂▃▄▂█▃ |
 | 12 | <a href="https://github.com/nlohmann"><img src="https://avatars.githubusercontent.com/u/159488?s=48" width="24" height="24" alt=""></a> [nlohmann](https://github.com/nlohmann)<br><sub>Niels Lohmann</sub> | **70 <sub>6.9%</sub>** | ▁▁▁▁▁▂▃▅▆▆█▅ |
-| 13 | <a href="https://github.com/posva"><img src="https://avatars.githubusercontent.com/u/664177?s=48" width="24" height="24" alt=""></a> [posva](https://github.com/posva)<br><sub>Eduardo San Martin Morote</sub> | **4 <sub>0.1%</sub>** | ▅▇▄▆▄▆▄▃▇▄██ |
-| 14 | <a href="https://github.com/rusty1s"><img src="https://avatars.githubusercontent.com/u/6945922?s=48" width="24" height="24" alt=""></a> [rusty1s](https://github.com/rusty1s)<br><sub>Matthias Fey</sub> | **1 <sub>0.2%</sub>** | ▆▆▅▆▄▇█▆▆█▃▂ |
+| 13 | <a href="https://github.com/Byron"><img src="https://avatars.githubusercontent.com/u/63622?s=48" width="24" height="24" alt=""></a> [Byron](https://github.com/Byron)<br><sub>Sebastian Thiel</sub> | **57 <sub>0.6%</sub>** | ▆▆▄▆▄▄▇▆▆▆█▄ |
+| 14 | <a href="https://github.com/posva"><img src="https://avatars.githubusercontent.com/u/664177?s=48" width="24" height="24" alt=""></a> [posva](https://github.com/posva)<br><sub>Eduardo San Martin Morote</sub> | **4 <sub>0.1%</sub>** | ▅▇▄▆▄▆▄▃▇▄██ |
+| 15 | <a href="https://github.com/rusty1s"><img src="https://avatars.githubusercontent.com/u/6945922?s=48" width="24" height="24" alt=""></a> [rusty1s](https://github.com/rusty1s)<br><sub>Matthias Fey</sub> | **1 <sub>0.2%</sub>** | ▆▆▅▆▄▇█▆▆█▃▂ |
 
 </details>
 

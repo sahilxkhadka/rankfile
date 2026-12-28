@@ -2,7 +2,7 @@
 
 104 ranked out of 11,416 developers who list Jordan on GitHub. Entry needs about 66 followers. Updated 2026-12-25.
 
-11 of the 13 people checked so far published commits co-authored with Claude in the past year.
+11 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/VoidReg"><img src="https://avatars.githubusercontent.com/u/141011344?s=48" width="24" height="24" alt=""></a> [VoidReg](https://github.com/VoidReg) | **697** | 1,762 | 5,385 | 6 | +14% | 3 | 70 | 56 <sub>4%</sub> | ▁▁▁▁▁▂▂▅▃▄▅█ |
 | 12 | <a href="https://github.com/IbraheemTuffaha"><img src="https://avatars.githubusercontent.com/u/33587724?s=48" width="24" height="24" alt=""></a> [IbraheemTuffaha](https://github.com/IbraheemTuffaha)<br><sub>Ibraheem Tuffaha</sub> | **694** | 964 | 1,936 | 5 | +236% | 11 | 91 | 1 <sub>0.1%</sub> | ▂▃▂▂▂▃▁▃▂▇█▄ |
 | 13 | <a href="https://github.com/darwinz"><img src="https://avatars.githubusercontent.com/u/13704128?s=48" width="24" height="24" alt=""></a> [darwinz](https://github.com/darwinz)<br><sub>Brandon Johnson</sub> | **686** | 490 | 7,719 | 11 | +19% | 11 | 137 | 269 <sub>61.1%</sub> | ▂▂▁▂▁▄▅▃▅▇█▄ |
-| 14 | <a href="https://github.com/samertall"><img src="https://avatars.githubusercontent.com/u/52387110?s=48" width="24" height="24" alt=""></a> [samertall](https://github.com/samertall)<br><sub>Samer Tallauze</sub> | **672** | 644 | 7,951 | 365+ | +2% | 0 | 76 | · | ▇█▇▇▆█▇▃▃▃▆▄ |
+| 14 | <a href="https://github.com/samertall"><img src="https://avatars.githubusercontent.com/u/52387110?s=48" width="24" height="24" alt=""></a> [samertall](https://github.com/samertall)<br><sub>Samer Tallauze</sub> | **672** | 644 | 7,951 | 365+ | +2% | 0 | 76 | 0 | ▇█▇▇▆█▇▃▃▃▆▄ |
 | 15 | <a href="https://github.com/tatwan"><img src="https://avatars.githubusercontent.com/u/4407286?s=48" width="24" height="24" alt=""></a> [tatwan](https://github.com/tatwan)<br><sub>Tarek Atwan</sub> | **671** | 1,260 | 4,678 | 22 | +8% | 2 | 177 | · | ▂▂▃▂▂▅▃▃▆▃▅█ |
 | 16 | <a href="https://github.com/mkurkar"><img src="https://avatars.githubusercontent.com/u/84540534?s=48" width="24" height="24" alt=""></a> [mkurkar](https://github.com/mkurkar)<br><sub>Muhammad Rafat Kurkar</sub> | **644** | 171 | 1,847 | 0 | -13% | 9 | 87 | · | ▃▆▅▇▄▅▆▃▃▅▂█ |
 | 17 | <a href="https://github.com/omar-dulaimi"><img src="https://avatars.githubusercontent.com/u/11743389?s=48" width="24" height="24" alt=""></a> [omar-dulaimi](https://github.com/omar-dulaimi)<br><sub>Omar Dulaimi</sub> | **642** | 1,871 | 3,412 | 0 | -93% | 1 | 194 | · | ▁▁▁▄▃▂▂█▁▁▁▁ |

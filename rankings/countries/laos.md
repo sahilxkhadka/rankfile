@@ -2,7 +2,7 @@
 
 98 ranked out of 720 developers who list Laos on GitHub. Entry needs about 5 followers. Updated 2026-12-25.
 
-8 of the 13 people checked so far published commits co-authored with Claude in the past year.
+8 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/barluscuda"><img src="https://avatars.githubusercontent.com/u/146638751?s=48" width="24" height="24" alt=""></a> [barluscuda](https://github.com/barluscuda)<br><sub>BarlusCuda</sub> | **415** | 322 | 609 | 1 | -24% | 0 | 27 | 8 <sub>2.8%</sub> | ▁▁▂█▆▅▁▁▆▄▁▁ |
 | 12 | <a href="https://github.com/Bee777"><img src="https://avatars.githubusercontent.com/u/25630823?s=48" width="24" height="24" alt=""></a> [Bee777](https://github.com/Bee777)<br><sub>Bee</sub> | **390** | 2 | 7,620 | 26 | -3% | 0 | 8 | 0 | ▁▂▂▂▂▃▄█▃▃▅▆ |
 | 13 | <a href="https://github.com/tinbotu"><img src="https://avatars.githubusercontent.com/u/666730?s=48" width="24" height="24" alt=""></a> [tinbotu](https://github.com/tinbotu)<br><sub>Akira KUMAGAI</sub> | **363** | 19 | 966 | 1 | +150% | 0 | 27 | 0 | ▃▆▄▂█▇▂▁▄▅█▂ |
-| 14 | <a href="https://github.com/med1213"><img src="https://avatars.githubusercontent.com/u/68408358?s=48" width="24" height="24" alt=""></a> [med1213](https://github.com/med1213)<br><sub>Med</sub> | **349** | 118 | 561 | 1 | 0% | 0 | 7 | · | ▄▅▂▄▄▆▄▆█▄▄▅ |
+| 14 | <a href="https://github.com/med1213"><img src="https://avatars.githubusercontent.com/u/68408358?s=48" width="24" height="24" alt=""></a> [med1213](https://github.com/med1213)<br><sub>Med</sub> | **349** | 118 | 561 | 1 | 0% | 0 | 7 | 0 | ▄▅▂▄▄▆▄▆█▄▄▅ |
 | 15 | <a href="https://github.com/Dan16ssd"><img src="https://avatars.githubusercontent.com/u/91204027?s=48" width="24" height="24" alt=""></a> [Dan16ssd](https://github.com/Dan16ssd)<br><sub>Sinthanavanh Sinsamphanh</sub> | **346** | 429 | 429 | 0 | +171% | 0 | 35 | · | ▁▁▁▁▁▇▃▁▁▂█▄ |
 | 16 | <a href="https://github.com/Pitpy"><img src="https://avatars.githubusercontent.com/u/20512489?s=48" width="24" height="24" alt=""></a> [Pitpy](https://github.com/Pitpy)<br><sub>Pitpy BPSS</sub> | **342** | 13 | 4,220 | 1 | -13% | 0 | 7 | · | ▁▄▄▅▃▇▂▄█▂▄▅ |
 | 17 | <a href="https://github.com/Khamfai"><img src="https://avatars.githubusercontent.com/u/61783889?s=48" width="24" height="24" alt=""></a> [Khamfai](https://github.com/Khamfai)<br><sub>Txam &#40;Mini Bug&#41;</sub> | **339** | 91 | 1,357 | 0 | +270% | 0 | 6 | · | ▁▁▂▂▂▂▁▁▂▁▃█ |

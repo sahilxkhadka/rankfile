@@ -2,7 +2,7 @@
 
 98 ranked out of 1,454 developers who list Macau on GitHub. Entry needs about 18 followers. Updated 2026-12-25.
 
-7 of the 13 people checked so far published commits co-authored with Claude in the past year.
+7 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/K4Lok"><img src="https://avatars.githubusercontent.com/u/82365010?s=48" width="24" height="24" alt=""></a> [K4Lok](https://github.com/K4Lok)<br><sub>KaLok Sam</sub> | **618** | 199 | 18,087 | 224 | 0% | 15 | 19 | 75 <sub>48.4%</sub> | ▁▂▂▂▃▄▄▅▇▅█▇ |
 | 12 | <a href="https://github.com/HaroldHuanrongLIU"><img src="https://avatars.githubusercontent.com/u/83053555?s=48" width="24" height="24" alt=""></a> [HaroldHuanrongLIU](https://github.com/HaroldHuanrongLIU) | **614** | 409 | 3,404 | 6 | -5% | 0 | 22 | 4 <sub>1.1%</sub> | ▁▄▇▃▄▃▆▇▄▆▅█ |
 | 13 | <a href="https://github.com/ygqygq2"><img src="https://avatars.githubusercontent.com/u/17672440?s=48" width="24" height="24" alt=""></a> [ygqygq2](https://github.com/ygqygq2)<br><sub>Chinge Yang</sub> | **595** | 582 | 1,858 | 0 | +625% | 0 | 29 | 0 | ▇▆▇▆▆▃▁▁▃▆██ |
-| 14 | <a href="https://github.com/samyycX"><img src="https://avatars.githubusercontent.com/u/60744529?s=48" width="24" height="24" alt=""></a> [samyycX](https://github.com/samyycX)<br><sub>samyyc</sub> | **580** | 480 | 864 | 0 | -11% | 14 | 31 | · | ▃▃▂▃▅▄▂██▅▂█ |
+| 14 | <a href="https://github.com/samyycX"><img src="https://avatars.githubusercontent.com/u/60744529?s=48" width="24" height="24" alt=""></a> [samyycX](https://github.com/samyycX)<br><sub>samyyc</sub> | **580** | 480 | 864 | 0 | -11% | 14 | 31 | 0 | ▃▃▂▃▅▄▂██▅▂█ |
 | 15 | <a href="https://github.com/layumi"><img src="https://avatars.githubusercontent.com/u/8390471?s=48" width="24" height="24" alt=""></a> [layumi](https://github.com/layumi)<br><sub>Zhedong Zheng</sub> | **576** | 644 | 653 | 9 | -35% | 0 | 2,084 | · | ▂▄▂▃▂█▅▃▄▃▅▃ |
 | 16 | <a href="https://github.com/Boom5426"><img src="https://avatars.githubusercontent.com/u/83391363?s=48" width="24" height="24" alt=""></a> [Boom5426](https://github.com/Boom5426)<br><sub>Bo li &#40;李波&#41;</sub> | **574** | 841 | 841 | 1 | +215% | 2 | 77 | · | ▂▂▅▃▂▁▂▂▆▆█▇ |
 | 17 | <a href="https://github.com/LunchBox"><img src="https://avatars.githubusercontent.com/u/37430?s=48" width="24" height="24" alt=""></a> [LunchBox](https://github.com/LunchBox)<br><sub>Daniel</sub> | **533** | 471 | 8,135 | 15 | +19% | 0 | 18 | · | ▁▁▁▁▄▃▁▃▂▂█▆ |

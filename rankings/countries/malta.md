@@ -2,7 +2,7 @@
 
 100 ranked out of 3,174 developers who list Malta on GitHub. Entry needs about 31 followers. Updated 2026-12-25.
 
-6 of the 13 people checked so far published commits co-authored with Claude in the past year.
+7 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/mattbeedle"><img src="https://avatars.githubusercontent.com/u/2170?s=48" width="24" height="24" alt=""></a> [mattbeedle](https://github.com/mattbeedle)<br><sub>Matt Beedle</sub> | **667** | 444 | 14,720 | 327 | -1% | 0 | 36 | 0 | ▂▃▂▂▄▆▄▃▄▄▄█ |
 | 12 | <a href="https://github.com/JuxhinDB"><img src="https://avatars.githubusercontent.com/u/8005101?s=48" width="24" height="24" alt=""></a> [JuxhinDB](https://github.com/JuxhinDB)<br><sub>Juxhin</sub> | **665** | 112 | 4,470 | 81 | +57% | 15 | 141 | 18 <sub>23.1%</sub> | ▄▂▁▂▂▂▂▂▃█▅▃ |
 | 13 | <a href="https://github.com/hofstede-matheus"><img src="https://avatars.githubusercontent.com/u/12226197?s=48" width="24" height="24" alt=""></a> [hofstede-matheus](https://github.com/hofstede-matheus)<br><sub>Matheus Hofstede</sub> | **659** | 272 | 3,831 | 0 | -26% | 5 | 75 | 5 <sub>2.8%</sub> | ▃▄▃█▆▅▄▄▅▃▆▃ |
-| 14 | <a href="https://github.com/zammitjames"><img src="https://avatars.githubusercontent.com/u/1213082?s=48" width="24" height="24" alt=""></a> [zammitjames](https://github.com/zammitjames)<br><sub>James Zammit</sub> | **653** | 192 | 5,718 | 27 | +14% | 5 | 33 | · | ▂▃▃▂▅▃▃▃▆▃▅█ |
+| 14 | <a href="https://github.com/zammitjames"><img src="https://avatars.githubusercontent.com/u/1213082?s=48" width="24" height="24" alt=""></a> [zammitjames](https://github.com/zammitjames)<br><sub>James Zammit</sub> | **653** | 192 | 5,718 | 27 | +14% | 5 | 33 | 61 <sub>38.9%</sub> | ▂▃▃▂▅▃▃▃▆▃▅█ |
 | 15 | <a href="https://github.com/dalerank"><img src="https://avatars.githubusercontent.com/u/918081?s=48" width="24" height="24" alt=""></a> [dalerank](https://github.com/dalerank) | **652** | 812 | 812 | 1 | +57% | 15 | 146 | · | ▄▄▃▃█▆▁▂▁▂▂▃ |
 | 16 | <a href="https://github.com/SakuraIsayeki"><img src="https://avatars.githubusercontent.com/u/4705518?s=48" width="24" height="24" alt=""></a> [SakuraIsayeki](https://github.com/SakuraIsayeki)<br><sub>Sakura Isayeki</sub> | **642** | 384 | 1,816 | 4 | -1% | 4 | 115 | · | ▂▃▃▄▄▄▃▄▇▂▄█ |
 | 17 | <a href="https://github.com/XedinUnknown"><img src="https://avatars.githubusercontent.com/u/1428973?s=48" width="24" height="24" alt=""></a> [XedinUnknown](https://github.com/XedinUnknown)<br><sub>Anton Ukhanev</sub> | **619** | 396 | 1,507 | 0 | +96% | 4 | 46 | · | ▃▄▃▄▃▄▂▂▂▂█▃ |
@@ -181,12 +181,13 @@
 
 | # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/stephenlautier"><img src="https://avatars.githubusercontent.com/u/3908723?s=48" width="24" height="24" alt=""></a> [stephenlautier](https://github.com/stephenlautier)<br><sub>Stephen Lautier</sub> | **29 <sub>11.1%</sub>** | ▁▂▃▃▃▃▃▄▅▂▇█ |
-| 2 | <a href="https://github.com/novatechflow"><img src="https://avatars.githubusercontent.com/u/1323575?s=48" width="24" height="24" alt=""></a> [novatechflow](https://github.com/novatechflow)<br><sub>Alexander Alten</sub> | **18 <sub>0.7%</sub>** | ▂▃▆▂▂▂▃▂▄█▅▄ |
-| 3 | <a href="https://github.com/JuxhinDB"><img src="https://avatars.githubusercontent.com/u/8005101?s=48" width="24" height="24" alt=""></a> [JuxhinDB](https://github.com/JuxhinDB)<br><sub>Juxhin</sub> | **18 <sub>23.1%</sub>** | ▄▂▁▂▂▂▂▂▃█▅▃ |
-| 4 | <a href="https://github.com/camilamacedo86"><img src="https://avatars.githubusercontent.com/u/7708031?s=48" width="24" height="24" alt=""></a> [camilamacedo86](https://github.com/camilamacedo86)<br><sub>Camila Macedo</sub> | **14 <sub>1%</sub>** | ▄▇▄█▂▂▂▂▂▂▂▃ |
-| 5 | <a href="https://github.com/hofstede-matheus"><img src="https://avatars.githubusercontent.com/u/12226197?s=48" width="24" height="24" alt=""></a> [hofstede-matheus](https://github.com/hofstede-matheus)<br><sub>Matheus Hofstede</sub> | **5 <sub>2.8%</sub>** | ▃▄▃█▆▅▄▄▅▃▆▃ |
-| 6 | <a href="https://github.com/mbj"><img src="https://avatars.githubusercontent.com/u/117966?s=48" width="24" height="24" alt=""></a> [mbj](https://github.com/mbj)<br><sub>Markus Schirp</sub> | **1 <sub>0.1%</sub>** | ▃▅▅▃▃▄▃▃▄▅█▅ |
+| 1 | <a href="https://github.com/zammitjames"><img src="https://avatars.githubusercontent.com/u/1213082?s=48" width="24" height="24" alt=""></a> [zammitjames](https://github.com/zammitjames)<br><sub>James Zammit</sub> | **61 <sub>38.9%</sub>** | ▂▃▃▂▅▃▃▃▆▃▅█ |
+| 2 | <a href="https://github.com/stephenlautier"><img src="https://avatars.githubusercontent.com/u/3908723?s=48" width="24" height="24" alt=""></a> [stephenlautier](https://github.com/stephenlautier)<br><sub>Stephen Lautier</sub> | **29 <sub>11.1%</sub>** | ▁▂▃▃▃▃▃▄▅▂▇█ |
+| 3 | <a href="https://github.com/novatechflow"><img src="https://avatars.githubusercontent.com/u/1323575?s=48" width="24" height="24" alt=""></a> [novatechflow](https://github.com/novatechflow)<br><sub>Alexander Alten</sub> | **18 <sub>0.7%</sub>** | ▂▃▆▂▂▂▃▂▄█▅▄ |
+| 4 | <a href="https://github.com/JuxhinDB"><img src="https://avatars.githubusercontent.com/u/8005101?s=48" width="24" height="24" alt=""></a> [JuxhinDB](https://github.com/JuxhinDB)<br><sub>Juxhin</sub> | **18 <sub>23.1%</sub>** | ▄▂▁▂▂▂▂▂▃█▅▃ |
+| 5 | <a href="https://github.com/camilamacedo86"><img src="https://avatars.githubusercontent.com/u/7708031?s=48" width="24" height="24" alt=""></a> [camilamacedo86](https://github.com/camilamacedo86)<br><sub>Camila Macedo</sub> | **14 <sub>1%</sub>** | ▄▇▄█▂▂▂▂▂▂▂▃ |
+| 6 | <a href="https://github.com/hofstede-matheus"><img src="https://avatars.githubusercontent.com/u/12226197?s=48" width="24" height="24" alt=""></a> [hofstede-matheus](https://github.com/hofstede-matheus)<br><sub>Matheus Hofstede</sub> | **5 <sub>2.8%</sub>** | ▃▄▃█▆▅▄▄▅▃▆▃ |
+| 7 | <a href="https://github.com/mbj"><img src="https://avatars.githubusercontent.com/u/117966?s=48" width="24" height="24" alt=""></a> [mbj](https://github.com/mbj)<br><sub>Markus Schirp</sub> | **1 <sub>0.1%</sub>** | ▃▅▅▃▃▄▃▃▄▅█▅ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 101 ranked out of 58,789 developers who list South Africa on GitHub. Entry needs about 189 followers. Updated 2026-12-25.
 
-11 of the 13 people checked so far published commits co-authored with Claude in the past year.
+12 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/BioGeek"><img src="https://avatars.githubusercontent.com/u/59344?s=48" width="24" height="24" alt=""></a> [BioGeek](https://github.com/BioGeek)<br><sub>Jeroen Van Goey</sub> | **775** | 2,157 | 8,870 | 3 | +42% | 48 | 215 | 1,068 <sub>63.5%</sub> | ▁▁▁▁▁▂▁▂▂▃█▄ |
 | 12 | <a href="https://github.com/rizonesoft"><img src="https://avatars.githubusercontent.com/u/8640728?s=48" width="24" height="24" alt=""></a> [rizonesoft](https://github.com/rizonesoft)<br><sub>Derick Payne</sub> | **770** | 34,746 | 34,746 | 51 | +51% | 1 | 301 | 1,379 <sub>2.7%</sub> | ▁▁▂▃▁▁▁▁▂▂▆█ |
 | 13 | <a href="https://github.com/abhi18av"><img src="https://avatars.githubusercontent.com/u/12799326?s=48" width="24" height="24" alt=""></a> [abhi18av](https://github.com/abhi18av)<br><sub>Abhinav Sharma</sub> | **753** | 1,750 | 3,300 | 6 | -27% | 7 | 310 | 6 <sub>0.4%</sub> | ▂▂▂▇▅█▆▄▅▂▅▅ |
-| 14 | <a href="https://github.com/ShaunSHamilton"><img src="https://avatars.githubusercontent.com/u/51722130?s=48" width="24" height="24" alt=""></a> [ShaunSHamilton](https://github.com/ShaunSHamilton)<br><sub>Shaun Hamilton</sub> | **752** | 1,051 | 1,891 | 4 | -35% | 139 | 194 | · | ▃▄▅▆▆▅▆▅▆▃▄█ |
+| 14 | <a href="https://github.com/ShaunSHamilton"><img src="https://avatars.githubusercontent.com/u/51722130?s=48" width="24" height="24" alt=""></a> [ShaunSHamilton](https://github.com/ShaunSHamilton)<br><sub>Shaun Hamilton</sub> | **752** | 1,051 | 1,891 | 4 | -35% | 139 | 194 | unclear | ▃▄▅▆▆▅▆▅▆▃▄█ |
 | 15 | <a href="https://github.com/czue"><img src="https://avatars.githubusercontent.com/u/66555?s=48" width="24" height="24" alt=""></a> [czue](https://github.com/czue)<br><sub>Cory Zue</sub> | **751** | 711 | 7,206 | 4 | +37% | 1 | 474 | · | ▂▆▅▅▇▅▂▄▄▅█▃ |
 | 16 | <a href="https://github.com/limbopro"><img src="https://avatars.githubusercontent.com/u/53378607?s=48" width="24" height="24" alt=""></a> [limbopro](https://github.com/limbopro)<br><sub>毒奶博主  🌈🌝🐳🏳️‍🌈</sub> | **751** | 2,015 | 2,015 | 365+ | -8% | 2 | 2,800 | · | ▇█▇█▆█▆▇▇▆█▆ |
 | 17 | <a href="https://github.com/leonvanzyl"><img src="https://avatars.githubusercontent.com/u/78896180?s=48" width="24" height="24" alt=""></a> [leonvanzyl](https://github.com/leonvanzyl)<br><sub>Leon van Zyl</sub> | **748** | 2,575 | 2,575 | 3 | +399% | 3 | 823 | · | ▁▂▁▂▁▁▁▁▁▄█▂ |

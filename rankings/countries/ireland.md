@@ -2,7 +2,7 @@
 
 100 ranked out of 46,602 developers who list Ireland on GitHub. Entry needs about 314 followers. Updated 2026-12-25.
 
-10 of the 13 people checked so far published commits co-authored with Claude in the past year.
+10 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/joestump"><img src="https://avatars.githubusercontent.com/u/37667?s=48" width="24" height="24" alt=""></a> [joestump](https://github.com/joestump)<br><sub>Joe Stump</sub> | **826** | 4,853 | 6,843 | 14 | -57% | 396 | 466 | 1,834 <sub>81.1%</sub> | ▂▇▅▃▃▂█▂▂▂▁▃ |
 | 12 | <a href="https://github.com/arp242"><img src="https://avatars.githubusercontent.com/u/1032692?s=48" width="24" height="24" alt=""></a> [arp242](https://github.com/arp242)<br><sub>Martin Tournoij</sub> | **806** | 787 | 2,358 | 4 | -3% | 3 | 1,061 | 0 | ▃▂▄▃▃█▅▄▅▄▆▄ |
 | 13 | <a href="https://github.com/sipsorcery"><img src="https://avatars.githubusercontent.com/u/197660?s=48" width="24" height="24" alt=""></a> [sipsorcery](https://github.com/sipsorcery)<br><sub>Aaron Clauson</sub> | **806** | 1,368 | 2,476 | 32 | -17% | 198 | 334 | 271 <sub>40.3%</sub> | ▂▂▄▂▃▄▅▆▆▃▅█ |
-| 14 | <a href="https://github.com/filipesilva"><img src="https://avatars.githubusercontent.com/u/4172079?s=48" width="24" height="24" alt=""></a> [filipesilva](https://github.com/filipesilva)<br><sub>Filipe Silva</sub> | **794** | 854 | 2,990 | 3 | +48% | 31 | 1,158 | · | ▂▄▂▇▃█▄▃▄▅▇▅ |
+| 14 | <a href="https://github.com/filipesilva"><img src="https://avatars.githubusercontent.com/u/4172079?s=48" width="24" height="24" alt=""></a> [filipesilva](https://github.com/filipesilva)<br><sub>Filipe Silva</sub> | **794** | 854 | 2,990 | 3 | +48% | 31 | 1,158 | 0 | ▂▄▂▇▃█▄▃▄▅▇▅ |
 | 15 | <a href="https://github.com/wsdo"><img src="https://avatars.githubusercontent.com/u/9738969?s=48" width="24" height="24" alt=""></a> [wsdo](https://github.com/wsdo)<br><sub>Xishu</sub> | **791** | 2,959 | 38,500 | 246 | 0% | 5 | 355 | · | ▃▁▁▂▃▅▆▃▃▆█▄ |
 | 16 | <a href="https://github.com/lmammino"><img src="https://avatars.githubusercontent.com/u/205629?s=48" width="24" height="24" alt=""></a> [lmammino](https://github.com/lmammino)<br><sub>Luciano Mammino</sub> | **781** | 424 | 2,479 | 0 | -2% | 20 | 1,633 | · | ▂▃▃▆▄▃▇▆▅▆█▃ |
 | 17 | <a href="https://github.com/tunetheweb"><img src="https://avatars.githubusercontent.com/u/10931297?s=48" width="24" height="24" alt=""></a> [tunetheweb](https://github.com/tunetheweb)<br><sub>Barry Pollard</sub> | **780** | 1,185 | 1,210 | 0 | +3% | 361 | 525 | · | █▆▅▆▃▄▄▃▇▄▅▄ |

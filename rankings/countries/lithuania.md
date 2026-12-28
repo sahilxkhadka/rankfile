@@ -2,7 +2,7 @@
 
 102 ranked out of 12,879 developers who list Lithuania on GitHub. Entry needs about 72 followers. Updated 2026-12-25.
 
-10 of the 13 people checked so far published commits co-authored with Claude in the past year.
+10 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/deniz-blue"><img src="https://avatars.githubusercontent.com/u/43997085?s=48" width="24" height="24" alt=""></a> [deniz-blue](https://github.com/deniz-blue)<br><sub>deniz</sub> | **729** | 1,756 | 4,524 | 6 | +61% | 1 | 90 | 0 | ▂▂▁▂▁▂▂▃▅▃▃█ |
 | 12 | <a href="https://github.com/LukasTy"><img src="https://avatars.githubusercontent.com/u/4941090?s=48" width="24" height="24" alt=""></a> [LukasTy](https://github.com/LukasTy)<br><sub>Lukas Tyla</sub> | **728** | 1,667 | 1,684 | 0 | +76% | 850 | 79 | 277 <sub>78%</sub> | ▂▂▂▄▄▄▄▄▃▅█▅ |
 | 13 | <a href="https://github.com/mkobuolys"><img src="https://avatars.githubusercontent.com/u/17415795?s=48" width="24" height="24" alt=""></a> [mkobuolys](https://github.com/mkobuolys)<br><sub>Mangirdas Kazlauskas</sub> | **720** | 286 | 4,497 | 5 | +19% | 3 | 837 | 36 <sub>15%</sub> | ▂▄▃▃▂▂▃▅▆▃█▇ |
-| 14 | <a href="https://github.com/GiedriusS"><img src="https://avatars.githubusercontent.com/u/2377233?s=48" width="24" height="24" alt=""></a> [GiedriusS](https://github.com/GiedriusS)<br><sub>Giedrius Statkevičius</sub> | **715** | 596 | 2,230 | 0 | +40% | 167 | 109 | · | ▄▆▅▂▂▃▅▅▄▆▆█ |
+| 14 | <a href="https://github.com/GiedriusS"><img src="https://avatars.githubusercontent.com/u/2377233?s=48" width="24" height="24" alt=""></a> [GiedriusS](https://github.com/GiedriusS)<br><sub>Giedrius Statkevičius</sub> | **715** | 596 | 2,230 | 0 | +40% | 167 | 109 | 0 | ▄▆▅▂▂▃▅▅▄▆▆█ |
 | 15 | <a href="https://github.com/2m"><img src="https://avatars.githubusercontent.com/u/422086?s=48" width="24" height="24" alt=""></a> [2m](https://github.com/2m)<br><sub>Martynas Mickevičius</sub> | **688** | 906 | 2,970 | 33 | +23% | 3 | 181 | · | ▂▃▃▄▄▆▅▄▆▄█▇ |
 | 16 | <a href="https://github.com/Elijas"><img src="https://avatars.githubusercontent.com/u/4084885?s=48" width="24" height="24" alt=""></a> [Elijas](https://github.com/Elijas)<br><sub>Elijas Dapšauskas</sub> | **668** | 1,443 | 4,053 | 0 | -85% | 0 | 231 | · | ▂▁▃▃█▄▇▃▃▁▁▁ |
 | 17 | <a href="https://github.com/kiprasmel"><img src="https://avatars.githubusercontent.com/u/29430509?s=48" width="24" height="24" alt=""></a> [kiprasmel](https://github.com/kiprasmel)<br><sub>Kipras Melnikovas</sub> | **668** | 174 | 27,265 | 27 | +25% | 4 | 104 | · | ▁▁▁▁▁▁▁▂▃█▇▃ |

@@ -2,7 +2,7 @@
 
 102 ranked out of 269 developers who list Suriname on GitHub. Entry needs about 1 followers. Updated 2026-12-25.
 
-7 of the 13 people checked so far published commits co-authored with Claude in the past year.
+8 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/eSaniello"><img src="https://avatars.githubusercontent.com/u/36887478?s=48" width="24" height="24" alt=""></a> [eSaniello](https://github.com/eSaniello)<br><sub>Shaniel </sub> | **371** | 1 | 2,790 | 1 | +65% | 0 | 36 | 0 | ▁▂▂▂▂▂▂▃▅██▄ |
 | 12 | <a href="https://github.com/Karel95"><img src="https://avatars.githubusercontent.com/u/162202243?s=48" width="24" height="24" alt=""></a> [Karel95](https://github.com/Karel95)<br><sub>Karel Hernández</sub> | **359** | 29 | 3,575 | 3 | -4% | 0 | 33 | 12 <sub>46.2%</sub> | ▃▂▁▁▂█▆▇▂▃▆▄ |
 | 13 | <a href="https://github.com/MeABzZz"><img src="https://avatars.githubusercontent.com/u/73040345?s=48" width="24" height="24" alt=""></a> [MeABzZz](https://github.com/MeABzZz)<br><sub>Maya Parbhoe</sub> | **355** | 238 | 238 | 0 | +404% | 0 | 7 | 0 | ▁▁▁▁▁▁▁▁▁▅▆█ |
-| 14 | <a href="https://github.com/Sh1vZ"><img src="https://avatars.githubusercontent.com/u/38445188?s=48" width="24" height="24" alt=""></a> [Sh1vZ](https://github.com/Sh1vZ)<br><sub>Shivam</sub> | **338** | 113 | 820 | 0 | +10% | 0 | 34 | · | ▂▄▅▃▅▃▂▃▆█▄▂ |
+| 14 | <a href="https://github.com/Sh1vZ"><img src="https://avatars.githubusercontent.com/u/38445188?s=48" width="24" height="24" alt=""></a> [Sh1vZ](https://github.com/Sh1vZ)<br><sub>Shivam</sub> | **338** | 113 | 820 | 0 | +10% | 0 | 34 | 20 <sub>18.5%</sub> | ▂▄▅▃▅▃▂▃▆█▄▂ |
 | 15 | <a href="https://github.com/Fuseteam"><img src="https://avatars.githubusercontent.com/u/10421851?s=48" width="24" height="24" alt=""></a> [Fuseteam](https://github.com/Fuseteam)<br><sub>Rahammetoela Toekiman</sub> | **327** | 77 | 77 | 0 | +18% | 0 | 37 | · | █▅▃▅▃▅▁▂▁▅▂▃ |
 | 16 | <a href="https://github.com/jairseedorf"><img src="https://avatars.githubusercontent.com/u/84686887?s=48" width="24" height="24" alt=""></a> [jairseedorf](https://github.com/jairseedorf)<br><sub>Jaïr Seedorf </sub> | **320** | 1 | 4,917 | 5 | +24% | 0 | 7 | · | ▁▁▁▁▁▁▁▁▁▁▁█ |
 | 17 | <a href="https://github.com/JustinDouglas16"><img src="https://avatars.githubusercontent.com/u/74329413?s=48" width="24" height="24" alt=""></a> [JustinDouglas16](https://github.com/JustinDouglas16)<br><sub>Justin Douglas</sub> | **298** | 240 | 240 | 0 | -30% | 0 | 7 | · | ▂▃▃▅▁▂█▁▁▁▂▄ |
@@ -185,10 +185,11 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/Beefy-py"><img src="https://avatars.githubusercontent.com/u/52549888?s=48" width="24" height="24" alt=""></a> [Beefy-py](https://github.com/Beefy-py)<br><sub>Kenny Hoft</sub> | **83 <sub>78.3%</sub>** | ▅▅▅█▆▅▅▄▅▆▅▅ |
 | 2 | <a href="https://github.com/pawiromitchel"><img src="https://avatars.githubusercontent.com/u/11035568?s=48" width="24" height="24" alt=""></a> [pawiromitchel](https://github.com/pawiromitchel)<br><sub>Mitchel</sub> | **66 <sub>53.7%</sub>** | ▁▃▁▁▁▁▁▁▃█▁▁ |
-| 3 | <a href="https://github.com/Karel95"><img src="https://avatars.githubusercontent.com/u/162202243?s=48" width="24" height="24" alt=""></a> [Karel95](https://github.com/Karel95)<br><sub>Karel Hernández</sub> | **12 <sub>46.2%</sub>** | ▃▂▁▁▂█▆▇▂▃▆▄ |
-| 4 | <a href="https://github.com/JoshKarta"><img src="https://avatars.githubusercontent.com/u/100480986?s=48" width="24" height="24" alt=""></a> [JoshKarta](https://github.com/JoshKarta)<br><sub>Josh K</sub> | **11 <sub>14.3%</sub>** | ▂▂▁▂▁▄▂▃▄▂▄█ |
-| 5 | <a href="https://github.com/giannisanni"><img src="https://avatars.githubusercontent.com/u/115853836?s=48" width="24" height="24" alt=""></a> [giannisanni](https://github.com/giannisanni)<br><sub>Gianni Sanrochman</sub> | **4 <sub>0.3%</sub>** | ▁▁▁▂▂▃██▄▁▃▄ |
-| 6 | <a href="https://github.com/ragnarok22"><img src="https://avatars.githubusercontent.com/u/8838803?s=48" width="24" height="24" alt=""></a> [ragnarok22](https://github.com/ragnarok22)<br><sub>Reinier Hernández</sub> | **2 <sub>0.1%</sub>** | ▃▇▇▅▄▄▄▄▄▅██ |
+| 3 | <a href="https://github.com/Sh1vZ"><img src="https://avatars.githubusercontent.com/u/38445188?s=48" width="24" height="24" alt=""></a> [Sh1vZ](https://github.com/Sh1vZ)<br><sub>Shivam</sub> | **20 <sub>18.5%</sub>** | ▂▄▅▃▅▃▂▃▆█▄▂ |
+| 4 | <a href="https://github.com/Karel95"><img src="https://avatars.githubusercontent.com/u/162202243?s=48" width="24" height="24" alt=""></a> [Karel95](https://github.com/Karel95)<br><sub>Karel Hernández</sub> | **12 <sub>46.2%</sub>** | ▃▂▁▁▂█▆▇▂▃▆▄ |
+| 5 | <a href="https://github.com/JoshKarta"><img src="https://avatars.githubusercontent.com/u/100480986?s=48" width="24" height="24" alt=""></a> [JoshKarta](https://github.com/JoshKarta)<br><sub>Josh K</sub> | **11 <sub>14.3%</sub>** | ▂▂▁▂▁▄▂▃▄▂▄█ |
+| 6 | <a href="https://github.com/giannisanni"><img src="https://avatars.githubusercontent.com/u/115853836?s=48" width="24" height="24" alt=""></a> [giannisanni](https://github.com/giannisanni)<br><sub>Gianni Sanrochman</sub> | **4 <sub>0.3%</sub>** | ▁▁▁▂▂▃██▄▁▃▄ |
+| 7 | <a href="https://github.com/ragnarok22"><img src="https://avatars.githubusercontent.com/u/8838803?s=48" width="24" height="24" alt=""></a> [ragnarok22](https://github.com/ragnarok22)<br><sub>Reinier Hernández</sub> | **2 <sub>0.1%</sub>** | ▃▇▇▅▄▄▄▄▄▅██ |
 
 </details>
 

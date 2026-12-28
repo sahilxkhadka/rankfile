@@ -2,7 +2,7 @@
 
 98 ranked out of 4,975 developers who list Syria on GitHub. Entry needs about 24 followers. Updated 2026-12-25.
 
-3 of the 13 people checked so far published commits co-authored with Claude in the past year.
+3 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/muhammedelsami"><img src="https://avatars.githubusercontent.com/u/69201829?s=48" width="24" height="24" alt=""></a> [muhammedelsami](https://github.com/muhammedelsami)<br><sub>Muhammed Elşami</sub> | **535** | 134 | 2,357 | 1 | +34% | 0 | 102 | 0 | ▂▅▅█▆▅▃▄▇▆▇▂ |
 | 12 | <a href="https://github.com/z44d"><img src="https://avatars.githubusercontent.com/u/162994967?s=48" width="24" height="24" alt=""></a> [z44d](https://github.com/z44d)<br><sub>Za¡d</sub> | **506** | 468 | 881 | 0 | +225% | 0 | 53 | 2 <sub>0.5%</sub> | ▆▃▄▄▁▃▁▁▃█▄▃ |
 | 13 | <a href="https://github.com/eymeen"><img src="https://avatars.githubusercontent.com/u/30838534?s=48" width="24" height="24" alt=""></a> [eymeen](https://github.com/eymeen)<br><sub>Ayman Eid</sub> | **459** | 71 | 1,745 | 0 | -69% | 0 | 43 | 0 | ▄▃▂▄▇██▂▄▂▂▁ |
-| 14 | <a href="https://github.com/DMouayad"><img src="https://avatars.githubusercontent.com/u/82384138?s=48" width="24" height="24" alt=""></a> [DMouayad](https://github.com/DMouayad)<br><sub>Mouayad Alhamwi</sub> | **452** | 330 | 330 | 3 | +23% | 3 | 43 | · | ▅█▆▂▁▁▁▁▂▂▁▄ |
+| 14 | <a href="https://github.com/DMouayad"><img src="https://avatars.githubusercontent.com/u/82384138?s=48" width="24" height="24" alt=""></a> [DMouayad](https://github.com/DMouayad)<br><sub>Mouayad Alhamwi</sub> | **452** | 330 | 330 | 3 | +23% | 3 | 43 | 0 | ▅█▆▂▁▁▁▁▂▂▁▄ |
 | 15 | <a href="https://github.com/SedrAlex"><img src="https://avatars.githubusercontent.com/u/145951659?s=48" width="24" height="24" alt=""></a> [SedrAlex](https://github.com/SedrAlex)<br><sub>Sedra Mhanna</sub> | **450** | 239 | 278 | 1 | -58% | 0 | 321 | · | ▁▂▂▃▃█▁▃▂▁▁▁ |
 | 16 | <a href="https://github.com/Kais-Tarraf"><img src="https://avatars.githubusercontent.com/u/217066756?s=48" width="24" height="24" alt=""></a> [Kais-Tarraf](https://github.com/Kais-Tarraf) | **445** | 165 | 415 | 0 | +66% | 0 | 52 | · | ▃▃█▇▅▃▁▂▅▄▄▃ |
 | 17 | <a href="https://github.com/GitGud-f"><img src="https://avatars.githubusercontent.com/u/121313953?s=48" width="24" height="24" alt=""></a> [GitGud-f](https://github.com/GitGud-f)<br><sub>Mayas Al Khateeb</sub> | **441** | 185 | 593 | 0 | -10% | 0 | 28 | · | ▇▄▄▃▄▃▄▆▃▂█▃ |

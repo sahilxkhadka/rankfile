@@ -2,7 +2,7 @@
 
 102 ranked out of 40,619 developers who list Thailand on GitHub. Entry needs about 219 followers. Updated 2026-12-25.
 
-10 of the 13 people checked so far published commits co-authored with Claude in the past year.
+12 of the 15 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/katopz"><img src="https://avatars.githubusercontent.com/u/97060?s=48" width="24" height="24" alt=""></a> [katopz](https://github.com/katopz)<br><sub>Todsaporn Banjerdkit</sub> | **783** | 22,574 | 68,717 | 239 | 0% | 0 | 531 | 2,155 <sub>7.5%</sub> | ▁▂▁▁▂▃▃▄▆▄██ |
 | 12 | <a href="https://github.com/un4ckn0wl3z"><img src="https://avatars.githubusercontent.com/u/16059320?s=48" width="24" height="24" alt=""></a> [un4ckn0wl3z](https://github.com/un4ckn0wl3z)<br><sub>unacknowledged¹³³⁷</sub> | **772** | 3,056 | 3,722 | 2 | +9% | 0 | 625 | 96 <sub>5.8%</sub> | ▃█▅▃▂▃▄▃▃▄▅▂ |
 | 13 | <a href="https://github.com/satnaing"><img src="https://avatars.githubusercontent.com/u/53733092?s=48" width="24" height="24" alt=""></a> [satnaing](https://github.com/satnaing)<br><sub>Sat Naing</sub> | **770** | 206 | 2,500 | 15 | +36% | 43 | 1,221 | 0 | ▂▃▂▃▃▅▇▃▂▄█▆ |
-| 14 | <a href="https://github.com/ohmiler"><img src="https://avatars.githubusercontent.com/u/11663259?s=48" width="24" height="24" alt=""></a> [ohmiler](https://github.com/ohmiler)<br><sub>miler</sub> | **769** | 2,877 | 2,877 | 7 | +22% | 0 | 975 | · | ▃▅▁▂▂▅▇▂▆█▂▇ |
+| 14 | <a href="https://github.com/ohmiler"><img src="https://avatars.githubusercontent.com/u/11663259?s=48" width="24" height="24" alt=""></a> [ohmiler](https://github.com/ohmiler)<br><sub>miler</sub> | **769** | 2,877 | 2,877 | 7 | +22% | 0 | 975 | 537 <sub>21.8%</sub> | ▃▅▁▂▂▅▇▂▆█▂▇ |
 | 15 | <a href="https://github.com/laiso"><img src="https://avatars.githubusercontent.com/u/39830?s=48" width="24" height="24" alt=""></a> [laiso](https://github.com/laiso)<br><sub>laiso&#47;Kazuya HIRASAWA</sub> | **767** | 762 | 2,282 | 12 | +28% | 19 | 273 | · | ▃▄▃▆▃▂▂▃▆▁█▅ |
 | 16 | <a href="https://github.com/insthync"><img src="https://avatars.githubusercontent.com/u/2697550?s=48" width="24" height="24" alt=""></a> [insthync](https://github.com/insthync)<br><sub>Ittipon Teerapruettikulchai</sub> | **763** | 1,379 | 5,246 | 6 | -5% | 20 | 373 | · | ▄▇▅█▅█▅▆▇█▇▆ |
 | 17 | <a href="https://github.com/lukechilds"><img src="https://avatars.githubusercontent.com/u/2123375?s=48" width="24" height="24" alt=""></a> [lukechilds](https://github.com/lukechilds)<br><sub>Luke Childs</sub> | **753** | 1,163 | 3,377 | 0 | +12% | 4 | 1,823 | · | ▂▆▂▂▄▄▃▄▆▄█▃ |
@@ -40,7 +40,7 @@
 | 30 | <a href="https://github.com/jerriep"><img src="https://avatars.githubusercontent.com/u/1006420?s=48" width="24" height="24" alt=""></a> [jerriep](https://github.com/jerriep)<br><sub>Jerrie Pelser</sub> | **666** | 1,566 | 3,301 | 0 | +25% | 1 | 303 | · | ▃▂▂▄▃▂▃▅▇█▇▅ |
 | 31 | <a href="https://github.com/up1"><img src="https://avatars.githubusercontent.com/u/25113?s=48" width="24" height="24" alt=""></a> [up1](https://github.com/up1)<br><sub>Somkiat Puisungnoen</sub> | **657** | 1,662 | 1,677 | 5 | +12% | 0 | 958 | · | ▃▇▄▅▇█▃▆▃▅▆▅ |
 | 32 | <a href="https://github.com/SaltyAom"><img src="https://avatars.githubusercontent.com/u/35027979?s=48" width="24" height="24" alt=""></a> [SaltyAom](https://github.com/SaltyAom) | **646** | 787 | 1,202 | 1 | -55% | 7 | 4,203 | · | ▇█▅▃▂▁▂▃▂▁▂▁ |
-| 33 | <a href="https://github.com/kakopappa"><img src="https://avatars.githubusercontent.com/u/7474406?s=48" width="24" height="24" alt=""></a> [kakopappa](https://github.com/kakopappa)<br><sub>Aruna Tennakoon</sub> | **642** | 486 | 1,099 | 1 | +77% | 0 | 354 | · | ▅▂▂▂▂▂▁▁█▄▃▂ |
+| 33 | <a href="https://github.com/kakopappa"><img src="https://avatars.githubusercontent.com/u/7474406?s=48" width="24" height="24" alt=""></a> [kakopappa](https://github.com/kakopappa)<br><sub>Aruna Tennakoon</sub> | **642** | 486 | 1,099 | 1 | +77% | 0 | 354 | 1 <sub>0.3%</sub> | ▅▂▂▂▂▂▁▁█▄▃▂ |
 | 34 | <a href="https://github.com/Aikoyori"><img src="https://avatars.githubusercontent.com/u/12034280?s=48" width="24" height="24" alt=""></a> [Aikoyori](https://github.com/Aikoyori) | **640** | 719 | 719 | 3 | -25% | 1 | 414 | · | ▃▂▃▃▁▄▄██▅▅▅ |
 | 35 | <a href="https://github.com/sobri909"><img src="https://avatars.githubusercontent.com/u/1203835?s=48" width="24" height="24" alt=""></a> [sobri909](https://github.com/sobri909)<br><sub>Matt Greenfield</sub> | **639** | 226 | 36,762 | 331 | 0% | 0 | 280 | · | ▁▂▂▂▂▂▂▄▇▅█▇ |
 | 36 | <a href="https://github.com/jysperm"><img src="https://avatars.githubusercontent.com/u/1191561?s=48" width="24" height="24" alt=""></a> [jysperm](https://github.com/jysperm)<br><sub>Wang Ziting</sub> | **637** | 365 | 2,048 | 18 | -19% | 0 | 1,263 | · | ▄▇▆█▅▄▄█▆▃▅▇ |
@@ -189,9 +189,11 @@
 | 4 | <a href="https://github.com/dtinth"><img src="https://avatars.githubusercontent.com/u/193136?s=48" width="24" height="24" alt=""></a> [dtinth](https://github.com/dtinth)<br><sub>Thai Pangsakulyanont</sub> | **766 <sub>25.5%</sub>** | ▂▂▃▃▃▃▃▂▅▄▆█ |
 | 5 | <a href="https://github.com/acoshift"><img src="https://avatars.githubusercontent.com/u/6111610?s=48" width="24" height="24" alt=""></a> [acoshift](https://github.com/acoshift)<br><sub>Thanatat Tamtan</sub> | **632 <sub>33.2%</sub>** | ▁▁▁▁▂█▄▂▂▂▃▃ |
 | 6 | <a href="https://github.com/narze"><img src="https://avatars.githubusercontent.com/u/248741?s=48" width="24" height="24" alt=""></a> [narze](https://github.com/narze)<br><sub>Manassarn "Noom" Manoonchai</sub> | **601 <sub>54.6%</sub>** | ▂▂▂▃▂▄▅▄▃▆█▇ |
-| 7 | <a href="https://github.com/heypoom"><img src="https://avatars.githubusercontent.com/u/4714175?s=48" width="24" height="24" alt=""></a> [heypoom](https://github.com/heypoom)<br><sub>Phoomparin Mano</sub> | **343 <sub>6.2%</sub>** | ▅█▄▄▃▃▂▃▄▂▅▃ |
-| 8 | <a href="https://github.com/un4ckn0wl3z"><img src="https://avatars.githubusercontent.com/u/16059320?s=48" width="24" height="24" alt=""></a> [un4ckn0wl3z](https://github.com/un4ckn0wl3z)<br><sub>unacknowledged¹³³⁷</sub> | **96 <sub>5.8%</sub>** | ▃█▅▃▂▃▄▃▃▄▅▂ |
-| 9 | <a href="https://github.com/siriwatknp"><img src="https://avatars.githubusercontent.com/u/18292247?s=48" width="24" height="24" alt=""></a> [siriwatknp](https://github.com/siriwatknp)<br><sub>Siriwat K</sub> | **79 <sub>12.6%</sub>** | ▆▄▅▄▄▄▂▂▄▅█▄ |
+| 7 | <a href="https://github.com/ohmiler"><img src="https://avatars.githubusercontent.com/u/11663259?s=48" width="24" height="24" alt=""></a> [ohmiler](https://github.com/ohmiler)<br><sub>miler</sub> | **537 <sub>21.8%</sub>** | ▃▅▁▂▂▅▇▂▆█▂▇ |
+| 8 | <a href="https://github.com/heypoom"><img src="https://avatars.githubusercontent.com/u/4714175?s=48" width="24" height="24" alt=""></a> [heypoom](https://github.com/heypoom)<br><sub>Phoomparin Mano</sub> | **343 <sub>6.2%</sub>** | ▅█▄▄▃▃▂▃▄▂▅▃ |
+| 9 | <a href="https://github.com/un4ckn0wl3z"><img src="https://avatars.githubusercontent.com/u/16059320?s=48" width="24" height="24" alt=""></a> [un4ckn0wl3z](https://github.com/un4ckn0wl3z)<br><sub>unacknowledged¹³³⁷</sub> | **96 <sub>5.8%</sub>** | ▃█▅▃▂▃▄▃▃▄▅▂ |
+| 10 | <a href="https://github.com/siriwatknp"><img src="https://avatars.githubusercontent.com/u/18292247?s=48" width="24" height="24" alt=""></a> [siriwatknp](https://github.com/siriwatknp)<br><sub>Siriwat K</sub> | **79 <sub>12.6%</sub>** | ▆▄▅▄▄▄▂▂▄▅█▄ |
+| 11 | <a href="https://github.com/kakopappa"><img src="https://avatars.githubusercontent.com/u/7474406?s=48" width="24" height="24" alt=""></a> [kakopappa](https://github.com/kakopappa)<br><sub>Aruna Tennakoon</sub> | **1 <sub>0.3%</sub>** | ▅▂▂▂▂▂▁▁█▄▃▂ |
 
 </details>
 

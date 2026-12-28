@@ -2,7 +2,7 @@
 
 100 ranked out of 43,852 developers who list Finland on GitHub. Entry needs about 321 followers. Updated 2026-12-25.
 
-6 of the 13 people checked so far published commits co-authored with Claude in the past year.
+7 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/bebraw"><img src="https://avatars.githubusercontent.com/u/166921?s=48" width="24" height="24" alt=""></a> [bebraw](https://github.com/bebraw)<br><sub>Juho Vepsäläinen</sub> | **848** | 7,330 | 9,672 | 4 | -20% | 0 | 2,227 | 0 | ▁▂▁▇█▆▆▆▅▂▃▃ |
 | 12 | <a href="https://github.com/akx"><img src="https://avatars.githubusercontent.com/u/58669?s=48" width="24" height="24" alt=""></a> [akx](https://github.com/akx)<br><sub>Aarni Koskela</sub> | **841** | 1,710 | 6,990 | 40 | -5% | 245 | 540 | 88 <sub>3.7%</sub> | ▂▃▄▄▂▆▆▅▅▃▇█ |
 | 13 | <a href="https://github.com/rollecode"><img src="https://avatars.githubusercontent.com/u/1534150?s=48" width="24" height="24" alt=""></a> [rollecode](https://github.com/rollecode)<br><sub>Rolle Laukkarinen</sub> | **838** | 7,186 | 26,579 | 365+ | 0% | 0 | 346 | 0 | ▂▅▂▄▃▄▄▃▆▃█▅ |
-| 14 | <a href="https://github.com/raine"><img src="https://avatars.githubusercontent.com/u/11027?s=48" width="24" height="24" alt=""></a> [raine](https://github.com/raine)<br><sub>Raine Virta</sub> | **836** | 12,599 | 17,665 | 131 | -0% | 0 | 363 | · | ▄▅▃▅▃▄▄▄▅▄▄█ |
+| 14 | <a href="https://github.com/raine"><img src="https://avatars.githubusercontent.com/u/11027?s=48" width="24" height="24" alt=""></a> [raine](https://github.com/raine)<br><sub>Raine Virta</sub> | **836** | 12,599 | 17,665 | 131 | -0% | 0 | 363 | 10 | ▄▅▃▅▃▄▄▄▅▄▄█ |
 | 15 | <a href="https://github.com/avehtari"><img src="https://avatars.githubusercontent.com/u/6705400?s=48" width="24" height="24" alt=""></a> [avehtari](https://github.com/avehtari)<br><sub>Aki Vehtari</sub> | **831** | 1,635 | 6,671 | 69 | +78% | 26 | 1,065 | · | ▁▁▁▁▁▁▁▁▂▄█▃ |
 | 16 | <a href="https://github.com/mluukkai"><img src="https://avatars.githubusercontent.com/u/523235?s=48" width="24" height="24" alt=""></a> [mluukkai](https://github.com/mluukkai)<br><sub>Matti Luukkainen</sub> | **830** | 1,637 | 2,530 | 3 | +154% | 162 | 3,041 | · | ▂▃▄▄▂▂▁▂▅▅█▃ |
 | 17 | <a href="https://github.com/agronholm"><img src="https://avatars.githubusercontent.com/u/130003?s=48" width="24" height="24" alt=""></a> [agronholm](https://github.com/agronholm)<br><sub>Alex Grönholm</sub> | **818** | 736 | 891 | 6 | +72% | 288 | 798 | · | ▃▃▃▄▄▃▄▃▄▆█▅ |

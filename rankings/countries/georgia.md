@@ -2,7 +2,7 @@
 
 100 ranked out of 8,221 developers who list Georgia on GitHub. Entry needs about 79 followers. Updated 2026-12-25.
 
-13 of the 13 people checked so far published commits co-authored with Claude in the past year.
+13 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/Giorgi"><img src="https://avatars.githubusercontent.com/u/580749?s=48" width="24" height="24" alt=""></a> [Giorgi](https://github.com/Giorgi)<br><sub>Giorgi Dalakishvili</sub> | **757** | 906 | 2,433 | 2 | +117% | 7 | 417 | 606 <sub>71.4%</sub> | ▁▂▂▁▂▂▂▃▂█▅▃ |
 | 12 | <a href="https://github.com/zhukovsd"><img src="https://avatars.githubusercontent.com/u/14361885?s=48" width="24" height="24" alt=""></a> [zhukovsd](https://github.com/zhukovsd)<br><sub>Sergey Zhukov</sub> | **749** | 1,203 | 1,529 | 1 | +90% | 181 | 242 | 17 <sub>2.3%</sub> | ▂▄▃▂▂█▂▂▃▂▄▄ |
 | 13 | <a href="https://github.com/zmievsa"><img src="https://avatars.githubusercontent.com/u/17561586?s=48" width="24" height="24" alt=""></a> [zmievsa](https://github.com/zmievsa)<br><sub>Stanislav Zmiev</sub> | **747** | 827 | 17,285 | 166 | +4% | 25 | 131 | 19 <sub>1.7%</sub> | ▁▁▁▁▁▁▂▂▂▄▆█ |
-| 14 | <a href="https://github.com/gokadzev"><img src="https://avatars.githubusercontent.com/u/79704324?s=48" width="24" height="24" alt=""></a> [gokadzev](https://github.com/gokadzev)<br><sub>Valeri Gokadze</sub> | **742** | 1,184 | 1,666 | 1 | -42% | 18 | 482 | · | ▅▅█▃▄▄▄▆▄▃▄▂ |
+| 14 | <a href="https://github.com/gokadzev"><img src="https://avatars.githubusercontent.com/u/79704324?s=48" width="24" height="24" alt=""></a> [gokadzev](https://github.com/gokadzev)<br><sub>Valeri Gokadze</sub> | **742** | 1,184 | 1,666 | 1 | -42% | 18 | 482 | 0 | ▅▅█▃▄▄▄▆▄▃▄▂ |
 | 15 | <a href="https://github.com/samgozman"><img src="https://avatars.githubusercontent.com/u/3392560?s=48" width="24" height="24" alt=""></a> [samgozman](https://github.com/samgozman)<br><sub>Sam Gozman</sub> | **739** | 571 | 3,848 | 6 | +11% | 5 | 229 | · | ▁▂▂▃▂▄▅▅▆███ |
 | 16 | <a href="https://github.com/kalashnikovisme"><img src="https://avatars.githubusercontent.com/u/2001025?s=48" width="24" height="24" alt=""></a> [kalashnikovisme](https://github.com/kalashnikovisme)<br><sub>Pavel Kalashnikov</sub> | **727** | 979 | 11,191 | 76 | +7% | 1 | 158 | · | ▃▅▂▃▂▄▂▃█▆█▇ |
 | 17 | <a href="https://github.com/dimaip"><img src="https://avatars.githubusercontent.com/u/837032?s=48" width="24" height="24" alt=""></a> [dimaip](https://github.com/dimaip)<br><sub>Dmitri Pisarev</sub> | **707** | 378 | 4,817 | 6 | +33% | 26 | 114 | · | ▅█▄▇▂▄▂▄▃▄▆▃ |

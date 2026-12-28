@@ -2,7 +2,7 @@
 
 99 ranked out of 18,162 developers who list Ghana on GitHub. Entry needs about 132 followers. Updated 2026-12-25.
 
-8 of the 13 people checked so far published commits co-authored with Claude in the past year.
+9 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/Joeboy77"><img src="https://avatars.githubusercontent.com/u/136011166?s=48" width="24" height="24" alt=""></a> [Joeboy77](https://github.com/Joeboy77)<br><sub>Joseph Acheampong</sub> | **722** | 12,525 | 35,852 | 21 | +8% | 1 | 154 | 193 <sub>1.6%</sub> | ▇█▆▆▄▄▃▁▁▁▁▁ |
 | 12 | <a href="https://github.com/Clifftech123"><img src="https://avatars.githubusercontent.com/u/89735381?s=48" width="24" height="24" alt=""></a> [Clifftech123](https://github.com/Clifftech123)<br><sub> Isaiah Clifford Opoku</sub> | **720** | 599 | 4,496 | 4 | +8% | 3 | 189 | 1 <sub>0.2%</sub> | ▄▃▅▅▃▄▃█▇▆▇▆ |
 | 13 | <a href="https://github.com/Adjanour"><img src="https://avatars.githubusercontent.com/u/67477333?s=48" width="24" height="24" alt=""></a> [Adjanour](https://github.com/Adjanour)<br><sub>YOUNG KIRK</sub> | **719** | 1,147 | 5,483 | 30 | +22% | 3 | 149 | 43 <sub>4.4%</sub> | ▃▃▃▂▃▃▃▄▅▄▇█ |
-| 14 | <a href="https://github.com/iamEtornam"><img src="https://avatars.githubusercontent.com/u/19475061?s=48" width="24" height="24" alt=""></a> [iamEtornam](https://github.com/iamEtornam)<br><sub>Bright Etornam Sunu </sub> | **718** | 348 | 9,760 | 167 | +10% | 0 | 625 | · | ▂▂▂▃▂▃▃▃██▇▆ |
+| 14 | <a href="https://github.com/iamEtornam"><img src="https://avatars.githubusercontent.com/u/19475061?s=48" width="24" height="24" alt=""></a> [iamEtornam](https://github.com/iamEtornam)<br><sub>Bright Etornam Sunu </sub> | **718** | 348 | 9,760 | 167 | +10% | 0 | 625 | 17 <sub>6.8%</sub> | ▂▂▂▃▂▃▃▃██▇▆ |
 | 15 | <a href="https://github.com/kevin2-cyber"><img src="https://avatars.githubusercontent.com/u/73193206?s=48" width="24" height="24" alt=""></a> [kevin2-cyber](https://github.com/kevin2-cyber)<br><sub>Kelvin Eduful</sub> | **718** | 629 | 2,604 | 365+ | -44% | 1 | 203 | · | ▃▃▂▃▃▄▃▇▆▃▃█ |
 | 16 | <a href="https://github.com/MusheAbdulHakim"><img src="https://avatars.githubusercontent.com/u/58814410?s=48" width="24" height="24" alt=""></a> [MusheAbdulHakim](https://github.com/MusheAbdulHakim)<br><sub>Mushe Abdul-Hakim</sub> | **714** | 1,089 | 4,880 | 1 | -7% | 0 | 168 | · | ▁▃▂▂▂▄▃▃▃▃█▁ |
 | 17 | <a href="https://github.com/qbentil"><img src="https://avatars.githubusercontent.com/u/55560024?s=48" width="24" height="24" alt=""></a> [qbentil](https://github.com/qbentil)<br><sub>Bentil Shadrack</sub> | **708** | 255 | 21,956 | 21 | 0% | 0 | 463 | · | ▁▂▂▂▂▂▂▂▃▅▄█ |
@@ -185,8 +185,9 @@
 | 3 | <a href="https://github.com/Joeboy77"><img src="https://avatars.githubusercontent.com/u/136011166?s=48" width="24" height="24" alt=""></a> [Joeboy77](https://github.com/Joeboy77)<br><sub>Joseph Acheampong</sub> | **193 <sub>1.6%</sub>** | ▇█▆▆▄▄▃▁▁▁▁▁ |
 | 4 | <a href="https://github.com/Adjanour"><img src="https://avatars.githubusercontent.com/u/67477333?s=48" width="24" height="24" alt=""></a> [Adjanour](https://github.com/Adjanour)<br><sub>YOUNG KIRK</sub> | **43 <sub>4.4%</sub>** | ▃▃▃▂▃▃▃▄▅▄▇█ |
 | 5 | <a href="https://github.com/thedumbtechguy"><img src="https://avatars.githubusercontent.com/u/923493?s=48" width="24" height="24" alt=""></a> [thedumbtechguy](https://github.com/thedumbtechguy)<br><sub>TheDumbTechGuy</sub> | **39 <sub>3.6%</sub>** | ▂▂▂▂▂▃▆▇▅▄▄█ |
-| 6 | <a href="https://github.com/bograh"><img src="https://avatars.githubusercontent.com/u/69661398?s=48" width="24" height="24" alt=""></a> [bograh](https://github.com/bograh)<br><sub>Bernard Ograh</sub> | **5 <sub>0.1%</sub>** | ▁▁▁▂▂▂▁▂▂█▃▄ |
-| 7 | <a href="https://github.com/Clifftech123"><img src="https://avatars.githubusercontent.com/u/89735381?s=48" width="24" height="24" alt=""></a> [Clifftech123](https://github.com/Clifftech123)<br><sub> Isaiah Clifford Opoku</sub> | **1 <sub>0.2%</sub>** | ▄▃▅▅▃▄▃█▇▆▇▆ |
+| 6 | <a href="https://github.com/iamEtornam"><img src="https://avatars.githubusercontent.com/u/19475061?s=48" width="24" height="24" alt=""></a> [iamEtornam](https://github.com/iamEtornam)<br><sub>Bright Etornam Sunu </sub> | **17 <sub>6.8%</sub>** | ▂▂▂▃▂▃▃▃██▇▆ |
+| 7 | <a href="https://github.com/bograh"><img src="https://avatars.githubusercontent.com/u/69661398?s=48" width="24" height="24" alt=""></a> [bograh](https://github.com/bograh)<br><sub>Bernard Ograh</sub> | **5 <sub>0.1%</sub>** | ▁▁▁▂▂▂▁▂▂█▃▄ |
+| 8 | <a href="https://github.com/Clifftech123"><img src="https://avatars.githubusercontent.com/u/89735381?s=48" width="24" height="24" alt=""></a> [Clifftech123](https://github.com/Clifftech123)<br><sub> Isaiah Clifford Opoku</sub> | **1 <sub>0.2%</sub>** | ▄▃▅▅▃▄▃█▇▆▇▆ |
 
 </details>
 

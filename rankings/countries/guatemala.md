@@ -2,7 +2,7 @@
 
 100 ranked out of 8,284 developers who list Guatemala on GitHub. Entry needs about 41 followers. Updated 2026-12-25.
 
-6 of the 13 people checked so far published commits co-authored with Claude in the past year.
+7 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/Guerra24"><img src="https://avatars.githubusercontent.com/u/9023392?s=48" width="24" height="24" alt=""></a> [Guerra24](https://github.com/Guerra24)<br><sub>Lili</sub> | **619** | 404 | 427 | 0 | +9% | 22 | 75 | 0 | ▂▁▃▅█▆▄▅▇▇▆▃ |
 | 12 | <a href="https://github.com/EdwinKestler"><img src="https://avatars.githubusercontent.com/u/4536353?s=48" width="24" height="24" alt=""></a> [EdwinKestler](https://github.com/EdwinKestler)<br><sub>Edwin Kestler</sub> | **615** | 742 | 1,676 | 1 | -26% | 2 | 46 | 44 <sub>6.9%</sub> | ▁▁▃▃▂▂▃▄█▅▂▂ |
 | 13 | <a href="https://github.com/fjbatresv"><img src="https://avatars.githubusercontent.com/u/7740766?s=48" width="24" height="24" alt=""></a> [fjbatresv](https://github.com/fjbatresv)<br><sub>Javier Batres</sub> | **605** | 373 | 1,114 | 4 | +277% | 9 | 54 | 30 <sub>13.9%</sub> | ▃▂▂▂▂▂▂▁▂▃█▂ |
-| 14 | <a href="https://github.com/ArielMejiaDev"><img src="https://avatars.githubusercontent.com/u/31971074?s=48" width="24" height="24" alt=""></a> [ArielMejiaDev](https://github.com/ArielMejiaDev) | **598** | 169 | 1,112 | 0 | +33% | 0 | 98 | · | ▂▇█▅▃▅▂▂▃▂▅▂ |
+| 14 | <a href="https://github.com/ArielMejiaDev"><img src="https://avatars.githubusercontent.com/u/31971074?s=48" width="24" height="24" alt=""></a> [ArielMejiaDev](https://github.com/ArielMejiaDev) | **598** | 169 | 1,112 | 0 | +33% | 0 | 98 | 34 <sub>21.8%</sub> | ▂▇█▅▃▅▂▂▃▂▅▂ |
 | 15 | <a href="https://github.com/josealvarez97"><img src="https://avatars.githubusercontent.com/u/21250471?s=48" width="24" height="24" alt=""></a> [josealvarez97](https://github.com/josealvarez97)<br><sub>José A. Alvarez Cabrera</sub> | **583** | 78 | 7,331 | 66 | +25% | 0 | 62 | · | ▃▁▂▂▃▄▅▂▃▃█▆ |
 | 16 | <a href="https://github.com/andrescv"><img src="https://avatars.githubusercontent.com/u/15945458?s=48" width="24" height="24" alt=""></a> [andrescv](https://github.com/andrescv)<br><sub>Andrés Castellanos</sub> | **572** | 398 | 1,414 | 5 | -3% | 0 | 43 | · | ▄▇▇█▅▇▄▅▄▅▅▅ |
 | 17 | <a href="https://github.com/elmergustavo"><img src="https://avatars.githubusercontent.com/u/42653934?s=48" width="24" height="24" alt=""></a> [elmergustavo](https://github.com/elmergustavo)<br><sub>Gustavo &#40;tavcode&#41; </sub> | **555** | 43 | 5,767 | 0 | +90% | 0 | 115 | · | ▁▂▂▂▂▃▁▂▃▅█▆ |
@@ -185,8 +185,9 @@
 | 2 | <a href="https://github.com/ykro"><img src="https://avatars.githubusercontent.com/u/398169?s=48" width="24" height="24" alt=""></a> [ykro](https://github.com/ykro)<br><sub>Adrián Catalán</sub> | **109 <sub>7.3%</sub>** | ▂▂▂▂▂▁▁▁▂▇█▃ |
 | 3 | <a href="https://github.com/yoelfme"><img src="https://avatars.githubusercontent.com/u/4493680?s=48" width="24" height="24" alt=""></a> [yoelfme](https://github.com/yoelfme)<br><sub>Yoel</sub> | **59 <sub>4.5%</sub>** | ▁▁▁▁▁▁▁▂▂▅█▂ |
 | 4 | <a href="https://github.com/EdwinKestler"><img src="https://avatars.githubusercontent.com/u/4536353?s=48" width="24" height="24" alt=""></a> [EdwinKestler](https://github.com/EdwinKestler)<br><sub>Edwin Kestler</sub> | **44 <sub>6.9%</sub>** | ▁▁▃▃▂▂▃▄█▅▂▂ |
-| 5 | <a href="https://github.com/fjbatresv"><img src="https://avatars.githubusercontent.com/u/7740766?s=48" width="24" height="24" alt=""></a> [fjbatresv](https://github.com/fjbatresv)<br><sub>Javier Batres</sub> | **30 <sub>13.9%</sub>** | ▃▂▂▂▂▂▂▁▂▃█▂ |
-| 6 | <a href="https://github.com/josejuanqm"><img src="https://avatars.githubusercontent.com/u/7193708?s=48" width="24" height="24" alt=""></a> [josejuanqm](https://github.com/josejuanqm)<br><sub>Jose Quintero</sub> | **15 <sub>0.9%</sub>** | ▁▁▆▂▄▂▁▁▂█▃▃ |
+| 5 | <a href="https://github.com/ArielMejiaDev"><img src="https://avatars.githubusercontent.com/u/31971074?s=48" width="24" height="24" alt=""></a> [ArielMejiaDev](https://github.com/ArielMejiaDev) | **34 <sub>21.8%</sub>** | ▂▇█▅▃▅▂▂▃▂▅▂ |
+| 6 | <a href="https://github.com/fjbatresv"><img src="https://avatars.githubusercontent.com/u/7740766?s=48" width="24" height="24" alt=""></a> [fjbatresv](https://github.com/fjbatresv)<br><sub>Javier Batres</sub> | **30 <sub>13.9%</sub>** | ▃▂▂▂▂▂▂▁▂▃█▂ |
+| 7 | <a href="https://github.com/josejuanqm"><img src="https://avatars.githubusercontent.com/u/7193708?s=48" width="24" height="24" alt=""></a> [josejuanqm](https://github.com/josejuanqm)<br><sub>Jose Quintero</sub> | **15 <sub>0.9%</sub>** | ▁▁▆▂▄▂▁▁▂█▃▃ |
 
 </details>
 

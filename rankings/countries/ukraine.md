@@ -2,7 +2,7 @@
 
 100 ranked out of 102,226 developers who list Ukraine on GitHub. Entry needs about 395 followers. Updated 2026-12-25.
 
-8 of the 13 people checked so far published commits co-authored with Claude in the past year.
+9 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/serhiy-storchaka"><img src="https://avatars.githubusercontent.com/u/3659035?s=48" width="24" height="24" alt=""></a> [serhiy-storchaka](https://github.com/serhiy-storchaka)<br><sub>Serhiy Storchaka</sub> | **822** | 3,004 | 18,047 | 15 | -41% | 531 | 589 | unclear | ▂▃▂▂▂▆█▄▄▂▁▂ |
 | 12 | <a href="https://github.com/DavertMik"><img src="https://avatars.githubusercontent.com/u/220264?s=48" width="24" height="24" alt=""></a> [DavertMik](https://github.com/DavertMik)<br><sub>Michael Bodnarchuk</sub> | **818** | 1,329 | 1,329 | 9 | +6% | 184 | 595 | 477 <sub>83.1%</sub> | ▁▂▂▃▄▅▄▃█▅▅▅ |
 | 13 | <a href="https://github.com/rashevskyv"><img src="https://avatars.githubusercontent.com/u/18294541?s=48" width="24" height="24" alt=""></a> [rashevskyv](https://github.com/rashevskyv)<br><sub>xHR</sub> | **817** | 5,153 | 5,153 | 86 | +103% | 0 | 524 | 2,461 <sub>52.8%</sub> | ▁▂▂▂▂▂▂▂▂█▄▂ |
-| 14 | <a href="https://github.com/msoedov"><img src="https://avatars.githubusercontent.com/u/1958116?s=48" width="24" height="24" alt=""></a> [msoedov](https://github.com/msoedov)<br><sub>Alexander Myasoedov</sub> | **816** | 952 | 3,356 | 8 | +8% | 184 | 405 | · | ▄▅▃▇▄▃▂▃▃▂▂█ |
+| 14 | <a href="https://github.com/msoedov"><img src="https://avatars.githubusercontent.com/u/1958116?s=48" width="24" height="24" alt=""></a> [msoedov](https://github.com/msoedov)<br><sub>Alexander Myasoedov</sub> | **816** | 952 | 3,356 | 8 | +8% | 184 | 405 | 2 <sub>0.3%</sub> | ▄▅▃▇▄▃▂▃▃▂▂█ |
 | 15 | <a href="https://github.com/echasnovski"><img src="https://avatars.githubusercontent.com/u/24854248?s=48" width="24" height="24" alt=""></a> [echasnovski](https://github.com/echasnovski)<br><sub>Evgeni Chasnovski</sub> | **814** | 2,017 | 2,017 | 2 | +35% | 77 | 1,288 | · | ▄▆▄▇▆█▅▃▅▇█▃ |
 | 16 | <a href="https://github.com/frol"><img src="https://avatars.githubusercontent.com/u/304265?s=48" width="24" height="24" alt=""></a> [frol](https://github.com/frol)<br><sub>Vlad Frolov</sub> | **811** | 1,017 | 1,214 | 1 | -30% | 435 | 508 | · | ▆▆█▄▅█▇▅▅▂▆▅ |
 | 17 | <a href="https://github.com/javadev"><img src="https://avatars.githubusercontent.com/u/348496?s=48" width="24" height="24" alt=""></a> [javadev](https://github.com/javadev)<br><sub>Valentyn Kolesnikov</sub> | **811** | 2,126 | 2,126 | 80 | -25% | 18 | 703 | · | ▅▅▄▆▅▆█▇▄▅▆▅ |
@@ -187,6 +187,7 @@
 | 4 | <a href="https://github.com/DavertMik"><img src="https://avatars.githubusercontent.com/u/220264?s=48" width="24" height="24" alt=""></a> [DavertMik](https://github.com/DavertMik)<br><sub>Michael Bodnarchuk</sub> | **477 <sub>83.1%</sub>** | ▁▂▂▃▄▅▄▃█▅▅▅ |
 | 5 | <a href="https://github.com/web-padawan"><img src="https://avatars.githubusercontent.com/u/10589913?s=48" width="24" height="24" alt=""></a> [web-padawan](https://github.com/web-padawan)<br><sub>Serhii Kulykov</sub> | **339 <sub>17.5%</sub>** | ▃▃▄▃▄▄▄▄▆▆█▅ |
 | 6 | <a href="https://github.com/webknjaz"><img src="https://avatars.githubusercontent.com/u/578543?s=48" width="24" height="24" alt=""></a> [webknjaz](https://github.com/webknjaz)<br><sub>🇺🇦 Sviatoslav Sydorenko &#40;Святослав Сидоренко&#41;</sub> | **9 <sub>0.5%</sub>** | ▁▃▃▂▂▃▂▄▃▄█▂ |
+| 7 | <a href="https://github.com/msoedov"><img src="https://avatars.githubusercontent.com/u/1958116?s=48" width="24" height="24" alt=""></a> [msoedov](https://github.com/msoedov)<br><sub>Alexander Myasoedov</sub> | **2 <sub>0.3%</sub>** | ▄▅▃▇▄▃▂▃▃▂▂█ |
 
 </details>
 

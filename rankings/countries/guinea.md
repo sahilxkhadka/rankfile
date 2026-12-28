@@ -2,7 +2,7 @@
 
 100 ranked out of 360 developers who list Guinea on GitHub. Entry needs about 2 followers. Updated 2026-12-25.
 
-6 of the 13 people checked so far published commits co-authored with Claude in the past year.
+7 of the 14 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -21,7 +21,7 @@
 | 11 | <a href="https://github.com/Cecedjibrilpricemou"><img src="https://avatars.githubusercontent.com/u/133204841?s=48" width="24" height="24" alt=""></a> [Cecedjibrilpricemou](https://github.com/Cecedjibrilpricemou)<br><sub>Pricemou Cece Djibril</sub> | **381** | 536 | 536 | 1 | +177% | 0 | 2 | 217 <sub>22.3%</sub> | ▁▁▁▁▁▁▁▁▁▁▁█ |
 | 12 | <a href="https://github.com/Aristide-Dev"><img src="https://avatars.githubusercontent.com/u/75383139?s=48" width="24" height="24" alt=""></a> [Aristide-Dev](https://github.com/Aristide-Dev)<br><sub>Aristide Gnimassou</sub> | **369** | 165 | 746 | 0 | -37% | 0 | 3 | 0 | █▅▄▄▁▅▇▄▄▇▂▁ |
 | 13 | <a href="https://github.com/mrrootc"><img src="https://avatars.githubusercontent.com/u/113844422?s=48" width="24" height="24" alt=""></a> [mrrootc](https://github.com/mrrootc)<br><sub>Abdoulaye Camara</sub> | **350** | 15 | 1,371 | 3 | +25% | 0 | 21 | 0 | ▂▂▄▄▅█▃▁▅▁▆▆ |
-| 14 | <a href="https://github.com/Foula34"><img src="https://avatars.githubusercontent.com/u/156424509?s=48" width="24" height="24" alt=""></a> [Foula34](https://github.com/Foula34)<br><sub>Foula Fofana</sub> | **316** | 52 | 787 | 2 | +80% | 0 | 5 | · | ▁▁▁▁▃▁▃▂▇▆█▃ |
+| 14 | <a href="https://github.com/Foula34"><img src="https://avatars.githubusercontent.com/u/156424509?s=48" width="24" height="24" alt=""></a> [Foula34](https://github.com/Foula34)<br><sub>Foula Fofana</sub> | **316** | 52 | 787 | 2 | +80% | 0 | 5 | 28 <sub>57.1%</sub> | ▁▁▁▁▃▁▃▂▇▆█▃ |
 | 15 | <a href="https://github.com/BenUsmane"><img src="https://avatars.githubusercontent.com/u/105869663?s=48" width="24" height="24" alt=""></a> [BenUsmane](https://github.com/BenUsmane)<br><sub>Ousmane Sylla</sub> | **315** | 36 | 422 | 0 | -15% | 0 | 4 | · | ▁▃█▅▄▃▂▂█▂▃▂ |
 | 16 | <a href="https://github.com/Cellou404"><img src="https://avatars.githubusercontent.com/u/59032243?s=48" width="24" height="24" alt=""></a> [Cellou404](https://github.com/Cellou404)<br><sub>Cellou Cisse</sub> | **312** | 0 | 2,308 | 0 | +86% | 0 | 10 | · | ▂▂▁▃▃▂▂▂▃█▅▁ |
 | 17 | <a href="https://github.com/Keira224"><img src="https://avatars.githubusercontent.com/u/172331424?s=48" width="24" height="24" alt=""></a> [Keira224](https://github.com/Keira224)<br><sub>Ousmane Keira </sub> | **307** | 108 | 519 | 0 | +155% | 0 | 2 | · | ▄▃▁▁▄▃▁▁▃█▃▂ |
@@ -184,9 +184,10 @@
 | 1 | <a href="https://github.com/Cecedjibrilpricemou"><img src="https://avatars.githubusercontent.com/u/133204841?s=48" width="24" height="24" alt=""></a> [Cecedjibrilpricemou](https://github.com/Cecedjibrilpricemou)<br><sub>Pricemou Cece Djibril</sub> | **217 <sub>22.3%</sub>** | ▁▁▁▁▁▁▁▁▁▁▁█ |
 | 2 | <a href="https://github.com/sudomarc"><img src="https://avatars.githubusercontent.com/u/177128114?s=48" width="24" height="24" alt=""></a> [sudomarc](https://github.com/sudomarc)<br><sub>marco&#95;</sub> | **100 <sub>3.1%</sub>** | ▁▁▁▁▁▁▂▂▅▅▇█ |
 | 3 | <a href="https://github.com/TheRealBerete"><img src="https://avatars.githubusercontent.com/u/68072447?s=48" width="24" height="24" alt=""></a> [TheRealBerete](https://github.com/TheRealBerete)<br><sub>BERETE 🇬🇳❤️</sub> | **54 <sub>68.4%</sub>** | ▁▂▄▄▃█▇▂▃▅▆▄ |
-| 4 | <a href="https://github.com/korbonya"><img src="https://avatars.githubusercontent.com/u/61054482?s=48" width="24" height="24" alt=""></a> [korbonya](https://github.com/korbonya)<br><sub>Mamadou Alpha Baldé</sub> | **9 <sub>40.9%</sub>** | ▂▂▂▄▂▅██▆▇▆▃ |
-| 5 | <a href="https://github.com/mohdiarra"><img src="https://avatars.githubusercontent.com/u/2895123?s=48" width="24" height="24" alt=""></a> [mohdiarra](https://github.com/mohdiarra)<br><sub>Mohamed Diarra</sub> | **7 <sub>70%</sub>** | ▃▅▅█▅▅▃▃█▇▅▄ |
-| 6 | <a href="https://github.com/koulibalyamadou10"><img src="https://avatars.githubusercontent.com/u/175713981?s=48" width="24" height="24" alt=""></a> [koulibalyamadou10](https://github.com/koulibalyamadou10)<br><sub>Koulibaly</sub> | **1 <sub>0.5%</sub>** | ▅█▅▇▅▅▄▃▄▃▃▃ |
+| 4 | <a href="https://github.com/Foula34"><img src="https://avatars.githubusercontent.com/u/156424509?s=48" width="24" height="24" alt=""></a> [Foula34](https://github.com/Foula34)<br><sub>Foula Fofana</sub> | **28 <sub>57.1%</sub>** | ▁▁▁▁▃▁▃▂▇▆█▃ |
+| 5 | <a href="https://github.com/korbonya"><img src="https://avatars.githubusercontent.com/u/61054482?s=48" width="24" height="24" alt=""></a> [korbonya](https://github.com/korbonya)<br><sub>Mamadou Alpha Baldé</sub> | **9 <sub>40.9%</sub>** | ▂▂▂▄▂▅██▆▇▆▃ |
+| 6 | <a href="https://github.com/mohdiarra"><img src="https://avatars.githubusercontent.com/u/2895123?s=48" width="24" height="24" alt=""></a> [mohdiarra](https://github.com/mohdiarra)<br><sub>Mohamed Diarra</sub> | **7 <sub>70%</sub>** | ▃▅▅█▅▅▃▃█▇▅▄ |
+| 7 | <a href="https://github.com/koulibalyamadou10"><img src="https://avatars.githubusercontent.com/u/175713981?s=48" width="24" height="24" alt=""></a> [koulibalyamadou10](https://github.com/koulibalyamadou10)<br><sub>Koulibaly</sub> | **1 <sub>0.5%</sub>** | ▅█▅▇▅▅▄▃▄▃▃▃ |
 
 </details>
 
