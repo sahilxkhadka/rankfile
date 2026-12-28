@@ -66,10 +66,11 @@ function Back({ path }: { path: string }) {
   }, [path]);
   if (path === '/' || PLACES.some(({ to }) => to === path)) return null;
   const [, kind, slug] = path.split('/');
-  const up = kind === 'dev' ? `/country/${slug}` : kind === 'country' ? '/rankings' : '/';
+  // Someone without a page of their own is named after the "?" instead.
+  const up = () => (kind === 'dev' ? `/country/${slug || new URLSearchParams(location.search).get('of')?.split('/')[0]}` : kind === 'country' ? '/rankings' : '/');
   return (
     <div className="appbar">
-      <Button variant="ghost" size="icon" aria-label="Back" onClick={() => (cameFromHere() ? router.back() : router.replace(up))}><ArrowLeftIcon className="size-6" /></Button>
+      <Button variant="ghost" size="icon" aria-label="Back" onClick={() => (cameFromHere() ? router.back() : router.replace(up()))}><ArrowLeftIcon className="size-6" /></Button>
       <button className="here-name" data-shown={!!name} tabIndex={name ? 0 : -1} onClick={toTop}>{name}</button>
     </div>
   );

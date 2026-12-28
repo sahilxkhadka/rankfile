@@ -8,4 +8,5 @@ export function useFilters() {
 }
 export type Filters = ReturnType<typeof useFilters>;
 
-export const every = (label: string, values: string[]) => [{ value: '', label }, ...values.map((value) => ({ value, label: value }))];
+/** Choices for a picker, with a way back to all of them first. */
+export const every = (label: string, choices: { name: string; count?: number }[]) => [{ value: '', label }, ...choices.map(({ name, count }) => ({ value: name, label: name, note: count === undefined ? undefined : String(count) }))];

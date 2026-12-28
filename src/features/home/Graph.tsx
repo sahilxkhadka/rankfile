@@ -6,16 +6,17 @@ import { Follow, Link } from '@/components/Link';
 import { buttonVariants } from '@/components/ui/button';
 import { plural } from '@/lib/format';
 import { hovers } from '@/lib/media';
+import { devPath } from '@/lib/site';
 
 /** `commits` is null for someone not checked yet, `share` when a percentage would mislead. */
-export type Square = { login: string; id: number; country: string; commits: number | null; share: number | null };
+export type Square = { login: string; id: number; country: string; late?: boolean; commits: number | null; share: number | null };
 
 const RANKS = [1, 50, 100, 150, 200, 250, 300, 350];
 const CLAUDE = 81847;
 
 /** Five shades, as on GitHub: none, then under 5%, 20% and 50% of someone's commits, then the rest. */
 const level = ({ commits, share }: Square) => (commits ? 1 + [5, 20, 50].filter((from) => (share ?? 0) >= from).length : 0);
-const page = ({ country, login }: Square) => `/dev/${country}/${login}`;
+const page = (square: Square) => devPath(square.country, square);
 
 function note({ commits, share }: Square) {
   if (commits === null) return 'Not checked yet';

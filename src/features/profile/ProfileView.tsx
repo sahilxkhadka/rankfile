@@ -1,6 +1,6 @@
 'use client';
 import { Crumbs } from '@/components/Crumbs';
-import { StructuredData, breadcrumbs } from '@/lib/site';
+import { StructuredData, breadcrumbs, devPath } from '@/lib/site';
 import { avatar } from '@/lib/format';
 import type { Profile } from '@/server/atlas';
 import { Actions } from './Actions';
@@ -18,7 +18,7 @@ export function ProfileView(profile: Profile) {
   return (
     <main className="profile">
       <StructuredData graph={[
-        breadcrumbs([['/rankings/', 'World rankings'], [`/country/${country.slug}/`, country.name], [`/dev/${country.slug}/${u.login}/`, u.login]]),
+        breadcrumbs([['/rankings/', 'World rankings'], [`/country/${country.slug}/`, country.name], [devPath(country.slug, u), u.login]]),
         { '@type': 'ProfilePage', dateModified: updatedAt, mainEntity: { '@type': 'Person', name: u.name, alternateName: u.login, image: avatar(u.id, 400), sameAs: [`https://github.com/${u.login}`] } },
       ]} />
       <section className="desk">

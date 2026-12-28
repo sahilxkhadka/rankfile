@@ -12,6 +12,7 @@ import { useGo } from '@/lib/leaving';
 import { loadSearch } from '@/lib/load';
 import { usePhone } from '@/lib/media';
 import { holdPage } from '@/lib/smooth';
+import { devPath } from '@/lib/site';
 import type { SearchIndex } from '@/lib/types';
 import { recents, remember, type Recent } from './recent';
 
@@ -51,7 +52,7 @@ function Finder({ input, onClose, onPick, onGo }: Omit<Props, 'open'> & { input:
     .filter(([login, name]) => login.toLowerCase().includes(q) || name.toLowerCase().includes(q))
     .sort((a, b) => Number(b[0].toLowerCase().startsWith(q)) - Number(a[0].toLowerCase().startsWith(q)))
     .slice(0, 20)
-    .map(([login, name, at, id]) => ({ key: login, to: `/dev/${places[at].slug}/${login}`, title: login, note: [name, places[at].name].filter(Boolean).join(', '), id })), [q, people, places, onPick]);
+    .map(([login, name, at, id, late]) => ({ key: `${places[at].slug}/${login}`, to: devPath(places[at].slug, { login, late: !!late }), title: login, note: [name, places[at].name].filter(Boolean).join(', '), id })), [q, people, places, onPick]);
   const foundPlaces = useMemo<Recent[]>(() => {
     if (onPick) return [];
     const known = q ? places.filter((c) => c.name.toLowerCase().includes(q)) : [...places].sort((a, b) => b.developers - a.developers);
@@ -60,7 +61,7 @@ function Finder({ input, onClose, onPick, onGo }: Omit<Props, 'open'> & { input:
 
   const pick = (hit: Recent) => {
     onClose();
-    if (onPick) return onPick(hit.to.replace('/dev/', ''));
+    if (onPick) return onPick(hit.key);
     remember(hit);
     onGo(hit.to);
   };

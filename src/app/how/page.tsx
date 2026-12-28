@@ -1,6 +1,7 @@
 import type { CSSProperties } from 'react';
 import { SCORE_PARTS } from '@pipeline/metrics.mjs';
 import { REPO } from '@/lib/site';
+import settings from '../../../config/settings.json';
 import { describe } from '@/server/seo';
 import '@/styles/how.css';
 
@@ -18,7 +19,7 @@ export default function How() {
   return (
     <main className="page prose">
       <h1>How it works</h1>
-      <p>Everything comes from GitHub's public API. For each country, we take the most-followed people who name it, or one of its cities, on their profile. Then we rank them by what they did in the past year. The rankings refresh once a month.</p>
+      <p>Everything comes from GitHub's public API. For each country, we take the {settings.candidatesPerCountry} most-followed people who name it, or one of its cities, on their profile. Then we rank them by what they did in the past year. The rankings refresh once a month.</p>
       <h2>The overall score</h2>
       <p>The Overall ranking uses a score out of 1,000, made of five parts. Counting contributions alone would put accounts that post hundreds of automated commits a day on top, so no single part can carry someone there.</p>
       <ul className="weights">{SCORE_PARTS.map((p) => <li key={p.key} style={{ '--weight': p.weight } as CSSProperties}><b>{p.weight}</b><span>{p.label}</span></li>)}</ul>

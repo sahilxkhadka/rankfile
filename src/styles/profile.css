@@ -1,6 +1,7 @@
 @property --lit { syntax: '<number>'; inherits: true; initial-value: 0; }
 
 @layer components {
+  .person-wait { min-height: 80vh; }
   /* Profile: a passport on a desk. */
   .desk { --text: var(--on-desk); padding: 26px var(--gutter) clamp(36px, 4vw, 60px); background: radial-gradient(110% 80% at 26% 0%, var(--desk-glow), transparent 70%), var(--desk); color: var(--text); overflow: hidden; }
   .desk > * { max-width: 1320px; margin-inline: auto; }

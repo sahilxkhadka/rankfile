@@ -5,16 +5,12 @@ import { Link } from '@/components/Link';
 import { BusyIcon } from '@/components/Loader';
 import { Button, buttonVariants } from '@/components/ui/button';
 import { inside } from '@/lib/format';
+import { copy, save } from '@/lib/share';
+import { devPath } from '@/lib/site';
 import type { Profile } from '@/server/atlas';
 
 const never = () => () => {};
 const canShare = () => matchMedia('(pointer: coarse)').matches && !!navigator.canShare?.({ files: [new File([''], 'card.png', { type: 'image/png' })] });
-
-function save(file: File) {
-  const link = Object.assign(document.createElement('a'), { href: URL.createObjectURL(file), download: file.name });
-  link.click();
-  setTimeout(() => URL.revokeObjectURL(link.href), 10_000);
-}
 
 async function share(file: File, text: string, url: string, again = false) {
   try {
@@ -39,12 +35,9 @@ export function Actions({ profile }: { profile: Profile }) {
       if (shares) await share(file, `${user.name} is #${rank} ${inside(country.name)} on Rankfile`, location.href); else save(file);
     } catch { toast("The picture couldn't be made in this browser."); } finally { setDrawing(false); }
   };
-  const copyBadge = async () => {
+  const copyBadge = () => {
     const base = `${location.origin}${process.env.BASE_PATH}`;
-    try {
-      await navigator.clipboard.writeText(`[![Rankfile](${base}/badge/${id}.svg)](${base}/dev/${id}/)`);
-      toast('Badge copied. Paste it in your README.');
-    } catch { toast('Your browser blocked copying.'); }
+    void copy(`[![Rankfile](${base}/badge/${id}.svg)](${base}${devPath(country.slug, user)})`, 'Badge copied. Paste it in your README.');
   };
   return (
     <div className="actions">

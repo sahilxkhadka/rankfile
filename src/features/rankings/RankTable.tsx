@@ -8,6 +8,7 @@ import { Link } from '@/components/Link';
 import { Spark } from '@/components/Spark';
 import { claudeUnclear, num, show } from '@/lib/format';
 import { tabOf } from '@/lib/lenses';
+import { devPath } from '@/lib/site';
 import type { Place } from '@/lib/types';
 
 export type RankTableProps = {
@@ -22,7 +23,6 @@ export type RankTableProps = {
 };
 
 export function RankTable({ users, lens, places, home, moves = false }: RankTableProps) {
-  if (!users.length) return <p className="empty">No one matches. Try clearing a filter.</p>;
   const mixed = home instanceof Map;
   const claude = lens.key === 'claude';
   const counts = tabOf(lens) === 'contributions';
@@ -38,7 +38,7 @@ export function RankTable({ users, lens, places, home, moves = false }: RankTabl
             return (
               <m.tr key={u.login} layout={i < 30 ? 'position' : false} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0, transition: { duration: 0.08 } }} transition={{ type: 'spring', stiffness: 380, damping: 40 }}>
                 <td className="rank">{rank}{moves && <Move by={u.before ? u.before - rank : 0} />}</td>
-                <th scope="row"><Link href={`/dev/${place.slug}/${u.login}`}><Face id={u.id} login={u.login} size={42} /><span><b>{u.login}</b><small>{u.name !== u.login ? u.name : u.language ?? ''}</small>{mixed && <small className="narrow">{where}</small>}</span></Link></th>
+                <th scope="row"><Link href={devPath(place.slug, u)}><Face id={u.id} login={u.login} size={42} /><span><b>{u.login}</b><small>{u.name !== u.login ? u.name : u.language ?? ''}</small>{mixed && <small className="narrow">{where}</small>}</span></Link></th>
                 {mixed && <td className="wide"><Link href={`/country/${place.slug}`}>{where}</Link></td>}
                 <td className="wide roomy"><Spark weeks={u.weeks} /></td>
                 {!claude && <td className="wide n clay-text"><WithClaude user={u} /></td>}

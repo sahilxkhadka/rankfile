@@ -4,6 +4,8 @@ export type Row = {
   weeks: number[]; activeDays: number; streak: number; momentum: number; contributions: number; private: number; commits: number;
   reviews: number; stars: number; followers: number; score: number;
   claude?: { commits: number; total: number }; before?: number | null;
+  /** The site has no page built ahead for them: theirs is filled in when it opens. */
+  late?: boolean;
 };
 /** Everything stored about someone. */
 export type User = Row & {

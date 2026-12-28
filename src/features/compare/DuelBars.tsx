@@ -5,6 +5,7 @@ import { Face } from '@/components/Face';
 import { Link } from '@/components/Link';
 import { Button } from '@/components/ui/button';
 import { claudeUnclear, num, signed } from '@/lib/format';
+import { devPath } from '@/lib/site';
 
 const ROUNDS: [string, (u: Row) => number, ((n: number) => string)?][] = [
   ['Overall score', (u) => u.score], ['Public contributions', (u) => u.contributions], ['Total contributions', totalContributions], ['Active days', (u) => u.activeDays], ['Current streak', (u) => u.streak, streakDays],
@@ -18,7 +19,7 @@ export type Side = 'a' | 'b';
 /** One of the two people, with a button to swap them for someone else. */
 export const Corner = ({ user: u, side, note, change }: { user: Row; side: Side; note?: string; change: (side: Side) => void }) => (
   <div className={`corner ${side}`}>
-    <Link href={`/dev/${u.country}/${u.login}`}><Face key={u.login} id={u.id} login={u.login} size={92} /><b>{u.login}</b></Link>
+    <Link href={devPath(u.country!, u)}><Face key={u.login} id={u.id} login={u.login} size={92} /><b>{u.login}</b></Link>
     {note && <span>{note}</span>}
     <Button variant="secondary" onClick={() => change(side)} aria-label={`Change ${u.login}`}>Change</Button>
   </div>

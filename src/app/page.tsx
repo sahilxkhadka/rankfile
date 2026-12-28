@@ -36,7 +36,7 @@ export default function Home() {
             <li><RefreshCwIcon /><span>Updated</span> <b>Monthly</b></li>
           </ul>
         </div>
-        <Leaders places={places} world={world.slice(0, 10).map(({ login, id, country, score }) => ({ login, id, country, score, badge: badge(country!) }))} />
+        <Leaders places={places} world={world.slice(0, 10).map(({ login, id, country, score, late }) => ({ login, id, country, score, late, badge: badge(country!) }))} />
       </Scene>
       <Scene play="commit" className="band coders">
         <div className="lead">
@@ -55,4 +55,4 @@ function Count({ top, className }: { top: Row[]; className: string }) {
   return <p className={className}>Each square is one of the world's top {top.length} developers. <b>{lit} of the {checked}</b> checked so far published a commit with Claude this year.</p>;
 }
 
-const square = (u: Row): Square => ({ login: u.login, id: u.id, country: u.country!, commits: u.claude ? claudeCommits(u) : null, share: claudeShare(u) });
+const square = (u: Row): Square => ({ login: u.login, id: u.id, country: u.country!, late: u.late, commits: u.claude ? claudeCommits(u) : null, share: claudeShare(u) });
