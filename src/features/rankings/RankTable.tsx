@@ -26,7 +26,7 @@ export function RankTable({ users, lens, places, home, moves = false }: RankTabl
   const claude = lens.key === 'claude';
   return (
     <table className="ranks">
-      <thead><tr><th scope="col">Rank</th><th scope="col">Developer</th>{mixed && <th scope="col" className="wide">Country</th>}<th scope="col" className="wide">Past year</th>{!claude && <th scope="col" className="wide n">With Claude</th>}<th scope="col" className="n">{claude ? 'Commits' : lens.column}</th></tr></thead>
+      <thead><tr><th scope="col">Rank</th><th scope="col">Developer</th>{mixed && <th scope="col" className="wide">Country</th>}<th scope="col" className="wide roomy">Past year</th>{!claude && <th scope="col" className="wide n">With Claude</th>}<th scope="col" className="n">{claude ? 'Commits' : lens.column}</th></tr></thead>
       <tbody>
         <AnimatePresence initial={false} mode="popLayout">
           {users.map((u, i) => {
@@ -38,7 +38,7 @@ export function RankTable({ users, lens, places, home, moves = false }: RankTabl
                 <td className="rank">{rank}{moves && <Move by={u.before ? u.before - rank : 0} />}</td>
                 <th scope="row"><Link href={`/dev/${place.slug}/${u.login}`}><Face id={u.id} login={u.login} size={42} /><span><b>{u.login}</b><small>{u.name !== u.login ? u.name : u.language ?? ''}</small>{mixed && <small className="narrow">{where}</small>}</span></Link></th>
                 {mixed && <td className="wide"><Link href={`/country/${place.slug}`}>{where}</Link></td>}
-                <td className="wide"><Spark weeks={u.weeks} /></td>
+                <td className="wide roomy"><Spark weeks={u.weeks} /></td>
                 {!claude && <td className="wide n clay-text"><WithClaude user={u} /></td>}
                 <td className="n value">{show(lens, u)}{claude && !claudeUnclear(u) && <small>{claudeShare(u)}% of all</small>}</td>
               </m.tr>

@@ -1,11 +1,7 @@
 @layer components {
   /* Ranking tabs */
-  .toolbar { position: sticky; z-index: 10; top: var(--bar); margin: 0 calc(-1 * var(--gutter)); padding: 10px var(--gutter); background: var(--sky); }
-  .lenses { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
-  .lenses i { position: absolute; inset: 0; border-radius: 10px; background: var(--signal); }
-  .lenses .clay i { background: var(--clay-deep); }
-  .lenses .clay[aria-pressed='true'] { --on-signal: #fff; }
-  .lenses span { position: relative; }
+  .toolbar { position: sticky; z-index: 10; top: var(--bar); margin: 0 calc(-1 * var(--gutter)); background: var(--sky); }
+  .toolbar .line-tabs { padding-inline: calc(var(--gutter) - 12px); overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
   .about { padding-top: 0; }
   .about .part { margin-top: 0; }
   .part { margin: 64px 0 18px; font-size: clamp(1.7rem, 3.4vw, 2.6rem); }
@@ -20,9 +16,9 @@
   .ranks + [data-slot='button'] { margin-top: 28px; }
   .ranks thead th { padding: 0 14px 10px 0; text-align: left; font-size: 0.88rem; font-weight: 600; color: var(--soft); }
   .ranks td, .ranks tbody th { padding: 11px 14px 11px 0; border-top: 1px solid var(--line); text-align: left; font-weight: 400; vertical-align: middle; }
-  .ranks .n { padding-right: 0; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .ranks .n { padding-right: 0; text-align: right; white-space: nowrap; font-variant-numeric: var(--figures); }
   .ranks .wide.n { padding-right: 24px; }
-  .ranks .rank { width: 76px; font-size: 1.35rem; font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+  .ranks .rank { width: 76px; font-size: 1.35rem; font-weight: var(--strong); letter-spacing: calc(-0.03em * var(--tight)); font-variant-numeric: var(--figures); }
   .ranks .rank small { margin-left: 6px; font-size: 0.75rem; letter-spacing: 0; }
   .up { color: var(--up); }
   .down { color: var(--down); }
@@ -36,9 +32,9 @@
   .ranks tbody tr { transition: background 0.2s; }
   @media (hover: hover) {
     .ranks tbody tr:hover { background: var(--card); }
-    .ranks tbody tr:hover .face { transform: scale(1.18) rotate(-7deg); }
+    .ranks tbody tr:hover .face { transform: scale(1.1); }
   }
-  .ranks .value { font-size: 1.3rem; font-weight: 800; }
+  .ranks .value { font-size: 1.3rem; font-weight: var(--strong); }
   .ranks .value small { display: block; font-size: 0.8rem; font-weight: 500; color: var(--soft); }
   .narrow { display: none !important; }
   .clay-text { color: var(--clay-text); font-weight: 700; }
@@ -51,22 +47,23 @@
 
   .arrival { padding: 26px var(--gutter) 28px; border-bottom: 1px solid var(--stage-line); background: var(--stage); color: var(--on-stage); overflow: hidden; }
   .where { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 30px; margin: 14px 0 20px; }
-  .arrival h1 { display: flex; align-items: center; gap: 0.22em; min-width: 0; font-size: clamp(2.3rem, 5.4vw, 4.6rem); letter-spacing: -0.055em; }
+  .arrival h1 { display: flex; align-items: center; gap: 0.22em; min-width: 0; font-size: clamp(2.3rem, 5.4vw, 4.6rem); letter-spacing: calc(-0.055em * var(--tight)); }
   .arrival h1 .flag { font-size: 0.72em; line-height: 1; }
   .arrival h1, .arrival dl > div { animation: rise 0.5s var(--ease) backwards; }
   .arrival dl { display: flex; flex-wrap: wrap; gap: 14px 40px; }
   .arrival dt { font-size: 0.95rem; }
-  .arrival dd { font-size: 1.9rem; font-weight: 900; line-height: 1; letter-spacing: -0.04em; }
+  .arrival dd { font-size: 1.9rem; font-weight: var(--heavy); line-height: 1; letter-spacing: calc(-0.04em * var(--tight)); }
   .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 12px; margin-bottom: 40px; }
-  .facts > div { padding: 28px; border-radius: 24px; background: var(--card); }
-  .facts h3 { margin-bottom: 20px; font-size: 1.35rem; letter-spacing: -0.03em; }
+  .facts > div { padding: 28px; border-radius: 12px; background: var(--card); }
+  .facts h3 { margin-bottom: 20px; font-size: 1.35rem; letter-spacing: calc(-0.03em * var(--tight)); }
   .facts .clay-panel { background: var(--clay-deep); color: #fff; }
-  .clay-panel strong { display: block; font-size: 5.4rem; font-weight: 900; line-height: 0.95; letter-spacing: -0.06em; }
+  .clay-panel strong { display: block; margin-bottom: 0.14em; font-size: 5.4rem; font-weight: var(--heavy); line-height: 0.95; letter-spacing: calc(-0.06em * var(--tight)); }
   .languages li { position: relative; display: flex; justify-content: space-between; padding: 7px 12px 4px; }
   .languages li::before { content: ''; position: absolute; inset: 1px auto 1px 0; width: calc(var(--share) * 100%); border-radius: 8px; background: var(--line); opacity: 0.55; }
   .languages li:first-child::before { background: var(--signal); opacity: 1; }
   .languages li:first-child { color: var(--on-signal); }
   .languages b, .languages span { position: relative; }
+  @media (max-width: 960px) { .roomy { display: none; } }
   @media (max-width: 860px) {
     .ranks tbody tr:active { background: color-mix(in srgb, var(--soft) 22%, var(--card)); }
     .find, .pickers { flex: 1 1 100%; }
@@ -87,5 +84,6 @@
   @media (max-width: 380px) {
     .ranks .rank { width: 42px; }
     .ranks tbody th a { gap: 10px; }
+    .ranks tbody th b { font-size: 0.94rem; }
   }
 }

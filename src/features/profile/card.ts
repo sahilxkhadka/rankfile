@@ -19,7 +19,9 @@ const picture = (url: string) => new Promise<HTMLImageElement | null>((resolve) 
 
 /** Drawing helpers that share one canvas. */
 function pen(g: CanvasRenderingContext2D, family: string) {
-  const font = (weight: number, size: number) => { g.font = `${weight} ${size}px ${family}`; g.letterSpacing = weight === 900 ? `${size * -0.045}px` : '0px'; };
+  // Each typeface has its own idea of heavy, and of how tight that should sit.
+  const weights: Record<number, string> = { 900: tone('heavy'), 800: tone('strong') };
+  const font = (weight: number, size: number) => { g.font = `${weights[weight] ?? weight} ${size}px ${family}`; g.letterSpacing = weight === 900 ? `${size * -0.045 * Number(tone('tight'))}px` : '0px'; };
   const box = (x: number, y: number, width: number, height: number, radius: number | number[]) => { g.beginPath(); g.roundRect(x, y, width, height, radius); };
   return {
     font, box,

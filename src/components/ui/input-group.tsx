@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 
 function InputGroup({ className, ...props }: ComponentProps<'div'>) {
-  return <div data-slot="input-group" role="group" className={cn('flex h-12 w-full min-w-0 items-center rounded-xl border-2 border-transparent bg-input transition-colors focus-within:border-ring', className)} {...props} />;
+  return <div data-slot="input-group" role="group" className={cn('flex h-11 w-full min-w-0 items-center rounded-(--round) border border-border bg-popover transition-colors focus-within:border-ring focus-within:ring-1 focus-within:ring-ring', className)} {...props} />;
 }
 
 function InputGroupAddon({ className, ...props }: ComponentProps<'div'>) {
@@ -16,7 +16,7 @@ function InputGroupButton(props: ComponentProps<typeof Button>) {
 }
 
 function InputGroupInput({ className, ...props }: ComponentProps<'input'>) {
-  return <InputPrimitive data-slot="input-group-control" className={cn('h-full min-w-0 flex-1 bg-transparent px-3 pt-[0.16em] text-base font-medium outline-none placeholder:text-muted-foreground [&::-webkit-search-cancel-button]:hidden', className)} {...props} />;
+  return <InputPrimitive data-slot="input-group-control" className={cn('h-full min-w-0 flex-1 bg-transparent px-3 pt-(--sit) text-base font-medium outline-none placeholder:text-muted-foreground [&::-webkit-search-cancel-button]:hidden', className)} {...props} />;
 }
 
 export { InputGroup, InputGroupAddon, InputGroupButton, InputGroupInput };

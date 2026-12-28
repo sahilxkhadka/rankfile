@@ -4,7 +4,6 @@ import { toast } from 'sonner';
 import { Link } from '@/components/Link';
 import { Button, buttonVariants } from '@/components/ui/button';
 import { inside } from '@/lib/format';
-import { cn } from '@/lib/utils';
 import type { Profile } from '@/server/atlas';
 
 const never = () => () => {};
@@ -49,8 +48,8 @@ export function Actions({ profile }: { profile: Profile }) {
   return (
     <div className="actions">
       <Button onClick={send} disabled={drawing}>{shares ? <Share2Icon /> : <DownloadIcon />}{shares ? 'Share passport' : 'Download passport'}</Button>
-      <Link className={cn(buttonVariants({ variant: 'outline' }), 'justify-center')} href={`/compare?a=${id}`}><ArrowLeftRightIcon />Compare</Link>
-      <Button variant="outline" className="justify-center" onClick={copyBadge}><CopyIcon />Copy badge</Button>
+      <Link className={buttonVariants({ variant: 'secondary' })} href={`/compare?a=${id}`}><ArrowLeftRightIcon />Compare</Link>
+      <Button variant="secondary" onClick={copyBadge}><CopyIcon />Copy badge</Button>
     </div>
   );
 }

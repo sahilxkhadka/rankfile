@@ -34,14 +34,14 @@
   --color-secondary-foreground: var(--text);
   --color-muted: var(--card);
   --color-muted-foreground: var(--soft);
-  --color-accent: var(--signal);
-  --color-accent-foreground: var(--on-signal);
+  --color-accent: color-mix(in srgb, var(--text) 8%, transparent);
+  --color-accent-foreground: var(--text);
   --color-destructive: var(--down);
   --color-border: var(--line);
   --color-input: var(--card);
   --color-ring: var(--signal-ink);
-  --radius-lg: 10px;
-  --radius-xl: 12px;
-  --radius-2xl: 16px;
-  --radius-3xl: 22px;
+  --radius-lg: 8px;
+  --radius-xl: 8px;
+  --radius-2xl: 12px;
+  --radius-3xl: 18px;
 }

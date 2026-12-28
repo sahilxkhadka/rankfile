@@ -20,7 +20,7 @@ export const Corner = ({ user: u, side, note, change }: { user: Row; side: Side;
   <div className={`corner ${side}`}>
     <Link href={`/dev/${u.country}/${u.login}`}><Face key={u.login} id={u.id} login={u.login} size={92} /><b>{u.login}</b></Link>
     {note && <span>{note}</span>}
-    <Button variant="secondary" size="sm" onClick={() => change(side)} aria-label={`Change ${u.login}`}>Change</Button>
+    <Button variant="secondary" onClick={() => change(side)} aria-label={`Change ${u.login}`}>Change</Button>
   </div>
 );
 

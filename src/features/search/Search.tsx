@@ -78,7 +78,7 @@ function Finder({ input, onClose, onPick }: Omit<Props, 'open'> & { input: React
   return (
     <Command shouldFilter={false} loop label="Search">
       <CommandInput ref={input} value={text} onValueChange={setText} placeholder={onPick ? 'GitHub username' : 'Username or country'} autoCapitalize="none" enterKeyHint="go">
-        <Button variant="ghost" size="sm" onClick={onClose}>Close</Button>
+        <Button variant="ghost" onClick={onClose}>Close</Button>
       </CommandInput>
       <CommandList className="max-md:max-h-none max-md:flex-1">
         {!q && !onPick && group('Recent', recent)}

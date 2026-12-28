@@ -8,7 +8,7 @@ import { Flag } from './Flag';
 export type Option = { value: string; label: string; note?: string; iso?: string };
 export type PickerProps = {
   label: string; value: string; options: Option[]; onChange: (value: string) => void;
-  variant?: 'field' | 'outline'; className?: string;
+  variant?: 'secondary' | 'tab'; className?: string;
   /** What the button says, when it isn't the current choice. */
   text?: string;
 };
@@ -29,7 +29,7 @@ export function Picker(props: PickerProps) {
 
 const chosen = ({ options, value }: PickerProps) => options.find((o) => o.value === value);
 export const labelOf = (props: PickerProps) => chosen(props)?.label ?? '';
-export const look = ({ variant = 'field', className }: PickerProps) => cn(buttonVariants({ variant }), 'min-w-0 gap-2.5 px-4', className);
+export const look = ({ variant = 'secondary', className }: PickerProps) => cn(buttonVariants({ variant }), 'min-w-0', className);
 
 export const Row = ({ option }: { option?: Option }) => (
   <>

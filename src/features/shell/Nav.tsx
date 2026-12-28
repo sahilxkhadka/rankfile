@@ -34,7 +34,7 @@ export function Nav() {
         <nav aria-label="Main">
           {MAIN.map(({ to, label }) => <Link key={to} href={to} {...state(to)}>{label}{lit(to) && <m.i layoutId="here" className="here" />}</Link>)}
         </nav>
-        <Button variant="secondary" size="sm" className="min-w-52 justify-start max-[1080px]:min-w-0 max-[860px]:hidden font-semibold hover:translate-y-0 hover:bg-accent hover:text-accent-foreground hover:shadow-none" onClick={openSearch}><SearchIcon />Search<kbd>/</kbd></Button>
+        <Button variant="secondary" className="min-w-52 justify-start text-muted-foreground max-[1080px]:min-w-0 max-[860px]:hidden" onClick={openSearch}><SearchIcon />Search<kbd>/</kbd></Button>
         <Theme />
       </header>
 

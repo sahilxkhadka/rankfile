@@ -2,9 +2,8 @@ import { SearchIcon } from 'lucide-react';
 import type { Row } from '@pipeline/metrics.mjs';
 import { claudeCommits, claudeShare } from '@pipeline/metrics.mjs';
 import { Scene } from '@/components/Scene';
-import { Board } from '@/features/home/Board';
 import { Graph, type Square } from '@/features/home/Graph';
-import { Quick } from '@/features/home/Quick';
+import { Leaders } from '@/features/home/Leaders';
 import { SearchButton } from '@/features/search/SearchButton';
 import { num } from '@/lib/format';
 import { countries, totals, worldBoard } from '@/server/atlas';
@@ -21,19 +20,16 @@ const SQUARES = { wide: 53 * 7, narrow: 12 * 7 };
 export default function Home() {
   const world = worldBoard('score', SQUARES.wide);
   const places = countries().map(({ slug, name, iso }) => ({ slug, name, iso }));
-  const biggest = [...countries()].sort((a, b) => b.developers - a.developers).slice(0, 5).map((c) => c.slug);
   return (
     <main>
       <StructuredData graph={[{ '@type': 'WebSite', name: 'Wander GitRank', url: at('/'), description: DESCRIPTION, inLanguage: 'en' }, { '@type': 'Dataset', name: 'GitHub developer rankings by country', description: DESCRIPTION, url: at('/'), dateModified: totals().updatedAt, isAccessibleForFree: true, creator: { '@type': 'Organization', name: 'Wander GitRank', url: at('/') } }]} />
       <Scene play="lift" className="stage">
         <div className="pitch">
           <h1 aria-label="Where do you rank on GitHub?"><em><span>Where do you</span></em><em><span>rank on GitHub?</span></em></h1>
-          <p>{num(totals().people)} developers in {places.length} countries. Search for anyone, or start with a country.</p>
-          <div className="search-row"><SearchButton className="finder"><SearchIcon /><span>Username or country</span><b>Search</b></SearchButton></div>
-          <Quick places={places} biggest={biggest} />
+          <p>{num(totals().people)} developers in {places.length} countries, ranked by a year of public work.</p>
+          <SearchButton className="finder"><span><SearchIcon /><span>Username or country</span></span><b>Search</b></SearchButton>
         </div>
-        <h2 className="sr">Top ten</h2>
-        <Board places={places} world={world.slice(0, 10).map((u) => ({ login: u.login, country: u.country!, score: u.score }))} />
+        <Leaders places={places} world={world.slice(0, 10).map(({ login, id, name, country, score, weeks }) => ({ login, id, name, country, score, weeks }))} />
       </Scene>
       <Scene play="commit" className="band coders">
         <div className="lead">
