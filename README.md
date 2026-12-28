@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="src/app/icon.svg" alt="" width="96">
-
-# Rankfile
+<h1><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/logo-dark.svg"><img src="docs/brand/logo-light.svg" alt="Rankfile" height="84"></picture></h1>
 
 **Where do you rank on GitHub?**<br>
 GitHub developers in 150 countries, ranked by how they work.
