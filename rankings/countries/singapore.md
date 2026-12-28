@@ -2,7 +2,7 @@
 
 102 ranked out of 56,591 developers who list Singapore on GitHub. Entry needs about 748 followers. Updated 2026-12-25.
 
-10 of the 11 people checked so far published commits co-authored with Claude in the past year.
+11 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/CMGS"><img src="https://avatars.githubusercontent.com/u/506216?s=48" width="24" height="24" alt=""></a> [CMGS](https://github.com/CMGS) | **896** | 11,244 | 13,655 | 20 | +9% | 68 | 1,074 | 252 <sub>2.9%</sub> | ▁▂▂▃▁▁▄▂▅█▇▃ |
 | 10 | <a href="https://github.com/hyfdev"><img src="https://avatars.githubusercontent.com/u/49502170?s=48" width="24" height="24" alt=""></a> [hyfdev](https://github.com/hyfdev)<br><sub>Yunfei He</sub> | **881** | 4,833 | 4,833 | 61 | -5% | 1,133 | 1,181 | 553 <sub>22.9%</sub> | ▃▃▃▂▁█▇▄▂▂▅▆ |
 | 11 | <a href="https://github.com/BugenZhao"><img src="https://avatars.githubusercontent.com/u/25862682?s=48" width="24" height="24" alt=""></a> [BugenZhao](https://github.com/BugenZhao)<br><sub>Bugen Zhao</sub> | **872** | 3,565 | 16,669 | 26 | +2% | 800 | 756 | unclear | ▁▁▁▂▂▅▄▃▅▆█▄ |
-| 12 | <a href="https://github.com/airingursb"><img src="https://avatars.githubusercontent.com/u/10513408?s=48" width="24" height="24" alt=""></a> [airingursb](https://github.com/airingursb)<br><sub>Airing</sub> | **870** | 3,601 | 8,673 | 95 | +198% | 52 | 1,910 | · | ▁▁▂█▇▄▁▁▂▃█▇ |
+| 12 | <a href="https://github.com/airingursb"><img src="https://avatars.githubusercontent.com/u/10513408?s=48" width="24" height="24" alt=""></a> [airingursb](https://github.com/airingursb)<br><sub>Airing</sub> | **870** | 3,601 | 8,673 | 95 | +198% | 52 | 1,910 | 1,453 <sub>62.6%</sub> | ▁▁▂█▇▄▁▁▂▃█▇ |
 | 13 | <a href="https://github.com/rustdesk"><img src="https://avatars.githubusercontent.com/u/71636191?s=48" width="24" height="24" alt=""></a> [rustdesk](https://github.com/rustdesk)<br><sub>RustDesk</sub> | **869** | 1,034 | 1,034 | 59 | +3% | 55 | 10,465 | · | ▂▂▃▂▂▃▄▅▇▃▅█ |
 | 14 | <a href="https://github.com/cmliu"><img src="https://avatars.githubusercontent.com/u/24787744?s=48" width="24" height="24" alt=""></a> [cmliu](https://github.com/cmliu)<br><sub>CMLiussss</sub> | **865** | 1,440 | 2,653 | 3 | -29% | 0 | 7,453 | · | ▆█▄▆▅▆▄▆▄▃▄▅ |
 | 15 | <a href="https://github.com/doodlewind"><img src="https://avatars.githubusercontent.com/u/7312949?s=48" width="24" height="24" alt=""></a> [doodlewind](https://github.com/doodlewind)<br><sub>Evan &#40;Yifeng&#41; Wang</sub> | **865** | 4,385 | 4,385 | 36 | +10% | 49 | 4,797 | · | ▁▁▁▂▁▄█▇▄██▇ |
@@ -186,10 +186,11 @@
 | 1 | <a href="https://github.com/DIYgod"><img src="https://avatars.githubusercontent.com/u/8266075?s=48" width="24" height="24" alt=""></a> [DIYgod](https://github.com/DIYgod) | **5,033 <sub>57.4%</sub>** | ▂▃▂▂▂▁▁▁▂█▆▇ |
 | 2 | <a href="https://github.com/Brooooooklyn"><img src="https://avatars.githubusercontent.com/u/3468483?s=48" width="24" height="24" alt=""></a> [Brooooooklyn](https://github.com/Brooooooklyn)<br><sub>LongYinan</sub> | **2,166 <sub>56.3%</sub>** | ▂▃▄▅▅▄▄▃▄█▆▆ |
 | 3 | <a href="https://github.com/Vonng"><img src="https://avatars.githubusercontent.com/u/8587410?s=48" width="24" height="24" alt=""></a> [Vonng](https://github.com/Vonng)<br><sub>Feng Ruohang</sub> | **2,145 <sub>11.7%</sub>** | ▂▂▁▂▁▁▂▄█▃▆▄ |
-| 4 | <a href="https://github.com/Boshen"><img src="https://avatars.githubusercontent.com/u/1430279?s=48" width="24" height="24" alt=""></a> [Boshen](https://github.com/Boshen) | **720 <sub>11.2%</sub>** | ▃▅▆▆▄▆█▄▂▄▄▃ |
-| 5 | <a href="https://github.com/hyfdev"><img src="https://avatars.githubusercontent.com/u/49502170?s=48" width="24" height="24" alt=""></a> [hyfdev](https://github.com/hyfdev)<br><sub>Yunfei He</sub> | **553 <sub>22.9%</sub>** | ▃▃▃▂▁█▇▄▂▂▅▆ |
-| 6 | <a href="https://github.com/CMGS"><img src="https://avatars.githubusercontent.com/u/506216?s=48" width="24" height="24" alt=""></a> [CMGS](https://github.com/CMGS) | **252 <sub>2.9%</sub>** | ▁▂▂▃▁▁▄▂▅█▇▃ |
-| 7 | <a href="https://github.com/fengmk2"><img src="https://avatars.githubusercontent.com/u/156269?s=48" width="24" height="24" alt=""></a> [fengmk2](https://github.com/fengmk2)<br><sub>MK &#40;fengmk2&#41;</sub> | **196 <sub>6.9%</sub>** | ▃▂▄▃▃▄▃▃▅▅▅█ |
+| 4 | <a href="https://github.com/airingursb"><img src="https://avatars.githubusercontent.com/u/10513408?s=48" width="24" height="24" alt=""></a> [airingursb](https://github.com/airingursb)<br><sub>Airing</sub> | **1,453 <sub>62.6%</sub>** | ▁▁▂█▇▄▁▁▂▃█▇ |
+| 5 | <a href="https://github.com/Boshen"><img src="https://avatars.githubusercontent.com/u/1430279?s=48" width="24" height="24" alt=""></a> [Boshen](https://github.com/Boshen) | **720 <sub>11.2%</sub>** | ▃▅▆▆▄▆█▄▂▄▄▃ |
+| 6 | <a href="https://github.com/hyfdev"><img src="https://avatars.githubusercontent.com/u/49502170?s=48" width="24" height="24" alt=""></a> [hyfdev](https://github.com/hyfdev)<br><sub>Yunfei He</sub> | **553 <sub>22.9%</sub>** | ▃▃▃▂▁█▇▄▂▂▅▆ |
+| 7 | <a href="https://github.com/CMGS"><img src="https://avatars.githubusercontent.com/u/506216?s=48" width="24" height="24" alt=""></a> [CMGS](https://github.com/CMGS) | **252 <sub>2.9%</sub>** | ▁▂▂▃▁▁▄▂▅█▇▃ |
+| 8 | <a href="https://github.com/fengmk2"><img src="https://avatars.githubusercontent.com/u/156269?s=48" width="24" height="24" alt=""></a> [fengmk2](https://github.com/fengmk2)<br><sub>MK &#40;fengmk2&#41;</sub> | **196 <sub>6.9%</sub>** | ▃▂▄▃▃▄▃▃▅▅▅█ |
 
 </details>
 

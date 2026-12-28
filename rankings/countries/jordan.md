@@ -2,7 +2,7 @@
 
 104 ranked out of 11,416 developers who list Jordan on GitHub. Entry needs about 66 followers. Updated 2026-12-25.
 
-9 of the 11 people checked so far published commits co-authored with Claude in the past year.
+10 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/ezzabuzaid"><img src="https://avatars.githubusercontent.com/u/29958503?s=48" width="24" height="24" alt=""></a> [ezzabuzaid](https://github.com/ezzabuzaid) | **724** | 9,634 | 14,890 | 68 | +10% | 1 | 106 | 3 | ▁▁▁▁▁▁▂▂▂▂▅█ |
 | 10 | <a href="https://github.com/AbdulTheActivePiecer"><img src="https://avatars.githubusercontent.com/u/106555838?s=48" width="24" height="24" alt=""></a> [AbdulTheActivePiecer](https://github.com/AbdulTheActivePiecer)<br><sub>Abdul</sub> | **698** | 996 | 1,915 | 0 | -28% | 101 | 124 | unclear | ▆█▆▅▄▄▂▃▄▂▃▂ |
 | 11 | <a href="https://github.com/VoidReg"><img src="https://avatars.githubusercontent.com/u/141011344?s=48" width="24" height="24" alt=""></a> [VoidReg](https://github.com/VoidReg) | **697** | 1,762 | 5,385 | 6 | +14% | 3 | 70 | 56 <sub>4%</sub> | ▁▁▁▁▁▂▂▅▃▄▅█ |
-| 12 | <a href="https://github.com/IbraheemTuffaha"><img src="https://avatars.githubusercontent.com/u/33587724?s=48" width="24" height="24" alt=""></a> [IbraheemTuffaha](https://github.com/IbraheemTuffaha)<br><sub>Ibraheem Tuffaha</sub> | **694** | 964 | 1,936 | 5 | +236% | 11 | 91 | · | ▂▃▂▂▂▃▁▃▂▇█▄ |
+| 12 | <a href="https://github.com/IbraheemTuffaha"><img src="https://avatars.githubusercontent.com/u/33587724?s=48" width="24" height="24" alt=""></a> [IbraheemTuffaha](https://github.com/IbraheemTuffaha)<br><sub>Ibraheem Tuffaha</sub> | **694** | 964 | 1,936 | 5 | +236% | 11 | 91 | 1 <sub>0.1%</sub> | ▂▃▂▂▂▃▁▃▂▇█▄ |
 | 13 | <a href="https://github.com/darwinz"><img src="https://avatars.githubusercontent.com/u/13704128?s=48" width="24" height="24" alt=""></a> [darwinz](https://github.com/darwinz)<br><sub>Brandon Johnson</sub> | **686** | 490 | 7,719 | 11 | +19% | 11 | 137 | · | ▂▂▁▂▁▄▅▃▅▇█▄ |
 | 14 | <a href="https://github.com/samertall"><img src="https://avatars.githubusercontent.com/u/52387110?s=48" width="24" height="24" alt=""></a> [samertall](https://github.com/samertall)<br><sub>Samer Tallauze</sub> | **672** | 644 | 7,951 | 365+ | +2% | 0 | 76 | · | ▇█▇▇▆█▇▃▃▃▆▄ |
 | 15 | <a href="https://github.com/tatwan"><img src="https://avatars.githubusercontent.com/u/4407286?s=48" width="24" height="24" alt=""></a> [tatwan](https://github.com/tatwan)<br><sub>Tarek Atwan</sub> | **671** | 1,260 | 4,678 | 22 | +8% | 2 | 177 | · | ▂▂▃▂▂▅▃▃▆▃▅█ |
@@ -191,6 +191,7 @@
 | 4 | <a href="https://github.com/jaberjaber23"><img src="https://avatars.githubusercontent.com/u/103749727?s=48" width="24" height="24" alt=""></a> [jaberjaber23](https://github.com/jaberjaber23)<br><sub>Jaber Jaber</sub> | **90 <sub>2.2%</sub>** | ▁▁▁▁▂▂▂▂▂▃██ |
 | 5 | <a href="https://github.com/MohammadShehadeh"><img src="https://avatars.githubusercontent.com/u/60213956?s=48" width="24" height="24" alt=""></a> [MohammadShehadeh](https://github.com/MohammadShehadeh)<br><sub>Mohammad Shehadeh</sub> | **75 <sub>20.9%</sub>** | ▂▃▂▃▆▆▄▄▄▂▆█ |
 | 6 | <a href="https://github.com/VoidReg"><img src="https://avatars.githubusercontent.com/u/141011344?s=48" width="24" height="24" alt=""></a> [VoidReg](https://github.com/VoidReg) | **56 <sub>4%</sub>** | ▁▁▁▁▁▂▂▅▃▄▅█ |
+| 7 | <a href="https://github.com/IbraheemTuffaha"><img src="https://avatars.githubusercontent.com/u/33587724?s=48" width="24" height="24" alt=""></a> [IbraheemTuffaha](https://github.com/IbraheemTuffaha)<br><sub>Ibraheem Tuffaha</sub> | **1 <sub>0.1%</sub>** | ▂▃▂▂▂▃▁▃▂▇█▄ |
 
 </details>
 

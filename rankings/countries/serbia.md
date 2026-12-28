@@ -2,7 +2,7 @@
 
 100 ranked out of 26,110 developers who list Serbia on GitHub. Entry needs about 139 followers. Updated 2026-12-25.
 
-6 of the 11 people checked so far published commits co-authored with Claude in the past year.
+6 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/mekanix"><img src="https://avatars.githubusercontent.com/u/610855?s=48" width="24" height="24" alt=""></a> [mekanix](https://github.com/mekanix)<br><sub>Goran Mekić</sub> | **772** | 2,024 | 2,024 | 25 | +4% | 1 | 140 | 145 <sub>5.5%</sub> | ▁▁▂▃▂▃▆▇▇▇█▆ |
 | 10 | <a href="https://github.com/fiftin"><img src="https://avatars.githubusercontent.com/u/914224?s=48" width="24" height="24" alt=""></a> [fiftin](https://github.com/fiftin)<br><sub>Denis Gukov</sub> | **767** | 2,105 | 2,105 | 2 | +41% | 15 | 185 | 82 <sub>1.9%</sub> | ▂▄▃▅▃▇▅▂▇▆█▄ |
 | 11 | <a href="https://github.com/zlatnaspirala"><img src="https://avatars.githubusercontent.com/u/3426783?s=48" width="24" height="24" alt=""></a> [zlatnaspirala](https://github.com/zlatnaspirala)<br><sub>Nikola</sub> | **764** | 3,338 | 3,338 | 53 | +155% | 0 | 171 | 0 | ▂▂▂▂▂▂▁▁▂▂▄█ |
-| 12 | <a href="https://github.com/savely-krasovsky"><img src="https://avatars.githubusercontent.com/u/5345489?s=48" width="24" height="24" alt=""></a> [savely-krasovsky](https://github.com/savely-krasovsky)<br><sub>Savely Krasovsky</sub> | **752** | 3,190 | 3,407 | 13 | -27% | 2 | 162 | · | ▁▁▁▁▂▂▃▂▂▁▂█ |
+| 12 | <a href="https://github.com/savely-krasovsky"><img src="https://avatars.githubusercontent.com/u/5345489?s=48" width="24" height="24" alt=""></a> [savely-krasovsky](https://github.com/savely-krasovsky)<br><sub>Savely Krasovsky</sub> | **752** | 3,190 | 3,407 | 13 | -27% | 2 | 162 | 0 | ▁▁▁▁▂▂▃▂▂▁▂█ |
 | 13 | <a href="https://github.com/majkinetor"><img src="https://avatars.githubusercontent.com/u/85767?s=48" width="24" height="24" alt=""></a> [majkinetor](https://github.com/majkinetor)<br><sub>Miodrag Milić</sub> | **749** | 2,676 | 2,752 | 1 | +227% | 0 | 185 | · | ▁▁▁▁▁▃▂▁▁▄█▂ |
 | 14 | <a href="https://github.com/Paget96"><img src="https://avatars.githubusercontent.com/u/10515077?s=48" width="24" height="24" alt=""></a> [Paget96](https://github.com/Paget96)<br><sub>Danijel Markov</sub> | **735** | 1,396 | 11,945 | 12 | +3% | 5 | 155 | · | ▁▁▁▂▁▂▂▂▂▁▅█ |
 | 15 | <a href="https://github.com/rakita"><img src="https://avatars.githubusercontent.com/u/13179220?s=48" width="24" height="24" alt=""></a> [rakita](https://github.com/rakita) | **734** | 1,013 | 1,013 | 0 | -38% | 283 | 418 | · | ▇███▅▆▅▅▆▃▄▂ |

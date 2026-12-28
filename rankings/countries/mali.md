@@ -2,7 +2,7 @@
 
 96 ranked out of 823 developers who list Mali on GitHub. Entry needs about 6 followers. Updated 2026-12-25.
 
-5 of the 11 people checked so far published commits co-authored with Claude in the past year.
+6 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/AbduRahmanS"><img src="https://avatars.githubusercontent.com/u/45968972?s=48" width="24" height="24" alt=""></a> [AbduRahmanS](https://github.com/AbduRahmanS)<br><sub>Abdrahamane Sarambounou</sub> | **506** | 29 | 1,941 | 1 | -19% | 0 | 8 | 0 | ▄█▅█▄▅▄▄▇▅▅▂ |
 | 10 | <a href="https://github.com/ibrahimasamake"><img src="https://avatars.githubusercontent.com/u/115491419?s=48" width="24" height="24" alt=""></a> [ibrahimasamake](https://github.com/ibrahimasamake)<br><sub>Ibrahima Samake</sub> | **503** | 233 | 5,520 | 7 | +224% | 0 | 8 | 100 <sub>60.6%</sub> | ▁▁▃▂▂▁▂▂▁█▅▅ |
 | 11 | <a href="https://github.com/mandjou-dama"><img src="https://avatars.githubusercontent.com/u/79732869?s=48" width="24" height="24" alt=""></a> [mandjou-dama](https://github.com/mandjou-dama)<br><sub>Mandjou Dama</sub> | **501** | 175 | 2,194 | 3 | +270% | 0 | 9 | 8 <sub>5%</sub> | ▂▁▂▂▂▂▁▂▃▅█▄ |
-| 12 | <a href="https://github.com/kdiawara96"><img src="https://avatars.githubusercontent.com/u/101529749?s=48" width="24" height="24" alt=""></a> [kdiawara96](https://github.com/kdiawara96)<br><sub>Karim Diawara</sub> | **497** | 86 | 2,950 | 2 | -56% | 0 | 33 | · | ▃▃▂▇▇▃█▇█▂▄▃ |
+| 12 | <a href="https://github.com/kdiawara96"><img src="https://avatars.githubusercontent.com/u/101529749?s=48" width="24" height="24" alt=""></a> [kdiawara96](https://github.com/kdiawara96)<br><sub>Karim Diawara</sub> | **497** | 86 | 2,950 | 2 | -56% | 0 | 33 | 18 <sub>21.4%</sub> | ▃▃▂▇▇▃█▇█▂▄▃ |
 | 13 | <a href="https://github.com/Dayifour"><img src="https://avatars.githubusercontent.com/u/123929396?s=48" width="24" height="24" alt=""></a> [Dayifour](https://github.com/Dayifour)<br><sub>Sékou Dayifourou KEITA</sub> | **489** | 316 | 714 | 0 | +67% | 2 | 31 | · | ▃▄▅▃▂▃▂▂▅█▂▃ |
 | 14 | <a href="https://github.com/THIOYE97"><img src="https://avatars.githubusercontent.com/u/140411803?s=48" width="24" height="24" alt=""></a> [THIOYE97](https://github.com/THIOYE97)<br><sub>Thy</sub> | **479** | 315 | 2,665 | 0 | +52% | 0 | 31 | · | ▁▁▂▂▂▃▂▃▃▄█▂ |
 | 15 | <a href="https://github.com/flyBoy667"><img src="https://avatars.githubusercontent.com/u/172265230?s=48" width="24" height="24" alt=""></a> [flyBoy667](https://github.com/flyBoy667)<br><sub>Salifou Dembélé</sub> | **456** | 12 | 6,352 | 0 | -38% | 0 | 10 | · | ▃▃▂▂▃█▅▃▂▂▂▁ |
@@ -180,8 +180,9 @@
 | 1 | <a href="https://github.com/Dioman-Keita"><img src="https://avatars.githubusercontent.com/u/179656446?s=48" width="24" height="24" alt=""></a> [Dioman-Keita](https://github.com/Dioman-Keita)<br><sub>Dioman Keïta</sub> | **231 <sub>18.2%</sub>** | ▃▅▄▂▅█▄▃▂▃▄▃ |
 | 2 | <a href="https://github.com/MFOF7310"><img src="https://avatars.githubusercontent.com/u/177466279?s=48" width="24" height="24" alt=""></a> [MFOF7310](https://github.com/MFOF7310)<br><sub>MFOFANA</sub> | **136 <sub>3.2%</sub>** | ▁▁▅▇▂█▆▄▅▃▂▂ |
 | 3 | <a href="https://github.com/ibrahimasamake"><img src="https://avatars.githubusercontent.com/u/115491419?s=48" width="24" height="24" alt=""></a> [ibrahimasamake](https://github.com/ibrahimasamake)<br><sub>Ibrahima Samake</sub> | **100 <sub>60.6%</sub>** | ▁▁▃▂▂▁▂▂▁█▅▅ |
-| 4 | <a href="https://github.com/mandjou-dama"><img src="https://avatars.githubusercontent.com/u/79732869?s=48" width="24" height="24" alt=""></a> [mandjou-dama](https://github.com/mandjou-dama)<br><sub>Mandjou Dama</sub> | **8 <sub>5%</sub>** | ▂▁▂▂▂▂▁▂▃▅█▄ |
-| 5 | <a href="https://github.com/Ifiboys"><img src="https://avatars.githubusercontent.com/u/148552025?s=48" width="24" height="24" alt=""></a> [Ifiboys](https://github.com/Ifiboys)<br><sub>Ephraim D Oladokun</sub> | **2 <sub>3.6%</sub>** | ▁▃▃▃▂▅▃▃▃▃▆█ |
+| 4 | <a href="https://github.com/kdiawara96"><img src="https://avatars.githubusercontent.com/u/101529749?s=48" width="24" height="24" alt=""></a> [kdiawara96](https://github.com/kdiawara96)<br><sub>Karim Diawara</sub> | **18 <sub>21.4%</sub>** | ▃▃▂▇▇▃█▇█▂▄▃ |
+| 5 | <a href="https://github.com/mandjou-dama"><img src="https://avatars.githubusercontent.com/u/79732869?s=48" width="24" height="24" alt=""></a> [mandjou-dama](https://github.com/mandjou-dama)<br><sub>Mandjou Dama</sub> | **8 <sub>5%</sub>** | ▂▁▂▂▂▂▁▂▃▅█▄ |
+| 6 | <a href="https://github.com/Ifiboys"><img src="https://avatars.githubusercontent.com/u/148552025?s=48" width="24" height="24" alt=""></a> [Ifiboys](https://github.com/Ifiboys)<br><sub>Ephraim D Oladokun</sub> | **2 <sub>3.6%</sub>** | ▁▃▃▃▂▅▃▃▃▃▆█ |
 
 </details>
 

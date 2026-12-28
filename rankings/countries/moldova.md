@@ -2,7 +2,7 @@
 
 102 ranked out of 4,500 developers who list Moldova on GitHub. Entry needs about 29 followers. Updated 2026-12-25.
 
-7 of the 11 people checked so far published commits co-authored with Claude in the past year.
+7 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/sighook"><img src="https://avatars.githubusercontent.com/u/1980640?s=48" width="24" height="24" alt=""></a> [sighook](https://github.com/sighook)<br><sub>Alex Savca</sub> | **700** | 4,084 | 4,084 | 0 | -48% | 0 | 209 | 0 | ▂▂▂▂▂▁▄█▄▃▂▁ |
 | 10 | <a href="https://github.com/evgheni7"><img src="https://avatars.githubusercontent.com/u/810573?s=48" width="24" height="24" alt=""></a> [evgheni7](https://github.com/evgheni7)<br><sub>Evgheni</sub> | **696** | 688 | 3,734 | 0 | -5% | 41 | 42 | 0 | ▃▃▄▄▆▅▅▅█▇▆▃ |
 | 11 | <a href="https://github.com/awps"><img src="https://avatars.githubusercontent.com/u/1436534?s=48" width="24" height="24" alt=""></a> [awps](https://github.com/awps)<br><sub>Andrei Surdu</sub> | **674** | 286 | 11,302 | 5 | -2% | 0 | 55 | 15 <sub>6.8%</sub> | ▂▂▂▃▂▂▂▃▃█▅▂ |
-| 12 | <a href="https://github.com/maximmasiutin"><img src="https://avatars.githubusercontent.com/u/25011752?s=48" width="24" height="24" alt=""></a> [maximmasiutin](https://github.com/maximmasiutin)<br><sub>Maxim Masiutin</sub> | **661** | 1,294 | 1,297 | 0 | -38% | 1 | 64 | · | ▂▂▄▆▃▁▁█▂▃▁▁ |
+| 12 | <a href="https://github.com/maximmasiutin"><img src="https://avatars.githubusercontent.com/u/25011752?s=48" width="24" height="24" alt=""></a> [maximmasiutin](https://github.com/maximmasiutin)<br><sub>Maxim Masiutin</sub> | **661** | 1,294 | 1,297 | 0 | -38% | 1 | 64 | 0 | ▂▂▄▆▃▁▁█▂▃▁▁ |
 | 13 | <a href="https://github.com/nickmessing"><img src="https://avatars.githubusercontent.com/u/1633826?s=48" width="24" height="24" alt=""></a> [nickmessing](https://github.com/nickmessing)<br><sub>Nick Messing</sub> | **661** | 126 | 18,528 | 77 | +50% | 5 | 346 | · | ▁▁▁▁▁▁▁▁▁▁▇█ |
 | 14 | <a href="https://github.com/evisoft"><img src="https://avatars.githubusercontent.com/u/664064?s=48" width="24" height="24" alt=""></a> [evisoft](https://github.com/evisoft)<br><sub>Vitalie Esanu</sub> | **638** | 492 | 20,136 | 9 | -3% | 0 | 61 | · | ▁▄▄▅▇█▄▂▆▆▂▃ |
 | 15 | <a href="https://github.com/moonlydays"><img src="https://avatars.githubusercontent.com/u/32462579?s=48" width="24" height="24" alt=""></a> [moonlydays](https://github.com/moonlydays)<br><sub>Daniil Basiuc-Brinzei</sub> | **637** | 280 | 2,186 | 19 | +88% | 1 | 39 | · | ▂▂▂▂▁▂▂▂▃▂▅█ |

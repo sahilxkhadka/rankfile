@@ -2,7 +2,7 @@
 
 98 ranked out of 4,975 developers who list Syria on GitHub. Entry needs about 24 followers. Updated 2026-12-25.
 
-2 of the 11 people checked so far published commits co-authored with Claude in the past year.
+3 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/Eng-Hasan-Hajjar"><img src="https://avatars.githubusercontent.com/u/110938732?s=48" width="24" height="24" alt=""></a> [Eng-Hasan-Hajjar](https://github.com/Eng-Hasan-Hajjar)<br><sub>Eng Hasan Hajjar</sub> | **593** | 692 | 692 | 4 | +17% | 1 | 123 | 0 | ▁▃▂▅▄▆▅▅▇█▅▅ |
 | 10 | <a href="https://github.com/moh-bash"><img src="https://avatars.githubusercontent.com/u/218136962?s=48" width="24" height="24" alt=""></a> [moh-bash](https://github.com/moh-bash)<br><sub>Mohamad Bashir</sub> | **559** | 548 | 553 | 5 | +69% | 3 | 64 | 0 | ▁▃▃▃▂▂▃▃▄▇▃█ |
 | 11 | <a href="https://github.com/muhammedelsami"><img src="https://avatars.githubusercontent.com/u/69201829?s=48" width="24" height="24" alt=""></a> [muhammedelsami](https://github.com/muhammedelsami)<br><sub>Muhammed Elşami</sub> | **535** | 134 | 2,357 | 1 | +34% | 0 | 102 | 0 | ▂▅▅█▆▅▃▄▇▆▇▂ |
-| 12 | <a href="https://github.com/z44d"><img src="https://avatars.githubusercontent.com/u/162994967?s=48" width="24" height="24" alt=""></a> [z44d](https://github.com/z44d)<br><sub>Za¡d</sub> | **506** | 468 | 881 | 0 | +225% | 0 | 53 | · | ▆▃▄▄▁▃▁▁▃█▄▃ |
+| 12 | <a href="https://github.com/z44d"><img src="https://avatars.githubusercontent.com/u/162994967?s=48" width="24" height="24" alt=""></a> [z44d](https://github.com/z44d)<br><sub>Za¡d</sub> | **506** | 468 | 881 | 0 | +225% | 0 | 53 | 2 <sub>0.5%</sub> | ▆▃▄▄▁▃▁▁▃█▄▃ |
 | 13 | <a href="https://github.com/eymeen"><img src="https://avatars.githubusercontent.com/u/30838534?s=48" width="24" height="24" alt=""></a> [eymeen](https://github.com/eymeen)<br><sub>Ayman Eid</sub> | **459** | 71 | 1,745 | 0 | -69% | 0 | 43 | · | ▄▃▂▄▇██▂▄▂▂▁ |
 | 14 | <a href="https://github.com/DMouayad"><img src="https://avatars.githubusercontent.com/u/82384138?s=48" width="24" height="24" alt=""></a> [DMouayad](https://github.com/DMouayad)<br><sub>Mouayad Alhamwi</sub> | **452** | 330 | 330 | 3 | +23% | 3 | 43 | · | ▅█▆▂▁▁▁▁▂▂▁▄ |
 | 15 | <a href="https://github.com/SedrAlex"><img src="https://avatars.githubusercontent.com/u/145951659?s=48" width="24" height="24" alt=""></a> [SedrAlex](https://github.com/SedrAlex)<br><sub>Sedra Mhanna</sub> | **450** | 239 | 278 | 1 | -58% | 0 | 321 | · | ▁▂▂▃▃█▁▃▂▁▁▁ |
@@ -181,6 +181,7 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/abdnh"><img src="https://avatars.githubusercontent.com/u/41397710?s=48" width="24" height="24" alt=""></a> [abdnh](https://github.com/abdnh)<br><sub>Abdo</sub> | **10 <sub>0.3%</sub>** | ▅▅▂▄▆▇▄▆▇▆█▃ |
 | 2 | <a href="https://github.com/amurru"><img src="https://avatars.githubusercontent.com/u/680105?s=48" width="24" height="24" alt=""></a> [amurru](https://github.com/amurru)<br><sub>Ammar Zerouk</sub> | **5 <sub>0.5%</sub>** | ▁▄▃▄▄▅▆▃▅▆▅█ |
+| 3 | <a href="https://github.com/z44d"><img src="https://avatars.githubusercontent.com/u/162994967?s=48" width="24" height="24" alt=""></a> [z44d](https://github.com/z44d)<br><sub>Za¡d</sub> | **2 <sub>0.5%</sub>** | ▆▃▄▄▁▃▁▁▃█▄▃ |
 
 </details>
 

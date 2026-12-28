@@ -2,7 +2,7 @@
 
 99 ranked out of 7,864 developers who list Myanmar on GitHub. Entry needs about 59 followers. Updated 2026-12-25.
 
-7 of the 11 people checked so far published commits co-authored with Claude in the past year.
+7 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/ROM-robotics"><img src="https://avatars.githubusercontent.com/u/26279204?s=48" width="24" height="24" alt=""></a> [ROM-robotics](https://github.com/ROM-robotics)<br><sub>ROM Robotics</sub> | **634** | 675 | 2,271 | 21 | +360% | 2 | 154 | 0 | ▅▄▃▆▂▅▂▁▂▄█▄ |
 | 10 | <a href="https://github.com/PyaeSoneAungRgn"><img src="https://avatars.githubusercontent.com/u/44226349?s=48" width="24" height="24" alt=""></a> [PyaeSoneAungRgn](https://github.com/PyaeSoneAungRgn)<br><sub>Pyae Sone Aung</sub> | **633** | 157 | 3,887 | 9 | -15% | 6 | 89 | 32 <sub>23.2%</sub> | ▄▅▆▄▄█▆▅▄▃▆▅ |
 | 11 | <a href="https://github.com/Hein-HtetSan"><img src="https://avatars.githubusercontent.com/u/99192842?s=48" width="24" height="24" alt=""></a> [Hein-HtetSan](https://github.com/Hein-HtetSan)<br><sub>dev&#64;hnhts</sub> | **604** | 130 | 3,611 | 1 | -8% | 0 | 200 | 2 <sub>1.9%</sub> | ▃█▄▇▄▆▄▃▃▄▅▂ |
-| 12 | <a href="https://github.com/myat-kyaw-thu"><img src="https://avatars.githubusercontent.com/u/149857208?s=48" width="24" height="24" alt=""></a> [myat-kyaw-thu](https://github.com/myat-kyaw-thu)<br><sub>Myat Kyaw Thu</sub> | **568** | 666 | 2,613 | 1 | +15% | 0 | 72 | · | ▅▃▃█▇▃▂▂▂▂▄▁ |
+| 12 | <a href="https://github.com/myat-kyaw-thu"><img src="https://avatars.githubusercontent.com/u/149857208?s=48" width="24" height="24" alt=""></a> [myat-kyaw-thu](https://github.com/myat-kyaw-thu)<br><sub>Myat Kyaw Thu</sub> | **568** | 666 | 2,613 | 1 | +15% | 0 | 72 | 0 | ▅▃▃█▇▃▂▂▂▂▄▁ |
 | 13 | <a href="https://github.com/lwinmoepaing"><img src="https://avatars.githubusercontent.com/u/49163775?s=48" width="24" height="24" alt=""></a> [lwinmoepaing](https://github.com/lwinmoepaing)<br><sub>Lwin Moe Paing</sub> | **561** | 150 | 4,208 | 8 | +938% | 34 | 693 | · | ▁▁▂▁▁▁▁▁▁▂██ |
 | 14 | <a href="https://github.com/HyatMyat4"><img src="https://avatars.githubusercontent.com/u/111511055?s=48" width="24" height="24" alt=""></a> [HyatMyat4](https://github.com/HyatMyat4)<br><sub>Mr.HtetMyat</sub> | **547** | 86 | 4,384 | 0 | -5% | 0 | 91 | · | ▂▃▃▃██▅▅▆▅▅▄ |
 | 15 | <a href="https://github.com/IndieCoderMM"><img src="https://avatars.githubusercontent.com/u/72640048?s=48" width="24" height="24" alt=""></a> [IndieCoderMM](https://github.com/IndieCoderMM)<br><sub>Hein Thant</sub> | **544** | 72 | 830 | 4 | +20% | 0 | 111 | · | ▇▇▂▄▄▃▄▄█▆█▆ |

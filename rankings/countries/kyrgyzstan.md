@@ -2,7 +2,7 @@
 
 100 ranked out of 4,757 developers who list Kyrgyzstan on GitHub. Entry needs about 38 followers. Updated 2026-12-25.
 
-8 of the 11 people checked so far published commits co-authored with Claude in the past year.
+8 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/dontsovcmc"><img src="https://avatars.githubusercontent.com/u/6192152?s=48" width="24" height="24" alt=""></a> [dontsovcmc](https://github.com/dontsovcmc)<br><sub>Evgeny Dontsov</sub> | **662** | 1,884 | 1,884 | 0 | +93% | 0 | 72 | 927 <sub>65.5%</sub> | ▁▁▁▃▃▁▁▂█▂▅▅ |
 | 10 | <a href="https://github.com/cengiz-pz"><img src="https://avatars.githubusercontent.com/u/112892340?s=48" width="24" height="24" alt=""></a> [cengiz-pz](https://github.com/cengiz-pz)<br><sub>Cengiz</sub> | **637** | 1,068 | 1,068 | 7 | +107% | 26 | 59 | 0 | ▂▃▃▄▂▂▁▁▁▁▂█ |
 | 11 | <a href="https://github.com/jumasheff"><img src="https://avatars.githubusercontent.com/u/3319967?s=48" width="24" height="24" alt=""></a> [jumasheff](https://github.com/jumasheff)<br><sub>murat</sub> | **608** | 137 | 4,122 | 6 | +70% | 0 | 71 | 65 <sub>71.4%</sub> | ▃▆▇▄▃▃▃▂▂▄█▆ |
-| 12 | <a href="https://github.com/zoxon"><img src="https://avatars.githubusercontent.com/u/3866196?s=48" width="24" height="24" alt=""></a> [zoxon](https://github.com/zoxon)<br><sub>Zoxon</sub> | **587** | 194 | 5,597 | 8 | +12% | 0 | 78 | · | ▁▂▂▂▃▃▃▂▂▂█▄ |
+| 12 | <a href="https://github.com/zoxon"><img src="https://avatars.githubusercontent.com/u/3866196?s=48" width="24" height="24" alt=""></a> [zoxon](https://github.com/zoxon)<br><sub>Zoxon</sub> | **587** | 194 | 5,597 | 8 | +12% | 0 | 78 | 0 | ▁▂▂▂▃▃▃▂▂▂█▄ |
 | 13 | <a href="https://github.com/Eldar2021"><img src="https://avatars.githubusercontent.com/u/76556278?s=48" width="24" height="24" alt=""></a> [Eldar2021](https://github.com/Eldar2021)<br><sub>Eldiiar Almazbek</sub> | **576** | 1,177 | 1,368 | 0 | -47% | 19 | 80 | · | ▃▄▂▃█▂▁▁▃▁▁▂ |
 | 14 | <a href="https://github.com/soffokl"><img src="https://avatars.githubusercontent.com/u/8612618?s=48" width="24" height="24" alt=""></a> [soffokl](https://github.com/soffokl)<br><sub>Dmitry Shihovtsev</sub> | **546** | 305 | 1,944 | 5 | +180% | 37 | 50 | · | ▁▂▁▂▁▂▂▂▂▃▄█ |
 | 15 | <a href="https://github.com/songhee24"><img src="https://avatars.githubusercontent.com/u/44497623?s=48" width="24" height="24" alt=""></a> [songhee24](https://github.com/songhee24)<br><sub>Azamat</sub> | **543** | 216 | 14,078 | 88 | +44% | 0 | 132 | · | ▁▁▁▁▁▁▂▁▁▂▆█ |

@@ -2,7 +2,7 @@
 
 100 ranked out of 2,977 developers who list Mozambique on GitHub. Entry needs about 30 followers. Updated 2026-12-25.
 
-3 of the 11 people checked so far published commits co-authored with Claude in the past year.
+4 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/KevenGoncalves"><img src="https://avatars.githubusercontent.com/u/80492657?s=48" width="24" height="24" alt=""></a> [KevenGoncalves](https://github.com/KevenGoncalves)<br><sub>Keven Gonçalves</sub> | **558** | 426 | 1,113 | 0 | +152% | 2 | 31 | 0 | ▂▃▃▂▁▃▃▂▄▆█▅ |
 | 10 | <a href="https://github.com/vybraan"><img src="https://avatars.githubusercontent.com/u/74556942?s=48" width="24" height="24" alt=""></a> [vybraan](https://github.com/vybraan)<br><sub>Ailton Baúque</sub> | **553** | 195 | 1,120 | 0 | +64% | 16 | 68 | 0 | ▂▄▅▅▄▄▄▂▃▅█▄ |
 | 11 | <a href="https://github.com/JoneBulande"><img src="https://avatars.githubusercontent.com/u/40224762?s=48" width="24" height="24" alt=""></a> [JoneBulande](https://github.com/JoneBulande)<br><sub>Jone </sub> | **518** | 42 | 6,710 | 232 | 0% | 0 | 448 | 8 <sub>21.6%</sub> | ▁▁▁▁▂▇▆▆▇▅█▅ |
-| 12 | <a href="https://github.com/Antonio-Sitoe"><img src="https://avatars.githubusercontent.com/u/72309855?s=48" width="24" height="24" alt=""></a> [Antonio-Sitoe](https://github.com/Antonio-Sitoe)<br><sub>Antonio Sitoe</sub> | **511** | 459 | 783 | 0 | +90% | 0 | 92 | · | ▄▅██▅█▃▂▃▄▇▄ |
+| 12 | <a href="https://github.com/Antonio-Sitoe"><img src="https://avatars.githubusercontent.com/u/72309855?s=48" width="24" height="24" alt=""></a> [Antonio-Sitoe](https://github.com/Antonio-Sitoe)<br><sub>Antonio Sitoe</sub> | **511** | 459 | 783 | 0 | +90% | 0 | 92 | 56 <sub>12.7%</sub> | ▄▅██▅█▃▂▃▄▇▄ |
 | 13 | <a href="https://github.com/Edsonjorgef1"><img src="https://avatars.githubusercontent.com/u/22245869?s=48" width="24" height="24" alt=""></a> [Edsonjorgef1](https://github.com/Edsonjorgef1)<br><sub>Edson Jorge Francisco</sub> | **509** | 99 | 3,678 | 1 | +70% | 0 | 35 | · | ▂▄█▅▂▂▂▂██▄▆ |
 | 14 | <a href="https://github.com/arnaldo-tomo"><img src="https://avatars.githubusercontent.com/u/73796385?s=48" width="24" height="24" alt=""></a> [arnaldo-tomo](https://github.com/arnaldo-tomo)<br><sub>Arnaldo tomo</sub> | **504** | 175 | 11,739 | 0 | -0% | 0 | 196 | · | ▂▅▃█▅▇▃▅▃▅▄▄ |
 | 15 | <a href="https://github.com/IvanBila"><img src="https://avatars.githubusercontent.com/u/13482373?s=48" width="24" height="24" alt=""></a> [IvanBila](https://github.com/IvanBila)<br><sub>Connoisseur</sub> | **497** | 10 | 4,018 | 2 | +90% | 0 | 135 | · | ▂▂▂▂▁▁▂▂▃▅█▂ |
@@ -183,7 +183,8 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/gmahota"><img src="https://avatars.githubusercontent.com/u/5019560?s=48" width="24" height="24" alt=""></a> [gmahota](https://github.com/gmahota)<br><sub>Guimaraes Mahota Jr.</sub> | **105 <sub>51.7%</sub>** | ▂▁▂▃▂▅▃▃▄▁█▄ |
 | 2 | <a href="https://github.com/rnrnshn"><img src="https://avatars.githubusercontent.com/u/26844915?s=48" width="24" height="24" alt=""></a> [rnrnshn](https://github.com/rnrnshn)<br><sub>rurushu</sub> | **74 <sub>12.2%</sub>** | ▄▆▃▃▅█▅▂▂▂▂▂ |
-| 3 | <a href="https://github.com/JoneBulande"><img src="https://avatars.githubusercontent.com/u/40224762?s=48" width="24" height="24" alt=""></a> [JoneBulande](https://github.com/JoneBulande)<br><sub>Jone </sub> | **8 <sub>21.6%</sub>** | ▁▁▁▁▂▇▆▆▇▅█▅ |
+| 3 | <a href="https://github.com/Antonio-Sitoe"><img src="https://avatars.githubusercontent.com/u/72309855?s=48" width="24" height="24" alt=""></a> [Antonio-Sitoe](https://github.com/Antonio-Sitoe)<br><sub>Antonio Sitoe</sub> | **56 <sub>12.7%</sub>** | ▄▅██▅█▃▂▃▄▇▄ |
+| 4 | <a href="https://github.com/JoneBulande"><img src="https://avatars.githubusercontent.com/u/40224762?s=48" width="24" height="24" alt=""></a> [JoneBulande](https://github.com/JoneBulande)<br><sub>Jone </sub> | **8 <sub>21.6%</sub>** | ▁▁▁▁▂▇▆▆▇▅█▅ |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 98 ranked out of 720 developers who list Laos on GitHub. Entry needs about 5 followers. Updated 2026-12-25.
 
-8 of the 11 people checked so far published commits co-authored with Claude in the past year.
+8 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/BounkhongDev"><img src="https://avatars.githubusercontent.com/u/55630182?s=48" width="24" height="24" alt=""></a> [BounkhongDev](https://github.com/BounkhongDev) | **452** | 20 | 1,808 | 4 | -22% | 1 | 6 | 9 <sub>56.3%</sub> | ▂▄▄▄▅█▇▃▂▅▄▃ |
 | 10 | <a href="https://github.com/dhecaptain"><img src="https://avatars.githubusercontent.com/u/133240337?s=48" width="24" height="24" alt=""></a> [dhecaptain](https://github.com/dhecaptain)<br><sub>David Wambua</sub> | **441** | 481 | 481 | 0 | +83% | 8 | 22 | 77 <sub>21.5%</sub> | ▁▁▁▂▂▁▁▁█▃▂▃ |
 | 11 | <a href="https://github.com/barluscuda"><img src="https://avatars.githubusercontent.com/u/146638751?s=48" width="24" height="24" alt=""></a> [barluscuda](https://github.com/barluscuda)<br><sub>BarlusCuda</sub> | **415** | 322 | 609 | 1 | -24% | 0 | 27 | 8 <sub>2.8%</sub> | ▁▁▂█▆▅▁▁▆▄▁▁ |
-| 12 | <a href="https://github.com/Bee777"><img src="https://avatars.githubusercontent.com/u/25630823?s=48" width="24" height="24" alt=""></a> [Bee777](https://github.com/Bee777)<br><sub>Bee</sub> | **390** | 2 | 7,620 | 26 | -3% | 0 | 8 | · | ▁▂▂▂▂▃▄█▃▃▅▆ |
+| 12 | <a href="https://github.com/Bee777"><img src="https://avatars.githubusercontent.com/u/25630823?s=48" width="24" height="24" alt=""></a> [Bee777](https://github.com/Bee777)<br><sub>Bee</sub> | **390** | 2 | 7,620 | 26 | -3% | 0 | 8 | 0 | ▁▂▂▂▂▃▄█▃▃▅▆ |
 | 13 | <a href="https://github.com/tinbotu"><img src="https://avatars.githubusercontent.com/u/666730?s=48" width="24" height="24" alt=""></a> [tinbotu](https://github.com/tinbotu)<br><sub>Akira KUMAGAI</sub> | **363** | 19 | 966 | 1 | +150% | 0 | 27 | · | ▃▆▄▂█▇▂▁▄▅█▂ |
 | 14 | <a href="https://github.com/med1213"><img src="https://avatars.githubusercontent.com/u/68408358?s=48" width="24" height="24" alt=""></a> [med1213](https://github.com/med1213)<br><sub>Med</sub> | **349** | 118 | 561 | 1 | 0% | 0 | 7 | · | ▄▅▂▄▄▆▄▆█▄▄▅ |
 | 15 | <a href="https://github.com/Dan16ssd"><img src="https://avatars.githubusercontent.com/u/91204027?s=48" width="24" height="24" alt=""></a> [Dan16ssd](https://github.com/Dan16ssd)<br><sub>Sinthanavanh Sinsamphanh</sub> | **346** | 429 | 429 | 0 | +171% | 0 | 35 | · | ▁▁▁▁▁▇▃▁▁▂█▄ |

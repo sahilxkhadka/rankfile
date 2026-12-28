@@ -2,7 +2,7 @@
 
 104 ranked out of 7,069 developers who list Slovenia on GitHub. Entry needs about 66 followers. Updated 2026-12-25.
 
-9 of the 11 people checked so far published commits co-authored with Claude in the past year.
+9 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/itechdom"><img src="https://avatars.githubusercontent.com/u/12499719?s=48" width="24" height="24" alt=""></a> [itechdom](https://github.com/itechdom)<br><sub>Osama Alghanmi</sub> | **771** | 9,881 | 32,711 | 29 | +7% | 6 | 189 | 6,781 <sub>79.4%</sub> | ▃█▃▃▂▄▃▁▂▂▄▅ |
 | 10 | <a href="https://github.com/KlemenDEV"><img src="https://avatars.githubusercontent.com/u/16374228?s=48" width="24" height="24" alt=""></a> [KlemenDEV](https://github.com/KlemenDEV)<br><sub>Klemen</sub> | **759** | 1,673 | 2,377 | 2 | -0% | 310 | 69 | 0 | ▃▄▃▅▄▆▄▄█▅▄▄ |
 | 11 | <a href="https://github.com/matejdro"><img src="https://avatars.githubusercontent.com/u/507922?s=48" width="24" height="24" alt=""></a> [matejdro](https://github.com/matejdro)<br><sub>Matej Drobnič</sub> | **749** | 2,881 | 2,881 | 2 | -12% | 26 | 87 | 0 | ▄██▅▅▅▄▃▅▂▄▃ |
-| 12 | <a href="https://github.com/iredmail"><img src="https://avatars.githubusercontent.com/u/2048991?s=48" width="24" height="24" alt=""></a> [iredmail](https://github.com/iredmail)<br><sub>iRedMail</sub> | **739** | 647 | 4,871 | 40 | +4% | 3 | 501 | · | ▃▂▂▃▂▃▃▃▃▂▄█ |
+| 12 | <a href="https://github.com/iredmail"><img src="https://avatars.githubusercontent.com/u/2048991?s=48" width="24" height="24" alt=""></a> [iredmail](https://github.com/iredmail)<br><sub>iRedMail</sub> | **739** | 647 | 4,871 | 40 | +4% | 3 | 501 | 0 | ▃▂▂▃▂▃▃▃▃▂▄█ |
 | 13 | <a href="https://github.com/lynxlynxlynx"><img src="https://avatars.githubusercontent.com/u/121515?s=48" width="24" height="24" alt=""></a> [lynxlynxlynx](https://github.com/lynxlynxlynx)<br><sub>Jaka Kranjc</sub> | **739** | 1,618 | 1,618 | 8 | +11% | 53 | 119 | · | ▂▃▅█▅▂▂▂▄▂▃▄ |
 | 14 | <a href="https://github.com/aljazerzen"><img src="https://avatars.githubusercontent.com/u/11072061?s=48" width="24" height="24" alt=""></a> [aljazerzen](https://github.com/aljazerzen)<br><sub>Aljaž Mur Eržen</sub> | **732** | 855 | 1,529 | 0 | +30% | 73 | 74 | · | ▃▃▅▆▆▅▅▆██▇▄ |
 | 15 | <a href="https://github.com/zmilan"><img src="https://avatars.githubusercontent.com/u/302135?s=48" width="24" height="24" alt=""></a> [zmilan](https://github.com/zmilan)<br><sub>Milan Zivkovic</sub> | **731** | 845 | 10,031 | 32 | +23% | 1 | 103 | · | ▁▁▁▁▁▄▅▃▃▆█▇ |

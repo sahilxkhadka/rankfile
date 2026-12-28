@@ -2,7 +2,7 @@
 
 102 ranked out of 12,879 developers who list Lithuania on GitHub. Entry needs about 72 followers. Updated 2026-12-25.
 
-8 of the 11 people checked so far published commits co-authored with Claude in the past year.
+9 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/belomaxorka"><img src="https://avatars.githubusercontent.com/u/54049465?s=48" width="24" height="24" alt=""></a> [belomaxorka](https://github.com/belomaxorka)<br><sub>Roman Kelesidis</sub> | **772** | 1,711 | 5,917 | 11 | +54% | 2 | 236 | 903 <sub>70.3%</sub> | ▄▄▅▄▂▂▃▂▄█▇▆ |
 | 10 | <a href="https://github.com/laurynas-biveinis"><img src="https://avatars.githubusercontent.com/u/58894?s=48" width="24" height="24" alt=""></a> [laurynas-biveinis](https://github.com/laurynas-biveinis)<br><sub>Laurynas Biveinis</sub> | **761** | 1,613 | 1,615 | 12 | +19% | 10 | 77 | 586 <sub>44.9%</sub> | ▂▂▂▂▃▅▄▃▇▂▅█ |
 | 11 | <a href="https://github.com/deniz-blue"><img src="https://avatars.githubusercontent.com/u/43997085?s=48" width="24" height="24" alt=""></a> [deniz-blue](https://github.com/deniz-blue)<br><sub>deniz</sub> | **729** | 1,756 | 4,524 | 6 | +61% | 1 | 90 | 0 | ▂▂▁▂▁▂▂▃▅▃▃█ |
-| 12 | <a href="https://github.com/LukasTy"><img src="https://avatars.githubusercontent.com/u/4941090?s=48" width="24" height="24" alt=""></a> [LukasTy](https://github.com/LukasTy)<br><sub>Lukas Tyla</sub> | **728** | 1,667 | 1,684 | 0 | +76% | 850 | 79 | · | ▂▂▂▄▄▄▄▄▃▅█▅ |
+| 12 | <a href="https://github.com/LukasTy"><img src="https://avatars.githubusercontent.com/u/4941090?s=48" width="24" height="24" alt=""></a> [LukasTy](https://github.com/LukasTy)<br><sub>Lukas Tyla</sub> | **728** | 1,667 | 1,684 | 0 | +76% | 850 | 79 | 277 <sub>78%</sub> | ▂▂▂▄▄▄▄▄▃▅█▅ |
 | 13 | <a href="https://github.com/mkobuolys"><img src="https://avatars.githubusercontent.com/u/17415795?s=48" width="24" height="24" alt=""></a> [mkobuolys](https://github.com/mkobuolys)<br><sub>Mangirdas Kazlauskas</sub> | **720** | 286 | 4,497 | 5 | +19% | 3 | 837 | · | ▂▄▃▃▂▂▃▅▆▃█▇ |
 | 14 | <a href="https://github.com/GiedriusS"><img src="https://avatars.githubusercontent.com/u/2377233?s=48" width="24" height="24" alt=""></a> [GiedriusS](https://github.com/GiedriusS)<br><sub>Giedrius Statkevičius</sub> | **715** | 596 | 2,230 | 0 | +40% | 167 | 109 | · | ▄▆▅▂▂▃▅▅▄▆▆█ |
 | 15 | <a href="https://github.com/2m"><img src="https://avatars.githubusercontent.com/u/422086?s=48" width="24" height="24" alt=""></a> [2m](https://github.com/2m)<br><sub>Martynas Mickevičius</sub> | **688** | 906 | 2,970 | 33 | +23% | 3 | 181 | · | ▂▃▃▄▄▆▅▄▆▄█▇ |
@@ -189,8 +189,9 @@
 | 4 | <a href="https://github.com/Nedomas"><img src="https://avatars.githubusercontent.com/u/1877286?s=48" width="24" height="24" alt=""></a> [Nedomas](https://github.com/Nedomas)<br><sub>Domas Bitvinskas</sub> | **745 <sub>5.1%</sub>** | ▁▁▁▁▂▃▆▃▃▅▄█ |
 | 5 | <a href="https://github.com/laurynas-biveinis"><img src="https://avatars.githubusercontent.com/u/58894?s=48" width="24" height="24" alt=""></a> [laurynas-biveinis](https://github.com/laurynas-biveinis)<br><sub>Laurynas Biveinis</sub> | **586 <sub>44.9%</sub>** | ▂▂▂▂▃▅▄▃▇▂▅█ |
 | 6 | <a href="https://github.com/mjudeikis"><img src="https://avatars.githubusercontent.com/u/3225744?s=48" width="24" height="24" alt=""></a> [mjudeikis](https://github.com/mjudeikis)<br><sub>Mangirdas Judeikis</sub> | **367 <sub>15.5%</sub>** | ▂▃▃▃▃▆▄▄▆▃██ |
-| 7 | <a href="https://github.com/simison"><img src="https://avatars.githubusercontent.com/u/87168?s=48" width="24" height="24" alt=""></a> [simison](https://github.com/simison)<br><sub>Mikael Korpela</sub> | **13 <sub>0.7%</sub>** | ▃▆▆█▅▄▇▂▅▅▇▆ |
-| 8 | <a href="https://github.com/keith-hall"><img src="https://avatars.githubusercontent.com/u/11882719?s=48" width="24" height="24" alt=""></a> [keith-hall](https://github.com/keith-hall)<br><sub>Keith Hall</sub> | **4 <sub>0.1%</sub>** | ▄▅▅█▅▃▃▃▄▃█▇ |
+| 7 | <a href="https://github.com/LukasTy"><img src="https://avatars.githubusercontent.com/u/4941090?s=48" width="24" height="24" alt=""></a> [LukasTy](https://github.com/LukasTy)<br><sub>Lukas Tyla</sub> | **277 <sub>78%</sub>** | ▂▂▂▄▄▄▄▄▃▅█▅ |
+| 8 | <a href="https://github.com/simison"><img src="https://avatars.githubusercontent.com/u/87168?s=48" width="24" height="24" alt=""></a> [simison](https://github.com/simison)<br><sub>Mikael Korpela</sub> | **13 <sub>0.7%</sub>** | ▃▆▆█▅▄▇▂▅▅▇▆ |
+| 9 | <a href="https://github.com/keith-hall"><img src="https://avatars.githubusercontent.com/u/11882719?s=48" width="24" height="24" alt=""></a> [keith-hall](https://github.com/keith-hall)<br><sub>Keith Hall</sub> | **4 <sub>0.1%</sub>** | ▄▅▅█▅▃▃▃▄▃█▇ |
 
 </details>
 

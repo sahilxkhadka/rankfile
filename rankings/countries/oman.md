@@ -2,7 +2,7 @@
 
 97 ranked out of 2,948 developers who list Oman on GitHub. Entry needs about 23 followers. Updated 2026-12-25.
 
-10 of the 11 people checked so far published commits co-authored with Claude in the past year.
+10 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/iamsj7"><img src="https://avatars.githubusercontent.com/u/28638858?s=48" width="24" height="24" alt=""></a> [iamsj7](https://github.com/iamsj7)<br><sub>Shaik Jaleel</sub> | **596** | 352 | 16,226 | 2 | +8% | 0 | 46 | 0 | ▁▂▁▂▄▂▃▃▄▅▄█ |
 | 10 | <a href="https://github.com/falhad"><img src="https://avatars.githubusercontent.com/u/7738359?s=48" width="24" height="24" alt=""></a> [falhad](https://github.com/falhad)<br><sub>Farhad Navayazdan</sub> | **583** | 278 | 5,099 | 27 | +62% | 0 | 35 | 160 <sub>59.9%</sub> | ▁▁▁▂▇█▄▂▄█▅▆ |
 | 11 | <a href="https://github.com/byteab"><img src="https://avatars.githubusercontent.com/u/46188784?s=48" width="24" height="24" alt=""></a> [byteab](https://github.com/byteab)<br><sub>Ehsan sarshar</sub> | **575** | 168 | 1,080 | 4 | +41% | 0 | 108 | 50 <sub>27%</sub> | ▃▆▄▅▆▅▆▃█▆▇▆ |
-| 12 | <a href="https://github.com/prp-e"><img src="https://avatars.githubusercontent.com/u/1078404?s=48" width="24" height="24" alt=""></a> [prp-e](https://github.com/prp-e)<br><sub>Muhammadreza Haghiri</sub> | **562** | 17,973 | 18,884 | 0 | +60% | 0 | 398 | · | ▁▃▁▁▁▁▁▁▁▁▇█ |
+| 12 | <a href="https://github.com/prp-e"><img src="https://avatars.githubusercontent.com/u/1078404?s=48" width="24" height="24" alt=""></a> [prp-e](https://github.com/prp-e)<br><sub>Muhammadreza Haghiri</sub> | **562** | 17,973 | 18,884 | 0 | +60% | 0 | 398 | 0 | ▁▃▁▁▁▁▁▁▁▁▇█ |
 | 13 | <a href="https://github.com/nRafinia"><img src="https://avatars.githubusercontent.com/u/3767882?s=48" width="24" height="24" alt=""></a> [nRafinia](https://github.com/nRafinia)<br><sub>Vali &#40;naser&#41; Rafinia</sub> | **556** | 599 | 4,102 | 21 | +95% | 1 | 35 | · | ▁▁▁▁▁▂▁▂▅▃██ |
 | 14 | <a href="https://github.com/Sabermotamedi"><img src="https://avatars.githubusercontent.com/u/12557356?s=48" width="24" height="24" alt=""></a> [Sabermotamedi](https://github.com/Sabermotamedi)<br><sub>Saber</sub> | **554** | 409 | 2,046 | 3 | -36% | 0 | 25 | · | ▁▅▄█▃▄▄▂▇▂▄▃ |
 | 15 | <a href="https://github.com/miladsoft"><img src="https://avatars.githubusercontent.com/u/6504337?s=48" width="24" height="24" alt=""></a> [miladsoft](https://github.com/miladsoft)<br><sub>Milad Raeisi</sub> | **533** | 1,326 | 1,326 | 0 | -77% | 5 | 23 | · | ▅█▃█▅▃▃▃▁▁▁▁ |

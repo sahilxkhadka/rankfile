@@ -2,7 +2,7 @@
 
 100 ranked out of 3,432 developers who list Senegal on GitHub. Entry needs about 45 followers. Updated 2026-12-25.
 
-5 of the 11 people checked so far published commits co-authored with Claude in the past year.
+6 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/tonux"><img src="https://avatars.githubusercontent.com/u/882254?s=48" width="24" height="24" alt=""></a> [tonux](https://github.com/tonux)<br><sub>Tonux SAMB</sub> | **625** | 137 | 2,360 | 0 | +150% | 1 | 129 | 6 <sub>6%</sub> | ▄▇▇▇▅▂▃▃▆██▇ |
 | 10 | <a href="https://github.com/dofbi"><img src="https://avatars.githubusercontent.com/u/84446?s=48" width="24" height="24" alt=""></a> [dofbi](https://github.com/dofbi)<br><sub>dofbi.eth</sub> | **610** | 585 | 1,450 | 14 | -3% | 0 | 188 | 102 <sub>25.6%</sub> | ▁▂▂▂▂█▄▃▄▃▄▆ |
 | 11 | <a href="https://github.com/takanome-dev"><img src="https://avatars.githubusercontent.com/u/79809121?s=48" width="24" height="24" alt=""></a> [takanome-dev](https://github.com/takanome-dev)<br><sub>El Hadji Malick Seck</sub> | **597** | 148 | 1,982 | 3 | +83% | 2 | 198 | 4 <sub>5.5%</sub> | ▂▄▂▂▃▂▂▄▃▅█▂ |
-| 12 | <a href="https://github.com/aniasse"><img src="https://avatars.githubusercontent.com/u/76425361?s=48" width="24" height="24" alt=""></a> [aniasse](https://github.com/aniasse)<br><sub>Adama Niasse</sub> | **582** | 382 | 2,785 | 6 | +63% | 0 | 97 | · | ▂▂▃█▅▆▂▂▅█▃▅ |
+| 12 | <a href="https://github.com/aniasse"><img src="https://avatars.githubusercontent.com/u/76425361?s=48" width="24" height="24" alt=""></a> [aniasse](https://github.com/aniasse)<br><sub>Adama Niasse</sub> | **582** | 382 | 2,785 | 6 | +63% | 0 | 97 | 8 <sub>2.5%</sub> | ▂▂▃█▅▆▂▂▅█▃▅ |
 | 13 | <a href="https://github.com/Denver-sn"><img src="https://avatars.githubusercontent.com/u/50638006?s=48" width="24" height="24" alt=""></a> [Denver-sn](https://github.com/Denver-sn)<br><sub>DℰℕVℰℛ</sub> | **569** | 93 | 7,672 | 89 | +38% | 1 | 46 | · | ▂▃▂▃▃▃▂▃▄▅▇█ |
 | 14 | <a href="https://github.com/Kepsondiaz"><img src="https://avatars.githubusercontent.com/u/67605105?s=48" width="24" height="24" alt=""></a> [Kepsondiaz](https://github.com/Kepsondiaz)<br><sub>Kepson Diaz</sub> | **541** | 49 | 1,606 | 3 | +44% | 0 | 69 | · | ▃▅▄▄▃▄▃▅▅▄█▅ |
 | 15 | <a href="https://github.com/MedouneSGB"><img src="https://avatars.githubusercontent.com/u/40875400?s=48" width="24" height="24" alt=""></a> [MedouneSGB](https://github.com/MedouneSGB)<br><sub>Médoune Siby Georges Baldé</sub> | **541** | 422 | 1,072 | 0 | +4% | 0 | 198 | · | ▁▆▇▄▂█▁▃▂▂▂▄ |
@@ -182,10 +182,11 @@
 | # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/dofbi"><img src="https://avatars.githubusercontent.com/u/84446?s=48" width="24" height="24" alt=""></a> [dofbi](https://github.com/dofbi)<br><sub>dofbi.eth</sub> | **102 <sub>25.6%</sub>** | ▁▂▂▂▂█▄▃▄▃▄▆ |
-| 2 | <a href="https://github.com/LordPhenixDeNetra"><img src="https://avatars.githubusercontent.com/u/69590712?s=48" width="24" height="24" alt=""></a> [LordPhenixDeNetra](https://github.com/LordPhenixDeNetra)<br><sub>MOUSSA THIOR</sub> | **7 <sub>0.6%</sub>** | ▂▂▃▃▃▂▂▃▃▄█▂ |
-| 3 | <a href="https://github.com/Gblack98"><img src="https://avatars.githubusercontent.com/u/76962264?s=48" width="24" height="24" alt=""></a> [Gblack98](https://github.com/Gblack98)<br><sub>Ibrahima Gabar Diop</sub> | **7 <sub>2.4%</sub>** | ▄██▇▂▃▇▅▅▄▆▃ |
-| 4 | <a href="https://github.com/tonux"><img src="https://avatars.githubusercontent.com/u/882254?s=48" width="24" height="24" alt=""></a> [tonux](https://github.com/tonux)<br><sub>Tonux SAMB</sub> | **6 <sub>6%</sub>** | ▄▇▇▇▅▂▃▃▆██▇ |
-| 5 | <a href="https://github.com/takanome-dev"><img src="https://avatars.githubusercontent.com/u/79809121?s=48" width="24" height="24" alt=""></a> [takanome-dev](https://github.com/takanome-dev)<br><sub>El Hadji Malick Seck</sub> | **4 <sub>5.5%</sub>** | ▂▄▂▂▃▂▂▄▃▅█▂ |
+| 2 | <a href="https://github.com/aniasse"><img src="https://avatars.githubusercontent.com/u/76425361?s=48" width="24" height="24" alt=""></a> [aniasse](https://github.com/aniasse)<br><sub>Adama Niasse</sub> | **8 <sub>2.5%</sub>** | ▂▂▃█▅▆▂▂▅█▃▅ |
+| 3 | <a href="https://github.com/LordPhenixDeNetra"><img src="https://avatars.githubusercontent.com/u/69590712?s=48" width="24" height="24" alt=""></a> [LordPhenixDeNetra](https://github.com/LordPhenixDeNetra)<br><sub>MOUSSA THIOR</sub> | **7 <sub>0.6%</sub>** | ▂▂▃▃▃▂▂▃▃▄█▂ |
+| 4 | <a href="https://github.com/Gblack98"><img src="https://avatars.githubusercontent.com/u/76962264?s=48" width="24" height="24" alt=""></a> [Gblack98](https://github.com/Gblack98)<br><sub>Ibrahima Gabar Diop</sub> | **7 <sub>2.4%</sub>** | ▄██▇▂▃▇▅▅▄▆▃ |
+| 5 | <a href="https://github.com/tonux"><img src="https://avatars.githubusercontent.com/u/882254?s=48" width="24" height="24" alt=""></a> [tonux](https://github.com/tonux)<br><sub>Tonux SAMB</sub> | **6 <sub>6%</sub>** | ▄▇▇▇▅▂▃▃▆██▇ |
+| 6 | <a href="https://github.com/takanome-dev"><img src="https://avatars.githubusercontent.com/u/79809121?s=48" width="24" height="24" alt=""></a> [takanome-dev](https://github.com/takanome-dev)<br><sub>El Hadji Malick Seck</sub> | **4 <sub>5.5%</sub>** | ▂▄▂▂▃▂▂▄▃▅█▂ |
 
 </details>
 

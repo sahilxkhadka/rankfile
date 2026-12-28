@@ -2,7 +2,7 @@
 
 100 ranked out of 15,736 developers who list Kazakhstan on GitHub. Entry needs about 72 followers. Updated 2026-12-25.
 
-9 of the 11 people checked so far published commits co-authored with Claude in the past year.
+9 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/0xAX"><img src="https://avatars.githubusercontent.com/u/2699235?s=48" width="24" height="24" alt=""></a> [0xAX](https://github.com/0xAX)<br><sub>Alex Kuleshov</sub> | **733** | 750 | 750 | 3 | +45% | 33 | 3,816 | 0 | ▁▃▄▂▂▃▅▃▅▅█▂ |
 | 10 | <a href="https://github.com/bivlked"><img src="https://avatars.githubusercontent.com/u/50226185?s=48" width="24" height="24" alt=""></a> [bivlked](https://github.com/bivlked)<br><sub>Ivan Bondarev</sub> | **733** | 1,301 | 1,301 | 0 | +39% | 6 | 81 | 701 <sub>35.5%</sub> | █▃▅▄▂▄▃▃▆▅▄▅ |
 | 11 | <a href="https://github.com/adiletpn"><img src="https://avatars.githubusercontent.com/u/249669826?s=48" width="24" height="24" alt=""></a> [adiletpn](https://github.com/adiletpn)<br><sub>Adilet Zholdasbek</sub> | **710** | 3,687 | 9,394 | 0 | +182% | 0 | 82 | 250 <sub>8.3%</sub> | ▁▁▁▁▁▁▁▁▅█▆▃ |
-| 12 | <a href="https://github.com/SapphoSys"><img src="https://avatars.githubusercontent.com/u/22654782?s=48" width="24" height="24" alt=""></a> [SapphoSys](https://github.com/SapphoSys)<br><sub>Chloe</sub> | **697** | 2,387 | 2,393 | 1 | -69% | 9 | 391 | · | ▅▃▆▅▄█▅▅▁▂▂▁ |
+| 12 | <a href="https://github.com/SapphoSys"><img src="https://avatars.githubusercontent.com/u/22654782?s=48" width="24" height="24" alt=""></a> [SapphoSys](https://github.com/SapphoSys)<br><sub>Chloe</sub> | **697** | 2,387 | 2,393 | 1 | -69% | 9 | 391 | 0 | ▅▃▆▅▄█▅▅▁▂▂▁ |
 | 13 | <a href="https://github.com/kekekeks"><img src="https://avatars.githubusercontent.com/u/1067584?s=48" width="24" height="24" alt=""></a> [kekekeks](https://github.com/kekekeks)<br><sub>Nikita Tsukanov</sub> | **693** | 578 | 578 | 0 | -6% | 87 | 530 | · | ▁▄▇▇▅█▇▃▅▄▅▄ |
 | 14 | <a href="https://github.com/artemnovichkov"><img src="https://avatars.githubusercontent.com/u/5051597?s=48" width="24" height="24" alt=""></a> [artemnovichkov](https://github.com/artemnovichkov)<br><sub>Artem Novichkov</sub> | **679** | 1,178 | 1,807 | 4 | +83% | 3 | 619 | · | █▄▂▁▂▂▂▂▅█▃▃ |
 | 15 | <a href="https://github.com/ScriptedSnark"><img src="https://avatars.githubusercontent.com/u/51358194?s=48" width="24" height="24" alt=""></a> [ScriptedSnark](https://github.com/ScriptedSnark)<br><sub>Bogdan Shevchenko</sub> | **676** | 604 | 1,599 | 3 | +32% | 0 | 118 | · | ▃▂▂▁▂▃▃▂▃▂▃█ |

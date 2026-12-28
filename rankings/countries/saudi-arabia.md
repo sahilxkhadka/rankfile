@@ -2,7 +2,7 @@
 
 100 ranked out of 27,428 developers who list Saudi Arabia on GitHub. Entry needs about 125 followers. Updated 2026-12-25.
 
-6 of the 11 people checked so far published commits co-authored with Claude in the past year.
+6 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/xlmnxp"><img src="https://avatars.githubusercontent.com/u/20779154?s=48" width="24" height="24" alt=""></a> [xlmnxp](https://github.com/xlmnxp)<br><sub>Salem Yaslem</sub> | **668** | 586 | 2,854 | 13 | +74% | 0 | 166 | 0 | ▁▂▂▂▂▂▂▇▆▆██ |
 | 10 | <a href="https://github.com/NawafSwe"><img src="https://avatars.githubusercontent.com/u/35840833?s=48" width="24" height="24" alt=""></a> [NawafSwe](https://github.com/NawafSwe)<br><sub>Nawaf Alsharqi</sub> | **661** | 204 | 3,531 | 5 | +20% | 0 | 195 | 0 | ▇▇█▄▇▃▅▄▆▄█▅ |
 | 11 | <a href="https://github.com/devmsh"><img src="https://avatars.githubusercontent.com/u/9499808?s=48" width="24" height="24" alt=""></a> [devmsh](https://github.com/devmsh)<br><sub>Mohammed S Shurrab</sub> | **660** | 780 | 33,363 | 7 | +35% | 0 | 230 | 618 <sub>80.6%</sub> | ▁▁▁▂▂▄▂▁▄█▆▃ |
-| 12 | <a href="https://github.com/SEAbdulbasit"><img src="https://avatars.githubusercontent.com/u/33172684?s=48" width="24" height="24" alt=""></a> [SEAbdulbasit](https://github.com/SEAbdulbasit)<br><sub>Abdul Basit</sub> | **653** | 96 | 2,750 | 40 | -21% | 4 | 751 | · | ▄▄▄▄▂▃▄█▇▄▄▅ |
+| 12 | <a href="https://github.com/SEAbdulbasit"><img src="https://avatars.githubusercontent.com/u/33172684?s=48" width="24" height="24" alt=""></a> [SEAbdulbasit](https://github.com/SEAbdulbasit)<br><sub>Abdul Basit</sub> | **653** | 96 | 2,750 | 40 | -21% | 4 | 751 | 0 | ▄▄▄▄▂▃▄█▇▄▄▅ |
 | 13 | <a href="https://github.com/Almo7aya"><img src="https://avatars.githubusercontent.com/u/17254073?s=48" width="24" height="24" alt=""></a> [Almo7aya](https://github.com/Almo7aya)<br><sub>Ali Almohaya</sub> | **635** | 335 | 1,234 | 4 | +154% | 0 | 176 | · | ▂▂▂▃▂▂▃▂▃▄█▄ |
 | 14 | <a href="https://github.com/Eng-Fouad"><img src="https://avatars.githubusercontent.com/u/1194488?s=48" width="24" height="24" alt=""></a> [Eng-Fouad](https://github.com/Eng-Fouad)<br><sub>Fouad Almalki</sub> | **631** | 2,543 | 2,727 | 0 | +288% | 1 | 156 | · | ▁▁▁▁▁▁▁▂▃▄█▇ |
 | 15 | <a href="https://github.com/obahareth"><img src="https://avatars.githubusercontent.com/u/3428118?s=48" width="24" height="24" alt=""></a> [obahareth](https://github.com/obahareth)<br><sub>Omar Bahareth</sub> | **625** | 53 | 5,946 | 27 | +18% | 0 | 479 | · | ▂▂▂▂▂▂▃▃▅▇█▇ |

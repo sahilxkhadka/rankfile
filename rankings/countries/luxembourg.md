@@ -2,7 +2,7 @@
 
 100 ranked out of 4,667 developers who list Luxembourg on GitHub. Entry needs about 58 followers. Updated 2026-12-25.
 
-9 of the 11 people checked so far published commits co-authored with Claude in the past year.
+10 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/jhale"><img src="https://avatars.githubusercontent.com/u/2894451?s=48" width="24" height="24" alt=""></a> [jhale](https://github.com/jhale)<br><sub>Jack S. Hale</sub> | **747** | 1,764 | 2,222 | 4 | +91% | 122 | 86 | 295 <sub>21.1%</sub> | ▂▃▂▁▃▄▃▃▄▃██ |
 | 10 | <a href="https://github.com/geoffreycrofte"><img src="https://avatars.githubusercontent.com/u/452767?s=48" width="24" height="24" alt=""></a> [geoffreycrofte](https://github.com/geoffreycrofte)<br><sub>Geoffrey Crofte</sub> | **746** | 1,254 | 3,201 | 5 | +169% | 0 | 79 | 43 <sub>4.6%</sub> | ▁▂▃▅▃▂▂▁▂▄█▄ |
 | 11 | <a href="https://github.com/qdm12"><img src="https://avatars.githubusercontent.com/u/15654980?s=48" width="24" height="24" alt=""></a> [qdm12](https://github.com/qdm12)<br><sub>Quentin McGaw</sub> | **746** | 1,066 | 1,607 | 19 | +182% | 155 | 861 | 0 | ▃▄▅▄▄▂▂▃▂█▅▅ |
-| 12 | <a href="https://github.com/bwoebi"><img src="https://avatars.githubusercontent.com/u/3154871?s=48" width="24" height="24" alt=""></a> [bwoebi](https://github.com/bwoebi)<br><sub>Bob Weinand</sub> | **745** | 1,158 | 1,158 | 0 | 0% | 516 | 191 | · | ▃▃▃▇▅▇▅▅█▇█▁ |
+| 12 | <a href="https://github.com/bwoebi"><img src="https://avatars.githubusercontent.com/u/3154871?s=48" width="24" height="24" alt=""></a> [bwoebi](https://github.com/bwoebi)<br><sub>Bob Weinand</sub> | **745** | 1,158 | 1,158 | 0 | 0% | 516 | 191 | unclear | ▃▃▃▇▅▇▅▅█▇█▁ |
 | 13 | <a href="https://github.com/morteza"><img src="https://avatars.githubusercontent.com/u/222198?s=48" width="24" height="24" alt=""></a> [morteza](https://github.com/morteza)<br><sub>Morteza Ansarinia</sub> | **743** | 1,514 | 2,333 | 9 | +53% | 0 | 301 | · | ▂▃▂▁▃▂▂▂▆█▄▂ |
 | 14 | <a href="https://github.com/255kb"><img src="https://avatars.githubusercontent.com/u/7489814?s=48" width="24" height="24" alt=""></a> [255kb](https://github.com/255kb)<br><sub>Guillaume</sub> | **740** | 747 | 1,156 | 15 | +199% | 96 | 396 | · | ▂▄▃▄▂▄▂▂▃▅▇█ |
 | 15 | <a href="https://github.com/Sn0wAlice"><img src="https://avatars.githubusercontent.com/u/38856824?s=48" width="24" height="24" alt=""></a> [Sn0wAlice](https://github.com/Sn0wAlice)<br><sub>Alice Snow</sub> | **708** | 1,273 | 7,458 | 101 | +24% | 1 | 259 | · | ▂▂▃▃▂▂▃▃▄▇██ |

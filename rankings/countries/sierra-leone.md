@@ -2,7 +2,7 @@
 
 100 ranked out of 1,050 developers who list Sierra Leone on GitHub. Entry needs about 5 followers. Updated 2026-12-25.
 
-7 of the 11 people checked so far published commits co-authored with Claude in the past year.
+7 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/samuelmoiwa"><img src="https://avatars.githubusercontent.com/u/38554511?s=48" width="24" height="24" alt=""></a> [samuelmoiwa](https://github.com/samuelmoiwa)<br><sub>Moiwa</sub> | **526** | 121 | 1,885 | 5 | -32% | 0 | 47 | 0 | ▄▆▄▅▃▅█▃▅▃▅▃ |
 | 10 | <a href="https://github.com/stElmitchay"><img src="https://avatars.githubusercontent.com/u/106969604?s=48" width="24" height="24" alt=""></a> [stElmitchay](https://github.com/stElmitchay)<br><sub>Mitch</sub> | **525** | 952 | 952 | 4 | 0% | 0 | 42 | 186 <sub>22.4%</sub> | ▃▆▄▃▃▂▂▃▂▃▁█ |
 | 11 | <a href="https://github.com/HawaKallon"><img src="https://avatars.githubusercontent.com/u/97176661?s=48" width="24" height="24" alt=""></a> [HawaKallon](https://github.com/HawaKallon)<br><sub>Hawa Kallon</sub> | **511** | 2,105 | 3,164 | 2 | -20% | 0 | 8 | 2 <sub>0.2%</sub> | ▁▁▁▁▁▂█▃▃▃▂▂ |
-| 12 | <a href="https://github.com/Mmah-Zombo"><img src="https://avatars.githubusercontent.com/u/110876378?s=48" width="24" height="24" alt=""></a> [Mmah-Zombo](https://github.com/Mmah-Zombo)<br><sub>M'mah Zombo</sub> | **505** | 124 | 2,013 | 0 | -12% | 0 | 54 | · | ▃▆▆▆▄█▆▄▅▄▇▂ |
+| 12 | <a href="https://github.com/Mmah-Zombo"><img src="https://avatars.githubusercontent.com/u/110876378?s=48" width="24" height="24" alt=""></a> [Mmah-Zombo](https://github.com/Mmah-Zombo)<br><sub>M'mah Zombo</sub> | **505** | 124 | 2,013 | 0 | -12% | 0 | 54 | 0 | ▃▆▆▆▄█▆▄▅▄▇▂ |
 | 13 | <a href="https://github.com/mmsesay"><img src="https://avatars.githubusercontent.com/u/39523312?s=48" width="24" height="24" alt=""></a> [mmsesay](https://github.com/mmsesay)<br><sub>Muhammad Sesay</sub> | **481** | 105 | 1,667 | 3 | -57% | 0 | 226 | · | ▂▁▁▂▂▆█▇▂▃▄▃ |
 | 14 | <a href="https://github.com/TheLoneWulf-WA"><img src="https://avatars.githubusercontent.com/u/75126769?s=48" width="24" height="24" alt=""></a> [TheLoneWulf-WA](https://github.com/TheLoneWulf-WA)<br><sub>Theodore Rogers</sub> | **481** | 90 | 3,977 | 1 | +48% | 1 | 8 | · | ▁▁▁▃▂▃▃▂▂▆█▁ |
 | 15 | <a href="https://github.com/mjames21"><img src="https://avatars.githubusercontent.com/u/11080309?s=48" width="24" height="24" alt=""></a> [mjames21](https://github.com/mjames21)<br><sub>Mohamed James</sub> | **475** | 63 | 2,713 | 4 | +46% | 0 | 21 | · | ▂▂▁▁▁▂▂▃▂▃█▃ |

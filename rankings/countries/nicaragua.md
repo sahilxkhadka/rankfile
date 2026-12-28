@@ -2,7 +2,7 @@
 
 100 ranked out of 3,199 developers who list Nicaragua on GitHub. Entry needs about 26 followers. Updated 2026-12-25.
 
-8 of the 11 people checked so far published commits co-authored with Claude in the past year.
+9 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/felixicaza"><img src="https://avatars.githubusercontent.com/u/38303370?s=48" width="24" height="24" alt=""></a> [felixicaza](https://github.com/felixicaza)<br><sub>Felix Icaza</sub> | **608** | 587 | 962 | 0 | +20% | 27 | 75 | 0 | ▄▅▄███▃▅▅▆▃▄ |
 | 10 | <a href="https://github.com/FreeAoi"><img src="https://avatars.githubusercontent.com/u/45021001?s=48" width="24" height="24" alt=""></a> [FreeAoi](https://github.com/FreeAoi)<br><sub>Free 公園</sub> | **605** | 260 | 2,322 | 3 | +29% | 6 | 31 | 1 <sub>0.4%</sub> | ▂▃▄▆▇█▂▆█▇▇▇ |
 | 11 | <a href="https://github.com/JezerM"><img src="https://avatars.githubusercontent.com/u/59768785?s=48" width="24" height="24" alt=""></a> [JezerM](https://github.com/JezerM)<br><sub>Jezer Mejía</sub> | **554** | 46 | 1,977 | 33 | +324% | 0 | 76 | 0 | ▂▃▂▃▂▂▂▂▂▄█▄ |
-| 12 | <a href="https://github.com/slzno"><img src="https://avatars.githubusercontent.com/u/44006503?s=48" width="24" height="24" alt=""></a> [slzno](https://github.com/slzno)<br><sub>Luis Solorzano</sub> | **551** | 176 | 9,760 | 5 | -3% | 0 | 35 | · | ▃▄▅▄▂▅██▆▅▇▃ |
+| 12 | <a href="https://github.com/slzno"><img src="https://avatars.githubusercontent.com/u/44006503?s=48" width="24" height="24" alt=""></a> [slzno](https://github.com/slzno)<br><sub>Luis Solorzano</sub> | **551** | 176 | 9,760 | 5 | -3% | 0 | 35 | 48 <sub>42.1%</sub> | ▃▄▅▄▂▅██▆▅▇▃ |
 | 13 | <a href="https://github.com/pacisauctor"><img src="https://avatars.githubusercontent.com/u/30581844?s=48" width="24" height="24" alt=""></a> [pacisauctor](https://github.com/pacisauctor)<br><sub>Axel Garcia</sub> | **524** | 28 | 11,638 | 12 | 0% | 0 | 51 | · | ▂▂▃▆▆▇▇▇█▇██ |
 | 14 | <a href="https://github.com/reymundotenorio"><img src="https://avatars.githubusercontent.com/u/14797730?s=48" width="24" height="24" alt=""></a> [reymundotenorio](https://github.com/reymundotenorio)<br><sub>Reymundo Tenorio</sub> | **523** | 81 | 2,917 | 0 | +36% | 1 | 41 | · | ▂▇▂▁▂█▇▆▂▆▇▆ |
 | 15 | <a href="https://github.com/14BryanEspinoza"><img src="https://avatars.githubusercontent.com/u/252781788?s=48" width="24" height="24" alt=""></a> [14BryanEspinoza](https://github.com/14BryanEspinoza)<br><sub>Bryan Espinoza</sub> | **514** | 1,041 | 1,041 | 0 | +208% | 0 | 153 | · | ▁▁▁▂▁▁▁▂▃▄▂█ |
@@ -184,11 +184,12 @@
 | 1 | <a href="https://github.com/Steven-Mendez"><img src="https://avatars.githubusercontent.com/u/59342976?s=48" width="24" height="24" alt=""></a> [Steven-Mendez](https://github.com/Steven-Mendez)<br><sub>Steven Mendez</sub> | **297 <sub>16%</sub>** | ▂▂▂▂▃▂▃▃▃▄█▂ |
 | 2 | <a href="https://github.com/Crdzbird"><img src="https://avatars.githubusercontent.com/u/7727498?s=48" width="24" height="24" alt=""></a> [Crdzbird](https://github.com/Crdzbird)<br><sub>Luis Cardoza Bird</sub> | **104 <sub>6.7%</sub>** | ▁▁▁▁▁▁▂▂▁▂█▅ |
 | 3 | <a href="https://github.com/franccesco"><img src="https://avatars.githubusercontent.com/u/6962824?s=48" width="24" height="24" alt=""></a> [franccesco](https://github.com/franccesco)<br><sub>Franccesco Orozco</sub> | **63 <sub>63.6%</sub>** | ▂▂▁▃▃▃▄█▇▄▂▅ |
-| 4 | <a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=48" width="24" height="24" alt=""></a> [CrisLottz](https://github.com/CrisLottz)<br><sub>Cris Lottz</sub> | **22 <sub>2.7%</sub>** | ▁▁▁▁▁▂▂▂▂▂▅█ |
-| 5 | <a href="https://github.com/Xch4rt"><img src="https://avatars.githubusercontent.com/u/35347784?s=48" width="24" height="24" alt=""></a> [Xch4rt](https://github.com/Xch4rt)<br><sub>Pablo Gutiérrez</sub> | **11 <sub>0.5%</sub>** | ▂▂▂▁▁▂▂▂█▆▃▁ |
-| 6 | <a href="https://github.com/donmanueldev"><img src="https://avatars.githubusercontent.com/u/46093689?s=48" width="24" height="24" alt=""></a> [donmanueldev](https://github.com/donmanueldev)<br><sub>Manuel Duarte 🌋</sub> | **8 <sub>0.8%</sub>** | ▁▂▂▂▂▂▃▄▄▅▇█ |
-| 7 | <a href="https://github.com/paulomcnally"><img src="https://avatars.githubusercontent.com/u/181533?s=48" width="24" height="24" alt=""></a> [paulomcnally](https://github.com/paulomcnally)<br><sub>Paulo McNally</sub> | **1 <sub>0.1%</sub>** | ▂▅▄▂▁▁▂▃▅▃▅█ |
-| 8 | <a href="https://github.com/FreeAoi"><img src="https://avatars.githubusercontent.com/u/45021001?s=48" width="24" height="24" alt=""></a> [FreeAoi](https://github.com/FreeAoi)<br><sub>Free 公園</sub> | **1 <sub>0.4%</sub>** | ▂▃▄▆▇█▂▆█▇▇▇ |
+| 4 | <a href="https://github.com/slzno"><img src="https://avatars.githubusercontent.com/u/44006503?s=48" width="24" height="24" alt=""></a> [slzno](https://github.com/slzno)<br><sub>Luis Solorzano</sub> | **48 <sub>42.1%</sub>** | ▃▄▅▄▂▅██▆▅▇▃ |
+| 5 | <a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=48" width="24" height="24" alt=""></a> [CrisLottz](https://github.com/CrisLottz)<br><sub>Cris Lottz</sub> | **22 <sub>2.7%</sub>** | ▁▁▁▁▁▂▂▂▂▂▅█ |
+| 6 | <a href="https://github.com/Xch4rt"><img src="https://avatars.githubusercontent.com/u/35347784?s=48" width="24" height="24" alt=""></a> [Xch4rt](https://github.com/Xch4rt)<br><sub>Pablo Gutiérrez</sub> | **11 <sub>0.5%</sub>** | ▂▂▂▁▁▂▂▂█▆▃▁ |
+| 7 | <a href="https://github.com/donmanueldev"><img src="https://avatars.githubusercontent.com/u/46093689?s=48" width="24" height="24" alt=""></a> [donmanueldev](https://github.com/donmanueldev)<br><sub>Manuel Duarte 🌋</sub> | **8 <sub>0.8%</sub>** | ▁▂▂▂▂▂▃▄▄▅▇█ |
+| 8 | <a href="https://github.com/paulomcnally"><img src="https://avatars.githubusercontent.com/u/181533?s=48" width="24" height="24" alt=""></a> [paulomcnally](https://github.com/paulomcnally)<br><sub>Paulo McNally</sub> | **1 <sub>0.1%</sub>** | ▂▅▄▂▁▁▂▃▅▃▅█ |
+| 9 | <a href="https://github.com/FreeAoi"><img src="https://avatars.githubusercontent.com/u/45021001?s=48" width="24" height="24" alt=""></a> [FreeAoi](https://github.com/FreeAoi)<br><sub>Free 公園</sub> | **1 <sub>0.4%</sub>** | ▂▃▄▆▇█▂▆█▇▇▇ |
 
 </details>
 

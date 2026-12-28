@@ -2,7 +2,7 @@
 
 100 ranked out of 46,602 developers who list Ireland on GitHub. Entry needs about 314 followers. Updated 2026-12-25.
 
-9 of the 11 people checked so far published commits co-authored with Claude in the past year.
+9 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/orta"><img src="https://avatars.githubusercontent.com/u/49038?s=48" width="24" height="24" alt=""></a> [orta](https://github.com/orta)<br><sub>Orta Therox</sub> | **831** | 960 | 7,576 | 49 | +7% | 34 | 6,303 | 186 <sub>23.8%</sub> | ▄▅▅▅▅▇▅▄▆▇▇█ |
 | 10 | <a href="https://github.com/mdibaiee"><img src="https://avatars.githubusercontent.com/u/2807772?s=48" width="24" height="24" alt=""></a> [mdibaiee](https://github.com/mdibaiee)<br><sub>Mahdi Dibaiee</sub> | **829** | 1,293 | 5,150 | 4 | +8% | 221 | 348 | 8 <sub>1.1%</sub> | ▁▁▁▂▂▂▂▂▂▃█▂ |
 | 11 | <a href="https://github.com/joestump"><img src="https://avatars.githubusercontent.com/u/37667?s=48" width="24" height="24" alt=""></a> [joestump](https://github.com/joestump)<br><sub>Joe Stump</sub> | **826** | 4,853 | 6,843 | 14 | -57% | 396 | 466 | 1,834 <sub>81.1%</sub> | ▂▇▅▃▃▂█▂▂▂▁▃ |
-| 12 | <a href="https://github.com/arp242"><img src="https://avatars.githubusercontent.com/u/1032692?s=48" width="24" height="24" alt=""></a> [arp242](https://github.com/arp242)<br><sub>Martin Tournoij</sub> | **806** | 787 | 2,358 | 4 | -3% | 3 | 1,061 | · | ▃▂▄▃▃█▅▄▅▄▆▄ |
+| 12 | <a href="https://github.com/arp242"><img src="https://avatars.githubusercontent.com/u/1032692?s=48" width="24" height="24" alt=""></a> [arp242](https://github.com/arp242)<br><sub>Martin Tournoij</sub> | **806** | 787 | 2,358 | 4 | -3% | 3 | 1,061 | 0 | ▃▂▄▃▃█▅▄▅▄▆▄ |
 | 13 | <a href="https://github.com/sipsorcery"><img src="https://avatars.githubusercontent.com/u/197660?s=48" width="24" height="24" alt=""></a> [sipsorcery](https://github.com/sipsorcery)<br><sub>Aaron Clauson</sub> | **806** | 1,368 | 2,476 | 32 | -17% | 198 | 334 | · | ▂▂▄▂▃▄▅▆▆▃▅█ |
 | 14 | <a href="https://github.com/filipesilva"><img src="https://avatars.githubusercontent.com/u/4172079?s=48" width="24" height="24" alt=""></a> [filipesilva](https://github.com/filipesilva)<br><sub>Filipe Silva</sub> | **794** | 854 | 2,990 | 3 | +48% | 31 | 1,158 | · | ▂▄▂▇▃█▄▃▄▅▇▅ |
 | 15 | <a href="https://github.com/wsdo"><img src="https://avatars.githubusercontent.com/u/9738969?s=48" width="24" height="24" alt=""></a> [wsdo](https://github.com/wsdo)<br><sub>Xishu</sub> | **791** | 2,959 | 38,500 | 246 | 0% | 5 | 355 | · | ▃▁▁▂▃▅▆▃▃▆█▄ |

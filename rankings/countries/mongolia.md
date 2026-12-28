@@ -2,7 +2,7 @@
 
 100 ranked out of 2,585 developers who list Mongolia on GitHub. Entry needs about 20 followers. Updated 2026-12-25.
 
-8 of the 11 people checked so far published commits co-authored with Claude in the past year.
+9 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/turbold24"><img src="https://avatars.githubusercontent.com/u/15340859?s=48" width="24" height="24" alt=""></a> [turbold24](https://github.com/turbold24)<br><sub>Turbold</sub> | **652** | 399 | 8,050 | 3 | +9% | 0 | 29 | 0 | ▁▂▃▄▅▅▃▃▄█▇▂ |
 | 10 | <a href="https://github.com/shinebayar-g"><img src="https://avatars.githubusercontent.com/u/3091558?s=48" width="24" height="24" alt=""></a> [shinebayar-g](https://github.com/shinebayar-g)<br><sub>Shinebayar G</sub> | **646** | 202 | 2,264 | 3 | +283% | 50 | 53 | 0 | ▁▂▂▁▁▁▁▁▂▃█▄ |
 | 11 | <a href="https://github.com/kyuna0312"><img src="https://avatars.githubusercontent.com/u/31735410?s=48" width="24" height="24" alt=""></a> [kyuna0312](https://github.com/kyuna0312) | **637** | 972 | 6,853 | 28 | -41% | 1 | 69 | 94 <sub>11.7%</sub> | ▁▁▁▂▃▆▄▄▄▂▂█ |
-| 12 | <a href="https://github.com/dolgoonnn"><img src="https://avatars.githubusercontent.com/u/83904398?s=48" width="24" height="24" alt=""></a> [dolgoonnn](https://github.com/dolgoonnn)<br><sub>Dolgoon</sub> | **624** | 517 | 16,808 | 4 | +8% | 1 | 20 | · | ▁▂▂▂▃▇▅▅█▇▇▃ |
+| 12 | <a href="https://github.com/dolgoonnn"><img src="https://avatars.githubusercontent.com/u/83904398?s=48" width="24" height="24" alt=""></a> [dolgoonnn](https://github.com/dolgoonnn)<br><sub>Dolgoon</sub> | **624** | 517 | 16,808 | 4 | +8% | 1 | 20 | 49 <sub>10.5%</sub> | ▁▂▂▂▃▇▅▅█▇▇▃ |
 | 13 | <a href="https://github.com/PQ-007"><img src="https://avatars.githubusercontent.com/u/129917243?s=48" width="24" height="24" alt=""></a> [PQ-007](https://github.com/PQ-007)<br><sub>Bilguuntushig</sub> | **607** | 750 | 934 | 0 | +85% | 0 | 21 | · | ▂▂▄▅▂▅▃▂▃▄█▃ |
 | 14 | <a href="https://github.com/enkhee-Osiris"><img src="https://avatars.githubusercontent.com/u/14227502?s=48" width="24" height="24" alt=""></a> [enkhee-Osiris](https://github.com/enkhee-Osiris)<br><sub>Enkh-Erdene &#40;osiris&#41;</sub> | **591** | 306 | 1,200 | 23 | -8% | 0 | 95 | · | ▂███▇▇▃▂▂▂▃▂ |
 | 15 | <a href="https://github.com/blgn94"><img src="https://avatars.githubusercontent.com/u/63008494?s=48" width="24" height="24" alt=""></a> [blgn94](https://github.com/blgn94)<br><sub>Bilguun</sub> | **562** | 108 | 8,200 | 6 | -8% | 1 | 22 | · | ▁▂▂▃▄▅▄█▇▄▆▄ |
@@ -184,11 +184,12 @@
 | 1 | <a href="https://github.com/zolbooo"><img src="https://avatars.githubusercontent.com/u/33338165?s=48" width="24" height="24" alt=""></a> [zolbooo](https://github.com/zolbooo)<br><sub>Oleg</sub> | **1,621 <sub>82.4%</sub>** | ▁▂▁▁▁▁▁▂▂▂▃█ |
 | 2 | <a href="https://github.com/orshih6"><img src="https://avatars.githubusercontent.com/u/34618353?s=48" width="24" height="24" alt=""></a> [orshih6](https://github.com/orshih6)<br><sub>Бат-Орших</sub> | **228 <sub>27.3%</sub>** | ▁▁▁▁▁▂▂▅█▄▇▆ |
 | 3 | <a href="https://github.com/kyuna0312"><img src="https://avatars.githubusercontent.com/u/31735410?s=48" width="24" height="24" alt=""></a> [kyuna0312](https://github.com/kyuna0312) | **94 <sub>11.7%</sub>** | ▁▁▁▂▃▆▄▄▄▂▂█ |
-| 4 | <a href="https://github.com/craftzbay"><img src="https://avatars.githubusercontent.com/u/37258996?s=48" width="24" height="24" alt=""></a> [craftzbay](https://github.com/craftzbay)<br><sub>Bayarsaikhan Otgonbayar</sub> | **24 <sub>1%</sub>** | ▁▁▁▁▂▂▁▁▃▅█▇ |
-| 5 | <a href="https://github.com/sadespresso"><img src="https://avatars.githubusercontent.com/u/51638223?s=48" width="24" height="24" alt=""></a> [sadespresso](https://github.com/sadespresso)<br><sub>Батмэнд Ганбаатар</sub> | **23 <sub>1.9%</sub>** | ▁▂▂▃▃▄▂▂▅▇█▆ |
-| 6 | <a href="https://github.com/themuuln"><img src="https://avatars.githubusercontent.com/u/75017829?s=48" width="24" height="24" alt=""></a> [themuuln](https://github.com/themuuln) | **9 <sub>0.6%</sub>** | ▇█▇█▆▆▄▃▆▅▆▄ |
-| 7 | <a href="https://github.com/ByamB4"><img src="https://avatars.githubusercontent.com/u/43212232?s=48" width="24" height="24" alt=""></a> [ByamB4](https://github.com/ByamB4)<br><sub>Byambadalai Sumiya</sub> | **4 <sub>6.3%</sub>** | ▇█▇▁▁▁▁▁▁▁▂▁ |
-| 8 | <a href="https://github.com/khangaikhuu"><img src="https://avatars.githubusercontent.com/u/1220899?s=48" width="24" height="24" alt=""></a> [khangaikhuu](https://github.com/khangaikhuu) | **2 <sub>0.8%</sub>** | ▂▂▂▁▂▅█▃▃▄▄▂ |
+| 4 | <a href="https://github.com/dolgoonnn"><img src="https://avatars.githubusercontent.com/u/83904398?s=48" width="24" height="24" alt=""></a> [dolgoonnn](https://github.com/dolgoonnn)<br><sub>Dolgoon</sub> | **49 <sub>10.5%</sub>** | ▁▂▂▂▃▇▅▅█▇▇▃ |
+| 5 | <a href="https://github.com/craftzbay"><img src="https://avatars.githubusercontent.com/u/37258996?s=48" width="24" height="24" alt=""></a> [craftzbay](https://github.com/craftzbay)<br><sub>Bayarsaikhan Otgonbayar</sub> | **24 <sub>1%</sub>** | ▁▁▁▁▂▂▁▁▃▅█▇ |
+| 6 | <a href="https://github.com/sadespresso"><img src="https://avatars.githubusercontent.com/u/51638223?s=48" width="24" height="24" alt=""></a> [sadespresso](https://github.com/sadespresso)<br><sub>Батмэнд Ганбаатар</sub> | **23 <sub>1.9%</sub>** | ▁▂▂▃▃▄▂▂▅▇█▆ |
+| 7 | <a href="https://github.com/themuuln"><img src="https://avatars.githubusercontent.com/u/75017829?s=48" width="24" height="24" alt=""></a> [themuuln](https://github.com/themuuln) | **9 <sub>0.6%</sub>** | ▇█▇█▆▆▄▃▆▅▆▄ |
+| 8 | <a href="https://github.com/ByamB4"><img src="https://avatars.githubusercontent.com/u/43212232?s=48" width="24" height="24" alt=""></a> [ByamB4](https://github.com/ByamB4)<br><sub>Byambadalai Sumiya</sub> | **4 <sub>6.3%</sub>** | ▇█▇▁▁▁▁▁▁▁▂▁ |
+| 9 | <a href="https://github.com/khangaikhuu"><img src="https://avatars.githubusercontent.com/u/1220899?s=48" width="24" height="24" alt=""></a> [khangaikhuu](https://github.com/khangaikhuu) | **2 <sub>0.8%</sub>** | ▂▂▂▁▂▅█▃▃▄▄▂ |
 
 </details>
 

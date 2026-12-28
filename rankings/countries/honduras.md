@@ -2,7 +2,7 @@
 
 100 ranked out of 3,416 developers who list Honduras on GitHub. Entry needs about 19 followers. Updated 2026-12-25.
 
-8 of the 11 people checked so far published commits co-authored with Claude in the past year.
+8 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/williamstevencole"><img src="https://avatars.githubusercontent.com/u/141452595?s=48" width="24" height="24" alt=""></a> [williamstevencole](https://github.com/williamstevencole)<br><sub>William Steven Cole Paz</sub> | **643** | 480 | 5,309 | 8 | -21% | 2 | 21 | 0 | ▁▂▁▃▃██▅▄▄▃▅ |
 | 10 | <a href="https://github.com/robertraf"><img src="https://avatars.githubusercontent.com/u/33938510?s=48" width="24" height="24" alt=""></a> [robertraf](https://github.com/robertraf)<br><sub>Roberto Ramírez</sub> | **630** | 159 | 5,467 | 2 | -13% | 0 | 35 | 59 <sub>62.8%</sub> | ▂▂▃▄▃█▄▅▄▄▆▇ |
 | 11 | <a href="https://github.com/Asterki"><img src="https://avatars.githubusercontent.com/u/69395859?s=48" width="24" height="24" alt=""></a> [Asterki](https://github.com/Asterki)<br><sub>Fernando Rivera</sub> | **623** | 519 | 1,659 | 3 | +164% | 0 | 56 | 0 | ▂▃▂▃▃▂▂▂▂▃█▃ |
-| 12 | <a href="https://github.com/GDriem"><img src="https://avatars.githubusercontent.com/u/34953083?s=48" width="24" height="24" alt=""></a> [GDriem](https://github.com/GDriem)<br><sub>Gadi Orellana</sub> | **609** | 323 | 2,226 | 2 | +34% | 18 | 21 | · | ▃▄▅▄▂▂▃▄▃█▅▁ |
+| 12 | <a href="https://github.com/GDriem"><img src="https://avatars.githubusercontent.com/u/34953083?s=48" width="24" height="24" alt=""></a> [GDriem](https://github.com/GDriem)<br><sub>Gadi Orellana</sub> | **609** | 323 | 2,226 | 2 | +34% | 18 | 21 | 0 | ▃▄▅▄▂▂▃▄▃█▅▁ |
 | 13 | <a href="https://github.com/jehielmartinez"><img src="https://avatars.githubusercontent.com/u/38274012?s=48" width="24" height="24" alt=""></a> [jehielmartinez](https://github.com/jehielmartinez)<br><sub>Jehiel Martinez</sub> | **608** | 108 | 4,139 | 0 | -32% | 0 | 20 | · | ▁▅▂▃▅▅▅█▇▄▃▄ |
 | 14 | <a href="https://github.com/aalvrz"><img src="https://avatars.githubusercontent.com/u/6859247?s=48" width="24" height="24" alt=""></a> [aalvrz](https://github.com/aalvrz)<br><sub>Andrés Álvarez</sub> | **575** | 106 | 2,583 | 0 | +38% | 0 | 88 | · | ▆█▅▅▄▇▆▅▄▇█▅ |
 | 15 | <a href="https://github.com/antoniolocandro"><img src="https://avatars.githubusercontent.com/u/4627073?s=48" width="24" height="24" alt=""></a> [antoniolocandro](https://github.com/antoniolocandro)<br><sub>Antonio Locandro</sub> | **565** | 967 | 967 | 0 | -42% | 0 | 33 | · | ▁▁▃█▃▄▅▇█▅▃▇ |

@@ -2,7 +2,7 @@
 
 102 ranked out of 45,161 developers who list Norway on GitHub. Entry needs about 344 followers. Updated 2026-12-25.
 
-10 of the 11 people checked so far published commits co-authored with Claude in the past year.
+11 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/ludeeus"><img src="https://avatars.githubusercontent.com/u/15093472?s=48" width="24" height="24" alt=""></a> [ludeeus](https://github.com/ludeeus)<br><sub>Joakim Sørensen</sub> | **869** | 2,502 | 5,873 | 1 | -7% | 1,202 | 741 | 180 <sub>30.3%</sub> | ▄█▆▄▃▃▅▃▃▄▄▃ |
 | 10 | <a href="https://github.com/oleavr"><img src="https://avatars.githubusercontent.com/u/735197?s=48" width="24" height="24" alt=""></a> [oleavr](https://github.com/oleavr)<br><sub>Ole André Vadla Ravnås</sub> | **863** | 10,822 | 10,822 | 4 | +10% | 36 | 2,003 | 1 | ▂▂▂▅▄▄▃▄▅▇█▆ |
 | 11 | <a href="https://github.com/raphw"><img src="https://avatars.githubusercontent.com/u/4489328?s=48" width="24" height="24" alt=""></a> [raphw](https://github.com/raphw)<br><sub>Rafael Winterhalter</sub> | **863** | 10,130 | 20,226 | 2 | -27% | 7 | 1,564 | 18 <sub>0.3%</sub> | ▁▁▁▁▁▂▄▄█▆▂▁ |
-| 12 | <a href="https://github.com/alexeyzimarev"><img src="https://avatars.githubusercontent.com/u/2821205?s=48" width="24" height="24" alt=""></a> [alexeyzimarev](https://github.com/alexeyzimarev)<br><sub>Alexey Zimarev</sub> | **860** | 2,960 | 8,900 | 1 | +2% | 80 | 609 | · | ▁▁▇▇▄▆█▆█▇█▃ |
+| 12 | <a href="https://github.com/alexeyzimarev"><img src="https://avatars.githubusercontent.com/u/2821205?s=48" width="24" height="24" alt=""></a> [alexeyzimarev](https://github.com/alexeyzimarev)<br><sub>Alexey Zimarev</sub> | **860** | 2,960 | 8,900 | 1 | +2% | 80 | 609 | 1,002 <sub>75.2%</sub> | ▁▁▇▇▄▆█▆█▇█▃ |
 | 13 | <a href="https://github.com/chrfalch"><img src="https://avatars.githubusercontent.com/u/875252?s=48" width="24" height="24" alt=""></a> [chrfalch](https://github.com/chrfalch)<br><sub>Christian Falch</sub> | **860** | 2,798 | 17,352 | 47 | +152% | 435 | 648 | · | ▁▁▂▂▁▁▁▁▁▁▃█ |
 | 14 | <a href="https://github.com/onmyway133"><img src="https://avatars.githubusercontent.com/u/2284279?s=48" width="24" height="24" alt=""></a> [onmyway133](https://github.com/onmyway133)<br><sub>Khoa</sub> | **850** | 2,503 | 9,653 | 61 | +208% | 0 | 2,438 | · | ▁▂▁▃▂▁▁▂▂██▇ |
 | 15 | <a href="https://github.com/marcusramberg"><img src="https://avatars.githubusercontent.com/u/5526?s=48" width="24" height="24" alt=""></a> [marcusramberg](https://github.com/marcusramberg)<br><sub>Marcus Ramberg</sub> | **843** | 46,642 | 48,640 | 1 | -0% | 171 | 374 | · | █▄▃▃▃▂▂▃▃▃▃▁ |
@@ -183,14 +183,15 @@
 
 | # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/bep"><img src="https://avatars.githubusercontent.com/u/394382?s=48" width="24" height="24" alt=""></a> [bep](https://github.com/bep)<br><sub>Bjørn Erik Pedersen</sub> | **227 <sub>10.5%</sub>** | ▅█▅▅▄▅▂▄▄▄▄▄ |
-| 2 | <a href="https://github.com/aurorascharff"><img src="https://avatars.githubusercontent.com/u/66901228?s=48" width="24" height="24" alt=""></a> [aurorascharff](https://github.com/aurorascharff)<br><sub>Aurora Scharff</sub> | **180 <sub>2.5%</sub>** | ▁▂▄█▅█▅▅▅▅▆▅ |
-| 3 | <a href="https://github.com/ludeeus"><img src="https://avatars.githubusercontent.com/u/15093472?s=48" width="24" height="24" alt=""></a> [ludeeus](https://github.com/ludeeus)<br><sub>Joakim Sørensen</sub> | **180 <sub>30.3%</sub>** | ▄█▆▄▃▃▅▃▃▄▄▃ |
-| 4 | <a href="https://github.com/mifi"><img src="https://avatars.githubusercontent.com/u/402547?s=48" width="24" height="24" alt=""></a> [mifi](https://github.com/mifi)<br><sub>Mikael Finstad</sub> | **178 <sub>9.8%</sub>** | ▁▂▂▁▁▂▁▂▃▆█▆ |
-| 5 | <a href="https://github.com/eonist"><img src="https://avatars.githubusercontent.com/u/11816788?s=48" width="24" height="24" alt=""></a> [eonist](https://github.com/eonist)<br><sub>André J</sub> | **77 <sub>0.8%</sub>** | ▅▁▁▇▄▇█▄▁▅▇▇ |
-| 6 | <a href="https://github.com/Starefossen"><img src="https://avatars.githubusercontent.com/u/968267?s=48" width="24" height="24" alt=""></a> [Starefossen](https://github.com/Starefossen)<br><sub>Hans Kristian Flaatten</sub> | **74 <sub>0.8%</sub>** | ▁▁▁▂▂▂▂▂▃▄██ |
-| 7 | <a href="https://github.com/raphw"><img src="https://avatars.githubusercontent.com/u/4489328?s=48" width="24" height="24" alt=""></a> [raphw](https://github.com/raphw)<br><sub>Rafael Winterhalter</sub> | **18 <sub>0.3%</sub>** | ▁▁▁▁▁▂▄▄█▆▂▁ |
-| 8 | <a href="https://github.com/antonbabenko"><img src="https://avatars.githubusercontent.com/u/393243?s=48" width="24" height="24" alt=""></a> [antonbabenko](https://github.com/antonbabenko)<br><sub>Anton Babenko</sub> | **2 <sub>0.1%</sub>** | ▁▁▁▂▂▃▁▂▅▆█▅ |
+| 1 | <a href="https://github.com/alexeyzimarev"><img src="https://avatars.githubusercontent.com/u/2821205?s=48" width="24" height="24" alt=""></a> [alexeyzimarev](https://github.com/alexeyzimarev)<br><sub>Alexey Zimarev</sub> | **1,002 <sub>75.2%</sub>** | ▁▁▇▇▄▆█▆█▇█▃ |
+| 2 | <a href="https://github.com/bep"><img src="https://avatars.githubusercontent.com/u/394382?s=48" width="24" height="24" alt=""></a> [bep](https://github.com/bep)<br><sub>Bjørn Erik Pedersen</sub> | **227 <sub>10.5%</sub>** | ▅█▅▅▄▅▂▄▄▄▄▄ |
+| 3 | <a href="https://github.com/aurorascharff"><img src="https://avatars.githubusercontent.com/u/66901228?s=48" width="24" height="24" alt=""></a> [aurorascharff](https://github.com/aurorascharff)<br><sub>Aurora Scharff</sub> | **180 <sub>2.5%</sub>** | ▁▂▄█▅█▅▅▅▅▆▅ |
+| 4 | <a href="https://github.com/ludeeus"><img src="https://avatars.githubusercontent.com/u/15093472?s=48" width="24" height="24" alt=""></a> [ludeeus](https://github.com/ludeeus)<br><sub>Joakim Sørensen</sub> | **180 <sub>30.3%</sub>** | ▄█▆▄▃▃▅▃▃▄▄▃ |
+| 5 | <a href="https://github.com/mifi"><img src="https://avatars.githubusercontent.com/u/402547?s=48" width="24" height="24" alt=""></a> [mifi](https://github.com/mifi)<br><sub>Mikael Finstad</sub> | **178 <sub>9.8%</sub>** | ▁▂▂▁▁▂▁▂▃▆█▆ |
+| 6 | <a href="https://github.com/eonist"><img src="https://avatars.githubusercontent.com/u/11816788?s=48" width="24" height="24" alt=""></a> [eonist](https://github.com/eonist)<br><sub>André J</sub> | **77 <sub>0.8%</sub>** | ▅▁▁▇▄▇█▄▁▅▇▇ |
+| 7 | <a href="https://github.com/Starefossen"><img src="https://avatars.githubusercontent.com/u/968267?s=48" width="24" height="24" alt=""></a> [Starefossen](https://github.com/Starefossen)<br><sub>Hans Kristian Flaatten</sub> | **74 <sub>0.8%</sub>** | ▁▁▁▂▂▂▂▂▃▄██ |
+| 8 | <a href="https://github.com/raphw"><img src="https://avatars.githubusercontent.com/u/4489328?s=48" width="24" height="24" alt=""></a> [raphw](https://github.com/raphw)<br><sub>Rafael Winterhalter</sub> | **18 <sub>0.3%</sub>** | ▁▁▁▁▁▂▄▄█▆▂▁ |
+| 9 | <a href="https://github.com/antonbabenko"><img src="https://avatars.githubusercontent.com/u/393243?s=48" width="24" height="24" alt=""></a> [antonbabenko](https://github.com/antonbabenko)<br><sub>Anton Babenko</sub> | **2 <sub>0.1%</sub>** | ▁▁▁▂▂▃▁▂▅▆█▅ |
 
 </details>
 

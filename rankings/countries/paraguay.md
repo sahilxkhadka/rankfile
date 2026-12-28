@@ -2,7 +2,7 @@
 
 102 ranked out of 4,784 developers who list Paraguay on GitHub. Entry needs about 39 followers. Updated 2026-12-25.
 
-6 of the 11 people checked so far published commits co-authored with Claude in the past year.
+7 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/replay"><img src="https://avatars.githubusercontent.com/u/195371?s=48" width="24" height="24" alt=""></a> [replay](https://github.com/replay)<br><sub>Mauro Stettler</sub> | **653** | 173 | 2,139 | 3 | +31% | 79 | 104 | 10 <sub>18.2%</sub> | ▄▅█▃▂▅▄▄▄▆▆▅ |
 | 10 | <a href="https://github.com/garyservin"><img src="https://avatars.githubusercontent.com/u/475165?s=48" width="24" height="24" alt=""></a> [garyservin](https://github.com/garyservin)<br><sub>Gary Servin</sub> | **639** | 149 | 1,405 | 0 | +105% | 78 | 154 | 0 | ▂▂▇▃▃▄▂▃▄▄█▂ |
 | 11 | <a href="https://github.com/tchx84"><img src="https://avatars.githubusercontent.com/u/481418?s=48" width="24" height="24" alt=""></a> [tchx84](https://github.com/tchx84)<br><sub>Martin Abente Lahaye</sub> | **618** | 378 | 519 | 0 | +82% | 105 | 266 | 0 | ▃▇██▅▂▁▂▄▃▄▄ |
-| 12 | <a href="https://github.com/juanhuttemann"><img src="https://avatars.githubusercontent.com/u/6674725?s=48" width="24" height="24" alt=""></a> [juanhuttemann](https://github.com/juanhuttemann)<br><sub>Juan Hüttemann</sub> | **609** | 1,218 | 3,441 | 16 | +54% | 0 | 82 | · | ▃▄▅▂▂▅▄▆▄▆█▇ |
+| 12 | <a href="https://github.com/juanhuttemann"><img src="https://avatars.githubusercontent.com/u/6674725?s=48" width="24" height="24" alt=""></a> [juanhuttemann](https://github.com/juanhuttemann)<br><sub>Juan Hüttemann</sub> | **609** | 1,218 | 3,441 | 16 | +54% | 0 | 82 | 10 <sub>0.9%</sub> | ▃▄▅▂▂▅▄▆▄▆█▇ |
 | 13 | <a href="https://github.com/kennym"><img src="https://avatars.githubusercontent.com/u/160117?s=48" width="24" height="24" alt=""></a> [kennym](https://github.com/kennym)<br><sub>Kenny Meyer</sub> | **605** | 54 | 6,968 | 4 | +1% | 3 | 193 | · | ▂▃▄▄▃▃▅▄▆▅█▄ |
 | 14 | <a href="https://github.com/emilioeduardob"><img src="https://avatars.githubusercontent.com/u/18532?s=48" width="24" height="24" alt=""></a> [emilioeduardob](https://github.com/emilioeduardob)<br><sub>Emilio Blanco</sub> | **594** | 119 | 4,367 | 0 | +5% | 1 | 51 | · | ▂▂▁▃▅█▄▄█▄▆▆ |
 | 15 | <a href="https://github.com/lexzer42"><img src="https://avatars.githubusercontent.com/u/134535937?s=48" width="24" height="24" alt=""></a> [lexzer42](https://github.com/lexzer42)<br><sub>Oscar Rojas</sub> | **572** | 310 | 1,007 | 16 | -23% | 0 | 573 | · | ▄▅█▅▄▄▃▄█▅▄▂ |
@@ -187,8 +187,9 @@
 | 2 | <a href="https://github.com/zot24"><img src="https://avatars.githubusercontent.com/u/678498?s=48" width="24" height="24" alt=""></a> [zot24](https://github.com/zot24) | **582 <sub>56.6%</sub>** | ▃▂▂▄▇▅▅▃▅▇▅█ |
 | 3 | <a href="https://github.com/mathiasgrimm"><img src="https://avatars.githubusercontent.com/u/450069?s=48" width="24" height="24" alt=""></a> [mathiasgrimm](https://github.com/mathiasgrimm)<br><sub>Mathias Grimm</sub> | **370 <sub>40.9%</sub>** | ▁▂▁▁▁▂▂▁▃▃▃█ |
 | 4 | <a href="https://github.com/replay"><img src="https://avatars.githubusercontent.com/u/195371?s=48" width="24" height="24" alt=""></a> [replay](https://github.com/replay)<br><sub>Mauro Stettler</sub> | **10 <sub>18.2%</sub>** | ▄▅█▃▂▅▄▄▄▆▆▅ |
-| 5 | <a href="https://github.com/matiasinsaurralde"><img src="https://avatars.githubusercontent.com/u/20110?s=48" width="24" height="24" alt=""></a> [matiasinsaurralde](https://github.com/matiasinsaurralde)<br><sub>Matías Insaurralde</sub> | **8 <sub>1.6%</sub>** | ▃▅▆▇▅██▇█▅█▃ |
-| 6 | <a href="https://github.com/melizeche"><img src="https://avatars.githubusercontent.com/u/484773?s=48" width="24" height="24" alt=""></a> [melizeche](https://github.com/melizeche)<br><sub>Marcelo Elizeche Landó</sub> | **6 <sub>0.4%</sub>** | ▅▇▂▂▄▅▁▃▅▂▆█ |
+| 5 | <a href="https://github.com/juanhuttemann"><img src="https://avatars.githubusercontent.com/u/6674725?s=48" width="24" height="24" alt=""></a> [juanhuttemann](https://github.com/juanhuttemann)<br><sub>Juan Hüttemann</sub> | **10 <sub>0.9%</sub>** | ▃▄▅▂▂▅▄▆▄▆█▇ |
+| 6 | <a href="https://github.com/matiasinsaurralde"><img src="https://avatars.githubusercontent.com/u/20110?s=48" width="24" height="24" alt=""></a> [matiasinsaurralde](https://github.com/matiasinsaurralde)<br><sub>Matías Insaurralde</sub> | **8 <sub>1.6%</sub>** | ▃▅▆▇▅██▇█▅█▃ |
+| 7 | <a href="https://github.com/melizeche"><img src="https://avatars.githubusercontent.com/u/484773?s=48" width="24" height="24" alt=""></a> [melizeche](https://github.com/melizeche)<br><sub>Marcelo Elizeche Landó</sub> | **6 <sub>0.4%</sub>** | ▅▇▂▂▄▅▁▃▅▂▆█ |
 
 </details>
 
