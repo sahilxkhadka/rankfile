@@ -2,7 +2,7 @@
 
 99 ranked out of 7,528 developers who list Dominican Republic on GitHub. Entry needs about 53 followers. Updated 2026-12-25.
 
-8 of the 12 people checked so far published commits co-authored with Claude in the past year.
+8 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/sgermosen"><img src="https://avatars.githubusercontent.com/u/23745678?s=48" width="24" height="24" alt=""></a> [sgermosen](https://github.com/sgermosen)<br><sub>Starling Germosen</sub> | **659** | 242 | 2,075 | 9 | +107% | 0 | 729 | 16 <sub>9.1%</sub> | ▁▂▂▂▁▂▂▂▂▂█▆ |
 | 11 | <a href="https://github.com/GianCastle"><img src="https://avatars.githubusercontent.com/u/6842883?s=48" width="24" height="24" alt=""></a> [GianCastle](https://github.com/GianCastle)<br><sub>Giancarlos Castillo</sub> | **657** | 229 | 2,582 | 0 | +86% | 0 | 54 | 0 | ▄▇▇▆█▅▃▃▃▃█▇ |
 | 12 | <a href="https://github.com/felixalguzman"><img src="https://avatars.githubusercontent.com/u/17243615?s=48" width="24" height="24" alt=""></a> [felixalguzman](https://github.com/felixalguzman)<br><sub>Félix Alejandro Guzmán</sub> | **632** | 262 | 3,707 | 0 | -64% | 0 | 88 | 114 <sub>68.7%</sub> | ▂█▅▄▅▅▄▄▂▂▂▂ |
-| 13 | <a href="https://github.com/Rudxain"><img src="https://avatars.githubusercontent.com/u/76864299?s=48" width="24" height="24" alt=""></a> [Rudxain](https://github.com/Rudxain)<br><sub>Ricardo Fernández Serrata</sub> | **624** | 1,143 | 1,143 | 1 | -5% | 26 | 91 | · | ▄▂▃▂▂█▃▂▁▁▃▃ |
+| 13 | <a href="https://github.com/Rudxain"><img src="https://avatars.githubusercontent.com/u/76864299?s=48" width="24" height="24" alt=""></a> [Rudxain](https://github.com/Rudxain)<br><sub>Ricardo Fernández Serrata</sub> | **624** | 1,143 | 1,143 | 1 | -5% | 26 | 91 | 0 | ▄▂▃▂▂█▃▂▁▁▃▃ |
 | 14 | <a href="https://github.com/jeasoft"><img src="https://avatars.githubusercontent.com/u/424073?s=48" width="24" height="24" alt=""></a> [jeasoft](https://github.com/jeasoft)<br><sub>Jearel Alcantara</sub> | **618** | 716 | 5,222 | 24 | +35% | 0 | 83 | · | ▁▂▁▂▆▃▂▂▂▂▆█ |
 | 15 | <a href="https://github.com/ming-tsai"><img src="https://avatars.githubusercontent.com/u/37890026?s=48" width="24" height="24" alt=""></a> [ming-tsai](https://github.com/ming-tsai)<br><sub>Ming Tsai</sub> | **608** | 92 | 888 | 365+ | +218% | 0 | 107 | · | ▂▂▂▂▂▂▂▂▂▂▃█ |
 | 16 | <a href="https://github.com/javisperez"><img src="https://avatars.githubusercontent.com/u/4766570?s=48" width="24" height="24" alt=""></a> [javisperez](https://github.com/javisperez)<br><sub>Javis V. Pérez</sub> | **602** | 181 | 620 | 0 | +45% | 27 | 99 | · | ▃█▅▆▅▅▅▃▃▄█▅ |

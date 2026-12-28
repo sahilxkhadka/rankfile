@@ -2,7 +2,7 @@
 
 99 ranked out of 7,775 developers who list Iraq on GitHub. Entry needs about 57 followers. Updated 2026-12-25.
 
-5 of the 12 people checked so far published commits co-authored with Claude in the past year.
+5 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/devmuaz"><img src="https://avatars.githubusercontent.com/u/17835497?s=48" width="24" height="24" alt=""></a> [devmuaz](https://github.com/devmuaz)<br><sub>AbdulMuaz Aqeel</sub> | **536** | 514 | 610 | 0 | +153% | 0 | 322 | 0 | ▂▂▁█▆▁▁▂▄▄▄▂ |
 | 11 | <a href="https://github.com/broosk1993"><img src="https://avatars.githubusercontent.com/u/5348148?s=48" width="24" height="24" alt=""></a> [broosk1993](https://github.com/broosk1993)<br><sub>Brusk Awat</sub> | **526** | 27 | 5,559 | 6 | +82% | 6 | 148 | 11 <sub>61.1%</sub> | ▁▂▁▂▃▂▂▂▂█▅▇ |
 | 12 | <a href="https://github.com/dashty94"><img src="https://avatars.githubusercontent.com/u/25871642?s=48" width="24" height="24" alt=""></a> [dashty94](https://github.com/dashty94)<br><sub>Dashty Frya</sub> | **525** | 46 | 4,331 | 7 | +13% | 0 | 89 | 0 | ▄▅▄▅▅▆▅▆▄▇█▆ |
-| 13 | <a href="https://github.com/kosratdev"><img src="https://avatars.githubusercontent.com/u/10336475?s=48" width="24" height="24" alt=""></a> [kosratdev](https://github.com/kosratdev)<br><sub>Kosrat Ahmed</sub> | **520** | 17 | 2,803 | 14 | -5% | 0 | 170 | · | ▂▅▃▄▄▆▄▃▃▃▄█ |
+| 13 | <a href="https://github.com/kosratdev"><img src="https://avatars.githubusercontent.com/u/10336475?s=48" width="24" height="24" alt=""></a> [kosratdev](https://github.com/kosratdev)<br><sub>Kosrat Ahmed</sub> | **520** | 17 | 2,803 | 14 | -5% | 0 | 170 | 0 | ▂▅▃▄▄▆▄▃▃▃▄█ |
 | 14 | <a href="https://github.com/RawandDev"><img src="https://avatars.githubusercontent.com/u/82733587?s=48" width="24" height="24" alt=""></a> [RawandDev](https://github.com/RawandDev)<br><sub>Rawand</sub> | **513** | 13 | 1,836 | 5 | +10% | 0 | 89 | · | ▅▆▄▇▄▃▅▅█▅█▄ |
 | 15 | <a href="https://github.com/laith43d"><img src="https://avatars.githubusercontent.com/u/868008?s=48" width="24" height="24" alt=""></a> [laith43d](https://github.com/laith43d)<br><sub>Layth Zahid</sub> | **512** | 22 | 13,033 | 192 | +5% | 0 | 129 | · | ▁▁▁▂▃▄▂▂▄█▆▅ |
 | 16 | <a href="https://github.com/Ali1Ammar"><img src="https://avatars.githubusercontent.com/u/18378766?s=48" width="24" height="24" alt=""></a> [Ali1Ammar](https://github.com/Ali1Ammar)<br><sub>Ali Ammar</sub> | **505** | 33 | 3,261 | 11 | +26% | 0 | 63 | · | ▃▂█▄▃▆▃▄▃▂▆█ |

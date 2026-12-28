@@ -2,7 +2,7 @@
 
 99 ranked out of 1,114 developers who list Burkina Faso on GitHub. Entry needs about 8 followers. Updated 2026-12-25.
 
-7 of the 12 people checked so far published commits co-authored with Claude in the past year.
+8 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/serge-eric-kalaga"><img src="https://avatars.githubusercontent.com/u/73985179?s=48" width="24" height="24" alt=""></a> [serge-eric-kalaga](https://github.com/serge-eric-kalaga)<br><sub>KALAGA Serge Eric</sub> | **580** | 570 | 2,935 | 11 | +45% | 0 | 24 | 0 | ▃▅█▇▅▅▅▂▅▄▅▄ |
 | 11 | <a href="https://github.com/ao627515"><img src="https://avatars.githubusercontent.com/u/104501708?s=48" width="24" height="24" alt=""></a> [ao627515](https://github.com/ao627515)<br><sub>Abdoul Aziz Ouedraogo</sub> | **571** | 155 | 2,883 | 0 | -42% | 0 | 15 | 0 | ▆▆▄▃▆█▄▅▆▄▃▃ |
 | 12 | <a href="https://github.com/ArielShadrac"><img src="https://avatars.githubusercontent.com/u/155587622?s=48" width="24" height="24" alt=""></a> [ArielShadrac](https://github.com/ArielShadrac)<br><sub>Ouedraogo Fildouindé Ariel Shadrac</sub> | **569** | 1,360 | 2,426 | 0 | -15% | 6 | 39 | 0 | ▁▂▅▄█▄▂▁▂▃▁▂ |
-| 13 | <a href="https://github.com/NockiDevTech"><img src="https://avatars.githubusercontent.com/u/178903818?s=48" width="24" height="24" alt=""></a> [NockiDevTech](https://github.com/NockiDevTech)<br><sub>Lankoande  Enock</sub> | **553** | 314 | 1,744 | 1 | +62% | 0 | 57 | · | ▁▁▂▂▃▃▄▄▄▆█▅ |
+| 13 | <a href="https://github.com/NockiDevTech"><img src="https://avatars.githubusercontent.com/u/178903818?s=48" width="24" height="24" alt=""></a> [NockiDevTech](https://github.com/NockiDevTech)<br><sub>Lankoande  Enock</sub> | **553** | 314 | 1,744 | 1 | +62% | 0 | 57 | 2 <sub>0.7%</sub> | ▁▁▂▂▃▃▄▄▄▆█▅ |
 | 14 | <a href="https://github.com/Will-create"><img src="https://avatars.githubusercontent.com/u/58294883?s=48" width="24" height="24" alt=""></a> [Will-create](https://github.com/Will-create)<br><sub>Louis Bertson</sub> | **550** | 73 | 708 | 0 | -24% | 0 | 177 | · | ▅█▇▂▃▄▄▄▄▃▄▂ |
 | 15 | <a href="https://github.com/kulturman"><img src="https://avatars.githubusercontent.com/u/11850979?s=48" width="24" height="24" alt=""></a> [kulturman](https://github.com/kulturman)<br><sub>Arnaud Bakyono </sub> | **547** | 128 | 5,259 | 365+ | -8% | 0 | 38 | · | ▅▅▆█▂▆▅▅▆▅▆█ |
 | 16 | <a href="https://github.com/sokevinjonas"><img src="https://avatars.githubusercontent.com/u/142751744?s=48" width="24" height="24" alt=""></a> [sokevinjonas](https://github.com/sokevinjonas)<br><sub>SO Kevin Jonas Gningnabe</sub> | **545** | 1,420 | 4,339 | 2 | -46% | 0 | 40 | · | ▁▁▁▁▁▁▃▄█▁▂▁ |
@@ -185,7 +185,8 @@
 | 3 | <a href="https://github.com/Y4NN777"><img src="https://avatars.githubusercontent.com/u/171065166?s=48" width="24" height="24" alt=""></a> [Y4NN777](https://github.com/Y4NN777)<br><sub>Ragnang-Newende Yanis Axel DABO</sub> | **14 <sub>0.4%</sub>** | ▂▂▁▁▁▃▁▂█▂▇█ |
 | 4 | <a href="https://github.com/nanaelie"><img src="https://avatars.githubusercontent.com/u/91574567?s=48" width="24" height="24" alt=""></a> [nanaelie](https://github.com/nanaelie)<br><sub>Nana Elie </sub> | **4 <sub>0.7%</sub>** | ▆▄▂▃▅▇▇▇█▂██ |
 | 5 | <a href="https://github.com/NICE-DEV226"><img src="https://avatars.githubusercontent.com/u/218308544?s=48" width="24" height="24" alt=""></a> [NICE-DEV226](https://github.com/NICE-DEV226)<br><sub>Azaël Wend-panga SAWADOGO </sub> | **3 <sub>0.3%</sub>** | ▁▁▁▁▁▁▁▃▃▆█▄ |
-| 6 | <a href="https://github.com/jomvick"><img src="https://avatars.githubusercontent.com/u/217502378?s=48" width="24" height="24" alt=""></a> [jomvick](https://github.com/jomvick)<br><sub>koanda chekib</sub> | **1 <sub>0.1%</sub>** | ▁▁▁▁▂▃▁▃▅▆█▆ |
+| 6 | <a href="https://github.com/NockiDevTech"><img src="https://avatars.githubusercontent.com/u/178903818?s=48" width="24" height="24" alt=""></a> [NockiDevTech](https://github.com/NockiDevTech)<br><sub>Lankoande  Enock</sub> | **2 <sub>0.7%</sub>** | ▁▁▂▂▃▃▄▄▄▆█▅ |
+| 7 | <a href="https://github.com/jomvick"><img src="https://avatars.githubusercontent.com/u/217502378?s=48" width="24" height="24" alt=""></a> [jomvick](https://github.com/jomvick)<br><sub>koanda chekib</sub> | **1 <sub>0.1%</sub>** | ▁▁▁▁▂▃▁▃▅▆█▆ |
 
 </details>
 

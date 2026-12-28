@@ -2,7 +2,7 @@
 
 102 ranked out of 32,414 developers who list Greece on GitHub. Entry needs about 220 followers. Updated 2026-12-25.
 
-8 of the 12 people checked so far published commits co-authored with Claude in the past year.
+9 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/chatziko"><img src="https://avatars.githubusercontent.com/u/362089?s=48" width="24" height="24" alt=""></a> [chatziko](https://github.com/chatziko)<br><sub>Kostas Chatzikokolakis</sub> | **787** | 2,977 | 7,817 | 131 | +4% | 0 | 299 | 35 <sub>2%</sub> | ▁▂▂▁▁▂▄▅█▅▇▄ |
 | 11 | <a href="https://github.com/sger"><img src="https://avatars.githubusercontent.com/u/118588?s=48" width="24" height="24" alt=""></a> [sger](https://github.com/sger)<br><sub>Spiros Gerokostas</sub> | **775** | 6,511 | 6,520 | 7 | +113% | 0 | 231 | 13 <sub>0.4%</sub> | ▁▃▃▄▂▁▁▁▅▂█▅ |
 | 12 | <a href="https://github.com/daviwil"><img src="https://avatars.githubusercontent.com/u/79405?s=48" width="24" height="24" alt=""></a> [daviwil](https://github.com/daviwil)<br><sub>David Wilson</sub> | **756** | 2,211 | 3,985 | 4 | +160% | 0 | 1,980 | 0 | ▁▁▁▁▁▂▂▁▇█▄▃ |
-| 13 | <a href="https://github.com/mandarini"><img src="https://avatars.githubusercontent.com/u/6603745?s=48" width="24" height="24" alt=""></a> [mandarini](https://github.com/mandarini)<br><sub>Katerina Skroumpelou</sub> | **748** | 2,138 | 2,309 | 0 | -71% | 773 | 547 | · | ▃▆▄▇▅▄▆▄█▃▁▁ |
+| 13 | <a href="https://github.com/mandarini"><img src="https://avatars.githubusercontent.com/u/6603745?s=48" width="24" height="24" alt=""></a> [mandarini](https://github.com/mandarini)<br><sub>Katerina Skroumpelou</sub> | **748** | 2,138 | 2,309 | 0 | -71% | 773 | 547 | 37 <sub>3.1%</sub> | ▃▆▄▇▅▄▆▄█▃▁▁ |
 | 14 | <a href="https://github.com/skmp"><img src="https://avatars.githubusercontent.com/u/393266?s=48" width="24" height="24" alt=""></a> [skmp](https://github.com/skmp)<br><sub>Stefanos Kornilios Mitsis Poiitidis</sub> | **747** | 3,307 | 5,557 | 39 | +163% | 0 | 253 | · | ▁▂▂▂▁▁▂▁▁█▄▅ |
 | 15 | <a href="https://github.com/maldevel"><img src="https://avatars.githubusercontent.com/u/3490557?s=48" width="24" height="24" alt=""></a> [maldevel](https://github.com/maldevel) | **724** | 201 | 7,224 | 26 | +67% | 0 | 1,410 | · | ▁▁▁▁▁▂▁▂▂▂█▇ |
 | 16 | <a href="https://github.com/sgoudelis"><img src="https://avatars.githubusercontent.com/u/4840328?s=48" width="24" height="24" alt=""></a> [sgoudelis](https://github.com/sgoudelis)<br><sub>Efstratios Goudelis</sub> | **722** | 2,249 | 2,513 | 0 | +44% | 1 | 250 | · | ▆▅▂▆▅▅▅▃▄▅█▆ |
@@ -186,11 +186,12 @@
 | 1 | <a href="https://github.com/pablof7z"><img src="https://avatars.githubusercontent.com/u/779813?s=48" width="24" height="24" alt=""></a> [pablof7z](https://github.com/pablof7z)<br><sub>Pablo Fernandez</sub> | **6,616 <sub>36.3%</sub>** | ▂▂▂▃▄█▇▄▃▂▂▃ |
 | 2 | <a href="https://github.com/aristath"><img src="https://avatars.githubusercontent.com/u/588688?s=48" width="24" height="24" alt=""></a> [aristath](https://github.com/aristath)<br><sub>Ari Stathopoulos</sub> | **122 <sub>2%</sub>** | ▁▄▅▄▇▅█▇█▄▆▃ |
 | 3 | <a href="https://github.com/gakonst"><img src="https://avatars.githubusercontent.com/u/17802178?s=48" width="24" height="24" alt=""></a> [gakonst](https://github.com/gakonst)<br><sub>Georgios Konstantopoulos</sub> | **82 <sub>0.3%</sub>** | ▁▃▂▁▁▁▁▁▂▃█▄ |
-| 4 | <a href="https://github.com/chatziko"><img src="https://avatars.githubusercontent.com/u/362089?s=48" width="24" height="24" alt=""></a> [chatziko](https://github.com/chatziko)<br><sub>Kostas Chatzikokolakis</sub> | **35 <sub>2%</sub>** | ▁▂▂▁▁▂▄▅█▅▇▄ |
-| 5 | <a href="https://github.com/ktsaou"><img src="https://avatars.githubusercontent.com/u/2662304?s=48" width="24" height="24" alt=""></a> [ktsaou](https://github.com/ktsaou)<br><sub>Costa Tsaousis</sub> | **21 <sub>0.4%</sub>** | ▁▂▂▃▂█▄▅▆▄▃▂ |
-| 6 | <a href="https://github.com/geoand"><img src="https://avatars.githubusercontent.com/u/4374975?s=48" width="24" height="24" alt=""></a> [geoand](https://github.com/geoand)<br><sub>Georgios Andrianakis</sub> | **17 <sub>0.5%</sub>** | ▃▅▃▅▅▅▄▃▅▅█▄ |
-| 7 | <a href="https://github.com/sger"><img src="https://avatars.githubusercontent.com/u/118588?s=48" width="24" height="24" alt=""></a> [sger](https://github.com/sger)<br><sub>Spiros Gerokostas</sub> | **13 <sub>0.4%</sub>** | ▁▃▃▄▂▁▁▁▅▂█▅ |
-| 8 | <a href="https://github.com/skorokithakis"><img src="https://avatars.githubusercontent.com/u/23648?s=48" width="24" height="24" alt=""></a> [skorokithakis](https://github.com/skorokithakis)<br><sub>Stavros Korokithakis</sub> | **3 <sub>0.1%</sub>** | ▂▃▄▄▄▂▂▃▅▄▆█ |
+| 4 | <a href="https://github.com/mandarini"><img src="https://avatars.githubusercontent.com/u/6603745?s=48" width="24" height="24" alt=""></a> [mandarini](https://github.com/mandarini)<br><sub>Katerina Skroumpelou</sub> | **37 <sub>3.1%</sub>** | ▃▆▄▇▅▄▆▄█▃▁▁ |
+| 5 | <a href="https://github.com/chatziko"><img src="https://avatars.githubusercontent.com/u/362089?s=48" width="24" height="24" alt=""></a> [chatziko](https://github.com/chatziko)<br><sub>Kostas Chatzikokolakis</sub> | **35 <sub>2%</sub>** | ▁▂▂▁▁▂▄▅█▅▇▄ |
+| 6 | <a href="https://github.com/ktsaou"><img src="https://avatars.githubusercontent.com/u/2662304?s=48" width="24" height="24" alt=""></a> [ktsaou](https://github.com/ktsaou)<br><sub>Costa Tsaousis</sub> | **21 <sub>0.4%</sub>** | ▁▂▂▃▂█▄▅▆▄▃▂ |
+| 7 | <a href="https://github.com/geoand"><img src="https://avatars.githubusercontent.com/u/4374975?s=48" width="24" height="24" alt=""></a> [geoand](https://github.com/geoand)<br><sub>Georgios Andrianakis</sub> | **17 <sub>0.5%</sub>** | ▃▅▃▅▅▅▄▃▅▅█▄ |
+| 8 | <a href="https://github.com/sger"><img src="https://avatars.githubusercontent.com/u/118588?s=48" width="24" height="24" alt=""></a> [sger](https://github.com/sger)<br><sub>Spiros Gerokostas</sub> | **13 <sub>0.4%</sub>** | ▁▃▃▄▂▁▁▁▅▂█▅ |
+| 9 | <a href="https://github.com/skorokithakis"><img src="https://avatars.githubusercontent.com/u/23648?s=48" width="24" height="24" alt=""></a> [skorokithakis](https://github.com/skorokithakis)<br><sub>Stavros Korokithakis</sub> | **3 <sub>0.1%</sub>** | ▂▃▄▄▄▂▂▃▅▄▆█ |
 
 </details>
 

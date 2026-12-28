@@ -2,7 +2,7 @@
 
 101 ranked out of 2,666 developers who list Ivory Coast on GitHub. Entry needs about 20 followers. Updated 2026-12-25.
 
-5 of the 12 people checked so far published commits co-authored with Claude in the past year.
+6 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/JeanPhilippeKernel"><img src="https://avatars.githubusercontent.com/u/11836730?s=48" width="24" height="24" alt=""></a> [JeanPhilippeKernel](https://github.com/JeanPhilippeKernel)<br><sub>Jean Philippe</sub> | **622** | 782 | 782 | 5 | -75% | 41 | 72 | 0 | ▁▁▁▁▁▁▂██▂▂▂ |
 | 11 | <a href="https://github.com/KamadoSama"><img src="https://avatars.githubusercontent.com/u/89314388?s=48" width="24" height="24" alt=""></a> [KamadoSama](https://github.com/KamadoSama)<br><sub>TAHO Gnomblehi Ben Arthur</sub> | **622** | 217 | 3,014 | 4 | -14% | 0 | 60 | 0 | ▂▃▃▄▄█▅▄▄▄▅▃ |
 | 12 | <a href="https://github.com/Yaya12085"><img src="https://avatars.githubusercontent.com/u/63175231?s=48" width="24" height="24" alt=""></a> [Yaya12085](https://github.com/Yaya12085)<br><sub>Yaya Mohamed</sub> | **620** | 283 | 2,056 | 12 | +13% | 5 | 90 | 0 | ▃▅▄▅▅▅▅▅▆▆█▃ |
-| 13 | <a href="https://github.com/elysee15"><img src="https://avatars.githubusercontent.com/u/54010836?s=48" width="24" height="24" alt=""></a> [elysee15](https://github.com/elysee15)<br><sub>Elysee Bleu</sub> | **610** | 228 | 2,205 | 6 | +26% | 0 | 22 | · | ▂▂▃▄▃▄▃▃█▄█▅ |
+| 13 | <a href="https://github.com/elysee15"><img src="https://avatars.githubusercontent.com/u/54010836?s=48" width="24" height="24" alt=""></a> [elysee15](https://github.com/elysee15)<br><sub>Elysee Bleu</sub> | **610** | 228 | 2,205 | 6 | +26% | 0 | 22 | 27 <sub>17%</sub> | ▂▂▃▄▃▄▃▃█▄█▅ |
 | 14 | <a href="https://github.com/juniorbrindou"><img src="https://avatars.githubusercontent.com/u/35270982?s=48" width="24" height="24" alt=""></a> [juniorbrindou](https://github.com/juniorbrindou)<br><sub>Junior Brindou</sub> | **598** | 622 | 7,614 | 5 | +12% | 0 | 21 | · | ▁▁▂▂▁▄▂▃▄▇█▄ |
 | 15 | <a href="https://github.com/adrielzimbril"><img src="https://avatars.githubusercontent.com/u/109924237?s=48" width="24" height="24" alt=""></a> [adrielzimbril](https://github.com/adrielzimbril)<br><sub>Adriel Zimbril</sub> | **594** | 3,092 | 7,699 | 0 | -73% | 1 | 27 | · | ▂▂▄█▃▁▂▅▅▁▁▁ |
 | 16 | <a href="https://github.com/agazinakou"><img src="https://avatars.githubusercontent.com/u/22053891?s=48" width="24" height="24" alt=""></a> [agazinakou](https://github.com/agazinakou)<br><sub>Lamine AZINAKOU</sub> | **591** | 124 | 14,432 | 2 | +1% | 0 | 65 | · | ▁▂▁▂▂▂▃▄▄▇█▄ |
@@ -185,8 +185,9 @@
 | 1 | <a href="https://github.com/jhouedanou"><img src="https://avatars.githubusercontent.com/u/1837389?s=48" width="24" height="24" alt=""></a> [jhouedanou](https://github.com/jhouedanou)<br><sub>Jean Luc Houedanou</sub> | **712 <sub>26.3%</sub>** | ▄▇▃▅▅▆▃▃▄██▇ |
 | 2 | <a href="https://github.com/devakone"><img src="https://avatars.githubusercontent.com/u/582061?s=48" width="24" height="24" alt=""></a> [devakone](https://github.com/devakone)<br><sub>Abou Koné</sub> | **89 <sub>26.5%</sub>** | ▄▅▆█▄▆▆▄▃▁▁▁ |
 | 3 | <a href="https://github.com/papac"><img src="https://avatars.githubusercontent.com/u/9353811?s=48" width="24" height="24" alt=""></a> [papac](https://github.com/papac)<br><sub>Franck DAKIA</sub> | **42 <sub>6.1%</sub>** | ▂▂▃▃▄█▃▄▃█▃▅ |
-| 4 | <a href="https://github.com/sidikfaha"><img src="https://avatars.githubusercontent.com/u/36268779?s=48" width="24" height="24" alt=""></a> [sidikfaha](https://github.com/sidikfaha)<br><sub>Aboubakar Sidik Faha</sub> | **22 <sub>7.7%</sub>** | ▂▄▁▂▂▂▃▄▆█▃█ |
-| 5 | <a href="https://github.com/karimalik"><img src="https://avatars.githubusercontent.com/u/40320510?s=48" width="24" height="24" alt=""></a> [karimalik](https://github.com/karimalik)<br><sub>Karim Kompissi</sub> | **3 <sub>2.5%</sub>** | ▄▄▄▅▃▅▅▃▅█▆▃ |
+| 4 | <a href="https://github.com/elysee15"><img src="https://avatars.githubusercontent.com/u/54010836?s=48" width="24" height="24" alt=""></a> [elysee15](https://github.com/elysee15)<br><sub>Elysee Bleu</sub> | **27 <sub>17%</sub>** | ▂▂▃▄▃▄▃▃█▄█▅ |
+| 5 | <a href="https://github.com/sidikfaha"><img src="https://avatars.githubusercontent.com/u/36268779?s=48" width="24" height="24" alt=""></a> [sidikfaha](https://github.com/sidikfaha)<br><sub>Aboubakar Sidik Faha</sub> | **22 <sub>7.7%</sub>** | ▂▄▁▂▂▂▃▄▆█▃█ |
+| 6 | <a href="https://github.com/karimalik"><img src="https://avatars.githubusercontent.com/u/40320510?s=48" width="24" height="24" alt=""></a> [karimalik](https://github.com/karimalik)<br><sub>Karim Kompissi</sub> | **3 <sub>2.5%</sub>** | ▄▄▄▅▃▅▅▃▅█▆▃ |
 
 </details>
 

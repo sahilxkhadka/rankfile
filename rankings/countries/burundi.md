@@ -2,7 +2,7 @@
 
 100 ranked out of 721 developers who list Burundi on GitHub. Entry needs about 8 followers. Updated 2026-12-25.
 
-3 of the 12 people checked so far published commits co-authored with Claude in the past year.
+3 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/sgenlecroyant"><img src="https://avatars.githubusercontent.com/u/77142775?s=48" width="24" height="24" alt=""></a> [sgenlecroyant](https://github.com/sgenlecroyant)<br><sub>Franck Nsabimana</sub> | **413** | 74 | 1,856 | 0 | +124% | 0 | 9 | 0 | ▁▂▁▂▃▂▁▂▃▅▆█ |
 | 11 | <a href="https://github.com/Dylan-io"><img src="https://avatars.githubusercontent.com/u/270315390?s=48" width="24" height="24" alt=""></a> [Dylan-io](https://github.com/Dylan-io)<br><sub>Ardy Dylan</sub> | **411** | 1,043 | 1,474 | 0 | +366% | 0 | 10 | 0 | ▁▁▁▁▁▁▁▁▃▅█▃ |
 | 12 | <a href="https://github.com/Janeirohurley"><img src="https://avatars.githubusercontent.com/u/93239335?s=48" width="24" height="24" alt=""></a> [Janeirohurley](https://github.com/Janeirohurley)<br><sub>Janeiro Hurley</sub> | **391** | 474 | 474 | 0 | +59% | 0 | 21 | 33 <sub>9.2%</sub> | ▁▃▂▃▁▁▅▂▄█▂▂ |
-| 13 | <a href="https://github.com/klauskira07"><img src="https://avatars.githubusercontent.com/u/92312934?s=48" width="24" height="24" alt=""></a> [klauskira07](https://github.com/klauskira07)<br><sub>Klaus KIRA</sub> | **387** | 312 | 2,108 | 0 | -51% | 0 | 43 | · | ▁▁▁▂▁▂▁█▂▂▁▁ |
+| 13 | <a href="https://github.com/klauskira07"><img src="https://avatars.githubusercontent.com/u/92312934?s=48" width="24" height="24" alt=""></a> [klauskira07](https://github.com/klauskira07)<br><sub>Klaus KIRA</sub> | **387** | 312 | 2,108 | 0 | -51% | 0 | 43 | 0 | ▁▁▁▂▁▂▁█▂▂▁▁ |
 | 14 | <a href="https://github.com/Ahmadfils"><img src="https://avatars.githubusercontent.com/u/106875358?s=48" width="24" height="24" alt=""></a> [Ahmadfils](https://github.com/Ahmadfils) | **382** | 154 | 295 | 5 | +164% | 0 | 69 | · | ▂▃▄▂▃▁▁▂▁▁█▇ |
 | 15 | <a href="https://github.com/b3rking"><img src="https://avatars.githubusercontent.com/u/31207091?s=48" width="24" height="24" alt=""></a> [b3rking](https://github.com/b3rking)<br><sub>ISHIMWE Eschyle Bersy</sub> | **378** | 54 | 1,041 | 1 | -6% | 0 | 10 | · | ▃▆▃▇▃▇█▄█▅▅▄ |
 | 16 | <a href="https://github.com/francisdanzo"><img src="https://avatars.githubusercontent.com/u/173243953?s=48" width="24" height="24" alt=""></a> [francisdanzo](https://github.com/francisdanzo)<br><sub>Francis Ndayubaha</sub> | **376** | 317 | 616 | 0 | +148% | 3 | 14 | · | ▁▁▁▂▂█▂▂▂▁▅▅ |

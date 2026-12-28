@@ -2,7 +2,7 @@
 
 250 ranked out of 116,809 developers who list Argentina on GitHub. Entry needs about 172 followers. Updated 2026-12-28.
 
-20 of the 25 people checked so far published commits co-authored with Claude in the past year.
+21 of the 26 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/matiasngf"><img src="https://avatars.githubusercontent.com/u/29680544?s=48" width="24" height="24" alt=""></a> [matiasngf](https://github.com/matiasngf)<br><sub>Matias Gonzalez</sub> | **829** | 3,883 | 14,887 | 21 | -4% | 17 | 207 | 508 <sub>7.3%</sub> | ▂▄▄▂▂▂▃▃▅▇█▆ |
 | 11 | <a href="https://github.com/atralice"><img src="https://avatars.githubusercontent.com/u/2078339?s=48" width="24" height="24" alt=""></a> [atralice](https://github.com/atralice)<br><sub>Antonio Tralice</sub> | **824** | 1,422 | 6,047 | 8 | +32% | 24 | 1,084 | 740 <sub>73.4%</sub> | ▂▃▂▂▁▂▂▄▄█▇▅ |
 | 12 | <a href="https://github.com/marcosnils"><img src="https://avatars.githubusercontent.com/u/1578458?s=48" width="24" height="24" alt=""></a> [marcosnils](https://github.com/marcosnils)<br><sub>Marcos Nils</sub> | **817** | 811 | 2,010 | 1 | +58% | 188 | 759 | 27 <sub>5.3%</sub> | ▂▇▂▄▃█▅▂▅▄▇▇ |
-| 13 | <a href="https://github.com/ilitteri"><img src="https://avatars.githubusercontent.com/u/67517699?s=48" width="24" height="24" alt=""></a> [ilitteri](https://github.com/ilitteri)<br><sub>Ivan Litteri</sub> | **812** | 2,444 | 3,225 | 1 | +41% | 700 | 194 | · | ▄▆▄▂▃▄▃▅▅▇▅█ |
+| 13 | <a href="https://github.com/ilitteri"><img src="https://avatars.githubusercontent.com/u/67517699?s=48" width="24" height="24" alt=""></a> [ilitteri](https://github.com/ilitteri)<br><sub>Ivan Litteri</sub> | **812** | 2,444 | 3,225 | 1 | +41% | 700 | 194 | 33 <sub>5%</sub> | ▄▆▄▂▃▄▃▅▅▇▅█ |
 | 14 | <a href="https://github.com/lontivero"><img src="https://avatars.githubusercontent.com/u/127973?s=48" width="24" height="24" alt=""></a> [lontivero](https://github.com/lontivero)<br><sub>Lucas Ontivero</sub> | **807** | 1,129 | 1,129 | 7 | -51% | 401 | 179 | · | ▂▆▄▄▄▇▆▅█▃▃▄ |
 | 15 | <a href="https://github.com/lucperkins"><img src="https://avatars.githubusercontent.com/u/1523104?s=48" width="24" height="24" alt=""></a> [lucperkins](https://github.com/lucperkins)<br><sub>Luc Perkins</sub> | **805** | 1,930 | 1,930 | 19 | +75% | 174 | 541 | 542 <sub>31.8%</sub> | ▂▃▃▆▆▂▁▃▃▂▄█ |
 | 16 | <a href="https://github.com/julianbenegas"><img src="https://avatars.githubusercontent.com/u/40034115?s=48" width="24" height="24" alt=""></a> [julianbenegas](https://github.com/julianbenegas)<br><sub>Julian Benegas</sub> | **800** | 2,323 | 9,281 | 1 | +4% | 123 | 245 | · | ▂▂▂▂▂▂▂▃▃▃█▅ |
@@ -344,12 +344,13 @@
 | 11 | <a href="https://github.com/lndgalante"><img src="https://avatars.githubusercontent.com/u/2475912?s=48" width="24" height="24" alt=""></a> [lndgalante](https://github.com/lndgalante)<br><sub>Leonardo Galante</sub> | **121 <sub>31.5%</sub>** | ▃▂▁▄▃▂▃▄▅▅█▅ |
 | 12 | <a href="https://github.com/jrgarciadev"><img src="https://avatars.githubusercontent.com/u/30373425?s=48" width="24" height="24" alt=""></a> [jrgarciadev](https://github.com/jrgarciadev)<br><sub>Junior Garcia</sub> | **48 <sub>6.9%</sub>** | ▁▂▂▄▃▃▂▃▆▅█▅ |
 | 13 | <a href="https://github.com/eordano"><img src="https://avatars.githubusercontent.com/u/42750?s=48" width="24" height="24" alt=""></a> [eordano](https://github.com/eordano)<br><sub>Esteban Ordano</sub> | **36 <sub>9%</sub>** | ▁▁▁▁▁▁▅▅▃▂█▂ |
-| 14 | <a href="https://github.com/marcosnils"><img src="https://avatars.githubusercontent.com/u/1578458?s=48" width="24" height="24" alt=""></a> [marcosnils](https://github.com/marcosnils)<br><sub>Marcos Nils</sub> | **27 <sub>5.3%</sub>** | ▂▇▂▄▃█▅▂▅▄▇▇ |
-| 15 | <a href="https://github.com/mateolafalce"><img src="https://avatars.githubusercontent.com/u/98977436?s=48" width="24" height="24" alt=""></a> [mateolafalce](https://github.com/mateolafalce)<br><sub>Mateo Lafalce</sub> | **26 <sub>4.1%</sub>** | ▁▁▁▂▂▂▂▃▆▇█▅ |
-| 16 | <a href="https://github.com/biancarosa"><img src="https://avatars.githubusercontent.com/u/1480558?s=48" width="24" height="24" alt=""></a> [biancarosa](https://github.com/biancarosa)<br><sub>bianca rosa</sub> | **11 <sub>11.6%</sub>** | ▄▅▂▃▄▄▇▄█▄▄▂ |
-| 17 | <a href="https://github.com/garagon"><img src="https://avatars.githubusercontent.com/u/216552?s=48" width="24" height="24" alt=""></a> [garagon](https://github.com/garagon)<br><sub>Gus</sub> | **5 <sub>0.2%</sub>** | ▁▄▆█▆▆▄▂▄▂▅▃ |
-| 18 | <a href="https://github.com/FdelMazo"><img src="https://avatars.githubusercontent.com/u/25667102?s=48" width="24" height="24" alt=""></a> [FdelMazo](https://github.com/FdelMazo)<br><sub>Federico del Mazo</sub> | **1 <sub>0.4%</sub>** | ▄▅▃▁▃▆▃▄▃▃█▃ |
-| 19 | <a href="https://github.com/goncy"><img src="https://avatars.githubusercontent.com/u/6494462?s=48" width="24" height="24" alt=""></a> [goncy](https://github.com/goncy)<br><sub>Gonzalo Pozzo</sub> | **1 <sub>0.4%</sub>** | ▁▂▂▂▁▁▁▁▂▄█▃ |
+| 14 | <a href="https://github.com/ilitteri"><img src="https://avatars.githubusercontent.com/u/67517699?s=48" width="24" height="24" alt=""></a> [ilitteri](https://github.com/ilitteri)<br><sub>Ivan Litteri</sub> | **33 <sub>5%</sub>** | ▄▆▄▂▃▄▃▅▅▇▅█ |
+| 15 | <a href="https://github.com/marcosnils"><img src="https://avatars.githubusercontent.com/u/1578458?s=48" width="24" height="24" alt=""></a> [marcosnils](https://github.com/marcosnils)<br><sub>Marcos Nils</sub> | **27 <sub>5.3%</sub>** | ▂▇▂▄▃█▅▂▅▄▇▇ |
+| 16 | <a href="https://github.com/mateolafalce"><img src="https://avatars.githubusercontent.com/u/98977436?s=48" width="24" height="24" alt=""></a> [mateolafalce](https://github.com/mateolafalce)<br><sub>Mateo Lafalce</sub> | **26 <sub>4.1%</sub>** | ▁▁▁▂▂▂▂▃▆▇█▅ |
+| 17 | <a href="https://github.com/biancarosa"><img src="https://avatars.githubusercontent.com/u/1480558?s=48" width="24" height="24" alt=""></a> [biancarosa](https://github.com/biancarosa)<br><sub>bianca rosa</sub> | **11 <sub>11.6%</sub>** | ▄▅▂▃▄▄▇▄█▄▄▂ |
+| 18 | <a href="https://github.com/garagon"><img src="https://avatars.githubusercontent.com/u/216552?s=48" width="24" height="24" alt=""></a> [garagon](https://github.com/garagon)<br><sub>Gus</sub> | **5 <sub>0.2%</sub>** | ▁▄▆█▆▆▄▂▄▂▅▃ |
+| 19 | <a href="https://github.com/FdelMazo"><img src="https://avatars.githubusercontent.com/u/25667102?s=48" width="24" height="24" alt=""></a> [FdelMazo](https://github.com/FdelMazo)<br><sub>Federico del Mazo</sub> | **1 <sub>0.4%</sub>** | ▄▅▃▁▃▆▃▄▃▃█▃ |
+| 20 | <a href="https://github.com/goncy"><img src="https://avatars.githubusercontent.com/u/6494462?s=48" width="24" height="24" alt=""></a> [goncy](https://github.com/goncy)<br><sub>Gonzalo Pozzo</sub> | **1 <sub>0.4%</sub>** | ▁▂▂▂▁▁▁▁▂▄█▃ |
 
 </details>
 

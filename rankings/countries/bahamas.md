@@ -2,7 +2,7 @@
 
 100 ranked out of 408 developers who list Bahamas on GitHub. Entry needs about 4 followers. Updated 2026-12-25.
 
-5 of the 12 people checked so far published commits co-authored with Claude in the past year.
+6 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/dorson755"><img src="https://avatars.githubusercontent.com/u/68614535?s=48" width="24" height="24" alt=""></a> [dorson755](https://github.com/dorson755)<br><sub>Dorson Williams</sub> | **355** | 187 | 715 | 0 | -48% | 0 | 7 | 0 | ▃▄▂█▂▂▅▄▇▂▄▃ |
 | 11 | <a href="https://github.com/carlswann"><img src="https://avatars.githubusercontent.com/u/11665573?s=48" width="24" height="24" alt=""></a> [carlswann](https://github.com/carlswann)<br><sub>Carl Swann</sub> | **352** | 1 | 54,023 | 95 | 0% | 0 | 6 | 0 | ▁▁▁▁▁▂▄▃▃▅█▆ |
 | 12 | <a href="https://github.com/Clearwood"><img src="https://avatars.githubusercontent.com/u/11144110?s=48" width="24" height="24" alt=""></a> [Clearwood](https://github.com/Clearwood) | **343** | 6 | 647 | 0 | +63% | 3 | 87 | 0 | ▃█▃▆▃▁▂▂▅▆▄▂ |
-| 13 | <a href="https://github.com/JayRKyd"><img src="https://avatars.githubusercontent.com/u/63754188?s=48" width="24" height="24" alt=""></a> [JayRKyd](https://github.com/JayRKyd)<br><sub>Jay Knowles</sub> | **323** | 566 | 566 | 0 | -51% | 0 | 6 | · | ▁▁▁▁▃█▅▂▄▂▃▂ |
+| 13 | <a href="https://github.com/JayRKyd"><img src="https://avatars.githubusercontent.com/u/63754188?s=48" width="24" height="24" alt=""></a> [JayRKyd](https://github.com/JayRKyd)<br><sub>Jay Knowles</sub> | **323** | 566 | 566 | 0 | -51% | 0 | 6 | 436 <sub>84.8%</sub> | ▁▁▁▁▃█▅▂▄▂▃▂ |
 | 14 | <a href="https://github.com/jsphpndr"><img src="https://avatars.githubusercontent.com/u/30876622?s=48" width="24" height="24" alt=""></a> [jsphpndr](https://github.com/jsphpndr)<br><sub>Joseph Pinder</sub> | **318** | 56 | 1,739 | 6 | -53% | 0 | 38 | · | ▁▁▁▁▁▁▅█▃▁▂▇ |
 | 15 | <a href="https://github.com/Reheight"><img src="https://avatars.githubusercontent.com/u/49356068?s=48" width="24" height="24" alt=""></a> [Reheight](https://github.com/Reheight) | **274** | 741 | 741 | 0 | +206% | 0 | 7 | · | ▁▁▁▁▁▁▁▁▁▁▁█ |
 | 16 | <a href="https://github.com/TerryJG"><img src="https://avatars.githubusercontent.com/u/149449194?s=48" width="24" height="24" alt=""></a> [TerryJG](https://github.com/TerryJG)<br><sub>Terrance</sub> | **247** | 13 | 1,528 | 0 | +369% | 0 | 7 | · | ▂▁▁▁▂▂▂▁▃▃█▃ |
@@ -181,11 +181,12 @@
 
 | # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/gtsbahamas"><img src="https://avatars.githubusercontent.com/u/164244816?s=48" width="24" height="24" alt=""></a> [gtsbahamas](https://github.com/gtsbahamas)<br><sub>Ty Wells</sub> | **292 <sub>56.3%</sub>** | ▁▁▁▁▁▅▂█▅▃▃▇ |
-| 2 | <a href="https://github.com/KINGH242"><img src="https://avatars.githubusercontent.com/u/876963?s=48" width="24" height="24" alt=""></a> [KINGH242](https://github.com/KINGH242)<br><sub>Hareem Adderley</sub> | **113 <sub>4.9%</sub>** | ▁▁▁▂▂▇▂▁▅▇█▃ |
-| 3 | <a href="https://github.com/justnardo"><img src="https://avatars.githubusercontent.com/u/32949367?s=48" width="24" height="24" alt=""></a> [justnardo](https://github.com/justnardo)<br><sub>Just&#95;Nardo</sub> | **76 <sub>24.1%</sub>** | ▁▂▁▁▁▁▃▂█▄▆▆ |
-| 4 | <a href="https://github.com/ivoinestrachan"><img src="https://avatars.githubusercontent.com/u/70272280?s=48" width="24" height="24" alt=""></a> [ivoinestrachan](https://github.com/ivoinestrachan)<br><sub>Ivoine Strachan</sub> | **22 <sub>6.5%</sub>** | ▁▁▁▃▅█▃▂▃▁▁▁ |
-| 5 | <a href="https://github.com/brandanpratt"><img src="https://avatars.githubusercontent.com/u/64559404?s=48" width="24" height="24" alt=""></a> [brandanpratt](https://github.com/brandanpratt)<br><sub>Brandan Pratt</sub> | **19 <sub>16%</sub>** | ▅▅▄▃▂▃▂▁▄▅█▇ |
+| 1 | <a href="https://github.com/JayRKyd"><img src="https://avatars.githubusercontent.com/u/63754188?s=48" width="24" height="24" alt=""></a> [JayRKyd](https://github.com/JayRKyd)<br><sub>Jay Knowles</sub> | **436 <sub>84.8%</sub>** | ▁▁▁▁▃█▅▂▄▂▃▂ |
+| 2 | <a href="https://github.com/gtsbahamas"><img src="https://avatars.githubusercontent.com/u/164244816?s=48" width="24" height="24" alt=""></a> [gtsbahamas](https://github.com/gtsbahamas)<br><sub>Ty Wells</sub> | **292 <sub>56.3%</sub>** | ▁▁▁▁▁▅▂█▅▃▃▇ |
+| 3 | <a href="https://github.com/KINGH242"><img src="https://avatars.githubusercontent.com/u/876963?s=48" width="24" height="24" alt=""></a> [KINGH242](https://github.com/KINGH242)<br><sub>Hareem Adderley</sub> | **113 <sub>4.9%</sub>** | ▁▁▁▂▂▇▂▁▅▇█▃ |
+| 4 | <a href="https://github.com/justnardo"><img src="https://avatars.githubusercontent.com/u/32949367?s=48" width="24" height="24" alt=""></a> [justnardo](https://github.com/justnardo)<br><sub>Just&#95;Nardo</sub> | **76 <sub>24.1%</sub>** | ▁▂▁▁▁▁▃▂█▄▆▆ |
+| 5 | <a href="https://github.com/ivoinestrachan"><img src="https://avatars.githubusercontent.com/u/70272280?s=48" width="24" height="24" alt=""></a> [ivoinestrachan](https://github.com/ivoinestrachan)<br><sub>Ivoine Strachan</sub> | **22 <sub>6.5%</sub>** | ▁▁▁▃▅█▃▂▃▁▁▁ |
+| 6 | <a href="https://github.com/brandanpratt"><img src="https://avatars.githubusercontent.com/u/64559404?s=48" width="24" height="24" alt=""></a> [brandanpratt](https://github.com/brandanpratt)<br><sub>Brandan Pratt</sub> | **19 <sub>16%</sub>** | ▅▅▄▃▂▃▂▁▄▅█▇ |
 
 </details>
 

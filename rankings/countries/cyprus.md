@@ -2,7 +2,7 @@
 
 100 ranked out of 6,348 developers who list Cyprus on GitHub. Entry needs about 78 followers. Updated 2026-12-25.
 
-10 of the 12 people checked so far published commits co-authored with Claude in the past year.
+10 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/ei-grad"><img src="https://avatars.githubusercontent.com/u/78607?s=48" width="24" height="24" alt=""></a> [ei-grad](https://github.com/ei-grad)<br><sub>Andrew Grigorev</sub> | **739** | 1,258 | 21,737 | 12 | -6% | 1 | 126 | 290 <sub>23.8%</sub> | ▁▁▂▃█▄▄▆▂▂▂▅ |
 | 11 | <a href="https://github.com/VISTALL"><img src="https://avatars.githubusercontent.com/u/542934?s=48" width="24" height="24" alt=""></a> [VISTALL](https://github.com/VISTALL)<br><sub>Valery Semenchuk</sub> | **738** | 4,710 | 4,721 | 28 | +27% | 1 | 125 | 0 | ▂▃▃▄▂▃▃▃▃▅█▆ |
 | 12 | <a href="https://github.com/NicosNicolaou16"><img src="https://avatars.githubusercontent.com/u/59845938?s=48" width="24" height="24" alt=""></a> [NicosNicolaou16](https://github.com/NicosNicolaou16)<br><sub>Nicos Nicolaou</sub> | **732** | 4,630 | 7,820 | 2 | 0% | 0 | 219 | 0 | ▇▆▅▆▆▇▇▆█▇█▆ |
-| 13 | <a href="https://github.com/protesilaos"><img src="https://avatars.githubusercontent.com/u/12828033?s=48" width="24" height="24" alt=""></a> [protesilaos](https://github.com/protesilaos)<br><sub>Protesilaos</sub> | **732** | 3,977 | 3,977 | 2 | +11% | 0 | 1,396 | · | ▇▇▄▇▄▄▄▅█▇▇▄ |
+| 13 | <a href="https://github.com/protesilaos"><img src="https://avatars.githubusercontent.com/u/12828033?s=48" width="24" height="24" alt=""></a> [protesilaos](https://github.com/protesilaos)<br><sub>Protesilaos</sub> | **732** | 3,977 | 3,977 | 2 | +11% | 0 | 1,396 | 0 | ▇▇▄▇▄▄▄▅█▇▇▄ |
 | 14 | <a href="https://github.com/alexmic"><img src="https://avatars.githubusercontent.com/u/333117?s=48" width="24" height="24" alt=""></a> [alexmic](https://github.com/alexmic)<br><sub>Alex Michael</sub> | **727** | 260 | 3,801 | 6 | +20% | 3 | 144 | · | ▁▅▅▃▃▄▅▃█▇▅▅ |
 | 15 | <a href="https://github.com/paracycle"><img src="https://avatars.githubusercontent.com/u/224488?s=48" width="24" height="24" alt=""></a> [paracycle](https://github.com/paracycle)<br><sub>Ufuk Kayserilioglu</sub> | **725** | 767 | 1,567 | 0 | +77% | 99 | 300 | · | ▄▄▅▃▃▃▃▃▃▅█▃ |
 | 16 | <a href="https://github.com/dr-dimitru"><img src="https://avatars.githubusercontent.com/u/1686778?s=48" width="24" height="24" alt=""></a> [dr-dimitru](https://github.com/dr-dimitru)<br><sub>dr.dimitru</sub> | **704** | 1,077 | 14,729 | 1 | -0% | 5 | 207 | · | ▁▁▁▄▄▄▆▆█▅▇▅ |

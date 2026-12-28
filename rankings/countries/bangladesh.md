@@ -2,7 +2,7 @@
 
 250 ranked out of 156,762 developers who list Bangladesh on GitHub. Entry needs about 306 followers. Updated 2026-12-28.
 
-11 of the 20 people checked so far published commits co-authored with Claude in the past year.
+12 of the 21 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/mhhridoy7907"><img src="https://avatars.githubusercontent.com/u/230638080?s=48" width="24" height="24" alt=""></a> [mhhridoy7907](https://github.com/mhhridoy7907)<br><sub>MH2 HRIDOY</sub> | **782** | 1,733 | 1,733 | 6 | +66% | 5 | 3,332 | 0 | ▁▅▆█▅▄▆▁▃▆▆▂ |
 | 11 | <a href="https://github.com/KhanShaheb34"><img src="https://avatars.githubusercontent.com/u/35837768?s=48" width="24" height="24" alt=""></a> [KhanShaheb34](https://github.com/KhanShaheb34)<br><sub>Shakirul Hasan Khan</sub> | **767** | 1,447 | 4,364 | 1 | -4% | 1 | 359 | 38 <sub>3%</sub> | ▂▂▂▅▃▃▂▃▃▂█▂ |
 | 12 | <a href="https://github.com/arifszn"><img src="https://avatars.githubusercontent.com/u/45073703?s=48" width="24" height="24" alt=""></a> [arifszn](https://github.com/arifszn)<br><sub>Ariful Alam</sub> | **752** | 1,053 | 2,990 | 1 | +97% | 7 | 842 | 0 | ▆▄▄▄▁▃▂▂▆▇█▃ |
-| 13 | <a href="https://github.com/pacifio"><img src="https://avatars.githubusercontent.com/u/32670628?s=48" width="24" height="24" alt=""></a> [pacifio](https://github.com/pacifio)<br><sub>Adib Mohsin</sub> | **752** | 973 | 1,489 | 3 | +16% | 1 | 382 | · | ▂▂▃▂▂▄▃▄█▃█▄ |
+| 13 | <a href="https://github.com/pacifio"><img src="https://avatars.githubusercontent.com/u/32670628?s=48" width="24" height="24" alt=""></a> [pacifio](https://github.com/pacifio)<br><sub>Adib Mohsin</sub> | **752** | 973 | 1,489 | 3 | +16% | 1 | 382 | 123 <sub>5.8%</sub> | ▂▂▃▂▂▄▃▄█▃█▄ |
 | 14 | <a href="https://github.com/kingRayhan"><img src="https://avatars.githubusercontent.com/u/7611746?s=48" width="24" height="24" alt=""></a> [kingRayhan](https://github.com/kingRayhan)<br><sub>Md Raihan</sub> | **747** | 984 | 7,908 | 126 | +6% | 6 | 360 | · | ▃▅▅▄▃▄▄▃▄▄▆█ |
 | 15 | <a href="https://github.com/M-F-Tushar"><img src="https://avatars.githubusercontent.com/u/171763969?s=48" width="24" height="24" alt=""></a> [M-F-Tushar](https://github.com/M-F-Tushar)<br><sub>Mahir Faysal Tusher</sub> | **740** | 2,149 | 2,600 | 1 | +58% | 4 | 1,024 | 15 <sub>0.5%</sub> | ▃▄▄▃▂▅▁▂▃█▁▁ |
 | 16 | <a href="https://github.com/rahadbhuiya"><img src="https://avatars.githubusercontent.com/u/62468406?s=48" width="24" height="24" alt=""></a> [rahadbhuiya](https://github.com/rahadbhuiya)<br><sub>Rahad</sub> | **739** | 1,246 | 1,315 | 200 | +107% | 2 | 1,301 | 0 | ▁▁▁▁▃▃▄▃▄▇█▇ |
@@ -335,12 +335,13 @@
 | 2 | <a href="https://github.com/iamtashanto"><img src="https://avatars.githubusercontent.com/u/112241372?s=48" width="24" height="24" alt=""></a> [iamtashanto](https://github.com/iamtashanto)<br><sub>Md Tanvir Ahamed Shanto </sub> | **220 <sub>12.9%</sub>** | ▃▄▂▃▂▄▄▃▄▄█▅ |
 | 3 | <a href="https://github.com/me-shaon"><img src="https://avatars.githubusercontent.com/u/831997?s=48" width="24" height="24" alt=""></a> [me-shaon](https://github.com/me-shaon)<br><sub>Ahmed shamim</sub> | **165 <sub>15.7%</sub>** | ▁▁▁▂▂▃▂▃▃▄█▅ |
 | 4 | <a href="https://github.com/entrptaher"><img src="https://avatars.githubusercontent.com/u/8284972?s=48" width="24" height="24" alt=""></a> [entrptaher](https://github.com/entrptaher)<br><sub>Md. Abu Taher</sub> | **129 <sub>12.2%</sub>** | ▁▁▁▁▁▁▂▂▁▄▃█ |
-| 5 | <a href="https://github.com/KhanShaheb34"><img src="https://avatars.githubusercontent.com/u/35837768?s=48" width="24" height="24" alt=""></a> [KhanShaheb34](https://github.com/KhanShaheb34)<br><sub>Shakirul Hasan Khan</sub> | **38 <sub>3%</sub>** | ▂▂▂▅▃▃▂▃▃▂█▂ |
-| 6 | <a href="https://github.com/KRTirtho"><img src="https://avatars.githubusercontent.com/u/61944859?s=48" width="24" height="24" alt=""></a> [KRTirtho](https://github.com/KRTirtho)<br><sub>Kingkor Roy Tirtho</sub> | **22 <sub>0.9%</sub>** | ▁▁▁▂▂▂▂▁▁▃█▃ |
-| 7 | <a href="https://github.com/ssoad"><img src="https://avatars.githubusercontent.com/u/44132311?s=48" width="24" height="24" alt=""></a> [ssoad](https://github.com/ssoad)<br><sub>Sohanuzzaman Soad</sub> | **21 <sub>2.8%</sub>** | ▆▇▃▅▇▆▇▃▅█▆█ |
-| 8 | <a href="https://github.com/M-F-Tushar"><img src="https://avatars.githubusercontent.com/u/171763969?s=48" width="24" height="24" alt=""></a> [M-F-Tushar](https://github.com/M-F-Tushar)<br><sub>Mahir Faysal Tusher</sub> | **15 <sub>0.5%</sub>** | ▃▄▄▃▂▅▁▂▃█▁▁ |
-| 9 | <a href="https://github.com/hasinhayder"><img src="https://avatars.githubusercontent.com/u/490779?s=48" width="24" height="24" alt=""></a> [hasinhayder](https://github.com/hasinhayder)<br><sub>Hasin Hayder</sub> | **1 <sub>0.1%</sub>** | ▃▄▄▇█▄▁▃▆▄▃▂ |
-| 10 | <a href="https://github.com/nayeem-miah"><img src="https://avatars.githubusercontent.com/u/155298917?s=48" width="24" height="24" alt=""></a> [nayeem-miah](https://github.com/nayeem-miah)<br><sub>MD Nayeem Miah</sub> | **1 <sub>0.1%</sub>** | ▃▃▄▅▄█▅▆█▇▇▁ |
+| 5 | <a href="https://github.com/pacifio"><img src="https://avatars.githubusercontent.com/u/32670628?s=48" width="24" height="24" alt=""></a> [pacifio](https://github.com/pacifio)<br><sub>Adib Mohsin</sub> | **123 <sub>5.8%</sub>** | ▂▂▃▂▂▄▃▄█▃█▄ |
+| 6 | <a href="https://github.com/KhanShaheb34"><img src="https://avatars.githubusercontent.com/u/35837768?s=48" width="24" height="24" alt=""></a> [KhanShaheb34](https://github.com/KhanShaheb34)<br><sub>Shakirul Hasan Khan</sub> | **38 <sub>3%</sub>** | ▂▂▂▅▃▃▂▃▃▂█▂ |
+| 7 | <a href="https://github.com/KRTirtho"><img src="https://avatars.githubusercontent.com/u/61944859?s=48" width="24" height="24" alt=""></a> [KRTirtho](https://github.com/KRTirtho)<br><sub>Kingkor Roy Tirtho</sub> | **22 <sub>0.9%</sub>** | ▁▁▁▂▂▂▂▁▁▃█▃ |
+| 8 | <a href="https://github.com/ssoad"><img src="https://avatars.githubusercontent.com/u/44132311?s=48" width="24" height="24" alt=""></a> [ssoad](https://github.com/ssoad)<br><sub>Sohanuzzaman Soad</sub> | **21 <sub>2.8%</sub>** | ▆▇▃▅▇▆▇▃▅█▆█ |
+| 9 | <a href="https://github.com/M-F-Tushar"><img src="https://avatars.githubusercontent.com/u/171763969?s=48" width="24" height="24" alt=""></a> [M-F-Tushar](https://github.com/M-F-Tushar)<br><sub>Mahir Faysal Tusher</sub> | **15 <sub>0.5%</sub>** | ▃▄▄▃▂▅▁▂▃█▁▁ |
+| 10 | <a href="https://github.com/hasinhayder"><img src="https://avatars.githubusercontent.com/u/490779?s=48" width="24" height="24" alt=""></a> [hasinhayder](https://github.com/hasinhayder)<br><sub>Hasin Hayder</sub> | **1 <sub>0.1%</sub>** | ▃▄▄▇█▄▁▃▆▄▃▂ |
+| 11 | <a href="https://github.com/nayeem-miah"><img src="https://avatars.githubusercontent.com/u/155298917?s=48" width="24" height="24" alt=""></a> [nayeem-miah](https://github.com/nayeem-miah)<br><sub>MD Nayeem Miah</sub> | **1 <sub>0.1%</sub>** | ▃▃▄▅▄█▅▆█▇▇▁ |
 
 </details>
 

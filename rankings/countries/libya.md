@@ -2,7 +2,7 @@
 
 99 ranked out of 1,847 developers who list Libya on GitHub. Entry needs about 24 followers. Updated 2026-12-25.
 
-9 of the 12 people checked so far published commits co-authored with Claude in the past year.
+10 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/khengari77"><img src="https://avatars.githubusercontent.com/u/56775117?s=48" width="24" height="24" alt=""></a> [khengari77](https://github.com/khengari77)<br><sub>Abdulrahman Khengari</sub> | **610** | 2,275 | 2,659 | 7 | +516% | 17 | 38 | 119 <sub>7.4%</sub> | ▁▁▁▁▁▁▁▁▁▁█▅ |
 | 11 | <a href="https://github.com/AliAgela-dev"><img src="https://avatars.githubusercontent.com/u/184314778?s=48" width="24" height="24" alt=""></a> [AliAgela-dev](https://github.com/AliAgela-dev)<br><sub>Ali Agela</sub> | **599** | 156 | 7,021 | 6 | -0% | 0 | 45 | 32 <sub>31.4%</sub> | ▂▂▃▃▂▄▃▃▇▃▄█ |
 | 12 | <a href="https://github.com/torgodly"><img src="https://avatars.githubusercontent.com/u/57685643?s=48" width="24" height="24" alt=""></a> [torgodly](https://github.com/torgodly)<br><sub>Abdullah al-hajj</sub> | **588** | 489 | 2,238 | 1 | +55% | 0 | 34 | 48 <sub>10.3%</sub> | ▃▄▃▃▃▃▂███▇▆ |
-| 13 | <a href="https://github.com/Mo7ammedXD"><img src="https://avatars.githubusercontent.com/u/141755868?s=48" width="24" height="24" alt=""></a> [Mo7ammedXD](https://github.com/Mo7ammedXD)<br><sub>MOHAMMED&#95;XD</sub> | **574** | 128 | 2,306 | 12 | +29% | 1 | 36 | · | ▂▄▅█▅▃▅▅▄▇▄█ |
+| 13 | <a href="https://github.com/Mo7ammedXD"><img src="https://avatars.githubusercontent.com/u/141755868?s=48" width="24" height="24" alt=""></a> [Mo7ammedXD](https://github.com/Mo7ammedXD)<br><sub>MOHAMMED&#95;XD</sub> | **574** | 128 | 2,306 | 12 | +29% | 1 | 36 | 3 <sub>2.9%</sub> | ▂▄▅█▅▃▅▅▄▇▄█ |
 | 14 | <a href="https://github.com/Arjeeah"><img src="https://avatars.githubusercontent.com/u/160641647?s=48" width="24" height="24" alt=""></a> [Arjeeah](https://github.com/Arjeeah) | **547** | 103 | 17,809 | 20 | +12% | 2 | 47 | · | ▄▃▂▃▃▂▂▅▂▄▅█ |
 | 15 | <a href="https://github.com/MElkmeshi"><img src="https://avatars.githubusercontent.com/u/95718825?s=48" width="24" height="24" alt=""></a> [MElkmeshi](https://github.com/MElkmeshi)<br><sub>Mohamed Elkmeshi</sub> | **528** | 868 | 868 | 2 | +220% | 0 | 34 | · | ▁▄▂▁▁▁▁▁▂▁▃█ |
 | 16 | <a href="https://github.com/tahaak67"><img src="https://avatars.githubusercontent.com/u/18553624?s=48" width="24" height="24" alt=""></a> [tahaak67](https://github.com/tahaak67)<br><sub>Taha Ben Ashur</sub> | **519** | 117 | 636 | 0 | -9% | 0 | 61 | · | ▄▃▃█▃▆▅▂▄▂▅▁ |
@@ -189,6 +189,7 @@
 | 7 | <a href="https://github.com/mosabsomaer"><img src="https://avatars.githubusercontent.com/u/50563652?s=48" width="24" height="24" alt=""></a> [mosabsomaer](https://github.com/mosabsomaer) | **35 <sub>12.1%</sub>** | ▂▂▄▃▂▂▂▂▆▇█▆ |
 | 8 | <a href="https://github.com/AliAgela-dev"><img src="https://avatars.githubusercontent.com/u/184314778?s=48" width="24" height="24" alt=""></a> [AliAgela-dev](https://github.com/AliAgela-dev)<br><sub>Ali Agela</sub> | **32 <sub>31.4%</sub>** | ▂▂▃▃▂▄▃▃▇▃▄█ |
 | 9 | <a href="https://github.com/sulimanbenhalim"><img src="https://avatars.githubusercontent.com/u/44615499?s=48" width="24" height="24" alt=""></a> [sulimanbenhalim](https://github.com/sulimanbenhalim)<br><sub>Suliman Benhalim</sub> | **12 <sub>0.5%</sub>** | ▂▃▄▃▃▂▂▇▇██▄ |
+| 10 | <a href="https://github.com/Mo7ammedXD"><img src="https://avatars.githubusercontent.com/u/141755868?s=48" width="24" height="24" alt=""></a> [Mo7ammedXD](https://github.com/Mo7ammedXD)<br><sub>MOHAMMED&#95;XD</sub> | **3 <sub>2.9%</sub>** | ▂▄▅█▅▃▅▅▄▇▄█ |
 
 </details>
 

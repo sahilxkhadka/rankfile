@@ -2,7 +2,7 @@
 
 100 ranked out of 25,330 developers who list Hong Kong on GitHub. Entry needs about 323 followers. Updated 2026-12-25.
 
-9 of the 12 people checked so far published commits co-authored with Claude in the past year.
+10 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/DarkLight1337"><img src="https://avatars.githubusercontent.com/u/44970335?s=48" width="24" height="24" alt=""></a> [DarkLight1337](https://github.com/DarkLight1337)<br><sub>Cyrus Leung</sub> | **814** | 2,860 | 2,860 | 83 | +47% | 2,195 | 574 | 0 | ▅█▆▄▃▃▂▃▄▅▅▃ |
 | 11 | <a href="https://github.com/louislam"><img src="https://avatars.githubusercontent.com/u/1336778?s=48" width="24" height="24" alt=""></a> [louislam](https://github.com/louislam)<br><sub>Louis Lam</sub> | **803** | 927 | 927 | 0 | +72% | 54 | 3,749 | 0 | ▃▆▄▂▃▃▂▃▃▄█▂ |
 | 12 | <a href="https://github.com/Akagi201"><img src="https://avatars.githubusercontent.com/u/1207959?s=48" width="24" height="24" alt=""></a> [Akagi201](https://github.com/Akagi201)<br><sub>Bob Liu</sub> | **799** | 2,876 | 2,876 | 0 | +12% | 2 | 886 | 18 <sub>1.3%</sub> | ▃▄▃▄▃▄▅▄▃█▇▂ |
-| 13 | <a href="https://github.com/raphaelmansuy"><img src="https://avatars.githubusercontent.com/u/1003084?s=48" width="24" height="24" alt=""></a> [raphaelmansuy](https://github.com/raphaelmansuy)<br><sub>Raphael MANSUY</sub> | **797** | 3,528 | 3,528 | 5 | +27% | 14 | 329 | · | ▄█▃▆▂▂▃▂▂▃▄▂ |
+| 13 | <a href="https://github.com/raphaelmansuy"><img src="https://avatars.githubusercontent.com/u/1003084?s=48" width="24" height="24" alt=""></a> [raphaelmansuy](https://github.com/raphaelmansuy)<br><sub>Raphael MANSUY</sub> | **797** | 3,528 | 3,528 | 5 | +27% | 14 | 329 | 18 <sub>0.7%</sub> | ▄█▃▆▂▂▃▂▂▃▄▂ |
 | 14 | <a href="https://github.com/tobychui"><img src="https://avatars.githubusercontent.com/u/24617523?s=48" width="24" height="24" alt=""></a> [tobychui](https://github.com/tobychui)<br><sub>Toby Chui</sub> | **795** | 808 | 1,272 | 1 | -39% | 111 | 593 | · | █▇▆▅▆▆▇▆▄▂▄▄ |
 | 15 | <a href="https://github.com/0xsongsu"><img src="https://avatars.githubusercontent.com/u/66813860?s=48" width="24" height="24" alt=""></a> [0xsongsu](https://github.com/0xsongsu)<br><sub>songsu</sub> | **792** | 1,545 | 11,112 | 0 | -7% | 0 | 444 | · | ▁▁▄▇▅▅▆▃▅▂█▃ |
 | 16 | <a href="https://github.com/nelsonlaidev"><img src="https://avatars.githubusercontent.com/u/75498339?s=48" width="24" height="24" alt=""></a> [nelsonlaidev](https://github.com/nelsonlaidev)<br><sub>Nelson Lai</sub> | **785** | 2,070 | 2,070 | 20 | +31% | 54 | 338 | · | ▃▇▇▆▂▆▄▂▅▄█▄ |
@@ -185,9 +185,10 @@
 | 2 | <a href="https://github.com/johnsoncodehk"><img src="https://avatars.githubusercontent.com/u/16279759?s=48" width="24" height="24" alt=""></a> [johnsoncodehk](https://github.com/johnsoncodehk)<br><sub>Johnson Chu</sub> | **434 <sub>14.9%</sub>** | ▂▄▃▅▄▅▄▄██▆█ |
 | 3 | <a href="https://github.com/mr-kelly"><img src="https://avatars.githubusercontent.com/u/520852?s=48" width="24" height="24" alt=""></a> [mr-kelly](https://github.com/mr-kelly)<br><sub>Kelly Peilin Chan</sub> | **316 <sub>22.5%</sub>** | ▁▁█▂▁▂▂▂▂▁▂▁ |
 | 4 | <a href="https://github.com/Akagi201"><img src="https://avatars.githubusercontent.com/u/1207959?s=48" width="24" height="24" alt=""></a> [Akagi201](https://github.com/Akagi201)<br><sub>Bob Liu</sub> | **18 <sub>1.3%</sub>** | ▃▄▃▄▃▄▅▄▃█▇▂ |
-| 5 | <a href="https://github.com/wingkwong"><img src="https://avatars.githubusercontent.com/u/35857179?s=48" width="24" height="24" alt=""></a> [wingkwong](https://github.com/wingkwong)<br><sub>wkw</sub> | **11 <sub>0.7%</sub>** | ▂▂▂▄▃▃▃▃▄▄█▃ |
-| 6 | <a href="https://github.com/ArgoZhang"><img src="https://avatars.githubusercontent.com/u/22001478?s=48" width="24" height="24" alt=""></a> [ArgoZhang](https://github.com/ArgoZhang)<br><sub>Argo Zhang</sub> | **8 <sub>0.6%</sub>** | ▇▇▆▇▅█▆▅▇▆█▇ |
-| 7 | <a href="https://github.com/aofei"><img src="https://avatars.githubusercontent.com/u/5037285?s=48" width="24" height="24" alt=""></a> [aofei](https://github.com/aofei)<br><sub>Aofei Sheng</sub> | **1 <sub>0.2%</sub>** | ▄▅▄▅▃▅▃▄▆▅█▅ |
+| 5 | <a href="https://github.com/raphaelmansuy"><img src="https://avatars.githubusercontent.com/u/1003084?s=48" width="24" height="24" alt=""></a> [raphaelmansuy](https://github.com/raphaelmansuy)<br><sub>Raphael MANSUY</sub> | **18 <sub>0.7%</sub>** | ▄█▃▆▂▂▃▂▂▃▄▂ |
+| 6 | <a href="https://github.com/wingkwong"><img src="https://avatars.githubusercontent.com/u/35857179?s=48" width="24" height="24" alt=""></a> [wingkwong](https://github.com/wingkwong)<br><sub>wkw</sub> | **11 <sub>0.7%</sub>** | ▂▂▂▄▃▃▃▃▄▄█▃ |
+| 7 | <a href="https://github.com/ArgoZhang"><img src="https://avatars.githubusercontent.com/u/22001478?s=48" width="24" height="24" alt=""></a> [ArgoZhang](https://github.com/ArgoZhang)<br><sub>Argo Zhang</sub> | **8 <sub>0.6%</sub>** | ▇▇▆▇▅█▆▅▇▆█▇ |
+| 8 | <a href="https://github.com/aofei"><img src="https://avatars.githubusercontent.com/u/5037285?s=48" width="24" height="24" alt=""></a> [aofei](https://github.com/aofei)<br><sub>Aofei Sheng</sub> | **1 <sub>0.2%</sub>** | ▄▅▄▅▃▅▃▄▆▅█▅ |
 
 </details>
 

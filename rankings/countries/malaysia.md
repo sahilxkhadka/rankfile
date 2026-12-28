@@ -2,7 +2,7 @@
 
 99 ranked out of 37,990 developers who list Malaysia on GitHub. Entry needs about 152 followers. Updated 2026-12-25.
 
-9 of the 12 people checked so far published commits co-authored with Claude in the past year.
+9 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/Y-T-G"><img src="https://avatars.githubusercontent.com/u/32206511?s=48" width="24" height="24" alt=""></a> [Y-T-G](https://github.com/Y-T-G)<br><sub>Mohammed Yasin</sub> | **752** | 644 | 1,778 | 3 | -33% | 106 | 199 | unclear | ▂▂▁▂▁▁▂▂█▃▁▁ |
 | 11 | <a href="https://github.com/alextanhongpin"><img src="https://avatars.githubusercontent.com/u/6033638?s=48" width="24" height="24" alt=""></a> [alextanhongpin](https://github.com/alextanhongpin)<br><sub>Alex Tan Hong Pin</sub> | **738** | 771 | 4,377 | 4 | +18% | 0 | 224 | 8 <sub>1.3%</sub> | ▃▄▄▅▂▃▃▄▅▆█▅ |
 | 12 | <a href="https://github.com/rob0pup"><img src="https://avatars.githubusercontent.com/u/38285616?s=48" width="24" height="24" alt=""></a> [rob0pup](https://github.com/rob0pup)<br><sub>Robin</sub> | **736** | 546 | 6,858 | 0 | -33% | 0 | 2,571 | 3 <sub>0.7%</sub> | ▄█▇▇▆▄▄▂▂▄▂▁ |
-| 13 | <a href="https://github.com/MOHAMMEDFAHD"><img src="https://avatars.githubusercontent.com/u/93455327?s=48" width="24" height="24" alt=""></a> [MOHAMMEDFAHD](https://github.com/MOHAMMEDFAHD)<br><sub>Mohammed Fahd Abrah</sub> | **719** | 1,712 | 1,818 | 0 | +30% | 0 | 156 | · | ▅▅▆▆▇▇▅▂▃▄▃█ |
+| 13 | <a href="https://github.com/MOHAMMEDFAHD"><img src="https://avatars.githubusercontent.com/u/93455327?s=48" width="24" height="24" alt=""></a> [MOHAMMEDFAHD](https://github.com/MOHAMMEDFAHD)<br><sub>Mohammed Fahd Abrah</sub> | **719** | 1,712 | 1,818 | 0 | +30% | 0 | 156 | 0 | ▅▅▆▆▇▇▅▂▃▄▃█ |
 | 14 | <a href="https://github.com/rc-chuah"><img src="https://avatars.githubusercontent.com/u/44928288?s=48" width="24" height="24" alt=""></a> [rc-chuah](https://github.com/rc-chuah)<br><sub>RC Chuah</sub> | **719** | 1,112 | 1,112 | 0 | -11% | 20 | 1,789 | · | ▃▂▃▄▂▅▆▄▃▄█▂ |
 | 15 | <a href="https://github.com/MuhammadLuqman-99"><img src="https://avatars.githubusercontent.com/u/92778267?s=48" width="24" height="24" alt=""></a> [MuhammadLuqman-99](https://github.com/MuhammadLuqman-99)<br><sub>Muhammad Luqman</sub> | **704** | 591 | 21,619 | 47 | +15% | 1 | 159 | · | ▂▂▂▁▂▁▂▂▅▅█▇ |
 | 16 | <a href="https://github.com/farhan-helmy"><img src="https://avatars.githubusercontent.com/u/59960562?s=48" width="24" height="24" alt=""></a> [farhan-helmy](https://github.com/farhan-helmy)<br><sub>Farhan Helmy</sub> | **689** | 201 | 4,434 | 90 | +86% | 7 | 386 | · | ▂▃▄▂▂█▂▄▄▇█▇ |

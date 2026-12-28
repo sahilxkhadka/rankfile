@@ -2,7 +2,7 @@
 
 100 ranked out of 2,644 developers who list Malawi on GitHub. Entry needs about 33 followers. Updated 2026-12-25.
 
-4 of the 12 people checked so far published commits co-authored with Claude in the past year.
+4 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/IsaacKalambo22"><img src="https://avatars.githubusercontent.com/u/95420213?s=48" width="24" height="24" alt=""></a> [IsaacKalambo22](https://github.com/IsaacKalambo22)<br><sub>Isaac Kalambo</sub> | **569** | 694 | 3,784 | 365+ | +18% | 0 | 243 | 3 <sub>0.6%</sub> | ▂▄▃▅▅▆▃▄█▇▅▆ |
 | 11 | <a href="https://github.com/Marhardal"><img src="https://avatars.githubusercontent.com/u/114500768?s=48" width="24" height="24" alt=""></a> [Marhardal](https://github.com/Marhardal)<br><sub>Martin Harawa</sub> | **569** | 174 | 1,243 | 0 | +4% | 0 | 576 | 48 <sub>30.4%</sub> | ▄▄▄▅▃▄▃▄▄▂▃█ |
 | 12 | <a href="https://github.com/uniquedj95"><img src="https://avatars.githubusercontent.com/u/20181125?s=48" width="24" height="24" alt=""></a> [uniquedj95](https://github.com/uniquedj95)<br><sub>Daniel Justin</sub> | **553** | 924 | 924 | 0 | +139% | 211 | 51 | 0 | ▁▂▁▁▄▂▃▂▃▁█▆ |
-| 13 | <a href="https://github.com/dnlmgwi"><img src="https://avatars.githubusercontent.com/u/54575392?s=48" width="24" height="24" alt=""></a> [dnlmgwi](https://github.com/dnlmgwi)<br><sub>Daniel P. Mgawi</sub> | **541** | 54 | 3,868 | 2 | -29% | 0 | 78 | · | ▁▂▃▃▃▃▃▃▄▂▄█ |
+| 13 | <a href="https://github.com/dnlmgwi"><img src="https://avatars.githubusercontent.com/u/54575392?s=48" width="24" height="24" alt=""></a> [dnlmgwi](https://github.com/dnlmgwi)<br><sub>Daniel P. Mgawi</sub> | **541** | 54 | 3,868 | 2 | -29% | 0 | 78 | 0 | ▁▂▃▃▃▃▃▃▄▂▄█ |
 | 14 | <a href="https://github.com/TgkCapture"><img src="https://avatars.githubusercontent.com/u/71700867?s=48" width="24" height="24" alt=""></a> [TgkCapture](https://github.com/TgkCapture)<br><sub>tgkcapture</sub> | **540** | 1,126 | 2,923 | 3 | +786% | 13 | 197 | · | ▁▂▃▆▂▁▁▁▁▁█▅ |
 | 15 | <a href="https://github.com/i-christian"><img src="https://avatars.githubusercontent.com/u/111076892?s=48" width="24" height="24" alt=""></a> [i-christian](https://github.com/i-christian)<br><sub>Christian</sub> | **528** | 127 | 2,324 | 3 | -16% | 0 | 210 | · | ▇█▇▆▄▅▃▄▅▃▃▃ |
 | 16 | <a href="https://github.com/RodgerCodes"><img src="https://avatars.githubusercontent.com/u/51970312?s=48" width="24" height="24" alt=""></a> [RodgerCodes](https://github.com/RodgerCodes)<br><sub>Rodger Kumwanje</sub> | **524** | 79 | 1,944 | 0 | -70% | 0 | 128 | · | ▃▅▄▄▃▆█▆▅▂▂▂ |

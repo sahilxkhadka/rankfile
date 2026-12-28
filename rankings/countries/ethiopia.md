@@ -2,7 +2,7 @@
 
 100 ranked out of 16,467 developers who list Ethiopia on GitHub. Entry needs about 137 followers. Updated 2026-12-25.
 
-5 of the 12 people checked so far published commits co-authored with Claude in the past year.
+6 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/yofabr"><img src="https://avatars.githubusercontent.com/u/169093816?s=48" width="24" height="24" alt=""></a> [yofabr](https://github.com/yofabr)<br><sub>Yoftahe Abraham</sub> | **671** | 953 | 1,301 | 0 | +7% | 37 | 257 | 0 | ▄▃█▇▅▆▅▂▄█▃▂ |
 | 11 | <a href="https://github.com/YosephSE"><img src="https://avatars.githubusercontent.com/u/88291669?s=48" width="24" height="24" alt=""></a> [YosephSE](https://github.com/YosephSE)<br><sub>Yoseph Kedir</sub> | **662** | 1,032 | 2,087 | 0 | +100% | 1 | 371 | 0 | ▁▅▆█▃▃▂▂▂▆▂▁ |
 | 12 | <a href="https://github.com/dagmawibabi"><img src="https://avatars.githubusercontent.com/u/44819176?s=48" width="24" height="24" alt=""></a> [dagmawibabi](https://github.com/dagmawibabi)<br><sub>Dagmawi Babi</sub> | **653** | 489 | 1,173 | 11 | +88% | 0 | 803 | 88 <sub>23.2%</sub> | ▂▂▂▃▃▆▄▃▃▄██ |
-| 13 | <a href="https://github.com/dawitlabs"><img src="https://avatars.githubusercontent.com/u/144016968?s=48" width="24" height="24" alt=""></a> [dawitlabs](https://github.com/dawitlabs)<br><sub>Dawit Worku</sub> | **627** | 798 | 5,680 | 40 | +222% | 0 | 336 | · | ▁▁▁▁▁▁▁▁▁▂▃█ |
+| 13 | <a href="https://github.com/dawitlabs"><img src="https://avatars.githubusercontent.com/u/144016968?s=48" width="24" height="24" alt=""></a> [dawitlabs](https://github.com/dawitlabs)<br><sub>Dawit Worku</sub> | **627** | 798 | 5,680 | 40 | +222% | 0 | 336 | unclear | ▁▁▁▁▁▁▁▁▁▂▃█ |
 | 14 | <a href="https://github.com/amxson"><img src="https://avatars.githubusercontent.com/u/91834366?s=48" width="24" height="24" alt=""></a> [amxson](https://github.com/amxson)<br><sub>Amar Asfaw</sub> | **611** | 1,279 | 1,488 | 14 | +97% | 0 | 141 | · | ▂▅█▆▂▂▂▂▁▃▃▆ |
 | 15 | <a href="https://github.com/yadi09"><img src="https://avatars.githubusercontent.com/u/140100340?s=48" width="24" height="24" alt=""></a> [yadi09](https://github.com/yadi09)<br><sub>Yadamzer Terefe</sub> | **609** | 476 | 2,480 | 0 | +107% | 0 | 294 | · | ▂▂▂▁▂▃▁▂▂▃▄█ |
 | 16 | <a href="https://github.com/melaku2402"><img src="https://avatars.githubusercontent.com/u/200127809?s=48" width="24" height="24" alt=""></a> [melaku2402](https://github.com/melaku2402)<br><sub>Melaku Adane</sub> | **605** | 269 | 6,340 | 0 | -20% | 1 | 647 | · | ▆▇▄▅▂▁▄█▆▅▆▃ |

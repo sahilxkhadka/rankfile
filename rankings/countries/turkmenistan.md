@@ -2,7 +2,7 @@
 
 100 ranked out of 631 developers who list Turkmenistan on GitHub. Entry needs about 14 followers. Updated 2026-12-25.
 
-4 of the 11 people checked so far published commits co-authored with Claude in the past year.
+5 of the 12 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -19,7 +19,7 @@
 | 9 | <a href="https://github.com/bridgecoresystems-cmd"><img src="https://avatars.githubusercontent.com/u/236211990?s=48" width="24" height="24" alt=""></a> [bridgecoresystems-cmd](https://github.com/bridgecoresystems-cmd)<br><sub>BridgeCore SYSTEMS</sub> | **526** | 87 | 3,955 | 187 | -19% | 0 | 117 | 64 <sub>66%</sub> | ▁▁▁▂▃▅█▅▅▅▅▃ |
 | 10 | <a href="https://github.com/bruno-keiko"><img src="https://avatars.githubusercontent.com/u/93909709?s=48" width="24" height="24" alt=""></a> [bruno-keiko](https://github.com/bruno-keiko)<br><sub>Bruno</sub> | **519** | 33 | 8,900 | 13 | 0% | 2 | 17 | 0 | ▂▃▃▃▃▄▄▅▆▆█▇ |
 | 11 | <a href="https://github.com/noxur05"><img src="https://avatars.githubusercontent.com/u/149511416?s=48" width="24" height="24" alt=""></a> [noxur05](https://github.com/noxur05)<br><sub>Bagtyyar Rejepov</sub> | **517** | 198 | 4,315 | 4 | -23% | 0 | 21 | 0 | ▄▆▅█▇█▇▆▆▄▅▄ |
-| 12 | <a href="https://github.com/orazchollaev"><img src="https://avatars.githubusercontent.com/u/163140593?s=48" width="24" height="24" alt=""></a> [orazchollaev](https://github.com/orazchollaev)<br><sub>Oraznyýaz Çollaýew</sub> | **508** | 1,133 | 1,193 | 5 | +289% | 0 | 115 | · | ▁▂▂▁▂▁▁▁▄▅█▃ |
+| 12 | <a href="https://github.com/orazchollaev"><img src="https://avatars.githubusercontent.com/u/163140593?s=48" width="24" height="24" alt=""></a> [orazchollaev](https://github.com/orazchollaev)<br><sub>Oraznyýaz Çollaýew</sub> | **508** | 1,133 | 1,193 | 5 | +289% | 0 | 115 | 492 <sub>17.4%</sub> | ▁▂▂▁▂▁▁▁▄▅█▃ |
 | 13 | <a href="https://github.com/nazarovberdi"><img src="https://avatars.githubusercontent.com/u/87562105?s=48" width="24" height="24" alt=""></a> [nazarovberdi](https://github.com/nazarovberdi)<br><sub>Berdimyrat</sub> | **501** | 109 | 1,515 | 4 | +67% | 0 | 20 | · | ▃▃▃▃▂▃▂▄▆▃█▅ |
 | 14 | <a href="https://github.com/richxcame"><img src="https://avatars.githubusercontent.com/u/76844818?s=48" width="24" height="24" alt=""></a> [richxcame](https://github.com/richxcame)<br><sub>Baygeldi Cholukov</sub> | **499** | 232 | 4,002 | 0 | -85% | 0 | 86 | · | ▂▇█▆▄▅▃▂▁▁▁▁ |
 | 15 | <a href="https://github.com/hudaynazarovbabageldi"><img src="https://avatars.githubusercontent.com/u/154533671?s=48" width="24" height="24" alt=""></a> [hudaynazarovbabageldi](https://github.com/hudaynazarovbabageldi)<br><sub>Babageldi</sub> | **488** | 80 | 1,277 | 1 | +54% | 0 | 41 | · | ▅▅▄▄▂▄▄▆▆█▆█ |
@@ -181,10 +181,11 @@
 
 | # | Developer | Commits with Claude | Year |
 |--:|:--|--:|:--|
-| 1 | <a href="https://github.com/bridgecoresystems-cmd"><img src="https://avatars.githubusercontent.com/u/236211990?s=48" width="24" height="24" alt=""></a> [bridgecoresystems-cmd](https://github.com/bridgecoresystems-cmd)<br><sub>BridgeCore SYSTEMS</sub> | **64 <sub>66%</sub>** | ▁▁▁▂▃▅█▅▅▅▅▃ |
-| 2 | <a href="https://github.com/agamyratchariyev"><img src="https://avatars.githubusercontent.com/u/65080855?s=48" width="24" height="24" alt=""></a> [agamyratchariyev](https://github.com/agamyratchariyev)<br><sub>Agamyrat</sub> | **34 <sub>33.3%</sub>** | ▄█▄▇▄▅▄▅▆▅▆▄ |
-| 3 | <a href="https://github.com/Dayanch437"><img src="https://avatars.githubusercontent.com/u/183587916?s=48" width="24" height="24" alt=""></a> [Dayanch437](https://github.com/Dayanch437)<br><sub>Salarov Dayanch Kemalovich</sub> | **24 <sub>35.3%</sub>** | ▁▁▃▄▃▃▃▂█▃▃▂ |
-| 4 | <a href="https://github.com/Kemalstudio"><img src="https://avatars.githubusercontent.com/u/175585453?s=48" width="24" height="24" alt=""></a> [Kemalstudio](https://github.com/Kemalstudio)<br><sub>Kemal Atayev</sub> | **17 <sub>0.3%</sub>** | ▂▂▁▂▂▂▂▂▂█▂▁ |
+| 1 | <a href="https://github.com/orazchollaev"><img src="https://avatars.githubusercontent.com/u/163140593?s=48" width="24" height="24" alt=""></a> [orazchollaev](https://github.com/orazchollaev)<br><sub>Oraznyýaz Çollaýew</sub> | **492 <sub>17.4%</sub>** | ▁▂▂▁▂▁▁▁▄▅█▃ |
+| 2 | <a href="https://github.com/bridgecoresystems-cmd"><img src="https://avatars.githubusercontent.com/u/236211990?s=48" width="24" height="24" alt=""></a> [bridgecoresystems-cmd](https://github.com/bridgecoresystems-cmd)<br><sub>BridgeCore SYSTEMS</sub> | **64 <sub>66%</sub>** | ▁▁▁▂▃▅█▅▅▅▅▃ |
+| 3 | <a href="https://github.com/agamyratchariyev"><img src="https://avatars.githubusercontent.com/u/65080855?s=48" width="24" height="24" alt=""></a> [agamyratchariyev](https://github.com/agamyratchariyev)<br><sub>Agamyrat</sub> | **34 <sub>33.3%</sub>** | ▄█▄▇▄▅▄▅▆▅▆▄ |
+| 4 | <a href="https://github.com/Dayanch437"><img src="https://avatars.githubusercontent.com/u/183587916?s=48" width="24" height="24" alt=""></a> [Dayanch437](https://github.com/Dayanch437)<br><sub>Salarov Dayanch Kemalovich</sub> | **24 <sub>35.3%</sub>** | ▁▁▃▄▃▃▃▂█▃▃▂ |
+| 5 | <a href="https://github.com/Kemalstudio"><img src="https://avatars.githubusercontent.com/u/175585453?s=48" width="24" height="24" alt=""></a> [Kemalstudio](https://github.com/Kemalstudio)<br><sub>Kemal Atayev</sub> | **17 <sub>0.3%</sub>** | ▂▂▁▂▂▂▂▂▂█▂▁ |
 
 </details>
 

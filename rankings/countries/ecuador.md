@@ -2,7 +2,7 @@
 
 100 ranked out of 16,141 developers who list Ecuador on GitHub. Entry needs about 55 followers. Updated 2026-12-25.
 
-7 of the 12 people checked so far published commits co-authored with Claude in the past year.
+7 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/cristofima"><img src="https://avatars.githubusercontent.com/u/19628355?s=48" width="24" height="24" alt=""></a> [cristofima](https://github.com/cristofima)<br><sub>Cristopher Coronado</sub> | **712** | 1,690 | 3,054 | 7 | -18% | 0 | 77 | 0 | ▃▂▃▁▃▆▅▂▂█▂▅ |
 | 11 | <a href="https://github.com/devrchancay"><img src="https://avatars.githubusercontent.com/u/4138285?s=48" width="24" height="24" alt=""></a> [devrchancay](https://github.com/devrchancay)<br><sub>Ramón Chancay Ortega </sub> | **685** | 358 | 10,341 | 32 | +2% | 0 | 109 | 0 | ▁▃▅█▅▄▃▂▅▄▃▅ |
 | 12 | <a href="https://github.com/ronnypro1"><img src="https://avatars.githubusercontent.com/u/77854490?s=48" width="24" height="24" alt=""></a> [ronnypro1](https://github.com/ronnypro1)<br><sub>RN&#95;ny</sub> | **658** | 264 | 9,631 | 0 | +5% | 0 | 69 | 0 | ▄███▄▃▂▂▃▂▃▄ |
-| 13 | <a href="https://github.com/LuisReinoso"><img src="https://avatars.githubusercontent.com/u/7484215?s=48" width="24" height="24" alt=""></a> [LuisReinoso](https://github.com/LuisReinoso)<br><sub>Luis Reinoso</sub> | **641** | 620 | 7,878 | 1 | +22% | 0 | 99 | · | ▄▄▂▃▂▁▄▄▃▃▅█ |
+| 13 | <a href="https://github.com/LuisReinoso"><img src="https://avatars.githubusercontent.com/u/7484215?s=48" width="24" height="24" alt=""></a> [LuisReinoso](https://github.com/LuisReinoso)<br><sub>Luis Reinoso</sub> | **641** | 620 | 7,878 | 1 | +22% | 0 | 99 | 0 | ▄▄▂▃▂▁▄▄▃▃▅█ |
 | 14 | <a href="https://github.com/cagr1"><img src="https://avatars.githubusercontent.com/u/18517357?s=48" width="24" height="24" alt=""></a> [cagr1](https://github.com/cagr1)<br><sub>Carlos Gallardo</sub> | **634** | 2,638 | 3,527 | 166 | +63% | 0 | 73 | · | ▁▂▁▂▂▃▃▃▆█▇█ |
 | 15 | <a href="https://github.com/elkuku"><img src="https://avatars.githubusercontent.com/u/33978?s=48" width="24" height="24" alt=""></a> [elkuku](https://github.com/elkuku)<br><sub>Nikolai Plath</sub> | **612** | 2,290 | 2,471 | 4 | +412% | 0 | 92 | · | ▃▃▃▃▁▂▂▂▁▂█▇ |
 | 16 | <a href="https://github.com/mijailr"><img src="https://avatars.githubusercontent.com/u/1911813?s=48" width="24" height="24" alt=""></a> [mijailr](https://github.com/mijailr)<br><sub>Mijaíl Rondón</sub> | **609** | 109 | 1,649 | 4 | +5% | 47 | 55 | · | ▂▄▃█▆▆▃▄▆▂▆▄ |

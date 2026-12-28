@@ -2,7 +2,7 @@
 
 100 ranked out of 492 developers who list Mauritania on GitHub. Entry needs about 5 followers. Updated 2026-12-25.
 
-7 of the 12 people checked so far published commits co-authored with Claude in the past year.
+7 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/babasahi"><img src="https://avatars.githubusercontent.com/u/77709362?s=48" width="24" height="24" alt=""></a> [babasahi](https://github.com/babasahi)<br><sub>Babe Saleh Dahi</sub> | **507** | 100 | 2,734 | 15 | +9% | 0 | 35 | 2 <sub>2%</sub> | ▃▇▆█▆▅▃▃▆▅▅▅ |
 | 11 | <a href="https://github.com/iyehah"><img src="https://avatars.githubusercontent.com/u/117352746?s=48" width="24" height="24" alt=""></a> [iyehah](https://github.com/iyehah)<br><sub>Iyehah Hacen</sub> | **486** | 116 | 728 | 0 | -25% | 1 | 37 | 0 | ▃▅▂▄█▇▅▁▇▃▄▂ |
 | 12 | <a href="https://github.com/hkairi"><img src="https://avatars.githubusercontent.com/u/28127?s=48" width="24" height="24" alt=""></a> [hkairi](https://github.com/hkairi)<br><sub>Hassane Moustapha</sub> | **481** | 19 | 2,392 | 0 | -41% | 0 | 111 | 0 | ▄▅█▄▃▄▅▄▆▄▅▁ |
-| 13 | <a href="https://github.com/aadeina"><img src="https://avatars.githubusercontent.com/u/100243770?s=48" width="24" height="24" alt=""></a> [aadeina](https://github.com/aadeina)<br><sub>Amar</sub> | **470** | 145 | 936 | 2 | -55% | 1 | 15 | · | ▄▅▄▃▁▃█▅▂▂▄▃ |
+| 13 | <a href="https://github.com/aadeina"><img src="https://avatars.githubusercontent.com/u/100243770?s=48" width="24" height="24" alt=""></a> [aadeina](https://github.com/aadeina)<br><sub>Amar</sub> | **470** | 145 | 936 | 2 | -55% | 1 | 15 | 0 | ▄▅▄▃▁▃█▅▂▂▄▃ |
 | 14 | <a href="https://github.com/deidine"><img src="https://avatars.githubusercontent.com/u/92623952?s=48" width="24" height="24" alt=""></a> [deidine](https://github.com/deidine)<br><sub>deidine&#47;cheigeur</sub> | **450** | 39 | 2,368 | 6 | +59% | 0 | 13 | · | ▄▇▃▅▅▅▄▃▅▅▆█ |
 | 15 | <a href="https://github.com/sons-of-titus"><img src="https://avatars.githubusercontent.com/u/43900700?s=48" width="24" height="24" alt=""></a> [sons-of-titus](https://github.com/sons-of-titus)<br><sub>Mourad Abdellahi</sub> | **445** | 1,146 | 2,751 | 0 | -13% | 0 | 9 | · | ▁▃▁▃▂▂▇▇▆▅█▆ |
 | 16 | <a href="https://github.com/FOFANA12"><img src="https://avatars.githubusercontent.com/u/31351331?s=48" width="24" height="24" alt=""></a> [FOFANA12](https://github.com/FOFANA12)<br><sub>FOFANA BAKARY</sub> | **441** | 185 | 1,654 | 0 | +95% | 2 | 12 | · | ▃▂▁▃▂▄▂▂▂█▃▂ |

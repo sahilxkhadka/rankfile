@@ -2,7 +2,7 @@
 
 100 ranked out of 3,199 developers who list Nicaragua on GitHub. Entry needs about 26 followers. Updated 2026-12-25.
 
-9 of the 12 people checked so far published commits co-authored with Claude in the past year.
+9 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/FreeAoi"><img src="https://avatars.githubusercontent.com/u/45021001?s=48" width="24" height="24" alt=""></a> [FreeAoi](https://github.com/FreeAoi)<br><sub>Free 公園</sub> | **605** | 260 | 2,322 | 3 | +29% | 6 | 31 | 1 <sub>0.4%</sub> | ▂▃▄▆▇█▂▆█▇▇▇ |
 | 11 | <a href="https://github.com/JezerM"><img src="https://avatars.githubusercontent.com/u/59768785?s=48" width="24" height="24" alt=""></a> [JezerM](https://github.com/JezerM)<br><sub>Jezer Mejía</sub> | **554** | 46 | 1,977 | 33 | +324% | 0 | 76 | 0 | ▂▃▂▃▂▂▂▂▂▄█▄ |
 | 12 | <a href="https://github.com/slzno"><img src="https://avatars.githubusercontent.com/u/44006503?s=48" width="24" height="24" alt=""></a> [slzno](https://github.com/slzno)<br><sub>Luis Solorzano</sub> | **551** | 176 | 9,760 | 5 | -3% | 0 | 35 | 48 <sub>42.1%</sub> | ▃▄▅▄▂▅██▆▅▇▃ |
-| 13 | <a href="https://github.com/pacisauctor"><img src="https://avatars.githubusercontent.com/u/30581844?s=48" width="24" height="24" alt=""></a> [pacisauctor](https://github.com/pacisauctor)<br><sub>Axel Garcia</sub> | **524** | 28 | 11,638 | 12 | 0% | 0 | 51 | · | ▂▂▃▆▆▇▇▇█▇██ |
+| 13 | <a href="https://github.com/pacisauctor"><img src="https://avatars.githubusercontent.com/u/30581844?s=48" width="24" height="24" alt=""></a> [pacisauctor](https://github.com/pacisauctor)<br><sub>Axel Garcia</sub> | **524** | 28 | 11,638 | 12 | 0% | 0 | 51 | 0 | ▂▂▃▆▆▇▇▇█▇██ |
 | 14 | <a href="https://github.com/reymundotenorio"><img src="https://avatars.githubusercontent.com/u/14797730?s=48" width="24" height="24" alt=""></a> [reymundotenorio](https://github.com/reymundotenorio)<br><sub>Reymundo Tenorio</sub> | **523** | 81 | 2,917 | 0 | +36% | 1 | 41 | · | ▂▇▂▁▂█▇▆▂▆▇▆ |
 | 15 | <a href="https://github.com/14BryanEspinoza"><img src="https://avatars.githubusercontent.com/u/252781788?s=48" width="24" height="24" alt=""></a> [14BryanEspinoza](https://github.com/14BryanEspinoza)<br><sub>Bryan Espinoza</sub> | **514** | 1,041 | 1,041 | 0 | +208% | 0 | 153 | · | ▁▁▁▂▁▁▁▂▃▄▂█ |
 | 16 | <a href="https://github.com/hosmelq"><img src="https://avatars.githubusercontent.com/u/1166143?s=48" width="24" height="24" alt=""></a> [hosmelq](https://github.com/hosmelq)<br><sub>Hosmel Quintana</sub> | **493** | 736 | 736 | 0 | +157% | 2 | 112 | · | ▁▁▁▁▁▂▁▃▂▃█▃ |

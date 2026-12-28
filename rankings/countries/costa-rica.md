@@ -2,7 +2,7 @@
 
 100 ranked out of 15,793 developers who list Costa Rica on GitHub. Entry needs about 47 followers. Updated 2026-12-26.
 
-16 of the 17 people checked so far published commits co-authored with Claude in the past year.
+16 of the 18 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/JoelVR17"><img src="https://avatars.githubusercontent.com/u/93002899?s=48" width="24" height="24" alt=""></a> [JoelVR17](https://github.com/JoelVR17)<br><sub>Joel Vargas</sub> | **718** | 1,236 | 3,524 | 5 | -49% | 33 | 60 | 11 <sub>1%</sub> | ▄▆▄▅▅▆▇▂▃▁▂█ |
 | 11 | <a href="https://github.com/thoughtpunch"><img src="https://avatars.githubusercontent.com/u/140802?s=48" width="24" height="24" alt=""></a> [thoughtpunch](https://github.com/thoughtpunch)<br><sub>Dan Barrett</sub> | **716** | 1,461 | 16,764 | 0 | +26% | 0 | 153 | 836 <sub>64.4%</sub> | ▁▄▁▄▄▄█▂▁▁▇▄ |
 | 12 | <a href="https://github.com/dbejarano820"><img src="https://avatars.githubusercontent.com/u/58019353?s=48" width="24" height="24" alt=""></a> [dbejarano820](https://github.com/dbejarano820)<br><sub>Daniel Bejarano</sub> | **713** | 678 | 13,993 | 0 | +23% | 35 | 88 | 271 <sub>59.4%</sub> | ▂▂▂▂▁▂▂▂▂▄█▄ |
-| 13 | <a href="https://github.com/elpuas"><img src="https://avatars.githubusercontent.com/u/3707088?s=48" width="24" height="24" alt=""></a> [elpuas](https://github.com/elpuas)<br><sub>Alfredo Navas Fernandini</sub> | **712** | 756 | 3,230 | 0 | -24% | 1 | 67 | · | ▂▄▅▆█▆▂▃▄▃▂▂ |
+| 13 | <a href="https://github.com/elpuas"><img src="https://avatars.githubusercontent.com/u/3707088?s=48" width="24" height="24" alt=""></a> [elpuas](https://github.com/elpuas)<br><sub>Alfredo Navas Fernandini</sub> | **712** | 756 | 3,230 | 0 | -24% | 1 | 67 | 0 | ▂▄▅▆█▆▂▃▄▃▂▂ |
 | 14 | <a href="https://github.com/brolag"><img src="https://avatars.githubusercontent.com/u/1393385?s=48" width="24" height="24" alt=""></a> [brolag](https://github.com/brolag)<br><sub>Alfredo Bonilla</sub> | **681** | 284 | 8,455 | 68 | 0% | 0 | 202 | 101 <sub>46.5%</sub> | ▂▃▄▃▃▃▃▃█▃▃▄ |
 | 15 | <a href="https://github.com/Bran18"><img src="https://avatars.githubusercontent.com/u/31634868?s=48" width="24" height="24" alt=""></a> [Bran18](https://github.com/Bran18)<br><sub>Brandon Fernández</sub> | **662** | 1,133 | 1,469 | 0 | +8% | 40 | 48 | 3 <sub>0.4%</sub> | ▁▄▂▂▄▆█▄▄▆▇▅ |
 | 16 | <a href="https://github.com/sasasamaes"><img src="https://avatars.githubusercontent.com/u/993828?s=48" width="24" height="24" alt=""></a> [sasasamaes](https://github.com/sasasamaes)<br><sub>Francisco Campos Díaz</sub> | **659** | 1,857 | 5,049 | 0 | -33% | 0 | 49 | 527 <sub>31.7%</sub> | ▃█▅▆▆▃▃▂▄▄▂▁ |

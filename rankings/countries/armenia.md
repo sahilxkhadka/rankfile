@@ -2,7 +2,7 @@
 
 100 ranked out of 8,886 developers who list Armenia on GitHub. Entry needs about 72 followers. Updated 2026-12-25.
 
-9 of the 12 people checked so far published commits co-authored with Claude in the past year.
+9 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/karpetrosyan"><img src="https://avatars.githubusercontent.com/u/92274156?s=48" width="24" height="24" alt=""></a> [karpetrosyan](https://github.com/karpetrosyan)<br><sub>Kar Petrosyan</sub> | **740** | 793 | 2,083 | 21 | +76% | 45 | 97 | 17 <sub>2.6%</sub> | ▅▃▂▄▃▅▃▆▅███ |
 | 11 | <a href="https://github.com/olsh"><img src="https://avatars.githubusercontent.com/u/3613592?s=48" width="24" height="24" alt=""></a> [olsh](https://github.com/olsh)<br><sub>Oleg Shevchenko</sub> | **738** | 571 | 6,891 | 171 | +4% | 4 | 87 | 6 <sub>1.8%</sub> | ▂▂▂▅▃▃▄▄▆▆██ |
 | 12 | <a href="https://github.com/risenxxx"><img src="https://avatars.githubusercontent.com/u/35740512?s=48" width="24" height="24" alt=""></a> [risenxxx](https://github.com/risenxxx)<br><sub>Evgenii Zakharov</sub> | **738** | 2,502 | 5,838 | 27 | +210% | 10 | 128 | 1,591 <sub>73.8%</sub> | ▁▁▁▁▁▁▁▁▄▃▅█ |
-| 13 | <a href="https://github.com/AlekSi"><img src="https://avatars.githubusercontent.com/u/11512?s=48" width="24" height="24" alt=""></a> [AlekSi](https://github.com/AlekSi)<br><sub>Alexey Palazhchenko</sub> | **735** | 235 | 2,756 | 5 | +8% | 3 | 800 | · | ▃▃▄▅▄▆▄▇▆▄▆█ |
+| 13 | <a href="https://github.com/AlekSi"><img src="https://avatars.githubusercontent.com/u/11512?s=48" width="24" height="24" alt=""></a> [AlekSi](https://github.com/AlekSi)<br><sub>Alexey Palazhchenko</sub> | **735** | 235 | 2,756 | 5 | +8% | 3 | 800 | 0 | ▃▃▄▅▄▆▄▇▆▄▆█ |
 | 14 | <a href="https://github.com/meanmail"><img src="https://avatars.githubusercontent.com/u/10301297?s=48" width="24" height="24" alt=""></a> [meanmail](https://github.com/meanmail)<br><sub>Alexander Petrov</sub> | **722** | 360 | 17,771 | 33 | +4% | 24 | 623 | · | ▂▃▃▃▂▂▂▄▅▂▃█ |
 | 15 | <a href="https://github.com/NarHakobyan"><img src="https://avatars.githubusercontent.com/u/1781506?s=48" width="24" height="24" alt=""></a> [NarHakobyan](https://github.com/NarHakobyan)<br><sub>Narek Hakobyan</sub> | **707** | 300 | 13,610 | 13 | +8% | 8 | 224 | · | ▁▂▁▅▂▃▃▄▄▆██ |
 | 16 | <a href="https://github.com/mfilippov"><img src="https://avatars.githubusercontent.com/u/927432?s=48" width="24" height="24" alt=""></a> [mfilippov](https://github.com/mfilippov)<br><sub>Mikhail Filippov</sub> | **706** | 637 | 1,566 | 5 | +100% | 8 | 90 | · | ▂▃▄▅▃▄▂▄▇▅▄█ |

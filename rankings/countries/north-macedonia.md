@@ -2,7 +2,7 @@
 
 99 ranked out of 4,749 developers who list North Macedonia on GitHub. Entry needs about 33 followers. Updated 2026-12-25.
 
-11 of the 12 people checked so far published commits co-authored with Claude in the past year.
+11 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/gdarko"><img src="https://avatars.githubusercontent.com/u/5760249?s=48" width="24" height="24" alt=""></a> [gdarko](https://github.com/gdarko)<br><sub>Darko Gjorgjijoski</sub> | **727** | 2,328 | 2,328 | 0 | -15% | 21 | 121 | 309 <sub>5.6%</sub> | ▂▃▂▆▂▃▄▅█▅▃▂ |
 | 11 | <a href="https://github.com/Nuri1977"><img src="https://avatars.githubusercontent.com/u/58023246?s=48" width="24" height="24" alt=""></a> [Nuri1977](https://github.com/Nuri1977)<br><sub>Nuri Lacka</sub> | **726** | 868 | 1,734 | 5 | +91% | 76 | 73 | 23 <sub>3.6%</sub> | ▄▃▃▂▃▄▃▃▃▄█▅ |
 | 12 | <a href="https://github.com/sradevski"><img src="https://avatars.githubusercontent.com/u/4820812?s=48" width="24" height="24" alt=""></a> [sradevski](https://github.com/sradevski)<br><sub>Stevche Radevski</sub> | **725** | 520 | 5,703 | 10 | +25% | 111 | 96 | unclear | ▂▃▂▂▂▃▂▃▄▂█▇ |
-| 13 | <a href="https://github.com/Shekswess"><img src="https://avatars.githubusercontent.com/u/72557383?s=48" width="24" height="24" alt=""></a> [Shekswess](https://github.com/Shekswess)<br><sub>Bojan Jakimovski</sub> | **710** | 323 | 4,877 | 22 | 0% | 18 | 236 | · | ▄▇▅▆▆▇▇▅█▇█▇ |
+| 13 | <a href="https://github.com/Shekswess"><img src="https://avatars.githubusercontent.com/u/72557383?s=48" width="24" height="24" alt=""></a> [Shekswess](https://github.com/Shekswess)<br><sub>Bojan Jakimovski</sub> | **710** | 323 | 4,877 | 22 | 0% | 18 | 236 | 0 | ▄▇▅▆▆▇▇▅█▇█▇ |
 | 14 | <a href="https://github.com/DBozhinovski"><img src="https://avatars.githubusercontent.com/u/271746?s=48" width="24" height="24" alt=""></a> [DBozhinovski](https://github.com/DBozhinovski)<br><sub>Darko Bozhinovski</sub> | **701** | 471 | 5,624 | 2 | -62% | 0 | 88 | · | ▁▂▅█▂▃▆▆▄▂▃▁ |
 | 15 | <a href="https://github.com/dejanciev-dev"><img src="https://avatars.githubusercontent.com/u/8184978?s=48" width="24" height="24" alt=""></a> [dejanciev-dev](https://github.com/dejanciev-dev)<br><sub>Dejan Ciev</sub> | **701** | 1,262 | 4,284 | 6 | +33% | 0 | 77 | · | ▂▂▂▂▂▂▂▂▂▂█▄ |
 | 16 | <a href="https://github.com/henryruhs"><img src="https://avatars.githubusercontent.com/u/1835397?s=48" width="24" height="24" alt=""></a> [henryruhs](https://github.com/henryruhs)<br><sub>Henry Ruhs</sub> | **690** | 366 | 594 | 0 | +6% | 91 | 650 | · | ▂██▇▇▆▅▅▄▅▅▆ |

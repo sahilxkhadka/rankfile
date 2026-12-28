@@ -2,7 +2,7 @@
 
 100 ranked out of 2,892 developers who list Albania on GitHub. Entry needs about 23 followers. Updated 2026-12-25.
 
-11 of the 12 people checked so far published commits co-authored with Claude in the past year.
+11 of the 13 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -20,7 +20,7 @@
 | 10 | <a href="https://github.com/ezekaj"><img src="https://avatars.githubusercontent.com/u/109224674?s=48" width="24" height="24" alt=""></a> [ezekaj](https://github.com/ezekaj)<br><sub>Elvi Zekaj</sub> | **596** | 956 | 9,155 | 12 | +201% | 0 | 32 | 76 <sub>8.4%</sub> | ▁▄▂▅▂▁▁▁▂▂█▇ |
 | 11 | <a href="https://github.com/kukalajet"><img src="https://avatars.githubusercontent.com/u/20740821?s=48" width="24" height="24" alt=""></a> [kukalajet](https://github.com/kukalajet)<br><sub>Jeton Kukalaj</sub> | **592** | 226 | 2,941 | 3 | +162% | 0 | 29 | 82 <sub>46.9%</sub> | ▃▂▂▂▄▁▁▂▄▇█▂ |
 | 12 | <a href="https://github.com/deniscerri"><img src="https://avatars.githubusercontent.com/u/64997243?s=48" width="24" height="24" alt=""></a> [deniscerri](https://github.com/deniscerri)<br><sub>Denis Çerri</sub> | **590** | 575 | 575 | 3 | +73% | 0 | 764 | 0 | ▃▆▃▄▂▃▃▂▇██▅ |
-| 13 | <a href="https://github.com/ergishasani"><img src="https://avatars.githubusercontent.com/u/93652055?s=48" width="24" height="24" alt=""></a> [ergishasani](https://github.com/ergishasani)<br><sub>Ergis</sub> | **584** | 87 | 2,183 | 202 | +6% | 4 | 28 | · | ▃▃▂▂▂▅▂▄▃▂▄█ |
+| 13 | <a href="https://github.com/ergishasani"><img src="https://avatars.githubusercontent.com/u/93652055?s=48" width="24" height="24" alt=""></a> [ergishasani](https://github.com/ergishasani)<br><sub>Ergis</sub> | **584** | 87 | 2,183 | 202 | +6% | 4 | 28 | 0 | ▃▃▂▂▂▅▂▄▃▂▄█ |
 | 14 | <a href="https://github.com/eneajaho"><img src="https://avatars.githubusercontent.com/u/25394362?s=48" width="24" height="24" alt=""></a> [eneajaho](https://github.com/eneajaho)<br><sub>Enea Jahollari</sub> | **572** | 334 | 1,536 | 0 | +83% | 32 | 462 | · | ▁▂▁▁▁▂▃▂▃▂█▆ |
 | 15 | <a href="https://github.com/GentBajko"><img src="https://avatars.githubusercontent.com/u/59751573?s=48" width="24" height="24" alt=""></a> [GentBajko](https://github.com/GentBajko)<br><sub>Gent Bajko</sub> | **547** | 2,680 | 4,850 | 5 | -9% | 0 | 25 | · | ▁▁▁▁▂▂▁▃▇█▃▂ |
 | 16 | <a href="https://github.com/Rolanddoda"><img src="https://avatars.githubusercontent.com/u/18482346?s=48" width="24" height="24" alt=""></a> [Rolanddoda](https://github.com/Rolanddoda)<br><sub>Roland</sub> | **541** | 21 | 852 | 0 | +2% | 0 | 57 | · | ▄▆▄▇▆▅▃▅█▅▄▅ |
