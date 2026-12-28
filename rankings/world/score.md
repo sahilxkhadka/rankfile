@@ -2,7 +2,7 @@
 
 **Overall** · [Contributions](contributions.md) · [Total contributions](total.md) · [With Claude](claude.md) · [Streak](streak.md) · [Rising](momentum.md) · [Reviews](reviews.md) · [Followers](followers.md)
 
-Top 100 of 22,860 ranked developers in 150 countries.
+Top 100 of 24,960 ranked developers in 150 countries.
 
 | # | Developer | Country | Score | Year |
 |--:|:--|:--|--:|:--|
@@ -61,7 +61,7 @@ Top 100 of 22,860 ranked developers in 150 countries.
 | 53 | <a href="https://github.com/luongnv89"><img src="https://avatars.githubusercontent.com/u/3288457?s=48" width="24" height="24" alt=""></a> [luongnv89](https://github.com/luongnv89)<br><sub>Luong NGUYEN</sub> | 🇫🇷 [France](../countries/france.md) | **948** | ▂▂▂▂▂▃▂▅█▄▇▅ |
 | 54 | <a href="https://github.com/benoitc"><img src="https://avatars.githubusercontent.com/u/14498?s=48" width="24" height="24" alt=""></a> [benoitc](https://github.com/benoitc)<br><sub>Benoit Chesneau</sub> | 🇫🇷 [France](../countries/france.md) | **947** | ▂▃▂▃▃▂▁▂▃▁█▂ |
 | 55 | <a href="https://github.com/dabit3"><img src="https://avatars.githubusercontent.com/u/1857282?s=48" width="24" height="24" alt=""></a> [dabit3](https://github.com/dabit3)<br><sub>Nader Dabit</sub> | 🇺🇸 [United States](../countries/united-states.md) | **947** | ▁▁▁▁▁▁▂▂██▆▆ |
-| 56 | <a href="https://github.com/gakonst"><img src="https://avatars.githubusercontent.com/u/17802178?s=48" width="24" height="24" alt=""></a> [gakonst](https://github.com/gakonst)<br><sub>Georgios Konstantopoulos</sub> | 🇬🇷 [Greece](../countries/greece.md) | **947** | ▁▃▂▁▁▁▁▁▂▃█▄ |
+| 56 | <a href="https://github.com/gakonst"><img src="https://avatars.githubusercontent.com/u/17802178?s=48" width="24" height="24" alt=""></a> [gakonst](https://github.com/gakonst)<br><sub>Georgios Konstantopoulos</sub> | 🇬🇷 [Greece](../countries/greece.md) | **947** | ▂▂▂▁▁▁▁▁▂▃█▂ |
 | 57 | <a href="https://github.com/thedaviddias"><img src="https://avatars.githubusercontent.com/u/237229?s=48" width="24" height="24" alt=""></a> [thedaviddias](https://github.com/thedaviddias)<br><sub>David Dias</sub> | 🇨🇦 [Canada](../countries/canada.md) | **947** | ▂▃▅▂▂▄▄▅█▅▇█ |
 | 58 | <a href="https://github.com/unhappychoice"><img src="https://avatars.githubusercontent.com/u/5608948?s=48" width="24" height="24" alt=""></a> [unhappychoice](https://github.com/unhappychoice)<br><sub>Yuji Ueki</sub> | 🇯🇵 [Japan](../countries/japan.md) | **947** | ▁▂▂▂▂▁▂▁▂▂█▄ |
 | 59 | <a href="https://github.com/airyland"><img src="https://avatars.githubusercontent.com/u/559179?s=48" width="24" height="24" alt=""></a> [airyland](https://github.com/airyland)<br><sub>Airyland</sub> | 🇨🇦 [Canada](../countries/canada.md) | **946** | ▁▁▁▁▁▃▂▂▂▂▄█ |
@@ -80,7 +80,7 @@ Top 100 of 22,860 ranked developers in 150 countries.
 | 72 | <a href="https://github.com/utilForever"><img src="https://avatars.githubusercontent.com/u/5622661?s=48" width="24" height="24" alt=""></a> [utilForever](https://github.com/utilForever)<br><sub>Chris Ohk</sub> | 🇰🇷 [South Korea](../countries/south-korea.md) | **944** | ▁▁▂▆▆█▆▅▃▃▃▄ |
 | 73 | <a href="https://github.com/samchon"><img src="https://avatars.githubusercontent.com/u/13158709?s=48" width="24" height="24" alt=""></a> [samchon](https://github.com/samchon)<br><sub>Jeongho Nam</sub> | 🇰🇷 [South Korea](../countries/south-korea.md) | **943** | ▁▁▂▁▂▂▆█▄▂▃▄ |
 | 74 | <a href="https://github.com/Vonng"><img src="https://avatars.githubusercontent.com/u/8587410?s=48" width="24" height="24" alt=""></a> [Vonng](https://github.com/Vonng)<br><sub>Feng Ruohang</sub> | 🇸🇬 [Singapore](../countries/singapore.md) | **943** | ▂▂▁▂▁▂▃▆█▄▇▃ |
-| 75 | <a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=48" width="24" height="24" alt=""></a> [ersinkoc](https://github.com/ersinkoc)<br><sub>Ersin KOÇ</sub> | 🇪🇪 [Estonia](../countries/estonia.md) | **942** | ▁▂▂▄▃▄▃▂▃▃█▇ |
+| 75 | <a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=48" width="24" height="24" alt=""></a> [ersinkoc](https://github.com/ersinkoc)<br><sub>Ersin KOÇ</sub> | 🇪🇪 [Estonia](../countries/estonia.md) | **942** | ▁▂▂▄▃▄▂▂▃▅█▆ |
 | 76 | <a href="https://github.com/nikic"><img src="https://avatars.githubusercontent.com/u/216080?s=48" width="24" height="24" alt=""></a> [nikic](https://github.com/nikic)<br><sub>Nikita Popov</sub> | 🇩🇪 [Germany](../countries/germany.md) | **942** | ▄▅▄▄▄▆▄▃▆▆█▅ |
 | 77 | <a href="https://github.com/crmne"><img src="https://avatars.githubusercontent.com/u/106617?s=48" width="24" height="24" alt=""></a> [crmne](https://github.com/crmne)<br><sub>Carmine Paolino</sub> | 🇩🇪 [Germany](../countries/germany.md) | **941** | ▁▁▁▁▁▂▁▂▆▆█▅ |
 | 78 | <a href="https://github.com/geerlingguy"><img src="https://avatars.githubusercontent.com/u/481677?s=48" width="24" height="24" alt=""></a> [geerlingguy](https://github.com/geerlingguy)<br><sub>Jeff Geerling</sub> | 🇺🇸 [United States](../countries/united-states.md) | **941** | ▂▁▂▁▁▁▁▁▂▂▄█ |

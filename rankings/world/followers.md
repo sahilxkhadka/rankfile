@@ -2,7 +2,7 @@
 
 [Overall](score.md) · [Contributions](contributions.md) · [Total contributions](total.md) · [With Claude](claude.md) · [Streak](streak.md) · [Rising](momentum.md) · [Reviews](reviews.md) · **Followers**
 
-Top 100 of 22,860 ranked developers in 150 countries.
+Top 100 of 24,960 ranked developers in 150 countries.
 
 | # | Developer | Country | Followers | Year |
 |--:|:--|:--|--:|:--|
@@ -61,7 +61,7 @@ Top 100 of 22,860 ranked developers in 150 countries.
 | 53 | <a href="https://github.com/kelseyhightower"><img src="https://avatars.githubusercontent.com/u/1123322?s=48" width="24" height="24" alt=""></a> [kelseyhightower](https://github.com/kelseyhightower)<br><sub>Kelsey Hightower</sub> | 🇺🇸 [United States](../countries/united-states.md) | **25,089** | ▁▁█▁▁▁▁▁▁▁▁▁ |
 | 54 | <a href="https://github.com/donnemartin"><img src="https://avatars.githubusercontent.com/u/5458997?s=48" width="24" height="24" alt=""></a> [donnemartin](https://github.com/donnemartin)<br><sub>Donne Martin</sub> | 🇺🇸 [United States](../countries/united-states.md) | **25,011** | ▁▁█▁▁▁▁▁▁▁▁▁ |
 | 55 | <a href="https://github.com/daimajia"><img src="https://avatars.githubusercontent.com/u/2503423?s=48" width="24" height="24" alt=""></a> [daimajia](https://github.com/daimajia)<br><sub>代码家</sub> | 🇨🇳 [China](../countries/china.md) | **24,958** | ▄▄▂▂▂▅▆▃▃▁▁█ |
-| 56 | <a href="https://github.com/SebLague"><img src="https://avatars.githubusercontent.com/u/4266663?s=48" width="24" height="24" alt=""></a> [SebLague](https://github.com/SebLague)<br><sub>Sebastian Lague</sub> | 🇩🇰 [Denmark](../countries/denmark.md) | **24,682** | ▇▆▃▇▆█▄▄▃▂▃▂ |
+| 56 | <a href="https://github.com/SebLague"><img src="https://avatars.githubusercontent.com/u/4266663?s=48" width="24" height="24" alt=""></a> [SebLague](https://github.com/SebLague)<br><sub>Sebastian Lague</sub> | 🇩🇰 [Denmark](../countries/denmark.md) | **24,688** | █▅▄▆▇▇▄▅▃▂▃▁ |
 | 57 | <a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=48" width="24" height="24" alt=""></a> [xiaolai](https://github.com/xiaolai) | 🇨🇳 [China](../countries/china.md) | **24,436** | ▃▅▃█▅▃▄▆▇▇▄▅ |
 | 58 | <a href="https://github.com/mdo"><img src="https://avatars.githubusercontent.com/u/98681?s=48" width="24" height="24" alt=""></a> [mdo](https://github.com/mdo)<br><sub>Mark Otto</sub> | 🇺🇸 [United States](../countries/united-states.md) | **24,420** | ▅▂██▄▇██▇▄▇▂ |
 | 59 | <a href="https://github.com/keijiro"><img src="https://avatars.githubusercontent.com/u/343936?s=48" width="24" height="24" alt=""></a> [keijiro](https://github.com/keijiro)<br><sub>Keijiro Takahashi</sub> | 🇯🇵 [Japan](../countries/japan.md) | **24,019** | ▂▃▃█▂▃▂▃▄▅▅▇ |
@@ -73,7 +73,7 @@ Top 100 of 22,860 ranked developers in 150 countries.
 | 65 | <a href="https://github.com/t3dotgg"><img src="https://avatars.githubusercontent.com/u/6751787?s=48" width="24" height="24" alt=""></a> [t3dotgg](https://github.com/t3dotgg)<br><sub>Theo Browne</sub> | 🇺🇸 [United States](../countries/united-states.md) | **23,159** | ▁▁▁▁▁▂▂▅▇█▂▆ |
 | 66 | <a href="https://github.com/codediodeio"><img src="https://avatars.githubusercontent.com/u/10172199?s=48" width="24" height="24" alt=""></a> [codediodeio](https://github.com/codediodeio)<br><sub>Jeff Delaney</sub> | 🇺🇸 [United States](../countries/united-states.md) | **23,128** | ▁▁▁▁▁▃▂▂▃▂█▁ |
 | 67 | <a href="https://github.com/programthink"><img src="https://avatars.githubusercontent.com/u/4027957?s=48" width="24" height="24" alt=""></a> [programthink](https://github.com/programthink)<br><sub>编程随想</sub> | 🇨🇳 [China](../countries/china.md) | **22,863** | ▁▁▁▁▁▁▁▁▁▁▁▁ |
-| 68 | <a href="https://github.com/Asabeneh"><img src="https://avatars.githubusercontent.com/u/9008063?s=48" width="24" height="24" alt=""></a> [Asabeneh](https://github.com/Asabeneh) | 🇫🇮 [Finland](../countries/finland.md) | **22,706** | █▂▃▅▄▃▁▁▂▁▂▂ |
+| 68 | <a href="https://github.com/Asabeneh"><img src="https://avatars.githubusercontent.com/u/9008063?s=48" width="24" height="24" alt=""></a> [Asabeneh](https://github.com/Asabeneh) | 🇫🇮 [Finland](../countries/finland.md) | **22,710** | █▂▃▅▅▂▁▂▂▁▃▁ |
 | 69 | <a href="https://github.com/brunosimon"><img src="https://avatars.githubusercontent.com/u/5439991?s=48" width="24" height="24" alt=""></a> [brunosimon](https://github.com/brunosimon)<br><sub>Bruno Simon</sub> | 🇫🇷 [France](../countries/france.md) | **22,702** | ▁▂▁▂▁▁▁▁▃▂█▃ |
 | 70 | <a href="https://github.com/ggerganov"><img src="https://avatars.githubusercontent.com/u/1991296?s=48" width="24" height="24" alt=""></a> [ggerganov](https://github.com/ggerganov)<br><sub>Georgi Gerganov</sub> | 🇧🇬 [Bulgaria](../countries/bulgaria.md) | **21,918** | ▄▇▆▇▇▅▅▇█▇▇▄ |
 | 71 | <a href="https://github.com/cloudwu"><img src="https://avatars.githubusercontent.com/u/729648?s=48" width="24" height="24" alt=""></a> [cloudwu](https://github.com/cloudwu)<br><sub>云风</sub> | 🇨🇳 [China](../countries/china.md) | **21,723** | ▂▇▇▃▁▅▂▂▂▂█▇ |
