@@ -1,5 +1,5 @@
 {
-  "candidatesPerCountry": 100,
+  "candidatesPerCountry": 250,
   "pageSize": 10,
   "claudeQuery": "\"noreply@anthropic.com\"",
   "searchIntervalMs": 3000,

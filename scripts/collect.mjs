@@ -102,10 +102,12 @@ async function collectCountry(country, visitors = []) {
   const entryFollowers = Math.min(...rows.map((r) => r.followers));
   rows.push(...visitors.filter((v) => !rows.some((r) => r.login === v.login)));
   rows.sort(byScore);
+  // Places from a much shorter list say nothing about who moved.
+  const comparable = before && rows.length < before.users.length * 1.2;
   for (const row of rows) {
     const old = known.get(row.login);
     if (old?.claude) row.claude = old.claude;
-    if (before) row.before = old?.rank ?? null; // null: new on this board
+    if (comparable) row.before = old?.rank ?? null; // null: new on this board
   }
   saveCountry(country.slug, {
     slug: country.slug,

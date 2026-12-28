@@ -3,8 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       rounds:
-        description: How many 10-minute rounds to run. Each one commits what it collected.
-        default: '28'
+        description: How many 25-minute rounds to run. Each one commits what it collected.
+        default: '13'
       only:
         description: Limit to these countries (comma-separated slugs)
         default: ''
@@ -34,8 +34,8 @@ jobs:
       - name: Collect, render and commit in rounds
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          # 28 rounds are about five and a half hours. Every country is done in the first few; the rest check commits with Claude.
-          ROUNDS: ${{ inputs.rounds || '28' }}
+          # 13 rounds are about five and a half hours, which is what every country takes. Checking commits with Claude goes on beside it.
+          ROUNDS: ${{ inputs.rounds || '13' }}
           CATCH_UP: ${{ github.event.schedule == '17 2 3 * *' && 'true' || '' }}
           ONLY: ${{ inputs.only }}
         run: |

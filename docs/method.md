@@ -2,7 +2,7 @@
 
 Everything comes from GitHub's public API and covers the past year.
 
-1. For each country, take the most-followed people whose profile location names the country or one of its cities (`config/countries.json`). `config/settings.json` sets how many. GitHub's search also returns "Guadalajara, Spain" for Mexico, so anyone whose location clearly names another country is left out (`scripts/lib/places.mjs`). Someone who names two countries is ranked in both.
+1. For each country, take the most-followed people whose profile location names the country or one of its cities (`config/countries.json`). That is 250 people per country, set in `config/settings.json`. GitHub's search shows 1,000 people at most, and 250 is what one refresh can cover in the six hours GitHub allows it. GitHub's search also returns "Guadalajara, Spain" for Mexico, so anyone whose location clearly names another country is left out (`scripts/lib/places.mjs`). Someone who names two countries is ranked in both.
 2. Read each person's contribution calendar, reviews, pull requests, followers and repositories.
 3. Rank them.
 
@@ -48,7 +48,7 @@ GitHub shows how many private contributions someone made only if they chose to s
 
 The [Refresh rankings](../.github/workflows/refresh.yml) workflow runs on the 1st of every month and starts with the country that has waited longest. Two days later it checks for countries that were missed. In between, everyone sees the same ready-made pages, and no visit uses GitHub's API. Only the profile photos come from GitHub.
 
-- It commits every 10 minutes, so a run that stops early loses little and the next one carries on from there.
+- It commits every 25 minutes, so a run that stops early loses little and the next one carries on from there.
 - When a push fails, it tries again, then carries the results into the next round.
 - When GitHub fails or limits a request, that country keeps its last good rankings.
 - A result that looks wrong never replaces a good one: a list that shrinks by half, empty calendars, duplicates or incomplete rows.
