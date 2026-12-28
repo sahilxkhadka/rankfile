@@ -2,7 +2,7 @@
 
 [Overall](score.md) · [Contributions](contributions.md) · [Total contributions](total.md) · [With Claude](claude.md) · **Streak** · [Rising](momentum.md) · [Reviews](reviews.md) · [Followers](followers.md)
 
-Top 100 of 36,767 ranked developers in 150 countries.
+Top 100 of 37,365 ranked developers in 150 countries.
 
 | # | Developer | Country | Streak | Year |
 |--:|:--|:--|--:|:--|
@@ -35,7 +35,7 @@ Top 100 of 36,767 ranked developers in 150 countries.
 | 27 | <a href="https://github.com/hoangsvit"><img src="https://avatars.githubusercontent.com/u/11882322?s=48" width="24" height="24" alt=""></a> [hoangsvit](https://github.com/hoangsvit)<br><sub>David Nguyen</sub> | 🇻🇳 [Vietnam](../countries/vietnam.md) | **365+ days** | █▇▆▇▄▄▃▄▃▄▇▃ |
 | 28 | <a href="https://github.com/sdogruyol"><img src="https://avatars.githubusercontent.com/u/990485?s=48" width="24" height="24" alt=""></a> [sdogruyol](https://github.com/sdogruyol)<br><sub>Serdar Dogruyol - Sedo セド</sub> | 🇹🇷 [Türkiye](../countries/turkiye.md) | **365+ days** | ▁▂▁▂▁▁▂▃▅▄▅█ |
 | 29 | <a href="https://github.com/JoviDeCroock"><img src="https://avatars.githubusercontent.com/u/17125876?s=48" width="24" height="24" alt=""></a> [JoviDeCroock](https://github.com/JoviDeCroock)<br><sub>Jovi De Croock</sub> | 🇧🇪 [Belgium](../countries/belgium.md) | **365+ days** | ▂▂▃▃▃▃▄▄▅▅▅█ |
-| 30 | <a href="https://github.com/ryanbr"><img src="https://avatars.githubusercontent.com/u/1659004?s=48" width="24" height="24" alt=""></a> [ryanbr](https://github.com/ryanbr)<br><sub>Fanboynz</sub> | 🇳🇿 [New Zealand](../countries/new-zealand.md) | **365+ days** | ▄▆▅▆▄▅▅▄▆▅█▇ |
+| 30 | <a href="https://github.com/ryanbr"><img src="https://avatars.githubusercontent.com/u/1659004?s=48" width="24" height="24" alt=""></a> [ryanbr](https://github.com/ryanbr)<br><sub>Fanboynz</sub> | 🇳🇿 [New Zealand](../countries/new-zealand.md) | **365+ days** | ▄▅▄▅▄▅▄▄▆▅█▆ |
 | 31 | <a href="https://github.com/crisbeto"><img src="https://avatars.githubusercontent.com/u/4450522?s=48" width="24" height="24" alt=""></a> [crisbeto](https://github.com/crisbeto)<br><sub>Kristiyan Kostadinov</sub> | 🇩🇰 [Denmark](../countries/denmark.md) | **365+ days** | ▃▃▄▄▃▄▃▃▅█▆▃ |
 | 32 | <a href="https://github.com/SAPTARSHI-coder"><img src="https://avatars.githubusercontent.com/u/202814373?s=48" width="24" height="24" alt=""></a> [SAPTARSHI-coder](https://github.com/SAPTARSHI-coder)<br><sub>Saptarshi Sadhu</sub> | 🇮🇳 [India](../countries/india.md) | **365+ days** | ▁▁▁▁▁█▇▇▁▁▅▄ |
 | 33 | <a href="https://github.com/ArgoZhang"><img src="https://avatars.githubusercontent.com/u/22001478?s=48" width="24" height="24" alt=""></a> [ArgoZhang](https://github.com/ArgoZhang)<br><sub>Argo Zhang</sub> | 🇭🇰 [Hong Kong](../countries/hong-kong.md) | **365+ days** | ▆▇▅▆▅█▅▅▆▆█▆ |
@@ -51,7 +51,7 @@ Top 100 of 36,767 ranked developers in 150 countries.
 | 43 | <a href="https://github.com/marc2332"><img src="https://avatars.githubusercontent.com/u/38158676?s=48" width="24" height="24" alt=""></a> [marc2332](https://github.com/marc2332)<br><sub>Marc Espin</sub> | 🇪🇸 [Spain](../countries/spain.md) | **365+ days** | ▄▇██▆▅▄▅▇▆▆▄ |
 | 44 | <a href="https://github.com/Azathothas"><img src="https://avatars.githubusercontent.com/u/58171889?s=48" width="24" height="24" alt=""></a> [Azathothas](https://github.com/Azathothas)<br><sub>Ajam</sub> | 🇳🇵 [Nepal](../countries/nepal.md) | **365+ days** | ▂▂▂▂▂▂▂▂▂▃█▄ |
 | 45 | <a href="https://github.com/dtinth"><img src="https://avatars.githubusercontent.com/u/193136?s=48" width="24" height="24" alt=""></a> [dtinth](https://github.com/dtinth)<br><sub>Thai Pangsakulyanont</sub> | 🇹🇭 [Thailand](../countries/thailand.md) | **365+ days** | ▂▃▃▃▂▄▃▂▆▄█▆ |
-| 46 | <a href="https://github.com/jwulf"><img src="https://avatars.githubusercontent.com/u/406975?s=48" width="24" height="24" alt=""></a> [jwulf](https://github.com/jwulf)<br><sub>Josh Wulf</sub> | 🇳🇿 [New Zealand](../countries/new-zealand.md) | **365+ days** | ▁▁▁▂▂▂▂▃▂▂▄█ |
+| 46 | <a href="https://github.com/jwulf"><img src="https://avatars.githubusercontent.com/u/406975?s=48" width="24" height="24" alt=""></a> [jwulf](https://github.com/jwulf)<br><sub>Josh Wulf</sub> | 🇳🇿 [New Zealand](../countries/new-zealand.md) | **365+ days** | ▁▁▁▃▂▂▂▄▃▂▆█ |
 | 47 | <a href="https://github.com/duggytuxy"><img src="https://avatars.githubusercontent.com/u/61513268?s=48" width="24" height="24" alt=""></a> [duggytuxy](https://github.com/duggytuxy)<br><sub>Laurent Minne</sub> | 🇧🇪 [Belgium](../countries/belgium.md) | **365+ days** | ▂█▆▇▇█▆▆█▆▇▇ |
 | 48 | <a href="https://github.com/jennybc"><img src="https://avatars.githubusercontent.com/u/599454?s=48" width="24" height="24" alt=""></a> [jennybc](https://github.com/jennybc)<br><sub>Jennifer &#40;Jenny&#41; Bryan</sub> | 🇨🇦 [Canada](../countries/canada.md) | **365+ days** | ▄█▄▇▆▅▄▄▇▇▄▂ |
 | 49 | <a href="https://github.com/wilsonfreitas"><img src="https://avatars.githubusercontent.com/u/1583922?s=48" width="24" height="24" alt=""></a> [wilsonfreitas](https://github.com/wilsonfreitas)<br><sub>Wilson Freitas</sub> | 🇧🇷 [Brazil](../countries/brazil.md) | **365+ days** | ▃▃▄▄▂▄▅▂▃▂█▂ |

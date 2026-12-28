@@ -2,7 +2,7 @@
 
 [Overall](score.md) · **Contributions** · [Total contributions](total.md) · [With Claude](claude.md) · [Streak](streak.md) · [Rising](momentum.md) · [Reviews](reviews.md) · [Followers](followers.md)
 
-Top 100 of 36,767 ranked developers in 150 countries.
+Top 100 of 37,365 ranked developers in 150 countries.
 
 | # | Developer | Country | Contributions | Private | Year |
 |--:|:--|:--|--:|--:|:--|
@@ -27,8 +27,8 @@ Top 100 of 36,767 ranked developers in 150 countries.
 | 19 | <a href="https://github.com/alexey-milovidov"><img src="https://avatars.githubusercontent.com/u/18581488?s=48" width="24" height="24" alt=""></a> [alexey-milovidov](https://github.com/alexey-milovidov)<br><sub>Alexey Milovidov</sub> | 🇳🇱 [Netherlands](../countries/netherlands.md) | **69,753** | 59,182 | ▂▄▄▅▅▆▆██▆▇▆ |
 | 20 | <a href="https://github.com/CodesByUmar"><img src="https://avatars.githubusercontent.com/u/193395601?s=48" width="24" height="24" alt=""></a> [CodesByUmar](https://github.com/CodesByUmar)<br><sub>Muhammad Umar Asatillayev</sub> | 🇺🇿 [Uzbekistan](../countries/uzbekistan.md) | **66,504** | 0 | █▆█▃▁▁▁▁▁▁▁▁ |
 | 21 | <a href="https://github.com/yunwei37"><img src="https://avatars.githubusercontent.com/u/34985212?s=48" width="24" height="24" alt=""></a> [yunwei37](https://github.com/yunwei37)<br><sub>云微</sub> | 🇬🇧 [United Kingdom](../countries/united-kingdom.md) | **65,081** | 30,234 | ▁▁▁▁▁▁▁▁▂▆█▂ |
-| 22 | <a href="https://github.com/ryanbr"><img src="https://avatars.githubusercontent.com/u/1659004?s=48" width="24" height="24" alt=""></a> [ryanbr](https://github.com/ryanbr)<br><sub>Fanboynz</sub> | 🇳🇿 [New Zealand](../countries/new-zealand.md) | **64,940** | 0 | ▄▆▅▆▄▅▅▄▆▅█▇ |
-| 23 | <a href="https://github.com/farhan7reza7"><img src="https://avatars.githubusercontent.com/u/108195448?s=48" width="24" height="24" alt=""></a> [farhan7reza7](https://github.com/farhan7reza7)<br><sub>Farhan Reza</sub> | 🇮🇳 [India](../countries/india.md) | **64,622** | 2,577 | ▁▁▁█▁▁▁▁▁▁▁▁ |
+| 22 | <a href="https://github.com/farhan7reza7"><img src="https://avatars.githubusercontent.com/u/108195448?s=48" width="24" height="24" alt=""></a> [farhan7reza7](https://github.com/farhan7reza7)<br><sub>Farhan Reza</sub> | 🇮🇳 [India](../countries/india.md) | **64,622** | 2,577 | ▁▁▁█▁▁▁▁▁▁▁▁ |
+| 23 | <a href="https://github.com/ryanbr"><img src="https://avatars.githubusercontent.com/u/1659004?s=48" width="24" height="24" alt=""></a> [ryanbr](https://github.com/ryanbr)<br><sub>Fanboynz</sub> | 🇳🇿 [New Zealand](../countries/new-zealand.md) | **64,606** | 0 | ▄▅▄▅▄▅▄▄▆▅█▆ |
 | 24 | <a href="https://github.com/tecmarco10"><img src="https://avatars.githubusercontent.com/u/9185?s=48" width="24" height="24" alt=""></a> [tecmarco10](https://github.com/tecmarco10) | 🇳🇴 [Norway](../countries/norway.md) | **58,851** | 0 | ▁▁▁▁▁▁▁▁▁▁█▃ |
 | 25 | <a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=48" width="24" height="24" alt=""></a> [ersinkoc](https://github.com/ersinkoc)<br><sub>Ersin KOÇ</sub> | 🇪🇪 [Estonia](../countries/estonia.md) | **57,653** | 1,626 | ▁▂▂▄▃▄▂▂▃▅█▆ |
 | 26 | <a href="https://github.com/yegor256"><img src="https://avatars.githubusercontent.com/u/526301?s=48" width="24" height="24" alt=""></a> [yegor256](https://github.com/yegor256)<br><sub>Yegor Bugayenko</sub> | 🇨🇳 [China](../countries/china.md) | **56,531** | 12,381 | ▃▄▃▄▃▃▃▄▄▄█▅ |

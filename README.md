@@ -27,7 +27,7 @@ Most GitHub rankings sort by one number, and automated commits win. Rankfile loo
 
 <!-- rankings:start -->
 
-**36,767 developers** ranked across **150 countries**. Last refresh: 2026-12-28.
+**37,365 developers** ranked across **150 countries**. Last refresh: 2026-12-28.
 
 ### World rankings
 
@@ -90,10 +90,10 @@ Most GitHub rankings sort by one number, and automated commits win. Rankfile loo
 | 🇲🇼 [Malawi](rankings/countries/malawi.md) | 2,653 | [zikani03](https://github.com/zikani03) | 835 | 8 of 23 |
 | 🇲🇱 [Mali](rankings/countries/mali.md) | 824 | [Dioman-Keita](https://github.com/Dioman-Keita) | 713 | 9 of 17 |
 | 🇲🇷 [Mauritania](rankings/countries/mauritania.md) | 494 | [OussamaTeyib](https://github.com/OussamaTeyib) | 736 | 11 of 17 |
-| 🇲🇺 [Mauritius](rankings/countries/mauritius.md) | 2,022 | [eznix86](https://github.com/eznix86) | 778 | 8 of 19 |
+| 🇲🇺 [Mauritius](rankings/countries/mauritius.md) | 2,025 | [eznix86](https://github.com/eznix86) | 783 | 26 of 50 |
 | 🇲🇦 [Morocco](rankings/countries/morocco.md) | 26,874 | [seuros](https://github.com/seuros) | 893 | 9 of 19 |
 | 🇲🇿 [Mozambique](rankings/countries/mozambique.md) | 2,980 | [Uanela](https://github.com/Uanela) | 782 | 8 of 19 |
-| 🇳🇪 [Niger](rankings/countries/niger.md) | 818 | [Yacine-ai-tech](https://github.com/Yacine-ai-tech) | 750 | 3 of 18 |
+| 🇳🇪 [Niger](rankings/countries/niger.md) | 820 | [Yacine-ai-tech](https://github.com/Yacine-ai-tech) | 751 | 11 of 49 |
 | 🇳🇬 [Nigeria](rankings/countries/nigeria.md) | 98,145 | [appcypher](https://github.com/appcypher) | 884 | 12 of 24 |
 | 🇨🇬 [Republic of the Congo](rankings/countries/republic-of-the-congo.md) | 519 | [bruxx-6243](https://github.com/bruxx-6243) | 814 | 5 of 17 |
 | 🇷🇼 [Rwanda](rankings/countries/rwanda.md) | 8,429 | [NdekoCode](https://github.com/NdekoCode) | 863 | 12 of 19 |
@@ -174,7 +174,7 @@ Most GitHub rankings sort by one number, and automated commits win. Rankfile loo
 | 🇳🇵 [Nepal](rankings/countries/nepal.md) | 30,752 | [lohanidamodar](https://github.com/lohanidamodar) | 905 | 55 of 109 |
 | 🇴🇲 [Oman](rankings/countries/oman.md) | 2,962 | [Dippp10-ally](https://github.com/Dippp10-ally) | 799 | 18 of 23 |
 | 🇵🇰 [Pakistan](rankings/countries/pakistan.md) | 176,830 | [AhmadHassan-BTed](https://github.com/AhmadHassan-BTed) | 878 | 11 of 21 |
-| 🇵🇸 [Palestine](rankings/countries/palestine.md) | 8,080 | [bennypowers](https://github.com/bennypowers) | 872 | 13 of 18 |
+| 🇵🇸 [Palestine](rankings/countries/palestine.md) | 8,091 | [bennypowers](https://github.com/bennypowers) | 871 | 22 of 44 |
 | 🇵🇭 [Philippines](rankings/countries/philippines.md) | 64,209 | [Qard](https://github.com/Qard) | 900 | 12 of 20 |
 | 🇶🇦 [Qatar](rankings/countries/qatar.md) | 3,925 | [nirzaf](https://github.com/nirzaf) | 863 | 14 of 20 |
 | 🇸🇦 [Saudi Arabia](rankings/countries/saudi-arabia.md) | 27,563 | [Vette1123](https://github.com/Vette1123) | 835 | 14 of 22 |
@@ -245,7 +245,7 @@ Most GitHub rankings sort by one number, and automated commits win. Rankfile loo
 | Country | Developers | Number one | Score | Using Claude |
 |:--|--:|:--|--:|--:|
 | 🇦🇺 [Australia](rankings/countries/australia.md) | 163,665 | [jph00](https://github.com/jph00) | 936 | 16 of 20 |
-| 🇳🇿 [New Zealand](rankings/countries/new-zealand.md) | 37,692 | [tim-smart](https://github.com/tim-smart) | 912 | 14 of 17 |
+| 🇳🇿 [New Zealand](rankings/countries/new-zealand.md) | 37,743 | [tim-smart](https://github.com/tim-smart) | 912 | 33 of 41 |
 | 🇵🇬 [Papua New Guinea](rankings/countries/papua-new-guinea.md) | 759 | [n30dyn4m1c](https://github.com/n30dyn4m1c) | 758 | 6 of 17 |
 
 </details>

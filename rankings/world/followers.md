@@ -2,7 +2,7 @@
 
 [Overall](score.md) · [Contributions](contributions.md) · [Total contributions](total.md) · [With Claude](claude.md) · [Streak](streak.md) · [Rising](momentum.md) · [Reviews](reviews.md) · **Followers**
 
-Top 100 of 36,767 ranked developers in 150 countries.
+Top 100 of 37,365 ranked developers in 150 countries.
 
 | # | Developer | Country | Followers | Year |
 |--:|:--|:--|--:|:--|
@@ -94,7 +94,7 @@ Top 100 of 36,767 ranked developers in 150 countries.
 | 86 | <a href="https://github.com/simonw"><img src="https://avatars.githubusercontent.com/u/9599?s=48" width="24" height="24" alt=""></a> [simonw](https://github.com/simonw)<br><sub>Simon Willison</sub> | 🇺🇸 [United States](../countries/united-states.md) | **18,703** | ▂▄▃▃▆█▃▂▄▂▇▃ |
 | 87 | <a href="https://github.com/cumsoft"><img src="https://avatars.githubusercontent.com/u/97250816?s=48" width="24" height="24" alt=""></a> [cumsoft](https://github.com/cumsoft) | 🇺🇸 [United States](../countries/united-states.md) | **18,532** | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 88 | <a href="https://github.com/trekhleb"><img src="https://avatars.githubusercontent.com/u/3000285?s=48" width="24" height="24" alt=""></a> [trekhleb](https://github.com/trekhleb)<br><sub>Oleksii Trekhleb</sub> | 🇺🇸 [United States](../countries/united-states.md) | **18,174** | ▁▁█▆▂▂▄▁▂▅▂▃ |
-| 89 | <a href="https://github.com/ageron"><img src="https://avatars.githubusercontent.com/u/76661?s=48" width="24" height="24" alt=""></a> [ageron](https://github.com/ageron)<br><sub>Aurélien Geron</sub> | 🇳🇿 [New Zealand](../countries/new-zealand.md) | **18,110** | ▁▁▂▁▂▄▂▆▄█▆▃ |
+| 89 | <a href="https://github.com/ageron"><img src="https://avatars.githubusercontent.com/u/76661?s=48" width="24" height="24" alt=""></a> [ageron](https://github.com/ageron)<br><sub>Aurélien Geron</sub> | 🇳🇿 [New Zealand](../countries/new-zealand.md) | **18,120** | ▁▁▂▁▂▄▂▅▄█▄▂ |
 | 90 | <a href="https://github.com/metatimeofficial"><img src="https://avatars.githubusercontent.com/u/109962392?s=48" width="24" height="24" alt=""></a> [metatimeofficial](https://github.com/metatimeofficial)<br><sub>Metatime</sub> | 🇹🇷 [Türkiye](../countries/turkiye.md) | **17,843** | ▁▁▁▁▁▁▁▁▁▁▁▁ |
 | 91 | <a href="https://github.com/danielmiessler"><img src="https://avatars.githubusercontent.com/u/50654?s=48" width="24" height="24" alt=""></a> [danielmiessler](https://github.com/danielmiessler)<br><sub>Daniel Miessler 🛡️</sub> | 🇺🇸 [United States](../countries/united-states.md) | **17,576** | ▃▁▁▁▁▂▃▃▅▅█▆ |
 | 92 | <a href="https://github.com/vczh"><img src="https://avatars.githubusercontent.com/u/773569?s=48" width="24" height="24" alt=""></a> [vczh](https://github.com/vczh) | 🇺🇸 [United States](../countries/united-states.md) | **17,523** | ▄▆▅▅▅▅▆▄▇▆█▄ |
