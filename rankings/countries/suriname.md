@@ -2,7 +2,7 @@
 
 102 ranked out of 269 developers who list Suriname on GitHub. Entry needs about 1 followers. Updated 2026-12-25.
 
-8 of the 15 people checked so far published commits co-authored with Claude in the past year.
+8 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/MeABzZz"><img src="https://avatars.githubusercontent.com/u/73040345?s=48" width="24" height="24" alt=""></a> [MeABzZz](https://github.com/MeABzZz)<br><sub>Maya Parbhoe</sub> | **355** | 238 | 238 | 0 | +404% | 0 | 7 | 0 | ▁▁▁▁▁▁▁▁▁▅▆█ |
 | 14 | <a href="https://github.com/Sh1vZ"><img src="https://avatars.githubusercontent.com/u/38445188?s=48" width="24" height="24" alt=""></a> [Sh1vZ](https://github.com/Sh1vZ)<br><sub>Shivam</sub> | **338** | 113 | 820 | 0 | +10% | 0 | 34 | 20 <sub>18.5%</sub> | ▂▄▅▃▅▃▂▃▆█▄▂ |
 | 15 | <a href="https://github.com/Fuseteam"><img src="https://avatars.githubusercontent.com/u/10421851?s=48" width="24" height="24" alt=""></a> [Fuseteam](https://github.com/Fuseteam)<br><sub>Rahammetoela Toekiman</sub> | **327** | 77 | 77 | 0 | +18% | 0 | 37 | 0 | █▅▃▅▃▅▁▂▁▅▂▃ |
-| 16 | <a href="https://github.com/jairseedorf"><img src="https://avatars.githubusercontent.com/u/84686887?s=48" width="24" height="24" alt=""></a> [jairseedorf](https://github.com/jairseedorf)<br><sub>Jaïr Seedorf </sub> | **320** | 1 | 4,917 | 5 | +24% | 0 | 7 | · | ▁▁▁▁▁▁▁▁▁▁▁█ |
+| 16 | <a href="https://github.com/jairseedorf"><img src="https://avatars.githubusercontent.com/u/84686887?s=48" width="24" height="24" alt=""></a> [jairseedorf](https://github.com/jairseedorf)<br><sub>Jaïr Seedorf </sub> | **320** | 1 | 4,917 | 5 | +24% | 0 | 7 | 0 | ▁▁▁▁▁▁▁▁▁▁▁█ |
 | 17 | <a href="https://github.com/JustinDouglas16"><img src="https://avatars.githubusercontent.com/u/74329413?s=48" width="24" height="24" alt=""></a> [JustinDouglas16](https://github.com/JustinDouglas16)<br><sub>Justin Douglas</sub> | **298** | 240 | 240 | 0 | -30% | 0 | 7 | · | ▂▃▃▅▁▂█▁▁▁▂▄ |
 | 18 | <a href="https://github.com/Nikhcodes"><img src="https://avatars.githubusercontent.com/u/183808393?s=48" width="24" height="24" alt=""></a> [Nikhcodes](https://github.com/Nikhcodes) | **290** | 160 | 249 | 0 | -3% | 0 | 3 | · | ▁▄▃█▂▃▂▄▁▃▅▃ |
 | 19 | <a href="https://github.com/DustinVII"><img src="https://avatars.githubusercontent.com/u/42839971?s=48" width="24" height="24" alt=""></a> [DustinVII](https://github.com/DustinVII) | **244** | 26 | 427 | 1 | +80% | 0 | 15 | · | ▄█▇▃▁▂▁▂▄▃▆▃ |

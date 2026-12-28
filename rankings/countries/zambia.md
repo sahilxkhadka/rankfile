@@ -2,7 +2,7 @@
 
 100 ranked out of 3,799 developers who list Zambia on GitHub. Entry needs about 42 followers. Updated 2026-12-25.
 
-6 of the 15 people checked so far published commits co-authored with Claude in the past year.
+7 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/chandachewe10"><img src="https://avatars.githubusercontent.com/u/82529756?s=48" width="24" height="24" alt=""></a> [chandachewe10](https://github.com/chandachewe10)<br><sub>Chanda Chewe</sub> | **525** | 394 | 715 | 0 | -55% | 0 | 74 | 0 | ▆▆▄▁▁█▇▄▄▂▂▃ |
 | 14 | <a href="https://github.com/madlabs-ally"><img src="https://avatars.githubusercontent.com/u/55710867?s=48" width="24" height="24" alt=""></a> [madlabs-ally](https://github.com/madlabs-ally)<br><sub>Madalitso Simbeye</sub> | **522** | 58 | 1,251 | 2 | +115% | 0 | 44 | 0 | █▄▃▅▆▆▄▂▃▅█▇ |
 | 15 | <a href="https://github.com/Chizzoz"><img src="https://avatars.githubusercontent.com/u/17289498?s=48" width="24" height="24" alt=""></a> [Chizzoz](https://github.com/Chizzoz)<br><sub>Chizzo Cheese</sub> | **512** | 153 | 2,287 | 0 | -18% | 0 | 64 | 0 | ▄▂▁▂▇█▇█▇▆▄▄ |
-| 16 | <a href="https://github.com/pumulo-mufalali"><img src="https://avatars.githubusercontent.com/u/110940686?s=48" width="24" height="24" alt=""></a> [pumulo-mufalali](https://github.com/pumulo-mufalali)<br><sub>Pumulo Mufalali</sub> | **512** | 352 | 3,701 | 1 | +65% | 0 | 45 | · | ▂▄█▇▇█▃▂▃▅█▄ |
+| 16 | <a href="https://github.com/pumulo-mufalali"><img src="https://avatars.githubusercontent.com/u/110940686?s=48" width="24" height="24" alt=""></a> [pumulo-mufalali](https://github.com/pumulo-mufalali)<br><sub>Pumulo Mufalali</sub> | **512** | 352 | 3,701 | 1 | +65% | 0 | 45 | 201 <sub>66.1%</sub> | ▂▄█▇▇█▃▂▃▅█▄ |
 | 17 | <a href="https://github.com/swengineermwi"><img src="https://avatars.githubusercontent.com/u/40128242?s=48" width="24" height="24" alt=""></a> [swengineermwi](https://github.com/swengineermwi)<br><sub>Mwila B.K.</sub> | **507** | 106 | 1,121 | 0 | -23% | 0 | 120 | · | ▃▃▁▄▄▄██▄█▃▄ |
 | 18 | <a href="https://github.com/emmanuel39hanks"><img src="https://avatars.githubusercontent.com/u/36555309?s=48" width="24" height="24" alt=""></a> [emmanuel39hanks](https://github.com/emmanuel39hanks)<br><sub>Emmanuel Haankwenda</sub> | **486** | 891 | 3,518 | 4 | +91% | 0 | 86 | · | ▂▁▂▅▂▂▁▂▁▂█▂ |
 | 19 | <a href="https://github.com/aubreyzulu"><img src="https://avatars.githubusercontent.com/u/20232062?s=48" width="24" height="24" alt=""></a> [aubreyzulu](https://github.com/aubreyzulu)<br><sub>Aubrey Zulu</sub> | **467** | 44 | 2,025 | 6 | +216% | 1 | 47 | · | ▁▂▂▂▁▂▃▁▃██▅ |
@@ -183,10 +183,11 @@
 |--:|:--|--:|:--|
 | 1 | <a href="https://github.com/c00p75"><img src="https://avatars.githubusercontent.com/u/78291662?s=48" width="24" height="24" alt=""></a> [c00p75](https://github.com/c00p75)<br><sub>George M'sapenda</sub> | **600 <sub>58.4%</sub>** | ▁▂▂▂▂▂▂▂▃█▅▄ |
 | 2 | <a href="https://github.com/Isaac-Zimba-J"><img src="https://avatars.githubusercontent.com/u/74758329?s=48" width="24" height="24" alt=""></a> [Isaac-Zimba-J](https://github.com/Isaac-Zimba-J)<br><sub>Isaac J Zimba</sub> | **407 <sub>62.1%</sub>** | ▂▁▂▃▃▆▅▂▄▄█▇ |
-| 3 | <a href="https://github.com/ElijahMwambazi"><img src="https://avatars.githubusercontent.com/u/62639996?s=48" width="24" height="24" alt=""></a> [ElijahMwambazi](https://github.com/ElijahMwambazi)<br><sub>Elijahhhh</sub> | **146 <sub>19.3%</sub>** | ▁▁▁▅▃▁▃▁▃▃█▅ |
-| 4 | <a href="https://github.com/engineervix"><img src="https://avatars.githubusercontent.com/u/7713776?s=48" width="24" height="24" alt=""></a> [engineervix](https://github.com/engineervix)<br><sub>Victor Miti</sub> | **8 <sub>0.4%</sub>** | ▄█▆▂▅▇▆▇▅▂▅▄ |
-| 5 | <a href="https://github.com/Mwapsam"><img src="https://avatars.githubusercontent.com/u/43408618?s=48" width="24" height="24" alt=""></a> [Mwapsam](https://github.com/Mwapsam)<br><sub>Samuel Chimfwembe</sub> | **7 <sub>3.6%</sub>** | ▁▁▁▁▁▃▆▃█▆▆▄ |
-| 6 | <a href="https://github.com/boniface"><img src="https://avatars.githubusercontent.com/u/550236?s=48" width="24" height="24" alt=""></a> [boniface](https://github.com/boniface)<br><sub>Boniface Kabaso</sub> | **1 <sub>0.2%</sub>** | ▂▄▂▂▂▃▂▄█▅▁▃ |
+| 3 | <a href="https://github.com/pumulo-mufalali"><img src="https://avatars.githubusercontent.com/u/110940686?s=48" width="24" height="24" alt=""></a> [pumulo-mufalali](https://github.com/pumulo-mufalali)<br><sub>Pumulo Mufalali</sub> | **201 <sub>66.1%</sub>** | ▂▄█▇▇█▃▂▃▅█▄ |
+| 4 | <a href="https://github.com/ElijahMwambazi"><img src="https://avatars.githubusercontent.com/u/62639996?s=48" width="24" height="24" alt=""></a> [ElijahMwambazi](https://github.com/ElijahMwambazi)<br><sub>Elijahhhh</sub> | **146 <sub>19.3%</sub>** | ▁▁▁▅▃▁▃▁▃▃█▅ |
+| 5 | <a href="https://github.com/engineervix"><img src="https://avatars.githubusercontent.com/u/7713776?s=48" width="24" height="24" alt=""></a> [engineervix](https://github.com/engineervix)<br><sub>Victor Miti</sub> | **8 <sub>0.4%</sub>** | ▄█▆▂▅▇▆▇▅▂▅▄ |
+| 6 | <a href="https://github.com/Mwapsam"><img src="https://avatars.githubusercontent.com/u/43408618?s=48" width="24" height="24" alt=""></a> [Mwapsam](https://github.com/Mwapsam)<br><sub>Samuel Chimfwembe</sub> | **7 <sub>3.6%</sub>** | ▁▁▁▁▁▃▆▃█▆▆▄ |
+| 7 | <a href="https://github.com/boniface"><img src="https://avatars.githubusercontent.com/u/550236?s=48" width="24" height="24" alt=""></a> [boniface](https://github.com/boniface)<br><sub>Boniface Kabaso</sub> | **1 <sub>0.2%</sub>** | ▂▄▂▂▂▃▂▄█▅▁▃ |
 
 </details>
 

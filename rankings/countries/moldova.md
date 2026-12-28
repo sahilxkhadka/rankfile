@@ -2,7 +2,7 @@
 
 250 ranked out of 4,506 developers who list Moldova on GitHub. Entry needs about 13 followers. Updated 2026-12-28.
 
-14 of the 21 people checked so far published commits co-authored with Claude in the past year.
+15 of the 22 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/batanus"><img src="https://avatars.githubusercontent.com/u/25244017?s=48" width="24" height="24" alt=""></a> [batanus](https://github.com/batanus)<br><sub>Dmitrii Medvedev</sub> | **700** | 453 | 7,283 | 29 | +86% | 4 | 18 | 0 | ▃▅▄▅▃▃▂▂▂▅█▆ |
 | 14 | <a href="https://github.com/sighook"><img src="https://avatars.githubusercontent.com/u/1980640?s=48" width="24" height="24" alt=""></a> [sighook](https://github.com/sighook)<br><sub>Alex Savca</sub> | **698** | 4,065 | 4,065 | 0 | -62% | 0 | 209 | 0 | ▂▄▂▁▂▂▇█▇▁▂▁ |
 | 15 | <a href="https://github.com/evgheni7"><img src="https://avatars.githubusercontent.com/u/810573?s=48" width="24" height="24" alt=""></a> [evgheni7](https://github.com/evgheni7)<br><sub>Evgheni</sub> | **696** | 690 | 3,716 | 1 | -13% | 41 | 41 | 0 | ▃▃▄▄▆▅▆▅█▆▆▃ |
-| 16 | <a href="https://github.com/ivanm696"><img src="https://avatars.githubusercontent.com/u/59553806?s=48" width="24" height="24" alt=""></a> [ivanm696](https://github.com/ivanm696) | **686** | 2,734 | 2,734 | 1 | -29% | 11 | 25 | · | ▂▂▁▁▁█▁▁▁▁▁▁ |
+| 16 | <a href="https://github.com/ivanm696"><img src="https://avatars.githubusercontent.com/u/59553806?s=48" width="24" height="24" alt=""></a> [ivanm696](https://github.com/ivanm696) | **686** | 2,734 | 2,734 | 1 | -29% | 11 | 25 | 9 <sub>0.8%</sub> | ▂▂▁▁▁█▁▁▁▁▁▁ |
 | 17 | <a href="https://github.com/GabsEdits"><img src="https://avatars.githubusercontent.com/u/110247388?s=48" width="24" height="24" alt=""></a> [GabsEdits](https://github.com/GabsEdits)<br><sub>Gabriel Cozma</sub> | **679** | 1,851 | 3,103 | 4 | -19% | 267 | 21 | · | ▂▂▁▁▁▃▅▇▄▃█▃ |
 | 18 | <a href="https://github.com/awps"><img src="https://avatars.githubusercontent.com/u/1436534?s=48" width="24" height="24" alt=""></a> [awps](https://github.com/awps)<br><sub>Andrei Surdu</sub> | **674** | 286 | 11,541 | 8 | -2% | 0 | 55 | 15 <sub>6.8%</sub> | ▂▃▂▃▂▃▂▃▄█▅▃ |
 | 19 | <a href="https://github.com/hobroker"><img src="https://avatars.githubusercontent.com/u/4361921?s=48" width="24" height="24" alt=""></a> [hobroker](https://github.com/hobroker)<br><sub>Igor Leahu</sub> | **672** | 376 | 1,764 | 2 | +8% | 2 | 20 | · | ▁▄▅▂▂▂▂▄▂▂▃█ |
@@ -342,9 +342,10 @@
 | 9 | <a href="https://github.com/nickmessing"><img src="https://avatars.githubusercontent.com/u/1633826?s=48" width="24" height="24" alt=""></a> [nickmessing](https://github.com/nickmessing)<br><sub>Nick Messing</sub> | **17 <sub>17.2%</sub>** | ▁▁▁▁▁▁▁▁▁▂██ |
 | 10 | <a href="https://github.com/awps"><img src="https://avatars.githubusercontent.com/u/1436534?s=48" width="24" height="24" alt=""></a> [awps](https://github.com/awps)<br><sub>Andrei Surdu</sub> | **15 <sub>6.8%</sub>** | ▂▃▂▃▂▃▂▃▄█▅▃ |
 | 11 | <a href="https://github.com/TimurCravtov"><img src="https://avatars.githubusercontent.com/u/138227305?s=48" width="24" height="24" alt=""></a> [TimurCravtov](https://github.com/TimurCravtov)<br><sub>Timur Сravtov</sub> | **9 <sub>0.3%</sub>** | ▁▂▂▃▁▃▃▁▂▅▄█ |
-| 12 | <a href="https://github.com/icaliman"><img src="https://avatars.githubusercontent.com/u/4498933?s=48" width="24" height="24" alt=""></a> [icaliman](https://github.com/icaliman)<br><sub>Ion Căliman</sub> | **8 <sub>0.3%</sub>** | ▂▃▂▃▁▂▃▂▆▇█▄ |
-| 13 | <a href="https://github.com/vsilent"><img src="https://avatars.githubusercontent.com/u/42473?s=48" width="24" height="24" alt=""></a> [vsilent](https://github.com/vsilent)<br><sub>Vasili Pascal</sub> | **8 <sub>1.5%</sub>** | ▂▂▄▃▂▂▂▂▃███ |
-| 14 | <a href="https://github.com/andyp1xe1"><img src="https://avatars.githubusercontent.com/u/65498988?s=48" width="24" height="24" alt=""></a> [andyp1xe1](https://github.com/andyp1xe1)<br><sub>Andrei Chicu</sub> | **4 <sub>0.3%</sub>** | ▂▂▁▁▂▃▁▂▃▄█▇ |
+| 12 | <a href="https://github.com/ivanm696"><img src="https://avatars.githubusercontent.com/u/59553806?s=48" width="24" height="24" alt=""></a> [ivanm696](https://github.com/ivanm696) | **9 <sub>0.8%</sub>** | ▂▂▁▁▁█▁▁▁▁▁▁ |
+| 13 | <a href="https://github.com/icaliman"><img src="https://avatars.githubusercontent.com/u/4498933?s=48" width="24" height="24" alt=""></a> [icaliman](https://github.com/icaliman)<br><sub>Ion Căliman</sub> | **8 <sub>0.3%</sub>** | ▂▃▂▃▁▂▃▂▆▇█▄ |
+| 14 | <a href="https://github.com/vsilent"><img src="https://avatars.githubusercontent.com/u/42473?s=48" width="24" height="24" alt=""></a> [vsilent](https://github.com/vsilent)<br><sub>Vasili Pascal</sub> | **8 <sub>1.5%</sub>** | ▂▂▄▃▂▂▂▂▃███ |
+| 15 | <a href="https://github.com/andyp1xe1"><img src="https://avatars.githubusercontent.com/u/65498988?s=48" width="24" height="24" alt=""></a> [andyp1xe1](https://github.com/andyp1xe1)<br><sub>Andrei Chicu</sub> | **4 <sub>0.3%</sub>** | ▂▂▁▁▂▃▁▂▃▄█▇ |
 
 </details>
 

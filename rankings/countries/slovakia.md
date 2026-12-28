@@ -2,7 +2,7 @@
 
 100 ranked out of 10,793 developers who list Slovakia on GitHub. Entry needs about 89 followers. Updated 2026-12-25.
 
-7 of the 15 people checked so far published commits co-authored with Claude in the past year.
+7 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/michalkvasnicak"><img src="https://avatars.githubusercontent.com/u/174716?s=48" width="24" height="24" alt=""></a> [michalkvasnicak](https://github.com/michalkvasnicak)<br><sub>Michal Kvasničák</sub> | **708** | 688 | 3,137 | 0 | +102% | 42 | 123 | 0 | ▂▆▃▂▄▂▃▄▄▅█▄ |
 | 14 | <a href="https://github.com/vojto"><img src="https://avatars.githubusercontent.com/u/50943?s=48" width="24" height="24" alt=""></a> [vojto](https://github.com/vojto)<br><sub>Vojtech Rinik</sub> | **699** | 622 | 7,397 | 40 | +21% | 1 | 143 | 439 <sub>83.8%</sub> | ▃▅▂▂▂▅▅▄▅▄█▆ |
 | 15 | <a href="https://github.com/misohu"><img src="https://avatars.githubusercontent.com/u/17260453?s=48" width="24" height="24" alt=""></a> [misohu](https://github.com/misohu)<br><sub>Michal Hucko</sub> | **684** | 630 | 644 | 0 | +7% | 272 | 518 | 0 | ▇█▃▅▃▄▄▂▃▄▄▂ |
-| 16 | <a href="https://github.com/jsarenik"><img src="https://avatars.githubusercontent.com/u/244565?s=48" width="24" height="24" alt=""></a> [jsarenik](https://github.com/jsarenik)<br><sub>Ján Sáreník</sub> | **681** | 675 | 675 | 189 | -2% | 7 | 124 | · | ▄█▄█▄▅▄▅▅▆▅▃ |
+| 16 | <a href="https://github.com/jsarenik"><img src="https://avatars.githubusercontent.com/u/244565?s=48" width="24" height="24" alt=""></a> [jsarenik](https://github.com/jsarenik)<br><sub>Ján Sáreník</sub> | **681** | 675 | 675 | 189 | -2% | 7 | 124 | 0 | ▄█▄█▄▅▄▅▅▆▅▃ |
 | 17 | <a href="https://github.com/lukasvinclav"><img src="https://avatars.githubusercontent.com/u/10785882?s=48" width="24" height="24" alt=""></a> [lukasvinclav](https://github.com/lukasvinclav)<br><sub>Lukas Vinclav</sub> | **675** | 854 | 854 | 1 | -9% | 1 | 109 | · | ▅█▄▅▅▆▅▅▅▅▄▆ |
 | 18 | <a href="https://github.com/zpl-zak"><img src="https://avatars.githubusercontent.com/u/9026786?s=48" width="24" height="24" alt=""></a> [zpl-zak](https://github.com/zpl-zak)<br><sub>Dominik Madarász</sub> | **669** | 209 | 6,895 | 34 | +40% | 16 | 147 | · | ▃▄▃▂▂▃▂▂▂▃█▅ |
 | 19 | <a href="https://github.com/ivanahuckova"><img src="https://avatars.githubusercontent.com/u/30407135?s=48" width="24" height="24" alt=""></a> [ivanahuckova](https://github.com/ivanahuckova)<br><sub>Ivana Huckova</sub> | **666** | 298 | 2,253 | 0 | +30% | 110 | 257 | · | ▃▅▄▅▄▄▅▅▄▅▄█ |

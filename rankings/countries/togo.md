@@ -2,7 +2,7 @@
 
 98 ranked out of 1,469 developers who list Togo on GitHub. Entry needs about 16 followers. Updated 2026-12-25.
 
-7 of the 15 people checked so far published commits co-authored with Claude in the past year.
+7 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/sebandroidev"><img src="https://avatars.githubusercontent.com/u/80514409?s=48" width="24" height="24" alt=""></a> [sebandroidev](https://github.com/sebandroidev)<br><sub>Sebastien NOGBEDJI</sub> | **564** | 137 | 6,131 | 6 | +19% | 1 | 19 | 42 <sub>37.5%</sub> | ▁▁▂▃▂▃▂▂▄█▄▃ |
 | 14 | <a href="https://github.com/JeanKouss"><img src="https://avatars.githubusercontent.com/u/70731505?s=48" width="24" height="24" alt=""></a> [JeanKouss](https://github.com/JeanKouss)<br><sub>Ekoé Jean</sub> | **558** | 119 | 1,088 | 1 | +19% | 0 | 24 | 0 | ▂▂▂█▅▆▃▇▅▇█▂ |
 | 15 | <a href="https://github.com/Docteur-Parfait"><img src="https://avatars.githubusercontent.com/u/77333941?s=48" width="24" height="24" alt=""></a> [Docteur-Parfait](https://github.com/Docteur-Parfait)<br><sub>Tech Pastor</sub> | **524** | 1,182 | 1,182 | 0 | 0% | 7 | 136 | 242 <sub>36.9%</sub> | ▁▁▁▁▁▁▁▁█▃▃▁ |
-| 16 | <a href="https://github.com/ibraum"><img src="https://avatars.githubusercontent.com/u/141491421?s=48" width="24" height="24" alt=""></a> [ibraum](https://github.com/ibraum)<br><sub>KONDO Ibrahim</sub> | **518** | 223 | 1,520 | 0 | -75% | 1 | 102 | · | ▃▆▃█▂▂▂▄▄▁▂▁ |
+| 16 | <a href="https://github.com/ibraum"><img src="https://avatars.githubusercontent.com/u/141491421?s=48" width="24" height="24" alt=""></a> [ibraum](https://github.com/ibraum)<br><sub>KONDO Ibrahim</sub> | **518** | 223 | 1,520 | 0 | -75% | 1 | 102 | 0 | ▃▆▃█▂▂▂▄▄▁▂▁ |
 | 17 | <a href="https://github.com/JosephESSEY"><img src="https://avatars.githubusercontent.com/u/147409350?s=48" width="24" height="24" alt=""></a> [JosephESSEY](https://github.com/JosephESSEY)<br><sub>Joseph ESSEY</sub> | **509** | 85 | 4,024 | 7 | +38% | 0 | 28 | · | ▁▂▃▃▃█▄▃▂▅█▃ |
 | 18 | <a href="https://github.com/charlesdzadu"><img src="https://avatars.githubusercontent.com/u/63238348?s=48" width="24" height="24" alt=""></a> [charlesdzadu](https://github.com/charlesdzadu)<br><sub>Charles DZADU</sub> | **502** | 94 | 5,027 | 0 | +73% | 0 | 24 | · | ▅▆▆█▃▄▂▃▃▄▅▄ |
 | 19 | <a href="https://github.com/Ygryan360"><img src="https://avatars.githubusercontent.com/u/139383014?s=48" width="24" height="24" alt=""></a> [Ygryan360](https://github.com/Ygryan360)<br><sub>Rayane</sub> | **495** | 27 | 4,082 | 0 | +55% | 0 | 23 | · | ▃▃▂▂▂▃▁▃▄█▅▃ |

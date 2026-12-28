@@ -2,7 +2,7 @@
 
 100 ranked out of 631 developers who list Turkmenistan on GitHub. Entry needs about 14 followers. Updated 2026-12-25.
 
-7 of the 15 people checked so far published commits co-authored with Claude in the past year.
+8 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/nazarovberdi"><img src="https://avatars.githubusercontent.com/u/87562105?s=48" width="24" height="24" alt=""></a> [nazarovberdi](https://github.com/nazarovberdi)<br><sub>Berdimyrat</sub> | **501** | 109 | 1,515 | 4 | +67% | 0 | 20 | 31 <sub>46.3%</sub> | ▃▃▃▃▂▃▂▄▆▃█▅ |
 | 14 | <a href="https://github.com/richxcame"><img src="https://avatars.githubusercontent.com/u/76844818?s=48" width="24" height="24" alt=""></a> [richxcame](https://github.com/richxcame)<br><sub>Baygeldi Cholukov</sub> | **499** | 232 | 4,002 | 0 | -85% | 0 | 86 | 5 <sub>0.7%</sub> | ▂▇█▆▄▅▃▂▁▁▁▁ |
 | 15 | <a href="https://github.com/hudaynazarovbabageldi"><img src="https://avatars.githubusercontent.com/u/154533671?s=48" width="24" height="24" alt=""></a> [hudaynazarovbabageldi](https://github.com/hudaynazarovbabageldi)<br><sub>Babageldi</sub> | **488** | 80 | 1,277 | 1 | +54% | 0 | 41 | 0 | ▅▅▄▄▂▄▄▆▆█▆█ |
-| 16 | <a href="https://github.com/hypergadam"><img src="https://avatars.githubusercontent.com/u/165657997?s=48" width="24" height="24" alt=""></a> [hypergadam](https://github.com/hypergadam)<br><sub>Gadam Jumayev</sub> | **487** | 155 | 396 | 1 | +52% | 7 | 89 | · | ▅▃▅▆▂▆▁▂▅▃█▆ |
+| 16 | <a href="https://github.com/hypergadam"><img src="https://avatars.githubusercontent.com/u/165657997?s=48" width="24" height="24" alt=""></a> [hypergadam](https://github.com/hypergadam)<br><sub>Gadam Jumayev</sub> | **487** | 155 | 396 | 1 | +52% | 7 | 89 | 26 <sub>25.5%</sub> | ▅▃▅▆▂▆▁▂▅▃█▆ |
 | 17 | <a href="https://github.com/msoltanov"><img src="https://avatars.githubusercontent.com/u/9082494?s=48" width="24" height="24" alt=""></a> [msoltanov](https://github.com/msoltanov)<br><sub>Mekan</sub> | **480** | 179 | 2,181 | 0 | +101% | 1 | 23 | · | ▄█▄▄▁▂▁▂▃▂▅▂ |
 | 18 | <a href="https://github.com/resuls"><img src="https://avatars.githubusercontent.com/u/34271039?s=48" width="24" height="24" alt=""></a> [resuls](https://github.com/resuls)<br><sub>Resul</sub> | **478** | 12 | 12,282 | 12 | +183% | 0 | 51 | · | ▄▄▇▂▁▃▁▁▁▂▅█ |
 | 19 | <a href="https://github.com/mekanbaymyradov"><img src="https://avatars.githubusercontent.com/u/179567000?s=48" width="24" height="24" alt=""></a> [mekanbaymyradov](https://github.com/mekanbaymyradov)<br><sub>Mekan Baymyradov</sub> | **453** | 437 | 482 | 0 | +151% | 1 | 20 | · | ▁▁▁▁▁▁▂▁▄▆█▁ |
@@ -185,9 +185,10 @@
 | 2 | <a href="https://github.com/bridgecoresystems-cmd"><img src="https://avatars.githubusercontent.com/u/236211990?s=48" width="24" height="24" alt=""></a> [bridgecoresystems-cmd](https://github.com/bridgecoresystems-cmd)<br><sub>BridgeCore SYSTEMS</sub> | **64 <sub>66%</sub>** | ▁▁▁▂▃▅█▅▅▅▅▃ |
 | 3 | <a href="https://github.com/agamyratchariyev"><img src="https://avatars.githubusercontent.com/u/65080855?s=48" width="24" height="24" alt=""></a> [agamyratchariyev](https://github.com/agamyratchariyev)<br><sub>Agamyrat</sub> | **34 <sub>33.3%</sub>** | ▄█▄▇▄▅▄▅▆▅▆▄ |
 | 4 | <a href="https://github.com/nazarovberdi"><img src="https://avatars.githubusercontent.com/u/87562105?s=48" width="24" height="24" alt=""></a> [nazarovberdi](https://github.com/nazarovberdi)<br><sub>Berdimyrat</sub> | **31 <sub>46.3%</sub>** | ▃▃▃▃▂▃▂▄▆▃█▅ |
-| 5 | <a href="https://github.com/Dayanch437"><img src="https://avatars.githubusercontent.com/u/183587916?s=48" width="24" height="24" alt=""></a> [Dayanch437](https://github.com/Dayanch437)<br><sub>Salarov Dayanch Kemalovich</sub> | **24 <sub>35.3%</sub>** | ▁▁▃▄▃▃▃▂█▃▃▂ |
-| 6 | <a href="https://github.com/Kemalstudio"><img src="https://avatars.githubusercontent.com/u/175585453?s=48" width="24" height="24" alt=""></a> [Kemalstudio](https://github.com/Kemalstudio)<br><sub>Kemal Atayev</sub> | **17 <sub>0.3%</sub>** | ▂▂▁▂▂▂▂▂▂█▂▁ |
-| 7 | <a href="https://github.com/richxcame"><img src="https://avatars.githubusercontent.com/u/76844818?s=48" width="24" height="24" alt=""></a> [richxcame](https://github.com/richxcame)<br><sub>Baygeldi Cholukov</sub> | **5 <sub>0.7%</sub>** | ▂▇█▆▄▅▃▂▁▁▁▁ |
+| 5 | <a href="https://github.com/hypergadam"><img src="https://avatars.githubusercontent.com/u/165657997?s=48" width="24" height="24" alt=""></a> [hypergadam](https://github.com/hypergadam)<br><sub>Gadam Jumayev</sub> | **26 <sub>25.5%</sub>** | ▅▃▅▆▂▆▁▂▅▃█▆ |
+| 6 | <a href="https://github.com/Dayanch437"><img src="https://avatars.githubusercontent.com/u/183587916?s=48" width="24" height="24" alt=""></a> [Dayanch437](https://github.com/Dayanch437)<br><sub>Salarov Dayanch Kemalovich</sub> | **24 <sub>35.3%</sub>** | ▁▁▃▄▃▃▃▂█▃▃▂ |
+| 7 | <a href="https://github.com/Kemalstudio"><img src="https://avatars.githubusercontent.com/u/175585453?s=48" width="24" height="24" alt=""></a> [Kemalstudio](https://github.com/Kemalstudio)<br><sub>Kemal Atayev</sub> | **17 <sub>0.3%</sub>** | ▂▂▁▂▂▂▂▂▂█▂▁ |
+| 8 | <a href="https://github.com/richxcame"><img src="https://avatars.githubusercontent.com/u/76844818?s=48" width="24" height="24" alt=""></a> [richxcame](https://github.com/richxcame)<br><sub>Baygeldi Cholukov</sub> | **5 <sub>0.7%</sub>** | ▂▇█▆▄▅▃▂▁▁▁▁ |
 
 </details>
 

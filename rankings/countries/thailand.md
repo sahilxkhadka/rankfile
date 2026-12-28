@@ -2,7 +2,7 @@
 
 102 ranked out of 40,619 developers who list Thailand on GitHub. Entry needs about 219 followers. Updated 2026-12-25.
 
-13 of the 16 people checked so far published commits co-authored with Claude in the past year.
+14 of the 17 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/satnaing"><img src="https://avatars.githubusercontent.com/u/53733092?s=48" width="24" height="24" alt=""></a> [satnaing](https://github.com/satnaing)<br><sub>Sat Naing</sub> | **770** | 206 | 2,500 | 15 | +36% | 43 | 1,221 | 0 | ▂▃▂▃▃▅▇▃▂▄█▆ |
 | 14 | <a href="https://github.com/ohmiler"><img src="https://avatars.githubusercontent.com/u/11663259?s=48" width="24" height="24" alt=""></a> [ohmiler](https://github.com/ohmiler)<br><sub>miler</sub> | **769** | 2,877 | 2,877 | 7 | +22% | 0 | 975 | 537 <sub>21.8%</sub> | ▃▅▁▂▂▅▇▂▆█▂▇ |
 | 15 | <a href="https://github.com/laiso"><img src="https://avatars.githubusercontent.com/u/39830?s=48" width="24" height="24" alt=""></a> [laiso](https://github.com/laiso)<br><sub>laiso&#47;Kazuya HIRASAWA</sub> | **767** | 762 | 2,282 | 12 | +28% | 19 | 273 | 105 <sub>19.5%</sub> | ▃▄▃▆▃▂▂▃▆▁█▅ |
-| 16 | <a href="https://github.com/insthync"><img src="https://avatars.githubusercontent.com/u/2697550?s=48" width="24" height="24" alt=""></a> [insthync](https://github.com/insthync)<br><sub>Ittipon Teerapruettikulchai</sub> | **763** | 1,379 | 5,246 | 6 | -5% | 20 | 373 | · | ▄▇▅█▅█▅▆▇█▇▆ |
+| 16 | <a href="https://github.com/insthync"><img src="https://avatars.githubusercontent.com/u/2697550?s=48" width="24" height="24" alt=""></a> [insthync](https://github.com/insthync)<br><sub>Ittipon Teerapruettikulchai</sub> | **763** | 1,379 | 5,246 | 6 | -5% | 20 | 373 | 21 <sub>1%</sub> | ▄▇▅█▅█▅▆▇█▇▆ |
 | 17 | <a href="https://github.com/lukechilds"><img src="https://avatars.githubusercontent.com/u/2123375?s=48" width="24" height="24" alt=""></a> [lukechilds](https://github.com/lukechilds)<br><sub>Luke Childs</sub> | **753** | 1,163 | 3,377 | 0 | +12% | 4 | 1,823 | · | ▂▆▂▂▄▄▃▄▆▄█▃ |
 | 18 | <a href="https://github.com/marttp"><img src="https://avatars.githubusercontent.com/u/34801905?s=48" width="24" height="24" alt=""></a> [marttp](https://github.com/marttp)<br><sub>Thanaphoom Babparn</sub> | **753** | 2,457 | 4,812 | 26 | -23% | 4 | 280 | · | ▁▂▂▂▂█▄▄▃▃▃█ |
 | 19 | <a href="https://github.com/waf"><img src="https://avatars.githubusercontent.com/u/97195?s=48" width="24" height="24" alt=""></a> [waf](https://github.com/waf)<br><sub>Will Fuqua</sub> | **745** | 491 | 3,724 | 0 | +17% | 0 | 228 | · | ▂▄▃▄▄▇▄▅▆▄█▇ |
@@ -194,7 +194,8 @@
 | 9 | <a href="https://github.com/laiso"><img src="https://avatars.githubusercontent.com/u/39830?s=48" width="24" height="24" alt=""></a> [laiso](https://github.com/laiso)<br><sub>laiso&#47;Kazuya HIRASAWA</sub> | **105 <sub>19.5%</sub>** | ▃▄▃▆▃▂▂▃▆▁█▅ |
 | 10 | <a href="https://github.com/un4ckn0wl3z"><img src="https://avatars.githubusercontent.com/u/16059320?s=48" width="24" height="24" alt=""></a> [un4ckn0wl3z](https://github.com/un4ckn0wl3z)<br><sub>unacknowledged¹³³⁷</sub> | **96 <sub>5.8%</sub>** | ▃█▅▃▂▃▄▃▃▄▅▂ |
 | 11 | <a href="https://github.com/siriwatknp"><img src="https://avatars.githubusercontent.com/u/18292247?s=48" width="24" height="24" alt=""></a> [siriwatknp](https://github.com/siriwatknp)<br><sub>Siriwat K</sub> | **79 <sub>12.6%</sub>** | ▆▄▅▄▄▄▂▂▄▅█▄ |
-| 12 | <a href="https://github.com/kakopappa"><img src="https://avatars.githubusercontent.com/u/7474406?s=48" width="24" height="24" alt=""></a> [kakopappa](https://github.com/kakopappa)<br><sub>Aruna Tennakoon</sub> | **1 <sub>0.3%</sub>** | ▅▂▂▂▂▂▁▁█▄▃▂ |
+| 12 | <a href="https://github.com/insthync"><img src="https://avatars.githubusercontent.com/u/2697550?s=48" width="24" height="24" alt=""></a> [insthync](https://github.com/insthync)<br><sub>Ittipon Teerapruettikulchai</sub> | **21 <sub>1%</sub>** | ▄▇▅█▅█▅▆▇█▇▆ |
+| 13 | <a href="https://github.com/kakopappa"><img src="https://avatars.githubusercontent.com/u/7474406?s=48" width="24" height="24" alt=""></a> [kakopappa](https://github.com/kakopappa)<br><sub>Aruna Tennakoon</sub> | **1 <sub>0.3%</sub>** | ▅▂▂▂▂▂▁▁█▄▃▂ |
 
 </details>
 

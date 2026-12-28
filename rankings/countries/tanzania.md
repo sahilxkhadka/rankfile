@@ -2,7 +2,7 @@
 
 100 ranked out of 8,295 developers who list Tanzania on GitHub. Entry needs about 71 followers. Updated 2026-12-25.
 
-8 of the 15 people checked so far published commits co-authored with Claude in the past year.
+8 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/chaliiwaui"><img src="https://avatars.githubusercontent.com/u/22730819?s=48" width="24" height="24" alt=""></a> [chaliiwaui](https://github.com/chaliiwaui)<br><sub>Chalii wa UI</sub> | **614** | 338 | 9,232 | 2 | +24% | 0 | 91 | 1 <sub>0.5%</sub> | ▂▃▂▁▂▂▁▂▄▁█▂ |
 | 14 | <a href="https://github.com/genie360s"><img src="https://avatars.githubusercontent.com/u/84270692?s=48" width="24" height="24" alt=""></a> [genie360s](https://github.com/genie360s)<br><sub>Alex Mkwizu</sub> | **614** | 1,509 | 3,005 | 1 | +76% | 0 | 92 | 1,337 <sub>89.1%</sub> | ▁▁▁▁▂▂▂▂▄▅▆█ |
 | 15 | <a href="https://github.com/mwijay12"><img src="https://avatars.githubusercontent.com/u/165444351?s=48" width="24" height="24" alt=""></a> [mwijay12](https://github.com/mwijay12)<br><sub>Mwijay Davie </sub> | **608** | 2,165 | 2,787 | 6 | +609% | 0 | 286 | 2 <sub>0.1%</sub> | ▁▁▁▁▁▂▁▁▁▃█▄ |
-| 16 | <a href="https://github.com/tarxemo"><img src="https://avatars.githubusercontent.com/u/183597077?s=48" width="24" height="24" alt=""></a> [tarxemo](https://github.com/tarxemo)<br><sub>TarXemo</sub> | **607** | 248 | 8,813 | 2 | -76% | 0 | 468 | · | ▇▇█▆▅▅▃▂▃▁▁▁ |
+| 16 | <a href="https://github.com/tarxemo"><img src="https://avatars.githubusercontent.com/u/183597077?s=48" width="24" height="24" alt=""></a> [tarxemo](https://github.com/tarxemo)<br><sub>TarXemo</sub> | **607** | 248 | 8,813 | 2 | -76% | 0 | 468 | 0 | ▇▇█▆▅▅▃▂▃▁▁▁ |
 | 17 | <a href="https://github.com/ALTUM-02"><img src="https://avatars.githubusercontent.com/u/253796738?s=48" width="24" height="24" alt=""></a> [ALTUM-02](https://github.com/ALTUM-02)<br><sub>Altum02</sub> | **597** | 1,806 | 3,406 | 48 | -55% | 0 | 158 | · | ▁█▆▅▆▆▆▁▂▁▂▂ |
 | 18 | <a href="https://github.com/lykmapipo"><img src="https://avatars.githubusercontent.com/u/1610857?s=48" width="24" height="24" alt=""></a> [lykmapipo](https://github.com/lykmapipo)<br><sub>lally elias</sub> | **596** | 235 | 801 | 0 | -14% | 0 | 1,128 | · | ▅▆▄▆▃█▇▃▅▅▄▄ |
 | 19 | <a href="https://github.com/SamSpeedX"><img src="https://avatars.githubusercontent.com/u/109700174?s=48" width="24" height="24" alt=""></a> [SamSpeedX](https://github.com/SamSpeedX)<br><sub>SAM OCHU</sub> | **595** | 148 | 5,164 | 0 | +28% | 0 | 156 | · | ▃▄▃▃▄▄▃▃▅▇█▇ |

@@ -2,7 +2,7 @@
 
 250 ranked out of 119,046 developers who list South Korea on GitHub. Entry needs about 350 followers. Updated 2026-12-28.
 
-14 of the 15 people checked so far published commits co-authored with Claude in the past year.
+15 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/KnifeLemon"><img src="https://avatars.githubusercontent.com/u/13937016?s=48" width="24" height="24" alt=""></a> [KnifeLemon](https://github.com/KnifeLemon)<br><sub>Myeonggu Kim</sub> | **908** | 3,692 | 7,029 | 1 | +81% | 484 | 507 | unclear | ▁▂▂▂▂▂▂▂▃▇█▄ |
 | 14 | <a href="https://github.com/Q00"><img src="https://avatars.githubusercontent.com/u/31264094?s=48" width="24" height="24" alt=""></a> [Q00](https://github.com/Q00) | **899** | 4,312 | 18,894 | 42 | +9% | 362 | 683 | 1,774 <sub>53%</sub> | ▁▁▁▁▂▁▂▂▂▂▅█ |
 | 15 | <a href="https://github.com/hyochan"><img src="https://avatars.githubusercontent.com/u/27461460?s=48" width="24" height="24" alt=""></a> [hyochan](https://github.com/hyochan)<br><sub>Hyo</sub> | **898** | 3,587 | 7,159 | 85 | +8% | 237 | 918 | 843 <sub>47.5%</sub> | ▅▃▂▄▂▃▄▅▇▆██ |
-| 16 | <a href="https://github.com/revfactory"><img src="https://avatars.githubusercontent.com/u/2889542?s=48" width="24" height="24" alt=""></a> [revfactory](https://github.com/revfactory)<br><sub>Minho Hwang</sub> | **890** | 2,974 | 3,179 | 365+ | +149% | 3 | 1,123 | · | ▁▂▃▂▂▂▂▁▂▁▅█ |
+| 16 | <a href="https://github.com/revfactory"><img src="https://avatars.githubusercontent.com/u/2889542?s=48" width="24" height="24" alt=""></a> [revfactory](https://github.com/revfactory)<br><sub>Minho Hwang</sub> | **890** | 2,974 | 3,179 | 365+ | +149% | 3 | 1,123 | 11 <sub>0.4%</sub> | ▁▂▃▂▂▂▂▁▂▁▅█ |
 | 17 | <a href="https://github.com/benelog"><img src="https://avatars.githubusercontent.com/u/910151?s=48" width="24" height="24" alt=""></a> [benelog](https://github.com/benelog)<br><sub>Sanghyuk Jung</sub> | **885** | 7,278 | 8,893 | 21 | +4% | 2 | 491 | · | ▁▁▂▁▁▂▃▃▆▄█▅ |
 | 18 | <a href="https://github.com/mrchypark"><img src="https://avatars.githubusercontent.com/u/6179259?s=48" width="24" height="24" alt=""></a> [mrchypark](https://github.com/mrchypark)<br><sub>ChanYub Park</sub> | **878** | 8,082 | 8,564 | 83 | +22% | 7 | 411 | · | ▃▂▂▂▃▂▂▃█▅▆▆ |
 | 19 | <a href="https://github.com/chrisryugj"><img src="https://avatars.githubusercontent.com/u/212630997?s=48" width="24" height="24" alt=""></a> [chrisryugj](https://github.com/chrisryugj)<br><sub>딴짓하는 류주임 &#40;Seungin Ryu&#41;</sub> | **877** | 8,026 | 8,026 | 36 | +78% | 30 | 975 | · | ▁▂▃▃▁▂▂▁▂▄▃█ |
@@ -340,6 +340,7 @@
 | 7 | <a href="https://github.com/hahwul"><img src="https://avatars.githubusercontent.com/u/13212227?s=48" width="24" height="24" alt=""></a> [hahwul](https://github.com/hahwul) | **69 <sub>0.3%</sub>** | ▂▃▃▅▃▄▃▃▅▅▇█ |
 | 8 | <a href="https://github.com/youknowone"><img src="https://avatars.githubusercontent.com/u/69878?s=48" width="24" height="24" alt=""></a> [youknowone](https://github.com/youknowone)<br><sub>Jeong, YunWon</sub> | **40 <sub>0.5%</sub>** | ▂▂▅█▂▃▄▄▅▅▅▄ |
 | 9 | <a href="https://github.com/posquit0"><img src="https://avatars.githubusercontent.com/u/1484002?s=48" width="24" height="24" alt=""></a> [posquit0](https://github.com/posquit0)<br><sub>Byungjin Park &#40;Claud&#41;</sub> | **13 <sub>0.6%</sub>** | ▂▃▂▂▁▂▃▄▄▅█▇ |
+| 10 | <a href="https://github.com/revfactory"><img src="https://avatars.githubusercontent.com/u/2889542?s=48" width="24" height="24" alt=""></a> [revfactory](https://github.com/revfactory)<br><sub>Minho Hwang</sub> | **11 <sub>0.4%</sub>** | ▁▂▃▂▂▂▂▁▂▁▅█ |
 
 </details>
 

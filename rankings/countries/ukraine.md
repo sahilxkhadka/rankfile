@@ -2,7 +2,7 @@
 
 250 ranked out of 102,319 developers who list Ukraine on GitHub. Entry needs about 172 followers. Updated 2026-12-28.
 
-12 of the 17 people checked so far published commits co-authored with Claude in the past year.
+12 of the 18 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/msoedov"><img src="https://avatars.githubusercontent.com/u/1958116?s=48" width="24" height="24" alt=""></a> [msoedov](https://github.com/msoedov)<br><sub>Alexander Myasoedov</sub> | **826** | 1,132 | 3,480 | 11 | +19% | 187 | 408 | 2 <sub>0.3%</sub> | ▃▄▃▆▃▂▃▂▃▂▃█ |
 | 14 | <a href="https://github.com/serhiy-storchaka"><img src="https://avatars.githubusercontent.com/u/3659035?s=48" width="24" height="24" alt=""></a> [serhiy-storchaka](https://github.com/serhiy-storchaka)<br><sub>Serhiy Storchaka</sub> | **823** | 3,091 | 18,134 | 18 | -41% | 519 | 590 | unclear | ▃▃▂▂▃█▇▅▄▁▁▂ |
 | 15 | <a href="https://github.com/AChep"><img src="https://avatars.githubusercontent.com/u/990982?s=48" width="24" height="24" alt=""></a> [AChep](https://github.com/AChep)<br><sub>Artem Chepurnyi</sub> | **822** | 2,195 | 5,949 | 101 | +30% | 38 | 412 | 0 | ▃█▅▅▃▄▄▃▆▅▆▄ |
-| 16 | <a href="https://github.com/alexandear"><img src="https://avatars.githubusercontent.com/u/3228886?s=48" width="24" height="24" alt=""></a> [alexandear](https://github.com/alexandear)<br><sub>Oleksandr Redko</sub> | **820** | 1,621 | 1,769 | 0 | +25% | 235 | 286 | · | ▇█▇▅▄▆▆▃▄▆▆▄ |
+| 16 | <a href="https://github.com/alexandear"><img src="https://avatars.githubusercontent.com/u/3228886?s=48" width="24" height="24" alt=""></a> [alexandear](https://github.com/alexandear)<br><sub>Oleksandr Redko</sub> | **820** | 1,621 | 1,769 | 0 | +25% | 235 | 286 | 0 | ▇█▇▅▄▆▆▃▄▆▆▄ |
 | 17 | <a href="https://github.com/DavertMik"><img src="https://avatars.githubusercontent.com/u/220264?s=48" width="24" height="24" alt=""></a> [DavertMik](https://github.com/DavertMik)<br><sub>Michael Bodnarchuk</sub> | **819** | 1,346 | 1,346 | 13 | +8% | 184 | 594 | 477 <sub>83.1%</sub> | ▂▃▂▄▅▄▄▄█▅▆▅ |
 | 18 | <a href="https://github.com/rashevskyv"><img src="https://avatars.githubusercontent.com/u/18294541?s=48" width="24" height="24" alt=""></a> [rashevskyv](https://github.com/rashevskyv)<br><sub>xHR</sub> | **817** | 5,121 | 5,121 | 1 | +103% | 0 | 526 | 2,461 <sub>52.8%</sub> | ▂▂▂▂▂▂▂▂▂█▃▂ |
 | 19 | <a href="https://github.com/w0rxbend"><img src="https://avatars.githubusercontent.com/u/8176996?s=48" width="24" height="24" alt=""></a> [w0rxbend](https://github.com/w0rxbend)<br><sub>Oleksandr B.</sub> | **816** | 12,349 | 13,013 | 5 | -1% | 30 | 267 | · | ▁▁▁▂▂▄▃▄▆▃█▅ |

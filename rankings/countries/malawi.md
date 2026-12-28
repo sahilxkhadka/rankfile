@@ -2,7 +2,7 @@
 
 250 ranked out of 2,653 developers who list Malawi on GitHub. Entry needs about 14 followers. Updated 2026-12-28.
 
-8 of the 22 people checked so far published commits co-authored with Claude in the past year.
+8 of the 23 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/petroskayange"><img src="https://avatars.githubusercontent.com/u/46616527?s=48" width="24" height="24" alt=""></a> [petroskayange](https://github.com/petroskayange)<br><sub>Petros Kayange</sub> | **583** | 87 | 2,986 | 0 | -50% | 8 | 17 | unclear | ▆█▄▄█▅▆▆▅▂▃▆ |
 | 14 | <a href="https://github.com/dominickasanga"><img src="https://avatars.githubusercontent.com/u/30271530?s=48" width="24" height="24" alt=""></a> [dominickasanga](https://github.com/dominickasanga)<br><sub>Dominic Kasanga</sub> | **574** | 78 | 3,871 | 3 | -4% | 12 | 27 | 0 | ▆█▇▇▅▆▅▆▇▅▅▆ |
 | 15 | <a href="https://github.com/lawreay"><img src="https://avatars.githubusercontent.com/u/166345939?s=48" width="24" height="24" alt=""></a> [lawreay](https://github.com/lawreay)<br><sub>LAWRENCE PHUKA CHIKAPA</sub> | **571** | 1,427 | 2,390 | 2 | +82% | 1 | 14 | 0 | ▁▁▁▁▁▁▂▂▄▅█▂ |
-| 16 | <a href="https://github.com/MaxwellKJr"><img src="https://avatars.githubusercontent.com/u/47978634?s=48" width="24" height="24" alt=""></a> [MaxwellKJr](https://github.com/MaxwellKJr)<br><sub>Maxwell Kapezi, Jr.</sub> | **571** | 65 | 1,150 | 2 | -2% | 2 | 30 | · | ▃▇▄▆▆▅▅▆▅▄█▄ |
+| 16 | <a href="https://github.com/MaxwellKJr"><img src="https://avatars.githubusercontent.com/u/47978634?s=48" width="24" height="24" alt=""></a> [MaxwellKJr](https://github.com/MaxwellKJr)<br><sub>Maxwell Kapezi, Jr.</sub> | **571** | 65 | 1,150 | 2 | -2% | 2 | 30 | 0 | ▃▇▄▆▆▅▅▆▅▄█▄ |
 | 17 | <a href="https://github.com/IsaacKalambo22"><img src="https://avatars.githubusercontent.com/u/95420213?s=48" width="24" height="24" alt=""></a> [IsaacKalambo22](https://github.com/IsaacKalambo22)<br><sub>Isaac Kalambo</sub> | **569** | 693 | 3,783 | 365+ | +4% | 0 | 244 | 3 <sub>0.6%</sub> | ▁▃▂▅▄▄▃▃█▄▄▄ |
 | 18 | <a href="https://github.com/Marhardal"><img src="https://avatars.githubusercontent.com/u/114500768?s=48" width="24" height="24" alt=""></a> [Marhardal](https://github.com/Marhardal)<br><sub>Martin Harawa</sub> | **569** | 174 | 1,237 | 0 | +17% | 0 | 576 | 48 <sub>30.4%</sub> | ▆▄▅▆▃▄▄▄▅▂▄█ |
 | 19 | <a href="https://github.com/M2KDevelopments"><img src="https://avatars.githubusercontent.com/u/49964882?s=48" width="24" height="24" alt=""></a> [M2KDevelopments](https://github.com/M2KDevelopments)<br><sub>M2K Dev</sub> | **559** | 186 | 4,928 | 0 | -20% | 0 | 14 | · | ▅▆▂▂▅▇█▅▆▅▅▂ |

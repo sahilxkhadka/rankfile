@@ -2,7 +2,7 @@
 
 250 ranked out of 12,908 developers who list Lithuania on GitHub. Entry needs about 37 followers. Updated 2026-12-28.
 
-13 of the 21 people checked so far published commits co-authored with Claude in the past year.
+14 of the 22 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/navidshad"><img src="https://avatars.githubusercontent.com/u/16162858?s=48" width="24" height="24" alt=""></a> [navidshad](https://github.com/navidshad)<br><sub>Navid</sub> | **769** | 2,607 | 6,432 | 2 | -7% | 6 | 38 | 973 <sub>47.5%</sub> | ▁▂▁▂▂▃▂▄▄█▄▁ |
 | 14 | <a href="https://github.com/laurynas-biveinis"><img src="https://avatars.githubusercontent.com/u/58894?s=48" width="24" height="24" alt=""></a> [laurynas-biveinis](https://github.com/laurynas-biveinis)<br><sub>Laurynas Biveinis</sub> | **763** | 1,659 | 1,660 | 15 | +14% | 10 | 78 | 586 <sub>44.9%</sub> | ▂▂▂▂▄▅▃▃▆▂▆█ |
 | 15 | <a href="https://github.com/Nikamura"><img src="https://avatars.githubusercontent.com/u/3459367?s=48" width="24" height="24" alt=""></a> [Nikamura](https://github.com/Nikamura)<br><sub>Karolis Mažukna</sub> | **732** | 1,330 | 12,649 | 23 | +10% | 0 | 39 | 329 <sub>33.8%</sub> | ▃▂▃▂▂▂▂▂▅▄▇█ |
-| 16 | <a href="https://github.com/MekDrop"><img src="https://avatars.githubusercontent.com/u/342641?s=48" width="24" height="24" alt=""></a> [MekDrop](https://github.com/MekDrop)<br><sub>Raimondas Rimkevičius</sub> | **731** | 20,807 | 23,229 | 4 | +1,746% | 106 | 48 | · | ▁▁▂▂▁▁▁▁▁▁▆█ |
+| 16 | <a href="https://github.com/MekDrop"><img src="https://avatars.githubusercontent.com/u/342641?s=48" width="24" height="24" alt=""></a> [MekDrop](https://github.com/MekDrop)<br><sub>Raimondas Rimkevičius</sub> | **731** | 20,807 | 23,229 | 4 | +1,746% | 106 | 48 | 2 | ▁▁▂▂▁▁▁▁▁▁▆█ |
 | 17 | <a href="https://github.com/deniz-blue"><img src="https://avatars.githubusercontent.com/u/43997085?s=48" width="24" height="24" alt=""></a> [deniz-blue](https://github.com/deniz-blue)<br><sub>deniz</sub> | **730** | 1,777 | 4,763 | 9 | +63% | 1 | 90 | 0 | ▂▂▂▂▁▂▁▆▂▃▄█ |
 | 18 | <a href="https://github.com/LukasTy"><img src="https://avatars.githubusercontent.com/u/4941090?s=48" width="24" height="24" alt=""></a> [LukasTy](https://github.com/LukasTy)<br><sub>Lukas Tyla</sub> | **728** | 1,667 | 1,684 | 0 | +82% | 850 | 79 | 277 <sub>78%</sub> | ▂▂▂▄▄▃▄▃▄▄█▄ |
 | 19 | <a href="https://github.com/norkunas"><img src="https://avatars.githubusercontent.com/u/2722872?s=48" width="24" height="24" alt=""></a> [norkunas](https://github.com/norkunas)<br><sub>Tomas Norkūnas</sub> | **728** | 315 | 25,075 | 106 | +16% | 62 | 71 | · | ▁▁▁▁▂▂▂▂▃▄▇█ |

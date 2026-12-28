@@ -2,7 +2,7 @@
 
 98 ranked out of 4,975 developers who list Syria on GitHub. Entry needs about 24 followers. Updated 2026-12-25.
 
-4 of the 15 people checked so far published commits co-authored with Claude in the past year.
+4 of the 16 people checked so far published commits co-authored with Claude in the past year.
 
 [All countries](../../README.md#countries) · [World rankings](../world/score.md) · [How the score works](../../docs/method.md)
 
@@ -23,7 +23,7 @@
 | 13 | <a href="https://github.com/eymeen"><img src="https://avatars.githubusercontent.com/u/30838534?s=48" width="24" height="24" alt=""></a> [eymeen](https://github.com/eymeen)<br><sub>Ayman Eid</sub> | **459** | 71 | 1,745 | 0 | -69% | 0 | 43 | 0 | ▄▃▂▄▇██▂▄▂▂▁ |
 | 14 | <a href="https://github.com/DMouayad"><img src="https://avatars.githubusercontent.com/u/82384138?s=48" width="24" height="24" alt=""></a> [DMouayad](https://github.com/DMouayad)<br><sub>Mouayad Alhamwi</sub> | **452** | 330 | 330 | 3 | +23% | 3 | 43 | 0 | ▅█▆▂▁▁▁▁▂▂▁▄ |
 | 15 | <a href="https://github.com/SedrAlex"><img src="https://avatars.githubusercontent.com/u/145951659?s=48" width="24" height="24" alt=""></a> [SedrAlex](https://github.com/SedrAlex)<br><sub>Sedra Mhanna</sub> | **450** | 239 | 278 | 1 | -58% | 0 | 321 | 3 <sub>1.6%</sub> | ▁▂▂▃▃█▁▃▂▁▁▁ |
-| 16 | <a href="https://github.com/Kais-Tarraf"><img src="https://avatars.githubusercontent.com/u/217066756?s=48" width="24" height="24" alt=""></a> [Kais-Tarraf](https://github.com/Kais-Tarraf) | **445** | 165 | 415 | 0 | +66% | 0 | 52 | · | ▃▃█▇▅▃▁▂▅▄▄▃ |
+| 16 | <a href="https://github.com/Kais-Tarraf"><img src="https://avatars.githubusercontent.com/u/217066756?s=48" width="24" height="24" alt=""></a> [Kais-Tarraf](https://github.com/Kais-Tarraf) | **445** | 165 | 415 | 0 | +66% | 0 | 52 | 0 | ▃▃█▇▅▃▁▂▅▄▄▃ |
 | 17 | <a href="https://github.com/GitGud-f"><img src="https://avatars.githubusercontent.com/u/121313953?s=48" width="24" height="24" alt=""></a> [GitGud-f](https://github.com/GitGud-f)<br><sub>Mayas Al Khateeb</sub> | **441** | 185 | 593 | 0 | -10% | 0 | 28 | · | ▇▄▄▃▄▃▄▆▃▂█▃ |
 | 18 | <a href="https://github.com/HasanKhadd0ur"><img src="https://avatars.githubusercontent.com/u/125292041?s=48" width="24" height="24" alt=""></a> [HasanKhadd0ur](https://github.com/HasanKhadd0ur)<br><sub>hasan  khaddour</sub> | **424** | 11 | 1,821 | 0 | +89% | 0 | 25 | · | ▂▃▃▄▅▇▄▃▃▄█▅ |
 | 19 | <a href="https://github.com/moaaz-alsyoufi"><img src="https://avatars.githubusercontent.com/u/68660967?s=48" width="24" height="24" alt=""></a> [moaaz-alsyoufi](https://github.com/moaaz-alsyoufi)<br><sub>Moaaz Alsyoufi</sub> | **419** | 5 | 5,492 | 1 | -20% | 0 | 25 | · | ▃▂▂▃▃█▅▄▆▄▄▃ |
