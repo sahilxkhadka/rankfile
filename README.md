@@ -9,7 +9,7 @@ GitHub developers in 150 countries, ranked by how they work.
 
 <img src="docs/images/home.jpg" alt="The Wander GitRank home page: a search box under the headline Where do you rank on GitHub, beside the top ten, with their pictures, flags and scores" width="100%">
 
-<img src="docs/images/country.jpg" alt="Nepal's ranking, with tabs for each way to rank and a picker to change country" width="32%"> <img src="docs/images/claude.jpg" alt="A contribution graph with a square for each top developer, darker the more they commit with Claude" width="32%"> <img src="docs/images/passport.jpg" alt="An open passport with a developer's photo, rank, and year as a bar chart" width="32%">
+<img src="docs/images/country.jpg" alt="Japan's ranking, with tabs for each way to rank and a picker to change country" width="32%"> <img src="docs/images/claude.jpg" alt="A contribution graph with a square for each top developer, darker the more they commit with Claude" width="32%"> <img src="docs/images/passport.jpg" alt="An open passport with a developer's photo, rank, and year as a bar chart" width="32%">
 
 </div>
 
@@ -21,8 +21,8 @@ Most GitHub rankings sort by one number, and automated commits win. Wander GitRa
 - **Passports**: a page per developer, with their ranks, their year and where their score comes from. Comes with a picture to share and a README badge.
 - **Who codes with Claude**: a contribution graph of the world's top developers, a square each, darker the more they commit with Claude.
 - **Compare**: any two developers, side by side.
-- **A website that's quick to browse**: search for anyone, or see the top ten of the world, your own country or any other, right on the home page.
-- **Two looks**: GitHub's own colours and typeface, or airport yellow, each in light and dark.
+- **A website that's quick to browse**: search for anyone, or see the top ten of the world or of any country, right on the home page.
+- **Light and dark**, in GitHub's own colours and typeface.
 - **At home on a phone**: bottom sheets, swipes between rankings, the phone's own share menu, and an icon on your home screen if you want one.
 
 <!-- rankings:start -->

@@ -3,7 +3,7 @@ import * as m from 'motion/react-m';
 import { useEffect, useId, useRef, type ReactNode } from 'react';
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
 
-export type Tab = { key: string; label: ReactNode; clay?: boolean; onReach?: () => void };
+export type Tab = { key: string; label: ReactNode; clay?: boolean };
 
 /** A row of tabs with a line that slides to the current one. `last` can end the row with something else, such as a picker. */
 export function Tabs({ label, value, tabs, onChange, last }: { label: string; value: string; tabs: Tab[]; onChange: (key: string) => void; last?: { on: boolean; children: ReactNode } }) {
@@ -19,7 +19,7 @@ export function Tabs({ label, value, tabs, onChange, last }: { label: string; va
     <ToggleGroup className="line-tabs" aria-label={label} ref={row} value={[value]} onValueChange={([next]) => next && onChange(next as string)}>
       {tabs.map((tab) => (
         <span key={tab.key} className={tab.clay ? 'clay' : undefined}>
-          <ToggleGroupItem value={tab.key} className="line-tab" onPointerEnter={tab.onReach}>{tab.label}</ToggleGroupItem>
+          <ToggleGroupItem value={tab.key} className="line-tab">{tab.label}</ToggleGroupItem>
           {tab.key === value && line}
         </span>
       ))}

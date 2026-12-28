@@ -12,7 +12,7 @@ function CommandInput({ className, children, ...props }: Omit<ComponentProps<typ
   return (
     <div data-slot="command-input-wrapper" className="flex shrink-0 items-center gap-3 border-b border-border py-2 pr-2 pl-5">
       <SearchIcon className="size-5 shrink-0 text-muted-foreground" />
-      <CommandPrimitive.Input data-slot="command-input" className={cn('h-12 min-w-0 flex-1 bg-transparent pt-(--sit) text-xl font-semibold outline-none placeholder:font-medium placeholder:text-muted-foreground', className)} {...props} />
+      <CommandPrimitive.Input data-slot="command-input" className={cn('h-12 min-w-0 flex-1 bg-transparent text-xl font-semibold outline-none placeholder:font-medium placeholder:text-muted-foreground', className)} {...props} />
       {children}
     </div>
   );

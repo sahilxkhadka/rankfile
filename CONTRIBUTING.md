@@ -29,7 +29,7 @@ npm run build      # every page as a plain file, in out/ (about two minutes)
 
 ## Colours and type
 
-There are two looks, GitHub (the default) and airport, each in light and dark. They are four blocks of named colours and typefaces in `src/styles/themes.css`, and nothing else in the site names one. To add a look, copy a pair of blocks and offer it in `src/features/shell/Theme.tsx`.
+The site wears GitHub's own colours and typeface, in light and dark. They are two blocks of names in `src/styles/themes.css`, and nothing else in the site names a colour or a typeface.
 
 ## How the website is built
 
@@ -45,7 +45,7 @@ GitHub Pages allows 1 GB, and developer pages are most of it, so check `du -sh o
 ## Refreshing one country
 
 ```sh
-GITHUB_TOKEN=... node scripts/collect.mjs --minutes 5 --only nepal
+GITHUB_TOKEN=... node scripts/collect.mjs --minutes 5 --only japan
 npm run render
 ```
 

@@ -1,4 +1,4 @@
-import { SearchIcon } from 'lucide-react';
+import { GlobeIcon, RefreshCwIcon, SearchIcon, UsersIcon } from 'lucide-react';
 import type { Row } from '@pipeline/metrics.mjs';
 import { claudeCommits, claudeShare } from '@pipeline/metrics.mjs';
 import { Scene } from '@/components/Scene';
@@ -28,9 +28,13 @@ export default function Home() {
       <StructuredData graph={[{ '@type': 'WebSite', name: 'Wander GitRank', url: at('/'), description: DESCRIPTION, inLanguage: 'en' }, { '@type': 'Dataset', name: 'GitHub developer rankings by country', description: DESCRIPTION, url: at('/'), dateModified: totals().updatedAt, isAccessibleForFree: true, creator: { '@type': 'Organization', name: 'Wander GitRank', url: at('/') } }]} />
       <Scene play="lift" className="stage">
         <div className="pitch">
-          <Headline places={places} />
+          <Headline />
           <SearchButton className="finder" aria-label="Search by username or country"><SearchIcon /><span>Username or country</span></SearchButton>
-          <ul className="glance"><li>{num(totals().people)} developers</li><li>{places.length} countries</li><li>Updated monthly</li></ul>
+          <ul className="glance">
+            <li><UsersIcon /><span>Developers</span> <b>{num(totals().people)}</b></li>
+            <li><GlobeIcon /><span>Countries</span> <b>{places.length}</b></li>
+            <li><RefreshCwIcon /><span>Updated</span> <b>Monthly</b></li>
+          </ul>
         </div>
         <Leaders places={places} world={world.slice(0, 10).map(({ login, id, country, score }) => ({ login, id, country, score, badge: badge(country!) }))} />
       </Scene>

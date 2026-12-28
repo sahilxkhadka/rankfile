@@ -1,5 +1,4 @@
 import '@fontsource-variable/mona-sans/index.css';
-import '@fontsource-variable/overpass/index.css';
 import '@/styles/index.css';
 import type { Metadata, Viewport } from 'next';
 import localFont from 'next/font/local';
@@ -11,15 +10,10 @@ import { HIDE_BROKEN } from '@/components/Face';
 import { DRESS } from '@/lib/theme';
 import { totals } from '@/server/atlas';
 
-// Each look has its typeface. The Latin letters of the first one load with the page, and the second one's when someone
-// switches. Other scripts come from the packages above, only where a page uses them.
+// The Latin letters load with the page. Other scripts come from the package above, only where a page uses them.
 const mona = localFont({
   src: '../../node_modules/@fontsource-variable/mona-sans/files/mona-sans-latin-wght-normal.woff2',
   weight: '200 900', variable: '--font-mona', display: 'swap', adjustFontFallback: false,
-});
-const overpass = localFont({
-  src: '../../node_modules/@fontsource-variable/overpass/files/overpass-latin-wght-normal.woff2',
-  weight: '100 900', variable: '--font-overpass', display: 'swap', adjustFontFallback: false, preload: false,
 });
 
 export const metadata: Metadata = {
@@ -36,7 +30,7 @@ export const viewport: Viewport = {
 
 export default function Layout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" data-look="github" data-theme="day" data-scroll-behavior="smooth" className={`${mona.variable} ${overpass.variable}`} suppressHydrationWarning>
+    <html lang="en" data-theme="day" data-scroll-behavior="smooth" className={mona.variable} suppressHydrationWarning>
       <head><script dangerouslySetInnerHTML={{ __html: `${DRESS};${HIDE_BROKEN}` }} /></head>
       <body><Shell>{children}<Footer updatedAt={totals().updatedAt} /></Shell></body>
     </html>

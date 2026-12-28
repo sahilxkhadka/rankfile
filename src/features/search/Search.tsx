@@ -8,7 +8,6 @@ import { Button } from '@/components/ui/button';
 import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from '@/components/ui/command';
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
 import { Drawer, DrawerContent, DrawerTitle } from '@/components/ui/drawer';
-import { useHomeCountry } from '@/lib/home-country';
 import { loadSearch } from '@/lib/load';
 import { usePhone } from '@/lib/media';
 import { holdPage } from '@/lib/smooth';
@@ -45,7 +44,6 @@ function Finder({ input, onClose, onPick }: Omit<Props, 'open'> & { input: React
 
   const { countries, people } = index ?? NONE;
   const places = useMemo(() => countries.map(([slug, name, iso, ranked, developers]) => ({ slug, name, iso, ranked, developers })), [countries]);
-  const home = useHomeCountry(places);
 
   const foundPeople = useMemo<Recent[]>(() => (q || onPick ? people : [])
     .filter(([login, name]) => login.toLowerCase().includes(q) || name.toLowerCase().includes(q))
@@ -54,9 +52,9 @@ function Finder({ input, onClose, onPick }: Omit<Props, 'open'> & { input: React
     .map(([login, name, at, id]) => ({ key: login, to: `/dev/${places[at].slug}/${login}`, title: login, note: [name, places[at].name].filter(Boolean).join(', '), id })), [q, people, places, onPick]);
   const foundPlaces = useMemo<Recent[]>(() => {
     if (onPick) return [];
-    const known = q ? places.filter((c) => c.name.toLowerCase().includes(q)) : [...places].sort((a, b) => Number(b === home) - Number(a === home) || b.developers - a.developers);
+    const known = q ? places.filter((c) => c.name.toLowerCase().includes(q)) : [...places].sort((a, b) => b.developers - a.developers);
     return known.slice(0, q ? 4 : 6).map((c) => ({ key: c.slug, to: `/country/${c.slug}`, title: c.name, note: `${c.ranked} ranked`, iso: c.iso }));
-  }, [q, places, home, onPick]);
+  }, [q, places, onPick]);
 
   const pick = (hit: Recent) => {
     onClose();

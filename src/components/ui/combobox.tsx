@@ -27,7 +27,7 @@ function ComboboxContent({ className, ...props }: ComboboxPrimitive.Popup.Props)
   return (
     <ComboboxPrimitive.Portal>
       <ComboboxPrimitive.Positioner sideOffset={6} align="start" className="isolate z-50">
-        <ComboboxPrimitive.Popup data-slot="combobox-content" className={cn('flex max-h-[min(26rem,var(--available-height))] w-[max(var(--anchor-width),18rem)] origin-(--transform-origin) flex-col overflow-hidden rounded-2xl bg-popover p-1.5 text-popover-foreground shadow-xl ring-1 ring-border outline-none duration-150 data-closed:animate-out data-closed:fade-out-0 data-closed:zoom-out-95 data-open:animate-in data-open:fade-in-0 data-open:zoom-in-95', className)} {...props} />
+        <ComboboxPrimitive.Popup data-slot="combobox-content" className={cn('flex max-h-[min(26rem,var(--available-height))] w-[max(var(--anchor-width),18rem)] origin-(--transform-origin) flex-col overflow-hidden rounded-2xl bg-popover p-1.5 text-popover-foreground shadow-xl ring-1 ring-border outline-none duration-150 fill-mode-forwards data-closed:animate-out data-closed:fade-out-0 data-closed:zoom-out-95 data-open:animate-in data-open:fade-in-0 data-open:zoom-in-95', className)} {...props} />
       </ComboboxPrimitive.Positioner>
     </ComboboxPrimitive.Portal>
   );

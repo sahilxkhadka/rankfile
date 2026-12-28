@@ -16,7 +16,7 @@ function InputGroupButton(props: ComponentProps<typeof Button>) {
 }
 
 function InputGroupInput({ className, ...props }: ComponentProps<'input'>) {
-  return <InputPrimitive data-slot="input-group-control" className={cn('h-full min-w-0 flex-1 bg-transparent px-3 pt-(--sit) text-base font-medium outline-none placeholder:text-muted-foreground [&::-webkit-search-cancel-button]:hidden', className)} {...props} />;
+  return <InputPrimitive data-slot="input-group-control" className={cn('h-full min-w-0 flex-1 bg-transparent px-3 text-base font-medium outline-none placeholder:text-muted-foreground [&::-webkit-search-cancel-button]:hidden', className)} {...props} />;
 }
 
 export { InputGroup, InputGroupAddon, InputGroupButton, InputGroupInput };

@@ -13,7 +13,7 @@ const DrawerClose = DrawerPrimitive.Close;
 function DrawerContent({ className, children, ...props }: DrawerPrimitive.Popup.Props) {
   return (
     <DrawerPrimitive.Portal>
-      <DrawerPrimitive.Backdrop data-slot="drawer-overlay" className="fixed inset-0 z-50 min-h-dvh bg-[rgb(10_22_30/0.55)] opacity-[calc(1-var(--drawer-swipe-progress))] transition-opacity duration-400 ease-[cubic-bezier(0.32,0.72,0,1)] select-none data-ending-style:pointer-events-none data-ending-style:opacity-0 data-starting-style:opacity-0 data-swiping:duration-0 supports-[-webkit-touch-callout:none]:absolute" />
+      <DrawerPrimitive.Backdrop data-slot="drawer-overlay" className="fixed inset-0 z-50 min-h-dvh bg-[rgb(1_4_9/0.6)] opacity-[calc(1-var(--drawer-swipe-progress))] transition-opacity duration-400 ease-[cubic-bezier(0.32,0.72,0,1)] select-none data-ending-style:pointer-events-none data-ending-style:opacity-0 data-starting-style:opacity-0 data-swiping:duration-0 supports-[-webkit-touch-callout:none]:absolute" />
       <DrawerPrimitive.Viewport data-slot="drawer-viewport" className="fixed inset-0 z-50">
         <DrawerPrimitive.Popup
           data-slot="drawer-content"

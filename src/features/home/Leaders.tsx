@@ -3,21 +3,18 @@ import type { Row } from '@pipeline/metrics.mjs';
 import { useState, useTransition, type CSSProperties } from 'react';
 import { toast } from 'sonner';
 import { FlaggedFace, type Badge } from '@/components/Face';
-import { Flag } from '@/components/Flag';
 import { Link } from '@/components/Link';
 import { Picker } from '@/components/Picker';
 import { Tabs } from '@/components/Tabs';
 import { inside, num } from '@/lib/format';
-import { useHomeCountry } from '@/lib/home-country';
 import { loadCountry } from '@/lib/load';
 import type { Place } from '@/lib/types';
 
 export type Leader = Pick<Row, 'login' | 'id' | 'country' | 'score'> & { badge?: Badge };
 type Board = { place?: Place; rows: Leader[] };
 
-/** The top ten of the world, of the visitor's own country, or of any other. */
+/** The top ten of the world or of any country. */
 export function Leaders({ world, places }: { world: Leader[]; places: Place[] }) {
-  const home = useHomeCountry(places);
   const [{ place, rows }, setBoard] = useState<Board>({ rows: world });
   const [pending, startTransition] = useTransition();
   const show = (slug: string) => startTransition(async () => {
@@ -29,14 +26,13 @@ export function Leaders({ world, places }: { world: Leader[]; places: Place[] })
       toast("That ranking didn't load. Try again.");
     }
   });
-  const elsewhere = !!place && place !== home;
   return (
     <section className="leaders" aria-busy={pending}>
       <h2 className="sr">Top ten {place ? inside(place.name) : 'in the world'}</h2>
       <Tabs
         label="Top ten in" value={place?.slug ?? 'world'} onChange={show}
-        tabs={[{ key: 'world', label: 'World' }, ...(home ? [{ key: home.slug, label: <><Flag iso={home.iso} /> {home.name}</>, onReach: () => void loadCountry(home.slug) }] : [])]}
-        last={{ on: elsewhere, children: <Picker label="Country" variant="tab" className={elsewhere ? 'on' : undefined} text={elsewhere ? undefined : 'Any country'} value={elsewhere ? place.slug : ''} onChange={show} options={places.map(({ slug, name, iso }) => ({ value: slug, label: name, iso }))} /> }}
+        tabs={[{ key: 'world', label: 'World' }]}
+        last={{ on: !!place, children: <Picker label="Country" variant="tab" className={place ? 'on' : undefined} text={place ? undefined : 'Any country'} value={place?.slug ?? ''} onChange={show} options={places.map(({ slug, name, iso }) => ({ value: slug, label: name, iso }))} /> }}
       />
       <ol key={place?.slug ?? 'world'}>
         {rows.map((u, i) => (

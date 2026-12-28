@@ -34,8 +34,10 @@ export function Nav() {
         <nav aria-label="Main">
           {MAIN.map(({ to, label }) => <Link key={to} href={to} {...state(to)}>{label}{lit(to) && <m.i layoutId="here" className="here" />}</Link>)}
         </nav>
-        <Button variant="secondary" className="min-w-52 justify-start text-muted-foreground max-[1080px]:min-w-0 max-[860px]:hidden" onClick={openSearch}><SearchIcon />Search<kbd>/</kbd></Button>
-        <Theme />
+        <div className="flex gap-2">
+          <Button variant="secondary" size="round" className="max-[860px]:hidden" onClick={openSearch} aria-label="Search" title="Search (press /)"><SearchIcon /></Button>
+          <Theme />
+        </div>
       </header>
 
       {/* On phones the same places sit within reach of a thumb. */}

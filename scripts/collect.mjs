@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Refreshes data/countries, stalest country first, until the time budget is spent.
-//   GITHUB_TOKEN=... node scripts/collect.mjs --minutes 20 [--only nepal,india] [--fresh 20]
+//   GITHUB_TOKEN=... node scripts/collect.mjs --minutes 20 [--only japan,brazil] [--fresh 20]
 // Countries collected in the last `fresh` hours are left alone. With --waiting it only prints how many are older.
 import { GitHub, OutOfTime } from './lib/github.mjs';
 import { toRow } from './lib/metrics.mjs';

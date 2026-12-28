@@ -17,7 +17,7 @@ export default function PickerMenu(props: PickerProps) {
 function Short(props: PickerProps) {
   const { label, value, options, onChange } = props;
   return (
-    <Select defaultOpen items={options} value={value} onValueChange={(next) => onChange(next ?? '')}>
+    <Select defaultOpen modal={false} items={options} value={value} onValueChange={(next) => onChange(next ?? '')}>
       <SelectTrigger aria-label={label} className={look(props)}><SelectValue /></SelectTrigger>
       <SelectContent>{options.map((o) => <SelectItem key={o.value} value={o.value}>{o.label}</SelectItem>)}</SelectContent>
     </Select>

@@ -12,6 +12,6 @@
   .weights span { display: block; overflow: hidden; text-overflow: ellipsis; }
   @media (max-width: 760px) {
     .weights { flex-direction: column; }
-    .weights li { display: flex; align-items: baseline; gap: 10px; flex: none; width: calc(var(--weight) / 3 * 1%); min-width: max-content; padding: calc(7px + var(--sit)) 14px 7px; border-radius: 8px; }
+    .weights li { display: flex; align-items: baseline; gap: 10px; flex: none; width: calc(var(--weight) / 3 * 1%); min-width: max-content; padding: 7px 14px; border-radius: 8px; }
   }
 }

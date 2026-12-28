@@ -1,5 +1,5 @@
 @layer components {
-  /* Wander GitRank borrows from airports (signage type, passports) and from GitHub (its colours, its type, contribution squares). Its colours and typefaces are in themes.css. */
+  /* Wander GitRank borrows its colours, type and contribution squares from GitHub, and its profiles from passports. The colours and the typeface are in themes.css. */
   :root {
     --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
     --gutter: clamp(18px, 5vw, 80px);
@@ -15,7 +15,7 @@
   a { color: inherit; text-decoration: underline; text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
   button { cursor: pointer; }
   a, button { touch-action: manipulation; }
-  h1, h2, h3 { font-weight: var(--heavy); line-height: 0.95; letter-spacing: calc(-0.035em * var(--tight)); text-wrap: balance; }
+  h1, h2, h3 { font-weight: var(--heavy); line-height: 0.95; letter-spacing: -0.0263em; text-wrap: balance; }
   :focus-visible { outline: 3px solid var(--signal-ink); outline-offset: 3px; border-radius: 6px; }
   #content:focus { outline: none; }
   /* A new page fades in. On a phone it slides: from the right when going deeper, from the left when coming back. */
@@ -34,8 +34,8 @@
   .flagged { position: relative; display: inline-grid; flex: none; }
   .flagged > img { position: absolute; right: 0; bottom: 0; width: 27%; height: 27%; border-radius: 50%; box-shadow: 0 0 0 var(--ring, 2px) var(--under, var(--lift)); }
   .face img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  /* Every button. Where the typeface sits high in its line, text gets a little space above it and icons give that space back. */
-  .btn { @apply inline-flex h-11 shrink-0 cursor-pointer touch-manipulation items-center justify-center gap-2 px-4 pt-(--sit) font-semibold whitespace-nowrap no-underline select-none active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:-mt-(--sit) [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4.5; border: 1px solid transparent; border-radius: var(--round); transition: background 0.15s, border-color 0.15s, color 0.15s, scale 0.15s; }
+  /* Every button. */
+  .btn { @apply inline-flex h-11 shrink-0 cursor-pointer touch-manipulation items-center justify-center gap-2 px-4 font-semibold whitespace-nowrap no-underline select-none active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4.5; border: 1px solid transparent; border-radius: var(--round); transition: background 0.15s, border-color 0.15s, color 0.15s, scale 0.15s; }
   .btn-main { border-color: color-mix(in srgb, var(--text) 15%, transparent); background: var(--signal); color: var(--on-signal); }
   .btn-quiet { border-color: var(--line); background: var(--key); color: var(--text); }
   .btn-quiet[aria-expanded='true'] { border-color: var(--signal-ink); }
@@ -48,21 +48,20 @@
   /* Tabs: a line under the current one, which slides along. */
   .line-tabs { display: flex; gap: 2px; border-bottom: 1px solid var(--line); }
   .line-tabs > * { position: relative; display: flex; flex: none; }
-  .line-tab { display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: var(--sit) 12px 0; border: 0; background: none; color: var(--soft); font-weight: 600; white-space: nowrap; cursor: pointer; touch-action: manipulation; user-select: none; transition: color 0.15s; }
+  .line-tab { display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 12px; border: 0; background: none; color: var(--soft); font-weight: 600; white-space: nowrap; cursor: pointer; touch-action: manipulation; user-select: none; transition: color 0.15s; }
   .line-tab[aria-pressed='true'], .line-tab.on { color: var(--text); }
   .line-tabs i { position: absolute; inset: auto 12px -1px; height: 3px; border-radius: 3px 3px 0 0; background: var(--mark); }
   .line-tabs .clay i { background: var(--clay); }
   .line-tab:focus-visible { outline-offset: -4px; }
   .segments { display: flex; flex: none; padding: 2px; border-radius: var(--round); background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
-  .segments button { min-width: 62px; height: 36px; padding: var(--sit) 14px 0; border: 1px solid transparent; border-radius: calc(var(--round) - 2px); background: none; color: var(--soft); font-weight: 600; cursor: pointer; touch-action: manipulation; user-select: none; transition: background 0.15s, color 0.15s; }
+  .segments button { min-width: 62px; height: 36px; padding: 0 14px; border: 1px solid transparent; border-radius: calc(var(--round) - 2px); background: none; color: var(--soft); font-weight: 600; cursor: pointer; touch-action: manipulation; user-select: none; transition: background 0.15s, color 0.15s; }
   .segments [aria-pressed='true'] { border-color: var(--line); background: var(--sky); color: var(--text); }
   @media (hover: hover) { .line-tab:hover, .segments button:hover { color: var(--text); } }
   .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 
   /* Navigation */
   .nav { position: sticky; z-index: 30; top: 0; display: flex; align-items: center; gap: 22px; height: var(--bar); padding: 0 var(--gutter); background: var(--sky); border-bottom: 1px solid var(--line); }
-  .brand { display: flex; align-items: center; gap: 10px; font-weight: var(--heavy); text-decoration: none; letter-spacing: calc(-0.02em * var(--tight)); white-space: nowrap; }
-  .brand span, .nav nav a { padding-top: var(--sit); }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: var(--heavy); text-decoration: none; letter-spacing: -0.015em; white-space: nowrap; }
   .nav nav { display: flex; align-self: stretch; gap: 4px; margin-right: auto; }
   .nav nav a { position: relative; display: flex; align-items: center; padding-inline: 12px; text-decoration: none; font-weight: 600; color: var(--soft); transition: color 0.2s; }
   .nav nav a.active { color: var(--text); }
@@ -70,7 +69,6 @@
     .nav nav a:hover { color: var(--text); }
   }
   .here { position: absolute; left: 12px; right: 12px; bottom: -1px; height: 3px; border-radius: 3px 3px 0 0; background: var(--mark); }
-  kbd { margin-left: auto; padding: 2px 8px 0; border-radius: 5px; background: var(--sky); color: var(--soft); font: inherit; font-size: 0.85rem; }
   .tabs, .appbar { display: none; }
   .crumbs { display: flex; flex-wrap: wrap; gap: 4px 9px; font-size: 0.95rem; }
   .crumbs a { padding-block: 4px; }
@@ -79,7 +77,7 @@
   /* Sections */
   .band { padding: clamp(60px, 8vw, 120px) var(--gutter) 0; overflow-x: clip; }
   .lead { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px 60px; margin-bottom: clamp(22px, 3vw, 40px); }
-  .lead h2 { font-size: clamp(2.1rem, 5vw, 4.2rem); letter-spacing: calc(-0.045em * var(--tight)); }
+  .lead h2 { font-size: clamp(2.1rem, 5vw, 4.2rem); letter-spacing: -0.0338em; }
   .lead p { max-width: 32em; font-size: 1.1rem; color: var(--soft); }
   .lead p b { color: var(--clay-text); }
   .lens-note { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; min-height: 38px; margin: 10px 0 20px; color: var(--soft); }
@@ -92,12 +90,9 @@
   /* Inner pages */
   .page { min-height: 80vh; padding: 44px var(--gutter) 90px; }
   .page.flush { min-height: 0; padding-top: 14px; }
-  .page > h1 { margin-bottom: 18px; font-size: clamp(2.5rem, 6vw, 4.8rem); letter-spacing: calc(-0.05em * var(--tight)); }
+  .page > h1 { margin-bottom: 18px; font-size: clamp(2.5rem, 6vw, 4.8rem); letter-spacing: -0.0375em; }
   .notice .actions { grid-template-columns: 1fr; }
   .notice p { max-width: 36em; margin-bottom: 24px; font-size: 1.1rem; }
-  @media (max-width: 1080px) {
-    .nav kbd { display: none; }
-  }
   @media (max-width: 860px) {
     :root { --bar: 56px; }
     body { padding-bottom: calc(66px + env(safe-area-inset-bottom)); }
@@ -106,7 +101,7 @@
     .nav:has(.appbar) { padding-left: 6px; }
     .nav:has(.appbar) .brand { display: none; }
     .appbar { display: flex; align-items: center; min-width: 0; }
-    .here-name { min-width: 0; padding: 3px 8px 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 1.15rem; font-weight: var(--strong); letter-spacing: calc(-0.02em * var(--tight)); opacity: 0; transform: translateY(8px); transition: opacity 0.2s, transform 0.3s var(--ease); }
+    .here-name { min-width: 0; padding: 3px 8px 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 1.15rem; font-weight: var(--strong); letter-spacing: -0.015em; opacity: 0; transform: translateY(8px); transition: opacity 0.2s, transform 0.3s var(--ease); }
     .here-name[data-shown='true'] { opacity: 1; transform: none; }
     #content[data-from='left'] { --from: -28px; }
     #content[data-from='right'] { --from: 28px; }

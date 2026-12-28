@@ -1,66 +1,36 @@
 /*
-  Every colour and typeface on the site. There are two looks, airport and GitHub, each for day and night.
-  The other stylesheets only use these names, so another look is one more pair of blocks.
+  Every colour and typeface on the site, by day and by night: GitHub's own colours, from its design system (Primer), and its
+  typeface, Mona Sans. The other stylesheets only use these names.
 */
 @layer components {
   :root {
     color-scheme: light;
-    /* The typeface, its two heavy weights, how tightly headings are set, the space above text that sits high in its line,
-       and whether figures line up in columns (Mona Sans only has slashed zeros for that). */
-    --type: var(--font-overpass, 'Overpass Variable'), 'Overpass Variable', 'Helvetica Neue', Arial, sans-serif;
-    --heavy: 900; --strong: 800; --tight: 1; --sit: 0.16em; --figures: tabular-nums;
-    /* Buttons and fields: their corners, and the face of the quiet ones. */
-    --round: 10px; --key: #ffffff;
-    /* The page: background, quiet surface, raised surface, text, quiet text, lines. */
-    --sky: #f7f8f6; --card: #e5ebec; --lift: #ffffff; --text: #0f1c24; --soft: #4b5b64; --line: #c3ced2;
+    /* The typeface, its two heavy weights, and the corners of buttons and fields. */
+    --type: var(--font-mona, 'Mona Sans Variable'), 'Mona Sans Variable', -apple-system, 'Segoe UI', sans-serif; --heavy: 760; --strong: 660; --round: 8px;
+    /* The page: background, quiet surface, raised surface, quiet buttons, text, quiet text, lines. */
+    --sky: #ffffff; --card: #eff2f5; --lift: #ffffff; --key: #f6f8fa; --text: #1f2328; --soft: #59636e; --line: #d1d9e0;
     /* What calls for attention, a version of it that reads on the page, and the underline of the current page. */
-    --signal: #ffc61a; --on-signal: #0f1c24; --signal-ink: #b87f00; --mark: var(--signal);
+    --signal: #1f883d; --on-signal: #ffffff; --signal-ink: #0969da; --mark: #fd8c73;
     /* Claude's numbers, and better or worse. */
-    --clay: #d4603a; --clay-text: #a8431f; --clay-deep: #b9481f; --up: #0b7257; --down: #a8431f;
+    --clay: #bc4c00; --clay-text: #bc4c00; --clay-deep: #bc4c00; --up: #1a7f37; --down: #d1242f;
     /* Someone's share of commits with Claude in five shades, from none up. */
-    --heat-0: #e5ebec; --heat-1: #f6cdbb; --heat-2: #ea9a79; --heat-3: #d4603a; --heat-4: #8f3413;
-    /* Someone's activity in four shades, as on their GitHub profile. */
+    --heat-0: #eff2f5; --heat-1: #fecfaa; --heat-2: #f68c41; --heat-3: #b8500f; --heat-4: #70300f;
     /* The first screen, the part of its headline that changes, and its search field. */
-    --stage: #ffc61a; --on-stage: #0f1c24; --stage-line: transparent; --turn: #14566e;
-    --field: #ffffff; --on-field: #4b5b64; --field-line: transparent;
+    --stage: #f6f8fa; --on-stage: #1f2328; --stage-line: #d1d9e0; --turn: #1a7f37; --field: #ffffff; --on-field: #59636e; --field-line: #d1d9e0;
     /* The passport: the desk under it, its cover, the page about the person and the page about their year. */
-    --desk: #0f1c24; --desk-glow: #29495a; --desk-key: #22333d; --on-desk: #f4f1e6; --cover: #35596b; --cover-end: #142833;
-    --leaf: #ffffff; --leaf-end: #fff6d8; --on-leaf: #0f1c24; --leaf-soft: #55616a; --print: #ffc61a; --print-back: #d4603a;
-    --visa: #ffb800; --visa-end: #ffd75c; --on-visa: #0f1c24; --week: #0f1c24; --stamp: #23323c; --stamp-clay: #96350f;
-    --shade: rgb(0 0 0 / 0.85); --fold: rgb(75 45 0 / 0.25); --shine: rgb(255 255 255 / 0.42);
+    --desk: #eff2f5; --desk-glow: #ffffff; --desk-key: #ffffff; --on-desk: #1f2328; --cover: #3d444d; --cover-end: #1f2328;
+    --leaf: #ffffff; --leaf-end: #f6f8fa; --on-leaf: #1f2328; --leaf-soft: #59636e; --print: #4ac26b; --print-back: #0969da;
+    --visa: #dafbe1; --visa-end: #aceebb; --on-visa: #1f2328; --week: #116329; --stamp: #1a7f37; --stamp-clay: #bc4c00;
+    --shade: rgb(31 35 40 / 0.45); --fold: rgb(31 35 40 / 0.14); --shine: rgb(255 255 255 / 0.42);
   }
-  /* The passport keeps its paper colours at night. */
   :root:is([data-theme='night'], [data-theme='dark']) {
     color-scheme: dark;
-    --sky: #0c1820; --card: #182c38; --lift: #182c38; --text: #eaf1f4; --soft: #9fb3be; --line: #2b4250;
-    --key: #182c38; --signal-ink: #ffc61a; --clay-text: #f08a63; --up: #4fcfa7; --down: #f08a63;
-    --heat-0: #20343f; --heat-1: #5c2f22; --heat-2: #96452a; --heat-3: #d4603a; --heat-4: #ffb594;
-    --stage: #0c1820; --on-stage: #ffc61a; --turn: #ffffff; --field: #182c38; --on-field: #9fb3be; --field-line: #2b4250;
-  }
-
-  /* GitHub's own colours, from its design system (Primer), and its own typeface, Mona Sans. */
-  :root[data-look='github'] {
-    --type: var(--font-mona, 'Mona Sans Variable'), 'Mona Sans Variable', 'Overpass Variable', -apple-system, 'Segoe UI', sans-serif;
-    --heavy: 760; --strong: 660; --tight: 0.75; --sit: 0em; --figures: normal; --round: 8px; --key: #f6f8fa;
-    --sky: #ffffff; --card: #eff2f5; --lift: #ffffff; --text: #1f2328; --soft: #59636e; --line: #d1d9e0;
-    --signal: #1f883d; --on-signal: #ffffff; --signal-ink: #0969da; --mark: #fd8c73;
-    --clay: #bc4c00; --clay-text: #bc4c00; --clay-deep: #bc4c00; --up: #1a7f37; --down: #d1242f;
-    --heat-0: #eff2f5; --heat-1: #fecfaa; --heat-2: #f68c41; --heat-3: #b8500f; --heat-4: #70300f;
-    --stage: #f6f8fa; --on-stage: #1f2328; --stage-line: #d1d9e0; --turn: #1a7f37;
-    --on-field: #59636e; --field-line: #d1d9e0;
-    --desk: #eff2f5; --desk-glow: #ffffff; --desk-key: #ffffff; --on-desk: #1f2328; --cover: #3d444d; --cover-end: #1f2328;
-    --leaf-end: #f6f8fa; --on-leaf: #1f2328; --leaf-soft: #59636e; --print: #4ac26b; --print-back: #0969da;
-    --visa: #dafbe1; --visa-end: #aceebb; --on-visa: #1f2328; --week: #116329; --stamp: #1a7f37; --stamp-clay: #bc4c00;
-    --shade: rgb(31 35 40 / 0.45); --fold: rgb(31 35 40 / 0.14);
-  }
-  :root[data-look='github']:is([data-theme='night'], [data-theme='dark']) {
-    --key: #212830; --sky: #0d1117; --card: #212830; --lift: #151b23; --text: #f0f6fc; --soft: #9198a1; --line: #3d444d;
+    --sky: #0d1117; --card: #212830; --lift: #151b23; --key: #212830; --text: #f0f6fc; --soft: #9198a1; --line: #3d444d;
     --signal: #238636; --signal-ink: #4493f8; --mark: #f78166;
     --clay: #db6d28; --clay-text: #db6d28; --clay-deep: #9b4215; --up: #3fb950; --down: #f85149;
     --heat-0: #212830; --heat-1: #632f0d; --heat-2: #984b10; --heat-3: #ed8326; --heat-4: #fac68f;
-    --stage: #0d1117; --on-stage: #f0f6fc; --stage-line: #3d444d; --turn: #3fb950;
-    --field: #151b23; --on-field: #9198a1; --field-line: #3d444d;
-    --desk: #010409; --desk-glow: #212830; --desk-key: #212830; --on-desk: #f0f6fc; --cover: #3d444d; --cover-end: #212830;
+    --stage: #0d1117; --on-stage: #f0f6fc; --stage-line: #3d444d; --turn: #3fb950; --field: #151b23; --on-field: #9198a1; --field-line: #3d444d;
+    --desk: #010409; --desk-glow: #212830; --desk-key: #212830; --on-desk: #f0f6fc; --cover-end: #212830;
     --leaf: #151b23; --leaf-end: #0d1117; --on-leaf: #f0f6fc; --leaf-soft: #9198a1; --print: #196c2e; --print-back: #1f6feb;
     --visa: #04260f; --visa-end: #0f5323; --on-visa: #f0f6fc; --week: #56d364; --stamp: #7ee787; --stamp-clay: #ffa657;
     --shade: #000000; --fold: rgb(0 0 0 / 0.45); --shine: rgb(255 255 255 / 0.1);

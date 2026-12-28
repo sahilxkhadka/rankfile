@@ -10,6 +10,11 @@ export function smoothWheel() {
   void import('lenis').then(({ default: Scroller }) => { if (!gone) lenis = new Scroller({ lerp: 0.12, autoRaf: true }); });
   return () => { gone = true; lenis?.destroy(); lenis = undefined; };
 }
-/** Holds the page still behind a dialog. */
-export function holdPage() { lenis?.stop(); return () => lenis?.start(); }
+/** Holds the page still behind a dialog, with its scrollbar in place. */
+export function holdPage() {
+  const block = (e: WheelEvent) => { if (!(e.target as Element).closest('[role="dialog"]')) e.preventDefault(); };
+  lenis?.stop();
+  addEventListener('wheel', block, { passive: false });
+  return () => { lenis?.start(); removeEventListener('wheel', block); };
+}
 export const toTop = () => (lenis ? lenis.scrollTo(0) : scrollTo({ top: 0, behavior: still() ? 'instant' : 'smooth' }));

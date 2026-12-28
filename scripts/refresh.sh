@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Refreshes the rankings in rounds. Each round collects, renders the Markdown and pushes,
 # so a run that is cut short loses one round at most.
-#   GITHUB_TOKEN=... ROUNDS=28 MINUTES=10 ONLY=nepal,india scripts/refresh.sh
+#   GITHUB_TOKEN=... ROUNDS=28 MINUTES=10 ONLY=japan,brazil scripts/refresh.sh
 # With CATCH_UP=true it only runs until no country is older than 20 days.
 set -uo pipefail
 cd "$(dirname "$0")/.."

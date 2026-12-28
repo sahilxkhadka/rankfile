@@ -9,20 +9,25 @@ const plays = {
   lift(root: HTMLElement) {
     if (matchMedia('(min-width: 1181px)').matches) gsap.to(root, { borderBottomLeftRadius: 90, borderBottomRightRadius: 90, scaleX: 0.95, ease: 'none', scrollTrigger: { trigger: root, start: 'top top', end: 'bottom top', scrub: 0.4 } });
   },
-  /** The end of the headline turns through the countries that fit on its line and comes back. Pointing at the headline turns it again. */
+  /** The end of the headline turns through three countries and comes back. Pointing at the headline turns it again, through others. */
   turn(root: HTMLElement) {
-    const edge = root.getBoundingClientRect().right;
     const [rest, ...stops] = gsap.utils.toArray<HTMLElement>('.turn > span', root);
-    const round = [rest, ...stops.filter((stop) => stop.getBoundingClientRect().right <= edge).slice(0, 3), rest];
-    const timeline = gsap.timeline({ delay: 1.7, defaults: { duration: 0.6, ease: 'power3.inOut', stagger: 0.024 } });
-    round.slice(1).forEach((next, i) => {
-      const at = i * 1.55;
-      timeline.to(round[i].children, { yPercent: -125 }, at).set(next, { visibility: 'visible' }, at).set(next.children, { yPercent: 125, stagger: 0 }, at)
-        .to(next.children, { yPercent: 0 }, at + 0.07);
-    });
-    const again = () => { if (!timeline.isActive()) timeline.restart(); };
+    const next = gsap.utils.wrap(gsap.utils.shuffle(stops));
+    let turned = 0, timeline: gsap.core.Timeline | undefined;
+    const go = (delay = 0) => {
+      if (timeline && timeline.progress() < 1) return;
+      timeline = gsap.timeline({ delay, defaults: { duration: 0.6, ease: 'power3.inOut', stagger: 0.024 } });
+      [rest, next(turned++), next(turned++), next(turned++), rest].forEach((word, i, round) => {
+        if (!i) return;
+        const at = (i - 1) * 1.55;
+        timeline!.to(round[i - 1].children, { yPercent: -125 }, at).set(word, { visibility: 'visible' }, at).set(word.children, { yPercent: 125, stagger: 0 }, at)
+          .to(word.children, { yPercent: 0 }, at + 0.07);
+      });
+    };
+    const again = () => go();
+    go(1.7);
     root.addEventListener('pointerenter', again);
-    return () => root.removeEventListener('pointerenter', again);
+    return () => { root.removeEventListener('pointerenter', again); timeline?.kill(); };
   },
   /** The contribution graph fills up week by week. */
   commit(root: HTMLElement) {
