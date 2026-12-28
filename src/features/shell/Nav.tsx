@@ -22,7 +22,7 @@ const MAIN = [...PLACES, { to: '/how', label: 'How it works' }];
 export function Nav() {
   const path = usePath();
   // A country is a ranking and a developer is reached through one, so Rankings stays lit there.
-  const lit = (to: string) => path === to || (to === '/rankings' && /^\/(country|dev)\//.test(path));
+  const lit = (to: string) => path === to || (to === '/rankings' && /^\/(country|dev)(\/|$)/.test(path));
   const state = (to: string) => ({ className: lit(to) ? 'active' : undefined, 'aria-current': path === to ? ('page' as const) : undefined });
   return (
     <>

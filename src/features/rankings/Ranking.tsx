@@ -53,7 +53,7 @@ export function Ranking({ filters, lens, ranked, shown, coming, busy, file, stra
       <div className="toolbar"><LensTabs value={tabOf(filters.lens)} onChange={rank} /></div>
       <div className="lens-note">
         <p>{LENS_NOTES[filters.lens.key]}</p>
-        <Cuts lens={lens} ranked={partial || busy ? [] : ranked} />
+        <Cuts lens={lens} ranked={partial || busy ? undefined : ranked} />
         {tabOf(filters.lens) === 'contributions' && <Segments label="Which contributions" value={filters.lens.key} onChange={rank} options={[{ key: 'contributions', label: 'Public' }, { key: 'total', label: 'Total' }]} />}
       </div>
       <div className="filters">
