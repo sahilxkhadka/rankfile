@@ -5,9 +5,9 @@ on:
     inputs:
       minutes:
         description: How long it may take
-        default: '80'
-      people:
-        description: How many people to ask about. Empty for the number in config/settings.json
+        default: '110'
+      most:
+        description: How many projects to look at. Empty for all
         default: ''
   schedule:
     - cron: '17 2 2 * *'
@@ -20,7 +20,7 @@ concurrency:
 jobs:
   projects:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v5
         with:
@@ -31,12 +31,12 @@ jobs:
       - name: Collect and commit
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          MINUTES: ${{ inputs.minutes || '80' }}
-          PEOPLE: ${{ inputs.people }}
+          MINUTES: ${{ inputs.minutes || '110' }}
+          MOST: ${{ inputs.most }}
         run: |
           git config user.name 'Sahil Khadka'
           git config user.email '85069355+sahilxkhadka@users.noreply.github.com'
-          node scripts/projects.mjs --minutes "$MINUTES" ${PEOPLE:+--people "$PEOPLE"}
+          node scripts/projects.mjs --minutes "$MINUTES" ${MOST:+--most "$MOST"}
           git add data/projects.json
           git diff --cached --quiet && exit 0
           git commit -qm "data: refresh projects $(date -u +%F)"

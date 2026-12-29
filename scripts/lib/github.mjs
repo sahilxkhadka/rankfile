@@ -56,6 +56,21 @@ export class GitHub {
     }
   }
 
+  /** One address of the REST API: its status, and what came back. Anything gone or broken is null. */
+  async rest(path) {
+    for (let attempt = 1; ; attempt++) {
+      const response = await fetch(`${API}${path}`, { headers: this.headers, signal: AbortSignal.timeout(30_000) }).catch(() => null);
+      if (response?.status === 401) throw new Error('GitHub rejected the token (401).');
+      if (response?.status === 429 || (response?.status === 403 && (response.headers.get('retry-after') || response.headers.get('x-ratelimit-remaining') === '0'))) {
+        await this.waitForLimit(response, path.split('?')[0]);
+        continue;
+      }
+      if (response && response.status < 500) return { status: response.status, data: response.ok ? await response.json().catch(() => null) : null };
+      if (attempt >= 3) return { status: response?.status ?? 0, data: null };
+      await this.pause(2000 * attempt);
+    }
+  }
+
   async countCommits(q) {
     for (let attempt = 1; ; attempt++) {
       const response = await fetch(`${API}/search/commits?per_page=1&q=${encodeURIComponent(q)}`, {

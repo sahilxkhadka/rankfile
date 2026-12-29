@@ -1,0 +1,40 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { SEARCHES, active, owned, wanted, workers } from '../scripts/lib/projects.mjs';
+
+const week = (date, c) => ({ w: Date.parse(date) / 1000, c });
+
+test('only ranked people count, with their commits since the given day, most first', () => {
+  const ranked = new Map([['ada', 'Ada'], ['linus', 'linus'], ['old', 'old']]);
+  const crew = workers([
+    { author: { login: 'linus' }, weeks: [week('2026-01-04', 2), week('2024-01-07', 900)] },
+    { author: { login: 'ada' }, weeks: [week('2026-01-04', 5), week('2026-02-01', 1)] },
+    { author: { login: 'old' }, weeks: [week('2024-01-07', 40)] },
+    { author: { login: 'renovate[bot]' }, weeks: [week('2026-01-04', 70)] },
+    { author: null, weeks: [week('2026-01-04', 3)] },
+  ], Date.parse('2025-12-29'), ranked);
+  assert.deepEqual(crew, [['Ada', 6], ['linus', 2]]);
+});
+
+test('a project needs several ranked people or many stars', () => {
+  const all = [{ name: 'a/two', stars: 60, hands: 2 }, { name: 'a/alone', stars: 60, hands: 1 }, { name: 'a/loved', stars: 900, hands: 1 }, { name: 'a/crowd', stars: 70, hands: 9 }];
+  const names = (most) => wanted(all, { together: 50, alone: 800, most }).map(({ name }) => name);
+  assert.deepEqual(names(10), ['a/crowd', 'a/two', 'a/loved']);
+  assert.deepEqual(names(1), ['a/crowd']);
+});
+
+test('archived, forked, unlicensed, sleeping and list repositories are left out', () => {
+  const good = { nameWithOwner: 'vitejs/vite', licenseInfo: { spdxId: 'MIT' }, primaryLanguage: { name: 'TypeScript' }, defaultBranchRef: { target: { history: { totalCount: 900 } } } };
+  assert.ok(active(good));
+  assert.ok(active({ ...good, defaultBranchRef: undefined }), 'too big to count still counts');
+  assert.ok(active({ ...good, nameWithOwner: 'awesomeWM/awful-widgets' }));
+  for (const change of [{ isArchived: true }, { isFork: true }, { licenseInfo: null }, { primaryLanguage: null }, { nameWithOwner: 'sindresorhus/awesome' }, { nameWithOwner: 'a/awesome-python' }, { defaultBranchRef: { target: { history: { totalCount: 3 } } } }]) assert.ok(!active({ ...good, ...change }), JSON.stringify(change));
+});
+
+test('people bring their own best-known project', () => {
+  assert.deepEqual(owned([{ login: 'a', topRepo: { name: 'x', stars: 900 } }, { login: 'b', topRepo: null }, { login: 'c', topRepo: { name: 'y', stars: 5000 } }, { login: 'd', topRepo: { name: 'z', stars: 5 } }], 800), ['c/y', 'a/x']);
+});
+
+test('searches only ask for projects that changed lately', () => {
+  for (const q of SEARCHES(new Date('2026-12-29'))) assert.match(q, /pushed:>2026-10-30/);
+});

@@ -1,95 +1,97 @@
 #!/usr/bin/env node
 // Finds the open source projects that ranked developers worked on in the past year, and writes data/projects.json.
-//   GITHUB_TOKEN=... node scripts/projects.mjs --minutes 80 [--people 200]
+//   GITHUB_TOKEN=... node scripts/projects.mjs --minutes 110 [--most 200]
+// Asking people what they worked on takes GitHub two seconds each. Asking projects who worked on them is a hundred times faster.
 import { GitHub, OutOfTime } from './lib/github.mjs';
-import { gather, wanted } from './lib/projects.mjs';
+import { SEARCHES, active, owned, wanted, workers } from './lib/projects.mjs';
 import { loadAll, loadProjects, saveProjects, settings, uniqueUsers } from './lib/store.mjs';
 
 const args = Object.fromEntries(process.argv.slice(2).join(' ').split('--').filter(Boolean).map((a) => a.trim().split(/[ =]/)));
 const start = Date.now();
-const minutes = Number(args.minutes ?? 80);
-const github = new GitHub(process.env.GITHUB_TOKEN, start + minutes * 60_000);
-// Asking about people stops here, so that there is always time left to look the projects up.
-const enough = start + minutes * 60_000 * 0.7;
+const github = new GitHub(process.env.GITHUB_TOKEN, start + Number(args.minutes ?? 110) * 60_000);
+const took = () => `after ${Math.round((Date.now() - start) / 60_000)} minutes`;
+const outOfTime = (error) => { if (!(error instanceof OutOfTime)) throw error; console.log(`Time budget spent ${took()}.`); };
 
-const WORK = `contributionsCollection { commitContributionsByRepository(maxRepositories: 10) {
-  contributions { totalCount }
-  repository { nameWithOwner stargazerCount isFork isPrivate isArchived licenseInfo { spdxId } }
-} }`;
-
-/** Splits a list into groups, answers two groups at a time, and goes in single steps where a group is too much for GitHub. */
-async function each(list, size, ask, done, goOn = () => true) {
-  const groups = Array.from({ length: Math.ceil(list.length / size) }, (_, i) => list.slice(i * size, (i + 1) * size));
-  let failures = 0;
-  const work = async () => {
-    for (let group = groups.shift(); group && goOn(); group = groups.shift()) {
-      try {
-        done(group, await ask(group));
-        failures = 0;
-      } catch (error) {
-        if (error instanceof OutOfTime || /401/.test(error.message)) throw error;
-        if (group.length > 1) groups.unshift(...group.map((one) => [one]));
-        else if (++failures > 25) throw new Error(`Too many failures in a row, stopping: ${error.message}`);
-        else console.log(`Skipped ${JSON.stringify(group[0])}: ${error.message.slice(0, 160)}`);
-      }
-    }
-  };
-  const failed = (await Promise.allSettled([work(), work()])).filter((r) => r.status === 'rejected').map((r) => r.reason);
+/** Runs a job for everything in a list, a few at a time. */
+async function each(list, atOnce, job) {
+  const left = [...list];
+  const work = async () => { while (left.length) await job(left.shift()); };
+  const failed = (await Promise.allSettled(Array.from({ length: atOnce }, work))).filter((r) => r.status === 'rejected').map((r) => r.reason);
   if (failed.length) throw failed.find((reason) => !(reason instanceof OutOfTime)) ?? failed[0];
 }
+const groups = (list, size) => Array.from({ length: Math.ceil(list.length / size) }, (_, i) => list.slice(i * size, (i + 1) * size));
 
-/** The best of every country first, then everyone else by score, so that no part of the world waits for another. */
-function inOrder() {
-  const all = loadAll();
-  const people = uniqueUsers(all).sort((a, b) => b.score - a.score);
-  const first = new Set(all.flatMap((c) => c.users.slice(0, 40).map((u) => u.login)));
-  return [...people.filter((u) => first.has(u.login)), ...people.filter((u) => !first.has(u.login))].slice(0, Number(args.people ?? settings.projectPeople)).map((u) => u.login);
+// 1. Where to look: the best-known project of every ranked person, and what GitHub's search finds.
+const people = uniqueUsers(loadAll());
+const names = new Map(owned(people, settings.projects.alone).map((name) => [name.toLowerCase(), name]));
+for (const q of SEARCHES(new Date(start))) {
+  for (let page = 1; page <= 10; page++) {
+    const { data } = await github.rest(`/search/repositories?q=${encodeURIComponent(q)}&sort=stars&per_page=100&page=${page}`);
+    for (const { full_name } of data?.items ?? []) if (!names.has(full_name.toLowerCase())) names.set(full_name.toLowerCase(), full_name);
+    await github.pause(2200); // GitHub allows 30 searches a minute.
+    if ((data?.items.length ?? 0) < 100) break;
+  }
 }
+const candidates = [...names.values()].slice(0, Number(args.most ?? Infinity));
+console.log(`${candidates.length} projects to look up ${took()}`);
 
-const people = inOrder();
-const answers = new Map();
-await each(people, 10,
-  (logins) => github.graphql(`{ ${logins.map((login, i) => `u${i}: user(login: ${JSON.stringify(login)}) { ${WORK} }`).join('\n')} }`, {}, { partial: true }),
-  (logins, data) => logins.forEach((login, i) => { const found = data[`u${i}`]; if (found) answers.set(login, found.contributionsCollection.commitContributionsByRepository); }),
-  () => Date.now() < enough,
-).catch((error) => { if (!(error instanceof OutOfTime)) throw error; });
-console.log(`Asked about ${answers.size} of ${people.length} people in ${Math.round((Date.now() - start) / 60_000)} minutes`);
-
-const found = wanted(gather(answers), settings.projects);
-console.log(`${found.length} projects to look up`);
-
+// 2. What each of them is, and which are alive.
 const since = new Date(start - 365 * 86400_000).toISOString();
 const labels = (list) => `issues(states: OPEN, labels: ${JSON.stringify(list)}) { totalCount }`;
-const ABOUT = (history) => `nameWithOwner description homepageUrl stargazerCount forkCount pushedAt createdAt isArchived
-  licenseInfo { spdxId name } primaryLanguage { name color }
-  owner { __typename login avatarUrl ... on User { databaseId } ... on Organization { databaseId } }
+const ABOUT = (history) => `nameWithOwner description homepageUrl stargazerCount forkCount pushedAt createdAt isArchived isFork
+  licenseInfo { spdxId } primaryLanguage { name }
+  owner { __typename ... on User { databaseId } ... on Organization { databaseId } }
   repositoryTopics(first: 6) { nodes { topic { name } } }
-  starter: ${labels(['good first issue', 'good-first-issue', 'Good First Issue', 'Good first issue', 'beginner friendly', 'E-easy'])}
-  help: ${labels(['help wanted', 'help-wanted', 'Help Wanted', 'Help wanted', 'PR welcome', 'contributions welcome'])}
+  starter: ${labels(['good first issue', 'good-first-issue', 'beginner friendly', 'E-easy'])}
+  help: ${labels(['help wanted', 'help-wanted', 'PR welcome', 'contributions welcome'])}
   fundingLinks { platform url }
   ${history ? 'defaultBranchRef { target { ... on Commit { history(since: $since) { totalCount } } } }' : ''}`;
-const projects = [];
-const lookUp = async (names, history) => github.graphql(`query${history ? '($since: GitTimestamp!)' : ''} { ${names.map(({ name }, i) => {
+const ask = (group, history) => github.graphql(`query${history ? '($since: GitTimestamp!)' : ''} { ${group.map((name, i) => {
   const [owner, repo] = name.split('/');
   return `r${i}: repository(owner: ${JSON.stringify(owner)}, name: ${JSON.stringify(repo)}) { ${ABOUT(history)} }`;
 }).join('\n')} }`, history ? { since } : {}, { partial: true });
-await each(found, 10,
-  // Counting a year of commits is too slow in a few giant repositories. Those go without.
-  async (group) => { try { return await lookUp(group, true); } catch (error) { if (group.length > 1 || error instanceof OutOfTime) throw error; return lookUp(group, false); } },
-  (group, data) => group.forEach((project, i) => {
-    const r = data[`r${i}`];
-    if (!r || r.isArchived) return;
-    projects.push({
-      name: r.nameWithOwner, owner: r.owner.databaseId, by: r.owner.__typename === 'Organization' ? 'team' : 'person',
-      description: r.description ?? '', homepage: r.homepageUrl || undefined,
-      stars: r.stargazerCount, forks: r.forkCount, language: r.primaryLanguage?.name ?? null, license: r.licenseInfo?.spdxId ?? project.license,
-      topics: r.repositoryTopics.nodes.map((node) => node.topic.name), since: Number(r.createdAt.slice(0, 4)), pushedAt: r.pushedAt.slice(0, 10),
-      starter: r.starter.totalCount, help: r.help.totalCount, commits: r.defaultBranchRef?.target?.history?.totalCount ?? null,
-      funding: r.fundingLinks.map(({ platform, url }) => [platform, url]),
-      hands: project.people.length, people: project.people.slice(0, 60),
-    });
-  }),
-).catch((error) => { if (!(error instanceof OutOfTime)) throw error; console.log('Time budget spent.'); });
+/** A group at once, then one by one if that is too much for GitHub. Counting a year of commits is too slow in a few giant ones, which go without. */
+async function lookUp(group) {
+  try { return await ask(group, true); } catch (error) {
+    if (error instanceof OutOfTime || /401/.test(error.message)) throw error;
+    if (group.length === 1) return ask(group, false).catch((again) => { if (again instanceof OutOfTime) throw again; console.log(`Skipped ${group[0]}: ${again.message.slice(0, 120)}`); return {}; });
+    const alone = [];
+    for (const name of group) alone.push(Object.values(await lookUp([name]))[0]);
+    return Object.fromEntries(alone.map((r, i) => [`r${i}`, r]));
+  }
+}
+const found = new Map();
+await each(groups(candidates, 10), 2, async (group) => { for (const r of Object.values(await lookUp(group))) if (r && active(r)) found.set(r.nameWithOwner, r); }).catch(outOfTime);
+console.log(`${found.size} of them are open source and alive ${took()}`);
 
-saveProjects({ updatedAt: new Date().toISOString(), asked: answers.size, projects }, loadProjects());
-console.log(`${projects.length} projects saved in ${Math.round((Date.now() - start) / 60_000)} minutes`);
+// 3. Who worked on them. GitHub counts this on the first request and has it ready some seconds later, so everyone is asked in rounds.
+const ranked = new Map(people.map((u) => [u.login.toLowerCase(), u.login]));
+const crews = new Map();
+let waiting = [...found.values()].sort((a, b) => b.stargazerCount - a.stargazerCount).map((r) => r.nameWithOwner);
+try {
+  for (let round = 1; round <= 6 && waiting.length; round++) {
+    const next = [], began = Date.now();
+    await each(waiting, 5, async (name) => {
+      const { status, data } = await github.rest(`/repos/${name}/stats/contributors`);
+      if (status === 202) next.push(name); else if (Array.isArray(data)) crews.set(name, workers(data, Date.parse(since), ranked));
+    });
+    console.log(`Round ${round}: ${next.length} of ${waiting.length} not ready ${took()}`);
+    waiting = next;
+    if (waiting.length) await github.pause(Math.max(0, 25_000 - (Date.now() - began)));
+  }
+} catch (error) { outOfTime(error); }
+
+const projects = wanted([...crews].filter(([, crew]) => crew.length).map(([name, crew]) => {
+  const r = found.get(name);
+  return {
+    name: r.nameWithOwner, owner: r.owner.databaseId, by: r.owner.__typename === 'Organization' ? 'team' : 'person',
+    description: r.description ?? '', homepage: r.homepageUrl || undefined,
+    stars: r.stargazerCount, forks: r.forkCount, language: r.primaryLanguage?.name ?? null, license: r.licenseInfo.spdxId,
+    topics: r.repositoryTopics.nodes.map((node) => node.topic.name), since: Number(r.createdAt.slice(0, 4)), pushedAt: r.pushedAt.slice(0, 10),
+    starter: r.starter.totalCount, help: r.help.totalCount, commits: r.defaultBranchRef?.target?.history?.totalCount ?? null,
+    funding: r.fundingLinks.map(({ platform, url }) => [platform, url]),
+    hands: crew.length, people: crew.slice(0, 100),
+  };
+}), settings.projects);
+saveProjects({ updatedAt: new Date().toISOString(), asked: crews.size, projects }, loadProjects());
+console.log(`${projects.length} projects saved ${took()}`);
