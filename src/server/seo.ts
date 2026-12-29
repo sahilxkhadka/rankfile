@@ -20,7 +20,7 @@ export function describe({ title, description, path, face, picture, text }: Page
   const image = face ? { url: face, width: 400, height: 400 } : { url: at(picture ? `/preview/${picture}.png` : '/preview.jpg'), width: 1200, height: 630, alt: picture ? title : 'Rankfile: where do you rank on GitHub?' };
   return {
     title, description,
-    alternates: { canonical: at(path), types: text ? { 'text/markdown': at(text) } : undefined },
+    alternates: { canonical: at(path), types: { 'application/rss+xml': at('/feed.xml'), ...(text && { 'text/markdown': at(text) }) } },
     openGraph: { type: 'website', siteName: 'Rankfile', title, description, url: at(path), images: [image] },
     twitter: { card: face ? 'summary' : 'summary_large_image' },
   };

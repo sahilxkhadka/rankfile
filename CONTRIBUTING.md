@@ -18,6 +18,7 @@ npm run build      # every page as a plain file, in out/
 | `scripts/collect.mjs` | Reads GitHub and writes `data/countries` |
 | `scripts/lib/metrics.mjs` | The score, streaks and rankings, shared with the website |
 | `scripts/render.mjs` | Writes `rankings/` and the tables in the README |
+| `guides/` | The articles on the website, a Markdown file each |
 | `src/app/` | The website's addresses ([Next.js](https://nextjs.org) App Router). Each page picks its data and features and does little else |
 | `src/server/` | Reads `data/` at build time. Nothing here reaches the browser |
 | `src/features/` | One folder per part of the site: home, rankings, profile, compare, search and the shell around them |
@@ -51,6 +52,20 @@ npm run render
 ```
 
 A token without any scopes is enough.
+
+## Writing a guide
+
+Add a Markdown file to `guides/`. Its name is its address, and the block at the top holds:
+
+| Line | What it is |
+|:--|:--|
+| `title` | The question people would type, and the page's heading |
+| `short` | Its name in lists |
+| `description` | One or two sentences for lists and search results |
+| `kind` | The group it belongs to, from `KINDS` in `src/server/guides.ts` |
+| `published` | The date, as `2026-12-29` |
+
+Answer the question in the first paragraph, and link to where you checked a claim. Don't type a number from our data: `{{name}}` puts in one from `src/server/facts.ts`, so it stays right after every refresh. The list, sitemap, feed, link preview and plain-text version follow by themselves.
 
 ## Adding a ranking
 

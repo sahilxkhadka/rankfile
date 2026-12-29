@@ -47,7 +47,7 @@ export default function Home() {
         <Leaders places={places} world={world.slice(0, 10).map(({ login, id, country, score, late }) => ({ login, id, country, score, late }))} />
       </Scene>
       <Scene play="commit" className="band coders">
-        <h2 className="lead">Who codes with Claude?{'\u00a0'}<Info label="How to read this graph">Each square is one of the world's top developers, darker the more of their commits this year name Claude as co-author. The count leaves out anyone not checked yet. <Link href="/how#claude">How we count</Link></Info></h2>
+        <h2 className="lead">Who codes with Claude?{'\u00a0'}<Info label="How to read this graph">Each square is one of the world's top developers, darker the more of their commits this year name Claude as co-author. The count leaves out anyone not checked yet. <Link href="/guides/ai-coding-top-developers/">What we found</Link></Info></h2>
         <Graph squares={world.map(square)}>
           <Count top={world} className="only-wide" />
           <Count top={world.slice(0, SQUARES.narrow)} className="only-narrow" />

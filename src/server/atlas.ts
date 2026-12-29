@@ -138,8 +138,11 @@ export function topicPage(slug: string, name: string) {
   return { topic: found, country: { slug, name: c.name, iso: c.iso }, people: rowsOf(slug).filter((u) => (found.kind === 'city' ? livesIn(u.location, found.name) : u.language === found.name)) };
 }
 
+/** Everyone with everything known about them, best first. */
+export const everybody = once(() => rankBy(people(), OVERALL));
+export const countryFacts = once(() => [...stored().values()].map(({ slug, name, entryFollowers, users }) => ({ slug, name, entryFollowers, language: languagesOf(users)[0]?.[0] })));
 /** Everyone, for facts about the world. */
-export const worldPeople = once(() => rankBy(people(), OVERALL).map((u) => slim(u)));
+export const worldPeople = once(() => everybody().map((u) => slim(u)));
 
 /** What a country's README badges say. */
 export function badges(slug: string): Badges {

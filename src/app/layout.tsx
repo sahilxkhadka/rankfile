@@ -20,6 +20,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   title: { template: '%s | Rankfile', default: 'Rankfile' },
   applicationName: 'Rankfile',
+  alternates: { types: { 'application/rss+xml': `${process.env.BASE_PATH}/feed.xml` } },
   manifest: `${process.env.BASE_PATH}/manifest.webmanifest`,
   appleWebApp: { capable: true, title: 'Rankfile' },
 };

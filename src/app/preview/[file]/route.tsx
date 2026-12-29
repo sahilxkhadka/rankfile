@@ -6,11 +6,12 @@ import { SITE } from '@/lib/site';
 import { inside, num } from '@/lib/format';
 import { countries, rowsOf, worldBoard } from '@/server/atlas';
 import { asOf } from '@/server/brief';
+import { KINDS, guides } from '@/server/guides';
 
 // The picture shown when a ranking's link is shared. Only what is drawn here goes in, so a build downloads nothing.
 export const dynamic = 'force-static';
 export const dynamicParams = false;
-export const generateStaticParams = () => ['world', ...countries().map(({ slug }) => slug)].map((name) => ({ file: `${name}.png` }));
+export const generateStaticParams = () => ['world', 'guides', ...guides().map(({ slug }) => `guide-${slug}`), ...countries().map(({ slug }) => slug)].map((name) => ({ file: `${name}.png` }));
 
 const file = (...path: string[]) => readFileSync(join(process.cwd(), ...path));
 const TYPE = ([500, 800] as const).map((weight) => ({ name: 'Mona Sans', weight, style: 'normal' as const, data: file('src', 'assets', 'type', `mona-sans-${weight}.ttf`) }));
@@ -25,8 +26,21 @@ const Podium = ({ size }: { size: number }) => (
   </svg>
 );
 
+/** A guide's picture is its title. */
+const cover = (title: string, about: string) => new ImageResponse(
+  <div style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', padding: 72, background: '#0d1117', color: '#f0f6fc', fontFamily: 'Mona Sans', fontWeight: 500 }}>
+    <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontSize: 32, fontWeight: 800 }}><Podium size={52} />Rankfile</div>
+    <div style={{ display: 'flex', maxWidth: 980, fontSize: title.length > 60 ? 62 : 76, fontWeight: 800, lineHeight: 1.04, letterSpacing: '-0.035em' }}>{title}</div>
+    <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 25, color: '#9198a1' }}><span>{about}</span><span>{SITE.replace('https://', '')}</span></div>
+  </div>,
+  { width: 1200, height: 630, fonts: TYPE },
+);
+
 export async function GET(_: Request, { params }: { params: Promise<{ file: string }> }) {
   const slug = (await params).file.replace('.png', '');
+  if (slug === 'guides') return cover('GitHub profiles, badges, AI tools and what the numbers say', 'Guides');
+  const guide = slug.startsWith('guide-') && guides().find((entry) => `guide-${entry.slug}` === slug);
+  if (guide) return cover(guide.title, KINDS[guide.kind]);
   const country = countries().find((entry) => entry.slug === slug);
   const name = country?.name ?? 'the world';
   const top = (country ? rowsOf(slug) : worldBoard('score', 5)).slice(0, 5);

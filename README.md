@@ -18,12 +18,14 @@ GitHub developers in 150 countries, ranked by how they work.
 Most GitHub rankings sort by one number, and automated commits win. Rankfile looks at steady days, code review and teamwork, and shows how much of someone's public work is co-authored with Claude.
 
 - **Four rankings on the website**: overall, contributions (public or total), commits with Claude, and followers. The lists in this repository add streak, rising and code reviews.
-- **Country and city rankings**: up to 250 developers per country, all readable right here as Markdown. On the website, narrow them down by language or city.
+- **Country, city and language rankings**: up to 250 developers per country, all readable right here as Markdown. On the website, search inside any ranking or narrow it down by language or city.
 - **Anyone can join**: add your username to [`config/guests.json`](config/guests.json), no following needed.
 - **Passports**: a page per developer, with their ranks, their year and where their score comes from. Comes with a picture to share and a README badge.
 - **Who codes with Claude**: a contribution graph of the world's top developers, a square each, darker the more they commit with Claude.
 - **Compare**: any two developers, side by side.
 - **A website that's quick to browse**: search for anyone, or see the top ten of the world or of any country, right on the home page.
+- **[Guides](https://rankfile.wanderpx.com/guides/)**: badges, missing contributions, profile READMEs, working with AI, and what the numbers say. Their figures are recalculated with every refresh.
+- **Open data**: every ranking as [JSON and Markdown](https://rankfile.wanderpx.com/guides/ranking-data/), and an [llms.txt](https://rankfile.wanderpx.com/llms.txt) for AI assistants.
 - **Light and dark**, in GitHub's own colours and typeface.
 - **At home on a phone**: bottom sheets, swipes between rankings, the phone's own share menu, and an icon on your home screen if you want one.
 

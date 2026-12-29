@@ -9,3 +9,6 @@
 /lists/*
   Content-Type: text/markdown; charset=utf-8
   X-Robots-Tag: noindex
+/text/*
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
