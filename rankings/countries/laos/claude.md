@@ -1,0 +1,30 @@
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="cover-dark.svg"><img src="cover-light.svg" alt="Laos: the top 250 GitHub developers" width="100%"></picture></p>
+
+<p align="center">
+<a href="README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/score-dark.svg"><img src="../../art/tabs/score-light.svg" alt="Overall"></picture></a>
+<a href="contributions.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/contributions-dark.svg"><img src="../../art/tabs/contributions-light.svg" alt="Contributions"></picture></a>
+<a href="total.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/total-dark.svg"><img src="../../art/tabs/total-light.svg" alt="Total contributions"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/claude-on-dark.svg"><img src="../../art/tabs/claude-on-light.svg" alt="With Claude"></picture>
+<a href="followers.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/followers-dark.svg"><img src="../../art/tabs/followers-light.svg" alt="Followers"></picture></a>
+</p>
+
+<p align="center"><sub><a href="https://rankfile.wanderpx.com/country/laos/">Laos on the website</a> &nbsp;·&nbsp; <a href="../../world/README.md">World rankings</a> &nbsp;·&nbsp; <a href="../../../README.md#countries">All countries</a> &nbsp;·&nbsp; Updated 28 December 2026</sub></p>
+
+Public commits in the past year that name Claude as co-author. We check the highest-ranked people first, so not everyone is counted yet. [How it works](../../../docs/method.md#commits-with-claude) These are the first 100.
+
+<table><tr>
+<td align="center" valign="top" width="33%"><img src="../../art/place-1.svg" width="320" alt="Number 1"><br><br><a href="https://github.com/Dan16ssd"><img src="https://avatars.githubusercontent.com/u/91204027?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Dan16ssd">Dan16ssd</a></b><br><sub>Sinthanavanh Sinsamphanh</sub><br><br><b>201</b><br><sub>commits with Claude</sub><br><br><sub>MakerBox · Vientiane</sub><br><sub><a href="https://github.com/Dan16ssd/deployguard">deployguard</a> ★ 3</sub><br><br></td>
+<td align="center" valign="top" width="33%"><img src="../../art/place-2.svg" width="320" alt="Number 2"><br><br><a href="https://github.com/bobby-sills"><img src="https://avatars.githubusercontent.com/u/76852105?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/bobby-sills">bobby-sills</a></b><br><sub>Bobby Sills</sub><br><br><b>78</b><br><sub>commits with Claude</sub><br><br><sub>Vientiane</sub><br><sub><a href="https://github.com/bobby-sills/read-lao-app">read-lao-app</a> ★ 2</sub><br><br></td>
+<td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/dhecaptain"><img src="https://avatars.githubusercontent.com/u/133240337?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/dhecaptain">dhecaptain</a></b><br><sub>David Wambua</sub><br><br><b>77</b><br><sub>commits with Claude</sub><br><br><sub>PUFFADDERS</sub><br><sub><a href="https://github.com/dhecaptain/dhecaptain">dhecaptain</a> ★ 2</sub><br><br></td>
+</tr></table>
+
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at |
+|:-:|:-:|:--|--:|--:|:--|:--|
+| 4 | <a href="https://github.com/khatthaphone"><img src="https://avatars.githubusercontent.com/u/8247636?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/khatthaphone">khatthaphone</a></b><br><sub>Khatthaphone Sengvilai</sub> | **70** | 89.7% | <a href="https://github.com/khatthaphone/Physix">Physix</a><br><sub>★ 1</sub> | <sub>Vientiane</sub> |
+| 5 | <a href="https://github.com/tyecode"><img src="https://avatars.githubusercontent.com/u/102734704?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tyecode">tyecode</a></b><br><sub>Sengphachanh CHANTHAVONG</sub> | **36** | 5.6% | <a href="https://github.com/tyecode/nonsavang-temple--web-client">nonsavang-temple-…</a><br><sub>★ 1</sub> | <sub>Vientiane Capital</sub> |
+| 6 | <a href="https://github.com/huevangxp"><img src="https://avatars.githubusercontent.com/u/58817289?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/huevangxp">huevangxp</a></b><br><sub>Hue Vang</sub> | **10** | 0.4% | <a href="https://github.com/huevangxp/huevangxp">huevangxp</a><br><sub>★ 1</sub> | Freelancer |
+| 7 | <a href="https://github.com/BounkhongDev"><img src="https://avatars.githubusercontent.com/u/55630182?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BounkhongDev">BounkhongDev</a></b> | **9** | 56.3% | <a href="https://github.com/BounkhongDev/go-generator">go-generator</a><br><sub>★ 3</sub> | AIF Group Laos<br><sub>Vientiane</sub> |
+| 8 | <a href="https://github.com/barluscuda"><img src="https://avatars.githubusercontent.com/u/146638751?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/barluscuda">barluscuda</a></b><br><sub>BarlusCuda</sub> | **8** | 2.8% | <a href="https://github.com/barluscuda/golang-image-guard-shieldgemma-2">golang-image-guar…</a><br><sub>★ 1</sub> |  |
+| 9 | <a href="https://github.com/tibeemts"><img src="https://avatars.githubusercontent.com/u/72777657?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tibeemts">tibeemts</a></b><br><sub>Tibee Bouasavanh</sub> | **3** | 4.6% | <a href="https://github.com/tibeemts/laos_province_district_village">laos&#95;province&#95;dis…</a><br><sub>★ 3</sub> | Multimedia &#38; Technology…<br><sub>Vientiane</sub> |
+| 10 | <a href="https://github.com/iamlex01"><img src="https://avatars.githubusercontent.com/u/159745164?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/iamlex01">iamlex01</a></b><br><sub>Alex Saelao</sub> | **2** | 0.5% |  | <sub>Vientiane</sub> |
+

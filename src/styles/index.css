@@ -1,5 +1,6 @@
 /* Tailwind and shadcn/ui, wearing the site's own colours. The look itself is in the files beside this one, one per feature. */
-@import 'tailwindcss';
+/* Only the site's own code is searched for class names, not the rankings and their pictures. */
+@import 'tailwindcss' source('..');
 @import 'tw-animate-css';
 @import 'shadcn/tailwind.css';
 @import './themes.css';

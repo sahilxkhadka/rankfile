@@ -1,0 +1,28 @@
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="cover-dark.svg"><img src="cover-light.svg" alt="Pakistan: the top 250 GitHub developers" width="100%"></picture></p>
+
+<p align="center">
+<a href="README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/score-dark.svg"><img src="../../art/tabs/score-light.svg" alt="Overall"></picture></a>
+<a href="contributions.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/contributions-dark.svg"><img src="../../art/tabs/contributions-light.svg" alt="Contributions"></picture></a>
+<a href="total.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/total-dark.svg"><img src="../../art/tabs/total-light.svg" alt="Total contributions"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/claude-on-dark.svg"><img src="../../art/tabs/claude-on-light.svg" alt="With Claude"></picture>
+<a href="followers.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/followers-dark.svg"><img src="../../art/tabs/followers-light.svg" alt="Followers"></picture></a>
+</p>
+
+<p align="center"><sub><a href="https://rankfile.wanderpx.com/country/pakistan/">Pakistan on the website</a> &nbsp;·&nbsp; <a href="../../world/README.md">World rankings</a> &nbsp;·&nbsp; <a href="../../../README.md#countries">All countries</a> &nbsp;·&nbsp; Updated 28 December 2026</sub></p>
+
+Public commits in the past year that name Claude as co-author. We check the highest-ranked people first, so not everyone is counted yet. [How it works](../../../docs/method.md#commits-with-claude) These are the first 100.
+
+<table><tr>
+<td align="center" valign="top" width="33%"><img src="../../art/place-1.svg" width="320" alt="Number 1"><br><br><a href="https://github.com/Rubix982"><img src="https://avatars.githubusercontent.com/u/41635766?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Rubix982">Rubix982</a></b><br><sub>Saif Ul Islam</sub><br><br><b>1,870</b><br><sub>commits with Claude</sub><br><br><sub><a href="https://github.com/Veeam-Cloud">Veeam-Cloud</a> · Karachi</sub><br><sub><a href="https://github.com/Rubix982/Free-Educational-Resources">Free-Educational-…</a> ★ 102</sub><br><br></td>
+<td align="center" valign="top" width="33%"><img src="../../art/place-2.svg" width="320" alt="Number 2"><br><br><a href="https://github.com/mashhoodr"><img src="https://avatars.githubusercontent.com/u/890800?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mashhoodr">mashhoodr</a></b><br><sub>Mashhood Rastgar</sub><br><br><b>845</b><br><sub>commits with Claude</sub><br><br><sub><a href="https://github.com/Orenda-Project">Orenda-Project</a> · Karachi</sub><br><sub><a href="https://github.com/mashhoodr/angular2-multicomponent-form">angular2-multicom…</a> ★ 15</sub><br><br></td>
+<td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/osamaayub"><img src="https://avatars.githubusercontent.com/u/77015981?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/osamaayub">osamaayub</a></b><br><sub>Osama Ayub</sub><br><br><b>164</b><br><sub>commits with Claude</sub><br><br><sub>www.github.com&#47;osamaayub · Lahore</sub><br><sub><a href="https://github.com/osamaayub/Project_shareme_social_media">Project&#95;shareme&#95;s…</a> ★ 8</sub><br><br></td>
+</tr></table>
+
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at |
+|:-:|:-:|:--|--:|--:|:--|:--|
+| 4 | <a href="https://github.com/AsharibAli"><img src="https://avatars.githubusercontent.com/u/102221198?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AsharibAli">AsharibAli</a></b><br><sub>Asharib Ali</sub> | **67** | 16.5% | <a href="https://github.com/AsharibAli/100-days-of-code">100-days-of-code</a><br><sub>★ 191</sub> |  |
+| 5 | <a href="https://github.com/AhmadHassan-BTed"><img src="https://avatars.githubusercontent.com/u/123323526?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AhmadHassan-BTed">AhmadHassan-BTed</a></b><br><sub>Ahmad Hassan &#40;B-Ted&#41;</sub> | **46** | 1.9% | <a href="https://github.com/AhmadHassan-BTed/Turnitout-Humanizer">Turnitout-Humaniz…</a><br><sub>★ 13k</sub> | <sub>Islamabad</sub> |
+| 6 | <a href="https://github.com/evildevill"><img src="https://avatars.githubusercontent.com/u/66058079?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/evildevill">evildevill</a></b><br><sub>Waseem Akram</sub> | **15** | 4.3% | <a href="https://github.com/evildevill/instahack">instahack</a><br><sub>★ 2k</sub> | Researcher, Pentest, Dev |
+| 7 | <a href="https://github.com/ammarahm-ed"><img src="https://avatars.githubusercontent.com/u/40239442?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ammarahm-ed">ammarahm-ed</a></b><br><sub>Ammar Ahmed</sub> | **11** | 0.2% | <a href="https://github.com/ammarahm-ed/react-native-actions-sheet">react-native-acti…</a><br><sub>★ 2.2k</sub> | <a href="https://github.com/streetwriters">streetwriters</a> |
+| 8 | <a href="https://github.com/thecodrr"><img src="https://avatars.githubusercontent.com/u/7473959?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/thecodrr">thecodrr</a></b><br><sub>Abdullah Atta</sub> | **7** | 0.4% | <a href="https://github.com/thecodrr/fdir">fdir</a><br><sub>★ 1.7k</sub> | <a href="https://github.com/streetwriters">streetwriters</a> |
+

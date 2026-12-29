@@ -1,0 +1,29 @@
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="cover-dark.svg"><img src="cover-light.svg" alt="Malta: the top 250 GitHub developers" width="100%"></picture></p>
+
+<p align="center">
+<a href="README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/score-dark.svg"><img src="../../art/tabs/score-light.svg" alt="Overall"></picture></a>
+<a href="contributions.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/contributions-dark.svg"><img src="../../art/tabs/contributions-light.svg" alt="Contributions"></picture></a>
+<a href="total.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/total-dark.svg"><img src="../../art/tabs/total-light.svg" alt="Total contributions"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/claude-on-dark.svg"><img src="../../art/tabs/claude-on-light.svg" alt="With Claude"></picture>
+<a href="followers.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/followers-dark.svg"><img src="../../art/tabs/followers-light.svg" alt="Followers"></picture></a>
+</p>
+
+<p align="center"><sub><a href="https://rankfile.wanderpx.com/country/malta/">Malta on the website</a> &nbsp;·&nbsp; <a href="../../world/README.md">World rankings</a> &nbsp;·&nbsp; <a href="../../../README.md#countries">All countries</a> &nbsp;·&nbsp; Updated 28 December 2026</sub></p>
+
+Public commits in the past year that name Claude as co-author. We check the highest-ranked people first, so not everyone is counted yet. [How it works](../../../docs/method.md#commits-with-claude) These are the first 100.
+
+<table><tr>
+<td align="center" valign="top" width="33%"><img src="../../art/place-1.svg" width="320" alt="Number 1"><br><br><a href="https://github.com/silvandiepen"><img src="https://avatars.githubusercontent.com/u/5363051?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/silvandiepen">silvandiepen</a></b><br><sub>Sil van Diepen</sub><br><br><b>363</b><br><sub>commits with Claude</sub><br><br><sub>Sil van Diepen</sub><br><sub><a href="https://github.com/silvandiepen/icon-components">icon-components</a> ★ 5</sub><br><br></td>
+<td align="center" valign="top" width="33%"><img src="../../art/place-2.svg" width="320" alt="Number 2"><br><br><a href="https://github.com/zammitjames"><img src="https://avatars.githubusercontent.com/u/1213082?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/zammitjames">zammitjames</a></b><br><sub>James Zammit</sub><br><br><b>61</b><br><sub>commits with Claude</sub><br><br><sub>Senior Software Engineer</sub><br><sub><a href="https://github.com/zammitjames/JZStackedView">JZStackedView</a> ★ 204</sub><br><br></td>
+<td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/stephenlautier"><img src="https://avatars.githubusercontent.com/u/3908723?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/stephenlautier">stephenlautier</a></b><br><sub>Stephen Lautier</sub><br><br><b>29</b><br><sub>commits with Claude</sub><br><br><sub><a href="https://github.com/BetssonGroup">BetssonGroup</a></sub><br><sub><a href="https://github.com/stephenlautier/angular-typescript">angular-typescript</a> ★ 11</sub><br><br></td>
+</tr></table>
+
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at |
+|:-:|:-:|:--|--:|--:|:--|:--|
+| 4 | <a href="https://github.com/GODrums"><img src="https://avatars.githubusercontent.com/u/21990230?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/GODrums">GODrums</a></b> | **24** | 8.3% | <a href="https://github.com/GODrums/BetterFloat">BetterFloat</a><br><sub>★ 108</sub> |  |
+| 5 | <a href="https://github.com/novatechflow"><img src="https://avatars.githubusercontent.com/u/1323575?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/novatechflow">novatechflow</a></b><br><sub>Alexander Alten</sub> | **18** | 0.7% | <a href="https://github.com/novatechflow/bacnet-mqtt-gateway">bacnet-mqtt-gatew…</a><br><sub>★ 68</sub> | <a href="https://github.com/scalytics">scalytics</a> |
+| 6 | <a href="https://github.com/JuxhinDB"><img src="https://avatars.githubusercontent.com/u/8005101?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/JuxhinDB">JuxhinDB</a></b><br><sub>Juxhin</sub> | **18** | 23.1% | <a href="https://github.com/JuxhinDB/OOB-Server">OOB-Server</a><br><sub>★ 196</sub> | <a href="https://github.com/haveibeensquatted">haveibeensquatted</a> |
+| 7 | <a href="https://github.com/camilamacedo86"><img src="https://avatars.githubusercontent.com/u/7708031?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/camilamacedo86">camilamacedo86</a></b><br><sub>Camila Macedo</sub> | **14** | 1% | <a href="https://github.com/camilamacedo86/users-api">users-api</a><br><sub>★ 2</sub> |  |
+| 8 | <a href="https://github.com/hofstede-matheus"><img src="https://avatars.githubusercontent.com/u/12226197?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hofstede-matheus">hofstede-matheus</a></b><br><sub>Matheus Hofstede</sub> | **5** | 2.8% | <a href="https://github.com/hofstede-matheus/PubSubAndroidExample">PubSubAndroidExam…</a><br><sub>★ 7</sub> | Senior Software Engineer<br><sub>Sliema</sub> |
+| 9 | <a href="https://github.com/mbj"><img src="https://avatars.githubusercontent.com/u/117966?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mbj">mbj</a></b><br><sub>Markus Schirp</sub> | **1** | 0.1% | <a href="https://github.com/mbj/mutant">mutant</a><br><sub>★ 2.2k</sub> | Schirp DSO LTD |
+

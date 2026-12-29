@@ -1,0 +1,31 @@
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="cover-dark.svg"><img src="cover-light.svg" alt="Singapore: the top 250 GitHub developers" width="100%"></picture></p>
+
+<p align="center">
+<a href="README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/score-dark.svg"><img src="../../art/tabs/score-light.svg" alt="Overall"></picture></a>
+<a href="contributions.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/contributions-dark.svg"><img src="../../art/tabs/contributions-light.svg" alt="Contributions"></picture></a>
+<a href="total.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/total-dark.svg"><img src="../../art/tabs/total-light.svg" alt="Total contributions"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/claude-on-dark.svg"><img src="../../art/tabs/claude-on-light.svg" alt="With Claude"></picture>
+<a href="followers.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/followers-dark.svg"><img src="../../art/tabs/followers-light.svg" alt="Followers"></picture></a>
+</p>
+
+<p align="center"><sub><a href="https://rankfile.wanderpx.com/country/singapore/">Singapore on the website</a> &nbsp;·&nbsp; <a href="../../world/README.md">World rankings</a> &nbsp;·&nbsp; <a href="../../../README.md#countries">All countries</a> &nbsp;·&nbsp; Updated 28 December 2026</sub></p>
+
+Public commits in the past year that name Claude as co-author. We check the highest-ranked people first, so not everyone is counted yet. [How it works](../../../docs/method.md#commits-with-claude) These are the first 100.
+
+<table><tr>
+<td align="center" valign="top" width="33%"><img src="../../art/place-1.svg" width="320" alt="Number 1"><br><br><a href="https://github.com/DIYgod"><img src="https://avatars.githubusercontent.com/u/8266075?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/DIYgod">DIYgod</a></b><br><sub>&nbsp;</sub><br><br><b>5,139</b><br><sub>commits with Claude</sub><br><br><sub>Natural Selection Labs</sub><br><sub><a href="https://github.com/DIYgod/RSSHub">RSSHub</a> ★ 48k</sub><br><br></td>
+<td align="center" valign="top" width="33%"><img src="../../art/place-2.svg" width="320" alt="Number 2"><br><br><a href="https://github.com/justrach"><img src="https://avatars.githubusercontent.com/u/54503978?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/justrach">justrach</a></b><br><sub>Rach</sub><br><br><b>2,385</b><br><sub>commits with Claude</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/justrach/codedb">codedb</a> ★ 1.4k</sub><br><br></td>
+<td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Brooooooklyn"><img src="https://avatars.githubusercontent.com/u/3468483?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Brooooooklyn">Brooooooklyn</a></b><br><sub>LongYinan</sub><br><br><b>2,166</b><br><sub>commits with Claude</sub><br><br><sub>&#64;voidzero-dev &#64;cloudfla…</sub><br><sub><a href="https://github.com/Brooooooklyn/canvas">canvas</a> ★ 2.4k</sub><br><br></td>
+</tr></table>
+
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at |
+|:-:|:-:|:--|--:|--:|:--|:--|
+| 4 | <a href="https://github.com/Vonng"><img src="https://avatars.githubusercontent.com/u/8587410?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Vonng">Vonng</a></b><br><sub>Feng Ruohang</sub> | **2,145** | 11.7% | <a href="https://github.com/Vonng/ddia">ddia</a><br><sub>★ 24k</sub> | <a href="https://github.com/pgsty">pgsty</a> |
+| 5 | <a href="https://github.com/airingursb"><img src="https://avatars.githubusercontent.com/u/10513408?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/airingursb">airingursb</a></b><br><sub>Airing</sub> | **1,453** | 62.6% | <a href="https://github.com/airingursb/bilibili-user">bilibili-user</a><br><sub>★ 3.1k</sub> | ByteDance |
+| 6 | <a href="https://github.com/Boshen"><img src="https://avatars.githubusercontent.com/u/1430279?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Boshen">Boshen</a></b> | **720** | 11.2% | <a href="https://github.com/Boshen/cargo-shear">cargo-shear</a><br><sub>★ 588</sub> | &#64;cloudflare &#64;voidzero-d… |
+| 7 | <a href="https://github.com/hyfdev"><img src="https://avatars.githubusercontent.com/u/49502170?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hyfdev">hyfdev</a></b><br><sub>Yunfei He</sub> | **553** | 22.9% | <a href="https://github.com/hyfdev/vite-on-swc">vite-on-swc</a><br><sub>★ 92</sub> | <a href="https://github.com/voidzero-dev">voidzero-dev</a> |
+| 8 | <a href="https://github.com/CMGS"><img src="https://avatars.githubusercontent.com/u/506216?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/CMGS">CMGS</a></b> | **252** | 2.9% | <a href="https://github.com/CMGS/maria">maria</a><br><sub>★ 44</sub> |  |
+| 9 | <a href="https://github.com/fengmk2"><img src="https://avatars.githubusercontent.com/u/156269?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/fengmk2">fengmk2</a></b><br><sub>MK &#40;fengmk2&#41;</sub> | **196** | 6.9% | <a href="https://github.com/fengmk2/nodeblog">nodeblog</a><br><sub>★ 131</sub> | &#64;cloudflare &#64;voidzero-d… |
+| 10 | <a href="https://github.com/cubxxw"><img src="https://avatars.githubusercontent.com/u/86140903?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/cubxxw">cubxxw</a></b><br><sub>Xinwei Xiong</sub> | **124** | 2.7% | <a href="https://github.com/cubxxw/awesome-cs-cloudnative-blockchain">awesome-cs-cloudn…</a><br><sub>★ 1.4k</sub> |  |
+| 11 | <a href="https://github.com/jellydn"><img src="https://avatars.githubusercontent.com/u/870029?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jellydn">jellydn</a></b><br><sub>Dung Duc Huynh &#40;Kaka&#41;</sub> | **97** | 2.1% | <a href="https://github.com/jellydn/zed-101-setup">zed-101-setup</a><br><sub>★ 1.5k</sub> | <a href="https://github.com/ProductsWay">ProductsWay</a> |
+

@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
-import { mkdirSync, readFileSync, renameSync, writeFileSync, existsSync } from 'node:fs';
-import { dirname, join } from 'node:path';
+import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync } from 'node:fs';
+import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { derive } from './metrics.mjs';
 import { placeFinder } from './places.mjs';
@@ -56,6 +56,15 @@ export function write(path, text) {
   // Write beside the file, then swap, so an interrupted run never leaves half a file.
   writeFileSync(`${full}.tmp`, text);
   renameSync(`${full}.tmp`, full);
+}
+
+/** Makes a folder hold exactly these files. One that is no longer written goes away. */
+export function writeFolder(folder, files) {
+  for (const [path, text] of files) write(`${folder}/${path}`, text);
+  for (const entry of readdirSync(join(ROOT, folder), { recursive: true, withFileTypes: true })) {
+    const path = join(entry.parentPath, entry.name);
+    if (entry.isFile() && !files.has(relative(join(ROOT, folder), path).replaceAll('\\', '/'))) rmSync(path);
+  }
 }
 
 /** Every collected country. */

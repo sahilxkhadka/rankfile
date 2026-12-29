@@ -18,6 +18,8 @@ npm run build      # every page as a plain file, in out/
 | `scripts/collect.mjs` | Reads GitHub and writes `data/countries` |
 | `scripts/lib/metrics.mjs` | The score, streaks and rankings, shared with the website |
 | `scripts/render.mjs` | Writes `rankings/` and the tables in the README |
+| `scripts/lib/drawing.mjs` | Draws the headers, tabs and place marks of those pages. Text is drawn from `letters.json`, because GitHub shows an SVG without web fonts |
+| `docs/flags/` | A round flag for each country, from circle-flags. A new country needs its file here |
 | `guides/` | The articles on the website, a Markdown file each |
 | `src/app/` | The website's addresses ([Next.js](https://nextjs.org) App Router). Each page picks its data and features and does little else |
 | `src/server/` | Reads `data/` at build time. Nothing here reaches the browser |

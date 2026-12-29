@@ -1,0 +1,29 @@
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="cover-dark.svg"><img src="cover-light.svg" alt="Honduras: the top 250 GitHub developers" width="100%"></picture></p>
+
+<p align="center">
+<a href="README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/score-dark.svg"><img src="../../art/tabs/score-light.svg" alt="Overall"></picture></a>
+<a href="contributions.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/contributions-dark.svg"><img src="../../art/tabs/contributions-light.svg" alt="Contributions"></picture></a>
+<a href="total.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/total-dark.svg"><img src="../../art/tabs/total-light.svg" alt="Total contributions"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/claude-on-dark.svg"><img src="../../art/tabs/claude-on-light.svg" alt="With Claude"></picture>
+<a href="followers.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/followers-dark.svg"><img src="../../art/tabs/followers-light.svg" alt="Followers"></picture></a>
+</p>
+
+<p align="center"><sub><a href="https://rankfile.wanderpx.com/country/honduras/">Honduras on the website</a> &nbsp;·&nbsp; <a href="../../world/README.md">World rankings</a> &nbsp;·&nbsp; <a href="../../../README.md#countries">All countries</a> &nbsp;·&nbsp; Updated 28 December 2026</sub></p>
+
+Public commits in the past year that name Claude as co-author. We check the highest-ranked people first, so not everyone is counted yet. [How it works](../../../docs/method.md#commits-with-claude) These are the first 100.
+
+<table><tr>
+<td align="center" valign="top" width="33%"><img src="../../art/place-1.svg" width="320" alt="Number 1"><br><br><a href="https://github.com/MGeovany"><img src="https://avatars.githubusercontent.com/u/37640685?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/MGeovany">MGeovany</a></b><br><sub>Marlon Geovany Castro</sub><br><br><b>342</b><br><sub>commits with Claude</sub><br><br><sub>&#64;savvly &#64;fndrs</sub><br><sub><a href="https://github.com/MGeovany/cei-web-portal">cei-web-portal</a> ★ 11</sub><br><br></td>
+<td align="center" valign="top" width="33%"><img src="../../art/place-2.svg" width="320" alt="Number 2"><br><br><a href="https://github.com/andrepg-dev"><img src="https://avatars.githubusercontent.com/u/89555120?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/andrepg-dev">andrepg-dev</a></b><br><sub>Andre Ponce</sub><br><br><b>70</b><br><sub>commits with Claude</sub><br><br><sub>Madoo</sub><br><sub><a href="https://github.com/andrepg-dev/Cuevana-3">Cuevana-3</a> ★ 11</sub><br><br></td>
+<td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/robertraf"><img src="https://avatars.githubusercontent.com/u/33938510?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/robertraf">robertraf</a></b><br><sub>Roberto Ramírez</sub><br><br><b>59</b><br><sub>commits with Claude</sub><br><br><sub><a href="https://github.com/cashea-bnpl">cashea-bnpl</a> · Tegucigalpa</sub><br><sub><a href="https://github.com/robertraf/rob-agent-workflow">rob-agent-workflow</a> ★ 5</sub><br><br></td>
+</tr></table>
+
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at |
+|:-:|:-:|:--|--:|--:|:--|:--|
+| 4 | <a href="https://github.com/dansiegel"><img src="https://avatars.githubusercontent.com/u/3860573?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dansiegel">dansiegel</a></b><br><sub>Dan Siegel</sub> | **57** | 9.2% | <a href="https://github.com/dansiegel/Mobile.BuildTools">Mobile.BuildTools</a><br><sub>★ 224</sub> | <a href="https://github.com/AvantiPoint">AvantiPoint</a><br><sub>Roatan</sub> |
+| 5 | <a href="https://github.com/cafadev"><img src="https://avatars.githubusercontent.com/u/20230228?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/cafadev">cafadev</a></b><br><sub>Christopher A. Flores</sub> | **37** | 12.8% | <a href="https://github.com/cafadev/priora-trading">priora-trading</a><br><sub>★ 4</sub> | The MoxieHealth Group<br><sub>Tegucigalpa</sub> |
+| 6 | <a href="https://github.com/ajomuch92"><img src="https://avatars.githubusercontent.com/u/32050436?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ajomuch92">ajomuch92</a></b><br><sub>Aarón J. Montes</sub> | **20** | 2.2% | <a href="https://github.com/ajomuch92/ejercicios-c-sharp-40930">ejercicios-c-shar…</a><br><sub>★ 16</sub> | KSS<br><sub>Comayagua</sub> |
+| 7 | <a href="https://github.com/f1lander"><img src="https://avatars.githubusercontent.com/u/5679878?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/f1lander">f1lander</a></b><br><sub>ethdax</sub> | **5** | 3.6% | <a href="https://github.com/f1lander/create-web3-app">create-web3-app</a><br><sub>★ 2</sub> | ens.domains |
+| 8 | <a href="https://github.com/Turupawn"><img src="https://avatars.githubusercontent.com/u/707484?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Turupawn">Turupawn</a></b><br><sub>Ahmed Castro</sub> | **3** | 2% | <a href="https://github.com/Turupawn/EcrecoverInclusionProof">EcrecoverInclusio…</a><br><sub>★ 13</sub> | <sub>San Pedro Sula</sub> |
+| 9 | <a href="https://github.com/gaboelnuevo"><img src="https://avatars.githubusercontent.com/u/6256375?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/gaboelnuevo">gaboelnuevo</a></b><br><sub>Gabriel S. L</sub> | **3** | 2.3% | <a href="https://github.com/gaboelnuevo/mylaunchpad">mylaunchpad</a><br><sub>★ 11</sub> |  |
+
