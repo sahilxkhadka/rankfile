@@ -42,7 +42,7 @@ GitHub shows how many private contributions someone made only if they chose to s
 
 Once a month, the day after the rankings, `scripts/projects.mjs` looks at the best-known project of every ranked person and at what GitHub's search finds: the most starred projects, and those with issues for beginners or helpers. It keeps the ones that have an open source license, had at least 12 commits in the past year, and aren't lists, courses or exercises. Then it asks GitHub who made the commits.
 
-- A project gets a page if several ranked people work on it, or if one does and many people starred it (`config/settings.json`).
+- A project gets a page if several ranked people work on it, which takes three commits in a year, or if one does and many people starred it. There is room for 1,500 (`config/settings.json`).
 - "This year" is the past 52 weeks on the project's main branch. GitHub names a project's hundred biggest contributors of all time, so someone who is new to a very large project can be missing.
 - Wants help counts open issues with a label such as `good first issue` or `help wanted`, in projects that changed in the past two months.
 - Kept by one lists projects where one person wrote at least 70% of the past year's commits.

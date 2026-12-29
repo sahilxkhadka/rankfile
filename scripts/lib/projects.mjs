@@ -33,11 +33,18 @@ export const workers = (contributors, since, ranked) => contributors
   })
   .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
 
-/** The projects that get a page: several ranked people work on them, or one does and many people use them. */
+/** One commit can be a typo in passing. This many mean that someone works on it. */
+const REGULAR = 3;
+/** This many regulars make a project worth a page, whatever its stars. */
+const CROWD = 4;
+/** The projects that get a page: those with the most regulars among the ranked, then the ones with fewer and more stars. A single regular counts only where they do a real part of the work. */
 export const wanted = (projects, { together, alone, most }) => projects
-  .filter(({ stars, hands }) => stars >= (hands > 1 ? together : alone))
-  .sort((a, b) => b.hands - a.hands || b.stars - a.stars)
-  .slice(0, most);
+  .map((p) => ({ p, crew: p.people.filter(([, commits]) => commits >= REGULAR).length }))
+  .filter(({ p, crew }) => (crew > 1 ? p.stars >= together : crew === 1 && p.stars >= alone && (leadOf(p) ?? 100) >= 5))
+  .sort((a, b) => Number(b.crew >= CROWD) - Number(a.crew >= CROWD) || b.p.stars * b.crew ** 2 - a.p.stars * a.crew ** 2)
+  .slice(0, most)
+  .map(({ p }) => p)
+  .sort((a, b) => b.hands - a.hands || b.stars - a.stars);
 
 /** The share of the past year's commits by the person who made most. Unknown where GitHub couldn't count them all. */
 export const leadOf = ({ commits, people }) => (commits ? Math.min(100, Math.round((people[0][1] / commits) * 100)) : undefined);

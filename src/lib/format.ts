@@ -29,4 +29,6 @@ export const headline = ({ user: u, rank, country }: Pick<Profile, 'user' | 'ran
 /** Someone's number in a ranking, as shown in its table. */
 export const show = (lens: Lens, u: Row) => num(lens.value(u));
 
+/** GitHub's commit search leaves some people out altogether, so nobody can tell. */
+export const claudeHidden = (u: Row) => !!u.claude && u.claude.total === 0 && u.commits > 0;
 export const claudeUnclear = (u: Row) => !!u.claude && claudeShare(u) === null;

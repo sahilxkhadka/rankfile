@@ -247,7 +247,7 @@ const TELLS = {
 };
 if (shelf.length) {
   draw('projects', {
-    title: 'Projects', line: `Open source by ranked developers, ${month(gathered)}`, weeks: skyline(shelf.flatMap((p) => p.crew)),
+    title: 'Projects', line: `Open source, ${month(gathered)}`, weeks: skyline(shelf.flatMap((p) => p.crew)),
     facts: [[n(shelf.length), 'projects'], [n(new Set(shelf.flatMap((p) => p.crew.map((u) => u.login))).size), 'developers'], [n(inList(shelf, PROJECT_LISTS[1], gathered).length), 'want help'], [n(inList(shelf, PROJECT_LISTS[2], gathered).length), 'kept by one person']],
   });
   for (const one of PROJECT_LISTS) for (const theme of Object.keys(THEMES)) {

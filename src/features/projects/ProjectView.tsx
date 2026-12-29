@@ -67,7 +67,7 @@ function Crew({ commits, people, hands }: Project) {
   const parts = people.filter((u) => u.commits / total > 0.004);
   return (
     <section className="crew-band band">
-      <h2>{commits && (hands === 1 || lead.commits / total >= 0.5) ? <>{lead.login} wrote {share(lead.commits)} of this year’s commits</> : <>{plural(hands, 'ranked developer')} at work on it</>}{'\u00a0'}<Info label="What is counted">Commits to its main branch in the past year{commits ? `: ${num(commits)} in all` : ''}. Everyone who isn’t in a ranking here, bots included, is under “everyone else”.</Info></h2>
+      <h2>{commits && (hands === 1 || lead.commits / total >= 0.5) ? <>{lead.login} wrote {share(lead.commits)} of this year’s commits</> : <>{plural(hands, 'ranked developer')} worked on it this year</>}{'\u00a0'}<Info label="What is counted">Commits to its main branch in the past year{commits ? `: ${num(commits)} in all` : ''}. Everyone who isn’t in a ranking here, bots included, is under “everyone else”.</Info></h2>
       <Seen className="commits" onPointerLeave={() => setOn(null)}>
         {parts.map((u, i) => (
           <Link key={u.login} href={devPath(u.place.slug, u)} aria-label={`${u.login}, ${plural(u.commits, 'commit')}`} title={`${u.login}: ${share(u.commits)}`} data-on={on === u.login || undefined} style={{ flexGrow: u.commits, '--i': i } as CSSProperties} onPointerEnter={() => setOn(u.login)}>

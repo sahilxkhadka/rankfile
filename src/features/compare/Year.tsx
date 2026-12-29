@@ -23,7 +23,7 @@ export function Year({ a, b, updatedAt }: { a: Row; b: Row; updatedAt: string })
   return (
     <Seen className="together">
       <h2>{busier[0] === busier[1] ? 'Equally busy, week by week' : <>{lead[0]} was busier in {lead[1]} of {count} weeks</>}{'\u00a0'}<Info label="How to read this">Public and shared private contributions in each week. Heights are a square root, so a quiet week still shows beside a very busy one.</Info></h2>
-      <div className="readout" aria-hidden="true"><b className="a">{num(up[here])}</b><span>{weekName(starts[here])}</span><b className="b">{num(down[here])}</b></div>
+      <div className="readout" aria-hidden="true"><b className="a">{num(up[here])}</b><span>{weekName(starts[here]).replace(/ (?=\w+$)/, '\u00a0')}</span><b className="b">{num(down[here])}</b></div>
       <div className="both" role="slider" tabIndex={0} aria-label="Contributions by week" aria-valuemin={1} aria-valuemax={count} aria-valuenow={here + 1}
         aria-valuetext={`${weekName(starts[here])}: ${a.login} ${num(up[here])}, ${b.login} ${num(down[here])}`}
         onPointerMove={read} onPointerDown={read} onPointerLeave={(e) => e.pointerType === 'mouse' && setAt(null)}

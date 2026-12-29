@@ -81,7 +81,8 @@
     .titled p { grid-column: 1 / -1; font-size: 1rem; }
     .titled .btn { grid-column: 1 / -1; }
     .gist > :nth-child(2) { display: none; }
-    .gist { justify-content: space-between; gap: 10px 18px; margin-top: 18px; padding-top: 14px; }
+    .gist { justify-content: space-between; gap: 10px 18px; margin-top: 18px; padding-top: 14px; max-height: calc(15px + 2.62rem); overflow: hidden; }
+    /* One row: the last fact gives way where they don't all fit. */
     .thanks { grid-template-columns: minmax(0, 1fr); }
     .thanks > * { min-width: 0; }
     .thanks input { max-width: none; }

@@ -3,7 +3,7 @@ import type { CSSProperties } from 'react';
 import { Info } from '@/components/Info';
 import { Link } from '@/components/Link';
 import { Seen } from '@/components/Seen';
-import { num, plural } from '@/lib/format';
+import { claudeHidden, num, plural } from '@/lib/format';
 import type { User } from '@/lib/types';
 
 /** What each part of the score counts, in this person's own numbers. */
@@ -38,14 +38,14 @@ export const Points = ({ user: u }: { user: User }) => (
 export function WithClaude({ user: u }: { user: User }) {
   const [count, share] = [claudeCommits(u), claudeShare(u)];
   const lit = share ? Math.max(1, Math.round(share)) : 0;
-  const unclear = share === null;
+  const [unclear, hidden] = [share === null, claudeHidden(u)];
   return (
     <Seen className="with-claude">
       <h2>Written with Claude{'\u00a0'}<Info label="How this is counted">{unclear
         ? 'They ship public commits with Claude, but their work is copied into so many repositories that a count would mislead.'
         : 'Public commits this year that name Claude as co-author. Each square is 1% of the commits GitHub search finds.'} <Link href="/how#claude">How we count</Link></Info></h2>
       <div>
-        <div><strong>{unclear ? 'Yes' : `${share}%`}</strong><p>{unclear ? 'Count unclear' : count ? `${plural(count, 'public commit')} this year` : 'No public commits this year'}</p>
+        <div><strong>{hidden ? '?' : unclear ? 'Yes' : `${share}%`}</strong><p>{hidden ? 'GitHub’s search leaves out their commits' : unclear ? 'Count unclear' : count ? `${plural(count, 'public commit')} this year` : 'None of their public commits this year'}</p>
           {count > 0 && <a href={`https://github.com/search?type=commits&q=${encodeURIComponent(`author:${u.login} "noreply@anthropic.com"`)}`}>See them on GitHub</a>}</div>
         {!unclear && <span className="hundred" aria-hidden="true" style={{ '--share': lit } as CSSProperties} />}
       </div>

@@ -16,11 +16,12 @@ test('only ranked people count, with their commits since the given day, most fir
   assert.deepEqual(crew, [['Ada', 6], ['linus', 2]]);
 });
 
-test('a project needs several ranked people or many stars', () => {
-  const all = [{ name: 'a/two', stars: 60, hands: 2 }, { name: 'a/alone', stars: 60, hands: 1 }, { name: 'a/loved', stars: 900, hands: 1 }, { name: 'a/crowd', stars: 70, hands: 9 }];
+test('a project needs several regulars, or many stars and one who does a real part of the work', () => {
+  const by = (name, stars, ...commits) => ({ name, stars, commits: 100, hands: commits.length, people: commits.map((n, i) => [`dev${i}`, n]) });
+  const all = [by('a/two', 60, 9, 3), by('a/small', 60, 90), by('a/loved', 900, 80), by('a/passing', 90000, 4), by('a/typos', 90000, 1, 1, 1), by('a/crowd', 70, 20, 9, 4, 3, 1)];
   const names = (most) => wanted(all, { together: 50, alone: 800, most }).map(({ name }) => name);
   assert.deepEqual(names(10), ['a/crowd', 'a/two', 'a/loved']);
-  assert.deepEqual(names(1), ['a/crowd']);
+  assert.deepEqual(names(2), ['a/crowd', 'a/loved'], 'when there is no room for all, stars decide between small teams');
 });
 
 test('archived, forked, unlicensed, sleeping and list repositories are left out', () => {

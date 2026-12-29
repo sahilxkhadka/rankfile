@@ -1,5 +1,5 @@
 import { claudeCommits, streakDays, totalContributions, type Row } from '@pipeline/metrics.mjs';
-import { claudeUnclear, num, signed } from '@/lib/format';
+import { claudeHidden, claudeUnclear, num, signed } from '@/lib/format';
 
 export type Side = 'a' | 'b';
 export type Round = { title: string; of: (u: Row) => number; format?: (value: number) => string };
@@ -21,4 +21,4 @@ export const ROUNDS: Round[] = [
 /** How many rounds each of them is ahead in. */
 export const tally = (a: Row, b: Row) => [ROUNDS.filter(({ of }) => of(a) > of(b)).length, ROUNDS.filter(({ of }) => of(b) > of(a)).length] as const;
 
-export const withClaude = (u: Row) => (!u.claude ? 'Not checked' : claudeUnclear(u) ? 'Unclear' : num(claudeCommits(u)));
+export const withClaude = (u: Row) => (!u.claude ? 'Not checked' : claudeHidden(u) ? 'Unknown' : claudeUnclear(u) ? 'Unclear' : num(claudeCommits(u)));
