@@ -30,8 +30,13 @@ const face = (u, size) => link(home(u), `<img src="https://avatars.githubusercon
 const flag = (c, up, size = 16) => `<img src="${posix.join(up, '../docs/flags', `${c.iso.toLowerCase()}.svg`)}" width="${size}" height="${size}" alt="">`;
 /** What the last column needs for a table to reach the page's edge (1012 px at most), from the longest text in each of the others. */
 const rest = (columns) => Math.max(120, Math.round(945 - columns.reduce((sum, texts) => sum + 27 + Math.max(...texts.map((t) => widthOf(t, 16))), 0)));
-/** The first two places' columns: a face takes as much room as three letters. */
-const pair = (lists) => [0, 1].map((i) => ['Second', ...lists.map((users) => (users[i] ? `mm${users[i].login}` : ''))]);
+/** Rows of facts and the three people who lead them. HTML, because only HTML can keep a face and its name on one line. */
+const firstThree = (columns, rows, width, up) => `<table>
+<tr>${columns.map((name) => `<th align="${name === 'People' ? 'right' : 'left'}">${name}</th>`).join('')}<th align="left">First</th><th align="left">Second</th><th align="left">Third${fill(up, width)}</th></tr>
+${rows.map(([facts, best]) => `<tr>${facts.map((fact, i) => `<td nowrap${i ? ' align="right"' : ''}>${fact}</td>`).join('')}${[0, 1, 2].map((i) => `<td nowrap>${best[i] ?? ''}</td>`).join('')}</tr>`).join('\n')}
+</table>`;
+/** The first two places' columns: a face and its margin take the room of a few letters. */
+const pair = (lists) => [0, 1].map((i) => ['Second', ...lists.map((users) => (users[i] ? `mmm${users[i].login}` : ''))]);
 /** A picture that follows the reader's light or dark theme. */
 const picture = (path, alt, size = '') => `<picture><source media="(prefers-color-scheme: dark)" srcset="${path}-dark.svg"><img src="${path}-light.svg" alt="${alt}"${size}></picture>`;
 /** Stretches a table to the full width of the page where there is room, and takes none where there isn't. */
@@ -111,7 +116,8 @@ const tabs = (current, lenses, up, folder = '') => `<p align="center">\n${lenses
   return lens === current ? image : link(`${folder}${fileOf(lens)}`, image);
 }).join('\n')}\n</p>\n`;
 const fileOf = (lens) => (lens.key === 'score' ? 'README.md' : `${lens.key}.md`);
-const named = (u) => `${small(u, 24)}&nbsp;${link(home(u), u.login)}`;
+// GitHub leaves pictures out when it narrows a column, so spaces after the name hold their room.
+const named = (u) => `${small(u, 24)}&nbsp;${link(home(u), u.login)}${'&nbsp;'.repeat(5)}`;
 
 const NOTES = {
   score: (up) => `The score is out of 1,000: steady days, volume, teamwork, followers and stars. [How it works](${up}../docs/method.md)`,
@@ -176,19 +182,17 @@ ${tabs(lens, TABS, up)}
 
 ${NOTES[lens.key](up)}${lens.key !== 'score' && c.users.length > 100 ? ' These are the first 100.' : ''}
 `;
-  const board = (title, column, entries) => (entries.length ? `## ${title}\n\n| ${column} | People | First | Second | Third${fill(up, rest([[column, ...entries.map(([, , plain]) => plain)], ['People'], ...pair(entries.map(([, users]) => users))]))} |\n|:--|--:|:--|:--|:--|\n${entries.map(([name, users]) => `| ${name} | ${users.length} | ${[0, 1, 2].map((i) => (users[i] ? named(users[i]) : '')).join(' | ')} |`).join('\n')}\n` : '');
+  const board = (title, column, entries) => (entries.length ? `## ${title}\n\n${firstThree([column, 'People'], entries.map(([name, users]) => [[name, users.length], users.slice(0, 3).map(named)]), rest([[column, ...entries.map(([, , plain]) => plain)], ['People'], ...pair(entries.map(([, users]) => users))]), up)}\n` : '');
   const extra = LENSES.filter((lens) => lens.listed).map((lens) => [lens, rankBy([...c.users], lens).slice(0, 3)]).filter(([, best]) => best.length);
   for (const lens of TABS) {
     const ranked = lens.key === 'score' ? c.users : rankBy([...c.users], lens).slice(0, 100);
     files.set(`${folder}/${fileOf(lens)}`, `${head(lens)}
 ${list(ranked, lens, up, { country: c, moves: lens.key === 'score' })}
-${lens.key !== 'score' ? '' : `${board('Languages', 'Language', languages.slice(0, 8).map(([name, users]) => [`${language(name, up)}&nbsp;<sub>${Math.round((users.length / spoken) * 100)}%</sub>`, users, `mm${name}25`]))}
+${lens.key !== 'score' ? '' : `${board('Languages', 'Language', languages.slice(0, 8).map(([name, users]) => [`${language(name, up)}&nbsp;<sub>${Math.round((users.length / spoken) * 100)}%</sub>&nbsp;&nbsp;`, users, `mm${name}25`]))}
 ${board('Cities', 'City', cities.map((city) => [safe(city.name).replaceAll(' ', '&nbsp;'), c.users.filter((u) => livesIn(u.location, city.name)), city.name]))}
 ## Also leading
 
-| | First | Second | Third${fill(up, rest([['Longest streak'], ...pair(extra.map(([, best]) => best))]))} |
-|:--|:--|:--|:--|
-${extra.map(([other, best]) => `| **${other.title === 'Streak' ? 'Longest streak' : other.title === 'Rising' ? 'Rising fastest' : 'Most reviews'}** | ${[0, 1, 2].map((i) => (best[i] ? `${named(best[i])}<br><sub>${show(other, best[i])}</sub>` : '')).join(' | ')} |`).join('\n')}
+${firstThree([''], extra.map(([other, best]) => [[`<b>${other.title === 'Streak' ? 'Longest streak' : other.title === 'Rising' ? 'Rising fastest' : 'Most reviews'}</b>`], best.map((u) => `${named(u)}<br><sub>${show(other, u)}</sub>`)]), rest([['Longest streak'], ...pair(extra.map(([, best]) => best))]), up)}
 
 ## On this list?
 
