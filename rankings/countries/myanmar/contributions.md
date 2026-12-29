@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/peterlianpi"><img src="https://avatars.githubusercontent.com/u/36624809?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/peterlianpi">peterlianpi</a></b><br><sub>Peter</sub><br><br><b>4,926</b><br><sub>public contributions</sub><br><br><sub>Global Technology Group</sub><br><sub><a href="https://github.com/peterlianpi/zolai-ai">zolai-ai</a> ★ 3</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="155" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/AungPyaeSoneUCS"><img src="https://avatars.githubusercontent.com/u/72586836?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AungPyaeSoneUCS">AungPyaeSoneUCS</a></b><br><sub>Aung&nbsp;Pyae&nbsp;Sone</sub> | **4,444** | 100 | <a href="https://github.com/AungPyaeSoneUCS/Myanmar_National_Registration_Card-_NRC_PHP">Myanmar&#95;National&#95;…</a><br><sub>★ 22</sub> | InfinityIT<br><sub>Yangon</sub> |
 | 5 | <a href="https://github.com/sannlynnhtun-coding"><img src="https://avatars.githubusercontent.com/u/70505132?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sannlynnhtun-coding">sannlynnhtun-coding</a></b><br><sub>Sann&nbsp;Lynn&nbsp;Htun</sub> | **2,739** | 2,457 | <a href="https://github.com/sannlynnhtun-coding/burma-project-ideas">burma-project-ide…</a><br><sub>★ 111</sub> | ACE Data Systems, Tech…<br><sub>Yangon</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="126" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="146" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/thelapyae"><img src="https://avatars.githubusercontent.com/u/97380388?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/thelapyae">thelapyae</a></b> | **221** | 0 | <a href="https://github.com/thelapyae/mterm">mterm</a><br><sub>★ 22</sub> |  |
 | 52 | <a href="https://github.com/htetsoemoe"><img src="https://avatars.githubusercontent.com/u/92364327?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/htetsoemoe">htetsoemoe</a></b><br><sub>Soe&nbsp;Moe&nbsp;Htet</sub> | **218** | 0 | <a href="https://github.com/htetsoemoe/spring-boot-login-jwt-rest-api">spring-boot-login…</a><br><sub>★ 1</sub> | Nexa Core IT Solutions…<br><sub>Mandalay</sub> |

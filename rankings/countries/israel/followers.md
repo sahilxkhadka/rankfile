@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/lirantal">lirantal</a></b><br><sub>Liran&nbsp;Tal</sub><br><br><b>2,587</b><br><sub>followers</sub><br><br><sub><a href="https://github.com/snyk">snyk</a> · Tel Aviv</sub><br><sub><a href="https://github.com/lirantal/nodejs-cli-apps-best-practices">nodejs-cli-apps-b…</a> ★ 4.2k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="254" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="274" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/amantinband"><img src="https://avatars.githubusercontent.com/u/39407673?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/amantinband">amantinband</a></b><br><sub>Amichai&nbsp;Mantinband</sub> | **2,554** | 703 | <a href="https://github.com/amantinband/clean-architecture">clean-architecture</a><br><sub>★ 1.9k</sub> | Brilliant |
 | 5 | <a href="https://github.com/yairm210"><img src="https://avatars.githubusercontent.com/u/8366208?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yairm210">yairm210</a></b><br><sub>Yair&nbsp;Morgenstern</sub> | **2,457** | 897 | <a href="https://github.com/yairm210/Unciv">Unciv</a><br><sub>★ 12k</sub> | <sub>Kerem Re'im</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="232" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="252" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/alexlib"><img src="https://avatars.githubusercontent.com/u/747110?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alexlib">alexlib</a></b><br><sub>Alex&nbsp;Liberzon</sub> | **357** | 775 | <a href="https://github.com/alexlib/awesome_piv">awesome&#95;piv</a><br><sub>★ 68</sub> | Tel Aviv University<br><sub>Tel Aviv</sub> |
 | 52 | <a href="https://github.com/hoodini"><img src="https://avatars.githubusercontent.com/u/48050809?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hoodini">hoodini</a></b><br><sub>Yuval&nbsp;Avidani</sub> | **357** | 625 | <a href="https://github.com/hoodini/ai-agents-skills">ai-agents-skills</a><br><sub>★ 316</sub> | <a href="https://github.com/yuv-ai">yuv-ai</a> |

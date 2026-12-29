@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/enisdenjo"><img src="https://avatars.githubusercontent.com/u/11807600?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/enisdenjo">enisdenjo</a></b><br><sub>Denis&nbsp;Badurina</sub><br><br><b>781</b><br><sub>points</sub><br><br><sub><a href="https://github.com/denelop">denelop</a> · Sarajevo</sub><br><sub><a href="https://github.com/enisdenjo/graphql-ws">graphql-ws</a> ★ 1.9k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="199" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="219" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/goran1010"><img src="https://avatars.githubusercontent.com/u/25707370?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/goran1010">goran1010</a></b><br><sub>Goran&nbsp;Jović</sub> | **727** | 2,857 | <a href="https://github.com/goran1010/cv-guider">cv-guider</a><br><sub>★ 1</sub> | <sub>Banja Luka</sub> |
 | 5 | <a href="https://github.com/xiprox"><img src="https://avatars.githubusercontent.com/u/2550945?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/xiprox">xiprox</a></b><br><sub>İhsan&nbsp;Işık</sub> | **723** | 2,245 | <a href="https://github.com/xiprox/ErrorView">ErrorView</a><br><sub>★ 558</sub> | <sub>Sarajevo</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="182" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="202" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/hernad"><img src="https://avatars.githubusercontent.com/u/10255?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hernad">hernad</a></b><br><sub>Ernad&nbsp;Husremović</sub> | **444** | 735 | <a href="https://github.com/hernad/easyrec">easyrec</a><br><sub>★ 54</sub> |  |
 | 52 | <a href="https://github.com/ismi4"><img src="https://avatars.githubusercontent.com/u/40364391?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ismi4">ismi4</a></b><br><sub>Ismail&nbsp;Brkic</sub> | **442** | 58 | <a href="https://github.com/ismi4/Bankomat">Bankomat</a><br><sub>★ 1</sub> | ismailbrkic.com<br><sub>Tuzla</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="206" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="226" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/elvisoric"><img src="https://avatars.githubusercontent.com/u/6514434?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/elvisoric">elvisoric</a></b><br><sub>Elvis&nbsp;Oric</sub> | **291** | 45 | <a href="https://github.com/elvisoric/hmi">hmi</a><br><sub>★ 19</sub> | <sub>Tuzla 🇧🇦</sub> |
 | 102 | <a href="https://github.com/vildantursic"><img src="https://avatars.githubusercontent.com/u/5933695?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vildantursic">vildantursic</a></b><br><sub>Vildan</sub> | **288** | 1 | <a href="https://github.com/vildantursic/hacktoberfest">hacktoberfest</a><br><sub>★ 2</sub> | Symphony<br><sub>Sarajevo</sub> |

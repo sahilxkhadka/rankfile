@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Yosef-AlSabbah"><img src="https://avatars.githubusercontent.com/u/115791483?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Yosef-AlSabbah">Yosef-AlSabbah</a></b><br><sub>Yousef&nbsp;M.&nbsp;Y.&nbsp;Al&nbsp;Sabbah</sub><br><br><b>796</b><br><sub>points</sub><br><br><sub>OdooTec</sub><br><sub><a href="https://github.com/Yosef-AlSabbah/drf-standardized-responses">drf-standardized-…</a> ★ 11</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="149" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="169" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/izadoesdev"><img src="https://avatars.githubusercontent.com/u/59828082?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/izadoesdev">izadoesdev</a></b><br><sub>iza</sub> | **759** | 3,042 | <a href="https://github.com/izadoesdev/keypal">keypal</a><br><sub>★ 210</sub> | Databuddy |
 | 5 | <a href="https://github.com/Bamieh"><img src="https://avatars.githubusercontent.com/u/6191849?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Bamieh">Bamieh</a></b><br><sub>Ahmad&nbsp;Bamieh</sub> | **721** | 275 | <a href="https://github.com/Bamieh/jupyterlab-clipboard">jupyterlab-clipbo…</a><br><sub>★ 17</sub> | <a href="https://github.com/elastic">elastic</a> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="158" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="178" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/baraalsedih"><img src="https://avatars.githubusercontent.com/u/98843912?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/baraalsedih">baraalsedih</a></b><br><sub>Bara&nbsp;Al-Sedih</sub> | **428** | 351 | <a href="https://github.com/baraalsedih/Email-Cleaner-and-Priority-Sort-AI-Agent">Email-Cleaner-and…</a><br><sub>★ 2</sub> | https&#58;&#47;&#47;iohealth.com&#47; |
 | 52 | <a href="https://github.com/AbedulrahmanEdaily"><img src="https://avatars.githubusercontent.com/u/189037560?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AbedulrahmanEdaily">AbedulrahmanEdaily</a></b><br><sub>Abedulrahman&nbsp;Edaily</sub> | **419** | 426 | <a href="https://github.com/AbedulrahmanEdaily/Mutqan">Mutqan</a><br><sub>★ 3</sub> | Palestine Technical Uni… |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="127" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="147" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/waleedafifi90"><img src="https://avatars.githubusercontent.com/u/57403758?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/waleedafifi90">waleedafifi90</a></b><br><sub>Waleed&nbsp;A.&nbsp;Afifi</sub> | **269** | 69 | <a href="https://github.com/waleedafifi90/flow-unlock">flow-unlock</a><br><sub>★ 4</sub> | <sub>Gaza</sub> |
 | 102 | <a href="https://github.com/layanbuirat"><img src="https://avatars.githubusercontent.com/u/175045435?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/layanbuirat">layanbuirat</a></b><br><sub>Leyan&nbsp;Buirat</sub> | **268** | 226 | <a href="https://github.com/layanbuirat/Image-classification-with-TensorFlow">Image-classificat…</a><br><sub>★ 2</sub> | Birzeit University - Co…<br><sub>Ramallah</sub> |

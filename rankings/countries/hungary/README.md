@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/asciimoo"><img src="https://avatars.githubusercontent.com/u/20240?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/asciimoo">asciimoo</a></b><br><sub>Adam&nbsp;Tauber</sub><br><br><b>878</b><br><sub>points</sub><br><br><sub>Budapest</sub><br><sub><a href="https://github.com/asciimoo/wuzz">wuzz</a> ★ 11k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="198" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="218" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/andrasbacsai"><img src="https://avatars.githubusercontent.com/u/5845193?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/andrasbacsai">andrasbacsai</a></b><br><sub>Andras&nbsp;Bacsai</sub> | **876** | 11,328 | <a href="https://github.com/andrasbacsai/heyandras.dev">heyandras.dev</a><br><sub>★ 6</sub> | <a href="https://github.com/coollabsio">coollabsio</a><br><sub>Székesfehérvár</sub> |
 | 5 | <a href="https://github.com/vigoo"><img src="https://avatars.githubusercontent.com/u/2292489?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vigoo">vigoo</a></b><br><sub>Daniel&nbsp;Vigovszky</sub> | **856** | 5,735 | <a href="https://github.com/vigoo/prox">prox</a><br><sub>★ 97</sub> | Golem Cloud &#47; Ziverge I… |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="196" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="216" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/0l1v3rr"><img src="https://avatars.githubusercontent.com/u/77695356?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/0l1v3rr">0l1v3rr</a></b><br><sub>Olivér&nbsp;Mrakovics</sub> | **662** | 151 | <a href="https://github.com/0l1v3rr/github-readme-tech-stack">github-readme-tec…</a><br><sub>★ 261</sub> | <sub>Budapest</sub> |
 | 52 | <a href="https://github.com/bazsi"><img src="https://avatars.githubusercontent.com/u/714102?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bazsi">bazsi</a></b><br><sub>Balazs&nbsp;Scheidler</sub> | **662** | 1,053 | <a href="https://github.com/bazsi/nftables">nftables</a><br><sub>★ 1</sub> | <a href="https://github.com/axoflow">axoflow</a><br><sub>Budapest</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="129" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="149" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/nagydani"><img src="https://avatars.githubusercontent.com/u/374934?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/nagydani">nagydani</a></b><br><sub>Daniel&nbsp;A.&nbsp;Nagy</sub> | **493** | 256 | <a href="https://github.com/nagydani/seedling">seedling</a><br><sub>★ 41</sub> | ePoint Systems Ltd.<br><sub>Budapest</sub> |
 | 102 | <a href="https://github.com/conan513"><img src="https://avatars.githubusercontent.com/u/459246?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/conan513">conan513</a></b><br><sub>ConanHUN</sub> | **489** | 857 | <a href="https://github.com/conan513/spp-legion-patch">spp-legion-patch</a><br><sub>★ 21</sub> | Single Player Project<br><sub>Dalmand</sub> |

@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/can1357"><img src="https://avatars.githubusercontent.com/u/11807264?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/can1357">can1357</a></b><br><sub>Can&nbsp;Bölük</sub><br><br><b>31,408</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/can1357/oh-my-pi">oh-my-pi</a> ★ 42k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="191" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="211" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/frenck"><img src="https://avatars.githubusercontent.com/u/195327?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/frenck">frenck</a></b><br><sub>Franck&nbsp;Nijhof</sub> | **19,295** | 25 | <a href="https://github.com/frenck/awesome-home-assistant">awesome-home-assi…</a><br><sub>★ 8.8k</sub> | &#64;home-assistant &#64;hassio…<br><sub>Enschede</sub> |
 | 5 | <a href="https://github.com/ndelangen"><img src="https://avatars.githubusercontent.com/u/3070389?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ndelangen">ndelangen</a></b><br><sub>Norbert&nbsp;de&nbsp;Langen</sub> | **15,138** | 1,550 | <a href="https://github.com/ndelangen/corejs-upgrade-webpack-plugin">corejs-upgrade-we…</a><br><sub>★ 11</sub> | Chroma Software |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="199" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="219" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/kvz"><img src="https://avatars.githubusercontent.com/u/26752?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kvz">kvz</a></b><br><sub>Kevin&nbsp;van&nbsp;Zonneveld</sub> | **2,102** | 49,411 | <a href="https://github.com/kvz/bash3boilerplate">bash3boilerplate</a><br><sub>★ 2.2k</sub> | Transloadit<br><sub>Amsterdam</sub> |
 | 52 | <a href="https://github.com/mattgperry"><img src="https://avatars.githubusercontent.com/u/7850794?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mattgperry">mattgperry</a></b><br><sub>Matt&nbsp;Perry</sub> | **2,091** | 0 | <a href="https://github.com/mattgperry/vekta">vekta</a><br><sub>★ 124</sub> | <a href="https://github.com/motiondivision">motiondivision</a><br><sub>Amsterdam</sub> |

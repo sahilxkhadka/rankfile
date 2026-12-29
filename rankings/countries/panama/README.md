@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/quantumquirkxyz"><img src="https://avatars.githubusercontent.com/u/124087234?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/quantumquirkxyz">quantumquirkxyz</a></b><br><sub>Jhuomar&nbsp;Boskoll&nbsp;Quintero</sub><br><br><b>777</b><br><sub>points</sub><br><br><sub><a href="https://github.com/InitiumLab">InitiumLab</a></sub><br><sub>&nbsp;</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="213" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="233" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/migueltrevinom"><img src="https://avatars.githubusercontent.com/u/9138358?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/migueltrevinom">migueltrevinom</a></b><br><sub>Miguel</sub> | **769** | 3,587 | <a href="https://github.com/migueltrevinom/fingerpintreaderJava4500DigitalPersona">fingerpintreaderJ…</a><br><sub>★ 3</sub> | MAT |
 | 5 | <a href="https://github.com/neithanmo"><img src="https://avatars.githubusercontent.com/u/7524579?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/neithanmo">neithanmo</a></b><br><sub>Natanael&nbsp;Mojica</sub> | **744** | 2,104 | <a href="https://github.com/neithanmo/csound-rs">csound-rs</a><br><sub>★ 23</sub> | Semiotic AI |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="173" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="193" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/NotKirzu"><img src="https://avatars.githubusercontent.com/u/65211478?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/NotKirzu">NotKirzu</a></b><br><sub>Ricardo</sub> | **476** | 61 | <a href="https://github.com/NotKirzu/NotKirzu">NotKirzu</a><br><sub>★ 6</sub> | <a href="https://github.com/HibiscusMC">HibiscusMC</a> |
 | 52 | <a href="https://github.com/6ilberM"><img src="https://avatars.githubusercontent.com/u/17973729?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/6ilberM">6ilberM</a></b><br><sub>Gilber&nbsp;Moreno</sub> | **466** | 29 | <a href="https://github.com/6ilberM/DeltaRotor">DeltaRotor</a><br><sub>★ 1</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="133" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Roeefl"><img src="https://avatars.githubusercontent.com/u/10502198?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Roeefl">Roeefl</a></b><br><sub>Glanduin</sub> | **309** | 0 | <a href="https://github.com/Roeefl/vue-github-corners">vue-github-corners</a><br><sub>★ 14</sub> | Fortinet<br><sub>Calle Winterfell</sub> |
 | 102 | <a href="https://github.com/Wolfant"><img src="https://avatars.githubusercontent.com/u/11856221?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Wolfant">Wolfant</a></b><br><sub>Antonio&nbsp;Insuasti</sub> | **309** | 17 | <a href="https://github.com/Wolfant/ansible-jbossCli">ansible-jbossCli</a><br><sub>★ 13</sub> | Kaito Networks |

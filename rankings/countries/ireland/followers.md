@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/orta"><img src="https://avatars.githubusercontent.com/u/49038?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/orta">orta</a></b><br><sub>Orta&nbsp;Therox</sub><br><br><b>6,306</b><br><sub>followers</sub><br><br><sub>London</sub><br><sub><a href="https://github.com/orta/ARAnalytics">ARAnalytics</a> ★ 1.8k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="202" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="222" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/pbatard"><img src="https://avatars.githubusercontent.com/u/1206968?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/pbatard">pbatard</a></b><br><sub>Pete&nbsp;Batard</sub> | **3,799** | 675 | <a href="https://github.com/pbatard/rufus">rufus</a><br><sub>★ 39k</sub> | akeo.ie |
 | 5 | <a href="https://github.com/purcell"><img src="https://avatars.githubusercontent.com/u/5636?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/purcell">purcell</a></b><br><sub>Steve&nbsp;Purcell</sub> | **3,277** | 774 | <a href="https://github.com/purcell/emacs.d">emacs.d</a><br><sub>★ 7.1k</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="247" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="267" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ikeydoherty"><img src="https://avatars.githubusercontent.com/u/164489?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ikeydoherty">ikeydoherty</a></b><br><sub>Ikey&nbsp;Doherty</sub> | **504** | 123 | <a href="https://github.com/ikeydoherty/lie-detector">lie-detector</a><br><sub>★ 12</sub> | <a href="https://github.com/solus-project">solus-project</a> |
 | 52 | <a href="https://github.com/enty8080"><img src="https://avatars.githubusercontent.com/u/54115104?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/enty8080">enty8080</a></b><br><sub>Ivan&nbsp;Nikolskiy</sub> | **498** | 323 | <a href="https://github.com/enty8080/MacDirtyCow">MacDirtyCow</a><br><sub>★ 16</sub> | <a href="https://github.com/EntySec">EntySec</a> |

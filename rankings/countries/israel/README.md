@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/alexei-led"><img src="https://avatars.githubusercontent.com/u/1898375?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/alexei-led">alexei-led</a></b><br><sub>Alexei&nbsp;Ledenev</sub><br><br><b>900</b><br><sub>points</sub><br><br><sub>DoIT International</sub><br><sub><a href="https://github.com/alexei-led/pumba">pumba</a> ★ 3.2k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="188" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="208" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/yairm210"><img src="https://avatars.githubusercontent.com/u/8366208?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yairm210">yairm210</a></b><br><sub>Yair&nbsp;Morgenstern</sub> | **897** | 1,980 | <a href="https://github.com/yairm210/Unciv">Unciv</a><br><sub>★ 12k</sub> | <sub>Kerem Re'im</sub> |
 | 5 | <a href="https://github.com/shaypal5"><img src="https://avatars.githubusercontent.com/u/917954?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/shaypal5">shaypal5</a></b><br><sub>Shay&nbsp;Palachy-Affek</sub> | **890** | 8,707 | <a href="https://github.com/shaypal5/awesome-twitter-data">awesome-twitter-d…</a><br><sub>★ 1.1k</sub> | <a href="https://github.com/DataHackIL">DataHackIL</a> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="234" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="254" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/benjamingr"><img src="https://avatars.githubusercontent.com/u/1315533?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/benjamingr">benjamingr</a></b><br><sub>Benjamin&nbsp;Gruenbaum</sub> | **733** | 158 | <a href="https://github.com/benjamingr/favicon-bug">favicon-bug</a><br><sub>★ 241</sub> | <a href="https://github.com/eon-io">eon-io</a> |
 | 52 | <a href="https://github.com/AdamGold"><img src="https://avatars.githubusercontent.com/u/747847?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AdamGold">AdamGold</a></b><br><sub>Adam&nbsp;Goldschmidt</sub> | **730** | 457 | <a href="https://github.com/AdamGold/Dryvo">Dryvo</a><br><sub>★ 584</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="198" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="218" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/idoco"><img src="https://avatars.githubusercontent.com/u/5776439?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/idoco">idoco</a></b><br><sub>Ido&nbsp;Cohen</sub> | **559** | 139 | <a href="https://github.com/idoco/intergram">intergram</a><br><sub>★ 1.4k</sub> | <a href="https://github.com/loadmill">loadmill</a><br><sub>Tel Aviv</sub> |
 | 102 | <a href="https://github.com/ran-isenberg"><img src="https://avatars.githubusercontent.com/u/60175085?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ran-isenberg">ran-isenberg</a></b><br><sub>Ran&nbsp;Isenberg</sub> | **555** | 179 | <a href="https://github.com/ran-isenberg/aws-lambda-handler-cookbook">aws-lambda-handle…</a><br><sub>★ 687</sub> | Palo Alto Networks |

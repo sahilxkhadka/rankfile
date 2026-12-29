@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/rodion-m"><img src="https://avatars.githubusercontent.com/u/36400912?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/rodion-m">rodion-m</a></b><br><sub>Rodion&nbsp;Mostovoi</sub><br><br><b>20,764</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/CodeAlive-AI">CodeAlive-AI</a> · Almaty</sub><br><sub><a href="https://github.com/rodion-m/self_taught_programming">self&#95;taught&#95;progr…</a> ★ 537</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="210" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="230" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/IlyaGulya"><img src="https://avatars.githubusercontent.com/u/668727?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/IlyaGulya">IlyaGulya</a></b><br><sub>Ilya&nbsp;Gulya</sub> | **15,618** | 6,336 | <a href="https://github.com/IlyaGulya/TodoAppDecomposeMviKotlin">TodoAppDecomposeM…</a><br><sub>★ 113</sub> | inDriver<br><sub>Almaty</sub> |
 | 5 | <a href="https://github.com/emil14"><img src="https://avatars.githubusercontent.com/u/6453537?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/emil14">emil14</a></b><br><sub>Emil&nbsp;Valeev</sub> | **12,141** | 1,899 | <a href="https://github.com/emil14/llms-for-the-rest-of-us">llms-for-the-rest…</a><br><sub>★ 5</sub> | <sub>Almaty</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="265" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="285" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/arynyklas"><img src="https://avatars.githubusercontent.com/u/63111101?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/arynyklas">arynyklas</a></b><br><sub>Aryn</sub> | **2,336** | 2,336 | <a href="https://github.com/arynyklas/tg_gifts_notifier">tg&#95;gifts&#95;notifier</a><br><sub>★ 50</sub> |  |
 | 52 | <a href="https://github.com/altairzhambyl"><img src="https://avatars.githubusercontent.com/u/66207321?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/altairzhambyl">altairzhambyl</a></b><br><sub>Altair&nbsp;Zhambyl</sub> | **2,299** | 585 | <a href="https://github.com/altairzhambyl/lane-detection-pcl">lane-detection-pcl</a><br><sub>★ 2</sub> | KBTU<br><sub>Almaty</sub> |

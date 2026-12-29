@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Wirasm"><img src="https://avatars.githubusercontent.com/u/152263317?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Wirasm">Wirasm</a></b><br><sub>Rasmus&nbsp;Widing</sub><br><br><b>907</b><br><sub>points</sub><br><br><sub>widinglabs · tallinn</sub><br><sub><a href="https://github.com/Wirasm/prp">prp</a> ★ 2.3k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="204" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="224" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/bxcodec"><img src="https://avatars.githubusercontent.com/u/11002383?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bxcodec">bxcodec</a></b><br><sub>Iman&nbsp;Tumorang</sub> | **906** | 6,121 | <a href="https://github.com/bxcodec/go-clean-arch">go-clean-arch</a><br><sub>★ 10k</sub> | <a href="https://github.com/softwarearchitectid">softwarearchitectid</a><br><sub>Tallinn</sub> |
 | 5 | <a href="https://github.com/egonelbre"><img src="https://avatars.githubusercontent.com/u/192964?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/egonelbre">egonelbre</a></b><br><sub>Egon&nbsp;Elbre</sub> | **848** | 9,669 | <a href="https://github.com/egonelbre/gophers">gophers</a><br><sub>★ 3.9k</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="209" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="229" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/bepitulaz"><img src="https://avatars.githubusercontent.com/u/313962?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bepitulaz">bepitulaz</a></b><br><sub>Asep&nbsp;Bagja&nbsp;Priandana</sub> | **669** | 252 | <a href="https://github.com/bepitulaz/obsidian-multivault-mcp">obsidian-multivau…</a><br><sub>★ 65</sub> | <a href="https://github.com/nanassound">nanassound</a><br><sub>Tallinn</sub> |
 | 52 | <a href="https://github.com/harrisiirak"><img src="https://avatars.githubusercontent.com/u/185315?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/harrisiirak">harrisiirak</a></b><br><sub>Harri&nbsp;Siirak</sub> | **668** | 321 | <a href="https://github.com/harrisiirak/cron-parser">cron-parser</a><br><sub>★ 1.5k</sub> | nodeSWAT |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="192" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="212" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Zverik"><img src="https://avatars.githubusercontent.com/u/766031?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Zverik">Zverik</a></b><br><sub>Ilya&nbsp;Zverev</sub> | **537** | 324 | <a href="https://github.com/Zverik/every_door">every&#95;door</a><br><sub>★ 573</sub> | AvatudKaart OÜ<br><sub>Tallinn</sub> |
 | 102 | <a href="https://github.com/reosarevok"><img src="https://avatars.githubusercontent.com/u/1069224?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/reosarevok">reosarevok</a></b><br><sub>Nicolás&nbsp;Tamargo</sub> | **536** | 565 |  | <a href="https://github.com/metabrainz">metabrainz</a><br><sub>Tartu</sub> |

@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/richardsolomou"><img src="https://avatars.githubusercontent.com/u/2622273?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/richardsolomou">richardsolomou</a></b><br><sub>Richard&nbsp;Solomou</sub><br><br><b>840</b><br><sub>points</sub><br><br><sub><a href="https://github.com/PostHog">PostHog</a></sub><br><sub><a href="https://github.com/richardsolomou/next-safe-route">next-safe-route</a> ★ 36</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="210" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="230" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/siyabendoezdemir"><img src="https://avatars.githubusercontent.com/u/57148521?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/siyabendoezdemir">siyabendoezdemir</a></b><br><sub>Siya</sub> | **794** | 4,053 | <a href="https://github.com/siyabendoezdemir/appmafia-calai-clone">appmafia-calai-cl…</a><br><sub>★ 93</sub> | CIYA |
 | 5 | <a href="https://github.com/polterguy"><img src="https://avatars.githubusercontent.com/u/8466933?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/polterguy">polterguy</a></b><br><sub>Thomas&nbsp;Hansen</sub> | **792** | 2,198 | <a href="https://github.com/polterguy/magic">magic</a><br><sub>★ 1.3k</sub> | AINIRO.IO |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="193" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="213" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/rah-emil"><img src="https://avatars.githubusercontent.com/u/40515235?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rah-emil">rah-emil</a></b><br><sub>Rah&nbsp;Emil</sub> | **598** | 91 | <a href="https://github.com/rah-emil/easy-toggler">easy-toggler</a><br><sub>★ 44</sub> | RERA PropTech OU<br><sub>Limassol</sub> |
 | 52 | <a href="https://github.com/loiclaudet"><img src="https://avatars.githubusercontent.com/u/8344874?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/loiclaudet">loiclaudet</a></b><br><sub>lodz</sub> | **590** | 101 | <a href="https://github.com/loiclaudet/block-explorer">block-explorer</a><br><sub>★ 5</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="153" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="173" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/mbg033"><img src="https://avatars.githubusercontent.com/u/411612?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mbg033">mbg033</a></b><br><sub>Ilya&nbsp;Kitaev</sub> | **436** | 16 | <a href="https://github.com/mbg033/openvpn-openwrt-fuckrkn">openvpn-openwrt-f…</a><br><sub>★ 6</sub> |  |
 | 102 | <a href="https://github.com/kulesa"><img src="https://avatars.githubusercontent.com/u/9461?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kulesa">kulesa</a></b><br><sub>Alexey&nbsp;Kuleshov</sub> | **433** | 2 | <a href="https://github.com/kulesa/redmine_better_gantt_chart">redmine&#95;better&#95;ga…</a><br><sub>★ 194</sub> | <sub>Limassol</sub> |

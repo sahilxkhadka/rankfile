@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/aledbf"><img src="https://avatars.githubusercontent.com/u/161571?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/aledbf">aledbf</a></b><br><sub>Manuel&nbsp;Alejandro&nbsp;de&nbsp;Bri…</sub><br><br><b>25,336</b><br><sub>contributions</sub><br><br><sub>Santiago</sub><br><sub><a href="https://github.com/aledbf/kube-keepalived-vip">kube-keepalived-v…</a> ★ 189</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="192" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="212" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/nicolaslopezj"><img src="https://avatars.githubusercontent.com/u/2042567?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/nicolaslopezj">nicolaslopezj</a></b><br><sub>Nicolás&nbsp;López&nbsp;Jullian</sub> | **23,723** | 507 | <a href="https://github.com/nicolaslopezj/searchable">searchable</a><br><sub>★ 2k</sub> | <a href="https://github.com/getjusto">getjusto</a><br><sub>Santiago</sub> |
 | 5 | <a href="https://github.com/lnds"><img src="https://avatars.githubusercontent.com/u/515492?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lnds">lnds</a></b><br><sub>Eduardo&nbsp;Díaz</sub> | **22,554** | 15,674 | <a href="https://github.com/lnds/kimun">kimun</a><br><sub>★ 30</sub> | <a href="https://github.com/ogu-lang">ogu-lang</a><br><sub>Santiago</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="268" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="288" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/vinavfx"><img src="https://avatars.githubusercontent.com/u/40272695?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vinavfx">vinavfx</a></b><br><sub>Francisco&nbsp;Contreras</sub> | **3,716** | 310 | <a href="https://github.com/vinavfx/ComfyUI-for-Nuke">ComfyUI-for-Nuke</a><br><sub>★ 350</sub> | Francisco Contreras |
 | 52 | <a href="https://github.com/gonzafg2"><img src="https://avatars.githubusercontent.com/u/5702027?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/gonzafg2">gonzafg2</a></b><br><sub>Gonzalo&nbsp;Fleming</sub> | **3,660** | 960 | <a href="https://github.com/gonzafg2/StockApp">StockApp</a><br><sub>★ 14</sub> | <a href="https://github.com/fleming-technologies">fleming-technologies</a><br><sub>Santiago</sub> |

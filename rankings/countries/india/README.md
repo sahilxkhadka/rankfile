@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/marketcalls"><img src="https://avatars.githubusercontent.com/u/8728989?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/marketcalls">marketcalls</a></b><br><sub>Marketcalls</sub><br><br><b>915</b><br><sub>points</sub><br><br><sub>Marketcalls</sub><br><sub><a href="https://github.com/marketcalls/openalgo">openalgo</a> ★ 3.2k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="153" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="173" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/mr-karan"><img src="https://avatars.githubusercontent.com/u/5689132?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mr-karan">mr-karan</a></b><br><sub>Karan&nbsp;Sharma</sub> | **910** | 5,608 | <a href="https://github.com/mr-karan/doggo">doggo</a><br><sub>★ 4.6k</sub> | <a href="https://github.com/zerodha">zerodha</a><br><sub>Bangalore</sub> |
 | 5 | <a href="https://github.com/sayakpaul"><img src="https://avatars.githubusercontent.com/u/22957388?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sayakpaul">sayakpaul</a></b><br><sub>Sayak&nbsp;Paul</sub> | **899** | 2,704 | <a href="https://github.com/sayakpaul/diffusers-torchao">diffusers-torchao</a><br><sub>★ 397</sub> | <a href="https://github.com/huggingface">huggingface</a> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="178" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="198" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/SamirPaulb"><img src="https://avatars.githubusercontent.com/u/77569653?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SamirPaulb">SamirPaulb</a></b><br><sub>Samir&nbsp;Paul</sub> | **689** | 362 | <a href="https://github.com/SamirPaulb/DSAlgo">DSAlgo</a><br><sub>★ 2.6k</sub> | Texas Instruments<br><sub>Bengaluru</sub> |
 | 52 | <a href="https://github.com/khemssharma"><img src="https://avatars.githubusercontent.com/u/92461803?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/khemssharma">khemssharma</a></b><br><sub>Ayush&nbsp;Sharma</sub> | **687** | 952 | <a href="https://github.com/khemssharma/Chess">Chess</a><br><sub>★ 27</sub> | spacademy.ai<br><sub>Bhopal</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="130" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/campusx-official"><img src="https://avatars.githubusercontent.com/u/53361867?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/campusx-official">campusx-official</a></b><br><sub>CampusX</sub> | **508** | 242 | <a href="https://github.com/campusx-official/100-days-of-machine-learning">100-days-of-machi…</a><br><sub>★ 3.4k</sub> | CampusX<br><sub>Gurgaon</sub> |
 | 102 | <a href="https://github.com/hi-manshu"><img src="https://avatars.githubusercontent.com/u/13928586?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hi-manshu">hi-manshu</a></b><br><sub>Himanshu&nbsp;Singh</sub> | **507** | 331 | <a href="https://github.com/hi-manshu/charty">charty</a><br><sub>★ 1.3k</sub> |  |

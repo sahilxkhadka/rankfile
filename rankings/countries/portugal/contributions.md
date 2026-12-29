@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/DiogoRibeiro7"><img src="https://avatars.githubusercontent.com/u/15965640?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/DiogoRibeiro7">DiogoRibeiro7</a></b><br><sub>Diogo&nbsp;Ribeiro</sub><br><br><b>37,193</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/DiogoRibeiro7/bmssp">bmssp</a> ★ 26</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="187" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="207" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/rcarmo"><img src="https://avatars.githubusercontent.com/u/392683?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rcarmo">rcarmo</a></b><br><sub>Rui&nbsp;Carmo</sub> | **34,253** | 2,454 | <a href="https://github.com/rcarmo/piclaw">piclaw</a><br><sub>★ 941</sub> | <a href="https://github.com/Microsoft">Microsoft</a><br><sub>Lisbon</sub> |
 | 5 | <a href="https://github.com/Th0rgal"><img src="https://avatars.githubusercontent.com/u/41830259?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Th0rgal">Th0rgal</a></b><br><sub>Thomas&nbsp;Marchand</sub> | **33,987** | 4,370 | <a href="https://github.com/Th0rgal/open-ralph-wiggum">open-ralph-wiggum</a><br><sub>★ 1.9k</sub> | LFG Labs<br><sub>Lisbon</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="203" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="223" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/cyco130"><img src="https://avatars.githubusercontent.com/u/10846005?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/cyco130">cyco130</a></b><br><sub>Fatih&nbsp;Aygün</sub> | **1,065** | 81 | <a href="https://github.com/cyco130/vavite">vavite</a><br><sub>★ 567</sub> | Reaktor<br><sub>Lisbon</sub> |
 | 52 | <a href="https://github.com/kigiri"><img src="https://avatars.githubusercontent.com/u/231748?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kigiri">kigiri</a></b><br><sub>Clément</sub> | **1,043** | 353 | <a href="https://github.com/kigiri/fetch">fetch</a><br><sub>★ 128</sub> | 01Talent<br><sub>Lisbon</sub> |

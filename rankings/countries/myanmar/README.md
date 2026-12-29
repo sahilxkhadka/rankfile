@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/channyeintun"><img src="https://avatars.githubusercontent.com/u/29679269?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/channyeintun">channyeintun</a></b><br><sub>Chan&nbsp;Nyein&nbsp;Tun</sub><br><br><b>747</b><br><sub>points</sub><br><br><sub>Mandalay</sub><br><sub><a href="https://github.com/channyeintun/next-editor">next-editor</a> ★ 245</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="185" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/peterlianpi"><img src="https://avatars.githubusercontent.com/u/36624809?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/peterlianpi">peterlianpi</a></b><br><sub>Peter</sub> | **747** | 4,926 | <a href="https://github.com/peterlianpi/zolai-ai">zolai-ai</a><br><sub>★ 3</sub> | Global Technology Group |
 | 5 | <a href="https://github.com/thanthtooaung-coding"><img src="https://avatars.githubusercontent.com/u/148937860?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/thanthtooaung-coding">thanthtooaung-coding</a></b><br><sub>Thant&nbsp;Htoo&nbsp;Aung</sub> | **746** | 1,819 | <a href="https://github.com/thanthtooaung-coding/Cafe-Management-System-Backend">Cafe-Management-S…</a><br><sub>★ 3</sub> | Laconic<br><sub>Yangon</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="183" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="203" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Pyaesone-Khant"><img src="https://avatars.githubusercontent.com/u/115078371?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Pyaesone-Khant">Pyaesone-Khant</a></b><br><sub>Pyaesone&nbsp;Khant</sub> | **455** | 333 | <a href="https://github.com/Pyaesone-Khant/webrtc-chat">webrtc-chat</a><br><sub>★ 1</sub> | nexcode |
 | 52 | <a href="https://github.com/kirankarki"><img src="https://avatars.githubusercontent.com/u/5351916?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kirankarki">kirankarki</a></b><br><sub>Aung&nbsp;Kyaw&nbsp;Phyo</sub> | **454** | 362 | <a href="https://github.com/kirankarki/laravel-multi-stages-docker-build">laravel-multi-sta…</a><br><sub>★ 1</sub> | Binary Lab<br><sub>Yangon</sub> |

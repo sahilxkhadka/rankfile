@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/utachicodes"><img src="https://avatars.githubusercontent.com/u/147827751?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/utachicodes">utachicodes</a></b><br><sub>Abdoullah&nbsp;Ndao</sub><br><br><b>10,721</b><br><sub>contributions</sub><br><br><sub>Azertica</sub><br><sub><a href="https://github.com/utachicodes/PyShotter">PyShotter</a> ★ 4</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="242" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="262" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Zoubeir23"><img src="https://avatars.githubusercontent.com/u/166722181?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Zoubeir23">Zoubeir23</a></b><br><sub>ZOUBEIR&nbsp;IBRAHIMA</sub> | **10,146** | 3,732 | <a href="https://github.com/Zoubeir23/claude-config">claude-config</a><br><sub>★ 1</sub> | ISI<br><sub>Sénegale</sub> |
 | 5 | <a href="https://github.com/Jeanga7"><img src="https://avatars.githubusercontent.com/u/133406363?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Jeanga7">Jeanga7</a></b><br><sub>Jean&nbsp;Gabriel&nbsp;Goudiaby</sub> | **8,718** | 149 | <a href="https://github.com/Jeanga7/CacheCraft">CacheCraft</a><br><sub>★ 3</sub> | <sub>Dakar</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="268" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="288" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/patheGobel"><img src="https://avatars.githubusercontent.com/u/81058174?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/patheGobel">patheGobel</a></b><br><sub>Pathé&nbsp;BA</sub> | **1,739** | 1,739 | <a href="https://github.com/patheGobel/Lycee">Lycee</a><br><sub>★ 3</sub> |  |
 | 52 | <a href="https://github.com/khossdev"><img src="https://avatars.githubusercontent.com/u/90140491?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/khossdev">khossdev</a></b><br><sub>Alpha&nbsp;Diop</sub> | **1,693** | 664 | <a href="https://github.com/khossdev/open-ussd-sn">open-ussd-sn</a><br><sub>★ 23</sub> | <a href="https://github.com/lomiafrica">lomiafrica</a><br><sub>Dakar</sub> |

@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/warengonzaga"><img src="https://avatars.githubusercontent.com/u/15052701?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/warengonzaga">warengonzaga</a></b><br><sub>Waren&nbsp;Gonzaga</sub><br><br><b>889</b><br><sub>points</sub><br><br><sub>&#64;wgtechlabs &#64;amihantech…</sub><br><sub><a href="https://github.com/warengonzaga/css-text-portrait-builder">css-text-portrait…</a> ★ 375</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="172" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="192" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/jasperblues"><img src="https://avatars.githubusercontent.com/u/430321?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jasperblues">jasperblues</a></b><br><sub>Jasper&nbsp;Blues</sub> | **871** | 15,640 | <a href="https://github.com/jasperblues/Round-and-Round-Kit">Round-and-Round-K…</a><br><sub>★ 52</sub> | <sub>Earth</sub> |
 | 5 | <a href="https://github.com/jofftiquez"><img src="https://avatars.githubusercontent.com/u/8638243?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jofftiquez">jofftiquez</a></b><br><sub>Joff&nbsp;Tiquez</sub> | **866** | 3,240 | <a href="https://github.com/jofftiquez/vue-croppie">vue-croppie</a><br><sub>★ 262</sub> | MYCURE Inc.<br><sub>Manila</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="188" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="208" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/carl-alberto"><img src="https://avatars.githubusercontent.com/u/5098765?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/carl-alberto">carl-alberto</a></b><br><sub>Carl&nbsp;Alberto</sub> | **644** | 149 | <a href="https://github.com/carl-alberto/wp-simple-custom-admin">wp-simple-custom-…</a><br><sub>★ 4</sub> |  |
 | 52 | <a href="https://github.com/rn-santos227"><img src="https://avatars.githubusercontent.com/u/24487055?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rn-santos227">rn-santos227</a></b><br><sub>Rn&nbsp;Santos</sub> | **642** | 9,182 | <a href="https://github.com/rn-santos227/Bus-App-Flutter">Bus-App-Flutter</a><br><sub>★ 3</sub> | Department of Science a… |

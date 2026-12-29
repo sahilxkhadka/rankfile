@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/MahdiKordian"><img src="https://avatars.githubusercontent.com/u/314552004?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/MahdiKordian">MahdiKordian</a></b><br><sub>Mahdi&nbsp;Kordian</sub><br><br><b>5,567</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/MahdiKordian/MahdiKordian">MahdiKordian</a> ★ 139</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="221" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="241" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/AhmadJeddi"><img src="https://avatars.githubusercontent.com/u/76421360?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AhmadJeddi">AhmadJeddi</a></b><br><sub>Ahmad&nbsp;JeddiZahed</sub> | **3,722** | 433 | <a href="https://github.com/AhmadJeddi/Plant-Disease-Classification">Plant-Disease-Cla…</a><br><sub>★ 53</sub> | <sub>Tehran</sub> |
 | 5 | <a href="https://github.com/alikhazaeii"><img src="https://avatars.githubusercontent.com/u/165763641?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alikhazaeii">alikhazaeii</a></b><br><sub>Ali</sub> | **2,863** | 156 | <a href="https://github.com/alikhazaeii/simple-flex-grid-project">simple-flex-grid-…</a><br><sub>★ 39</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="213" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="233" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Abolfazlghaseemi"><img src="https://avatars.githubusercontent.com/u/85543976?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Abolfazlghaseemi">Abolfazlghaseemi</a></b><br><sub>Abolfazl&nbsp;ghasemi</sub> | **964** | 114 | <a href="https://github.com/Abolfazlghaseemi/Abolfazlghaseemi">Abolfazlghaseemi</a><br><sub>★ 6</sub> | <sub>IR - Tehran</sub> |
 | 52 | <a href="https://github.com/sorooshrabet"><img src="https://avatars.githubusercontent.com/u/143717347?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sorooshrabet">sorooshrabet</a></b><br><sub>soroosh&nbsp;rabet</sub> | **959** | 166 | <a href="https://github.com/sorooshrabet/MoonveilWebsite">MoonveilWebsite</a><br><sub>★ 1</sub> |  |

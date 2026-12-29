@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/oetiker"><img src="https://avatars.githubusercontent.com/u/429279?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/oetiker">oetiker</a></b><br><sub>Tobias&nbsp;Oetiker</sub><br><br><b>920</b><br><sub>points</sub><br><br><sub>OETIKER+PARTNER AG · Olten</sub><br><sub><a href="https://github.com/oetiker/SmokePing">SmokePing</a> ★ 2k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="126" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="146" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/hediet"><img src="https://avatars.githubusercontent.com/u/2931520?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hediet">hediet</a></b><br><sub>Henning&nbsp;Dieterichs</sub> | **919** | 3,814 | <a href="https://github.com/hediet/vscode-drawio">vscode-drawio</a><br><sub>★ 9.5k</sub> | Microsoft<br><sub>Zurich</sub> |
 | 5 | <a href="https://github.com/MrNeRF"><img src="https://avatars.githubusercontent.com/u/33876434?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MrNeRF">MrNeRF</a></b><br><sub>janusch</sub> | **917** | 5,597 | <a href="https://github.com/MrNeRF/awesome-3D-gaussian-splatting">awesome-3D-gaussi…</a><br><sub>★ 9.1k</sub> | <sub>Basel</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="222" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="242" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/lewtun"><img src="https://avatars.githubusercontent.com/u/26859204?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lewtun">lewtun</a></b> | **791** | 1,048 | <a href="https://github.com/lewtun/dslectures">dslectures</a><br><sub>★ 65</sub> | <a href="https://github.com/huggingface">huggingface</a><br><sub>Bern</sub> |
 | 52 | <a href="https://github.com/tarsius"><img src="https://avatars.githubusercontent.com/u/25046?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tarsius">tarsius</a></b><br><sub>Jonas&nbsp;Bernoulli</sub> | **791** | 3,525 | <a href="https://github.com/tarsius/hl-todo">hl-todo</a><br><sub>★ 469</sub> | <sub>Basel</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="170" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/joaomoreno"><img src="https://avatars.githubusercontent.com/u/22350?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/joaomoreno">joaomoreno</a></b><br><sub>João&nbsp;Moreno</sub> | **669** | 684 | <a href="https://github.com/joaomoreno/gifcap">gifcap</a><br><sub>★ 1.7k</sub> | Google<br><sub>Zurich</sub> |
 | 102 | <a href="https://github.com/The-Compiler"><img src="https://avatars.githubusercontent.com/u/625793?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/The-Compiler">The-Compiler</a></b><br><sub>Freya&nbsp;Bruhin</sub> | **666** | 335 | <a href="https://github.com/The-Compiler/pytest-vw">pytest-vw</a><br><sub>★ 135</sub> | Bruhin Software<br><sub>Winterthur</sub> |

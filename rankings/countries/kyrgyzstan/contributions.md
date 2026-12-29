@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/bekishh"><img src="https://avatars.githubusercontent.com/u/139379787?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/bekishh">bekishh</a></b><br><sub>Zh&nbsp;Beknazar</sub><br><br><b>5,626</b><br><sub>public contributions</sub><br><br><sub>Prodify · Kyrgystan</sub><br><sub><a href="https://github.com/bekishh/bekishh">bekishh</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="195" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="215" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/alxnko"><img src="https://avatars.githubusercontent.com/u/89140687?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alxnko">alxnko</a></b><br><sub>Alex&nbsp;Neko</sub> | **2,937** | 40,360 | <a href="https://github.com/alxnko/alxnko.dev">alxnko.dev</a><br><sub>★ 1</sub> | AIT Solutions |
 | 5 | <a href="https://github.com/dontsovcmc"><img src="https://avatars.githubusercontent.com/u/6192152?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dontsovcmc">dontsovcmc</a></b><br><sub>Evgeny&nbsp;Dontsov</sub> | **1,881** | 0 | <a href="https://github.com/dontsovcmc/waterius">waterius</a><br><sub>★ 691</sub> | Waterius<br><sub>Bishkek</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="197" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="217" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/usbtypec1"><img src="https://avatars.githubusercontent.com/u/97338193?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/usbtypec1">usbtypec1</a></b><br><sub>Eldos&nbsp;Baktybekov</sub> | **127** | 0 | <a href="https://github.com/usbtypec1/timetable-manas">timetable-manas</a><br><sub>★ 2</sub> | DevCats<br><sub>Bishkek</sub> |
 | 52 | <a href="https://github.com/tilek"><img src="https://avatars.githubusercontent.com/u/875886?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tilek">tilek</a></b><br><sub>Tilek&nbsp;Mamutov</sub> | **121** | 107 | <a href="https://github.com/tilek/random">random</a><br><sub>★ 10</sub> | Outtalent<br><sub>Bishkek</sub> |

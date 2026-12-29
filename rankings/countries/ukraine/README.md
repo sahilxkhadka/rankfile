@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/mourner"><img src="https://avatars.githubusercontent.com/u/25395?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mourner">mourner</a></b><br><sub>Volodymyr&nbsp;Agafonkin</sub><br><br><b>891</b><br><sub>points</sub><br><br><sub>Mapbox · Kyiv</sub><br><sub><a href="https://github.com/mourner/suncalc">suncalc</a> ★ 3.5k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="189" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="209" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/tshemsedinov"><img src="https://avatars.githubusercontent.com/u/4405297?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tshemsedinov">tshemsedinov</a></b><br><sub>Timur&nbsp;Shemsedinov</sub> | **869** | 2,467 | <a href="https://github.com/tshemsedinov/NodeJS-Interview-Questions">NodeJS-Interview-…</a><br><sub>★ 516</sub> | Leader at Metarhia; Lec…<br><sub>Earth</sub> |
 | 5 | <a href="https://github.com/LyoSU"><img src="https://avatars.githubusercontent.com/u/37080625?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/LyoSU">LyoSU</a></b><br><sub>Yuri&nbsp;Ly</sub> | **858** | 5,746 | <a href="https://github.com/LyoSU/quote-bot">quote-bot</a><br><sub>★ 414</sub> | Ly |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="183" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="203" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/AntyaDev"><img src="https://avatars.githubusercontent.com/u/1080518?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AntyaDev">AntyaDev</a></b><br><sub>Anton&nbsp;Moldovan</sub> | **680** | 754 | <a href="https://github.com/AntyaDev/KingAOP">KingAOP</a><br><sub>★ 260</sub> | https&#58;&#47;&#47;twitter.com&#47;Ant… |
 | 52 | <a href="https://github.com/doom369"><img src="https://avatars.githubusercontent.com/u/1536494?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/doom369">doom369</a></b><br><sub>Dmytro&nbsp;Dumanskiy</sub> | **679** | 170 | <a href="https://github.com/doom369/java-micro-optimizations">java-micro-optimi…</a><br><sub>★ 36</sub> | Blynk<br><sub>Kyiv</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="153" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="173" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/arriven"><img src="https://avatars.githubusercontent.com/u/20084245?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/arriven">arriven</a></b><br><sub>Bohdan&nbsp;Ivashko</sub> | **503** | 6 | <a href="https://github.com/arriven/db1000n">db1000n</a><br><sub>★ 1.1k</sub> | Cyberhaven<br><sub>Kyiv</sub> |
 | 102 | <a href="https://github.com/Domaman202"><img src="https://avatars.githubusercontent.com/u/51743763?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Domaman202">Domaman202</a></b><br><sub>DomamaN202</sub> | **503** | 427 | <a href="https://github.com/Domaman202/Project-Pihta">Project-Pihta</a><br><sub>★ 23</sub> | DmNS-ON<br><sub>Russia</sub> |

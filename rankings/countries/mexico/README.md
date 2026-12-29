@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/holasoymalva"><img src="https://avatars.githubusercontent.com/u/13058234?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/holasoymalva">holasoymalva</a></b><br><sub>Leon&nbsp;Martin</sub><br><br><b>846</b><br><sub>points</sub><br><br><sub><a href="https://github.com/nexcar-ai">nexcar-ai</a></sub><br><sub><a href="https://github.com/holasoymalva/deepseek-cli">deepseek-cli</a> ★ 337</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="225" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="245" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/AndrewDryga"><img src="https://avatars.githubusercontent.com/u/1877644?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AndrewDryga">AndrewDryga</a></b><br><sub>Andrew&nbsp;Dryga</sub> | **842** | 16,707 | <a href="https://github.com/AndrewDryga/vagrant-box-osx">vagrant-box-osx</a><br><sub>★ 976</sub> | Hire me&#33;<br><sub>Ukraine</sub> |
 | 5 | <a href="https://github.com/lpm0073"><img src="https://avatars.githubusercontent.com/u/1178819?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lpm0073">lpm0073</a></b><br><sub>Lawrence&nbsp;McDaniel</sub> | **842** | 7,529 | <a href="https://github.com/lpm0073/edx.scripts">edx.scripts</a><br><sub>★ 42</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="146" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="166" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/dmouse"><img src="https://avatars.githubusercontent.com/u/198571?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dmouse">dmouse</a></b><br><sub>David&nbsp;Flores</sub> | **568** | 202 | <a href="https://github.com/dmouse/cors-drupal8">cors-drupal8</a><br><sub>★ 15</sub> |  |
 | 52 | <a href="https://github.com/ArturVargas"><img src="https://avatars.githubusercontent.com/u/21693926?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ArturVargas">ArturVargas</a></b><br><sub>Artur</sub> | **562** | 785 | <a href="https://github.com/ArturVargas/avalanche-DAO">avalanche-DAO</a><br><sub>★ 17</sub> | <sub>CDMX</sub> |

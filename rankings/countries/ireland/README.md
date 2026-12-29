@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/rjrodger"><img src="https://avatars.githubusercontent.com/u/138608?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/rjrodger">rjrodger</a></b><br><sub>Richard&nbsp;Rodger</sub><br><br><b>894</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/rjrodger/patrun">patrun</a> ★ 143</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="236" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="256" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/stack72"><img src="https://avatars.githubusercontent.com/u/227823?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/stack72">stack72</a></b><br><sub>Paul&nbsp;Stack</sub> | **892** | 6,978 | <a href="https://github.com/stack72/ops-books">ops-books</a><br><sub>★ 943</sub> | <a href="https://github.com/swamp-club">swamp-club</a><br><sub>Derry</sub> |
 | 5 | <a href="https://github.com/paulca"><img src="https://avatars.githubusercontent.com/u/1229?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/paulca">paulca</a></b><br><sub>Paul&nbsp;Campbell</sub> | **882** | 7,706 | <a href="https://github.com/paulca/eyeballs.js">eyeballs.js</a><br><sub>★ 335</sub> | Tito<br><sub>Dublin</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="198" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="218" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/moetayuko"><img src="https://avatars.githubusercontent.com/u/5774651?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/moetayuko">moetayuko</a></b> | **709** | 473 | <a href="https://github.com/moetayuko/openwrt-passwall-build">openwrt-passwall-…</a><br><sub>★ 553</sub> | <a href="https://github.com/LineageOS">LineageOS</a><br><sub>Dublin</sub> |
 | 52 | <a href="https://github.com/david-alvarez-rosa"><img src="https://avatars.githubusercontent.com/u/77437099?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/david-alvarez-rosa">david-alvarez-rosa</a></b><br><sub>David&nbsp;Álvarez&nbsp;Rosa</sub> | **700** | 1,524 | <a href="https://github.com/david-alvarez-rosa/dotfiles">dotfiles</a><br><sub>★ 137</sub> | Susquehanna<br><sub>Dublin</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="134" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="154" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/johnmcfarlane"><img src="https://avatars.githubusercontent.com/u/734007?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/johnmcfarlane">johnmcfarlane</a></b><br><sub>John&nbsp;McFarlane</sub> | **509** | 209 | <a href="https://github.com/johnmcfarlane/cnl">cnl</a><br><sub>★ 700</sub> | <sub>Ennis</sub> |
 | 102 | <a href="https://github.com/fabiocerqueira"><img src="https://avatars.githubusercontent.com/u/58733?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/fabiocerqueira">fabiocerqueira</a></b><br><sub>Fabio&nbsp;Cerqueira</sub> | **504** | 3 | <a href="https://github.com/fabiocerqueira/django-pagseguro">django-pagseguro</a><br><sub>★ 61</sub> |  |

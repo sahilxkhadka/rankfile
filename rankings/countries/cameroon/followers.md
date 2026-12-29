@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/chojuninengu"><img src="https://avatars.githubusercontent.com/u/180976849?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/chojuninengu">chojuninengu</a></b><br><sub>JU-NINE&nbsp;NGU&nbsp;CHO</sub><br><br><b>709</b><br><sub>followers</sub><br><br><sub>Clemios</sub><br><sub><a href="https://github.com/chojuninengu/cameroon-developer-network">cameroon-develope…</a> ★ 8</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="148" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="168" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/bonzum"><img src="https://avatars.githubusercontent.com/u/42089624?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bonzum">bonzum</a></b><br><sub>Mark&nbsp;legend</sub> | **548** | 203 | <a href="https://github.com/bonzum/NToNrelation">NToNrelation</a><br><sub>★ 4</sub> |  |
 | 5 | <a href="https://github.com/Arielpetit"><img src="https://avatars.githubusercontent.com/u/111531313?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Arielpetit">Arielpetit</a></b><br><sub>arielpetit</sub> | **535** | 747 | <a href="https://github.com/Arielpetit/Meeting-room-management">Meeting-room-mana…</a><br><sub>★ 7</sub> | <a href="https://github.com/adorsys">adorsys</a> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="203" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="223" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/wobyebakelvin"><img src="https://avatars.githubusercontent.com/u/78388156?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/wobyebakelvin">wobyebakelvin</a></b><br><sub>Wobyeba&nbsp;Keven</sub> | **96** | 63 |  | Personal<br><sub>Douala</sub> |
 | 52 | <a href="https://github.com/Kimbohlovette"><img src="https://avatars.githubusercontent.com/u/37558983?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Kimbohlovette">Kimbohlovette</a></b><br><sub>KIMBOH&nbsp;LOVETTE</sub> | **92** | 495 | <a href="https://github.com/Kimbohlovette/CoffeeShop">CoffeeShop</a><br><sub>★ 2</sub> |  |

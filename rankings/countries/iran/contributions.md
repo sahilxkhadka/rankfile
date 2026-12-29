@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Royatvand"><img src="https://avatars.githubusercontent.com/u/211873539?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Royatvand">Royatvand</a></b><br><sub>&nbsp;</sub><br><br><b>8,361</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/Royatvand/mql5-risk-manager">mql5-risk-manager</a> ★ 31</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="162" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="182" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/thecompez"><img src="https://avatars.githubusercontent.com/u/4066299?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/thecompez">thecompez</a></b><br><sub>COMPΞZ</sub> | **6,385** | 5,350 | <a href="https://github.com/thecompez/CuteMobile">CuteMobile</a><br><sub>★ 47</sub> | Genyleap<br><sub>Urmia</sub> |
 | 5 | <a href="https://github.com/ali-master"><img src="https://avatars.githubusercontent.com/u/9049092?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ali-master">ali-master</a></b><br><sub>Ali&nbsp;Torki</sub> | **5,963** | 219 | <a href="https://github.com/ali-master/rule-engine">rule-engine</a><br><sub>★ 367</sub> | Mom.ir<br><sub>Tehran</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="170" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ariaesm"><img src="https://avatars.githubusercontent.com/u/79230068?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ariaesm">ariaesm</a></b><br><sub>Aria&nbsp;Esmaeilzadeh</sub> | **338** | 1,210 | <a href="https://github.com/ariaesm/python-program-to-convert-speech-to-text">python-program-to…</a><br><sub>★ 12</sub> | Techvibe |
 | 52 | <a href="https://github.com/muhamadzolfaghari"><img src="https://avatars.githubusercontent.com/u/20728278?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/muhamadzolfaghari">muhamadzolfaghari</a></b><br><sub>Mohammad&nbsp;Zolfaghari</sub> | **335** | 1,542 | <a href="https://github.com/muhamadzolfaghari/eslint-import-groups">eslint-import-gro…</a><br><sub>★ 17</sub> | Hafhastad<br><sub>Tehran</sub> |

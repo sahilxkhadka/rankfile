@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/audreyt"><img src="https://avatars.githubusercontent.com/u/20723?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/audreyt">audreyt</a></b><br><sub>唐鳳</sub><br><br><b>916</b><br><sub>points</sub><br><br><sub><a href="https://github.com/g0v">g0v</a></sub><br><sub><a href="https://github.com/audreyt/ethercalc">ethercalc</a> ★ 3.1k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="224" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="244" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/appleboy">appleboy</a></b><br><sub>Bo-Yi&nbsp;Wu</sub> | **915** | 3,644 | <a href="https://github.com/appleboy/gorush">gorush</a><br><sub>★ 8.8k</sub> | Mediatek<br><sub>Hsinchu</sub> |
 | 5 | <a href="https://github.com/narumiruna"><img src="https://avatars.githubusercontent.com/u/4680567?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/narumiruna">narumiruna</a></b><br><sub>なるみ</sub> | **906** | 27,376 | <a href="https://github.com/narumiruna/pi-extensions">pi-extensions</a><br><sub>★ 848</sub> | <sub>Taipei</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="210" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="230" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/marcusschiesser"><img src="https://avatars.githubusercontent.com/u/17126?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/marcusschiesser">marcusschiesser</a></b><br><sub>Marcus&nbsp;Schiesser</sub> | **791** | 1,069 | <a href="https://github.com/marcusschiesser/ui">ui</a><br><sub>★ 98</sub> | <a href="https://github.com/schiesser-it">schiesser-it</a> |
 | 52 | <a href="https://github.com/chia7712"><img src="https://avatars.githubusercontent.com/u/6234750?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/chia7712">chia7712</a></b><br><sub>Chia-Ping&nbsp;Tsai</sub> | **790** | 1,465 | <a href="https://github.com/chia7712/cquick">cquick</a><br><sub>★ 3</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="192" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="212" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/hsiangfeng"><img src="https://avatars.githubusercontent.com/u/19990752?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hsiangfeng">hsiangfeng</a></b><br><sub>Ray</sub> | **655** | 831 | <a href="https://github.com/hsiangfeng/APIList">APIList</a><br><sub>★ 289</sub> | 是 Ray 不是 Array<br><sub>Kaohsiung</sub> |
 | 102 | <a href="https://github.com/steward-fu"><img src="https://avatars.githubusercontent.com/u/10125704?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/steward-fu">steward-fu</a></b><br><sub>Steward&nbsp;Fu</sub> | **653** | 874 | <a href="https://github.com/steward-fu/nds">nds</a><br><sub>★ 210</sub> |  |

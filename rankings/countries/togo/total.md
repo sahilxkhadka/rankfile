@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/GTW503"><img src="https://avatars.githubusercontent.com/u/120370939?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/GTW503">GTW503</a></b><br><sub>MEK</sub><br><br><b>14,585</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/GTW503/ULTIME-EXPERTISE-SMART-HOME">ULTIME-EXPERTISE-…</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="268" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="288" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/gausoft"><img src="https://avatars.githubusercontent.com/u/26385667?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/gausoft">gausoft</a></b><br><sub>Gauthier&nbsp;Eholoum</sub> | **14,426** | 696 | <a href="https://github.com/gausoft/flutter-mvc-s-riverpod-example">flutter-mvc-s-riv…</a><br><sub>★ 23</sub> | Remote<br><sub>Lomé</sub> |
 | 5 | <a href="https://github.com/jeanclaudesoft"><img src="https://avatars.githubusercontent.com/u/35502499?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jeanclaudesoft">jeanclaudesoft</a></b><br><sub>Claudy</sub> | **11,529** | 2 | <a href="https://github.com/jeanclaudesoft/SmartDialog">SmartDialog</a><br><sub>★ 9</sub> | Coders For Togo |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="264" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="284" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/bibouh"><img src="https://avatars.githubusercontent.com/u/74842610?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bibouh">bibouh</a></b> | **1,277** | 0 |  | leveluptechnologie.com |
 | 52 | <a href="https://github.com/SamuelATAKE"><img src="https://avatars.githubusercontent.com/u/61913063?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SamuelATAKE">SamuelATAKE</a></b> | **1,241** | 0 | <a href="https://github.com/SamuelATAKE/eSIHMobile">eSIHMobile</a><br><sub>★ 2</sub> | <a href="https://github.com/OSSANASUR">OSSANASUR</a> |

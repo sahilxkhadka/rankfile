@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/uzbekdev1"><img src="https://avatars.githubusercontent.com/u/4530991?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/uzbekdev1">uzbekdev1</a></b><br><sub>Elyor&nbsp;Latipov</sub><br><br><b>10,853</b><br><sub>contributions</sub><br><br><sub>AcceleraIT LLC</sub><br><sub><a href="https://github.com/uzbekdev1/coming-soon-landing-pages">coming-soon-landi…</a> ★ 16</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="202" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="222" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/phanthom335"><img src="https://avatars.githubusercontent.com/u/244536535?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/phanthom335">phanthom335</a></b><br><sub>phanthom</sub> | **10,149** | 2,935 | <a href="https://github.com/phanthom335/json-transformer-4966t">json-transformer-…</a><br><sub>★ 1</sub> |  |
 | 5 | <a href="https://github.com/behzodhalil"><img src="https://avatars.githubusercontent.com/u/72313937?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/behzodhalil">behzodhalil</a></b><br><sub>Behzod&nbsp;Halil</sub> | **9,689** | 73 | <a href="https://github.com/behzodhalil/ExpenseManager">ExpenseManager</a><br><sub>★ 15</sub> |  |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="250" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="270" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Rashidov21"><img src="https://avatars.githubusercontent.com/u/60424017?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Rashidov21">Rashidov21</a></b><br><sub>Abdurakhmon&nbsp;Rashidov</sub> | **2,076** | 182 | <a href="https://github.com/Rashidov21/python-basic-tutorial">python-basic-tuto…</a><br><sub>★ 28</sub> | Geeks Andijan<br><sub>Andijan</sub> |
 | 52 | <a href="https://github.com/Acadbek"><img src="https://avatars.githubusercontent.com/u/87940040?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Acadbek">Acadbek</a></b><br><sub>asad</sub> | **2,064** | 187 | <a href="https://github.com/Acadbek/lumabar">lumabar</a><br><sub>★ 156</sub> | Kvarts JSC<br><sub>Fergana</sub> |

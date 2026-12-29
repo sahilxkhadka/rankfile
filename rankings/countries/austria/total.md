@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/michaelbromley"><img src="https://avatars.githubusercontent.com/u/6275952?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/michaelbromley">michaelbromley</a></b><br><sub>Michael&nbsp;Bromley</sub><br><br><b>19,142</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/vendurehq">vendurehq</a> · Vienna</sub><br><sub><a href="https://github.com/michaelbromley/angularUtils">angularUtils</a> ★ 2k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="285" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="305" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/HazAT"><img src="https://avatars.githubusercontent.com/u/363802?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/HazAT">HazAT</a></b><br><sub>Daniel&nbsp;Griesser</sub> | **17,753** | 7,675 | <a href="https://github.com/HazAT/glimpse">glimpse</a><br><sub>★ 1k</sub> | <a href="https://github.com/getsentry">getsentry</a><br><sub>Vienna</sub> |
 | 5 | <a href="https://github.com/Classic298"><img src="https://avatars.githubusercontent.com/u/27028174?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Classic298">Classic298</a></b> | **16,944** | 11,850 | <a href="https://github.com/Classic298/open-webui-plugins">open-webui-plugins</a><br><sub>★ 658</sub> |  |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="268" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="288" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/hannojg"><img src="https://avatars.githubusercontent.com/u/16821682?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hannojg">hannojg</a></b><br><sub>Hanno&nbsp;J.&nbsp;Gödecke</sub> | **3,474** | 1,855 | <a href="https://github.com/hannojg/react-native-list">react-native-list</a><br><sub>★ 92</sub> | <a href="https://github.com/margelo">margelo</a><br><sub>Vienna</sub> |
 | 52 | <a href="https://github.com/ahocevar"><img src="https://avatars.githubusercontent.com/u/211514?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ahocevar">ahocevar</a></b><br><sub>Andreas&nbsp;Hocevar</sub> | **3,459** | 2,625 | <a href="https://github.com/ahocevar/ol-performance">ol-performance</a><br><sub>★ 13</sub> |  |

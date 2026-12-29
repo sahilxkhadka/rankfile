@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/dcadenas"><img src="https://avatars.githubusercontent.com/u/18184?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/dcadenas">dcadenas</a></b><br><sub>Daniel&nbsp;Cadenas</sub><br><br><b>862</b><br><sub>points</sub><br><br><sub>Montevideo</sub><br><sub><a href="https://github.com/dcadenas/rubydeps">rubydeps</a> ★ 146</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="156" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="176" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/davidmonterocrespo24"><img src="https://avatars.githubusercontent.com/u/47928504?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/davidmonterocrespo24">davidmonterocrespo24</a></b><br><sub>David&nbsp;Montero&nbsp;Crespo</sub> | **846** | 5,104 | <a href="https://github.com/davidmonterocrespo24/velxio">velxio</a><br><sub>★ 4.7k</sub> | Velxio |
 | 5 | <a href="https://github.com/emiliano-go"><img src="https://avatars.githubusercontent.com/u/104856039?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/emiliano-go">emiliano-go</a></b><br><sub>Emiliano&nbsp;G.O.</sub> | **840** | 11,813 | <a href="https://github.com/emiliano-go/trustsight">trustsight</a><br><sub>★ 58</sub> | Eclipse Labs<br><sub>Montevideo</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="212" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="232" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/MateoKruk"><img src="https://avatars.githubusercontent.com/u/9438362?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MateoKruk">MateoKruk</a></b><br><sub>Mateo&nbsp;Kruk</sub> | **629** | 119 | <a href="https://github.com/MateoKruk/effect-slack">effect-slack</a><br><sub>★ 40</sub> | <a href="https://github.com/GetAleph">GetAleph</a><br><sub>Montevideo</sub> |
 | 52 | <a href="https://github.com/3dgiordano"><img src="https://avatars.githubusercontent.com/u/797057?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/3dgiordano">3dgiordano</a></b><br><sub>David</sub> | **626** | 661 | <a href="https://github.com/3dgiordano/covid-19-uy-vacc-data">covid-19-uy-vacc-…</a><br><sub>★ 29</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="146" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="166" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/mateogall0"><img src="https://avatars.githubusercontent.com/u/92031297?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mateogall0">mateogall0</a></b><br><sub>Mateo&nbsp;Gallo</sub> | **463** | 39 | <a href="https://github.com/mateogall0/machine_learning_in_c">machine&#95;learning&#95;…</a><br><sub>★ 2</sub> |  |
 | 102 | <a href="https://github.com/baskeboler"><img src="https://avatars.githubusercontent.com/u/2041346?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/baskeboler">baskeboler</a></b><br><sub>Victor&nbsp;Gil</sub> | **461** | 60 | <a href="https://github.com/baskeboler/cljs-karaoke-client">cljs-karaoke-clie…</a><br><sub>★ 20</sub> |  |

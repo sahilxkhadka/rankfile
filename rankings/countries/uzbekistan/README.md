@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/smixs"><img src="https://avatars.githubusercontent.com/u/32239508?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/smixs">smixs</a></b><br><sub>serge&nbsp;shima</sub><br><br><b>756</b><br><sub>points</sub><br><br><sub>aimasters.me · Tashkent</sub><br><sub><a href="https://github.com/smixs/pohuy">pohuy</a> ★ 1.5k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="149" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="169" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/bahrom04"><img src="https://avatars.githubusercontent.com/u/116780481?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bahrom04">bahrom04</a></b> | **740** | 1,889 | <a href="https://github.com/bahrom04/bahrom04">bahrom04</a><br><sub>★ 6</sub> | Member of oss team at &#64;… |
 | 5 | <a href="https://github.com/ismoilovdevml"><img src="https://avatars.githubusercontent.com/u/107093598?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ismoilovdevml">ismoilovdevml</a></b><br><sub>Otabek&nbsp;Ismoilov</sub> | **719** | 3,514 | <a href="https://github.com/ismoilovdevml/devops-journey">devops-journey</a><br><sub>★ 143</sub> | Ucell<br><sub>Tashkent</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="131" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/khamdullaevuz"><img src="https://avatars.githubusercontent.com/u/81905341?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/khamdullaevuz">khamdullaevuz</a></b><br><sub>Elbek&nbsp;Khamdullaev</sub> | **369** | 71 | <a href="https://github.com/khamdullaevuz/mvc">mvc</a><br><sub>★ 24</sub> | BM Electronics<br><sub>Tashkent</sub> |
 | 102 | <a href="https://github.com/samandar-me"><img src="https://avatars.githubusercontent.com/u/95674842?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/samandar-me">samandar-me</a></b><br><sub>Samandar&nbsp;Asiydinov</sub> | **368** | 149 | <a href="https://github.com/samandar-me/palov">palov</a><br><sub>★ 51</sub> | <sub>Tashkent</sub> |

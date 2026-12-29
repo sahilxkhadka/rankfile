@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/MrIbrahem"><img src="https://avatars.githubusercontent.com/u/26301308?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/MrIbrahem">MrIbrahem</a></b><br><sub>ibrahem&nbsp;Qasim</sub><br><br><b>27,351</b><br><sub>contributions</sub><br><br><sub>Sana'a</sub><br><sub><a href="https://github.com/MrIbrahem/petscan_list">petscan&#95;list</a> ★ 3</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="209" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="229" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ahmed-aleryani"><img src="https://avatars.githubusercontent.com/u/14792877?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ahmed-aleryani">ahmed-aleryani</a></b><br><sub>Ahmed&nbsp;Aleryani</sub> | **24,172** | 306 | <a href="https://github.com/ahmed-aleryani/claude-code-team-workshop">claude-code-team-…</a><br><sub>★ 1</sub> | <a href="https://github.com/Transferwise">Transferwise</a><br><sub>Tallinn</sub> |
 | 5 | <a href="https://github.com/zayedadel"><img src="https://avatars.githubusercontent.com/u/7737506?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/zayedadel">zayedadel</a></b><br><sub>Zayed&nbsp;Adel&nbsp;Al-Meklahfi</sub> | **20,094** | 8 |  |  |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="212" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="232" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Ammar-1993"><img src="https://avatars.githubusercontent.com/u/91396720?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Ammar-1993">Ammar-1993</a></b><br><sub>Ammar&nbsp;Al-Najjar</sub> | **2,177** | 2,167 | <a href="https://github.com/Ammar-1993/lawprosystem">lawprosystem</a><br><sub>★ 39</sub> | Freelance &#124; Full-Stack… |
 | 52 | <a href="https://github.com/ebrahim-2"><img src="https://avatars.githubusercontent.com/u/32773511?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ebrahim-2">ebrahim-2</a></b><br><sub>Ebrahim&nbsp;Alkhamesi</sub> | **2,162** | 46 | <a href="https://github.com/ebrahim-2/authentication-system">authentication-sy…</a><br><sub>★ 3</sub> | Mosaed |

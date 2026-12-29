@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/sthbryan"><img src="https://avatars.githubusercontent.com/u/32852885?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/sthbryan">sthbryan</a></b><br><sub>Bryan&nbsp;Villafuerte</sub><br><br><b>18,847</b><br><sub>contributions</sub><br><br><sub>Abaco Capital</sub><br><sub><a href="https://github.com/sthbryan/ftm">ftm</a> ★ 17</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="242" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="262" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/MarvinQuevedo"><img src="https://avatars.githubusercontent.com/u/28677010?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MarvinQuevedo">MarvinQuevedo</a></b><br><sub>Marvin&nbsp;Quevedo</sub> | **12,268** | 687 | <a href="https://github.com/MarvinQuevedo/chialisp_playground">chialisp&#95;playgrou…</a><br><sub>★ 4</sub> | Freelancer |
 | 5 | <a href="https://github.com/phanen"><img src="https://avatars.githubusercontent.com/u/91544758?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/phanen">phanen</a></b><br><sub>phanium</sub> | **10,351** | 2,338 | <a href="https://github.com/phanen/nvim-suspicious-plugin-scanner">nvim-suspicious-p…</a><br><sub>★ 72</sub> |  |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="279" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="299" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Frankva12"><img src="https://avatars.githubusercontent.com/u/47572048?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Frankva12">Frankva12</a></b><br><sub>Francisco&nbsp;Vasconcelos</sub> | **1,867** | 30 |  | DiiMO Technologies |
 | 52 | <a href="https://github.com/EdgarDev17"><img src="https://avatars.githubusercontent.com/u/62724786?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/EdgarDev17">EdgarDev17</a></b><br><sub>Edgardo&nbsp;Rodriguez</sub> | **1,839** | 0 | <a href="https://github.com/EdgarDev17/Go-learning-snippet">Go-learning-snipp…</a><br><sub>★ 1</sub> |  |

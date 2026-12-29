@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="220" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="240" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/durandlucxn"><img src="https://avatars.githubusercontent.com/u/325112300?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/durandlucxn">durandlucxn</a></b><br><sub>Samuel&nbsp;K.</sub> | **118** | 317 | <a href="https://github.com/durandlucxn/EchoApex">EchoApex</a><br><sub>★ 6</sub> | MTN Uganda<br><sub>Kampala</sub> |
 | 52 | <a href="https://github.com/Cathella"><img src="https://avatars.githubusercontent.com/u/4247740?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Cathella">Cathella</a></b><br><sub>Nakitto&nbsp;Catherine</sub> | **117** | 369 | <a href="https://github.com/Cathella/BooksApp">BooksApp</a><br><sub>★ 5</sub> |  |

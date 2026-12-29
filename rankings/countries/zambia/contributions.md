@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Sonickmumba"><img src="https://avatars.githubusercontent.com/u/106140591?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Sonickmumba">Sonickmumba</a></b><br><sub>Sonick&nbsp;Mumba</sub><br><br><b>1,022</b><br><sub>public contributions</sub><br><br><sub>Full Stack Developer · Lusaka</sub><br><sub><a href="https://github.com/Sonickmumba/My-Portfolio">My-Portfolio</a> ★ 7</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="142" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="162" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/emmanuel39hanks"><img src="https://avatars.githubusercontent.com/u/36555309?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/emmanuel39hanks">emmanuel39hanks</a></b><br><sub>Emmanuel&nbsp;Haankwenda</sub> | **891** | 2,662 | <a href="https://github.com/emmanuel39hanks/mac-lid">mac-lid</a><br><sub>★ 4</sub> | <sub>Lusaka</sub> |
 | 5 | <a href="https://github.com/ElijahMwambazi"><img src="https://avatars.githubusercontent.com/u/62639996?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ElijahMwambazi">ElijahMwambazi</a></b><br><sub>Elijahhhh</sub> | **869** | 447 | <a href="https://github.com/ElijahMwambazi/portfolio">portfolio</a><br><sub>★ 2</sub> | <sub>Lusaka</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="178" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="198" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Raph049"><img src="https://avatars.githubusercontent.com/u/130841437?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Raph049">Raph049</a></b> | **127** | 707 | <a href="https://github.com/Raph049/Raph049">Raph049</a><br><sub>★ 60</sub> |  |
 | 52 | <a href="https://github.com/Dexterfury"><img src="https://avatars.githubusercontent.com/u/25161437?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Dexterfury">Dexterfury</a></b><br><sub>Raphael&nbsp;Daka</sub> | **126** | 0 | <a href="https://github.com/Dexterfury/flutter_chat_pro">flutter&#95;chat&#95;pro</a><br><sub>★ 31</sub> |  |

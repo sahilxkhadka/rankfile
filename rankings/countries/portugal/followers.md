@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/nunomaduro"><img src="https://avatars.githubusercontent.com/u/5457236?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/nunomaduro">nunomaduro</a></b><br><sub>&nbsp;</sub><br><br><b>9,569</b><br><sub>followers</sub><br><br><sub><a href="https://github.com/laravel">laravel</a></sub><br><sub><a href="https://github.com/nunomaduro/phpinsights">phpinsights</a> ★ 5.7k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="222" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="242" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/cusspvz"><img src="https://avatars.githubusercontent.com/u/3604053?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/cusspvz">cusspvz</a></b><br><sub>José&nbsp;Moreira</sub> | **8,339** | 219 | <a href="https://github.com/cusspvz/node.docker">node.docker</a><br><sub>★ 336</sub> | mosano.eu<br><sub>Póvoa de Varzim</sub> |
 | 5 | <a href="https://github.com/matklad"><img src="https://avatars.githubusercontent.com/u/1711539?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/matklad">matklad</a></b><br><sub>Alex&nbsp;Kladov</sub> | **7,323** | 815 | <a href="https://github.com/matklad/once_cell">once&#95;cell</a><br><sub>★ 2.2k</sub> | <a href="https://github.com/tigerbeetle">tigerbeetle</a><br><sub>Lisbon</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="231" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="251" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/linesky"><img src="https://avatars.githubusercontent.com/u/32512284?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/linesky">linesky</a></b><br><sub>sky&nbsp;line</sub> | **759** | 127 | <a href="https://github.com/linesky/small-editor">small-editor</a><br><sub>★ 9</sub> | <br><sub>lisbon pt</sub> |
 | 52 | <a href="https://github.com/rcarmo"><img src="https://avatars.githubusercontent.com/u/392683?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rcarmo">rcarmo</a></b><br><sub>Rui&nbsp;Carmo</sub> | **752** | 889 | <a href="https://github.com/rcarmo/piclaw">piclaw</a><br><sub>★ 941</sub> | <a href="https://github.com/Microsoft">Microsoft</a><br><sub>Lisbon</sub> |

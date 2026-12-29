@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/ACT91"><img src="https://avatars.githubusercontent.com/u/123127143?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/ACT91">ACT91</a></b><br><sub>Stanley&nbsp;Gersom</sub><br><br><b>750</b><br><sub>followers</sub><br><br><sub>Blantyre</sub><br><sub><a href="https://github.com/ACT91/My-Portfolio">My-Portfolio</a> ★ 25</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="168" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="188" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Marhardal"><img src="https://avatars.githubusercontent.com/u/114500768?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Marhardal">Marhardal</a></b><br><sub>Martin&nbsp;Harawa</sub> | **576** | 569 | <a href="https://github.com/Marhardal/FinFlow">FinFlow</a><br><sub>★ 2</sub> | <a href="https://github.com/HashTag-Technologies-Limited">HashTag-Technologies-Limited</a> |
 | 5 | <a href="https://github.com/zikani03"><img src="https://avatars.githubusercontent.com/u/1501387?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/zikani03">zikani03</a></b><br><sub>Zikani&nbsp;Nyirenda&nbsp;Mwase</sub> | **498** | 835 | <a href="https://github.com/zikani03/groupby">groupby</a><br><sub>★ 74</sub> | <a href="https://github.com/nndi-tech">nndi-tech</a><br><sub>Lilongwe</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="231" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="251" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/mwala-joel"><img src="https://avatars.githubusercontent.com/u/107686531?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mwala-joel">mwala-joel</a></b><br><sub>Joel&nbsp;Mwala</sub> | **59** | 405 | <a href="https://github.com/mwala-joel/web-scrappers">web-scrappers</a><br><sub>★ 2</sub> |  |
 | 52 | <a href="https://github.com/stanulilic"><img src="https://avatars.githubusercontent.com/u/25522835?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/stanulilic">stanulilic</a></b><br><sub>Stanley&nbsp;Ulili</sub> | **58** | 120 | <a href="https://github.com/stanulilic/markdown-editor">markdown-editor</a><br><sub>★ 7</sub> | <sub>Zomba</sub> |

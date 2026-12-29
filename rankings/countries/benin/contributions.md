@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Tednoob17"><img src="https://avatars.githubusercontent.com/u/93818186?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Tednoob17">Tednoob17</a></b><br><sub>Tedsig42</sub><br><br><b>2,572</b><br><sub>public contributions</sub><br><br><sub>Cotonou</sub><br><sub><a href="https://github.com/Tednoob17/42">42</a> ★ 12</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="188" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="208" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/7Bhil"><img src="https://avatars.githubusercontent.com/u/187159523?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/7Bhil">7Bhil</a></b><br><sub>Bhilal.&nbsp;Chitou</sub> | **2,387** | 624 | <a href="https://github.com/7Bhil/killerprocess">killerprocess</a><br><sub>★ 7</sub> | <sub>Porto-Novo</sub> |
 | 5 | <a href="https://github.com/tigamadou"><img src="https://avatars.githubusercontent.com/u/9143650?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tigamadou">tigamadou</a></b><br><sub>Amadou&nbsp;IBRAHIM</sub> | **2,121** | 2,719 | <a href="https://github.com/tigamadou/newsscrapper">newsscrapper</a><br><sub>★ 5</sub> | Freelance Full-stack De…<br><sub>Cotonou</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="144" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="164" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/NemesisX1"><img src="https://avatars.githubusercontent.com/u/55746329?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/NemesisX1">NemesisX1</a></b><br><sub>Elikem&nbsp;Medehou</sub> | **257** | 7,737 | <a href="https://github.com/NemesisX1/flutter-starter-architecture">flutter-starter-a…</a><br><sub>★ 38</sub> | &#64;lixalistudio &#64;lixalist…<br><sub>Cotonou</sub> |
 | 52 | <a href="https://github.com/ChafikHadjAbdouRazack"><img src="https://avatars.githubusercontent.com/u/24951221?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ChafikHadjAbdouRazack">ChafikHadjAbdouRazack</a></b><br><sub>Chafik&nbsp;HADJ&nbsp;ABDOU&nbsp;RAZACK</sub> | **254** | 3,435 |  |  |

@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/kujtimiihoxha"><img src="https://avatars.githubusercontent.com/u/14311743?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/kujtimiihoxha">kujtimiihoxha</a></b><br><sub>Kujtim&nbsp;Hoxha</sub><br><br><b>683</b><br><sub>points</sub><br><br><sub>Prishtina</sub><br><sub><a href="https://github.com/kujtimiihoxha/kit">kit</a> ★ 724</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="209" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="229" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/shkumbinhasani"><img src="https://avatars.githubusercontent.com/u/34962865?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/shkumbinhasani">shkumbinhasani</a></b><br><sub>Shkumbin&nbsp;Hasani</sub> | **670** | 833 | <a href="https://github.com/shkumbinhasani/ts-try-catch">ts-try-catch</a><br><sub>★ 8</sub> | <sub>Kosove</sub> |
 | 5 | <a href="https://github.com/gentritabazi"><img src="https://avatars.githubusercontent.com/u/35135482?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/gentritabazi">gentritabazi</a></b><br><sub>Gentrit&nbsp;Abazi</sub> | **648** | 140 | <a href="https://github.com/gentritabazi/vue-lumen-starter">vue-lumen-starter</a><br><sub>★ 162</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="192" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="212" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/arnold-plakolli"><img src="https://avatars.githubusercontent.com/u/8707442?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/arnold-plakolli">arnold-plakolli</a></b><br><sub>Arnold&nbsp;Plakolli</sub> | **374** | 7 | <a href="https://github.com/arnold-plakolli/InAppNotification">InAppNotification</a><br><sub>★ 4</sub> |  |
 | 52 | <a href="https://github.com/njaaazi"><img src="https://avatars.githubusercontent.com/u/6045163?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/njaaazi">njaaazi</a></b><br><sub>Njazi&nbsp;Shehu</sub> | **374** | 33 |  | <sub>Prishtine</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="195" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/shubi06"><img src="https://avatars.githubusercontent.com/u/96589930?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/shubi06">shubi06</a></b><br><sub>Shuajb&nbsp;Bunjaku</sub> | **251** | 76 | <a href="https://github.com/shubi06/Book-Rating-Platform-BackEnd">Book-Rating-Platf…</a><br><sub>★ 1</sub> | <sub>Gjilan</sub> |
 | 102 | <a href="https://github.com/mergimkrasniqi"><img src="https://avatars.githubusercontent.com/u/5903621?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mergimkrasniqi">mergimkrasniqi</a></b><br><sub>Mergim&nbsp;Krasniqi</sub> | **246** | 32 |  | <sub>Prizren</sub> |

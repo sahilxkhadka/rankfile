@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/samuelmbabhazi"><img src="https://avatars.githubusercontent.com/u/111171386?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/samuelmbabhazi">samuelmbabhazi</a></b><br><sub>Samuel&nbsp;Mbabhazi</sub><br><br><b>782</b><br><sub>points</sub><br><br><sub><a href="https://github.com/ever-co">ever-co</a></sub><br><sub><a href="https://github.com/samuelmbabhazi/samuelmbabhazi">samuelmbabhazi</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="164" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="184" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/AlineHub-tech"><img src="https://avatars.githubusercontent.com/u/218368977?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AlineHub-tech">AlineHub-tech</a></b><br><sub>Umugwaneza&nbsp;Aline</sub> | **774** | 24,960 | <a href="https://github.com/AlineHub-tech/ByteFlow-Ltd">ByteFlow-Ltd</a><br><sub>★ 8</sub> | ByteFlow Ltd<br><sub>Kigali</sub> |
 | 5 | <a href="https://github.com/Goal651"><img src="https://avatars.githubusercontent.com/u/151470917?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Goal651">Goal651</a></b><br><sub>Wilson&nbsp;Goal&nbsp;BUGIRI</sub> | **757** | 2,194 | <a href="https://github.com/Goal651/kordian">kordian</a><br><sub>★ 9</sub> | <a href="https://github.com/Echo-Sols-Ltd">Echo-Sols-Ltd</a> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="192" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="212" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Alpha-Dev001"><img src="https://avatars.githubusercontent.com/u/237717521?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Alpha-Dev001">Alpha-Dev001</a></b><br><sub>Alpha</sub> | **604** | 578 | <a href="https://github.com/Alpha-Dev001/MySort">MySort</a><br><sub>★ 9</sub> |  |
 | 52 | <a href="https://github.com/hbapte"><img src="https://avatars.githubusercontent.com/u/103334815?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hbapte">hbapte</a></b><br><sub>ISHIMWE&nbsp;Jean&nbsp;Baptiste</sub> | **602** | 189 | <a href="https://github.com/hbapte/dentrw-alx">dentrw-alx</a><br><sub>★ 7</sub> |  |

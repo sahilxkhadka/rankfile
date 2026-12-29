@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/socheatsok78"><img src="https://avatars.githubusercontent.com/u/4363857?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/socheatsok78">socheatsok78</a></b><br><sub>Socheat</sub><br><br><b>782</b><br><sub>points</sub><br><br><sub>localhost</sub><br><sub><a href="https://github.com/socheatsok78/khmer-unicode-keyboard-for-macos">khmer-unicode-key…</a> ★ 16</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="159" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="179" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/invisal"><img src="https://avatars.githubusercontent.com/u/4539653?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/invisal">invisal</a></b><br><sub>Visal&nbsp;.In</sub> | **767** | 1,080 | <a href="https://github.com/invisal/sqlite-internal">sqlite-internal</a><br><sub>★ 308</sub> | System Engineer &#64;Cloudf… |
 | 5 | <a href="https://github.com/Choeng-Rayu"><img src="https://avatars.githubusercontent.com/u/185312787?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Choeng-Rayu">Choeng-Rayu</a></b><br><sub>President&nbsp;Alien</sub> | **759** | 2,540 | <a href="https://github.com/Choeng-Rayu/rayu-cli">rayu-cli</a><br><sub>★ 47</sub> | rayucode.com |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="185" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="205" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/chhaileng"><img src="https://avatars.githubusercontent.com/u/25131140?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/chhaileng">chhaileng</a></b><br><sub>Chhaileng&nbsp;Peng</sub> | **545** | 374 | <a href="https://github.com/chhaileng/fabcar-client">fabcar-client</a><br><sub>★ 10</sub> | <a href="https://github.com/Techo-Startup-Center">Techo-Startup-Center</a><br><sub>Phnom Penh</sub> |
 | 52 | <a href="https://github.com/Galaxy092"><img src="https://avatars.githubusercontent.com/u/69746654?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Galaxy092">Galaxy092</a></b><br><sub>Penh&nbsp;Polydet</sub> | **541** | 365 | <a href="https://github.com/Galaxy092/Samsung-Innovation-Campus-Python-Course">Samsung-Innovatio…</a><br><sub>★ 19</sub> | <a href="https://github.com/Techo-Startup-Center">Techo-Startup-Center</a><br><sub>Phnom Penh</sub> |

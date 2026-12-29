@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/sgermosen"><img src="https://avatars.githubusercontent.com/u/23745678?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/sgermosen">sgermosen</a></b><br><sub>Starling&nbsp;Germosen</sub><br><br><b>729</b><br><sub>followers</sub><br><br><sub><a href="https://github.com/sgsoluciones">sgsoluciones</a> · Santo Domingo</sub><br><sub><a href="https://github.com/sgermosen/DocumentosUniversitarios">DocumentosUnivers…</a> ★ 376</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="191" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="211" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Magtimus"><img src="https://avatars.githubusercontent.com/u/23414153?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Magtimus">Magtimus</a></b> | **629** | 137 | <a href="https://github.com/Magtimus/Login-y-registro-con-html-css-js">Login-y-registro-…</a><br><sub>★ 40</sub> | Magtimus<br><sub>La Romana Republica Dom…</sub> |
 | 5 | <a href="https://github.com/LeomarisReyes"><img src="https://avatars.githubusercontent.com/u/35940594?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/LeomarisReyes">LeomarisReyes</a></b><br><sub>Leomaris&nbsp;Reyes</sub> | **564** | 140 | <a href="https://github.com/LeomarisReyes/FoodAppSample">FoodAppSample</a><br><sub>★ 41</sub> | Stemelle |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="239" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="259" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/gbaldera"><img src="https://avatars.githubusercontent.com/u/1013337?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/gbaldera">gbaldera</a></b><br><sub>Gustavo&nbsp;Rodriguez&nbsp;Balde…</sub> | **82** | 378 | <a href="https://github.com/gbaldera/ShoppingCartExample">ShoppingCartExamp…</a><br><sub>★ 162</sub> | <a href="https://github.com/glasfunds">glasfunds</a><br><sub>Santiago de los Caballe…</sub> |
 | 52 | <a href="https://github.com/eduarprog"><img src="https://avatars.githubusercontent.com/u/102840664?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/eduarprog">eduarprog</a></b><br><sub>Eduardo&nbsp;Sanchez&nbsp;Baez</sub> | **79** | 133 | <a href="https://github.com/eduarprog/AccessControl">AccessControl</a><br><sub>★ 1</sub> | Grupo CSI |

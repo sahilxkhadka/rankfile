@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/masterdubs"><img src="https://avatars.githubusercontent.com/u/3204905?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/masterdubs">masterdubs</a></b><br><sub>Dubs</sub><br><br><b>12,867</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/starkleytech">starkleytech</a></sub><br><sub>&nbsp;</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="234" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="254" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Emmastro"><img src="https://avatars.githubusercontent.com/u/40155399?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Emmastro">Emmastro</a></b><br><sub>Emmanuel&nbsp;Bauma&nbsp;Murairi</sub> | **11,045** | 7 | <a href="https://github.com/Emmastro/RSA-Factoring-Challenge">RSA-Factoring-Cha…</a><br><sub>★ 8</sub> | ITverse |
 | 5 | <a href="https://github.com/borissedov"><img src="https://avatars.githubusercontent.com/u/6469157?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/borissedov">borissedov</a></b><br><sub>Boris&nbsp;Sedov</sub> | **8,964** | 73 | <a href="https://github.com/borissedov/EmojiOne-Area-Admin-panel">EmojiOne-Area-Adm…</a><br><sub>★ 2</sub> | <sub>Tamarin</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="224" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="244" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/HashirRajah"><img src="https://avatars.githubusercontent.com/u/99130092?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/HashirRajah">HashirRajah</a></b><br><sub>Mouhammad&nbsp;Hashir&nbsp;Hassam…</sub> | **1,247** | 19 | <a href="https://github.com/HashirRajah/Convulation">Convulation</a><br><sub>★ 2</sub> | SharinPix Operations Lt… |
 | 52 | <a href="https://github.com/arwinneil"><img src="https://avatars.githubusercontent.com/u/20010676?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/arwinneil">arwinneil</a></b><br><sub>Arwin&nbsp;Neil&nbsp;Baichoo</sub> | **1,209** | 5 | <a href="https://github.com/arwinneil/albanian-virus">albanian-virus</a><br><sub>★ 51</sub> | <a href="https://github.com/livestorm">livestorm</a> |

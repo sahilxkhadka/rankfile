@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/257lad"><img src="https://avatars.githubusercontent.com/u/140239904?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/257lad">257lad</a></b><br><sub>Isaac&nbsp;NDAYIZEYE</sub><br><br><b>6,308</b><br><sub>contributions</sub><br><br><sub>HOGI · Bujumbura</sub><br><sub><a href="https://github.com/257lad/basic-vue-ecommerce">basic-vue-ecommer…</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="207" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="227" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/sagintel"><img src="https://avatars.githubusercontent.com/u/70371441?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sagintel">sagintel</a></b> | **3,293** | 85 | <a href="https://github.com/sagintel/treda">treda</a><br><sub>★ 6</sub> | ImpactorDevs<br><sub>Bujumbura</sub> |
 | 5 | <a href="https://github.com/Advaxe"><img src="https://avatars.githubusercontent.com/u/105533385?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Advaxe">Advaxe</a></b><br><sub>Advaxe&nbsp;Ndayisenga</sub> | **3,177** | 3,177 | <a href="https://github.com/Advaxe/bitdevsgtga2026">bitdevsgtga2026</a><br><sub>★ 3</sub> | Free Tech Institute |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="206" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="226" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/IdrissMulenga"><img src="https://avatars.githubusercontent.com/u/99842820?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/IdrissMulenga">IdrissMulenga</a></b><br><sub>IdrissM</sub> | **369** | 369 |  | afritic-group |
 | 52 | <a href="https://github.com/MerveuBit"><img src="https://avatars.githubusercontent.com/u/155319115?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MerveuBit">MerveuBit</a></b><br><sub>Merveu&nbsp;Bitangimana</sub> | **369** | 1 |  | <a href="https://github.com/MIREGO-AFRICA">MIREGO-AFRICA</a> |

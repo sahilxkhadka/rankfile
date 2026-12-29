@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/selimaj-dev"><img src="https://avatars.githubusercontent.com/u/103524696?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/selimaj-dev">selimaj-dev</a></b><br><sub>Klesti&nbsp;Selimaj</sub><br><br><b>742</b><br><sub>points</sub><br><br><sub>Founder &#64;velucid-dev</sub><br><sub><a href="https://github.com/selimaj-dev/linear-linux">linear-linux</a> ★ 43</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="206" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="226" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/AnXh3L0"><img src="https://avatars.githubusercontent.com/u/25004151?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AnXh3L0">AnXh3L0</a></b><br><sub>Anxhelo&nbsp;Lushka</sub> | **713** | 733 | <a href="https://github.com/AnXh3L0/blocklist">blocklist</a><br><sub>★ 17</sub> | <a href="https://github.com/americanlabs">americanlabs</a> |
 | 5 | <a href="https://github.com/kristiker"><img src="https://avatars.githubusercontent.com/u/26466974?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kristiker">kristiker</a></b><br><sub>Kristi&nbsp;K</sub> | **700** | 657 | <a href="https://github.com/kristiker/source1import">source1import</a><br><sub>★ 74</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="218" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="238" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/MaryOJob"><img src="https://avatars.githubusercontent.com/u/25005583?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MaryOJob">MaryOJob</a></b><br><sub>Mary&nbsp;Mojisola&nbsp;Job</sub> | **432** | 369 |  | HDY Haus<br><sub>Durres</sub> |
 | 52 | <a href="https://github.com/IcyDrae"><img src="https://avatars.githubusercontent.com/u/35934418?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/IcyDrae">IcyDrae</a></b> | **430** | 433 | <a href="https://github.com/IcyDrae/vaults">vaults</a><br><sub>★ 36</sub> | <sub>Tirana</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="147" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="167" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/en3a"><img src="https://avatars.githubusercontent.com/u/32363946?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/en3a">en3a</a></b><br><sub>Enea&nbsp;Dede</sub> | **294** | 0 |  | Elite Station |
 | 102 | <a href="https://github.com/ezhupa99"><img src="https://avatars.githubusercontent.com/u/34006441?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ezhupa99">ezhupa99</a></b><br><sub>Emanuel&nbsp;Zhupa</sub> | **293** | 43 | <a href="https://github.com/ezhupa99/ezhupa99">ezhupa99</a><br><sub>★ 2</sub> | EPAM<br><sub>Tirana</sub> |

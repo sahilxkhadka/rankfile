@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/fmind"><img src="https://avatars.githubusercontent.com/u/3929438?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/fmind">fmind</a></b><br><sub>Médéric&nbsp;Hurier&nbsp;&#40;Fmind&#41;</sub><br><br><b>834</b><br><sub>points</sub><br><br><sub>Fmind.dev &#47; Fmind.ai</sub><br><sub><a href="https://github.com/fmind/mlops-python-package">mlops-python-pack…</a> ★ 1.4k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="197" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="217" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/mvo5"><img src="https://avatars.githubusercontent.com/u/914418?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mvo5">mvo5</a></b><br><sub>Michael&nbsp;Vogt</sub> | **808** | 1,231 | <a href="https://github.com/mvo5/unattended-upgrades">unattended-upgrad…</a><br><sub>★ 370</sub> | Debian, Ubuntu<br><sub>Trier</sub> |
 | 5 | <a href="https://github.com/dbarzin"><img src="https://avatars.githubusercontent.com/u/43208232?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dbarzin">dbarzin</a></b><br><sub>Didier&nbsp;Barzin</sub> | **798** | 3,930 | <a href="https://github.com/dbarzin/PNGPaletteOrder">PNGPaletteOrder</a><br><sub>★ 6</sub> | Sourcentis |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="185" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="205" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/delian"><img src="https://avatars.githubusercontent.com/u/113510?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/delian">delian</a></b><br><sub>Delian&nbsp;Delchev</sub> | **552** | 20,179 | <a href="https://github.com/delian/node-rtmpapi">node-rtmpapi</a><br><sub>★ 95</sub> | Consultant<br><sub>Bulgaria</sub> |
 | 52 | <a href="https://github.com/alitourani"><img src="https://avatars.githubusercontent.com/u/42409909?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alitourani">alitourani</a></b><br><sub>Ali&nbsp;Tourani</sub> | **534** | 441 | <a href="https://github.com/alitourani/yolo-license-plate-detection">yolo-license-plat…</a><br><sub>★ 134</sub> | Former SnT Member - Uni… |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="151" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="171" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/JulienPascal"><img src="https://avatars.githubusercontent.com/u/15772983?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/JulienPascal">JulienPascal</a></b><br><sub>Julien&nbsp;Pascal</sub> | **351** | 36 | <a href="https://github.com/JulienPascal/AiyagariAggregateUncertainty">AiyagariAggregate…</a><br><sub>★ 30</sub> | BCL |
 | 102 | <a href="https://github.com/jdel"><img src="https://avatars.githubusercontent.com/u/1107511?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jdel">jdel</a></b><br><sub>Julien&nbsp;Del&nbsp;Piccolo</sub> | **341** | 357 | <a href="https://github.com/jdel/sspks">sspks</a><br><sub>★ 283</sub> |  |

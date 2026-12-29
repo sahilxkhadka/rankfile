@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="131" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="151" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/SageTendo"><img src="https://avatars.githubusercontent.com/u/39864316?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SageTendo">SageTendo</a></b><br><sub>Nyasha</sub> | **446** | 273 | <a href="https://github.com/SageTendo/mal-stremio-addon">mal-stremio-addon</a><br><sub>★ 67</sub> | <sub>Harare</sub> |
 | 52 | <a href="https://github.com/Tadiwr"><img src="https://avatars.githubusercontent.com/u/80280920?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Tadiwr">Tadiwr</a></b><br><sub>Tadiwanashe&nbsp;Shangwa</sub> | **446** | 25 | <a href="https://github.com/Tadiwr/uncleblob">uncleblob</a><br><sub>★ 2</sub> | <a href="https://github.com/codaptdev">codaptdev</a> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="136" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="156" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Zawala"><img src="https://avatars.githubusercontent.com/u/87924723?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Zawala">Zawala</a></b><br><sub>Kelvin&nbsp;zawala</sub> | **314** | 157 | <a href="https://github.com/Zawala/frappe-ocr">frappe-ocr</a><br><sub>★ 3</sub> | <sub>Harare</sub> |
 | 102 | <a href="https://github.com/Jindantesparda"><img src="https://avatars.githubusercontent.com/u/72155322?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Jindantesparda">Jindantesparda</a></b> | **313** | 229 | <a href="https://github.com/Jindantesparda/Gendo">Gendo</a><br><sub>★ 3</sub> | <sub>Mutare</sub> |

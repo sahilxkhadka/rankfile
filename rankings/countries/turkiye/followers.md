@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/mustafacagri"><img src="https://avatars.githubusercontent.com/u/7488394?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mustafacagri">mustafacagri</a></b><br><sub>Mustafa&nbsp;Çağrı&nbsp;Güven</sub><br><br><b>14,814</b><br><sub>followers</sub><br><br><sub>İstanbul</sub><br><sub><a href="https://github.com/mustafacagri/mevn-boilerplate">mevn-boilerplate</a> ★ 244</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="194" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="214" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/f"><img src="https://avatars.githubusercontent.com/u/196477?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/f">f</a></b><br><sub>Fatih&nbsp;Kadir&nbsp;Akın</sub> | **12,066** | 908 | <a href="https://github.com/f/prompts.chat">prompts.chat</a><br><sub>★ 182k</sub> | &#64;Automattic, &#64;spacefast<br><sub>Istanbul</sub> |
 | 5 | <a href="https://github.com/engindemirog"><img src="https://avatars.githubusercontent.com/u/10206539?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/engindemirog">engindemirog</a></b><br><sub>Engin&nbsp;Demirog</sub> | **10,825** | 531 | <a href="https://github.com/engindemirog/NetCoreBackend">NetCoreBackend</a><br><sub>★ 1.3k</sub> | <sub>Ankara</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="199" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="219" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ardakazanci"><img src="https://avatars.githubusercontent.com/u/16366606?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ardakazanci">ardakazanci</a></b><br><sub>Arda&nbsp;Kazancı</sub> | **1,322** | 682 | <a href="https://github.com/ardakazanci/JetpackCompose_Playgrounds">JetpackCompose&#95;Pl…</a><br><sub>★ 131</sub> | NGAMING<br><sub>Istanbul</sub> |
 | 52 | <a href="https://github.com/Berkantcen"><img src="https://avatars.githubusercontent.com/u/69425673?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Berkantcen">Berkantcen</a></b><br><sub>Berkant&nbsp;CEN</sub> | **1,288** | 484 | <a href="https://github.com/Berkantcen/js_traning_projects">js&#95;traning&#95;projec…</a><br><sub>★ 59</sub> | MigrosOne<br><sub>Turkey</sub> |

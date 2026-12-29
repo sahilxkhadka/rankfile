@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/AlexSanchez-bit"><img src="https://avatars.githubusercontent.com/u/67154693?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/AlexSanchez-bit">AlexSanchez-bit</a></b><br><sub>Alex&nbsp;Sánchez</sub><br><br><b>732</b><br><sub>points</sub><br><br><sub>University of Havana</sub><br><sub><a href="https://github.com/AlexSanchez-bit/WebProject">WebProject</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="196" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="216" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/kaelthasmanu"><img src="https://avatars.githubusercontent.com/u/39976595?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kaelthasmanu">kaelthasmanu</a></b><br><sub>Manuel&nbsp;Gorrin</sub> | **718** | 2,128 | <a href="https://github.com/kaelthasmanu/SquidStats">SquidStats</a><br><sub>★ 50</sub> | Universidad de Matanzas |
 | 5 | <a href="https://github.com/rodnye"><img src="https://avatars.githubusercontent.com/u/89946391?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rodnye">rodnye</a></b><br><sub>Rodny&nbsp;Estrada&nbsp;León</sub> | **661** | 1,696 | <a href="https://github.com/rodnye/codepicker">codepicker</a><br><sub>★ 17</sub> | <a href="https://github.com/cujaeredsocial">cujaeredsocial</a><br><sub>La Habana</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="155" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/DarkHater01"><img src="https://avatars.githubusercontent.com/u/114360004?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/DarkHater01">DarkHater01</a></b><br><sub>K4L1NUX</sub> | **464** | 453 | <a href="https://github.com/DarkHater01/slopbench">slopbench</a><br><sub>★ 16</sub> | <a href="https://github.com/batdev-of">batdev-of</a> |
 | 52 | <a href="https://github.com/stdevPavelmc"><img src="https://avatars.githubusercontent.com/u/42220093?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/stdevPavelmc">stdevPavelmc</a></b><br><sub>Pavel&nbsp;Milanes&nbsp;&#40;CO7WT&#41;</sub> | **455** | 271 | <a href="https://github.com/stdevPavelmc/FAASGS">FAASGS</a><br><sub>★ 68</sub> | MailAD<br><sub>Camagüey</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="137" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="157" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/AlainCartaya"><img src="https://avatars.githubusercontent.com/u/43996475?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AlainCartaya">AlainCartaya</a></b><br><sub>Alain&nbsp;Cartaya&nbsp;Salabarría</sub> | **346** | 0 |  | <sub>Havana</sub> |
 | 102 | <a href="https://github.com/luisiafk"><img src="https://avatars.githubusercontent.com/u/123537232?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/luisiafk">luisiafk</a></b><br><sub>Luis&nbsp;Enrique&nbsp;Cohalla</sub> | **345** | 121 | <a href="https://github.com/luisiafk/dynamic-model-of-love">dynamic-model-of-…</a><br><sub>★ 2</sub> |  |

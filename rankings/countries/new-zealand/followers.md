@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/dominictarr"><img src="https://avatars.githubusercontent.com/u/259374?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/dominictarr">dominictarr</a></b><br><sub>Dominic&nbsp;Tarr</sub><br><br><b>3,706</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/dominictarr/event-stream">event-stream</a> ★ 2.2k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="231" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="251" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/RichardLitt"><img src="https://avatars.githubusercontent.com/u/910753?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/RichardLitt">RichardLitt</a></b><br><sub>Richard&nbsp;Littauer</sub> | **3,561** | 796 | <a href="https://github.com/RichardLitt/standard-readme">standard-readme</a><br><sub>★ 6.4k</sub> | <a href="https://github.com/sustainers">sustainers</a><br><sub>Pōneke Wellington</sub> |
 | 5 | <a href="https://github.com/Jason-Cooke"><img src="https://avatars.githubusercontent.com/u/5185660?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Jason-Cooke">Jason-Cooke</a></b><br><sub>Jason&nbsp;Cooke</sub> | **2,245** | 277 | <a href="https://github.com/Jason-Cooke/react-native-keychain-test-059">react-native-keyc…</a><br><sub>★ 2</sub> | Turing Complete Limited<br><sub>Auckland</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="222" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="242" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ZeroX-DG"><img src="https://avatars.githubusercontent.com/u/12984316?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ZeroX-DG">ZeroX-DG</a></b><br><sub>Nguyen&nbsp;Viet&nbsp;Hung</sub> | **470** | 465 | <a href="https://github.com/ZeroX-DG/SnippetStore">SnippetStore</a><br><sub>★ 849</sub> | Biomatters |
 | 52 | <a href="https://github.com/acaudwell"><img src="https://avatars.githubusercontent.com/u/125186?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/acaudwell">acaudwell</a></b><br><sub>Andrew&nbsp;Caudwell</sub> | **461** | 247 | <a href="https://github.com/acaudwell/Gource">Gource</a><br><sub>★ 13k</sub> |  |

@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Maher-Elmair"><img src="https://avatars.githubusercontent.com/u/139779947?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Maher-Elmair">Maher-Elmair</a></b><br><sub>Maher</sub><br><br><b>5,721</b><br><sub>followers</sub><br><br><sub>Open to opportunities</sub><br><sub><a href="https://github.com/Maher-Elmair/Maher-Elmair">Maher-Elmair</a> ★ 43</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="173" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="193" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/D4Vinci"><img src="https://avatars.githubusercontent.com/u/20604835?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/D4Vinci">D4Vinci</a></b><br><sub>Karim&nbsp;shoair</sub> | **4,331** | 817 | <a href="https://github.com/D4Vinci/Scrapling">Scrapling</a><br><sub>★ 111k</sub> | Infatica |
 | 5 | <a href="https://github.com/Pythondeveloper6"><img src="https://avatars.githubusercontent.com/u/13594839?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Pythondeveloper6">Pythondeveloper6</a></b><br><sub>Mahmoud&nbsp;Ahmed</sub> | **3,770** | 641 | <a href="https://github.com/Pythondeveloper6/Awesome-MLOPS">Awesome-MLOPS</a><br><sub>★ 382</sub> | code4learn.com |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="207" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="227" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/fadynabil10"><img src="https://avatars.githubusercontent.com/u/35051247?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/fadynabil10">fadynabil10</a></b><br><sub>Fady&nbsp;Nabil</sub> | **626** | 202 | <a href="https://github.com/fadynabil10/Build-a-Portfolio-Site">Build-a-Portfolio…</a><br><sub>★ 4</sub> |  |
 | 52 | <a href="https://github.com/Islam412"><img src="https://avatars.githubusercontent.com/u/125691487?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Islam412">Islam412</a></b><br><sub>Islam&nbsp;Hamdy</sub> | **599** | 461 | <a href="https://github.com/Islam412/Payment-system">Payment-system</a><br><sub>★ 3</sub> |  |

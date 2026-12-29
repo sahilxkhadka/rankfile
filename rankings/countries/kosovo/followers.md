@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Eltion"><img src="https://avatars.githubusercontent.com/u/18504798?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Eltion">Eltion</a></b><br><sub>&nbsp;</sub><br><br><b>561</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass">Facebook-SSL-Pinn…</a> ★ 233</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="243" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="263" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/arditbe"><img src="https://avatars.githubusercontent.com/u/88629825?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/arditbe">arditbe</a></b><br><sub>ardit</sub> | **156** | 357 | <a href="https://github.com/arditbe/UltronAI">UltronAI</a><br><sub>★ 52</sub> | CTO at Amaro Than Platf… |
 | 5 | <a href="https://github.com/arddluma"><img src="https://avatars.githubusercontent.com/u/34317628?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/arddluma">arddluma</a></b><br><sub>AArdian</sub> | **151** | 563 | <a href="https://github.com/arddluma/awesome-list-rpc-nodes-providers">awesome-list-rpc-…</a><br><sub>★ 918</sub> | dele-to |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="247" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="267" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/rexshijaku"><img src="https://avatars.githubusercontent.com/u/35240528?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rexshijaku">rexshijaku</a></b><br><sub>Rexhep&nbsp;Shijaku</sub> | **27** | 99 | <a href="https://github.com/rexshijaku/sql-to-laravel-builder">sql-to-laravel-bu…</a><br><sub>★ 186</sub> | <sub>Prizren</sub> |
 | 52 | <a href="https://github.com/gezibash"><img src="https://avatars.githubusercontent.com/u/14827660?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/gezibash">gezibash</a></b><br><sub>Gezim&nbsp;Basha</sub> | **26** | 713 | <a href="https://github.com/gezibash/ghostty-ambient">ghostty-ambient</a><br><sub>★ 20</sub> |  |

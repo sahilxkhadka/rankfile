@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/sannlynnhtun-coding"><img src="https://avatars.githubusercontent.com/u/70505132?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/sannlynnhtun-coding">sannlynnhtun-coding</a></b><br><sub>Sann&nbsp;Lynn&nbsp;Htun</sub><br><br><b>1,091</b><br><sub>followers</sub><br><br><sub>ACE Data Systems, Tech… · Yangon</sub><br><sub><a href="https://github.com/sannlynnhtun-coding/burma-project-ideas">burma-project-ide…</a> ★ 111</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="224" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="244" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ScorpioFento"><img src="https://avatars.githubusercontent.com/u/200630441?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ScorpioFento">ScorpioFento</a></b><br><sub>Pyae&nbsp;Sone&nbsp;Tun</sub> | **882** | 346 | <a href="https://github.com/ScorpioFento/open-source-learning-sessions">open-source-learn…</a><br><sub>★ 15</sub> | <sub>Yangon</sub> |
 | 5 | <a href="https://github.com/sailay1996"><img src="https://avatars.githubusercontent.com/u/16739401?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sailay1996">sailay1996</a></b><br><sub>valen</sub> | **757** | 277 | <a href="https://github.com/sailay1996/UAC_Bypass_In_The_Wild">UAC&#95;Bypass&#95;In&#95;The…</a><br><sub>★ 640</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="191" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="211" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/jin-kaung-1919"><img src="https://avatars.githubusercontent.com/u/63915059?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jin-kaung-1919">jin-kaung-1919</a></b><br><sub>GK</sub> | **107** | 154 | <a href="https://github.com/jin-kaung-1919/kabyarphatyinhlu">kabyarphatyinhlu</a><br><sub>★ 1</sub> | <sub>Yangon</sub> |
 | 52 | <a href="https://github.com/dtherhtun"><img src="https://avatars.githubusercontent.com/u/16239096?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dtherhtun">dtherhtun</a></b><br><sub>D&nbsp;Ther&nbsp;Htun</sub> | **105** | 246 | <a href="https://github.com/dtherhtun/google-chat-action">google-chat-action</a><br><sub>★ 18</sub> | <sub>Yangon</sub> |

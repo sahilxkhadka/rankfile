@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/wailbentafat"><img src="https://avatars.githubusercontent.com/u/150479778?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/wailbentafat">wailbentafat</a></b><br><sub>bentafat&nbsp;wail</sub><br><br><b>792</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/wailbentafat/PgGate">PgGate</a> ★ 30</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="185" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="205" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Adel2411"><img src="https://avatars.githubusercontent.com/u/51239656?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Adel2411">Adel2411</a></b><br><sub>HADJ&nbsp;ARAB&nbsp;Adel</sub> | **784** | 2,449 | <a href="https://github.com/Adel2411/web-journey">web-journey</a><br><sub>★ 26</sub> | Qareeb |
 | 5 | <a href="https://github.com/1hachem"><img src="https://avatars.githubusercontent.com/u/84399880?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/1hachem">1hachem</a></b><br><sub>dashi</sub> | **767** | 1,654 | <a href="https://github.com/1hachem/lisptc">lisptc</a><br><sub>★ 61</sub> | <sub>Algiers</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="151" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="171" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/rx7iiim"><img src="https://avatars.githubusercontent.com/u/154564602?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rx7iiim">rx7iiim</a></b><br><sub>rahim</sub> | **548** | 122 | <a href="https://github.com/rx7iiim/Task-manager-api">Task-manager-api</a><br><sub>★ 8</sub> | ESTIN |
 | 52 | <a href="https://github.com/SychO9"><img src="https://avatars.githubusercontent.com/u/20267363?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SychO9">SychO9</a></b><br><sub>Sami&nbsp;Mazouz</sub> | **541** | 77 | <a href="https://github.com/SychO9/flarum-profile-cover">flarum-profile-co…</a><br><sub>★ 18</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="146" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="166" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/7afde"><img src="https://avatars.githubusercontent.com/u/124920538?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/7afde">7afde</a></b><br><sub>Zouyed&nbsp;Hafed</sub> | **385** | 8 | <a href="https://github.com/7afde/Sushi-Themed-Website">Sushi-Themed-Webs…</a><br><sub>★ 5</sub> | <a href="https://github.com/GDGConstantine">GDGConstantine</a> |
 | 102 | <a href="https://github.com/djeddiouael"><img src="https://avatars.githubusercontent.com/u/200479919?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/djeddiouael">djeddiouael</a></b><br><sub>Ouael&nbsp;DJEDDI</sub> | **379** | 95 | <a href="https://github.com/djeddiouael/djeddiouael">djeddiouael</a><br><sub>★ 28</sub> | &#64;UMBB — University of B…<br><sub>Algiers</sub> |

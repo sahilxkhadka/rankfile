@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/yarlson"><img src="https://avatars.githubusercontent.com/u/751584?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/yarlson">yarlson</a></b><br><sub>Yar&nbsp;Kravtsov</sub><br><br><b>18,890</b><br><sub>contributions</sub><br><br><sub>Riga</sub><br><sub><a href="https://github.com/yarlson/lnk">lnk</a> ★ 661</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="262" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="282" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/rabestro"><img src="https://avatars.githubusercontent.com/u/52966251?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rabestro">rabestro</a></b><br><sub>Jegors&nbsp;Čemisovs</sub> | **12,867** | 6,078 | <a href="https://github.com/rabestro/sololearn-challenges">sololearn-challen…</a><br><sub>★ 118</sub> | <a href="https://github.com/evolution-gaming">evolution-gaming</a> |
 | 5 | <a href="https://github.com/nezvers"><img src="https://avatars.githubusercontent.com/u/26794315?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/nezvers">nezvers</a></b><br><sub>Agnis&nbsp;Aldiņš&nbsp;"NeZvērs"</sub> | **11,945** | 4,958 | <a href="https://github.com/nezvers/Godot-GameTemplate">Godot-GameTemplate</a><br><sub>★ 1.7k</sub> | <sub>Riga</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="231" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="251" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/EriksRemess"><img src="https://avatars.githubusercontent.com/u/176241?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/EriksRemess">EriksRemess</a></b><br><sub>Ēriks</sub> | **2,111** | 750 | <a href="https://github.com/EriksRemess/bbcat">bbcat</a><br><sub>★ 7</sub> | APPS SIA<br><sub>Saldus</sub> |
 | 52 | <a href="https://github.com/dbalabka"><img src="https://avatars.githubusercontent.com/u/1269372?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dbalabka">dbalabka</a></b><br><sub>Dmitry&nbsp;Balabka</sub> | **2,106** | 64 | <a href="https://github.com/dbalabka/chrome-wsl">chrome-wsl</a><br><sub>★ 64</sub> | SIA SoftMedico |

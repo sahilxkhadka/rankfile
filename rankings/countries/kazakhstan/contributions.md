@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/indicozy"><img src="https://avatars.githubusercontent.com/u/51142471?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/indicozy">indicozy</a></b><br><sub>Berkut&nbsp;Karlibay</sub><br><br><b>4,264</b><br><sub>public contributions</sub><br><br><sub>Astana</sub><br><sub><a href="https://github.com/indicozy/wmtm">wmtm</a> ★ 96</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="197" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="217" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/skulmakov-oss"><img src="https://avatars.githubusercontent.com/u/261052971?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/skulmakov-oss">skulmakov-oss</a></b><br><sub>Said</sub> | **4,179** | 476 | <a href="https://github.com/skulmakov-oss/Prometheus">Prometheus</a><br><sub>★ 3</sub> |  |
 | 5 | <a href="https://github.com/adiletpn"><img src="https://avatars.githubusercontent.com/u/249669826?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/adiletpn">adiletpn</a></b><br><sub>Adilet&nbsp;Zholdasbek</sub> | **3,687** | 5,704 | <a href="https://github.com/adiletpn/ReadX">ReadX</a><br><sub>★ 2</sub> | <sub>Taraz</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="199" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="219" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/evgenyigumnov"><img src="https://avatars.githubusercontent.com/u/10693931?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/evgenyigumnov">evgenyigumnov</a></b><br><sub>Evgeny&nbsp;Igumnov</sub> | **377** | 0 | <a href="https://github.com/evgenyigumnov/rustsn">rustsn</a><br><sub>★ 75</sub> | Jetico |
 | 52 | <a href="https://github.com/kekland"><img src="https://avatars.githubusercontent.com/u/14993994?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kekland">kekland</a></b><br><sub>Erzhan</sub> | **376** | 0 | <a href="https://github.com/kekland/equinox">equinox</a><br><sub>★ 331</sub> | <sub>Almaty</sub> |

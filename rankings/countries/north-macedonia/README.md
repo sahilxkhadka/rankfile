@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/martinmitrevski"><img src="https://avatars.githubusercontent.com/u/2971717?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/martinmitrevski">martinmitrevski</a></b><br><sub>Martin&nbsp;Mitrevski</sub><br><br><b>827</b><br><sub>points</sub><br><br><sub>Stream · Ohrid</sub><br><sub><a href="https://github.com/martinmitrevski/TextRecognizer">TextRecognizer</a> ★ 73</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="208" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="228" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/tino097"><img src="https://avatars.githubusercontent.com/u/2707446?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tino097">tino097</a></b><br><sub>Konstantin&nbsp;Sivakov</sub> | **797** | 2,014 | <a href="https://github.com/tino097/awesome-spring-boot-rest-api">awesome-spring-bo…</a><br><sub>★ 4</sub> | <a href="https://github.com/MindsDB">MindsDB</a><br><sub>Bitola</sub> |
 | 5 | <a href="https://github.com/bor0"><img src="https://avatars.githubusercontent.com/u/1620929?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bor0">bor0</a></b><br><sub>Boro&nbsp;Sitnikovski</sub> | **792** | 1,355 | <a href="https://github.com/bor0/evm-esp32">evm-esp32</a><br><sub>★ 144</sub> | <a href="https://github.com/Automattic">Automattic</a><br><sub>Skopje</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="205" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="225" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/sasojadrovski"><img src="https://avatars.githubusercontent.com/u/12610025?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sasojadrovski">sasojadrovski</a></b><br><sub>Sasho&nbsp;Jadrovski</sub> | **495** | 5 | <a href="https://github.com/sasojadrovski/SJFluidSegmentedControl">SJFluidSegmentedC…</a><br><sub>★ 958</sub> | <sub>Skopje</sub> |
 | 52 | <a href="https://github.com/Darko"><img src="https://avatars.githubusercontent.com/u/10568927?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Darko">Darko</a></b><br><sub>Darko&nbsp;Efremov</sub> | **490** | 18 |  | <a href="https://github.com/StreamElements">StreamElements</a><br><sub>Macedonia</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="153" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="173" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/AndrejAngelovski"><img src="https://avatars.githubusercontent.com/u/37050374?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AndrejAngelovski">AndrejAngelovski</a></b><br><sub>Andrej&nbsp;Angelovski</sub> | **342** | 29 | <a href="https://github.com/AndrejAngelovski/GitClone">GitClone</a><br><sub>★ 8</sub> | <sub>Skopje</sub> |
 | 102 | <a href="https://github.com/AndrejStojkovic"><img src="https://avatars.githubusercontent.com/u/40241148?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AndrejStojkovic">AndrejStojkovic</a></b><br><sub>Andrej&nbsp;Stojkovikj</sub> | **341** | 155 | <a href="https://github.com/AndrejStojkovic/FishNet-Voice">FishNet-Voice</a><br><sub>★ 20</sub> | <sub>Macedonia</sub> |

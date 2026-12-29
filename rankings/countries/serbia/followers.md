@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/stevdza-san"><img src="https://avatars.githubusercontent.com/u/14994036?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/stevdza-san">stevdza-san</a></b><br><sub>Stefan&nbsp;Jovanovic</sub><br><br><b>3,158</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/stevdza-san/To-Do-App-Kotlin">To-Do-App-Kotlin</a> ★ 285</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="233" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="253" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/milanm"><img src="https://avatars.githubusercontent.com/u/578450?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/milanm">milanm</a></b><br><sub>Dr&nbsp;Milan&nbsp;Milanović</sub> | **2,887** | 708 | <a href="https://github.com/milanm/DevOps-Roadmap">DevOps-Roadmap</a><br><sub>★ 21k</sub> | <sub>Belgrade</sub> |
 | 5 | <a href="https://github.com/ClusterM"><img src="https://avatars.githubusercontent.com/u/4236181?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ClusterM">ClusterM</a></b><br><sub>Alexey&nbsp;Cluster</sub> | **1,903** | 688 | <a href="https://github.com/ClusterM/hakchi2">hakchi2</a><br><sub>★ 2.9k</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="240" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="260" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/mniip"><img src="https://avatars.githubusercontent.com/u/1322658?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mniip">mniip</a></b> | **234** | 512 | <a href="https://github.com/mniip/spectre-meltdown-poc">spectre-meltdown-…</a><br><sub>★ 127</sub> | <a href="https://github.com/Typeable">Typeable</a><br><sub>Belgrade</sub> |
 | 52 | <a href="https://github.com/mmicko"><img src="https://avatars.githubusercontent.com/u/3623496?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mmicko">mmicko</a></b><br><sub>Miodrag&nbsp;Milanović</sub> | **227** | 782 | <a href="https://github.com/mmicko/prjtang">prjtang</a><br><sub>★ 95</sub> | <sub>Novi Sad</sub> |

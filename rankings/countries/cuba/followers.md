@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/GamerHack"><img src="https://avatars.githubusercontent.com/u/76641485?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/GamerHack">GamerHack</a></b><br><sub>&nbsp;</sub><br><br><b>262</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/GamerHack/GamerHack.github.io">GamerHack.github.…</a> ★ 352</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="203" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="223" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/PhaserEditor2D"><img src="https://avatars.githubusercontent.com/u/12187299?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/PhaserEditor2D">PhaserEditor2D</a></b><br><sub>Phaser&nbsp;Editor&nbsp;2D</sub> | **153** | 327 | <a href="https://github.com/PhaserEditor2D/PhaserEditor2D-v3">PhaserEditor2D-v3</a><br><sub>★ 507</sub> |  |
 | 5 | <a href="https://github.com/PushoDev"><img src="https://avatars.githubusercontent.com/u/130678121?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/PushoDev">PushoDev</a></b><br><sub>Luis&nbsp;A.&nbsp;Guisado</sub> | **135** | 573 | <a href="https://github.com/PushoDev/proyecto-inventario">proyecto-inventar…</a><br><sub>★ 54</sub> | <sub>Ciudad de Manzanillo</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="223" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="243" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/isaacvr"><img src="https://avatars.githubusercontent.com/u/18685720?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/isaacvr">isaacvr</a></b><br><sub>Isaac&nbsp;Vega</sub> | **37** | 131 | <a href="https://github.com/isaacvr/coding">coding</a><br><sub>★ 47</sub> |  |
 | 52 | <a href="https://github.com/Alejandra1113"><img src="https://avatars.githubusercontent.com/u/69020655?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Alejandra1113">Alejandra1113</a></b><br><sub>Alejandra&nbsp;Monzón</sub> | **36** | 443 | <a href="https://github.com/Alejandra1113/FormationDSL">FormationDSL</a><br><sub>★ 1</sub> |  |

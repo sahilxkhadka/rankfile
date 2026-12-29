@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/mehdiacho"><img src="https://avatars.githubusercontent.com/u/92388332?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mehdiacho">mehdiacho</a></b><br><sub>Mehdi&nbsp;Acho</sub><br><br><b>576</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/mehdiacho/AutoVision">AutoVision</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="152" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="172" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/rasali535"><img src="https://avatars.githubusercontent.com/u/222586583?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rasali535">rasali535</a></b><br><sub>Alpheaus&nbsp;Chiwaze</sub> | **568** | 3,018 |  | Ras Ali Labs |
 | 5 | <a href="https://github.com/BakangMonei"><img src="https://avatars.githubusercontent.com/u/78691569?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BakangMonei">BakangMonei</a></b><br><sub>Monei&nbsp;Bakang</sub> | **564** | 1,238 | <a href="https://github.com/BakangMonei/MyAdminDashboard">MyAdminDashboard</a><br><sub>★ 6</sub> | <a href="https://github.com/SwiftIQ">SwiftIQ</a><br><sub>Gaborone</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="185" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/tiromodibedi"><img src="https://avatars.githubusercontent.com/u/25552978?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tiromodibedi">tiromodibedi</a></b><br><sub>Tiro&nbsp;Modibedi</sub> | **286** | 2 |  | <sub>Gaborone</sub> |
 | 52 | <a href="https://github.com/kmneya"><img src="https://avatars.githubusercontent.com/u/171127981?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kmneya">kmneya</a></b><br><sub>Kebadiretse&nbsp;Neya</sub> | **269** | 89 |  | Botswana harvard aids P…<br><sub>Gaborone</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="139" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/LuckyKatlegoChinaye"><img src="https://avatars.githubusercontent.com/u/198910658?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/LuckyKatlegoChinaye">LuckyKatlegoChinaye</a></b><br><sub>Lucky&nbsp;Katlego&nbsp;Chinaye</sub> | **171** | 60 | <a href="https://github.com/LuckyKatlegoChinaye/atom-expansion-engine">atom-expansion-en…</a><br><sub>★ 5</sub> |  |
 | 102 | <a href="https://github.com/bretantonio"><img src="https://avatars.githubusercontent.com/u/8401604?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bretantonio">bretantonio</a></b><br><sub>Bret&nbsp;Joseph&nbsp;Antonio</sub> | **170** | 106 |  | Binc Lab<br><sub>Gaborone</sub> |

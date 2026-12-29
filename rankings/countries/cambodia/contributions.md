@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/rithythul"><img src="https://avatars.githubusercontent.com/u/5461492?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/rithythul">rithythul</a></b><br><sub>&nbsp;</sub><br><br><b>3,240</b><br><sub>public contributions</sub><br><br><sub>&#64;koompi &#64;selendra &#64;bitr… · Phnom Penh</sub><br><sub><a href="https://github.com/rithythul/agent-skills">agent-skills</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="185" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/tangheng05"><img src="https://avatars.githubusercontent.com/u/76139625?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tangheng05">tangheng05</a></b><br><sub>Tang&nbsp;Heng</sub> | **2,982** | 2,895 | <a href="https://github.com/tangheng05/draxler.tech">draxler.tech</a><br><sub>★ 13</sub> | Horizxon Limited |
 | 5 | <a href="https://github.com/cbrunnkvist"><img src="https://avatars.githubusercontent.com/u/34006?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/cbrunnkvist">cbrunnkvist</a></b><br><sub>Conny&nbsp;Brunnkvist</sub> | **2,979** | 396 | <a href="https://github.com/cbrunnkvist/ansistrano-symfony-deploy">ansistrano-symfon…</a><br><sub>★ 68</sub> | https&#58;&#47;&#47;csi.ninzin.net&#47;<br><sub>Siem Reap</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="139" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="159" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/codewithmecoder"><img src="https://avatars.githubusercontent.com/u/69508607?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/codewithmecoder">codewithmecoder</a></b><br><sub>Ros&nbsp;Sokcheanith</sub> | **397** | 182 | <a href="https://github.com/codewithmecoder/full-stack-actix-web-crud">full-stack-actix-…</a><br><sub>★ 3</sub> | ABA Bank<br><sub>Phnom Penh</sub> |
 | 52 | <a href="https://github.com/vichhka-git"><img src="https://avatars.githubusercontent.com/u/51940586?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vichhka-git">vichhka-git</a></b><br><sub>VICHHKA&nbsp;P.</sub> | **389** | 355 | <a href="https://github.com/vichhka-git/OpenTor">OpenTor</a><br><sub>★ 147</sub> |  |

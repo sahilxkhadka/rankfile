@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/MohabMohie"><img src="https://avatars.githubusercontent.com/u/19201898?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/MohabMohie">MohabMohie</a></b><br><sub>Mohab&nbsp;Mohie</sub><br><br><b>870</b><br><sub>points</sub><br><br><sub>&#64;AutomatestHQ &#64;ShaftHQ · Giza</sub><br><sub><a href="https://github.com/MohabMohie/round28">round28</a> ★ 16</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="179" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="199" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/khaledhosny"><img src="https://avatars.githubusercontent.com/u/93914?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/khaledhosny">khaledhosny</a></b><br><sub>Khaled&nbsp;Hosny</sub> | **860** | 7,368 | <a href="https://github.com/khaledhosny/ots">ots</a><br><sub>★ 315</sub> | Alif Type<br><sub>Cairo</sub> |
 | 5 | <a href="https://github.com/AhmedNassar7"><img src="https://avatars.githubusercontent.com/u/119369731?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AhmedNassar7">AhmedNassar7</a></b><br><sub>Ahmed&nbsp;Nassar</sub> | **851** | 3,522 | <a href="https://github.com/AhmedNassar7/Software-Engineering">Software-Engineer…</a><br><sub>★ 537</sub> | <sub>Cairo</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="136" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="156" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/alash3al"><img src="https://avatars.githubusercontent.com/u/3078292?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alash3al">alash3al</a></b><br><sub>Mohammed&nbsp;Al&nbsp;Ashaal</sub> | **609** | 404 | <a href="https://github.com/alash3al/sqler">sqler</a><br><sub>★ 2.1k</sub> | &#64;cartona, &#64;speakol-ads<br><sub>Hurghada</sub> |
 | 52 | <a href="https://github.com/back1ply"><img src="https://avatars.githubusercontent.com/u/45536170?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/back1ply">back1ply</a></b><br><sub>Shehab&nbsp;Tarek</sub> | **607** | 861 | <a href="https://github.com/back1ply/SAP-Scripting-tracker">SAP-Scripting-tra…</a><br><sub>★ 38</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="132" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="152" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/abdullahmansss"><img src="https://avatars.githubusercontent.com/u/34492145?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/abdullahmansss">abdullahmansss</a></b><br><sub>Abdullah&nbsp;Mansour</sub> | **432** | 14 | <a href="https://github.com/abdullahmansss/udemy">udemy</a><br><sub>★ 291</sub> | <sub>Cairo</sub> |
 | 102 | <a href="https://github.com/AhmedYaser-Mt"><img src="https://avatars.githubusercontent.com/u/213768356?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AhmedYaser-Mt">AhmedYaser-Mt</a></b><br><sub>Ahmed&nbsp;Yaser&nbsp;Metwalli</sub> | **422** | 412 | <a href="https://github.com/AhmedYaser-Mt/Project-11-Input-and-Validation-Library-OOP">Project-11-Input-…</a><br><sub>★ 4</sub> | <sub>Al Isma'iliyah</sub> |

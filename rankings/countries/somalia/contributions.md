@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/a4koshin"><img src="https://avatars.githubusercontent.com/u/136695592?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/a4koshin">a4koshin</a></b><br><sub>Abdirahman&nbsp;Kooshin</sub><br><br><b>4,274</b><br><sub>public contributions</sub><br><br><sub>Jamhuuriya university o…</sub><br><sub><a href="https://github.com/a4koshin/HR_backup">HR&#95;backup</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="135" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Adam-Elmi"><img src="https://avatars.githubusercontent.com/u/121925340?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Adam-Elmi">Adam-Elmi</a></b><br><sub>Adam&nbsp;Elmi&nbsp;Eid</sub> | **3,416** | 0 | <a href="https://github.com/Adam-Elmi/SomCalendar">SomCalendar</a><br><sub>★ 4</sub> | <sub>Hargeisa</sub> |
 | 5 | <a href="https://github.com/apdufath"><img src="https://avatars.githubusercontent.com/u/221118550?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/apdufath">apdufath</a></b><br><sub>Abdifatah&nbsp;Bashe</sub> | **1,270** | 0 | <a href="https://github.com/apdufath/apdufath">apdufath</a><br><sub>★ 31</sub> | <sub>Hargeisa Somaliland</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="173" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="193" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/engabdullah-2024"><img src="https://avatars.githubusercontent.com/u/173546517?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/engabdullah-2024">engabdullah-2024</a></b><br><sub>Abdullah&nbsp;Ali</sub> | **172** | 0 | <a href="https://github.com/engabdullah-2024/HUMS">HUMS</a><br><sub>★ 2</sub> | Co-Founder &#38; Lead Dev O… |
 | 52 | <a href="https://github.com/Mustafaa4A"><img src="https://avatars.githubusercontent.com/u/67263432?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Mustafaa4A">Mustafaa4A</a></b><br><sub>Mustaf&nbsp;Abubakar&nbsp;Abdulla…</sub> | **168** | 3,651 | <a href="https://github.com/Mustafaa4A/exam-system">exam-system</a><br><sub>★ 3</sub> | &#64;bulsho-development-ban…<br><sub>Mogadishu</sub> |

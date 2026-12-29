@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/AssahBismarkabah"><img src="https://avatars.githubusercontent.com/u/134822946?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/AssahBismarkabah">AssahBismarkabah</a></b><br><sub>Assah&nbsp;Bismark</sub><br><br><b>787</b><br><sub>points</sub><br><br><sub>&#64;adorsys GmbH &#38; Co. KG</sub><br><sub><a href="https://github.com/AssahBismarkabah/Snif">Snif</a> ★ 19</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="134" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Christiantyemele"><img src="https://avatars.githubusercontent.com/u/144161981?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Christiantyemele">Christiantyemele</a></b><br><sub>Christian&nbsp;Yemele</sub> | **781** | 2,681 | <a href="https://github.com/Christiantyemele/RustPerfCache">RustPerfCache</a><br><sub>★ 3</sub> | Adorsys |
 | 5 | <a href="https://github.com/chapdel"><img src="https://avatars.githubusercontent.com/u/20987014?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/chapdel">chapdel</a></b><br><sub>Chapdel&nbsp;KAMGA</sub> | **778** | 6,983 | <a href="https://github.com/chapdel/qr-code">qr-code</a><br><sub>★ 7</sub> | &#64;notchafrica &#64;notchpay…<br><sub>Yaounde</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="148" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="168" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/CarlTeclancing"><img src="https://avatars.githubusercontent.com/u/89694441?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/CarlTeclancing">CarlTeclancing</a></b><br><sub>Yuven&nbsp;Carlson&nbsp;D</sub> | **557** | 333 | <a href="https://github.com/CarlTeclancing/carlteclancing">carlteclancing</a><br><sub>★ 7</sub> | CRESTLANCING |
 | 52 | <a href="https://github.com/carlylechia"><img src="https://avatars.githubusercontent.com/u/61721428?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/carlylechia">carlylechia</a></b><br><sub>Chia&nbsp;Carlyle</sub> | **554** | 679 | <a href="https://github.com/carlylechia/My-To-do-List">My-To-do-List</a><br><sub>★ 9</sub> | Software developer<br><sub>Douala</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="167" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="187" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/yll0rd"><img src="https://avatars.githubusercontent.com/u/114886588?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yll0rd">yll0rd</a></b><br><sub>Youmbi&nbsp;Leo&nbsp;&#40;Why-Lord&#41;</sub> | **399** | 258 | <a href="https://github.com/yll0rd/chat-project">chat-project</a><br><sub>★ 7</sub> | <sub>Bamenda</sub> |
 | 102 | <a href="https://github.com/NkwiCyril"><img src="https://avatars.githubusercontent.com/u/115645313?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/NkwiCyril">NkwiCyril</a></b><br><sub>Nkwi&nbsp;Cyril</sub> | **393** | 231 | <a href="https://github.com/NkwiCyril/true-car_web-design">true-car&#95;web-desi…</a><br><sub>★ 1</sub> |  |

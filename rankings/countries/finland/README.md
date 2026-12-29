@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/hugovk"><img src="https://avatars.githubusercontent.com/u/1324225?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/hugovk">hugovk</a></b><br><sub>Hugo&nbsp;van&nbsp;Kemenade</sub><br><br><b>898</b><br><sub>points</sub><br><br><sub>Helsinki</sub><br><sub><a href="https://github.com/hugovk/em-keyboard">em-keyboard</a> ★ 335</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="186" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="206" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/dalathegreat"><img src="https://avatars.githubusercontent.com/u/26695010?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dalathegreat">dalathegreat</a></b><br><sub>Daniel&nbsp;Öster</sub> | **894** | 2,534 | <a href="https://github.com/dalathegreat/Battery-Emulator">Battery-Emulator</a><br><sub>★ 3.1k</sub> | Dala's EV Repair<br><sub>Vaasa</sub> |
 | 5 | <a href="https://github.com/kijai"><img src="https://avatars.githubusercontent.com/u/40791699?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kijai">kijai</a></b><br><sub>Jukka&nbsp;Seppänen</sub> | **871** | 1,260 | <a href="https://github.com/kijai/ComfyUI-WanVideoWrapper">ComfyUI-WanVideoW…</a><br><sub>★ 6.9k</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="229" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="249" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/zmofei"><img src="https://avatars.githubusercontent.com/u/3351337?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/zmofei">zmofei</a></b><br><sub>Mofei&nbsp;Zhu</sub> | **733** | 637 | <a href="https://github.com/zmofei/coronavirus-2019-demo">coronavirus-2019-…</a><br><sub>★ 37</sub> | <a href="https://github.com/mapbox">mapbox</a> |
 | 52 | <a href="https://github.com/Jakousa"><img src="https://avatars.githubusercontent.com/u/6400208?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Jakousa">Jakousa</a></b><br><sub>Jami&nbsp;Kousa</sub> | **730** | 643 | <a href="https://github.com/Jakousa/pannugit">pannugit</a><br><sub>★ 2</sub> | &#64;Unity-Technologies and… |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="192" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="212" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Gekkio"><img src="https://avatars.githubusercontent.com/u/94033?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Gekkio">Gekkio</a></b><br><sub>Joonas&nbsp;Javanainen</sub> | **595** | 93 | <a href="https://github.com/Gekkio/mooneye-gb">mooneye-gb</a><br><sub>★ 969</sub> | Merulogic Oy<br><sub>Espoo</sub> |
 | 102 | <a href="https://github.com/Mikaela"><img src="https://avatars.githubusercontent.com/u/831184?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Mikaela">Mikaela</a></b><br><sub>Aminda&nbsp;Suomalainen&nbsp;⚧</sub> | **595** | 664 | <a href="https://github.com/Mikaela/shell-things">shell-things</a><br><sub>★ 27</sub> | <sub>Helsinki</sub> |

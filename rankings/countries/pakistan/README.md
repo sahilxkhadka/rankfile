@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/ammarahm-ed"><img src="https://avatars.githubusercontent.com/u/40239442?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/ammarahm-ed">ammarahm-ed</a></b><br><sub>Ammar&nbsp;Ahmed</sub><br><br><b>865</b><br><sub>points</sub><br><br><sub><a href="https://github.com/streetwriters">streetwriters</a></sub><br><sub><a href="https://github.com/ammarahm-ed/react-native-actions-sheet">react-native-acti…</a> ★ 2.2k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="172" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="192" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Dani-8"><img src="https://avatars.githubusercontent.com/u/156370366?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Dani-8">Dani-8</a></b><br><sub>Daniyal</sub> | **865** | 9,133 | <a href="https://github.com/Dani-8/DevGarden">DevGarden</a><br><sub>★ 57</sub> | <sub>Karachi</sub> |
 | 5 | <a href="https://github.com/shanraisshan"><img src="https://avatars.githubusercontent.com/u/11731897?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/shanraisshan">shanraisshan</a></b><br><sub>Shayan&nbsp;Rais</sub> | **858** | 2,202 | <a href="https://github.com/shanraisshan/claude-code-best-practice">claude-code-best-…</a><br><sub>★ 77k</sub> | disrupt.com<br><sub>Karachi</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="148" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="168" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ZainRk"><img src="https://avatars.githubusercontent.com/u/72198369?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ZainRk">ZainRk</a></b><br><sub>ZAINKEEPSCODE</sub> | **597** | 21 | <a href="https://github.com/ZainRk/Personal-Portfolio-React">Personal-Portfoli…</a><br><sub>★ 298</sub> | ZAINKEEPSCODE |
 | 52 | <a href="https://github.com/connect2abdulaziz"><img src="https://avatars.githubusercontent.com/u/141150154?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/connect2abdulaziz">connect2abdulaziz</a></b><br><sub>Abdul&nbsp;Aziz</sub> | **590** | 134 | <a href="https://github.com/connect2abdulaziz/legaldivorcedocs">legaldivorcedocs</a><br><sub>★ 1</sub> | <a href="https://github.com/Ace-Roadside">Ace-Roadside</a><br><sub>Lahore</sub> |

@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Chonwai"><img src="https://avatars.githubusercontent.com/u/13167806?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Chonwai">Chonwai</a></b><br><sub>Chonwai&nbsp;Un,&nbsp;Edison</sub><br><br><b>15,579</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/Chonwai/Revit_WebGL_React">Revit&#95;WebGL&#95;React</a> ★ 6</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="247" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="267" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/kenischu"><img src="https://avatars.githubusercontent.com/u/7392426?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kenischu">kenischu</a></b><br><sub>Kenis&nbsp;Chu</sub> | **9,988** | 21 | <a href="https://github.com/kenischu/ReSource">ReSource</a><br><sub>★ 233</sub> |  |
 | 5 | <a href="https://github.com/1orZero"><img src="https://avatars.githubusercontent.com/u/53516684?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/1orZero">1orZero</a></b><br><sub>Derek</sub> | **9,844** | 122 | <a href="https://github.com/1orZero/logseq-liked-Roam-Research-theme">logseq-liked-Roam…</a><br><sub>★ 2</sub> |  |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="191" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="211" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/swlok0"><img src="https://avatars.githubusercontent.com/u/47691322?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/swlok0">swlok0</a></b><br><sub>SwLOK0</sub> | **510** | 442 | <a href="https://github.com/swlok0/biu1-ragme-github">biu1-ragme-github</a><br><sub>★ 2</sub> | BiuFO |
 | 52 | <a href="https://github.com/emilyykchan"><img src="https://avatars.githubusercontent.com/u/64957547?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/emilyykchan">emilyykchan</a></b><br><sub>Emily&nbsp;Chan</sub> | **468** | 228 | <a href="https://github.com/emilyykchan/multi-sport-brain-injury-metrics">multi-sport-brain…</a><br><sub>★ 1</sub> | <sub>London</sub> |

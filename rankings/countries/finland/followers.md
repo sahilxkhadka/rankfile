@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/anisul-Islam"><img src="https://avatars.githubusercontent.com/u/28184926?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/anisul-Islam">anisul-Islam</a></b><br><sub>Anisul&nbsp;Islam</sub><br><br><b>6,787</b><br><sub>followers</sub><br><br><sub>Full-stack trainer at I… · Tampere</sub><br><sub><a href="https://github.com/anisul-Islam/react-assignment-1-products-listing-app">react-assignment-…</a> ★ 769</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="247" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="267" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/staltz"><img src="https://avatars.githubusercontent.com/u/90512?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/staltz">staltz</a></b><br><sub>André&nbsp;Staltz</sub> | **6,029** | 761 | <a href="https://github.com/staltz/rxmarbles">rxmarbles</a><br><sub>★ 4.2k</sub> | Socket, Inc.<br><sub>Helsinki</sub> |
 | 5 | <a href="https://github.com/iluwatar"><img src="https://avatars.githubusercontent.com/u/582346?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/iluwatar">iluwatar</a></b><br><sub>Ilkka&nbsp;Seppälä</sub> | **4,714** | 624 | <a href="https://github.com/iluwatar/java-design-patterns">java-design-patte…</a><br><sub>★ 95k</sub> | <a href="https://github.com/gofore">gofore</a> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="222" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="242" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/weijie-chen"><img src="https://avatars.githubusercontent.com/u/59842360?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/weijie-chen">weijie-chen</a></b><br><sub>Weijie&nbsp;Chen</sub> | **637** | 334 | <a href="https://github.com/weijie-chen/Linear-Algebra-With-Python">Linear-Algebra-Wi…</a><br><sub>★ 2.6k</sub> | <sub>Helsinki</sub> |
 | 52 | <a href="https://github.com/mstahv"><img src="https://avatars.githubusercontent.com/u/1478052?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mstahv">mstahv</a></b><br><sub>Matti&nbsp;Tahvonen</sub> | **630** | 734 | <a href="https://github.com/mstahv/spring-boot-spatial-example">spring-boot-spati…</a><br><sub>★ 145</sub> | <a href="https://github.com/vaadin">vaadin</a><br><sub>Turku</sub> |

@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="181" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="201" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/as1ndu"><img src="https://avatars.githubusercontent.com/u/4271996?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/as1ndu">as1ndu</a></b><br><sub>Asindu</sub> | **356** | 361 | <a href="https://github.com/as1ndu/minsc-vscode-extension">minsc-vscode-exte…</a><br><sub>★ 1</sub> | <a href="https://github.com/CassandraTechnology">CassandraTechnology</a><br><sub>Kampala</sub> |
 | 52 | <a href="https://github.com/AshabaJasper"><img src="https://avatars.githubusercontent.com/u/106011252?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AshabaJasper">AshabaJasper</a></b><br><sub>Ashaba&nbsp;Jasper</sub> | **355** | 2,145 | <a href="https://github.com/AshabaJasper/30_Days_Of_Python">30&#95;Days&#95;Of&#95;Python</a><br><sub>★ 3</sub> | <a href="https://github.com/Learnnovate-Africa">Learnnovate-Africa</a> |

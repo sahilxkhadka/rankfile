@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/tuanpmt"><img src="https://avatars.githubusercontent.com/u/1904924?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/tuanpmt">tuanpmt</a></b><br><sub>Tuan</sub><br><br><b>55,267</b><br><sub>contributions</sub><br><br><sub>Ho Chi Minh</sub><br><sub><a href="https://github.com/tuanpmt/esp_mqtt">esp&#95;mqtt</a> ★ 1.2k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="236" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="256" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/vinhnx"><img src="https://avatars.githubusercontent.com/u/1097578?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vinhnx">vinhnx</a></b><br><sub>Vinh&nbsp;Nguyen</sub> | **52,938** | 7,980 | <a href="https://github.com/vinhnx/VTCode">VTCode</a><br><sub>★ 938</sub> | <sub>Chau Doc</sub> |
 | 5 | <a href="https://github.com/datlechin"><img src="https://avatars.githubusercontent.com/u/56961917?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/datlechin">datlechin</a></b><br><sub>Ngô&nbsp;Quốc&nbsp;Đạt</sub> | **50,431** | 41,908 | <a href="https://github.com/datlechin/filament-menu-builder">filament-menu-bui…</a><br><sub>★ 146</sub> | <a href="https://github.com/TableProApp">TableProApp</a><br><sub>Ho Chi Minh</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="247" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="267" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/nomi-san"><img src="https://avatars.githubusercontent.com/u/38210249?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/nomi-san">nomi-san</a></b><br><sub>Nguyen&nbsp;Duy</sub> | **4,358** | 2,098 | <a href="https://github.com/nomi-san/parsec-vdd">parsec-vdd</a><br><sub>★ 5.9k</sub> | Nowhere, Inc. |
 | 52 | <a href="https://github.com/Khangtran94"><img src="https://avatars.githubusercontent.com/u/146164801?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Khangtran94">Khangtran94</a></b><br><sub>Khang&nbsp;Tran</sub> | **4,323** | 4,276 | <a href="https://github.com/Khangtran94/Find_Movie_Similarity">Find&#95;Movie&#95;Simila…</a><br><sub>★ 3</sub> | <sub>Ho Chi Minh City</sub> |

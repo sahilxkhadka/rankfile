@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Abbv75"><img src="https://avatars.githubusercontent.com/u/69138625?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Abbv75">Abbv75</a></b><br><sub>Younouss&nbsp;Boré</sub><br><br><b>6,429</b><br><sub>contributions</sub><br><br><sub>HorizonFuture · Bamako</sub><br><sub><a href="https://github.com/Abbv75/younouss">younouss</a> ★ 4</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="274" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="294" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/sudoping01"><img src="https://avatars.githubusercontent.com/u/84201601?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sudoping01">sudoping01</a></b><br><sub>sed</sub> | **6,376** | 1,473 | <a href="https://github.com/sudoping01/aws-kvs-webrtc-stream-dockerised">aws-kvs-webrtc-st…</a><br><sub>★ 10</sub> | <sub>Bamako</sub> |
 | 5 | <a href="https://github.com/flyBoy667"><img src="https://avatars.githubusercontent.com/u/172265230?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/flyBoy667">flyBoy667</a></b><br><sub>Salifou&nbsp;Dembélé</sub> | **6,231** | 12 | <a href="https://github.com/flyBoy667/flyBoy667">flyBoy667</a><br><sub>★ 2</sub> | Logic Fly |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="243" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="263" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ballasow"><img src="https://avatars.githubusercontent.com/u/122132979?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ballasow">ballasow</a></b><br><sub>Balla&nbsp;Sow</sub> | **364** | 364 |  | <sub>Bamako</sub> |
 | 52 | <a href="https://github.com/Mamdy017"><img src="https://avatars.githubusercontent.com/u/107038833?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Mamdy017">Mamdy017</a></b> | **351** | 7 | <a href="https://github.com/Mamdy017/testfile">testfile</a><br><sub>★ 1</sub> | <sub>Bamako</sub> |

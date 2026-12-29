@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/MohamedRejeb"><img src="https://avatars.githubusercontent.com/u/41842296?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/MohamedRejeb">MohamedRejeb</a></b><br><sub>Mohamed&nbsp;Rejeb</sub><br><br><b>849</b><br><sub>points</sub><br><br><sub><a href="https://github.com/AndalusiLLC">AndalusiLLC</a></sub><br><sub><a href="https://github.com/MohamedRejeb/compose-rich-editor">compose-rich-edit…</a> ★ 1.9k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="143" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="163" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/FindMalek"><img src="https://avatars.githubusercontent.com/u/74460583?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/FindMalek">FindMalek</a></b><br><sub>Malek&nbsp;Gara-Hellal</sub> | **842** | 6,564 | <a href="https://github.com/FindMalek/Syncify">Syncify</a><br><sub>★ 31</sub> | <a href="https://github.com/Jobflow-io">Jobflow-io</a> |
 | 5 | <a href="https://github.com/SectionTN"><img src="https://avatars.githubusercontent.com/u/73752904?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SectionTN">SectionTN</a></b><br><sub>Rayen&nbsp;Sbai</sub> | **789** | 2,785 | <a href="https://github.com/SectionTN/MoonMeet-CrossPlatform">MoonMeet-CrossPla…</a><br><sub>★ 34</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="185" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/OussamaRomdhane"><img src="https://avatars.githubusercontent.com/u/4337769?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/OussamaRomdhane">OussamaRomdhane</a></b><br><sub>Oussama</sub> | **541** | 107 | <a href="https://github.com/OussamaRomdhane/easy-converter">easy-converter</a><br><sub>★ 4</sub> | <a href="https://github.com/eiilo">eiilo</a><br><sub>France</sub> |
 | 52 | <a href="https://github.com/bahachammakhi"><img src="https://avatars.githubusercontent.com/u/44755179?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bahachammakhi">bahachammakhi</a></b><br><sub>Baha&nbsp;chammakhi</sub> | **536** | 36 | <a href="https://github.com/bahachammakhi/docker-react-nginx-blog">docker-react-ngin…</a><br><sub>★ 24</sub> | Vrtx<br><sub>Tunis</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="185" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/ayarii"><img src="https://avatars.githubusercontent.com/u/10113644?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ayarii">ayarii</a></b><br><sub>asmayarii</sub> | **386** | 61 | <a href="https://github.com/ayarii/Symfony">Symfony</a><br><sub>★ 33</sub> | <a href="https://github.com/esprit-upweb">esprit-upweb</a> |
 | 102 | <a href="https://github.com/aminebenjebli"><img src="https://avatars.githubusercontent.com/u/80284883?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/aminebenjebli">aminebenjebli</a></b><br><sub>Amine&nbsp;ben&nbsp;jebli</sub> | **384** | 67 | <a href="https://github.com/aminebenjebli/backend-template">backend-template</a><br><sub>★ 5</sub> | Spark Tallent Alliance<br><sub>Tunis</sub> |

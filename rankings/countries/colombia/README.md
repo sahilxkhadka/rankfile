@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/dfbustosus"><img src="https://avatars.githubusercontent.com/u/66847915?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/dfbustosus">dfbustosus</a></b><br><sub>David&nbsp;Bustos&nbsp;Usta</sub><br><br><b>809</b><br><sub>points</sub><br><br><sub>CLX</sub><br><sub><a href="https://github.com/dfbustosus/AI-Evoolve">AI-Evoolve</a> ★ 51</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="188" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="208" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/bjohansebas"><img src="https://avatars.githubusercontent.com/u/103585995?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bjohansebas">bjohansebas</a></b><br><sub>Sebastian&nbsp;Beltran</sub> | **803** | 2,414 | <a href="https://github.com/bjohansebas/mindfulyze">mindfulyze</a><br><sub>★ 4</sub> |  |
 | 5 | <a href="https://github.com/jkdevcode"><img src="https://avatars.githubusercontent.com/u/174388386?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jkdevcode">jkdevcode</a></b><br><sub>Dario&nbsp;Zamora</sub> | **802** | 726 | <a href="https://github.com/jkdevcode/trackmyexpenses">trackmyexpenses</a><br><sub>★ 81</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="159" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="179" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/sebastianvelace"><img src="https://avatars.githubusercontent.com/u/227471236?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sebastianvelace">sebastianvelace</a></b><br><sub>Sebasvelace</sub> | **571** | 1,904 | <a href="https://github.com/sebastianvelace/Exosphere">Exosphere</a><br><sub>★ 5</sub> |  |
 | 52 | <a href="https://github.com/Edu4rdSHL"><img src="https://avatars.githubusercontent.com/u/32582878?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Edu4rdSHL">Edu4rdSHL</a></b><br><sub>Eduard&nbsp;Tolosa</sub> | **564** | 730 | <a href="https://github.com/Edu4rdSHL/unimap">unimap</a><br><sub>★ 398</sub> | Somos Internet |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="130" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/rickbeerendonk"><img src="https://avatars.githubusercontent.com/u/479223?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rickbeerendonk">rickbeerendonk</a></b><br><sub>Rick&nbsp;Beerendonk</sub> | **461** | 953 | <a href="https://github.com/rickbeerendonk/react-examples">react-examples</a><br><sub>★ 21</sub> | <a href="https://github.com/Oblicum">Oblicum</a><br><sub>The Netherlands</sub> |
 | 102 | <a href="https://github.com/vanessamarely"><img src="https://avatars.githubusercontent.com/u/4331491?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vanessamarely">vanessamarely</a></b><br><sub>Vanessa&nbsp;Aristizabal</sub> | **460** | 601 | <a href="https://github.com/vanessamarely/recursos-frontend">recursos-frontend</a><br><sub>★ 160</sub> | <sub>Medellin</sub> |

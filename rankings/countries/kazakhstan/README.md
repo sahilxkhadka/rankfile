@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/D00mch"><img src="https://avatars.githubusercontent.com/u/14236531?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/D00mch">D00mch</a></b><br><sub>Artur&nbsp;Dumchev</sub><br><br><b>801</b><br><sub>points</sub><br><br><sub>Self</sub><br><sub><a href="https://github.com/D00mch/DartClojure">DartClojure</a> ★ 103</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="193" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="213" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/IlyaGulya"><img src="https://avatars.githubusercontent.com/u/668727?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/IlyaGulya">IlyaGulya</a></b><br><sub>Ilya&nbsp;Gulya</sub> | **796** | 6,336 | <a href="https://github.com/IlyaGulya/TodoAppDecomposeMviKotlin">TodoAppDecomposeM…</a><br><sub>★ 113</sub> | inDriver<br><sub>Almaty</sub> |
 | 5 | <a href="https://github.com/PhysShell"><img src="https://avatars.githubusercontent.com/u/45852143?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/PhysShell">PhysShell</a></b> | **791** | 3,527 | <a href="https://github.com/PhysShell/qubix">qubix</a><br><sub>★ 5</sub> | <sub>Almaty</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="168" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="188" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ZhymabekRoman"><img src="https://avatars.githubusercontent.com/u/61125068?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ZhymabekRoman">ZhymabekRoman</a></b><br><sub>Zhymabek&nbsp;Roman</sub> | **558** | 199 | <a href="https://github.com/ZhymabekRoman/Exagear-For-Termux">Exagear-For-Termux</a><br><sub>★ 216</sub> |  |
 | 52 | <a href="https://github.com/aianov"><img src="https://avatars.githubusercontent.com/u/122548754?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/aianov">aianov</a></b> | **552** | 83 | <a href="https://github.com/aianov/rustlings-plus">rustlings-plus</a><br><sub>★ 13</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="137" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="157" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/alexeiva"><img src="https://avatars.githubusercontent.com/u/16634089?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alexeiva">alexeiva</a></b><br><sub>Alexei&nbsp;Vanyashin</sub> | **398** | 283 | <a href="https://github.com/alexeiva/Arsenal">Arsenal</a><br><sub>★ 17</sub> | Cyreal Type Foundry<br><sub>Almaty</sub> |
 | 102 | <a href="https://github.com/ntaizhan"><img src="https://avatars.githubusercontent.com/u/78167331?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ntaizhan">ntaizhan</a></b><br><sub>Taizhanov&nbsp;Nurbek</sub> | **396** | 224 | <a href="https://github.com/ntaizhan/maxi_or_kairat">maxi&#95;or&#95;kairat</a><br><sub>★ 3</sub> | <sub>Shymkent</sub> |

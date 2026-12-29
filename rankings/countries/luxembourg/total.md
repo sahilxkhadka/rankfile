@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Agrawal-31"><img src="https://avatars.githubusercontent.com/u/26281127?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Agrawal-31">Agrawal-31</a></b><br><sub>Shishir&nbsp;Agrawal</sub><br><br><b>26,671</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/Agrawal-31/UberHackTag">UberHackTag</a> ★ 17</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="245" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="265" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/delian"><img src="https://avatars.githubusercontent.com/u/113510?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/delian">delian</a></b><br><sub>Delian&nbsp;Delchev</sub> | **20,280** | 20,179 | <a href="https://github.com/delian/node-rtmpapi">node-rtmpapi</a><br><sub>★ 95</sub> | Consultant<br><sub>Bulgaria</sub> |
 | 5 | <a href="https://github.com/leobenkel"><img src="https://avatars.githubusercontent.com/u/4960573?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/leobenkel">leobenkel</a></b><br><sub>Leo&nbsp;Benkel</sub> | **18,736** | 13 | <a href="https://github.com/leobenkel/ZparkIO">ZparkIO</a><br><sub>★ 176</sub> | <a href="https://github.com/Pure-Lambda">Pure-Lambda</a> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="247" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="267" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/geri4"><img src="https://avatars.githubusercontent.com/u/2748115?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/geri4">geri4</a></b><br><sub>Andrey&nbsp;Gerasimov</sub> | **1,941** | 1,941 | <a href="https://github.com/geri4/macos-borgbackup">macos-borgbackup</a><br><sub>★ 4</sub> | Gcore |
 | 52 | <a href="https://github.com/MaximeWillinger"><img src="https://avatars.githubusercontent.com/u/5830280?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MaximeWillinger">MaximeWillinger</a></b><br><sub>Maxime&nbsp;Willinger</sub> | **1,940** | 8 |  | <a href="https://github.com/JetflyAviation">JetflyAviation</a> |

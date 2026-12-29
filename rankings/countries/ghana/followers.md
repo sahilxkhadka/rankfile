@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/iamEtornam"><img src="https://avatars.githubusercontent.com/u/19475061?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/iamEtornam">iamEtornam</a></b><br><sub>Bright&nbsp;Etornam&nbsp;Sunu</sub><br><br><b>624</b><br><sub>followers</sub><br><br><sub>Accra</sub><br><sub><a href="https://github.com/iamEtornam/Tasky-Mobile-App">Tasky-Mobile-App</a> ★ 301</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="228" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="248" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/wycliffecomputerdoc"><img src="https://avatars.githubusercontent.com/u/171879088?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/wycliffecomputerdoc">wycliffecomputerdoc</a></b><br><sub>Wycliffe&nbsp;Kwame&nbsp;GYAMBIBI</sub> | **614** | 347 | <a href="https://github.com/wycliffecomputerdoc/Ai-resume-Analyzer">Ai-resume-Analyzer</a><br><sub>★ 7</sub> | Individual |
 | 5 | <a href="https://github.com/elidotco"><img src="https://avatars.githubusercontent.com/u/79024328?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/elidotco">elidotco</a></b><br><sub>Ebenezer&nbsp;Ametepeh</sub> | **512** | 315 | <a href="https://github.com/elidotco/CONTENT">CONTENT</a><br><sub>★ 46</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="158" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="178" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/AnimBadger"><img src="https://avatars.githubusercontent.com/u/109007785?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AnimBadger">AnimBadger</a></b><br><sub>Stephen&nbsp;Ansah&nbsp;Anim</sub> | **186** | 317 | <a href="https://github.com/AnimBadger/simple-microservice">simple-microservi…</a><br><sub>★ 2</sub> | <sub>Accra</sub> |
 | 52 | <a href="https://github.com/maxwellkwarteng7"><img src="https://avatars.githubusercontent.com/u/84866440?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/maxwellkwarteng7">maxwellkwarteng7</a></b><br><sub>Maxwell&nbsp;Nsiah&nbsp;Kwarteng</sub> | **184** | 488 | <a href="https://github.com/maxwellkwarteng7/Atlas-Commodities-">Atlas-Commodities-</a><br><sub>★ 1</sub> |  |

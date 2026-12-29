@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Shatlyk1011"><img src="https://avatars.githubusercontent.com/u/90685859?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Shatlyk1011">Shatlyk1011</a></b><br><sub>Shatlyk</sub><br><br><b>1,328</b><br><sub>public contributions</sub><br><br><sub>Turkmenabat</sub><br><sub><a href="https://github.com/Shatlyk1011/my-best-resources">my-best-resources</a> ★ 229</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="149" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="169" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/yusup-rd"><img src="https://avatars.githubusercontent.com/u/71926209?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yusup-rd">yusup-rd</a></b><br><sub>Yusup</sub> | **1,209** | 153 | <a href="https://github.com/yusup-rd/date-app">date-app</a><br><sub>★ 1</sub> | <sub>Ashgabat</sub> |
 | 5 | <a href="https://github.com/orazchollaev"><img src="https://avatars.githubusercontent.com/u/163140593?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/orazchollaev">orazchollaev</a></b><br><sub>Oraznyýaz&nbsp;Çollaýew</sub> | **1,198** | 60 | <a href="https://github.com/orazchollaev/nuxt-feature-starter">nuxt-feature-star…</a><br><sub>★ 24</sub> | Sada Zehin |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="123" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="143" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/saggeldi"><img src="https://avatars.githubusercontent.com/u/64743718?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/saggeldi">saggeldi</a></b><br><sub>Shageldi&nbsp;Alyyew</sub> | **83** | 0 | <a href="https://github.com/saggeldi/saggeldi">saggeldi</a><br><sub>★ 2</sub> |  |
 | 52 | <a href="https://github.com/AsmanHud"><img src="https://avatars.githubusercontent.com/u/100230676?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AsmanHud">AsmanHud</a></b><br><sub>Asman&#33;</sub> | **82** | 380 |  | Vilnius Gediminas Techn…<br><sub>Ashgabat</sub> |

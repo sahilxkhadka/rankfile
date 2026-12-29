@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/phanen"><img src="https://avatars.githubusercontent.com/u/91544758?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/phanen">phanen</a></b><br><sub>phanium</sub><br><br><b>766</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/phanen/nvim-suspicious-plugin-scanner">nvim-suspicious-p…</a> ★ 72</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="186" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="206" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Skalas"><img src="https://avatars.githubusercontent.com/u/5437081?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Skalas">Skalas</a></b><br><sub>Miguel&nbsp;Angel&nbsp;Escalante</sub> | **751** | 744 | <a href="https://github.com/Skalas/NoSQLO23">NoSQLO23</a><br><sub>★ 18</sub> | <sub>San Salvador</sub> |
 | 5 | <a href="https://github.com/SovereignTechnology"><img src="https://avatars.githubusercontent.com/u/260156366?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SovereignTechnology">SovereignTechnology</a></b><br><sub>sovtech</sub> | **744** | 5,327 | <a href="https://github.com/SovereignTechnology/nutflix-pear">nutflix-pear</a><br><sub>★ 8</sub> | 10E7 E964 6578 F41E 693… |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="210" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="230" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/jerivas"><img src="https://avatars.githubusercontent.com/u/2391102?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jerivas">jerivas</a></b><br><sub>Ed&nbsp;Rivas</sub> | **480** | 13 | <a href="https://github.com/jerivas/django-file-router">django-file-router</a><br><sub>★ 22</sub> |  |
 | 52 | <a href="https://github.com/MN03SGO"><img src="https://avatars.githubusercontent.com/u/146805872?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MN03SGO">MN03SGO</a></b><br><sub>Anthony&nbsp;Manuel&nbsp;Sigarán</sub> | **471** | 490 | <a href="https://github.com/MN03SGO/AuroraBo">AuroraBo</a><br><sub>★ 2</sub> | &#64;Kuskat-code - Freelance<br><sub>San Salvador</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="134" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="154" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/castillorobin"><img src="https://avatars.githubusercontent.com/u/30296610?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/castillorobin">castillorobin</a></b><br><sub>Robin&nbsp;Castillo</sub> | **330** | 382 |  | Universidad Católica de…<br><sub>Santa Ana</sub> |
 | 102 | <a href="https://github.com/hherzl"><img src="https://avatars.githubusercontent.com/u/7959805?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hherzl">hherzl</a></b><br><sub>HH</sub> | **330** | 62 | <a href="https://github.com/hherzl/EntityFrameworkCoreForTheEnterprise">EntityFrameworkCo…</a><br><sub>★ 150</sub> |  |

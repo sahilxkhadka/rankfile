@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/gatarelib"><img src="https://avatars.githubusercontent.com/u/29035759?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/gatarelib">gatarelib</a></b><br><sub>Gatare&nbsp;Libère</sub><br><br><b>148</b><br><sub>followers</sub><br><br><sub>BDO</sub><br><sub><a href="https://github.com/gatarelib/UI_UX-Kits">UI&#95;UX-Kits</a> ★ 6</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="195" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/EddyKubwimana"><img src="https://avatars.githubusercontent.com/u/92218436?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/EddyKubwimana">EddyKubwimana</a></b><br><sub>Eddy&nbsp;Kubwimana</sub> | **131** | 226 | <a href="https://github.com/EddyKubwimana/Login-interface-by-tkinter">Login-interface-b…</a><br><sub>★ 2</sub> | PayVista |
 | 5 | <a href="https://github.com/muco-rolle"><img src="https://avatars.githubusercontent.com/u/43722815?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/muco-rolle">muco-rolle</a></b><br><sub>Trésor&nbsp;Muco</sub> | **101** | 574 | <a href="https://github.com/muco-rolle/mucotresor.com">mucotresor.com</a><br><sub>★ 8</sub> | Leapa<br><sub>Bujumbura</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="215" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="235" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Tutyonick-Oscar"><img src="https://avatars.githubusercontent.com/u/125222173?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Tutyonick-Oscar">Tutyonick-Oscar</a></b> | **18** | 204 | <a href="https://github.com/Tutyonick-Oscar/usafiApp">usafiApp</a><br><sub>★ 1</sub> | Autafrika<br><sub>Bujumbura</sub> |
 | 52 | <a href="https://github.com/kitarabudju4-prog"><img src="https://avatars.githubusercontent.com/u/229487270?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kitarabudju4-prog">kitarabudju4-prog</a></b><br><sub>kitara&nbsp;budju</sub> | **18** | 95 |  | accademie du code<br><sub>Bujumbura</sub> |

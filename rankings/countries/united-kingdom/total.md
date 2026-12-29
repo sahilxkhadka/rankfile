@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/maziyarpanahi"><img src="https://avatars.githubusercontent.com/u/5762953?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/maziyarpanahi">maziyarpanahi</a></b><br><sub>Maziyar&nbsp;Panahi</sub><br><br><b>58,719</b><br><sub>contributions</sub><br><br><sub>Paris</sub><br><sub><a href="https://github.com/maziyarpanahi/openmed">openmed</a> ★ 6.3k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="248" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="268" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/PaulKinlan"><img src="https://avatars.githubusercontent.com/u/45510?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/PaulKinlan">PaulKinlan</a></b><br><sub>Paul&nbsp;Kinlan</sub> | **45,112** | 45,112 | <a href="https://github.com/PaulKinlan/WebIntents">WebIntents</a><br><sub>★ 482</sub> | Google<br><sub>Ruthin</sub> |
 | 5 | <a href="https://github.com/ascorbic"><img src="https://avatars.githubusercontent.com/u/213306?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ascorbic">ascorbic</a></b><br><sub>Matt&nbsp;Kane</sub> | **39,043** | 5,328 | <a href="https://github.com/ascorbic/unpic-img">unpic-img</a><br><sub>★ 2.1k</sub> | <a href="https://github.com/cloudflare">cloudflare</a><br><sub>UK</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="265" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="285" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ethomson"><img src="https://avatars.githubusercontent.com/u/1130014?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ethomson">ethomson</a></b><br><sub>Edward&nbsp;Thomson</sub> | **4,262** | 543 | <a href="https://github.com/ethomson/git-recover">git-recover</a><br><sub>★ 303</sub> | Vanta<br><sub>Cambridge</sub> |
 | 52 | <a href="https://github.com/julianstorer"><img src="https://avatars.githubusercontent.com/u/249953?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/julianstorer">julianstorer</a></b><br><sub>Julian&nbsp;Storer</sub> | **4,191** | 2,252 | <a href="https://github.com/julianstorer/GLADriver">GLADriver</a><br><sub>★ 1</sub> | &#64;Tracktion &#64;cmajor-lang…<br><sub>London</sub> |

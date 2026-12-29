@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/vtemian"><img src="https://avatars.githubusercontent.com/u/639771?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/vtemian">vtemian</a></b><br><sub>Vlad&nbsp;Temian</sub><br><br><b>24,832</b><br><sub>contributions</sub><br><br><sub>QED · Timisoara</sub><br><sub><a href="https://github.com/vtemian/octto">octto</a> ★ 528</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="259" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="279" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/sasurobert"><img src="https://avatars.githubusercontent.com/u/713090?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sasurobert">sasurobert</a></b><br><sub>Robert&nbsp;Sasu</sub> | **19,598** | 1,162 | <a href="https://github.com/sasurobert/multiversx-mcp-server">multiversx-mcp-se…</a><br><sub>★ 3</sub> |  |
 | 5 | <a href="https://github.com/vycdev"><img src="https://avatars.githubusercontent.com/u/49570123?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vycdev">vycdev</a></b> | **19,088** | 15,769 | <a href="https://github.com/vycdev/Kromacut">Kromacut</a><br><sub>★ 379</sub> |  |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="249" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="269" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/arturgrigor"><img src="https://avatars.githubusercontent.com/u/579087?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/arturgrigor">arturgrigor</a></b><br><sub>Artur&nbsp;Grigor</sub> | **3,597** | 3 | <a href="https://github.com/arturgrigor/AGImagePickerController">AGImagePickerCont…</a><br><sub>★ 414</sub> | <sub>Cluj-Napoca</sub> |
 | 52 | <a href="https://github.com/andreicioban"><img src="https://avatars.githubusercontent.com/u/7642654?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/andreicioban">andreicioban</a></b><br><sub>Andrei&nbsp;Cioban</sub> | **3,597** | 0 | <a href="https://github.com/andreicioban/Blog-posts-Fullstack-JS">Blog-posts-Fullst…</a><br><sub>★ 5</sub> | Assist Software |

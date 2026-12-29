@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="125" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="145" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/nlbkc2025-cell"><img src="https://avatars.githubusercontent.com/u/247511079?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/nlbkc2025-cell">nlbkc2025-cell</a></b><br><sub>Nabybk</sub> | **31** | 0 |  | Ycan Group<br><sub>Conakry</sub> |
 | 52 | <a href="https://github.com/MoDev-dev"><img src="https://avatars.githubusercontent.com/u/280052466?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MoDev-dev">MoDev-dev</a></b><br><sub>Mohamed</sub> | **31** | 0 |  | <sub>Conakry</sub> |

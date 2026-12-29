@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/wsdo"><img src="https://avatars.githubusercontent.com/u/9738969?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/wsdo">wsdo</a></b><br><sub>Xishu</sub><br><br><b>39,047</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/wsdo/figagi">figagi</a> ★ 10</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="260" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="280" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/looeee"><img src="https://avatars.githubusercontent.com/u/5307958?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/looeee">looeee</a></b><br><sub>Lewy&nbsp;Blue</sub> | **28,320** | 6 | <a href="https://github.com/looeee/discoverthreejs-site">discoverthreejs-s…</a><br><sub>★ 842</sub> | Discover three.js |
 | 5 | <a href="https://github.com/kevinheavey"><img src="https://avatars.githubusercontent.com/u/24635973?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kevinheavey">kevinheavey</a></b><br><sub>Kevin&nbsp;Heavey</sub> | **26,963** | 26,963 | <a href="https://github.com/kevinheavey/solders">solders</a><br><sub>★ 454</sub> | <sub>Dublin</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="233" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="253" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/thesimplekid"><img src="https://avatars.githubusercontent.com/u/8606367?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/thesimplekid">thesimplekid</a></b><br><sub>tsk</sub> | **3,220** | 2,978 | <a href="https://github.com/thesimplekid/cashcrab">cashcrab</a><br><sub>★ 21</sub> | <sub>Dublin</sub> |
 | 52 | <a href="https://github.com/adityastic"><img src="https://avatars.githubusercontent.com/u/11988517?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/adityastic">adityastic</a></b><br><sub>Aditya&nbsp;Gupta</sub> | **3,172** | 4 | <a href="https://github.com/adityastic/SnapStreakAutomationAndroid">SnapStreakAutomat…</a><br><sub>★ 6</sub> | <sub>Dublin</sub> |

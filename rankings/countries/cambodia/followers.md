@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="210" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="230" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/RathanakSreang"><img src="https://avatars.githubusercontent.com/u/12246079?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/RathanakSreang">RathanakSreang</a></b><br><sub>Sreang&nbsp;Rathanak</sub> | **66** | 291 | <a href="https://github.com/RathanakSreang/KhmerWordSegmentation">KhmerWordSegmenta…</a><br><sub>★ 14</sub> | <sub>Phnom Penh</sub> |
 | 52 | <a href="https://github.com/lykheang1"><img src="https://avatars.githubusercontent.com/u/38646804?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lykheang1">lykheang1</a></b><br><sub>MOEURN&nbsp;Lykheang</sub> | **64** | 192 |  | Quant researcher &#38; algo… |

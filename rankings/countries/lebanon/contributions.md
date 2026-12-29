@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/MrPancakes39"><img src="https://avatars.githubusercontent.com/u/41960961?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/MrPancakes39">MrPancakes39</a></b><br><sub>Sal&nbsp;Hasan</sub><br><br><b>4,566</b><br><sub>public contributions</sub><br><br><sub>Aley</sub><br><sub><a href="https://github.com/MrPancakes39/Desmos-Offline-Mode">Desmos-Offline-Mo…</a> ★ 77</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="183" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="203" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/JanoTheDev"><img src="https://avatars.githubusercontent.com/u/64414083?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/JanoTheDev">JanoTheDev</a></b><br><sub>Jean&nbsp;Haddad</sub> | **3,878** | 18,548 | <a href="https://github.com/JanoTheDev/paylix">paylix</a><br><sub>★ 2</sub> |  |
 | 5 | <a href="https://github.com/shahednasser"><img src="https://avatars.githubusercontent.com/u/27354907?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/shahednasser">shahednasser</a></b><br><sub>Shahed&nbsp;Nasser</sub> | **3,789** | 7,260 | <a href="https://github.com/shahednasser/awesome-resources">awesome-resources</a><br><sub>★ 2k</sub> | <a href="https://github.com/medusajs">medusajs</a><br><sub>Aaramoun</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="184" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="204" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Alikoaikk"><img src="https://avatars.githubusercontent.com/u/128914832?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Alikoaikk">Alikoaikk</a></b><br><sub>Ali&nbsp;Koaik</sub> | **246** | 260 | <a href="https://github.com/Alikoaikk/FORD_JOHNSON">FORD&#95;JOHNSON</a><br><sub>★ 1</sub> |  |
 | 52 | <a href="https://github.com/HabibMrad"><img src="https://avatars.githubusercontent.com/u/30547523?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/HabibMrad">HabibMrad</a></b><br><sub>Habib&nbsp;Mrad</sub> | **208** | 79 | <a href="https://github.com/HabibMrad/claude-code-reference">claude-code-refer…</a><br><sub>★ 2</sub> |  |

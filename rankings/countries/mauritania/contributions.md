@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/LhacenMed"><img src="https://avatars.githubusercontent.com/u/134001661?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/LhacenMed">LhacenMed</a></b><br><sub>Lhacen&nbsp;Med</sub><br><br><b>1,583</b><br><sub>public contributions</sub><br><br><sub>Nouakchott</sub><br><sub><a href="https://github.com/LhacenMed/Sona">Sona</a> ★ 19</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="164" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="184" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/TheRootBaba"><img src="https://avatars.githubusercontent.com/u/258647462?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/TheRootBaba">TheRootBaba</a></b><br><sub>BABA&nbsp;AHMED&nbsp;EL&nbsp;BEKAY</sub> | **1,318** | 2,435 | <a href="https://github.com/TheRootBaba/CloudShield-Lab">CloudShield-Lab</a><br><sub>★ 1</sub> | <sub>Muaritania</sub> |
 | 5 | <a href="https://github.com/OussamaTeyib"><img src="https://avatars.githubusercontent.com/u/103289000?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/OussamaTeyib">OussamaTeyib</a></b><br><sub>Oussama&nbsp;Teyib</sub> | **1,245** | 1,510 | <a href="https://github.com/OussamaTeyib/HelloWorld">HelloWorld</a><br><sub>★ 15</sub> | <sub>Nouakchott</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="161" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="181" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Amzo2000"><img src="https://avatars.githubusercontent.com/u/137612653?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Amzo2000">Amzo2000</a></b><br><sub>Amadou&nbsp;Diallo</sub> | **48** | 0 | <a href="https://github.com/Amzo2000/Joystick">Joystick</a><br><sub>★ 8</sub> | Betoo<br><sub>Nouakchott</sub> |
 | 52 | <a href="https://github.com/abdellahiheiballa"><img src="https://avatars.githubusercontent.com/u/25929712?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/abdellahiheiballa">abdellahiheiballa</a></b><br><sub>Abdellahi&nbsp;Heiballa</sub> | **47** | 0 | <a href="https://github.com/abdellahiheiballa/cartati-master">cartati-master</a><br><sub>★ 1</sub> | <sub>Nouakchott</sub> |

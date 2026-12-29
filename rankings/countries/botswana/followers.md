@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/PrimordialOrigin"><img src="https://avatars.githubusercontent.com/u/88948789?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/PrimordialOrigin">PrimordialOrigin</a></b><br><sub>Primordial</sub><br><br><b>119</b><br><sub>followers</sub><br><br><sub>Gaborone</sub><br><sub><a href="https://github.com/PrimordialOrigin/make-burger">make-burger</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="157" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="177" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Goitseone-Themba"><img src="https://avatars.githubusercontent.com/u/97857682?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Goitseone-Themba">Goitseone-Themba</a></b><br><sub>ISOTOPE&nbsp;&#124;&nbsp;THEMBA</sub> | **99** | 544 | <a href="https://github.com/Goitseone-Themba/git-thing">git-thing</a><br><sub>★ 3</sub> | Botswana International… |
 | 5 | <a href="https://github.com/darula-hpp"><img src="https://avatars.githubusercontent.com/u/24443769?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/darula-hpp">darula-hpp</a></b><br><sub>Olebogeng&nbsp;Mbedzi</sub> | **86** | 765 | <a href="https://github.com/darula-hpp/shimmer-from-structure">shimmer-from-stru…</a><br><sub>★ 1.1k</sub> | Gitwork<br><sub>Gaborone</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="186" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="206" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Chalebgwa"><img src="https://avatars.githubusercontent.com/u/15668752?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Chalebgwa">Chalebgwa</a></b><br><sub>Pako&nbsp;Chalebgwa</sub> | **16** | 419 | <a href="https://github.com/Chalebgwa/kkfx">kkfx</a><br><sub>★ 3</sub> | Alba Connect |
 | 52 | <a href="https://github.com/loag0"><img src="https://avatars.githubusercontent.com/u/97680285?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/loag0">loag0</a></b><br><sub>Loago&nbsp;Moremi</sub> | **16** | 363 | <a href="https://github.com/loag0/brAInwave">brAInwave</a><br><sub>★ 2</sub> |  |

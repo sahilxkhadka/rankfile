@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/MartinHeinz"><img src="https://avatars.githubusercontent.com/u/11890454?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/MartinHeinz">MartinHeinz</a></b><br><sub>Martin&nbsp;Heinz</sub><br><br><b>1,116</b><br><sub>followers</sub><br><br><sub>Bratislava</sub><br><sub><a href="https://github.com/MartinHeinz/python-project-blueprint">python-project-bl…</a> ★ 970</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="249" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="269" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ResoDev"><img src="https://avatars.githubusercontent.com/u/18404788?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ResoDev">ResoDev</a></b><br><sub>Matej&nbsp;Rešetár</sub> | **894** | 240 | <a href="https://github.com/ResoDev/freezed-error-demo">freezed-error-demo</a><br><sub>★ 4</sub> | <a href="https://github.com/ResoCoder">ResoCoder</a><br><sub>Košice</sub> |
 | 5 | <a href="https://github.com/filiphric"><img src="https://avatars.githubusercontent.com/u/23213553?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/filiphric">filiphric</a></b><br><sub>Filip&nbsp;Hric</sub> | **720** | 504 | <a href="https://github.com/filiphric/cypress-plugin-api">cypress-plugin-api</a><br><sub>★ 270</sub> | <sub>Senec</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="230" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="250" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/JakeBrakes1"><img src="https://avatars.githubusercontent.com/u/133702652?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/JakeBrakes1">JakeBrakes1</a></b><br><sub>JakeBrakes</sub> | **154** | 85 | <a href="https://github.com/JakeBrakes1/JakeBrakes1">JakeBrakes1</a><br><sub>★ 2</sub> | Youtube |
 | 52 | <a href="https://github.com/deathbeam"><img src="https://avatars.githubusercontent.com/u/5115805?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/deathbeam">deathbeam</a></b><br><sub>Tomas&nbsp;Slusny</sub> | **153** | 755 | <a href="https://github.com/deathbeam/dotfiles">dotfiles</a><br><sub>★ 113</sub> |  |

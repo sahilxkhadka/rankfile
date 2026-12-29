@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/bobbyiliev"><img src="https://avatars.githubusercontent.com/u/21223421?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/bobbyiliev">bobbyiliev</a></b><br><sub>Bobby&nbsp;Iliev</sub><br><br><b>899</b><br><sub>points</sub><br><br><sub><a href="https://github.com/MaterializeInc">MaterializeInc</a> · Sofia</sub><br><sub><a href="https://github.com/bobbyiliev/introduction-to-bash-scripting">introduction-to-b…</a> ★ 6.4k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="199" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="219" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/presmihaylov"><img src="https://avatars.githubusercontent.com/u/7642330?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/presmihaylov">presmihaylov</a></b><br><sub>Pres&nbsp;Mihaylov</sub> | **883** | 3,490 | <a href="https://github.com/presmihaylov/booknotes">booknotes</a><br><sub>★ 3.1k</sub> | <sub>Sofia</sub> |
 | 5 | <a href="https://github.com/ikawrakow"><img src="https://avatars.githubusercontent.com/u/48489457?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ikawrakow">ikawrakow</a></b><br><sub>Kawrakow</sub> | **867** | 2,038 | <a href="https://github.com/ikawrakow/ik_llama.cpp">ik&#95;llama.cpp</a><br><sub>★ 3.7k</sub> | Gentleman at large |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="192" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="212" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/vdsabev"><img src="https://avatars.githubusercontent.com/u/1333274?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vdsabev">vdsabev</a></b><br><sub>Vlad&nbsp;Sabev</sub> | **647** | 413 | <a href="https://github.com/vdsabev/overstate">overstate</a><br><sub>★ 9</sub> | <a href="https://github.com/PactInteractive">PactInteractive</a> |
 | 52 | <a href="https://github.com/pivanov"><img src="https://avatars.githubusercontent.com/u/191504?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/pivanov">pivanov</a></b><br><sub>Pavel&nbsp;Ivanov</sub> | **644** | 421 | <a href="https://github.com/pivanov/ctx-wire">ctx-wire</a><br><sub>★ 95</sub> | logicstar.ai |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="173" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="193" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/georgidhristov"><img src="https://avatars.githubusercontent.com/u/11928263?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/georgidhristov">georgidhristov</a></b><br><sub>Georgi&nbsp;Hristov</sub> | **474** | 370 | <a href="https://github.com/georgidhristov/georgidhristov">georgidhristov</a><br><sub>★ 1</sub> |  |
 | 102 | <a href="https://github.com/SSUzunov19"><img src="https://avatars.githubusercontent.com/u/63718736?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SSUzunov19">SSUzunov19</a></b><br><sub>Stas&nbsp;Uzunov</sub> | **474** | 16 | <a href="https://github.com/SSUzunov19/CV-Builder-AIBEST">CV-Builder-AIBEST</a><br><sub>★ 14</sub> | <a href="https://github.com/codingburgas">codingburgas</a><br><sub>Burgas</sub> |

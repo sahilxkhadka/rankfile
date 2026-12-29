@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/sfcheung"><img src="https://avatars.githubusercontent.com/u/7019263?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/sfcheung">sfcheung</a></b><br><sub>Shu&nbsp;Fai&nbsp;Cheung</sub><br><br><b>760</b><br><sub>points</sub><br><br><sub>University of Macau · Macao</sub><br><sub><a href="https://github.com/sfcheung/semptools">semptools</a> ★ 8</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="188" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="208" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/sou350121"><img src="https://avatars.githubusercontent.com/u/26254602?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sou350121">sou350121</a></b><br><sub>KenSou</sub> | **753** | 6,567 | <a href="https://github.com/sou350121/VLA-Handbook">VLA-Handbook</a><br><sub>★ 832</sub> |  |
 | 5 | <a href="https://github.com/godbout"><img src="https://avatars.githubusercontent.com/u/121373?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/godbout">godbout</a></b><br><sub>G.</sub> | **724** | 759 | <a href="https://github.com/godbout/kindaVim.blahblah">kindaVim.blahblah</a><br><sub>★ 1k</sub> | <a href="https://github.com/Sleeplessmind-Ltd">Sleeplessmind-Ltd</a><br><sub>Macao</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="127" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="147" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ken0225"><img src="https://avatars.githubusercontent.com/u/61583324?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ken0225">ken0225</a></b><br><sub>Ke"Ken"WANG</sub> | **382** | 218 | <a href="https://github.com/ken0225/RIS-Codes-Collection">RIS-Codes-Collect…</a><br><sub>★ 1.5k</sub> | Universidade Politécnic… |
 | 52 | <a href="https://github.com/HansiChan"><img src="https://avatars.githubusercontent.com/u/20923601?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/HansiChan">HansiChan</a></b><br><sub>Colin</sub> | **381** | 30 | <a href="https://github.com/HansiChan/SoccerPredictor">SoccerPredictor</a><br><sub>★ 64</sub> | Sands |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="185" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="205" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Carsonn-Liu"><img src="https://avatars.githubusercontent.com/u/61925840?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Carsonn-Liu">Carsonn-Liu</a></b><br><sub>Liu&nbsp;Xingchen</sub> | **235** | 101 | <a href="https://github.com/Carsonn-Liu/B3BPFN">B3BPFN</a><br><sub>★ 1</sub> | Macao Polytechnic Unive… |
 | 102 | <a href="https://github.com/lyz05"><img src="https://avatars.githubusercontent.com/u/11796777?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lyz05">lyz05</a></b><br><sub>Yuanzhe&nbsp;Liu</sub> | **235** | 17 | <a href="https://github.com/lyz05/danmaku">danmaku</a><br><sub>★ 132</sub> | <sub>Macao</sub> |

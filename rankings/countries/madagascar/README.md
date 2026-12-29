@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/DavFilsDev"><img src="https://avatars.githubusercontent.com/u/167893149?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/DavFilsDev">DavFilsDev</a></b><br><sub>F.&nbsp;Miharisoa&nbsp;David&nbsp;Fils…</sub><br><br><b>807</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/DavFilsDev/zenithAI-backend">zenithAI-backend</a> ★ 35</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="164" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="184" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Mathieu-bot"><img src="https://avatars.githubusercontent.com/u/199898191?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Mathieu-bot">Mathieu-bot</a></b><br><sub>Tafita&nbsp;Mathieu</sub> | **806** | 2,765 | <a href="https://github.com/Mathieu-bot/croquis">croquis</a><br><sub>★ 7</sub> |  |
 | 5 | <a href="https://github.com/Xpirix"><img src="https://avatars.githubusercontent.com/u/43842786?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Xpirix">Xpirix</a></b><br><sub>Lova&nbsp;Andriarimalala</sub> | **803** | 4,329 | <a href="https://github.com/Xpirix/qgis-osint">qgis-osint</a><br><sub>★ 80</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="146" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="166" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/yunisuthn"><img src="https://avatars.githubusercontent.com/u/47241138?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yunisuthn">yunisuthn</a></b><br><sub>Onisoa&nbsp;Tahina</sub> | **551** | 231 | <a href="https://github.com/yunisuthn/App-patte">App-patte</a><br><sub>★ 2</sub> | SOLUMADA |
 | 52 | <a href="https://github.com/MaminirinaEdwino"><img src="https://avatars.githubusercontent.com/u/159411990?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MaminirinaEdwino">MaminirinaEdwino</a></b><br><sub>Edwino&nbsp;maminirina</sub> | **549** | 1,506 | <a href="https://github.com/MaminirinaEdwino/cup_of_tea">cup&#95;of&#95;tea</a><br><sub>★ 5</sub> |  |

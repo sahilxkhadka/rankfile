@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/jan-jao"><img src="https://avatars.githubusercontent.com/u/18229355?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/jan-jao">jan-jao</a></b><br><sub>Jan&nbsp;Jao</sub><br><br><b>43</b><br><sub>followers</sub><br><br><sub>BitDigo.Ltd · Vientiane</sub><br><sub><a href="https://github.com/jan-jao/Vestimate-App-ui">Vestimate-App-ui</a> ★ 5</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="223" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="243" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/hippietrail"><img src="https://avatars.githubusercontent.com/u/533619?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hippietrail">hippietrail</a></b><br><sub>Andrew&nbsp;Dunbar</sub> | **40** | 804 | <a href="https://github.com/hippietrail/RetroGhidra">RetroGhidra</a><br><sub>★ 44</sub> | <sub>Vientiane</sub> |
 | 5 | <a href="https://github.com/XIAN-NMTH"><img src="https://avatars.githubusercontent.com/u/98262037?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/XIAN-NMTH">XIAN-NMTH</a></b><br><sub>XIAN&#95;NMTH</sub> | **36** | 89 |  | <sub>Vientiane</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="172" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="192" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Yingyony0097"><img src="https://avatars.githubusercontent.com/u/32405885?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Yingyony0097">Yingyony0097</a></b><br><sub>Saimond</sub> | **7** | 206 | <a href="https://github.com/Yingyony0097/blog">blog</a><br><sub>★ 1</sub> | <sub>Vientaine</sub> |
 | 52 | <a href="https://github.com/MaxSoudPouk"><img src="https://avatars.githubusercontent.com/u/104512737?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MaxSoudPouk">MaxSoudPouk</a></b><br><sub>Santiphab</sub> | **7** | 203 |  | <sub>Vientiane</sub> |

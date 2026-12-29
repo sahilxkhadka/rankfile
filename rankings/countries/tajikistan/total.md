@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/sr-44"><img src="https://avatars.githubusercontent.com/u/128609088?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/sr-44">sr-44</a></b><br><sub>Shahrom</sub><br><br><b>11,764</b><br><sub>contributions</sub><br><br><sub>Alif Bank</sub><br><sub><a href="https://github.com/sr-44/dots">dots</a> ★ 13</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="234" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="254" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/UMARJO9"><img src="https://avatars.githubusercontent.com/u/147089850?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/UMARJO9">UMARJO9</a></b><br><sub>Умарджон&nbsp;Нурмадов</sub> | **11,651** | 840 | <a href="https://github.com/UMARJO9/StudioLite">StudioLite</a><br><sub>★ 5</sub> |  |
 | 5 | <a href="https://github.com/umedsondoniyor"><img src="https://avatars.githubusercontent.com/u/8350817?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/umedsondoniyor">umedsondoniyor</a></b><br><sub>Umedzhon&nbsp;Izbasarov</sub> | **9,739** | 7 | <a href="https://github.com/umedsondoniyor/PyQT-Image-Processing-Desktop-app">PyQT-Image-Proces…</a><br><sub>★ 7</sub> | OneWell |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="229" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="249" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/sc0der"><img src="https://avatars.githubusercontent.com/u/44986984?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sc0der">sc0der</a></b><br><sub>Sirius&nbsp;Sufiev</sub> | **1,253** | 1 | <a href="https://github.com/sc0der/taqvimtjbot">taqvimtjbot</a><br><sub>★ 3</sub> | Alif Capital |
 | 52 | <a href="https://github.com/radzhabov-dev"><img src="https://avatars.githubusercontent.com/u/106809695?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/radzhabov-dev">radzhabov-dev</a></b><br><sub>Rustam&nbsp;Radzhabov</sub> | **1,236** | 6 | <a href="https://github.com/radzhabov-dev/Multiselect">Multiselect</a><br><sub>★ 1</sub> | <a href="https://github.com/alifcapital">alifcapital</a><br><sub>Khujand</sub> |

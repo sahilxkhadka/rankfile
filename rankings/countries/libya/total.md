@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Sokanon"><img src="https://avatars.githubusercontent.com/u/53493508?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Sokanon">Sokanon</a></b><br><sub>So</sub><br><br><b>24,423</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/beyondtheinnovation">beyondtheinnovation</a></sub><br><sub><a href="https://github.com/Sokanon/muslim-statusline">muslim-statusline</a> ★ 7</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="222" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="242" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/mohn93"><img src="https://avatars.githubusercontent.com/u/11969733?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mohn93">mohn93</a></b><br><sub>Mohaned&nbsp;Benmesken</sub> | **23,478** | 2,832 | <a href="https://github.com/mohn93/AdvancedPageControl">AdvancedPageContr…</a><br><sub>★ 667</sub> | Libyan Spider |
 | 5 | <a href="https://github.com/ayagaidi"><img src="https://avatars.githubusercontent.com/u/42711252?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ayagaidi">ayagaidi</a></b><br><sub>Yaya</sub> | **20,630** | 151 | <a href="https://github.com/ayagaidi/libyancityseeds">libyancityseeds</a><br><sub>★ 6</sub> | <sub>Tripoli</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="225" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="245" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/torgodly"><img src="https://avatars.githubusercontent.com/u/57685643?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/torgodly">torgodly</a></b><br><sub>Abdullah&nbsp;al-hajj</sub> | **2,232** | 486 | <a href="https://github.com/torgodly/Html2Media">Html2Media</a><br><sub>★ 49</sub> | <a href="https://github.com/Sahably">Sahably</a> |
 | 52 | <a href="https://github.com/alti3"><img src="https://avatars.githubusercontent.com/u/2446317?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alti3">alti3</a></b><br><sub>Altaher&nbsp;Emhemed</sub> | **2,116** | 192 | <a href="https://github.com/alti3/stk-mcp">stk-mcp</a><br><sub>★ 46</sub> | <sub>Tripoli</sub> |

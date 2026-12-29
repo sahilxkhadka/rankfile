@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/rihhanna"><img src="https://avatars.githubusercontent.com/u/135016746?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/rihhanna">rihhanna</a></b><br><sub>Rehana&nbsp;Hassan&nbsp;Muhumed</sub><br><br><b>674</b><br><sub>followers</sub><br><br><sub>bitnoma.tech · Hargeisa</sub><br><sub><a href="https://github.com/rihhanna/machine-learning-journey">machine-learning-…</a> ★ 8</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="167" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="187" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/omartood"><img src="https://avatars.githubusercontent.com/u/129175570?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/omartood">omartood</a></b><br><sub>Omar&nbsp;Tood</sub> | **609** | 709 | <a href="https://github.com/omartood/python-course-dugsiiye">python-course-dug…</a><br><sub>★ 43</sub> | Instructor &#38; Researcher… |
 | 5 | <a href="https://github.com/Sharmasheeno"><img src="https://avatars.githubusercontent.com/u/135059937?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Sharmasheeno">Sharmasheeno</a></b><br><sub>Sharmake&nbsp;Hassan</sub> | **544** | 411 | <a href="https://github.com/Sharmasheeno/testapp">testapp</a><br><sub>★ 3</sub> | sharmacadenuur2017&#64;gmai… |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="211" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="231" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/abdirizak-alaaja"><img src="https://avatars.githubusercontent.com/u/102373033?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/abdirizak-alaaja">abdirizak-alaaja</a></b><br><sub>Abdirisak&nbsp;abdullahi&nbsp;hus…</sub> | **57** | 420 | <a href="https://github.com/abdirizak-alaaja/jikan-gin-api">jikan-gin-api</a><br><sub>★ 2</sub> | <sub>Mogadishu</sub> |
 | 52 | <a href="https://github.com/Abdrihman-Hussein"><img src="https://avatars.githubusercontent.com/u/178462191?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Abdrihman-Hussein">Abdrihman-Hussein</a></b><br><sub>Abdirahman&nbsp;Hussein</sub> | **56** | 453 | <a href="https://github.com/Abdrihman-Hussein/Flood-prediction-">Flood-prediction-</a><br><sub>★ 6</sub> |  |

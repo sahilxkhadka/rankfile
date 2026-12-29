@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Classic298"><img src="https://avatars.githubusercontent.com/u/27028174?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Classic298">Classic298</a></b><br><sub>&nbsp;</sub><br><br><b>11,850</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/Classic298/open-webui-plugins">open-webui-plugins</a> ★ 658</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="197" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="217" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/musichen"><img src="https://avatars.githubusercontent.com/u/7377421?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/musichen">musichen</a></b><br><sub>Alexander&nbsp;Musichen</sub> | **10,848** | 3,772 | <a href="https://github.com/musichen/qedit">qedit</a><br><sub>★ 36</sub> | WebBoxes |
 | 5 | <a href="https://github.com/mitsuhiko"><img src="https://avatars.githubusercontent.com/u/7396?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mitsuhiko">mitsuhiko</a></b><br><sub>Armin&nbsp;Ronacher</sub> | **10,303** | 5,873 | <a href="https://github.com/mitsuhiko/agent-stuff">agent-stuff</a><br><sub>★ 3.3k</sub> | Earendil |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="194" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="214" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/kevinpapst"><img src="https://avatars.githubusercontent.com/u/533162?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kevinpapst">kevinpapst</a></b><br><sub>Kevin&nbsp;Papst</sub> | **1,754** | 0 | <a href="https://github.com/kevinpapst/AdminLTEBundle">AdminLTEBundle</a><br><sub>★ 209</sub> | <a href="https://github.com/Kimai">Kimai</a> |
 | 52 | <a href="https://github.com/priscilawebdev"><img src="https://avatars.githubusercontent.com/u/29228205?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/priscilawebdev">priscilawebdev</a></b><br><sub>Priscila&nbsp;Oliveira</sub> | **1,729** | 530 | <a href="https://github.com/priscilawebdev/comprehend-first-presentation">comprehend-first-…</a><br><sub>★ 1</sub> | Sentry<br><sub>Vienna</sub> |

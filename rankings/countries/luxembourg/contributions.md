@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/b-rodrigues"><img src="https://avatars.githubusercontent.com/u/2998834?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/b-rodrigues">b-rodrigues</a></b><br><sub>Bruno&nbsp;Rodrigues</sub><br><br><b>7,733</b><br><sub>public contributions</sub><br><br><sub>MESR, Luxembourg</sub><br><sub><a href="https://github.com/b-rodrigues/rap4all">rap4all</a> ★ 114</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="172" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="192" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/costezki"><img src="https://avatars.githubusercontent.com/u/13567133?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/costezki">costezki</a></b><br><sub>Eugeniu&nbsp;Costetchi</sub> | **6,467** | 2,403 | <a href="https://github.com/costezki/awesome-nlprojects">awesome-nlprojects</a><br><sub>★ 366</sub> | <a href="https://github.com/meaningfy-ws">meaningfy-ws</a> |
 | 5 | <a href="https://github.com/ClementJanssens"><img src="https://avatars.githubusercontent.com/u/4153839?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ClementJanssens">ClementJanssens</a></b><br><sub>Clément&nbsp;Janssens</sub> | **5,283** | 24,929 | <a href="https://github.com/ClementJanssens/airpng-generator">airpng-generator</a><br><sub>★ 1</sub> | <sub>Belgium</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="188" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="208" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/defane"><img src="https://avatars.githubusercontent.com/u/4946727?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/defane">defane</a></b> | **334** | 0 | <a href="https://github.com/defane/opnsense_alias_updater">opnsense&#95;alias&#95;up…</a><br><sub>★ 5</sub> |  |
 | 52 | <a href="https://github.com/alexsoft"><img src="https://avatars.githubusercontent.com/u/1451894?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alexsoft">alexsoft</a></b><br><sub>Alex&nbsp;Plekhanov</sub> | **321** | 221 | <a href="https://github.com/alexsoft/L4-Webserver-Config-Generator">L4-Webserver-Conf…</a><br><sub>★ 8</sub> |  |

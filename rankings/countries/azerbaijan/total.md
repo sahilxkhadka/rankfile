@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/nazarli-shabnam"><img src="https://avatars.githubusercontent.com/u/193402395?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/nazarli-shabnam">nazarli-shabnam</a></b><br><sub>Shabnam</sub><br><br><b>14,090</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/nazarli-shabnam/clevis">clevis</a> ★ 145</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="234" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="254" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/uluQulu"><img src="https://avatars.githubusercontent.com/u/33269249?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/uluQulu">uluQulu</a></b><br><sub>Shahriyar&nbsp;Guliyev</sub> | **10,421** | 3 |  | AgroChat |
 | 5 | <a href="https://github.com/eynullabeyli"><img src="https://avatars.githubusercontent.com/u/26843591?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/eynullabeyli">eynullabeyli</a></b><br><sub>Yusif&nbsp;Eynullabayli</sub> | **9,389** | 186 | <a href="https://github.com/eynullabeyli/payriff-payout-documentation">payriff-payout-do…</a><br><sub>★ 6</sub> | Earth<br><sub>Baku</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="256" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="276" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Theyka"><img src="https://avatars.githubusercontent.com/u/34212813?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Theyka">Theyka</a></b> | **1,654** | 244 | <a href="https://github.com/Theyka/Turnstile-Solver">Turnstile-Solver</a><br><sub>★ 1k</sub> |  |
 | 52 | <a href="https://github.com/t2ncay"><img src="https://avatars.githubusercontent.com/u/68643463?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/t2ncay">t2ncay</a></b><br><sub>Tuncay</sub> | **1,647** | 1,646 | <a href="https://github.com/t2ncay/vyne">vyne</a><br><sub>★ 33</sub> | CodePlanet |

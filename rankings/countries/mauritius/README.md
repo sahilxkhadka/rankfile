@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/EdgarEldy"><img src="https://avatars.githubusercontent.com/u/26207338?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/EdgarEldy">EdgarEldy</a></b><br><sub>EDGAR&nbsp;MUHAMYANGABO</sub><br><br><b>760</b><br><sub>points</sub><br><br><sub><a href="https://github.com/Accenture">Accenture</a></sub><br><sub><a href="https://github.com/EdgarEldy/nodejs-express-sequelize-tutorial">nodejs-express-se…</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="170" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/asvinb"><img src="https://avatars.githubusercontent.com/u/31818?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/asvinb">asvinb</a></b><br><sub>Asvin&nbsp;Balloo</sub> | **724** | 2,030 | <a href="https://github.com/asvinb/pixidou">pixidou</a><br><sub>★ 43</sub> | <a href="https://github.com/10up">10up</a> |
 | 5 | <a href="https://github.com/BarbUk"><img src="https://avatars.githubusercontent.com/u/64371?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BarbUk">BarbUk</a></b><br><sub>Julien&nbsp;Virey</sub> | **700** | 728 | <a href="https://github.com/BarbUk/dotfiles">dotfiles</a><br><sub>★ 34</sub> | <a href="https://github.com/oceandba">oceandba</a> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="162" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="182" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/KingshukChatterjee007"><img src="https://avatars.githubusercontent.com/u/117096809?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/KingshukChatterjee007">KingshukChatterjee007</a></b><br><sub>Lee</sub> | **432** | 512 | <a href="https://github.com/KingshukChatterjee007/Omniray-Avx2-Cpu-based-SLAM-framework">Omniray-Avx2-Cpu-…</a><br><sub>★ 11</sub> | Nexveda<br><sub>quatre bornes</sub> |
 | 52 | <a href="https://github.com/rohan-bhautoo"><img src="https://avatars.githubusercontent.com/u/47154593?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rohan-bhautoo">rohan-bhautoo</a></b><br><sub>Rohan</sub> | **428** | 75 | <a href="https://github.com/rohan-bhautoo/Python-Web-Scraper">Python-Web-Scraper</a><br><sub>★ 4</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="133" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="153" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Nehal-Bhautoo"><img src="https://avatars.githubusercontent.com/u/66138528?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Nehal-Bhautoo">Nehal-Bhautoo</a></b><br><sub>Nehal&nbsp;Bhautoo</sub> | **273** | 7 | <a href="https://github.com/Nehal-Bhautoo/Flutter-Voice-Control-App">Flutter-Voice-Con…</a><br><sub>★ 6</sub> | Uniicy |
 | 102 | <a href="https://github.com/oleg-nar"><img src="https://avatars.githubusercontent.com/u/286403874?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/oleg-nar">oleg-nar</a></b><br><sub>Oleg&nbsp;Narainen</sub> | **273** | 19 | <a href="https://github.com/oleg-nar/vulnchecker">vulnchecker</a><br><sub>★ 1</sub> | Team Black Reef |

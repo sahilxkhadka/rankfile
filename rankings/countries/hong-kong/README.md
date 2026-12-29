@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/johnsoncodehk"><img src="https://avatars.githubusercontent.com/u/16279759?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/johnsoncodehk">johnsoncodehk</a></b><br><sub>Johnson&nbsp;Chu</sub><br><br><b>880</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/johnsoncodehk/tsslint">tsslint</a> ★ 638</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="219" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="239" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/edmundhung"><img src="https://avatars.githubusercontent.com/u/8258047?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/edmundhung">edmundhung</a></b><br><sub>Edmund&nbsp;Hung</sub> | **859** | 1,511 | <a href="https://github.com/edmundhung/conform">conform</a><br><sub>★ 2.6k</sub> |  |
 | 5 | <a href="https://github.com/tiann"><img src="https://avatars.githubusercontent.com/u/4233744?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tiann">tiann</a></b><br><sub>weishu</sub> | **859** | 1,707 | <a href="https://github.com/tiann/KernelSU">KernelSU</a><br><sub>★ 23k</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="189" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="209" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/tjb-tech"><img src="https://avatars.githubusercontent.com/u/56426168?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tjb-tech">tjb-tech</a></b><br><sub>Jiabin&nbsp;Tang</sub> | **642** | 526 | <a href="https://github.com/tjb-tech/agent.midware">agent.midware</a><br><sub>★ 2</sub> | HKU |
 | 52 | <a href="https://github.com/jijiechen"><img src="https://avatars.githubusercontent.com/u/1180092?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jijiechen">jijiechen</a></b><br><sub>Jay&nbsp;Jijie&nbsp;Chen</sub> | **638** | 68 | <a href="https://github.com/jijiechen/kncs">kncs</a><br><sub>★ 19</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="131" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="151" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/hsyodyssey"><img src="https://avatars.githubusercontent.com/u/47173566?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hsyodyssey">hsyodyssey</a></b><br><sub>Siyuan.H</sub> | **463** | 47 | <a href="https://github.com/hsyodyssey/awesome-parallel-blockchain">awesome-parallel-…</a><br><sub>★ 39</sub> |  |
 | 102 | <a href="https://github.com/TianyuFan0504"><img src="https://avatars.githubusercontent.com/u/87062283?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/TianyuFan0504">TianyuFan0504</a></b><br><sub>Tianyu&nbsp;Fan</sub> | **463** | 370 | <a href="https://github.com/TianyuFan0504/awesome-spatio-temporal-graph">awesome-spatio-te…</a><br><sub>★ 19</sub> | The University of Hong… |

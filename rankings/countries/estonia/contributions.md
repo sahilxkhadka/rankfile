@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Wirasm"><img src="https://avatars.githubusercontent.com/u/152263317?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Wirasm">Wirasm</a></b><br><sub>Rasmus&nbsp;Widing</sub><br><br><b>15,675</b><br><sub>public contributions</sub><br><br><sub>widinglabs · tallinn</sub><br><sub><a href="https://github.com/Wirasm/prp">prp</a> ★ 2.3k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="208" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="228" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/livenson"><img src="https://avatars.githubusercontent.com/u/524168?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/livenson">livenson</a></b><br><sub>Ilja&nbsp;Livenson</sub> | **15,581** | 0 | <a href="https://github.com/livenson/vcdm">vcdm</a><br><sub>★ 14</sub> |  |
 | 5 | <a href="https://github.com/egonelbre"><img src="https://avatars.githubusercontent.com/u/192964?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/egonelbre">egonelbre</a></b><br><sub>Egon&nbsp;Elbre</sub> | **9,669** | 8,155 | <a href="https://github.com/egonelbre/gophers">gophers</a><br><sub>★ 3.9k</sub> |  |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="178" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="198" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/worthant"><img src="https://avatars.githubusercontent.com/u/43885024?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/worthant">worthant</a></b><br><sub>Boris&nbsp;Dvorkin</sub> | **705** | 320 | <a href="https://github.com/worthant/Higher-Mathematics">Higher-Mathematics</a><br><sub>★ 25</sub> | &#64;AtomicBot-ai &#64;Imtjl |
 | 52 | <a href="https://github.com/Avamander"><img src="https://avatars.githubusercontent.com/u/5392141?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Avamander">Avamander</a></b> | **684** | 3,509 | <a href="https://github.com/Avamander/arduino-tvout">arduino-tvout</a><br><sub>★ 385</sub> |  |

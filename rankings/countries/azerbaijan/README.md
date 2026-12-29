@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/nurullaibadov"><img src="https://avatars.githubusercontent.com/u/151769024?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/nurullaibadov">nurullaibadov</a></b><br><sub>Nurulla&nbsp;Ibadov</sub><br><br><b>776</b><br><sub>points</sub><br><br><sub>PeerStack</sub><br><sub><a href="https://github.com/nurullaibadov/login-page">login-page</a> ★ 3</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="184" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="204" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Sadykhzadeh"><img src="https://avatars.githubusercontent.com/u/51178055?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Sadykhzadeh">Sadykhzadeh</a></b><br><sub>Azer&nbsp;Sadykhzadeh</sub> | **775** | 6,262 | <a href="https://github.com/Sadykhzadeh/unsolved-cf-problems">unsolved-cf-probl…</a><br><sub>★ 12</sub> | CodeAny<br><sub>Baku</sub> |
 | 5 | <a href="https://github.com/RasulOs"><img src="https://avatars.githubusercontent.com/u/93621555?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/RasulOs">RasulOs</a></b><br><sub>Rasul&nbsp;Osmanbayli</sub> | **745** | 1,601 | <a href="https://github.com/RasulOs/deki">deki</a><br><sub>★ 135</sub> | droidrun<br><sub>Baku</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="195" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="215" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/javidselimov"><img src="https://avatars.githubusercontent.com/u/44189780?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/javidselimov">javidselimov</a></b><br><sub>Javid&nbsp;Z&nbsp;Salimov</sub> | **453** | 204 | <a href="https://github.com/javidselimov/brotherhood">brotherhood</a><br><sub>★ 4</sub> | <a href="https://github.com/cbar">cbar</a> |
 | 52 | <a href="https://github.com/YunisAslan"><img src="https://avatars.githubusercontent.com/u/116701279?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/YunisAslan">YunisAslan</a></b><br><sub>Yunis</sub> | **453** | 119 | <a href="https://github.com/YunisAslan/Botanical-Store">Botanical-Store</a><br><sub>★ 14</sub> | <sub>Baku</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="158" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="178" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/telmanhaji"><img src="https://avatars.githubusercontent.com/u/242572096?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/telmanhaji">telmanhaji</a></b><br><sub>Telman&nbsp;H.</sub> | **306** | 688 |  | <sub>Baku</sub> |
 | 102 | <a href="https://github.com/lemanmiriyeva"><img src="https://avatars.githubusercontent.com/u/68780050?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lemanmiriyeva">lemanmiriyeva</a></b><br><sub>Ləman&nbsp;Miriyeva</sub> | **291** | 231 | <a href="https://github.com/lemanmiriyeva/EDrinkMarket">EDrinkMarket</a><br><sub>★ 9</sub> | Tech Academy<br><sub>Baku</sub> |

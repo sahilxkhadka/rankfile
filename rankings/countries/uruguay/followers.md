@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/fedegonc"><img src="https://avatars.githubusercontent.com/u/97002761?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/fedegonc">fedegonc</a></b><br><sub>federico&nbsp;goncalvez</sub><br><br><b>501</b><br><sub>followers</sub><br><br><sub>Rivera</sub><br><sub><a href="https://github.com/fedegonc/Spring">Spring</a> ★ 4</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="195" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="215" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/damiansire"><img src="https://avatars.githubusercontent.com/u/32693792?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/damiansire">damiansire</a></b><br><sub>Damian&nbsp;Sire</sub> | **471** | 720 | <a href="https://github.com/damiansire/web-worker-patterns">web-worker-patter…</a><br><sub>★ 174</sub> |  |
 | 5 | <a href="https://github.com/Maypoo"><img src="https://avatars.githubusercontent.com/u/117490665?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Maypoo">Maypoo</a></b><br><sub>Mauro</sub> | **439** | 439 | <a href="https://github.com/Maypoo/KnowMe">KnowMe</a><br><sub>★ 6</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="244" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="264" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/GitRepoFabi"><img src="https://avatars.githubusercontent.com/u/188477109?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/GitRepoFabi">GitRepoFabi</a></b><br><sub>Fabián&nbsp;Larrosa</sub> | **108** | 409 | <a href="https://github.com/GitRepoFabi/pagina-evento">pagina-evento</a><br><sub>★ 1</sub> | <sub>Montevideo</sub> |
 | 52 | <a href="https://github.com/devnacho"><img src="https://avatars.githubusercontent.com/u/623766?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/devnacho">devnacho</a></b><br><sub>Ignacio&nbsp;Gutierrez</sub> | **107** | 715 | <a href="https://github.com/devnacho/mountain_view">mountain&#95;view</a><br><sub>★ 274</sub> | CTO Timeline<br><sub>Montevideo</sub> |

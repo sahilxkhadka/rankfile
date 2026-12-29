@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/sonnysangha"><img src="https://avatars.githubusercontent.com/u/24712956?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/sonnysangha">sonnysangha</a></b><br><sub>Sonny&nbsp;Sangha</sub><br><br><b>5,178</b><br><sub>followers</sub><br><br><sub>Dubai</sub><br><sub><a href="https://github.com/sonnysangha/Resume-Portfolio-Starter-pack">Resume-Portfolio-…</a> ★ 459</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="201" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="221" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/zuhairhalawa"><img src="https://avatars.githubusercontent.com/u/71436209?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/zuhairhalawa">zuhairhalawa</a></b><br><sub>Zuhair&nbsp;Halawa</sub> | **4,459** | 659 | <a href="https://github.com/zuhairhalawa/AdvisoryGuard">AdvisoryGuard</a><br><sub>★ 1.3k</sub> | <a href="https://github.com/nfcer">nfcer</a><br><sub>Dubai</sub> |
 | 5 | <a href="https://github.com/batermj"><img src="https://avatars.githubusercontent.com/u/250445?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/batermj">batermj</a></b><br><sub>Bater.Makhabel</sub> | **1,803** | 151 | <a href="https://github.com/batermj/data_sciences_campaign">data&#95;sciences&#95;cam…</a><br><sub>★ 111</sub> | META4ALL<br><sub>Abu Dhabi</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="191" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="211" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/morethanwords"><img src="https://avatars.githubusercontent.com/u/25210241?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/morethanwords">morethanwords</a></b><br><sub>Eduard&nbsp;Kuzmenko</sub> | **434** | 694 | <a href="https://github.com/morethanwords/tweb">tweb</a><br><sub>★ 2.8k</sub> | <sub>Dubai</sub> |
 | 52 | <a href="https://github.com/divyanshub024"><img src="https://avatars.githubusercontent.com/u/16731434?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/divyanshub024">divyanshub024</a></b><br><sub>Divyanshu&nbsp;Bhargava</sub> | **421** | 706 | <a href="https://github.com/divyanshub024/AndroidDraw">AndroidDraw</a><br><sub>★ 446</sub> | <a href="https://github.com/StacDev">StacDev</a><br><sub>Abu Dhabi</sub> |

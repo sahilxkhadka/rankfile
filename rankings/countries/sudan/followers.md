@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/shoukreytom"><img src="https://avatars.githubusercontent.com/u/45360813?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/shoukreytom">shoukreytom</a></b><br><sub>Shoukrey&nbsp;Tom</sub><br><br><b>190</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/shoukreytom/pdfstack">pdfstack</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="226" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="246" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/wadgamaraldeen"><img src="https://avatars.githubusercontent.com/u/71082772?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/wadgamaraldeen">wadgamaraldeen</a></b><br><sub>Mustafa&nbsp;Adam&nbsp;Gamaraldin…</sub> | **168** | 201 | <a href="https://github.com/wadgamaraldeen/My-Hunting-Methodology-">My-Hunting-Method…</a><br><sub>★ 458</sub> | Bug Hunter |
 | 5 | <a href="https://github.com/amolood"><img src="https://avatars.githubusercontent.com/u/8304924?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/amolood">amolood</a></b><br><sub>ABDALRAHMAN&nbsp;MOLOOD</sub> | **151** | 569 | <a href="https://github.com/amolood/Uber-map-style">Uber-map-style</a><br><sub>★ 39</sub> | Digitalize lab for info…<br><sub>Khartoum</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="215" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="235" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/SaraAli26"><img src="https://avatars.githubusercontent.com/u/13049064?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SaraAli26">SaraAli26</a></b><br><sub>Sara&nbsp;Ahmed</sub> | **28** | 91 | <a href="https://github.com/SaraAli26/MoviesSystem">MoviesSystem</a><br><sub>★ 2</sub> | <sub>Khartoum</sub> |
 | 52 | <a href="https://github.com/hamoda-dev"><img src="https://avatars.githubusercontent.com/u/45687193?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hamoda-dev">hamoda-dev</a></b><br><sub>Mohammed&nbsp;Hamid&nbsp;Hamoda</sub> | **27** | 577 | <a href="https://github.com/hamoda-dev/laravel-adminlte-setup">laravel-adminlte-…</a><br><sub>★ 11</sub> | <a href="https://github.com/morph-sa">morph-sa</a> |

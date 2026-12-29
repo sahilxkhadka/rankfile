@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/MGeovany"><img src="https://avatars.githubusercontent.com/u/37640685?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/MGeovany">MGeovany</a></b><br><sub>Marlon&nbsp;Geovany&nbsp;Castro</sub><br><br><b>730</b><br><sub>points</sub><br><br><sub>&#64;savvly &#64;fndrs</sub><br><sub><a href="https://github.com/MGeovany/cei-web-portal">cei-web-portal</a> ★ 11</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="195" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="215" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/danielbanariba"><img src="https://avatars.githubusercontent.com/u/69573860?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/danielbanariba">danielbanariba</a></b><br><sub>Daniel&nbsp;Banariba</sub> | **698** | 1,332 | <a href="https://github.com/danielbanariba/navidrome-lidarr-bridge">navidrome-lidarr-…</a><br><sub>★ 2</sub> | Grupo Farinter |
 | 5 | <a href="https://github.com/f1lander"><img src="https://avatars.githubusercontent.com/u/5679878?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/f1lander">f1lander</a></b><br><sub>ethdax</sub> | **671** | 332 | <a href="https://github.com/f1lander/create-web3-app">create-web3-app</a><br><sub>★ 2</sub> | ens.domains |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="184" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="204" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/HexerMelvin117"><img src="https://avatars.githubusercontent.com/u/39774579?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/HexerMelvin117">HexerMelvin117</a></b><br><sub>Melvin&nbsp;Rosales</sub> | **398** | 5 | <a href="https://github.com/HexerMelvin117/Testing-Library-Playground">Testing-Library-P…</a><br><sub>★ 2</sub> | <sub>San Pedro Sula</sub> |
 | 52 | <a href="https://github.com/angeldev96"><img src="https://avatars.githubusercontent.com/u/37201564?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/angeldev96">angeldev96</a></b><br><sub>Angel&nbsp;Valladares</sub> | **396** | 221 | <a href="https://github.com/angeldev96/tailwind-aspdotnet">tailwind-aspdotnet</a><br><sub>★ 134</sub> | AirPlx<br><sub>Tegucigalpa</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="147" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="167" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/amoradel"><img src="https://avatars.githubusercontent.com/u/10636860?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/amoradel">amoradel</a></b><br><sub>Anibal&nbsp;Moradel</sub> | **276** | 4 | <a href="https://github.com/amoradel/platzon">platzon</a><br><sub>★ 1</sub> | <sub>La Ceiba</sub> |
 | 102 | <a href="https://github.com/sabid"><img src="https://avatars.githubusercontent.com/u/3129855?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sabid">sabid</a></b><br><sub>Sabid&nbsp;Barahona</sub> | **271** | 12 | <a href="https://github.com/sabid/react-aws-amplify">react-aws-amplify</a><br><sub>★ 6</sub> | Negocios Online |

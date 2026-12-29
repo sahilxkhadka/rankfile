@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/yoeunes"><img src="https://avatars.githubusercontent.com/u/10859693?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/yoeunes">yoeunes</a></b><br><sub>Younes&nbsp;ENNAJI</sub><br><br><b>15,617</b><br><sub>contributions</sub><br><br><sub>Tousfacteurs · Rabat</sub><br><sub><a href="https://github.com/yoeunes/toastr">toastr</a> ★ 407</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="224" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="244" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/seuros"><img src="https://avatars.githubusercontent.com/u/2394703?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/seuros">seuros</a></b><br><sub>Abdelkader&nbsp;Boudih</sub> | **12,042** | 7,559 | <a href="https://github.com/seuros/capistrano-puma">capistrano-puma</a><br><sub>★ 623</sub> | Open Source Contributor<br><sub>Tangier</sub> |
 | 5 | <a href="https://github.com/yezz123"><img src="https://avatars.githubusercontent.com/u/52716203?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yezz123">yezz123</a></b><br><sub>Yasser&nbsp;Tahiri</sub> | **8,770** | 877 | <a href="https://github.com/yezz123/authx">authx</a><br><sub>★ 1.2k</sub> | Yezz LLC. |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="248" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="268" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/TN19N"><img src="https://avatars.githubusercontent.com/u/85850362?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/TN19N">TN19N</a></b><br><sub>Mustapha&nbsp;Annouaoui</sub> | **1,642** | 41 | <a href="https://github.com/TN19N/ft_transcendence">ft&#95;transcendence</a><br><sub>★ 6</sub> | Ora Technologies |
 | 52 | <a href="https://github.com/khafifithebork"><img src="https://avatars.githubusercontent.com/u/207626202?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/khafifithebork">khafifithebork</a></b><br><sub>Ayman&nbsp;Khafifi</sub> | **1,615** | 633 | <a href="https://github.com/khafifithebork/Multi-Tenant-SaaS">Multi-Tenant-SaaS</a><br><sub>★ 3</sub> | <sub>Rabat</sub> |

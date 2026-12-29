@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/SergioRibera"><img src="https://avatars.githubusercontent.com/u/56278796?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/SergioRibera">SergioRibera</a></b><br><sub>Sergio&nbsp;Alejandro&nbsp;Ribera…</sub><br><br><b>809</b><br><sub>points</sub><br><br><sub><a href="https://github.com/RustLangES">RustLangES</a> · Santa Cruz de la Sierra</sub><br><sub><a href="https://github.com/SergioRibera/sss">sss</a> ★ 141</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="207" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="227" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ggonzalez94"><img src="https://avatars.githubusercontent.com/u/17907743?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ggonzalez94">ggonzalez94</a></b><br><sub>Gustavo&nbsp;Gonzalez</sub> | **757** | 1,161 | <a href="https://github.com/ggonzalez94/defi-cli">defi-cli</a><br><sub>★ 56</sub> | <a href="https://github.com/Taikoxyz">Taikoxyz</a><br><sub>Santa Cruz de la SIerra</sub> |
 | 5 | <a href="https://github.com/Frosmin"><img src="https://avatars.githubusercontent.com/u/97764798?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Frosmin">Frosmin</a></b><br><sub>Simon&nbsp;Abasto&nbsp;Martinis</sub> | **742** | 616 | <a href="https://github.com/Frosmin/Frosmin">Frosmin</a><br><sub>★ 25</sub> | Higher University of Sa… |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="156" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="176" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/tokidev-ai"><img src="https://avatars.githubusercontent.com/u/11529293?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tokidev-ai">tokidev-ai</a></b><br><sub>Rodrigo&nbsp;Torrico&nbsp;Del&nbsp;Cas…</sub> | **503** | 679 | <a href="https://github.com/tokidev-ai/solveos-cli">solveos-cli</a><br><sub>★ 4</sub> | Unosquare &#40; McGraw Hill… |
 | 52 | <a href="https://github.com/hrnn"><img src="https://avatars.githubusercontent.com/u/854676?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hrnn">hrnn</a></b><br><sub>Hernan&nbsp;Payrumani</sub> | **491** | 19 | <a href="https://github.com/hrnn/wiki">wiki</a><br><sub>★ 11</sub> | Landing AI<br><sub>La Paz</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="160" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="180" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/paulgrimaldo"><img src="https://avatars.githubusercontent.com/u/20879838?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/paulgrimaldo">paulgrimaldo</a></b><br><sub>Paul&nbsp;Fernando&nbsp;Grimaldo…</sub> | **338** | 87 | <a href="https://github.com/paulgrimaldo/unit_testing_demo">unit&#95;testing&#95;demo</a><br><sub>★ 4</sub> |  |
 | 102 | <a href="https://github.com/borispacex"><img src="https://avatars.githubusercontent.com/u/40006498?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/borispacex">borispacex</a></b><br><sub>Boris&nbsp;Vargas</sub> | **337** | 321 | <a href="https://github.com/borispacex/273">273</a><br><sub>★ 23</sub> |  |

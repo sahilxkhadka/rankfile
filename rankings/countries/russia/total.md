@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/andrey-helldar"><img src="https://avatars.githubusercontent.com/u/10347617?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/andrey-helldar">andrey-helldar</a></b><br><sub>Andrey&nbsp;Helldar</sub><br><br><b>12,381</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/TheDragonCode">TheDragonCode</a></sub><br><sub><a href="https://github.com/andrey-helldar/DigitText">DigitText</a> ★ 27</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="244" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="264" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/sergeyshaykhullin"><img src="https://avatars.githubusercontent.com/u/46970457?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sergeyshaykhullin">sergeyshaykhullin</a></b><br><sub>Sergey&nbsp;Shaykhullin</sub> | **11,595** | 3 | <a href="https://github.com/sergeyshaykhullin/sergeyshaykhullin">sergeyshaykhullin</a><br><sub>★ 26</sub> | <sub>Moscow</sub> |
 | 5 | <a href="https://github.com/Zoomish"><img src="https://avatars.githubusercontent.com/u/99123419?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Zoomish">Zoomish</a></b><br><sub>Egor&nbsp;Rezvyi</sub> | **11,584** | 353 | <a href="https://github.com/Zoomish/sqlwhere">sqlwhere</a><br><sub>★ 31</sub> | <a href="https://github.com/NovaDevelopersCo">NovaDevelopersCo</a> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="249" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="269" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/mrDIMAS"><img src="https://avatars.githubusercontent.com/u/2785135?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mrDIMAS">mrDIMAS</a></b><br><sub>Dmitry&nbsp;Stepanov</sub> | **1,132** | 1,132 | <a href="https://github.com/mrDIMAS/StationIapetus">StationIapetus</a><br><sub>★ 326</sub> | <sub>Saint-Petersburg</sub> |
 | 52 | <a href="https://github.com/crashmax-dev"><img src="https://avatars.githubusercontent.com/u/15673111?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/crashmax-dev">crashmax-dev</a></b><br><sub>Vitalij&nbsp;Ryndin</sub> | **1,117** | 926 | <a href="https://github.com/crashmax-dev/fireworks-js">fireworks-js</a><br><sub>★ 1.4k</sub> |  |

@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/sammwyy"><img src="https://avatars.githubusercontent.com/u/44925968?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/sammwyy">sammwyy</a></b><br><sub>Sammwy</sub><br><br><b>884</b><br><sub>points</sub><br><br><sub><a href="https://github.com/StarOverlay">StarOverlay</a></sub><br><sub><a href="https://github.com/sammwyy/MikuMikuBeam">MikuMikuBeam</a> ★ 5.9k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="206" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="226" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ulises-jeremias"><img src="https://avatars.githubusercontent.com/u/17727170?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ulises-jeremias">ulises-jeremias</a></b><br><sub>Ulises&nbsp;Jeremias</sub> | **878** | 26,198 | <a href="https://github.com/ulises-jeremias/dotfiles">dotfiles</a><br><sub>★ 137</sub> | &#64;vlang &#64;NaNLabs |
 | 5 | <a href="https://github.com/kblok"><img src="https://avatars.githubusercontent.com/u/2198466?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kblok">kblok</a></b><br><sub>Darío&nbsp;Kondratiuk</sub> | **867** | 14,777 | <a href="https://github.com/kblok/WhatsAppBot">WhatsAppBot</a><br><sub>★ 35</sub> | <sub>Buenos Aires</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="154" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="174" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/emaraschio"><img src="https://avatars.githubusercontent.com/u/988715?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/emaraschio">emaraschio</a></b><br><sub>Ezequiel&nbsp;Maraschio</sub> | **670** | 310 | <a href="https://github.com/emaraschio/swapi-ruby">swapi-ruby</a><br><sub>★ 17</sub> | Circle Medical<br><sub>Buenos Aires</sub> |
 | 52 | <a href="https://github.com/LucioFex"><img src="https://avatars.githubusercontent.com/u/63211038?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/LucioFex">LucioFex</a></b><br><sub>Luciano&nbsp;Esteban</sub> | **668** | 304 | <a href="https://github.com/LucioFex/BirDayBer">BirDayBer</a><br><sub>★ 22</sub> | diVenuo |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="185" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/israpps"><img src="https://avatars.githubusercontent.com/u/57065102?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/israpps">israpps</a></b><br><sub>Matías&nbsp;Israelson</sub> | **517** | 185 | <a href="https://github.com/israpps/FreeMcBoot-Installer">FreeMcBoot-Instal…</a><br><sub>★ 464</sub> | ninguna |
 | 102 | <a href="https://github.com/jjscarafia"><img src="https://avatars.githubusercontent.com/u/3016656?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jjscarafia">jjscarafia</a></b><br><sub>Juan&nbsp;José&nbsp;Scarafía</sub> | **517** | 434 | <a href="https://github.com/jjscarafia/docker-odoo">docker-odoo</a><br><sub>★ 5</sub> | ADHOC<br><sub>Rosario</sub> |

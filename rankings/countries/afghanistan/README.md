@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="178" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="198" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/TajMohammadSalemi"><img src="https://avatars.githubusercontent.com/u/136044087?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/TajMohammadSalemi">TajMohammadSalemi</a></b><br><sub>Taj&nbsp;Mohammad</sub> | **463** | 9 | <a href="https://github.com/TajMohammadSalemi/exam_game">exam&#95;game</a><br><sub>★ 13</sub> | AFDA |
 | 52 | <a href="https://github.com/RezaHabibi1001"><img src="https://avatars.githubusercontent.com/u/74239217?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/RezaHabibi1001">RezaHabibi1001</a></b><br><sub>Reza&nbsp;Habibi</sub> | **458** | 24 | <a href="https://github.com/RezaHabibi1001/learningBox">learningBox</a><br><sub>★ 1</sub> | Hindukosh Bridge |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="121" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/alihussainzada"><img src="https://avatars.githubusercontent.com/u/181482329?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alihussainzada">alihussainzada</a></b><br><sub>A&nbsp;L&nbsp;I</sub> | **322** | 53 | <a href="https://github.com/alihussainzada/BugHunterMethodology">BugHunterMethodol…</a><br><sub>★ 182</sub> |  |
 | 102 | <a href="https://github.com/HanifullahJamalzai"><img src="https://avatars.githubusercontent.com/u/43265047?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/HanifullahJamalzai">HanifullahJamalzai</a></b><br><sub>Hanifullah&nbsp;Jamalzai</sub> | **320** | 2 | <a href="https://github.com/HanifullahJamalzai/Milestone_Final_blog_Project">Milestone&#95;Final&#95;b…</a><br><sub>★ 9</sub> | Open to Work<br><sub>Kabul</sub> |

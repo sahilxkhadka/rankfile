@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/mirzap"><img src="https://avatars.githubusercontent.com/u/991967?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mirzap">mirzap</a></b><br><sub>Mirza&nbsp;Pasic</sub><br><br><b>26,438</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/bosnadev">bosnadev</a> · Sarajevo</sub><br><sub><a href="https://github.com/mirzap/omarchy-triage-poc">omarchy-triage-poc</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="261" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="281" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/jasenkoh"><img src="https://avatars.githubusercontent.com/u/1712333?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jasenkoh">jasenkoh</a></b><br><sub>Jasenko&nbsp;Hadziomeragic</sub> | **12,080** | 126 | <a href="https://github.com/jasenkoh/spring-boot-jersey-hibernate">spring-boot-jerse…</a><br><sub>★ 9</sub> | https&#58;&#47;&#47;embat.io<br><sub>Tuzla</sub> |
 | 5 | <a href="https://github.com/ribice"><img src="https://avatars.githubusercontent.com/u/5403700?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ribice">ribice</a></b><br><sub>Emir&nbsp;Ribić</sub> | **11,309** | 106 | <a href="https://github.com/ribice/gorsk">gorsk</a><br><sub>★ 1.5k</sub> | <a href="https://github.com/caseconnect-ai">caseconnect-ai</a><br><sub>Sarajevo</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="275" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="295" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/dev387"><img src="https://avatars.githubusercontent.com/u/2633898?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dev387">dev387</a></b><br><sub>Alen&nbsp;Šendro</sub> | **1,890** | 1 |  | <a href="https://github.com/nsftx">nsftx</a><br><sub>Mostar</sub> |
 | 52 | <a href="https://github.com/vljubovic"><img src="https://avatars.githubusercontent.com/u/1290105?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vljubovic">vljubovic</a></b><br><sub>Vedran&nbsp;Ljubovic</sub> | **1,771** | 0 | <a href="https://github.com/vljubovic/rpr2019-t1-z4">rpr2019-t1-z4</a><br><sub>★ 1</sub> | <sub>Sarajevo</sub> |

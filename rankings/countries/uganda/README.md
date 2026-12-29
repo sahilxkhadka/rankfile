@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/has2k1"><img src="https://avatars.githubusercontent.com/u/780341?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/has2k1">has2k1</a></b><br><sub>Hassan&nbsp;Kibirige</sub><br><br><b>818</b><br><sub>points</sub><br><br><sub>Posit, PBC · Kampala</sub><br><sub><a href="https://github.com/has2k1/plotnine">plotnine</a> ★ 4.8k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="195" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/GenoJ83"><img src="https://avatars.githubusercontent.com/u/133131809?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/GenoJ83">GenoJ83</a></b><br><sub>Geno&nbsp;Joshua</sub> | **815** | 7,443 | <a href="https://github.com/GenoJ83/dns-exfil-detector">dns-exfil-detector</a><br><sub>★ 2</sub> | <sub>Kampala</sub> |
 | 5 | <a href="https://github.com/danielmarv"><img src="https://avatars.githubusercontent.com/u/103020028?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/danielmarv">danielmarv</a></b><br><sub>Daniel&nbsp;Ntege</sub> | **793** | 2,553 | <a href="https://github.com/danielmarv/Rental-ms">Rental-ms</a><br><sub>★ 5</sub> | <a href="https://github.com/OpenElements">OpenElements</a><br><sub>Kampala</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="126" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/kidde60"><img src="https://avatars.githubusercontent.com/u/95461386?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kidde60">kidde60</a></b><br><sub>GEORGE&nbsp;WILLIAM&nbsp;KIDDE</sub> | **532** | 488 | <a href="https://github.com/kidde60/Awesome-books">Awesome-books</a><br><sub>★ 6</sub> | Microverse<br><sub>KAMPALA</sub> |
 | 52 | <a href="https://github.com/AshabaJasper"><img src="https://avatars.githubusercontent.com/u/106011252?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AshabaJasper">AshabaJasper</a></b><br><sub>Ashaba&nbsp;Jasper</sub> | **531** | 355 | <a href="https://github.com/AshabaJasper/30_Days_Of_Python">30&#95;Days&#95;Of&#95;Python</a><br><sub>★ 3</sub> | <a href="https://github.com/Learnnovate-Africa">Learnnovate-Africa</a> |

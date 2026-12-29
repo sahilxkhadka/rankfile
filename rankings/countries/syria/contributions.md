@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/zaher"><img src="https://avatars.githubusercontent.com/u/287490?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/zaher">zaher</a></b><br><sub>Zaher&nbsp;Dirkey</sub><br><br><b>1,368</b><br><sub>public contributions</sub><br><br><sub>Creative Solutions · Damascus</sub><br><sub><a href="https://github.com/zaher/tafkit">tafkit</a> ★ 6</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="140" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="160" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/firasuke"><img src="https://avatars.githubusercontent.com/u/46160727?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/firasuke">firasuke</a></b><br><sub>Firas&nbsp;Khana</sub> | **1,271** | 0 | <a href="https://github.com/firasuke/awesome">awesome</a><br><sub>★ 266</sub> | <a href="https://github.com/glaucuslinux">glaucuslinux</a><br><sub>Aleppo</sub> |
 | 5 | <a href="https://github.com/amurru"><img src="https://avatars.githubusercontent.com/u/680105?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/amurru">amurru</a></b><br><sub>Ammar&nbsp;Zerouk</sub> | **1,258** | 3,144 | <a href="https://github.com/amurru/hakase">hakase</a><br><sub>★ 7</sub> |  |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="136" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/safadeiri856"><img src="https://avatars.githubusercontent.com/u/255178042?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/safadeiri856">safadeiri856</a></b><br><sub>SAFA&nbsp;DEIRI</sub> | **159** | 4 | <a href="https://github.com/safadeiri856/News-Mag">News-Mag</a><br><sub>★ 1</sub> | Ebla Private University…<br><sub>Aleppo</sub> |
 | 52 | <a href="https://github.com/SourceM7"><img src="https://avatars.githubusercontent.com/u/24860431?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SourceM7">SourceM7</a></b><br><sub>Mohamad</sub> | **156** | 0 | <a href="https://github.com/SourceM7/Alfajr">Alfajr</a><br><sub>★ 4</sub> |  |

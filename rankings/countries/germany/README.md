@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/schacon"><img src="https://avatars.githubusercontent.com/u/70?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/schacon">schacon</a></b><br><sub>Scott&nbsp;Chacon</sub><br><br><b>961</b><br><sub>points</sub><br><br><sub><a href="https://github.com/gitbutlerapp">gitbutlerapp</a> · Berlin</sub><br><sub><a href="https://github.com/schacon/git-scribe">git-scribe</a> ★ 1.3k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="170" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/orhun"><img src="https://avatars.githubusercontent.com/u/24392180?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/orhun">orhun</a></b><br><sub>Orhun&nbsp;Parmaksız</sub> | **946** | 4,990 | <a href="https://github.com/orhun/git-cliff">git-cliff</a><br><sub>★ 13k</sub> | &#64;ratatui &#124; &#64;jetbrains &#124;…<br><sub>Berlin</sub> |
 | 5 | <a href="https://github.com/nikic"><img src="https://avatars.githubusercontent.com/u/216080?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/nikic">nikic</a></b><br><sub>Nikita&nbsp;Popov</sub> | **942** | 4,091 | <a href="https://github.com/nikic/PHP-Parser">PHP-Parser</a><br><sub>★ 17k</sub> | Red Hat<br><sub>Berlin</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="191" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="211" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/santoshyadavdev"><img src="https://avatars.githubusercontent.com/u/11923975?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/santoshyadavdev">santoshyadavdev</a></b><br><sub>Santosh&nbsp;Yadav</sub> | **837** | 2,022 | <a href="https://github.com/santoshyadavdev/angular-snippets">angular-snippets</a><br><sub>★ 113</sub> | Principal Developer Adv… |
 | 52 | <a href="https://github.com/codebytere"><img src="https://avatars.githubusercontent.com/u/2036040?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/codebytere">codebytere</a></b><br><sub>Shelley&nbsp;Vohr</sub> | **821** | 2,018 | <a href="https://github.com/codebytere/so-you-want-an-internship">so-you-want-an-in…</a><br><sub>★ 1.1k</sub> | Anthropic<br><sub>Berlin</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="210" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Tienisto"><img src="https://avatars.githubusercontent.com/u/38380847?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Tienisto">Tienisto</a></b><br><sub>Tien&nbsp;Nam&nbsp;Do</sub> | **693** | 1,019 | <a href="https://github.com/Tienisto/rhttp">rhttp</a><br><sub>★ 230</sub> | <sub>Berlin</sub> |
 | 102 | <a href="https://github.com/philipplackner"><img src="https://avatars.githubusercontent.com/u/53933333?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/philipplackner">philipplackner</a></b><br><sub>Philipp&nbsp;Lackner</sub> | **689** | 1,116 | <a href="https://github.com/philipplackner/CleanArchitectureNoteApp">CleanArchitecture…</a><br><sub>★ 703</sub> | PL Coding GmbH |

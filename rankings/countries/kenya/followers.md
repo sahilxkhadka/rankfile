@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/dirambora"><img src="https://avatars.githubusercontent.com/u/42798758?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/dirambora">dirambora</a></b><br><sub>Diram</sub><br><br><b>5,193</b><br><sub>followers</sub><br><br><sub>Nairobi</sub><br><sub><a href="https://github.com/dirambora/TwitterTweetsClone">TwitterTweetsClone</a> ★ 29</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="186" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="206" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Thuotracy"><img src="https://avatars.githubusercontent.com/u/80819977?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Thuotracy">Thuotracy</a></b><br><sub>Tracy&nbsp;Thuo</sub> | **3,980** | 161 | <a href="https://github.com/Thuotracy/random-quote-generator">random-quote-gene…</a><br><sub>★ 35</sub> | brilliantke<br><sub>Nairobi</sub> |
 | 5 | <a href="https://github.com/omololevy"><img src="https://avatars.githubusercontent.com/u/89441139?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/omololevy">omololevy</a></b><br><sub>Levy&nbsp;Omolo</sub> | **3,872** | 495 | <a href="https://github.com/omololevy/omololevy">omololevy</a><br><sub>★ 50</sub> | &#64;cotechie-org &#124; &#64;Kiungo…<br><sub>Nairobi</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="228" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="248" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Fredrick-KE"><img src="https://avatars.githubusercontent.com/u/60846718?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Fredrick-KE">Fredrick-KE</a></b><br><sub>Code&#95;With&#95;Fredrick</sub> | **626** | 247 | <a href="https://github.com/Fredrick-KE/github-readme-stats">github-readme-sta…</a><br><sub>★ 3</sub> | Qoolmax Technologies LTD<br><sub>Nairobi</sub> |
 | 52 | <a href="https://github.com/joelkanyi"><img src="https://avatars.githubusercontent.com/u/50293753?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/joelkanyi">joelkanyi</a></b><br><sub>Joel&nbsp;Kanyi</sub> | **621** | 752 | <a href="https://github.com/joelkanyi/FocusBloom">FocusBloom</a><br><sub>★ 589</sub> | <sub>Nairobi</sub> |

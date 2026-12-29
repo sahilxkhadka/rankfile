@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/marinasundstrom"><img src="https://avatars.githubusercontent.com/u/919580?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/marinasundstrom">marinasundstrom</a></b><br><sub>Marina&nbsp;Sundström</sub><br><br><b>15,359</b><br><sub>public contributions</sub><br><br><sub>Malmö</sub><br><sub><a href="https://github.com/marinasundstrom/raven">raven</a> ★ 113</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="219" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="239" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/philpax"><img src="https://avatars.githubusercontent.com/u/707827?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/philpax">philpax</a></b><br><sub>Philpax</sub> | **12,990** | 13,544 | <a href="https://github.com/philpax/borealis">borealis</a><br><sub>★ 151</sub> | Overworld<br><sub>Stockholm</sub> |
 | 5 | <a href="https://github.com/LinusU"><img src="https://avatars.githubusercontent.com/u/189580?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/LinusU">LinusU</a></b><br><sub>Linus&nbsp;Unnebäck</sub> | **11,274** | 8,633 | <a href="https://github.com/LinusU/node-appdmg">node-appdmg</a><br><sub>★ 1.7k</sub> | &#64;locoapp &#64;ctrl-alt-dese…<br><sub>Stockholm</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="213" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="233" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/MHSanaei"><img src="https://avatars.githubusercontent.com/u/33454419?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MHSanaei">MHSanaei</a></b><br><sub>Sanaei</sub> | **1,745** | 0 | <a href="https://github.com/MHSanaei/3x-ui">3x-ui</a><br><sub>★ 52k</sub> | <sub>Gothenburg</sub> |
 | 52 | <a href="https://github.com/dbarrosop"><img src="https://avatars.githubusercontent.com/u/6246622?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dbarrosop">dbarrosop</a></b><br><sub>David&nbsp;Barroso</sub> | **1,600** | 1,367 | <a href="https://github.com/dbarrosop/sir">sir</a><br><sub>★ 218</sub> | Nhost<br><sub>Stockholm</sub> |

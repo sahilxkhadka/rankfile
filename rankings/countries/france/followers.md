@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Charles-Chrismann"><img src="https://avatars.githubusercontent.com/u/78157563?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Charles-Chrismann">Charles-Chrismann</a></b><br><sub>Charles&nbsp;Chrismann</sub><br><br><b>15,351</b><br><sub>followers</sub><br><br><sub><a href="https://github.com/Smylen">Smylen</a> · Paris</sub><br><sub><a href="https://github.com/Charles-Chrismann/Charles-Chrismann">Charles-Chrismann</a> ★ 84</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="246" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="266" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/fabpot"><img src="https://avatars.githubusercontent.com/u/47313?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/fabpot">fabpot</a></b><br><sub>Fabien&nbsp;Potencier</sub> | **14,190** | 927 | <a href="https://github.com/fabpot/local-php-security-checker">local-php-securit…</a><br><sub>★ 1.2k</sub> | Symfony&#47;Upsun<br><sub>Paris</sub> |
 | 5 | <a href="https://github.com/rougier"><img src="https://avatars.githubusercontent.com/u/327203?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rougier">rougier</a></b><br><sub>Nicolas&nbsp;P.&nbsp;Rougier</sub> | **8,038** | 487 | <a href="https://github.com/rougier/numpy-100">numpy-100</a><br><sub>★ 15k</sub> | <a href="https://github.com/INRIA">INRIA</a><br><sub>Bordeaux</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="238" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="258" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/p0dalirius"><img src="https://avatars.githubusercontent.com/u/79218792?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/p0dalirius">p0dalirius</a></b><br><sub>Rémi&nbsp;GASCOU&nbsp;&#40;Podalirius&#41;</sub> | **2,350** | 919 | <a href="https://github.com/p0dalirius/Coercer">Coercer</a><br><sub>★ 2.4k</sub> | Senior Security Researc… |
 | 52 | <a href="https://github.com/ssaunier"><img src="https://avatars.githubusercontent.com/u/414418?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ssaunier">ssaunier</a></b><br><sub>Sébastien&nbsp;Saunier</sub> | **2,321** | 593 | <a href="https://github.com/ssaunier/github_webhook">github&#95;webhook</a><br><sub>★ 115</sub> |  |

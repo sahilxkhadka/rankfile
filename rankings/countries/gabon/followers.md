@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/mawuva"><img src="https://avatars.githubusercontent.com/u/22901277?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mawuva">mawuva</a></b><br><sub>Ephraïm&nbsp;SEDDOR</sub><br><br><b>80</b><br><sub>followers</sub><br><br><sub>Libreville</sub><br><sub><a href="https://github.com/mawuva/keyblog">keyblog</a> ★ 3</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="145" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/mendoc"><img src="https://avatars.githubusercontent.com/u/19912551?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mendoc">mendoc</a></b><br><sub>Dimitri&nbsp;ONGOUA</sub> | **65** | 443 | <a href="https://github.com/mendoc/smsforwarder">smsforwarder</a><br><sub>★ 5</sub> | ANINF<br><sub>Libreville</sub> |
 | 5 | <a href="https://github.com/bonachylauriel"><img src="https://avatars.githubusercontent.com/u/48802867?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bonachylauriel">bonachylauriel</a></b><br><sub>Leyoussi&nbsp;Bonachi&nbsp;Lauriel</sub> | **60** | 183 | <a href="https://github.com/bonachylauriel/dating_app-backend">dating&#95;app-backend</a><br><sub>★ 1</sub> | <a href="https://github.com/loona-inc">loona-inc</a> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="187" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="207" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/MeylandMan"><img src="https://avatars.githubusercontent.com/u/125752061?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MeylandMan">MeylandMan</a></b><br><sub>M.Meyland</sub> | **7** | 321 |  | <a href="https://github.com/EXECUTABLE-Co">EXECUTABLE-Co</a> |
 | 52 | <a href="https://github.com/Coulon-H"><img src="https://avatars.githubusercontent.com/u/66695585?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Coulon-H">Coulon-H</a></b><br><sub>ThyHost</sub> | **7** | 148 | <a href="https://github.com/Coulon-H/Coulon-H">Coulon-H</a><br><sub>★ 1</sub> | <sub>Libreville</sub> |

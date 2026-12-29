@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/star4droid"><img src="https://avatars.githubusercontent.com/u/81539602?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/star4droid">star4droid</a></b><br><sub>Star4Droid</sub><br><br><b>669</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/star4droid/Star2D">Star2D</a> ★ 58</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="176" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="196" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Tayeb-Ali"><img src="https://avatars.githubusercontent.com/u/9208109?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Tayeb-Ali">Tayeb-Ali</a></b><br><sub>Dr.ELTAYEB</sub> | **606** | 390 | <a href="https://github.com/Tayeb-Ali/Larazoul">Larazoul</a><br><sub>★ 12</sub> | &#64;thesmarter &#64;AdaaSystem…<br><sub>Khartoum</sub> |
 | 5 | <a href="https://github.com/MohdMuslim92"><img src="https://avatars.githubusercontent.com/u/122816330?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MohdMuslim92">MohdMuslim92</a></b><br><sub>Mohammed&nbsp;Saeed</sub> | **598** | 90 | <a href="https://github.com/MohdMuslim92/Esptalia">Esptalia</a><br><sub>★ 2</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="154" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="174" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ahmedammarsd"><img src="https://avatars.githubusercontent.com/u/108883290?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ahmedammarsd">ahmedammarsd</a></b><br><sub>Ahmed&nbsp;Ammar</sub> | **335** | 25 |  | <a href="https://github.com/Right-For-Advanced-Businesses">Right-For-Advanced-Businesses</a> |
 | 52 | <a href="https://github.com/mutasimbalila"><img src="https://avatars.githubusercontent.com/u/63113442?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mutasimbalila">mutasimbalila</a></b><br><sub>Mohammed&nbsp;Almutasim</sub> | **333** | 27 | <a href="https://github.com/mutasimbalila/mutasimbalila">mutasimbalila</a><br><sub>★ 1</sub> | <a href="https://github.com/Right-For-Advanced-Businesses">Right-For-Advanced-Businesses</a> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="179" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="199" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/abdalla-ayman"><img src="https://avatars.githubusercontent.com/u/47935976?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/abdalla-ayman">abdalla-ayman</a></b><br><sub>Abdalla&nbsp;Ayman</sub> | **194** | 76 | <a href="https://github.com/abdalla-ayman/elhofaz_frontend">elhofaz&#95;frontend</a><br><sub>★ 2</sub> |  |
 | 102 | <a href="https://github.com/aelmardhi"><img src="https://avatars.githubusercontent.com/u/61637736?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/aelmardhi">aelmardhi</a></b><br><sub>Abdalla&nbsp;Elmardi</sub> | **194** | 29 | <a href="https://github.com/aelmardhi/MyWebsite">MyWebsite</a><br><sub>★ 1</sub> | <sub>Khartoum</sub> |

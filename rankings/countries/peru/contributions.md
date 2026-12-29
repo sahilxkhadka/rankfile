@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/sergiodxa"><img src="https://avatars.githubusercontent.com/u/1312018?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/sergiodxa">sergiodxa</a></b><br><sub>Sergio&nbsp;Xalambrí</sub><br><br><b>9,226</b><br><sub>public contributions</sub><br><br><sub>Daffy.org · Lima</sub><br><sub><a href="https://github.com/sergiodxa/remix-utils">remix-utils</a> ★ 2.4k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="198" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="218" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/leotrs"><img src="https://avatars.githubusercontent.com/u/1096704?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/leotrs">leotrs</a></b><br><sub>Leo&nbsp;Torres</sub> | **7,194** | 0 | <a href="https://github.com/leotrs/sunbeam">sunbeam</a><br><sub>★ 17</sub> | leotrs.com<br><sub>Leipzig</sub> |
 | 5 | <a href="https://github.com/avelasquezn"><img src="https://avatars.githubusercontent.com/u/154942?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/avelasquezn">avelasquezn</a></b><br><sub>Angel&nbsp;Velasquez</sub> | **5,569** | 1,750 | <a href="https://github.com/avelasquezn/rotencamotes">rotencamotes</a><br><sub>★ 2</sub> | <sub>Lima</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="124" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="144" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/luismayta"><img src="https://avatars.githubusercontent.com/u/833664?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/luismayta">luismayta</a></b><br><sub>Lucho</sub> | **453** | 7,291 | <a href="https://github.com/luismayta/emacs.d">emacs.d</a><br><sub>★ 16</sub> | SRE at &#64;codip<br><sub>Lima</sub> |
 | 52 | <a href="https://github.com/PieroCastillo"><img src="https://avatars.githubusercontent.com/u/39932324?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/PieroCastillo">PieroCastillo</a></b><br><sub>Piero&nbsp;Castillo</sub> | **426** | 73 | <a href="https://github.com/PieroCastillo/Aura.UI">Aura.UI</a><br><sub>★ 722</sub> | <sub>Lima</sub> |

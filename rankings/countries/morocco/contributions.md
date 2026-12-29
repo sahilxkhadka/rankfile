@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Mohammedcha"><img src="https://avatars.githubusercontent.com/u/40530012?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Mohammedcha">Mohammedcha</a></b><br><sub>Mohammed&nbsp;cha</sub><br><br><b>6,607</b><br><sub>public contributions</sub><br><br><sub>Re-skinning Grp</sub><br><sub><a href="https://github.com/Mohammedcha/gplay-scraper">gplay-scraper</a> ★ 314</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="164" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="184" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/mohammedhrima"><img src="https://avatars.githubusercontent.com/u/71414472?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mohammedhrima">mohammedhrima</a></b><br><sub>mohammed&nbsp;hrima</sub> | **3,426** | 1,418 | <a href="https://github.com/mohammedhrima/MiniJs">MiniJs</a><br><sub>★ 9</sub> |  |
 | 5 | <a href="https://github.com/yelouafi"><img src="https://avatars.githubusercontent.com/u/5453835?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yelouafi">yelouafi</a></b><br><sub>Yassine&nbsp;Elouafi</sub> | **2,525** | 0 | <a href="https://github.com/yelouafi/petit-dom">petit-dom</a><br><sub>★ 506</sub> |  |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="170" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/madanimkhitar22-beep"><img src="https://avatars.githubusercontent.com/u/228516289?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/madanimkhitar22-beep">madanimkhitar22-beep</a></b><br><sub>El&nbsp;Madani&nbsp;El&nbsp;mkhitar&nbsp;&#40;m…</sub> | **323** | 0 | <a href="https://github.com/madanimkhitar22-beep/fayd-protocol">fayd-protocol</a><br><sub>★ 3</sub> |  |
 | 52 | <a href="https://github.com/benjdiasaad"><img src="https://avatars.githubusercontent.com/u/58569768?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/benjdiasaad">benjdiasaad</a></b><br><sub>Benjdia&nbsp;Saad</sub> | **301** | 2,064 | <a href="https://github.com/benjdiasaad/Full-stack_Coffee-shop">Full-stack&#95;Coffee…</a><br><sub>★ 25</sub> | ADD<br><sub>Casablanca</sub> |

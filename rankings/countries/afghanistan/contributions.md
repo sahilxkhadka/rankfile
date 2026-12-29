@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="131" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/MahdiRezaeiDev"><img src="https://avatars.githubusercontent.com/u/50738922?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MahdiRezaeiDev">MahdiRezaeiDev</a></b><br><sub>Mahdi&nbsp;Rezaei</sub> | **128** | 3,865 | <a href="https://github.com/MahdiRezaeiDev/Awesome-books">Awesome-books</a><br><sub>★ 18</sub> | <sub>Kabul</sub> |
 | 52 | <a href="https://github.com/NedaTawakoli"><img src="https://avatars.githubusercontent.com/u/254510489?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/NedaTawakoli">NedaTawakoli</a></b><br><sub>Neda&nbsp;Tawakoli</sub> | **124** | 0 |  |  |

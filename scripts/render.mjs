@@ -92,7 +92,7 @@ function rows(ranked, lens, up, country, from, to, moves) {
   const shown = ranked.slice(from, to), title = HEAD[lens.key] ?? lens.column;
   const taken = [['mm'], ['mmm'], ['Developer', ...shown.map((u) => `${u.login}m`)], [title, ...shown.map((u) => show(lens, u))], [beside, 'm'], ['Known for', ...shown.map((u) => cut(u.topRepo?.name ?? '', 18))]];
   return [
-    `| # | ${'&nbsp;'.repeat(9)} | Developer | ${title} | ${beside} | Known for | ${country ? 'Works at' : 'Country'}${fill(up, rest(taken, up === 'rankings/' ? 806 : 980))} |`,
+    `| # | ${'&nbsp;'.repeat(9)} | Developer | ${title} | ${beside} | Known for | ${country ? 'Works at' : 'Country'}${fill(up, rest(taken, up === 'rankings/' ? 820 : 1000))} |`,
     '|:-:|:-:|:--|--:|--:|:--|:--|',
     ...shown.map((u, i) => {
       const at = byName.get(u.country);

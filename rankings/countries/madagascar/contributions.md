@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/tonymushah"><img src="https://avatars.githubusercontent.com/u/95529016?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/tonymushah">tonymushah</a></b><br><sub>Dirk&nbsp;Tony</sub><br><br><b>5,577</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/tonymushah/A_Baiboly_Sy_Fihirana">A&#95;Baiboly&#95;Sy&#95;Fihi…</a> ★ 5</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="158" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="178" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/fatratra-png"><img src="https://avatars.githubusercontent.com/u/245224503?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/fatratra-png">fatratra-png</a></b><br><sub>RAFANOMEZANTSOA&nbsp;Ny&nbsp;Fatr…</sub> | **4,618** | 1,780 | <a href="https://github.com/fatratra-png/python-spotify-playlist-exporter">python-spotify-pl…</a><br><sub>★ 17</sub> | <sub>Antananarivo</sub> |
 | 5 | <a href="https://github.com/Xpirix"><img src="https://avatars.githubusercontent.com/u/43842786?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Xpirix">Xpirix</a></b><br><sub>Lova&nbsp;Andriarimalala</sub> | **4,329** | 7,553 | <a href="https://github.com/Xpirix/qgis-osint">qgis-osint</a><br><sub>★ 80</sub> |  |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="123" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="143" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Jordio-Dio"><img src="https://avatars.githubusercontent.com/u/211020219?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Jordio-Dio">Jordio-Dio</a></b><br><sub>Jean&nbsp;Diolin&nbsp;RAZAFIMAHAT…</sub> | **396** | 0 | <a href="https://github.com/Jordio-Dio/felana-backend">felana-backend</a><br><sub>★ 1</sub> | <sub>Toamasina</sub> |
 | 52 | <a href="https://github.com/krishna2206"><img src="https://avatars.githubusercontent.com/u/86867653?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/krishna2206">krishna2206</a></b><br><sub>ANHY&nbsp;Krishna&nbsp;Narayana&nbsp;F…</sub> | **388** | 1,450 | <a href="https://github.com/krishna2206/google-lens-python">google-lens-python</a><br><sub>★ 43</sub> | <sub>Fianarantsoa</sub> |

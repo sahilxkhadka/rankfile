@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/aras-p"><img src="https://avatars.githubusercontent.com/u/348087?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/aras-p">aras-p</a></b><br><sub>Aras&nbsp;Pranckevičius</sub><br><br><b>2,559</b><br><sub>followers</sub><br><br><sub>Kaunas</sub><br><sub><a href="https://github.com/aras-p/UnityGaussianSplatting">UnityGaussianSpla…</a> ★ 3.5k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="230" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="250" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/mkobuolys"><img src="https://avatars.githubusercontent.com/u/17415795?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mkobuolys">mkobuolys</a></b><br><sub>Mangirdas&nbsp;Kazlauskas</sub> | **837** | 720 | <a href="https://github.com/mkobuolys/flutter-design-patterns">flutter-design-pa…</a><br><sub>★ 1.8k</sub> | Billo<br><sub>Kaunas</sub> |
 | 5 | <a href="https://github.com/irenemmassy"><img src="https://avatars.githubusercontent.com/u/40125398?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/irenemmassy">irenemmassy</a></b><br><sub>Irene&nbsp;Arvydas&nbsp;Ranonis</sub> | **676** | 339 | <a href="https://github.com/irenemmassy/send-email-using-nodejs">send-email-using-…</a><br><sub>★ 28</sub> | Codemarketi |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="208" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="228" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/dominykas"><img src="https://avatars.githubusercontent.com/u/505619?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dominykas">dominykas</a></b><br><sub>Dominykas&nbsp;Blyžė</sub> | **116** | 339 | <a href="https://github.com/dominykas/allow-scripts">allow-scripts</a><br><sub>★ 13</sub> | <sub>Dublin</sub> |
 | 52 | <a href="https://github.com/motiejus"><img src="https://avatars.githubusercontent.com/u/107720?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/motiejus">motiejus</a></b><br><sub>Motiejus&nbsp;Jakštys</sub> | **116** | 311 | <a href="https://github.com/motiejus/SoundPatty">SoundPatty</a><br><sub>★ 33</sub> | <sub>Vilnius</sub> |

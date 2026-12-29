@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/lexfrei"><img src="https://avatars.githubusercontent.com/u/1366514?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/lexfrei">lexfrei</a></b><br><sub>Aleksei&nbsp;Sviridkin</sub><br><br><b>14,587</b><br><sub>public contributions</sub><br><br><sub><a href="https://github.com/aenix-io">aenix-io</a> · Tbilisi</sub><br><sub><a href="https://github.com/lexfrei/cloudflare-tunnel-gateway-controller">cloudflare-tunnel…</a> ★ 51</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="203" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="223" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Komzpa"><img src="https://avatars.githubusercontent.com/u/810638?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Komzpa">Komzpa</a></b><br><sub>Darafei&nbsp;Praliaskouski</sub> | **8,138** | 0 | <a href="https://github.com/Komzpa/furry-sansa">furry-sansa</a><br><sub>★ 24</sub> | <sub>Batumi</sub> |
 | 5 | <a href="https://github.com/jkomyno"><img src="https://avatars.githubusercontent.com/u/12381818?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jkomyno">jkomyno</a></b><br><sub>Alberto&nbsp;Schiabel</sub> | **8,088** | 8,011 | <a href="https://github.com/jkomyno/react-native-user-inactivity">react-native-user…</a><br><sub>★ 217</sub> | <a href="https://github.com/composioHQ">composioHQ</a><br><sub>Tbilisi</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="198" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="218" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/voloshinskii"><img src="https://avatars.githubusercontent.com/u/27365380?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/voloshinskii">voloshinskii</a></b><br><sub>Max&nbsp;Voloshinskii</sub> | **646** | 759 | <a href="https://github.com/voloshinskii/localize-ai">localize-ai</a><br><sub>★ 21</sub> | <sub>Tbilisi</sub> |
 | 52 | <a href="https://github.com/ZazaGdev"><img src="https://avatars.githubusercontent.com/u/75507663?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ZazaGdev">ZazaGdev</a></b><br><sub>ZazaG</sub> | **631** | 18,044 | <a href="https://github.com/ZazaGdev/ZazaGdev">ZazaGdev</a><br><sub>★ 8</sub> | <sub>Tbilisi</sub> |

@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/EduardoProfe666"><img src="https://avatars.githubusercontent.com/u/119138695?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/EduardoProfe666">EduardoProfe666</a></b><br><sub>Eduardo&nbsp;Alejandro&nbsp;Gonzá…</sub><br><br><b>4,497</b><br><sub>public contributions</sub><br><br><sub>AIKoders LLC · La Habana</sub><br><sub><a href="https://github.com/EduardoProfe666/une-unwrapped-habana">une-unwrapped-hab…</a> ★ 39</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="153" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="173" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Eilen-Fonseca-Garrote"><img src="https://avatars.githubusercontent.com/u/173226719?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Eilen-Fonseca-Garrote">Eilen-Fonseca-Garrote</a></b><br><sub>Eilen&nbsp;Fonseca&nbsp;Garrote</sub> | **4,176** | 3,195 | <a href="https://github.com/Eilen-Fonseca-Garrote/Juego-Dino-Chrome-Trained">Juego-Dino-Chrome…</a><br><sub>★ 6</sub> | CUJAE<br><sub>La Habana</sub> |
 | 5 | <a href="https://github.com/MiguelAntonioRS"><img src="https://avatars.githubusercontent.com/u/159189630?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MiguelAntonioRS">MiguelAntonioRS</a></b><br><sub>Miguel</sub> | **3,005** | 47 | <a href="https://github.com/MiguelAntonioRS/Ecommerce-with-Spring">Ecommerce-with-Sp…</a><br><sub>★ 25</sub> |  |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="161" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="181" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/YarielZC"><img src="https://avatars.githubusercontent.com/u/148488279?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/YarielZC">YarielZC</a></b><br><sub>Yariel</sub> | **307** | 1,603 | <a href="https://github.com/YarielZC/ylink">ylink</a><br><sub>★ 7</sub> | <a href="https://github.com/straiku">straiku</a> |
 | 52 | <a href="https://github.com/daxhoDev"><img src="https://avatars.githubusercontent.com/u/175066212?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/daxhoDev">daxhoDev</a></b><br><sub>Dayron&nbsp;Alexis&nbsp;Díaz&nbsp;Rodr…</sub> | **301** | 782 | <a href="https://github.com/daxhoDev/destinos-unicos-landing-page">destinos-unicos-l…</a><br><sub>★ 2</sub> | Xlynx LLC<br><sub>Holguín</sub> |

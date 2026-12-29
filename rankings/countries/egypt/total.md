@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/MohabMohie"><img src="https://avatars.githubusercontent.com/u/19201898?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/MohabMohie">MohabMohie</a></b><br><sub>Mohab&nbsp;Mohie</sub><br><br><b>27,284</b><br><sub>contributions</sub><br><br><sub>&#64;AutomatestHQ &#64;ShaftHQ · Giza</sub><br><sub><a href="https://github.com/MohabMohie/round28">round28</a> ★ 16</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="229" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="249" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/amElnagdy"><img src="https://avatars.githubusercontent.com/u/7650147?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/amElnagdy">amElnagdy</a></b><br><sub>Ahmed&nbsp;Nagdy</sub> | **26,784** | 849 | <a href="https://github.com/amElnagdy/delegate-skills">delegate-skills</a><br><sub>★ 3k</sub> | OnTheGoSystems |
 | 5 | <a href="https://github.com/helghareeb"><img src="https://avatars.githubusercontent.com/u/1383487?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/helghareeb">helghareeb</a></b><br><sub>Haitham&nbsp;El-Ghareeb</sub> | **24,084** | 711 | <a href="https://github.com/helghareeb/DSA20">DSA20</a><br><sub>★ 97</sub> | Faculty of Computers an…<br><sub>Mansoura</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="197" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="217" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Salah856"><img src="https://avatars.githubusercontent.com/u/23625821?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Salah856">Salah856</a></b><br><sub>Salah&nbsp;Elhossiny</sub> | **2,229** | 2 | <a href="https://github.com/Salah856/System-Design">System-Design</a><br><sub>★ 29</sub> | https&#58;&#47;&#47;thefoodlab.com&#47; |
 | 52 | <a href="https://github.com/alialaa"><img src="https://avatars.githubusercontent.com/u/324106?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alialaa">alialaa</a></b><br><sub>Ali&nbsp;Alaa</sub> | **2,222** | 26 | <a href="https://github.com/alialaa/css-grid-cheat-sheet">css-grid-cheat-sh…</a><br><sub>★ 129</sub> | <sub>Giza</sub> |

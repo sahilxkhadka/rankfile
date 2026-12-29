@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="136" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="156" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Ileri005"><img src="https://avatars.githubusercontent.com/u/123390832?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Ileri005">Ileri005</a></b><br><sub>Ilerioluwase&nbsp;Adebayo</sub> | **54** | 0 |  | Federal University of T…<br><sub>Minna</sub> |
 | 52 | <a href="https://github.com/ibfarukk"><img src="https://avatars.githubusercontent.com/u/88953169?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ibfarukk">ibfarukk</a></b><br><sub>Isah&nbsp;Bala&nbsp;faruk</sub> | **54** | 0 |  | Pmelab Technology Limit…<br><sub>Office 9</sub> |

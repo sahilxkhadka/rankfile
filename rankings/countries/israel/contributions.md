@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/chernistry"><img src="https://avatars.githubusercontent.com/u/73943355?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/chernistry">chernistry</a></b><br><sub>Alex&nbsp;Chernysh</sub><br><br><b>14,625</b><br><sub>public contributions</sub><br><br><sub>Haifa</sub><br><sub><a href="https://github.com/chernistry/RightLayout">RightLayout</a> ★ 9</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="178" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="198" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/kdroidFilter"><img src="https://avatars.githubusercontent.com/u/144903939?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kdroidFilter">kdroidFilter</a></b><br><sub>Elie&nbsp;Gambache</sub> | **11,366** | 10,895 | <a href="https://github.com/kdroidFilter/ComposeMediaPlayer">ComposeMediaPlayer</a><br><sub>★ 507</sub> | KdroidFilter |
 | 5 | <a href="https://github.com/alonf"><img src="https://avatars.githubusercontent.com/u/554150?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alonf">alonf</a></b><br><sub>Alon&nbsp;Fliess</sub> | **11,208** | 2,474 | <a href="https://github.com/alonf/specrew">specrew</a><br><sub>★ 54</sub> | Zionet |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="213" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="233" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/naorpeled"><img src="https://avatars.githubusercontent.com/u/6171622?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/naorpeled">naorpeled</a></b><br><sub>Naor&nbsp;Peled</sub> | **1,054** | 2,470 | <a href="https://github.com/naorpeled/aitutor">aitutor</a><br><sub>★ 217</sub> | groundcover-com |
 | 52 | <a href="https://github.com/linoytsaban"><img src="https://avatars.githubusercontent.com/u/57615435?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/linoytsaban">linoytsaban</a></b><br><sub>Linoy&nbsp;Tsaban</sub> | **996** | 73 | <a href="https://github.com/linoytsaban/semantic-sliders">semantic-sliders</a><br><sub>★ 71</sub> | <a href="https://github.com/huggingface">huggingface</a><br><sub>Tel Aviv</sub> |

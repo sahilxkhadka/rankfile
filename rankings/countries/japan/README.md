@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/antfu">antfu</a></b><br><sub>Anthony&nbsp;Fu</sub><br><br><b>971</b><br><sub>points</sub><br><br><sub>&#64;vercel &#124; &#64;nuxt · Gifu</sub><br><sub><a href="https://github.com/antfu/eslint-config">eslint-config</a> ★ 6.3k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="212" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="232" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/bee-san"><img src="https://avatars.githubusercontent.com/u/10378052?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bee-san">bee-san</a></b><br><sub>Autumn&nbsp;&#40;Bee&#41;</sub> | **958** | 10,722 | <a href="https://github.com/bee-san/Ciphey">Ciphey</a><br><sub>★ 22k</sub> | <sub>Tokyo</sub> |
 | 5 | <a href="https://github.com/wkentaro"><img src="https://avatars.githubusercontent.com/u/4310419?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/wkentaro">wkentaro</a></b><br><sub>Kentaro&nbsp;Wada</sub> | **953** | 10,692 | <a href="https://github.com/wkentaro/labelme">labelme</a><br><sub>★ 16k</sub> | <sub>Tokyo</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="228" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="248" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/c-bata"><img src="https://avatars.githubusercontent.com/u/5564044?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/c-bata">c-bata</a></b> | **868** | 1,950 | <a href="https://github.com/c-bata/go-prompt">go-prompt</a><br><sub>★ 5.5k</sub> | <sub>Tokyo</sub> |
 | 52 | <a href="https://github.com/kazuho"><img src="https://avatars.githubusercontent.com/u/41567?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kazuho">kazuho</a></b><br><sub>Kazuho&nbsp;Oku</sub> | **868** | 4,461 | <a href="https://github.com/kazuho/picojson">picojson</a><br><sub>★ 1.2k</sub> | <a href="https://github.com/fastly">fastly</a><br><sub>Tokyo</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="180" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="200" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/waylandzhang"><img src="https://avatars.githubusercontent.com/u/1622648?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/waylandzhang">waylandzhang</a></b><br><sub>WAYLAND&nbsp;ZHANG</sub> | **785** | 1,242 | <a href="https://github.com/waylandzhang/Transformer-from-scratch">Transformer-from-…</a><br><sub>★ 558</sub> | <sub>Tokyo</sub> |
 | 102 | <a href="https://github.com/mono0926"><img src="https://avatars.githubusercontent.com/u/1255062?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mono0926">mono0926</a></b><br><sub>mono&nbsp;—&nbsp;Masayuki&nbsp;Ono</sub> | **781** | 1,004 | <a href="https://github.com/mono0926/LicensePlist">LicensePlist</a><br><sub>★ 2.5k</sub> | Freelance<br><sub>Tokyo</sub> |

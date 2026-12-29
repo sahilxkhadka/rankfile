@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/thatstraw"><img src="https://avatars.githubusercontent.com/u/61482810?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/thatstraw">thatstraw</a></b><br><sub>Traw</sub><br><br><b>587</b><br><sub>followers</sub><br><br><sub>GotechMu</sub><br><sub><a href="https://github.com/thatstraw/Cybersecurity-Roadmap">Cybersecurity-Roa…</a> ★ 739</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="209" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="229" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/alcaeus"><img src="https://avatars.githubusercontent.com/u/383198?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alcaeus">alcaeus</a></b><br><sub>Andreas&nbsp;Braun</sub> | **312** | 615 | <a href="https://github.com/alcaeus/mongo-php-adapter">mongo-php-adapter</a><br><sub>★ 464</sub> | Laravel<br><sub>Grand Baie</sub> |
 | 5 | <a href="https://github.com/Emmastro"><img src="https://avatars.githubusercontent.com/u/40155399?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Emmastro">Emmastro</a></b><br><sub>Emmanuel&nbsp;Bauma&nbsp;Murairi</sub> | **301** | 485 | <a href="https://github.com/Emmastro/RSA-Factoring-Challenge">RSA-Factoring-Cha…</a><br><sub>★ 8</sub> | ITverse |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="200" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="220" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/asvinb"><img src="https://avatars.githubusercontent.com/u/31818?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/asvinb">asvinb</a></b><br><sub>Asvin&nbsp;Balloo</sub> | **31** | 724 | <a href="https://github.com/asvinb/pixidou">pixidou</a><br><sub>★ 43</sub> | <a href="https://github.com/10up">10up</a> |
 | 52 | <a href="https://github.com/mgjules"><img src="https://avatars.githubusercontent.com/u/38979769?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mgjules">mgjules</a></b><br><sub>Michaël&nbsp;Giovanni&nbsp;Jules</sub> | **31** | 452 | <a href="https://github.com/mgjules/chat-demo">chat-demo</a><br><sub>★ 25</sub> | <a href="https://github.com/livestorm">livestorm</a> |

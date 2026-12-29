@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/K1rsN7"><img src="https://avatars.githubusercontent.com/u/123446875?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/K1rsN7">K1rsN7</a></b><br><sub>Kirill&nbsp;Sukhorukov</sub><br><br><b>9,117</b><br><sub>followers</sub><br><br><sub>Searching...</sub><br><sub><a href="https://github.com/K1rsN7/SubManager">SubManager</a> ★ 113</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="238" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="258" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ValdikSS"><img src="https://avatars.githubusercontent.com/u/3054729?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ValdikSS">ValdikSS</a></b> | **5,345** | 614 | <a href="https://github.com/ValdikSS/GoodbyeDPI">GoodbyeDPI</a><br><sub>★ 29k</sub> | ProstoVPN.org |
 | 5 | <a href="https://github.com/vladilenm"><img src="https://avatars.githubusercontent.com/u/11278675?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vladilenm">vladilenm</a></b><br><sub>Vladilen&nbsp;Minin</sub> | **4,306** | 528 | <a href="https://github.com/vladilenm/webpack-2020">webpack-2020</a><br><sub>★ 274</sub> | Result University<br><sub>Saint-Petersburg</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="229" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="249" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/demidovakatya"><img src="https://avatars.githubusercontent.com/u/5788652?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/demidovakatya">demidovakatya</a></b><br><sub>Katya&nbsp;Demidova</sub> | **634** | 190 | <a href="https://github.com/demidovakatya/vvedenie-mashinnoe-obuchenie">vvedenie-mashinno…</a><br><sub>★ 1.5k</sub> | <sub>Moscow</sub> |
 | 52 | <a href="https://github.com/sslotin"><img src="https://avatars.githubusercontent.com/u/1344788?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sslotin">sslotin</a></b><br><sub>Sergey&nbsp;Slotin</sub> | **628** | 336 | <a href="https://github.com/sslotin/amh-code">amh-code</a><br><sub>★ 857</sub> | <sub>Mahilioŭ</sub> |

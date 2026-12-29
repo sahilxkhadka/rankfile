@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/phantekzy"><img src="https://avatars.githubusercontent.com/u/177600277?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/phantekzy">phantekzy</a></b><br><sub>Maini&nbsp;Lotfi</sub><br><br><b>3,763</b><br><sub>public contributions</sub><br><br><sub><a href="https://github.com/Imainigination">Imainigination</a> · Algiers</sub><br><sub><a href="https://github.com/phantekzy/archfolio">archfolio</a> ★ 8</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="176" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="196" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/youknowriad"><img src="https://avatars.githubusercontent.com/u/272444?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/youknowriad">youknowriad</a></b><br><sub>Riad&nbsp;Benguella</sub> | **3,061** | 1,034 | <a href="https://github.com/youknowriad/wp-js-plugin-starter">wp-js-plugin-star…</a><br><sub>★ 216</sub> | <a href="https://github.com/Automattic">Automattic</a><br><sub>Alicante Spain</sub> |
 | 5 | <a href="https://github.com/BenAbdou1001"><img src="https://avatars.githubusercontent.com/u/96813818?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BenAbdou1001">BenAbdou1001</a></b><br><sub>benassloun&nbsp;abdallah</sub> | **2,814** | 3,662 | <a href="https://github.com/BenAbdou1001/creator-analytics">creator-analytics</a><br><sub>★ 25</sub> |  |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="196" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="216" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Chamiln17"><img src="https://avatars.githubusercontent.com/u/91759958?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Chamiln17">Chamiln17</a></b><br><sub>Chamel&nbsp;Nadir&nbsp;Bouacha</sub> | **260** | 5,047 | <a href="https://github.com/Chamiln17/Model_To_MLIR">Model&#95;To&#95;MLIR</a><br><sub>★ 8</sub> | ESI Algiers |
 | 52 | <a href="https://github.com/Untitled-Master"><img src="https://avatars.githubusercontent.com/u/128633214?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Untitled-Master">Untitled-Master</a></b><br><sub>Ahmed&nbsp;Belmehnouf</sub> | **257** | 657 | <a href="https://github.com/Untitled-Master/Estin-SRC">Estin-SRC</a><br><sub>★ 23</sub> | ESTIN |

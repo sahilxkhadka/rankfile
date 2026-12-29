@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Vette1123"><img src="https://avatars.githubusercontent.com/u/26345237?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Vette1123">Vette1123</a></b><br><sub>Mohamed&nbsp;Gado</sub><br><br><b>8,361</b><br><sub>public contributions</sub><br><br><sub><a href="https://github.com/tarmeez-ai">tarmeez-ai</a> · Tanta</sub><br><sub><a href="https://github.com/Vette1123/movies-streaming-platform">movies-streaming-…</a> ★ 179</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="189" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="209" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/leechuck"><img src="https://avatars.githubusercontent.com/u/362161?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/leechuck">leechuck</a></b><br><sub>Robert&nbsp;Hoehndorf</sub> | **7,129** | 0 | <a href="https://github.com/leechuck/hapli">hapli</a><br><sub>★ 4</sub> | King Abdullah Universit…<br><sub>KAUST</sub> |
 | 5 | <a href="https://github.com/SyabAhmad"><img src="https://avatars.githubusercontent.com/u/81256221?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SyabAhmad">SyabAhmad</a></b><br><sub>Syed&nbsp;Syab&nbsp;Ahmad</sub> | **4,173** | 310 | <a href="https://github.com/SyabAhmad/datafit">datafit</a><br><sub>★ 2</sub> | MenteE<br><sub>Al-Riyadh</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="122" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="142" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Zeeshan138063"><img src="https://avatars.githubusercontent.com/u/38259687?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Zeeshan138063">Zeeshan138063</a></b><br><sub>zeeshan</sub> | **262** | 484 | <a href="https://github.com/Zeeshan138063/DRF-JWT-AUTH-APIs">DRF-JWT-AUTH-APIs</a><br><sub>★ 6</sub> | JobOS |
 | 52 | <a href="https://github.com/REVENGE977"><img src="https://avatars.githubusercontent.com/u/32039975?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/REVENGE977">REVENGE977</a></b><br><sub>REVENGE</sub> | **257** | 4 | <a href="https://github.com/REVENGE977/stremio-enhanced">stremio-enhanced</a><br><sub>★ 940</sub> |  |

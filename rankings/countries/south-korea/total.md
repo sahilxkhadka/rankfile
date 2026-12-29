@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/lidge-jun"><img src="https://avatars.githubusercontent.com/u/243035832?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/lidge-jun">lidge-jun</a></b><br><sub>JUN</sub><br><br><b>46,349</b><br><sub>contributions</sub><br><br><sub>Korea University · Seoul</sub><br><sub><a href="https://github.com/lidge-jun/opencodex">opencodex</a> ★ 19k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="253" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="273" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/junhoyeo"><img src="https://avatars.githubusercontent.com/u/32605822?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/junhoyeo">junhoyeo</a></b><br><sub>Junho&nbsp;Yeo</sub> | **45,964** | 11,317 | <a href="https://github.com/junhoyeo/tokscale">tokscale</a><br><sub>★ 6.1k</sub> | <sub>Seoul</sub> |
 | 5 | <a href="https://github.com/hahwul"><img src="https://avatars.githubusercontent.com/u/13212227?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hahwul">hahwul</a></b> | **42,947** | 34,021 | <a href="https://github.com/hahwul/dalfox">dalfox</a><br><sub>★ 5.5k</sub> | <sub>Republic of Korea</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="286" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="306" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/KnifeLemon"><img src="https://avatars.githubusercontent.com/u/13937016?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/KnifeLemon">KnifeLemon</a></b><br><sub>Myeonggu&nbsp;Kim</sub> | **7,029** | 3,692 | <a href="https://github.com/KnifeLemon/Filee">Filee</a><br><sub>★ 40k</sub> |  |
 | 52 | <a href="https://github.com/BenjaminKim"><img src="https://avatars.githubusercontent.com/u/597114?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BenjaminKim">BenjaminKim</a></b><br><sub>김재호</sub> | **7,011** | 118 | <a href="https://github.com/BenjaminKim/dokanx">dokanx</a><br><sub>★ 193</sub> | 커피한잔<br><sub>Seoul</sub> |

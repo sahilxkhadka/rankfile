@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/abnegate"><img src="https://avatars.githubusercontent.com/u/5857008?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/abnegate">abnegate</a></b><br><sub>Jake&nbsp;Barnby</sub><br><br><b>32,658</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/appwrite">appwrite</a> · Tauranga</sub><br><sub><a href="https://github.com/abnegate/magents">magents</a> ★ 17</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="250" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="270" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ahdinosaur"><img src="https://avatars.githubusercontent.com/u/719605?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ahdinosaur">ahdinosaur</a></b><br><sub>Mikey</sub> | **31,478** | 1,011 | <a href="https://github.com/ahdinosaur/inu-2016">inu-2016</a><br><sub>★ 205</sub> | <a href="https://github.com/villagekit">villagekit</a><br><sub>Wellington</sub> |
 | 5 | <a href="https://github.com/ndbroadbent"><img src="https://avatars.githubusercontent.com/u/139536?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ndbroadbent">ndbroadbent</a></b><br><sub>Nathan&nbsp;Broadbent</sub> | **30,723** | 14,610 | <a href="https://github.com/ndbroadbent/turbo-sprockets-rails3">turbo-sprockets-r…</a><br><sub>★ 970</sub> | <a href="https://github.com/DocSpring">DocSpring</a><br><sub>Paihia</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="275" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="295" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/willemt"><img src="https://avatars.githubusercontent.com/u/946878?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/willemt">willemt</a></b><br><sub>Willem</sub> | **4,207** | 39 | <a href="https://github.com/willemt/raft">raft</a><br><sub>★ 1.2k</sub> | <sub>Wellington</sub> |
 | 52 | <a href="https://github.com/benjamincburns"><img src="https://avatars.githubusercontent.com/u/803016?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/benjamincburns">benjamincburns</a></b><br><sub>Ben&nbsp;Burns</sub> | **4,074** | 1,317 | <a href="https://github.com/benjamincburns/websockproxy">websockproxy</a><br><sub>★ 240</sub> | <sub>Christchurch</sub> |

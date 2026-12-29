@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/eonist"><img src="https://avatars.githubusercontent.com/u/11816788?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/eonist">eonist</a></b><br><sub>André&nbsp;J</sub><br><br><b>909</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/eonist/Element">Element</a> ★ 847</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="157" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="177" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/stipsan"><img src="https://avatars.githubusercontent.com/u/81981?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/stipsan">stipsan</a></b><br><sub>Cody&nbsp;Olsen</sub> | **903** | 12,403 | <a href="https://github.com/stipsan/react-spring-bottom-sheet">react-spring-bott…</a><br><sub>★ 1.1k</sub> | <a href="https://github.com/sanity-io">sanity-io</a><br><sub>Oslo</sub> |
 | 5 | <a href="https://github.com/HelgeSverre"><img src="https://avatars.githubusercontent.com/u/1089652?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/HelgeSverre">HelgeSverre</a></b><br><sub>Helge&nbsp;Sverre</sub> | **901** | 25,479 | <a href="https://github.com/HelgeSverre/ollama-gui">ollama-gui</a><br><sub>★ 1.3k</sub> | Crescat AS<br><sub>Bergen</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="221" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="241" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/0Chencc"><img src="https://avatars.githubusercontent.com/u/19362246?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/0Chencc">0Chencc</a></b><br><sub>0chencc</sub> | **757** | 423 | <a href="https://github.com/0Chencc/clawgod">clawgod</a><br><sub>★ 2.4k</sub> | siliconkernel.ai |
 | 52 | <a href="https://github.com/annefou"><img src="https://avatars.githubusercontent.com/u/8168508?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/annefou">annefou</a></b><br><sub>Anne&nbsp;Fouilloux</sub> | **752** | 3,014 | <a href="https://github.com/annefou/Fortran">Fortran</a><br><sub>★ 39</sub> | VitenHub AS<br><sub>Oslo</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="204" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="224" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/oleeskild"><img src="https://avatars.githubusercontent.com/u/6201338?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/oleeskild">oleeskild</a></b><br><sub>Ole&nbsp;Eskild&nbsp;Steensen</sub> | **613** | 728 | <a href="https://github.com/oleeskild/obsidian-digital-garden">obsidian-digital-…</a><br><sub>★ 2.6k</sub> | <a href="https://github.com/SavvyAS">SavvyAS</a> |
 | 102 | <a href="https://github.com/tecmarco10"><img src="https://avatars.githubusercontent.com/u/9185?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tecmarco10">tecmarco10</a></b> | **613** | 58,851 | <a href="https://github.com/tecmarco10/Most-Underspike">Most-Underspike</a><br><sub>★ 38</sub> | Nova Core |

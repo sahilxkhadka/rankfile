@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/peterp"><img src="https://avatars.githubusercontent.com/u/44849?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/peterp">peterp</a></b><br><sub>Peter&nbsp;Pistorius</sub><br><br><b>875</b><br><sub>points</sub><br><br><sub>180 Studios</sub><br><sub><a href="https://github.com/peterp/react-native-tags">react-native-tags</a> ★ 281</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="194" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="214" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/rebelchris"><img src="https://avatars.githubusercontent.com/u/554874?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rebelchris">rebelchris</a></b><br><sub>Chris&nbsp;Bongers</sub> | **836** | 1,834 | <a href="https://github.com/rebelchris/HTML-Tailwind-Starter">HTML-Tailwind-Sta…</a><br><sub>★ 92</sub> | daily.dev<br><sub>Cape Town</sub> |
 | 5 | <a href="https://github.com/alexmojaki"><img src="https://avatars.githubusercontent.com/u/3627481?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alexmojaki">alexmojaki</a></b><br><sub>Alex&nbsp;Hall</sub> | **825** | 1,358 | <a href="https://github.com/alexmojaki/heartrate">heartrate</a><br><sub>★ 1.8k</sub> | <a href="https://github.com/pydantic">pydantic</a> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="176" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="196" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/dirkbrnd"><img src="https://avatars.githubusercontent.com/u/51947788?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dirkbrnd">dirkbrnd</a></b><br><sub>Dirk&nbsp;Brand</sub> | **652** | 279 | <a href="https://github.com/dirkbrnd/resistance_coup">resistance&#95;coup</a><br><sub>★ 2</sub> | <a href="https://github.com/volter-ai">volter-ai</a><br><sub>Stellenbosch</sub> |
 | 52 | <a href="https://github.com/AlexJuca"><img src="https://avatars.githubusercontent.com/u/5229195?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AlexJuca">AlexJuca</a></b><br><sub>Alexandre&nbsp;Antonio&nbsp;Juca</sub> | **648** | 110 | <a href="https://github.com/AlexJuca/SpectrumVisualizer">SpectrumVisualizer</a><br><sub>★ 83</sub> | Currently a Software En… |

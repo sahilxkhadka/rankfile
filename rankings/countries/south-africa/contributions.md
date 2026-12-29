@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/govert"><img src="https://avatars.githubusercontent.com/u/414659?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/govert">govert</a></b><br><sub>Govert&nbsp;van&nbsp;Drimmelen</sub><br><br><b>21,100</b><br><sub>public contributions</sub><br><br><sub>Excel-DNA · Johannesburg</sub><br><sub><a href="https://github.com/govert/SQLiteForExcel">SQLiteForExcel</a> ★ 290</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="195" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="215" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/schalkneethling"><img src="https://avatars.githubusercontent.com/u/10350960?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/schalkneethling">schalkneethling</a></b><br><sub>Schalk&nbsp;Neethling</sub> | **9,600** | 1,738 | <a href="https://github.com/schalkneethling/dnt-helper">dnt-helper</a><br><sub>★ 46</sub> | <sub>Pretoria</sub> |
 | 5 | <a href="https://github.com/burnt-exe"><img src="https://avatars.githubusercontent.com/u/126121348?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/burnt-exe">burnt-exe</a></b><br><sub>Raydo&nbsp;M</sub> | **9,366** | 0 | <a href="https://github.com/burnt-exe/hf-digital">hf-digital</a><br><sub>★ 2</sub> | SKUNKWORKS |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="132" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/czue"><img src="https://avatars.githubusercontent.com/u/66555?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/czue">czue</a></b><br><sub>Cory&nbsp;Zue</sub> | **708** | 6,488 | <a href="https://github.com/czue/django-wedding-website">django-wedding-we…</a><br><sub>★ 500</sub> | SaaS Pegasus, Dimagi<br><sub>Cape Town</sub> |
 | 52 | <a href="https://github.com/rkistner"><img src="https://avatars.githubusercontent.com/u/94081?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rkistner">rkistner</a></b><br><sub>Ralf&nbsp;Kistner</sub> | **697** | 0 | <a href="https://github.com/rkistner/arcore">arcore</a><br><sub>★ 201</sub> | <a href="https://github.com/journeyapps">journeyapps</a><br><sub>Stellenbosch</sub> |

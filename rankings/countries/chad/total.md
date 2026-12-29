@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/cherifissa"><img src="https://avatars.githubusercontent.com/u/86322317?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/cherifissa">cherifissa</a></b><br><sub>Mahamt&nbsp;cherif&nbsp;issa</sub><br><br><b>762</b><br><sub>contributions</sub><br><br><sub>TchadiCash · TCHAD</sub><br><sub><a href="https://github.com/cherifissa/free-nextjs-admin-dashboard-main">free-nextjs-admin…</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="199" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="219" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Helionux"><img src="https://avatars.githubusercontent.com/u/161780751?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Helionux">Helionux</a></b><br><sub>Deoule-Allah&nbsp;Madjitolou…</sub> | **694** | 178 | <a href="https://github.com/Helionux/librairy-glo-project">librairy-glo-proj…</a><br><sub>★ 4</sub> | <sub>Tchad</sub> |
 | 5 | <a href="https://github.com/mittb1g"><img src="https://avatars.githubusercontent.com/u/67843213?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mittb1g">mittb1g</a></b> | **616** | 20 |  |  |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="138" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="158" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/sokchad90-debug"><img src="https://avatars.githubusercontent.com/u/273334966?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sokchad90-debug">sokchad90-debug</a></b><br><sub>Abdarahim&nbsp;—&nbsp;Software&nbsp;De…</sub> | **28** | 28 |  | Independent Developer<br><sub>N'Djamena</sub> |
 | 52 | <a href="https://github.com/lautodidakte"><img src="https://avatars.githubusercontent.com/u/112829632?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lautodidakte">lautodidakte</a></b><br><sub>L'Autodidacte</sub> | **27** | 27 | <a href="https://github.com/lautodidakte/coin-lecture-legal">coin-lecture-legal</a><br><sub>★ 1</sub> | L'Autodidacte<br><sub>N'Djamena</sub> |

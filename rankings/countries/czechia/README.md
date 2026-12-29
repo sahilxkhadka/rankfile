@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Kobzol"><img src="https://avatars.githubusercontent.com/u/4539057?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Kobzol">Kobzol</a></b><br><sub>Jakub&nbsp;Beránek</sub><br><br><b>917</b><br><sub>points</sub><br><br><sub>Rust Project · Czech Republic</sub><br><sub><a href="https://github.com/Kobzol/hardware-effects">hardware-effects</a> ★ 3k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="232" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="252" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/panva"><img src="https://avatars.githubusercontent.com/u/241506?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/panva">panva</a></b><br><sub>Filip&nbsp;Skokan</sub> | **916** | 3,643 | <a href="https://github.com/panva/jose">jose</a><br><sub>★ 8k</sub> | <sub>Czech Republic</sub> |
 | 5 | <a href="https://github.com/kvaps"><img src="https://avatars.githubusercontent.com/u/7556217?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kvaps">kvaps</a></b><br><sub>Andrei&nbsp;Kvapil</sub> | **907** | 8,221 | <a href="https://github.com/kvaps/kubectl-node-shell">kubectl-node-shell</a><br><sub>★ 1.8k</sub> | <a href="https://github.com/aenix-io">aenix-io</a><br><sub>Czech republic</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="197" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="217" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/yasanglass"><img src="https://avatars.githubusercontent.com/u/41836211?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yasanglass">yasanglass</a></b><br><sub>Yasan&nbsp;Glass</sub> | **759** | 1,337 | <a href="https://github.com/yasanglass/tehro-android">tehro-android</a><br><sub>★ 26</sub> | &#64;kiwicom &#64;lawnchairlaun…<br><sub>Prague</sub> |
 | 52 | <a href="https://github.com/martinrotter"><img src="https://avatars.githubusercontent.com/u/1255302?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/martinrotter">martinrotter</a></b> | **758** | 1,399 | <a href="https://github.com/martinrotter/rssguard">rssguard</a><br><sub>★ 2.9k</sub> | <sub>Svésedlice</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="197" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="217" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/ondras"><img src="https://avatars.githubusercontent.com/u/192172?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ondras">ondras</a></b><br><sub>Ondřej&nbsp;Žára</sub> | **634** | 265 | <a href="https://github.com/ondras/my-mind">my-mind</a><br><sub>★ 3.4k</sub> | Seznam.cz, a.s.<br><sub>Prague</sub> |
 | 102 | <a href="https://github.com/catalinmiron"><img src="https://avatars.githubusercontent.com/u/2805320?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/catalinmiron">catalinmiron</a></b><br><sub>Catalin&nbsp;Miron</sub> | **632** | 93 | <a href="https://github.com/catalinmiron/react-native-dribbble-app">react-native-drib…</a><br><sub>★ 2.1k</sub> | www.animatereactnative.…<br><sub>Prague</sub> |

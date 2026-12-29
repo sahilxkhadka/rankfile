@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/deldesir"><img src="https://avatars.githubusercontent.com/u/16546989?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/deldesir">deldesir</a></b><br><sub>Blondel&nbsp;Mondesir</sub><br><br><b>6,424</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/deldesir/alva">alva</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="191" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="211" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/jbob9"><img src="https://avatars.githubusercontent.com/u/66387067?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jbob9">jbob9</a></b><br><sub>Jean&nbsp;Baptiste&nbsp;Berlensky…</sub> | **6,062** | 121 | <a href="https://github.com/jbob9/moncash-sdk">moncash-sdk</a><br><sub>★ 3</sub> |  |
 | 5 | <a href="https://github.com/ninjaroot-509"><img src="https://avatars.githubusercontent.com/u/37494607?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ninjaroot-509">ninjaroot-509</a></b><br><sub>Castin&nbsp;Stanley</sub> | **4,710** | 301 | <a href="https://github.com/ninjaroot-509/django_donation_moncash">django&#95;donation&#95;m…</a><br><sub>★ 1</sub> | Loyalto Services |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="196" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="216" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/roodjinocherilus"><img src="https://avatars.githubusercontent.com/u/24461671?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/roodjinocherilus">roodjinocherilus</a></b><br><sub>Roodjino&nbsp;Cherilus</sub> | **143** | 143 | <a href="https://github.com/roodjinocherilus/todolist">todolist</a><br><sub>★ 2</sub> |  |
 | 52 | <a href="https://github.com/GilTorch"><img src="https://avatars.githubusercontent.com/u/12599950?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/GilTorch">GilTorch</a></b><br><sub>Gilbert</sub> | **141** | 115 | <a href="https://github.com/GilTorch/rails-mooc-portfolio-project">rails-mooc-portfo…</a><br><sub>★ 2</sub> | NouKod |

@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/wizardforcel"><img src="https://avatars.githubusercontent.com/u/5080126?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/wizardforcel">wizardforcel</a></b><br><sub>布客飞龙</sub><br><br><b>50,812</b><br><sub>public contributions</sub><br><br><sub>&#64;258ch &#64;ApacheCN · Beijing</sub><br><sub><a href="https://github.com/wizardforcel/sicp-py-zh">sicp-py-zh</a> ★ 2.3k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="215" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="235" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/xiaolai">xiaolai</a></b> | **39,796** | 9,653 | <a href="https://github.com/xiaolai/the-craft-of-selfteaching">the-craft-of-self…</a><br><sub>★ 20k</sub> | inblockchain<br><sub>beijing</sub> |
 | 5 | <a href="https://github.com/tiye"><img src="https://avatars.githubusercontent.com/u/449224?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tiye">tiye</a></b><br><sub>题叶</sub> | **37,261** | 0 | <a href="https://github.com/tiye/swift-is-like-go">swift-is-like-go</a><br><sub>★ 137</sub> | <sub>Shanghai</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="192" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="212" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/rootsongjc"><img src="https://avatars.githubusercontent.com/u/3328185?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rootsongjc">rootsongjc</a></b><br><sub>Jimmy&nbsp;Song</sub> | **1,322** | 2,871 | <a href="https://github.com/rootsongjc/kubernetes-handbook">kubernetes-handbo…</a><br><sub>★ 12k</sub> | <a href="https://github.com/cncf">cncf</a><br><sub>Beijing</sub> |
 | 52 | <a href="https://github.com/maotoumao"><img src="https://avatars.githubusercontent.com/u/31655147?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/maotoumao">maotoumao</a></b><br><sub>猫头猫</sub> | **1,318** | 592 | <a href="https://github.com/maotoumao/MusicFree">MusicFree</a><br><sub>★ 31k</sub> | Microsoft<br><sub>Beijing</sub> |

@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/FnrDev"><img src="https://avatars.githubusercontent.com/u/53066189?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/FnrDev">FnrDev</a></b><br><sub>Ahmed</sub><br><br><b>729</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/FnrDev/slash-commands">slash-commands</a> ★ 56</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="159" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="179" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/aldoyh"><img src="https://avatars.githubusercontent.com/u/5215449?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/aldoyh">aldoyh</a></b><br><sub>Hasan&nbsp;AlDoy</sub> | **700** | 873 | <a href="https://github.com/aldoyh/aldoyh">aldoyh</a><br><sub>★ 2</sub> | &#64;doy.tech &#64;Bahrain-TV &#64;…<br><sub>Al Muharraq</sub> |
 | 5 | <a href="https://github.com/meshahid973"><img src="https://avatars.githubusercontent.com/u/141939170?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/meshahid973">meshahid973</a></b><br><sub>meshahid.973</sub> | **690** | 1,799 | <a href="https://github.com/meshahid973/localtify">localtify</a><br><sub>★ 34</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="167" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="187" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/husainkarim"><img src="https://avatars.githubusercontent.com/u/73356666?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/husainkarim">husainkarim</a></b><br><sub>Husain&nbsp;Al&nbsp;Abbood</sub> | **352** | 309 | <a href="https://github.com/husainkarim/social-network">social-network</a><br><sub>★ 1</sub> |  |
 | 52 | <a href="https://github.com/oosQ"><img src="https://avatars.githubusercontent.com/u/154755778?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/oosQ">oosQ</a></b><br><sub>Ali&nbsp;Almubarak</sub> | **352** | 228 | <a href="https://github.com/oosQ/net-dog">net-dog</a><br><sub>★ 1</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="170" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/AliYusuf95"><img src="https://avatars.githubusercontent.com/u/17704100?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AliYusuf95">AliYusuf95</a></b><br><sub>Ali&nbsp;Yusuf</sub> | **224** | 7 | <a href="https://github.com/AliYusuf95/manager.io">manager.io</a><br><sub>★ 11</sub> |  |
 | 102 | <a href="https://github.com/alinoaimi"><img src="https://avatars.githubusercontent.com/u/158415?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alinoaimi">alinoaimi</a></b><br><sub>Ali&nbsp;Alnoaimi</sub> | **223** | 8 | <a href="https://github.com/alinoaimi/multighost">multighost</a><br><sub>★ 16</sub> |  |

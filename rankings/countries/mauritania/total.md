@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Hashimi01"><img src="https://avatars.githubusercontent.com/u/175608995?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Hashimi01">Hashimi01</a></b><br><sub>Hashimi&nbsp;El&nbsp;Hashimi</sub><br><br><b>18,050</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/IBTIKAR-Technologies">IBTIKAR-Technologies</a> · Nouakchott</sub><br><sub><a href="https://github.com/Hashimi01/ai-translate-summarize-api">ai-translate-summ…</a> ★ 3</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="242" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="262" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/salembaira"><img src="https://avatars.githubusercontent.com/u/5349435?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/salembaira">salembaira</a></b><br><sub>Mohamed&nbsp;Salem&nbsp;BAIRA</sub> | **16,926** | 3 |  | <a href="https://github.com/IBTIKAR-Technologies">IBTIKAR-Technologies</a><br><sub>Nouakchott</sub> |
 | 5 | <a href="https://github.com/BechirAhmed"><img src="https://avatars.githubusercontent.com/u/18298101?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BechirAhmed">BechirAhmed</a></b><br><sub>Bechir&nbsp;Ahmed</sub> | **12,398** | 104 |  | <sub>Nouakchott</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="220" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="240" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/medghilly"><img src="https://avatars.githubusercontent.com/u/202573523?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/medghilly">medghilly</a></b><br><sub>Mohamed&nbsp;Ghelli</sub> | **467** | 121 |  | <sub>Noukchott</sub> |
 | 52 | <a href="https://github.com/hmd0x1"><img src="https://avatars.githubusercontent.com/u/171612825?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hmd0x1">hmd0x1</a></b><br><sub>Hamoud</sub> | **451** | 9 | <a href="https://github.com/hmd0x1/cnc_clone-">cnc&#95;clone-</a><br><sub>★ 1</sub> | 0xmr.org |

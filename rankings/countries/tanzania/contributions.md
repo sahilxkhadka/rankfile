@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/festomanolo"><img src="https://avatars.githubusercontent.com/u/108662133?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/festomanolo">festomanolo</a></b><br><sub>&nbsp;</sub><br><br><b>8,601</b><br><sub>public contributions</sub><br><br><sub>Tech-X</sub><br><sub><a href="https://github.com/festomanolo/QrRoomApp">QrRoomApp</a> ★ 5</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="207" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="227" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/alobit21"><img src="https://avatars.githubusercontent.com/u/142274009?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alobit21">alobit21</a></b><br><sub>Aloyce&nbsp;Mtavangu</sub> | **7,192** | 3,703 | <a href="https://github.com/alobit21/Moova-Web">Moova-Web</a><br><sub>★ 1</sub> | Tarxemo Software Company |
 | 5 | <a href="https://github.com/tacheraSasi"><img src="https://avatars.githubusercontent.com/u/141908385?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tacheraSasi">tacheraSasi</a></b><br><sub>Tach</sub> | **3,804** | 7,543 | <a href="https://github.com/tacheraSasi/mockwails">mockwails</a><br><sub>★ 16</sub> | Ekilie<br><sub>Dar es salaam</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="158" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="178" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Edwingudfriend"><img src="https://avatars.githubusercontent.com/u/1363934?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Edwingudfriend">Edwingudfriend</a></b><br><sub>&#64;EdwinPNchia</sub> | **303** | 0 | <a href="https://github.com/Edwingudfriend/ICTBachelor2021-2022">ICTBachelor2021-2…</a><br><sub>★ 9</sub> | Reimagine Africa Compan…<br><sub>Mbeya</sub> |
 | 52 | <a href="https://github.com/saidmtanzania"><img src="https://avatars.githubusercontent.com/u/58041773?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/saidmtanzania">saidmtanzania</a></b><br><sub>Hamisi&nbsp;Saidi</sub> | **298** | 782 | <a href="https://github.com/saidmtanzania/saidmtanzania">saidmtanzania</a><br><sub>★ 3</sub> | Freelance<br><sub>Dar es Salaam</sub> |

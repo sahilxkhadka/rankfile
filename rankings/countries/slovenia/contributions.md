@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Niko1221"><img src="https://avatars.githubusercontent.com/u/86886444?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Niko1221">Niko1221</a></b><br><sub>Niko&nbsp;Veit</sub><br><br><b>11,311</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/Niko1221/Strata">Strata</a> ★ 71k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="195" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="215" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/itechdom"><img src="https://avatars.githubusercontent.com/u/12499719?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/itechdom">itechdom</a></b><br><sub>Osama&nbsp;Alghanmi</sub> | **10,360** | 23,183 | <a href="https://github.com/itechdom/itechdom-blog">itechdom-blog</a><br><sub>★ 5</sub> | Almadar<br><sub>Ljubljana</sub> |
 | 5 | <a href="https://github.com/OBattler"><img src="https://avatars.githubusercontent.com/u/10365853?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/OBattler">OBattler</a></b><br><sub>Miran&nbsp;Grča</sub> | **9,835** | 0 | <a href="https://github.com/OBattler/PCem-X">PCem-X</a><br><sub>★ 36</sub> | <sub>Koper</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="215" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="235" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/asodja"><img src="https://avatars.githubusercontent.com/u/3939893?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/asodja">asodja</a></b><br><sub>Anže&nbsp;Sodja</sub> | **657** | 371 | <a href="https://github.com/asodja/gradlectl">gradlectl</a><br><sub>★ 8</sub> | <a href="https://github.com/gradle">gradle</a> |
 | 52 | <a href="https://github.com/iredmail"><img src="https://avatars.githubusercontent.com/u/2048991?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/iredmail">iredmail</a></b><br><sub>iRedMail</sub> | **640** | 4,204 | <a href="https://github.com/iredmail/iRedMail">iRedMail</a><br><sub>★ 1.9k</sub> | iRedMail<br><sub>China</sub> |

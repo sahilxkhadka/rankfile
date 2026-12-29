@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/ALGOREX-PH"><img src="https://avatars.githubusercontent.com/u/55391597?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/ALGOREX-PH">ALGOREX-PH</a></b><br><sub>Danielle&nbsp;Meer</sub><br><br><b>13,111</b><br><sub>public contributions</sub><br><br><sub>Director of AI · Makati City</sub><br><sub><a href="https://github.com/ALGOREX-PH/StellarX-Workshop-Template-2026">StellarX-Workshop…</a> ★ 50</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="195" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Qard"><img src="https://avatars.githubusercontent.com/u/205482?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Qard">Qard</a></b><br><sub>Stephen&nbsp;Belanger</sub> | **11,602** | 1,671 | <a href="https://github.com/Qard/onchange">onchange</a><br><sub>★ 825</sub> | Braintrust Data<br><sub>Vancouver</sub> |
 | 5 | <a href="https://github.com/smmariquit"><img src="https://avatars.githubusercontent.com/u/137183321?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/smmariquit">smmariquit</a></b><br><sub>Stimmie</sub> | **11,505** | 5,337 | <a href="https://github.com/smmariquit/People-Holding-Programming-Books">People-Holding-Pr…</a><br><sub>★ 7</sub> | University of the Phili… |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="192" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="212" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/geocine"><img src="https://avatars.githubusercontent.com/u/507464?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/geocine">geocine</a></b><br><sub>Aivan&nbsp;Monceller</sub> | **745** | 4,760 | <a href="https://github.com/geocine/phaser3-rollup-typescript">phaser3-rollup-ty…</a><br><sub>★ 278</sub> |  |
 | 52 | <a href="https://github.com/roatienza"><img src="https://avatars.githubusercontent.com/u/8848769?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/roatienza">roatienza</a></b><br><sub>Rowel&nbsp;Atienza</sub> | **744** | 795 | <a href="https://github.com/roatienza/Deep-Learning-Experiments">Deep-Learning-Exp…</a><br><sub>★ 1.2k</sub> | University of the Phili… |

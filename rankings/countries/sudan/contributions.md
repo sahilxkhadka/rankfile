@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/star4droid"><img src="https://avatars.githubusercontent.com/u/81539602?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/star4droid">star4droid</a></b><br><sub>Star4Droid</sub><br><br><b>1,165</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/star4droid/Star2D">Star2D</a> ★ 58</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="147" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="167" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/oovaa"><img src="https://avatars.githubusercontent.com/u/103980029?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/oovaa">oovaa</a></b><br><sub>Omar</sub> | **1,088** | 1,015 | <a href="https://github.com/oovaa/hasanah">hasanah</a><br><sub>★ 33</sub> | SMAfrica |
 | 5 | <a href="https://github.com/adonese"><img src="https://avatars.githubusercontent.com/u/13869876?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/adonese">adonese</a></b><br><sub>Mohamed&nbsp;Yousif</sub> | **838** | 2,542 | <a href="https://github.com/adonese/array2latex">array2latex</a><br><sub>★ 7</sub> | EEBAX |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="172" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="192" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/YahyaAtta"><img src="https://avatars.githubusercontent.com/u/109026844?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/YahyaAtta">YahyaAtta</a></b><br><sub>YAHYA&nbsp;ATTA</sub> | **63** | 0 | <a href="https://github.com/YahyaAtta/sports_api">sports&#95;api</a><br><sub>★ 1</sub> |  |
 | 52 | <a href="https://github.com/El-Garrai"><img src="https://avatars.githubusercontent.com/u/3115324?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/El-Garrai">El-Garrai</a></b><br><sub>Ahmed&nbsp;B.&nbsp;El-Garrai</sub> | **63** | 0 |  | InfoRoots |

@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/mdluo"><img src="https://avatars.githubusercontent.com/u/4597409?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mdluo">mdluo</a></b><br><sub>Carl&nbsp;Luo</sub><br><br><b>31,333</b><br><sub>contributions</sub><br><br><sub>Voltade</sub><br><sub><a href="https://github.com/mdluo/goodreads-box">goodreads-box</a> ★ 27</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="224" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="244" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/tzhangchi"><img src="https://avatars.githubusercontent.com/u/5910926?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tzhangchi">tzhangchi</a></b><br><sub>Terry&nbsp;Zhang</sub> | **27,656** | 106 | <a href="https://github.com/tzhangchi/z-pot">z-pot</a><br><sub>★ 19</sub> | <a href="https://github.com/LlamaGenAI">LlamaGenAI</a> |
 | 5 | <a href="https://github.com/Vonng"><img src="https://avatars.githubusercontent.com/u/8587410?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Vonng">Vonng</a></b><br><sub>Feng&nbsp;Ruohang</sub> | **22,216** | 18,400 | <a href="https://github.com/Vonng/ddia">ddia</a><br><sub>★ 24k</sub> | <a href="https://github.com/pgsty">pgsty</a> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="239" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="259" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/yzddmr6"><img src="https://avatars.githubusercontent.com/u/46088090?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yzddmr6">yzddmr6</a></b> | **4,180** | 4,180 | <a href="https://github.com/yzddmr6/onepluspad-2pro-macos">onepluspad-2pro-m…</a><br><sub>★ 3.3k</sub> |  |
 | 52 | <a href="https://github.com/benjamintanweihao"><img src="https://avatars.githubusercontent.com/u/861236?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/benjamintanweihao">benjamintanweihao</a></b><br><sub>Benjamin&nbsp;Tan&nbsp;Wei&nbsp;Hao</sub> | **4,162** | 1 | <a href="https://github.com/benjamintanweihao/the-little-elixir-otp-guidebook-code">the-little-elixir…</a><br><sub>★ 376</sub> |  |

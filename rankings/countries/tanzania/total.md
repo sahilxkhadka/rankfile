@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Ajmalleonard"><img src="https://avatars.githubusercontent.com/u/109855853?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Ajmalleonard">Ajmalleonard</a></b><br><sub>ajmaljs</sub><br><br><b>96,835</b><br><sub>contributions</sub><br><br><sub>Square Experience · Dar es salaam</sub><br><sub><a href="https://github.com/Ajmalleonard/opin">opin</a> ★ 3</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="255" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="275" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/zuck30"><img src="https://avatars.githubusercontent.com/u/155255765?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/zuck30">zuck30</a></b><br><sub>Shadrackovsky&nbsp;Takakura</sub> | **21,669** | 3,674 | <a href="https://github.com/zuck30/swahili-llm-scratch">swahili-llm-scrat…</a><br><sub>★ 21</sub> | AGS |
 | 5 | <a href="https://github.com/jackkweyunga"><img src="https://avatars.githubusercontent.com/u/75433841?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jackkweyunga">jackkweyunga</a></b><br><sub>Jackson&nbsp;Kweyunga</sub> | **19,880** | 6 | <a href="https://github.com/jackkweyunga/electronics-projects-collection">electronics-proje…</a><br><sub>★ 12</sub> |  |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="259" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="279" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/mwijay12"><img src="https://avatars.githubusercontent.com/u/165444351?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mwijay12">mwijay12</a></b><br><sub>Mwijay&nbsp;Davie</sub> | **2,845** | 2,223 | <a href="https://github.com/mwijay12/MwijayNote">MwijayNote</a><br><sub>★ 5</sub> | Altraware Technologies<br><sub>Dar es Salaam</sub> |
 | 52 | <a href="https://github.com/jenadiusnicholaus"><img src="https://avatars.githubusercontent.com/u/65486696?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jenadiusnicholaus">jenadiusnicholaus</a></b><br><sub>Jenadius&nbsp;Nicholaus</sub> | **2,831** | 825 | <a href="https://github.com/jenadiusnicholaus/To-Do-list">To-Do-list</a><br><sub>★ 5</sub> | SPIKES<br><sub>Dar es salaam</sub> |

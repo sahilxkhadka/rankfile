@@ -21,7 +21,7 @@ Followers on GitHub today.
 <td align="center" valign="top" width="33%"><img src="../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/yyx990803"><img src="https://avatars.githubusercontent.com/u/499550?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/yyx990803">yyx990803</a></b><br><sub>Evan&nbsp;You</sub><br><br><b>111,233</b><br><sub>followers</sub><br><br><sub><img align="texttop" src="../../docs/flags/sg.svg" width="14" height="14" alt=""> Singapore · Cloudflare</sub><br><sub><a href="https://github.com/yyx990803/build-your-own-mint">build-your-own-mi…</a> ★ 2.5k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Country<img align="right" src="../art/space.svg" width="224" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Country<img align="right" src="../art/space.svg" width="244" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ruanyf"><img src="https://avatars.githubusercontent.com/u/905434?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ruanyf">ruanyf</a></b><br><sub>Ruan&nbsp;YiFeng</sub> | **88,282** | 750 | <a href="https://github.com/ruanyf/weekly">weekly</a><br><sub>★ 112k</sub> | <img align="texttop" src="../../docs/flags/cn.svg" width="16" height="16" alt=""> [China](../countries/china/README.md) |
 | 5 | <a href="https://github.com/peng-zhihui"><img src="https://avatars.githubusercontent.com/u/12994887?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/peng-zhihui">peng-zhihui</a></b><br><sub>稚晖</sub> | **87,885** | 342 | <a href="https://github.com/peng-zhihui/Dummy-Robot">Dummy-Robot</a><br><sub>★ 16k</sub> | <img align="texttop" src="../../docs/flags/cn.svg" width="16" height="16" alt=""> [China](../countries/china/README.md) |
@@ -73,7 +73,7 @@ Followers on GitHub today.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Country<img align="right" src="../art/space.svg" width="256" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Country<img align="right" src="../art/space.svg" width="276" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/techwithtim"><img src="https://avatars.githubusercontent.com/u/35348871?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/techwithtim">techwithtim</a></b><br><sub>Tim&nbsp;Ruscica</sub> | **25,339** | 474 | <a href="https://github.com/techwithtim/Price-Tracking-Web-Scraper">Price-Tracking-We…</a><br><sub>★ 1.3k</sub> | <img align="texttop" src="../../docs/flags/ae.svg" width="16" height="16" alt=""> [United Arab Emirates](../countries/united-arab-emirates/README.md) |
 | 52 | <a href="https://github.com/liyupi"><img src="https://avatars.githubusercontent.com/u/26037703?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/liyupi">liyupi</a></b><br><sub>程序员鱼皮</sub> | **25,277** | 722 | <a href="https://github.com/liyupi/ai-guide">ai-guide</a><br><sub>★ 23k</sub> | <img align="texttop" src="../../docs/flags/cn.svg" width="16" height="16" alt=""> [China](../countries/china/README.md) |

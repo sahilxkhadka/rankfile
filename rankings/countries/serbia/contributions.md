@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/stefanpejcic"><img src="https://avatars.githubusercontent.com/u/6408320?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/stefanpejcic">stefanpejcic</a></b><br><sub>Stefan&nbsp;Pejcic</sub><br><br><b>11,237</b><br><sub>public contributions</sub><br><br><sub>OpenPanel, LLC. · Belgrade</sub><br><sub><a href="https://github.com/stefanpejcic/OpenPanel">OpenPanel</a> ★ 808</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="183" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="203" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/nklmilojevic"><img src="https://avatars.githubusercontent.com/u/9573356?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/nklmilojevic">nklmilojevic</a></b><br><sub>Nikola&nbsp;Milojević</sub> | **9,615** | 3,043 | <a href="https://github.com/nklmilojevic/sofka">sofka</a><br><sub>★ 2.1k</sub> | MailerLite Inc<br><sub>Belgrade</sub> |
 | 5 | <a href="https://github.com/igorskyflyer"><img src="https://avatars.githubusercontent.com/u/20957750?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/igorskyflyer">igorskyflyer</a></b><br><sub>Igor&nbsp;Dimitrijević</sub> | **9,387** | 3,551 | <a href="https://github.com/igorskyflyer/npm-astro-post-excerpt">npm-astro-post-ex…</a><br><sub>★ 29</sub> |  |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="200" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="220" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/MihajloMilojevic"><img src="https://avatars.githubusercontent.com/u/80645946?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MihajloMilojevic">MihajloMilojevic</a></b><br><sub>Mihajlo&nbsp;Milojević</sub> | **596** | 334 | <a href="https://github.com/MihajloMilojevic/FTN">FTN</a><br><sub>★ 40</sub> | <sub>Novi Sad &#38; Kraljevo</sub> |
 | 52 | <a href="https://github.com/zzap"><img src="https://avatars.githubusercontent.com/u/1508963?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/zzap">zzap</a></b><br><sub>Milana&nbsp;Cap</sub> | **580** | 287 | <a href="https://github.com/zzap/Cikonss">Cikonss</a><br><sub>★ 402</sub> | &#64;ForksmithORG, &#64;WordPre… |

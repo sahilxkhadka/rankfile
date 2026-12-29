@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/PozzettiAndrea"><img src="https://avatars.githubusercontent.com/u/57418757?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/PozzettiAndrea">PozzettiAndrea</a></b><br><sub>Andrea&nbsp;Pozzetti</sub><br><br><b>11,290</b><br><sub>public contributions</sub><br><br><sub>Zürich</sub><br><sub><a href="https://github.com/PozzettiAndrea/ComfyUI-SAM3">ComfyUI-SAM3</a> ★ 583</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="136" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/oetiker"><img src="https://avatars.githubusercontent.com/u/429279?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/oetiker">oetiker</a></b><br><sub>Tobias&nbsp;Oetiker</sub> | **10,961** | 1,557 | <a href="https://github.com/oetiker/SmokePing">SmokePing</a><br><sub>★ 2k</sub> | OETIKER+PARTNER AG<br><sub>Olten</sub> |
 | 5 | <a href="https://github.com/matthiask"><img src="https://avatars.githubusercontent.com/u/2627?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/matthiask">matthiask</a></b><br><sub>Matthias&nbsp;Kestenholz</sub> | **10,510** | 7,622 | <a href="https://github.com/matthiask/plata">plata</a><br><sub>★ 200</sub> | <sub>Zurich</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="222" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="242" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/davidgiven"><img src="https://avatars.githubusercontent.com/u/100638?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/davidgiven">davidgiven</a></b><br><sub>David&nbsp;Given</sub> | **1,826** | 12 | <a href="https://github.com/davidgiven/wordgrinder">wordgrinder</a><br><sub>★ 1.3k</sub> | <sub>Zürich</sub> |
 | 52 | <a href="https://github.com/davidhalter"><img src="https://avatars.githubusercontent.com/u/748594?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/davidhalter">davidhalter</a></b><br><sub>Dave&nbsp;Halter</sub> | **1,820** | 11 | <a href="https://github.com/davidhalter/jedi">jedi</a><br><sub>★ 6.2k</sub> |  |

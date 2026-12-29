@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/michsethowusu"><img src="https://avatars.githubusercontent.com/u/200200197?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/michsethowusu">michsethowusu</a></b><br><sub>Mich-Seth&nbsp;Owusu</sub><br><br><b>696</b><br><sub>points</sub><br><br><sub>Lilongwe</sub><br><sub><a href="https://github.com/michsethowusu/kasanoma">kasanoma</a> ★ 13</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="194" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="214" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/hopesain"><img src="https://avatars.githubusercontent.com/u/161680198?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hopesain">hopesain</a></b><br><sub>Hope&nbsp;Sain</sub> | **682** | 681 | <a href="https://github.com/hopesain/django-pawapay-integration">django-pawapay-in…</a><br><sub>★ 3</sub> |  |
 | 5 | <a href="https://github.com/melodykellys"><img src="https://avatars.githubusercontent.com/u/194480268?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/melodykellys">melodykellys</a></b><br><sub>Kelly</sub> | **656** | 351 | <a href="https://github.com/melodykellys/melodykellys">melodykellys</a><br><sub>★ 9</sub> | Dell |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="177" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="197" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/macneil265"><img src="https://avatars.githubusercontent.com/u/33123884?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/macneil265">macneil265</a></b><br><sub>Mac&nbsp;Neil</sub> | **449** | 113 | <a href="https://github.com/macneil265/macneil265">macneil265</a><br><sub>★ 2</sub> | Mac Neil<br><sub>Lilongwe</sub> |
 | 52 | <a href="https://github.com/ben041"><img src="https://avatars.githubusercontent.com/u/107699448?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ben041">ben041</a></b><br><sub>Ben&nbsp;Malunga</sub> | **448** | 30 | <a href="https://github.com/ben041/ForestFireDetectionSystem">ForestFireDetecti…</a><br><sub>★ 3</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="126" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="146" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/XeBastian"><img src="https://avatars.githubusercontent.com/u/42617594?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/XeBastian">XeBastian</a></b><br><sub>Ernest&nbsp;Sebastian</sub> | **300** | 91 |  | &#64;Sygenmw &#64;Paychangu-Lim… |
 | 102 | <a href="https://github.com/chrispharaoh1"><img src="https://avatars.githubusercontent.com/u/103731659?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/chrispharaoh1">chrispharaoh1</a></b><br><sub>Chris&nbsp;Pharaoh</sub> | **299** | 79 | <a href="https://github.com/chrispharaoh1/chrispharaoh11">chrispharaoh11</a><br><sub>★ 1</sub> | University of Malawi |

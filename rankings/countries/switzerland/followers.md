@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/TheOfficialFloW"><img src="https://avatars.githubusercontent.com/u/14246466?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/TheOfficialFloW">TheOfficialFloW</a></b><br><sub>Andy&nbsp;Nguyen</sub><br><br><b>6,117</b><br><sub>followers</sub><br><br><sub>Zurich</sub><br><sub><a href="https://github.com/TheOfficialFloW/PPPwn">PPPwn</a> ★ 3k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="161" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="181" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/cclauss"><img src="https://avatars.githubusercontent.com/u/3709715?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/cclauss">cclauss</a></b><br><sub>Christian&nbsp;Clauss</sub> | **5,580** | 901 | <a href="https://github.com/cclauss/Ten-lines-or-less">Ten-lines-or-less</a><br><sub>★ 622</sub> | Christian Clauss |
 | 5 | <a href="https://github.com/danistefanovic"><img src="https://avatars.githubusercontent.com/u/1736595?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/danistefanovic">danistefanovic</a></b><br><sub>Daniel&nbsp;Stefanovic</sub> | **5,315** | 473 | <a href="https://github.com/danistefanovic/hooka">hooka</a><br><sub>★ 208</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="225" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="245" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/0xced"><img src="https://avatars.githubusercontent.com/u/51363?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/0xced">0xced</a></b><br><sub>Cédric&nbsp;Luthi</sub> | **1,191** | 629 | <a href="https://github.com/0xced/XCDYouTubeKit">XCDYouTubeKit</a><br><sub>★ 2.9k</sub> | <sub>Fribourg</sub> |
 | 52 | <a href="https://github.com/daniel149afonso"><img src="https://avatars.githubusercontent.com/u/182422760?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/daniel149afonso">daniel149afonso</a></b><br><sub>Daniel</sub> | **1,158** | 650 | <a href="https://github.com/daniel149afonso/daniel149afonso">daniel149afonso</a><br><sub>★ 21</sub> | 42Lausanne<br><sub>Geneva</sub> |

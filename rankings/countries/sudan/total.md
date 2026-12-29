@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/TheYass1n"><img src="https://avatars.githubusercontent.com/u/21006775?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/TheYass1n">TheYass1n</a></b><br><sub>Yassin&nbsp;Hussein</sub><br><br><b>10,579</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/TheYass1n/byt">byt</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="232" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="252" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/mustafa-online"><img src="https://avatars.githubusercontent.com/u/5323832?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mustafa-online">mustafa-online</a></b><br><sub>Mustafa&nbsp;Online</sub> | **9,569** | 18 | <a href="https://github.com/mustafa-online/Laravel_5.5_offline_docs">Laravel&#95;5.5&#95;offli…</a><br><sub>★ 2</sub> | <sub>Khartoum</sub> |
 | 5 | <a href="https://github.com/blacksud0"><img src="https://avatars.githubusercontent.com/u/31898849?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/blacksud0">blacksud0</a></b><br><sub>OMER&nbsp;SAEED</sub> | **8,832** | 44 | <a href="https://github.com/blacksud0/c4sed">c4sed</a><br><sub>★ 4</sub> | <a href="https://github.com/firewireio">firewireio</a><br><sub>Khartoum</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="221" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="241" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/BAZINJAN"><img src="https://avatars.githubusercontent.com/u/20187723?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BAZINJAN">BAZINJAN</a></b><br><sub>Moutaman</sub> | **650** | 12 |  | <sub>Khartoum</sub> |
 | 52 | <a href="https://github.com/ahmedammarsd"><img src="https://avatars.githubusercontent.com/u/108883290?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ahmedammarsd">ahmedammarsd</a></b><br><sub>Ahmed&nbsp;Ammar</sub> | **586** | 25 |  | <a href="https://github.com/Right-For-Advanced-Businesses">Right-For-Advanced-Businesses</a> |

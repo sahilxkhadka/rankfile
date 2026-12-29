@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/WANI12"><img src="https://avatars.githubusercontent.com/u/26743344?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/WANI12">WANI12</a></b><br><sub>wani&nbsp;geoffrey</sub><br><br><b>531</b><br><sub>points</sub><br><br><sub><a href="https://github.com/open-southsudan">open-southsudan</a> · Juba</sub><br><sub><a href="https://github.com/WANI12/feno">feno</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="128" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/davelee001"><img src="https://avatars.githubusercontent.com/u/209218865?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/davelee001">davelee001</a></b><br><sub>David&nbsp;Leek</sub> | **487** | 5,750 | <a href="https://github.com/davelee001/city-cleanup-challenge">city-cleanup-chal…</a><br><sub>★ 2</sub> |  |
 | 5 | <a href="https://github.com/puoch1of1"><img src="https://avatars.githubusercontent.com/u/136756243?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/puoch1of1">puoch1of1</a></b><br><sub>Puoch&nbsp;Mabor&nbsp;Makuei</sub> | **463** | 561 | <a href="https://github.com/puoch1of1/software-construction-Git-and-Github-Audit-">software-construc…</a><br><sub>★ 4</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="138" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="158" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/LAYAGODFREYCLEMENT"><img src="https://avatars.githubusercontent.com/u/61617467?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/LAYAGODFREYCLEMENT">LAYAGODFREYCLEMENT</a></b><br><sub>LAYA&nbsp;GODFREY&nbsp;CLEMENT</sub> | **127** | 43 | <a href="https://github.com/LAYAGODFREYCLEMENT/odin-recipes">odin-recipes</a><br><sub>★ 1</sub> | <sub>Juba</sub> |
 | 52 | <a href="https://github.com/dakdiu"><img src="https://avatars.githubusercontent.com/u/70979584?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dakdiu">dakdiu</a></b><br><sub>DAK&nbsp;KUETH&nbsp;DIU</sub> | **123** | 16 |  | ACHO |

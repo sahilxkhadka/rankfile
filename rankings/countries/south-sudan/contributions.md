@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/riek27"><img src="https://avatars.githubusercontent.com/u/206612708?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/riek27">riek27</a></b><br><sub>Riek&nbsp;Gatluak&nbsp;Geka&nbsp;Reat</sub><br><br><b>2,212</b><br><sub>public contributions</sub><br><br><sub>Juba</sub><br><sub><a href="https://github.com/riek27/ADB-Constructions">ADB-Constructions</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="125" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Maiz27"><img src="https://avatars.githubusercontent.com/u/91534137?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Maiz27">Maiz27</a></b><br><sub>Maged&nbsp;Faiz</sub> | **1,374** | 10,735 | <a href="https://github.com/Maiz27/zim">zim</a><br><sub>★ 22</sub> | Nilotik General Trading…<br><sub>Juba</sub> |
 | 5 | <a href="https://github.com/thomasaugustino123456-rgb"><img src="https://avatars.githubusercontent.com/u/255524098?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/thomasaugustino123456-rgb">thomasaugustino123456-rgb</a></b><br><sub>FucusFlow</sub> | **680** | 0 |  |  |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="131" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/dakdiu"><img src="https://avatars.githubusercontent.com/u/70979584?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dakdiu">dakdiu</a></b><br><sub>DAK&nbsp;KUETH&nbsp;DIU</sub> | **16** | 0 |  | ACHO |
 | 52 | <a href="https://github.com/chunkyhunky12"><img src="https://avatars.githubusercontent.com/u/154697064?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/chunkyhunky12">chunkyhunky12</a></b><br><sub>GUBBBBBBBBBBBBBBBY</sub> | **15** | 0 |  | ur mom productions |

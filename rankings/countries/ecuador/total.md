@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/sanieni6"><img src="https://avatars.githubusercontent.com/u/64999622?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/sanieni6">sanieni6</a></b><br><sub>Luis&nbsp;Sanchez</sub><br><br><b>11,974</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/sanieni6/React-Capstone-Project">React-Capstone-Pr…</a> ★ 6</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="237" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="257" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/pedrodcsjostrom"><img src="https://avatars.githubusercontent.com/u/101288216?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/pedrodcsjostrom">pedrodcsjostrom</a></b><br><sub>Peter</sub> | **11,728** | 886 | <a href="https://github.com/pedrodcsjostrom/opencm">opencm</a><br><sub>★ 6</sub> | RedPlanetTribe, Multiti…<br><sub>Quito</sub> |
 | 5 | <a href="https://github.com/devrchancay"><img src="https://avatars.githubusercontent.com/u/4138285?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/devrchancay">devrchancay</a></b><br><sub>Ramón&nbsp;Chancay&nbsp;Ortega</sub> | **10,321** | 358 | <a href="https://github.com/devrchancay/gatsby-starter-tailpress">gatsby-starter-ta…</a><br><sub>★ 9</sub> | <sub>Guayaquil</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="244" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="264" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/restevesd"><img src="https://avatars.githubusercontent.com/u/8096616?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/restevesd">restevesd</a></b><br><sub>Roberto&nbsp;Esteves</sub> | **1,649** | 135 | <a href="https://github.com/restevesd/fuentes">fuentes</a><br><sub>★ 3</sub> | Masapp |
 | 52 | <a href="https://github.com/mijailr"><img src="https://avatars.githubusercontent.com/u/1911813?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mijailr">mijailr</a></b><br><sub>Mijaíl&nbsp;Rondón</sub> | **1,641** | 107 | <a href="https://github.com/mijailr/terraform-cloud">terraform-cloud</a><br><sub>★ 17</sub> | <a href="https://github.com/littlehorse-enterprises">littlehorse-enterprises</a> |

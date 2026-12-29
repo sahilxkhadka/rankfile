@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/meshahid973"><img src="https://avatars.githubusercontent.com/u/141939170?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/meshahid973">meshahid973</a></b><br><sub>meshahid.973</sub><br><br><b>10,141</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/meshahid973/localtify">localtify</a> ★ 34</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="218" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="238" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/halalgami"><img src="https://avatars.githubusercontent.com/u/136950?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/halalgami">halalgami</a></b><br><sub>Algam</sub> | **9,094** | 330 | <a href="https://github.com/halalgami/CodingAgentCommander">CodingAgentComman…</a><br><sub>★ 2</sub> |  |
 | 5 | <a href="https://github.com/xCuzSkillz"><img src="https://avatars.githubusercontent.com/u/56883100?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/xCuzSkillz">xCuzSkillz</a></b><br><sub>Ali&nbsp;M.</sub> | **8,810** | 260 | <a href="https://github.com/xCuzSkillz/MusicBot-Premium-Website">MusicBot-Premium-…</a><br><sub>★ 15</sub> | AvexInc |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="237" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="257" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/heshamalmosawi"><img src="https://avatars.githubusercontent.com/u/151864110?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/heshamalmosawi">heshamalmosawi</a></b><br><sub>Sayed&nbsp;Hesham&nbsp;Ahmed</sub> | **590** | 305 | <a href="https://github.com/heshamalmosawi/noisy-password">noisy-password</a><br><sub>★ 2</sub> |  |
 | 52 | <a href="https://github.com/fatima-ali97"><img src="https://avatars.githubusercontent.com/u/144288747?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/fatima-ali97">fatima-ali97</a></b><br><sub>Fatima</sub> | **587** | 496 | <a href="https://github.com/fatima-ali97/PolyTech">PolyTech</a><br><sub>★ 1</sub> |  |

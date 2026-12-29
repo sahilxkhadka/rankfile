@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/hahwul"><img src="https://avatars.githubusercontent.com/u/13212227?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/hahwul">hahwul</a></b><br><sub>&nbsp;</sub><br><br><b>953</b><br><sub>points</sub><br><br><sub>Republic of Korea</sub><br><sub><a href="https://github.com/hahwul/dalfox">dalfox</a> ★ 5.5k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="215" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="235" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/utilForever"><img src="https://avatars.githubusercontent.com/u/5622661?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/utilForever">utilForever</a></b><br><sub>Chris&nbsp;Ohk</sub> | **944** | 8,075 | <a href="https://github.com/utilForever/game-developer-roadmap">game-developer-ro…</a><br><sub>★ 5.8k</sub> | <a href="https://github.com/DIDEN-Robotics">DIDEN-Robotics</a><br><sub>Seongnam</sub> |
 | 5 | <a href="https://github.com/samchon"><img src="https://avatars.githubusercontent.com/u/13158709?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/samchon">samchon</a></b><br><sub>Jeongho&nbsp;Nam</sub> | **943** | 27,037 | <a href="https://github.com/samchon/typia">typia</a><br><sub>★ 6k</sub> | Wrtn Technologies<br><sub>Seoul</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="210" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="230" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/TechQuery"><img src="https://avatars.githubusercontent.com/u/19969570?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/TechQuery">TechQuery</a></b><br><sub>South&nbsp;Drifter</sub> | **755** | 810 | <a href="https://github.com/TechQuery/Puppeteer-IE">Puppeteer-IE</a><br><sub>★ 73</sub> | &#64;idea2app &#64;Open-Source-…<br><sub>West Korea</sub> |
 | 52 | <a href="https://github.com/9bow"><img src="https://avatars.githubusercontent.com/u/9343724?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/9bow">9bow</a></b><br><sub>Junghwan&nbsp;Park</sub> | **752** | 2,216 | <a href="https://github.com/9bow/Seoul-MatZip-2019">Seoul-MatZip-2019</a><br><sub>★ 68</sub> | <sub>Korea</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="186" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="206" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/cometkim"><img src="https://avatars.githubusercontent.com/u/9696352?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/cometkim">cometkim</a></b><br><sub>Hyeseong&nbsp;Kim</sub> | **627** | 921 | <a href="https://github.com/cometkim/gatsby-plugin-typegen">gatsby-plugin-typ…</a><br><sub>★ 202</sub> | <sub>Seoul</sub> |
 | 102 | <a href="https://github.com/ParkSangGwon"><img src="https://avatars.githubusercontent.com/u/8275048?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ParkSangGwon">ParkSangGwon</a></b><br><sub>Ted&nbsp;Park</sub> | **616** | 174 | <a href="https://github.com/ParkSangGwon/TedPermission">TedPermission</a><br><sub>★ 1.7k</sub> | <a href="https://github.com/PRNDcompany">PRNDcompany</a><br><sub>Seoul</sub> |

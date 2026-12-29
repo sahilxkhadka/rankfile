@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/mariosknl"><img src="https://avatars.githubusercontent.com/u/50610396?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mariosknl">mariosknl</a></b><br><sub>Marios&nbsp;Kanellopoulos</sub><br><br><b>7,844</b><br><sub>public contributions</sub><br><br><sub>Front End Developer · Patras</sub><br><sub><a href="https://github.com/mariosknl/ProShop">ProShop</a> ★ 34</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="167" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="187" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/sger"><img src="https://avatars.githubusercontent.com/u/118588?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sger">sger</a></b><br><sub>Spiros&nbsp;Gerokostas</sub> | **6,978** | 9 | <a href="https://github.com/sger/RustBooks">RustBooks</a><br><sub>★ 5.7k</sub> | <sub>Athens</sub> |
 | 5 | <a href="https://github.com/Cranot"><img src="https://avatars.githubusercontent.com/u/44682693?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Cranot">Cranot</a></b><br><sub>Dimitris</sub> | **6,827** | 37,813 | <a href="https://github.com/Cranot/claude-code-guide">claude-code-guide</a><br><sub>★ 2.9k</sub> | CosmoHac |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="152" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="172" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ppapadeas"><img src="https://avatars.githubusercontent.com/u/498592?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ppapadeas">ppapadeas</a></b><br><sub>Pierros&nbsp;Papadeas</sub> | **867** | 591 | <a href="https://github.com/ppapadeas/greece-trig-points">greece-trig-points</a><br><sub>★ 14</sub> | <a href="https://github.com/librespacefoundation">librespacefoundation</a><br><sub>Athens</sub> |
 | 52 | <a href="https://github.com/geooo109"><img src="https://avatars.githubusercontent.com/u/19978075?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/geooo109">geooo109</a></b><br><sub>Giorgos&nbsp;Michas</sub> | **858** | 235 | <a href="https://github.com/geooo109/Computational_Geometry">Computational&#95;Geo…</a><br><sub>★ 10</sub> | <a href="https://github.com/Fivetran">Fivetran</a><br><sub>Athens</sub> |

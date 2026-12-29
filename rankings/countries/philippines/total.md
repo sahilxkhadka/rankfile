@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/roldanjr"><img src="https://avatars.githubusercontent.com/u/38913069?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/roldanjr">roldanjr</a></b><br><sub>Roldan&nbsp;Montilla&nbsp;Jr</sub><br><br><b>32,248</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/roldanjr/next-crud">next-crud</a> ★ 158</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="228" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="248" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/macalinao"><img src="https://avatars.githubusercontent.com/u/401263?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/macalinao">macalinao</a></b><br><sub>Ian&nbsp;Macalinao</sub> | **20,321** | 2,625 | <a href="https://github.com/macalinao/ghfollowers">ghfollowers</a><br><sub>★ 370</sub> | solana open source<br><sub>Metro Manila</sub> |
 | 5 | <a href="https://github.com/jofftiquez"><img src="https://avatars.githubusercontent.com/u/8638243?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jofftiquez">jofftiquez</a></b><br><sub>Joff&nbsp;Tiquez</sub> | **18,832** | 3,240 | <a href="https://github.com/jofftiquez/vue-croppie">vue-croppie</a><br><sub>★ 262</sub> | MYCURE Inc.<br><sub>Manila</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="251" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="271" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Polqt"><img src="https://avatars.githubusercontent.com/u/80904366?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Polqt">Polqt</a></b><br><sub>rindoo</sub> | **4,058** | 2,229 | <a href="https://github.com/Polqt/yappin">yappin</a><br><sub>★ 8</sub> |  |
 | 52 | <a href="https://github.com/joebertcerezo"><img src="https://avatars.githubusercontent.com/u/104471296?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/joebertcerezo">joebertcerezo</a></b><br><sub>Joebert&nbsp;Cerezo</sub> | **3,997** | 234 | <a href="https://github.com/joebertcerezo/NS-Todolist">NS-Todolist</a><br><sub>★ 17</sub> | <sub>Cebu City</sub> |

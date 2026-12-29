@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Lotuashvili"><img src="https://avatars.githubusercontent.com/u/6238393?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Lotuashvili">Lotuashvili</a></b><br><sub>Levan&nbsp;Lotuashvili</sub><br><br><b>40,252</b><br><sub>contributions</sub><br><br><sub>Tbilisi</sub><br><sub><a href="https://github.com/Lotuashvili/laravel-tbcpay">laravel-tbcpay</a> ★ 47</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="247" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="267" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/lexfrei"><img src="https://avatars.githubusercontent.com/u/1366514?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lexfrei">lexfrei</a></b><br><sub>Aleksei&nbsp;Sviridkin</sub> | **33,151** | 14,587 | <a href="https://github.com/lexfrei/cloudflare-tunnel-gateway-controller">cloudflare-tunnel…</a><br><sub>★ 51</sub> | <a href="https://github.com/aenix-io">aenix-io</a><br><sub>Tbilisi</sub> |
 | 5 | <a href="https://github.com/JEuler"><img src="https://avatars.githubusercontent.com/u/231950?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/JEuler">JEuler</a></b><br><sub>Ivan&nbsp;Terekhin</sub> | **27,753** | 57 | <a href="https://github.com/JEuler/instagram_share">instagram&#95;share</a><br><sub>★ 4</sub> | Trifoil Trailblazer<br><sub>Tbilisi</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="281" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="301" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/malbiruk"><img src="https://avatars.githubusercontent.com/u/23746624?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/malbiruk">malbiruk</a></b><br><sub>Klim&nbsp;Kostiuk</sub> | **3,252** | 2,661 | <a href="https://github.com/malbiruk/driftwm">driftwm</a><br><sub>★ 2k</sub> | <sub>Tbilisi</sub> |
 | 52 | <a href="https://github.com/torniker"><img src="https://avatars.githubusercontent.com/u/793804?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/torniker">torniker</a></b><br><sub>Tornike&nbsp;Razmadze</sub> | **3,195** | 73 | <a href="https://github.com/torniker/laravel-5.3-vuejs2-bootstrap-boilerplate">laravel-5.3-vuejs…</a><br><sub>★ 14</sub> | <sub>Tbilisi</sub> |

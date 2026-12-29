@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/debpalash"><img src="https://avatars.githubusercontent.com/u/4178343?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/debpalash">debpalash</a></b><br><sub>Palash&nbsp;Debnath</sub><br><br><b>13,170</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/debpalash/VoiceStudio">VoiceStudio</a> ★ 137k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="141" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="161" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/marketcalls"><img src="https://avatars.githubusercontent.com/u/8728989?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/marketcalls">marketcalls</a></b><br><sub>Marketcalls</sub> | **12,420** | 1,960 | <a href="https://github.com/marketcalls/openalgo">openalgo</a><br><sub>★ 3.2k</sub> | Marketcalls |
 | 5 | <a href="https://github.com/kovidgoyal"><img src="https://avatars.githubusercontent.com/u/1308621?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kovidgoyal">kovidgoyal</a></b><br><sub>Kovid&nbsp;Goyal</sub> | **8,435** | 3 | <a href="https://github.com/kovidgoyal/kitty">kitty</a><br><sub>★ 36k</sub> | <sub>Mumbai</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="137" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/sachinchoolur"><img src="https://avatars.githubusercontent.com/u/6586706?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sachinchoolur">sachinchoolur</a></b><br><sub>Sachin&nbsp;Neravath</sub> | **610** | 1,682 | <a href="https://github.com/sachinchoolur/lightGallery">lightGallery</a><br><sub>★ 7.1k</sub> | <sub>Bangalore</sub> |
 | 52 | <a href="https://github.com/jamesgeorge007"><img src="https://avatars.githubusercontent.com/u/25279263?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jamesgeorge007">jamesgeorge007</a></b><br><sub>James&nbsp;George</sub> | **600** | 890 | <a href="https://github.com/jamesgeorge007/github-activity-readme">github-activity-r…</a><br><sub>★ 973</sub> | <a href="https://github.com/hoppscotch">hoppscotch</a><br><sub>Kottayam</sub> |

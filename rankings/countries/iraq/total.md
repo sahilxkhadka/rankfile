@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/rockwellll"><img src="https://avatars.githubusercontent.com/u/38360603?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/rockwellll">rockwellll</a></b><br><sub>Ahmed&nbsp;Khattab</sub><br><br><b>17,630</b><br><sub>contributions</sub><br><br><sub>Hellotext</sub><br><sub><a href="https://github.com/rockwellll/custom_trix_actions">custom&#95;trix&#95;actio…</a> ★ 4</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="232" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="252" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ArinFaraj"><img src="https://avatars.githubusercontent.com/u/13029655?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ArinFaraj">ArinFaraj</a></b><br><sub>Arin&nbsp;Abdulmajeed</sub> | **15,771** | 1,138 | <a href="https://github.com/ArinFaraj/vmap">vmap</a><br><sub>★ 5</sub> | <a href="https://github.com/ditkrg">ditkrg</a><br><sub>Sulaymaniyah</sub> |
 | 5 | <a href="https://github.com/Mo7amedSMahdi"><img src="https://avatars.githubusercontent.com/u/10416681?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Mo7amedSMahdi">Mo7amedSMahdi</a></b><br><sub>Mohammed&nbsp;Salah&nbsp;Mahdi</sub> | **15,505** | 56 | <a href="https://github.com/Mo7amedSMahdi/Awesome-books-ES6">Awesome-books-ES6</a><br><sub>★ 7</sub> | Full-Stack Developer |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="243" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="263" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Rahen-Mohammed"><img src="https://avatars.githubusercontent.com/u/105968038?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Rahen-Mohammed">Rahen-Mohammed</a></b><br><sub>Rahen&nbsp;Mohammed</sub> | **2,941** | 0 |  | <sub>Erbil</sub> |
 | 52 | <a href="https://github.com/rawahamid"><img src="https://avatars.githubusercontent.com/u/27570598?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rawahamid">rawahamid</a></b><br><sub>Rawa&nbsp;Hamid</sub> | **2,902** | 2 | <a href="https://github.com/rawahamid/laravel-fib-integration">laravel-fib-integ…</a><br><sub>★ 15</sub> | <sub>Erbil</sub> |

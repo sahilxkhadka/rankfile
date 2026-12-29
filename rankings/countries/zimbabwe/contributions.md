@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="132" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="152" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/musungare-tanaka"><img src="https://avatars.githubusercontent.com/u/115931503?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/musungare-tanaka">musungare-tanaka</a></b><br><sub>Tanaka&nbsp;Musungare&nbsp;Wonder</sub> | **233** | 1,012 | <a href="https://github.com/musungare-tanaka/Backend">Backend</a><br><sub>★ 4</sub> | <sub>Harare</sub> |
 | 52 | <a href="https://github.com/menelisingwenya"><img src="https://avatars.githubusercontent.com/u/265855313?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/menelisingwenya">menelisingwenya</a></b><br><sub>Menelisi&nbsp;Ngwenya</sub> | **233** | 0 | <a href="https://github.com/menelisingwenya/my-website">my-website</a><br><sub>★ 2</sub> |  |

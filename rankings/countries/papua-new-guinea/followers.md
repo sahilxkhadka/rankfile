@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/chrisaugu"><img src="https://avatars.githubusercontent.com/u/30349879?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/chrisaugu">chrisaugu</a></b><br><sub>Christian&nbsp;Augustyn</sub><br><br><b>27</b><br><sub>followers</sub><br><br><sub>Madang</sub><br><sub><a href="https://github.com/chrisaugu/pngx-api">pngx-api</a> ★ 4</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="213" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="233" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/n30dyn4m1c"><img src="https://avatars.githubusercontent.com/u/29080183?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/n30dyn4m1c">n30dyn4m1c</a></b><br><sub>Neo&nbsp;Malesa</sub> | **26** | 758 | <a href="https://github.com/n30dyn4m1c/gold-pro-scalper">gold-pro-scalper</a><br><sub>★ 42</sub> | Abide Tech<br><sub>Port Moresby</sub> |
 | 5 | <a href="https://github.com/kirioh"><img src="https://avatars.githubusercontent.com/u/46925403?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kirioh">kirioh</a></b><br><sub>Cieran&nbsp;Kelly</sub> | **26** | 365 |  | <sub>Port Moresby</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="250" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="270" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Amesi"><img src="https://avatars.githubusercontent.com/u/51464486?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Amesi">Amesi</a></b><br><sub>Victor&nbsp;Temokang</sub> | **3** | 390 | <a href="https://github.com/Amesi/dohw-intranet">dohw-intranet</a><br><sub>★ 1</sub> |  |
 | 52 | <a href="https://github.com/nshoresh"><img src="https://avatars.githubusercontent.com/u/179494221?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/nshoresh">nshoresh</a></b><br><sub>Shoresh&nbsp;Nick&nbsp;Narowen</sub> | **3** | 324 |  | Software Development -…<br><sub>Port Moresby</sub> |

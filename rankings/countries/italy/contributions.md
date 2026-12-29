@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/mudler"><img src="https://avatars.githubusercontent.com/u/2420543?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mudler">mudler</a></b><br><sub>Ettore&nbsp;Di&nbsp;Giacinto</sub><br><br><b>17,919</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/mudler/LocalAI">LocalAI</a> ★ 51k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="200" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="220" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/rock3r"><img src="https://avatars.githubusercontent.com/u/153802?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rock3r">rock3r</a></b><br><sub>Sebastiano&nbsp;Poggi</sub> | **16,785** | 9,563 | <a href="https://github.com/rock3r/deep-clean">deep-clean</a><br><sub>★ 964</sub> | <a href="https://github.com/Google">Google</a> |
 | 5 | <a href="https://github.com/Francesco149"><img src="https://avatars.githubusercontent.com/u/973793?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Francesco149">Francesco149</a></b><br><sub>StudioHeadpats</sub> | **14,176** | 0 | <a href="https://github.com/Francesco149/weebp">weebp</a><br><sub>★ 610</sub> | dev&#47;memes |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="157" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="177" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/evilsocket"><img src="https://avatars.githubusercontent.com/u/86922?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/evilsocket">evilsocket</a></b><br><sub>Simone&nbsp;Margaritelli</sub> | **1,504** | 7,917 | <a href="https://github.com/evilsocket/opensnitch">opensnitch</a><br><sub>★ 14k</sub> |  |
 | 52 | <a href="https://github.com/Andrea-Cavallo"><img src="https://avatars.githubusercontent.com/u/67713825?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Andrea-Cavallo">Andrea-Cavallo</a></b><br><sub>Andrea&nbsp;Cavallo</sub> | **1,456** | 128 | <a href="https://github.com/Andrea-Cavallo/adOmnia">adOmnia</a><br><sub>★ 78</sub> | <sub>Rome</sub> |

@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/Mjrovai"><img src="https://avatars.githubusercontent.com/u/17109416?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Mjrovai">Mjrovai</a></b><br><sub>Marcelo&nbsp;Rovai</sub><br><br><b>1,222</b><br><sub>followers</sub><br><br><sub>UNIFEI · Santiago</sub><br><sub><a href="https://github.com/Mjrovai/OpenCV-Face-Recognition">OpenCV-Face-Recog…</a> ★ 1.4k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="226" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="246" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Blandskron"><img src="https://avatars.githubusercontent.com/u/93203724?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Blandskron">Blandskron</a></b><br><sub>Bastian&nbsp;Landskron</sub> | **1,213** | 826 | <a href="https://github.com/Blandskron/KronDocs">KronDocs</a><br><sub>★ 23</sub> | Blandskron |
 | 5 | <a href="https://github.com/furendyna"><img src="https://avatars.githubusercontent.com/u/30909898?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/furendyna">furendyna</a></b><br><sub>Furen</sub> | **1,139** | 690 | <a href="https://github.com/furendyna/CoinChain">CoinChain</a><br><sub>★ 25</sub> | NUBISON<br><sub>Santiago</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="174" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="194" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/aastroza"><img src="https://avatars.githubusercontent.com/u/8590877?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/aastroza">aastroza</a></b><br><sub>Alonso&nbsp;Astroza&nbsp;Tagle</sub> | **235** | 553 | <a href="https://github.com/aastroza/ai-podcast-generator">ai-podcast-genera…</a><br><sub>★ 82</sub> | IDS UDD, GeoVictoria<br><sub>Santiago</sub> |
 | 52 | <a href="https://github.com/aochagavia"><img src="https://avatars.githubusercontent.com/u/5196584?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/aochagavia">aochagavia</a></b><br><sub>Adolfo&nbsp;Ochagavía</sub> | **230** | 643 | <a href="https://github.com/aochagavia/rocket_wasm">rocket&#95;wasm</a><br><sub>★ 420</sub> | Independent Consultant<br><sub>Santiago</sub> |

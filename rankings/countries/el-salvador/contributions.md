@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/SovereignTechnology"><img src="https://avatars.githubusercontent.com/u/260156366?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/SovereignTechnology">SovereignTechnology</a></b><br><sub>sovtech</sub><br><br><b>5,327</b><br><sub>public contributions</sub><br><br><sub>10E7 E964 6578 F41E 693…</sub><br><sub><a href="https://github.com/SovereignTechnology/nutflix-pear">nutflix-pear</a> ★ 8</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="196" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="216" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ThomasFarstrike"><img src="https://avatars.githubusercontent.com/u/111072251?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ThomasFarstrike">ThomasFarstrike</a></b><br><sub>Thomas&nbsp;Farstrike</sub> | **4,499** | 1 | <a href="https://github.com/ThomasFarstrike/DukeNano3D">DukeNano3D</a><br><sub>★ 2</sub> | <sub>El Zonte</sub> |
 | 5 | <a href="https://github.com/Haruki1707"><img src="https://avatars.githubusercontent.com/u/72423267?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Haruki1707">Haruki1707</a></b><br><sub>Diego&nbsp;Gómez</sub> | **2,404** | 1,424 | <a href="https://github.com/Haruki1707/ShortCutes">ShortCutes</a><br><sub>★ 44</sub> | &#64;fundacion-poma &#64;glimme… |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="189" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="209" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/hmmatus"><img src="https://avatars.githubusercontent.com/u/16141208?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hmmatus">hmmatus</a></b><br><sub>Hector&nbsp;Manrique&nbsp;Matus&nbsp;H…</sub> | **242** | 0 | <a href="https://github.com/hmmatus/rn-template">rn-template</a><br><sub>★ 1</sub> |  |
 | 52 | <a href="https://github.com/Chinaskidev"><img src="https://avatars.githubusercontent.com/u/108908392?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Chinaskidev">Chinaskidev</a></b><br><sub>Charles</sub> | **237** | 0 | <a href="https://github.com/Chinaskidev/ML-Prediccion-lluvia-Brazil">ML-Prediccion-llu…</a><br><sub>★ 4</sub> | Yultic |

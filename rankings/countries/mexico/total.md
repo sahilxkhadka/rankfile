@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/obie"><img src="https://avatars.githubusercontent.com/u/3908?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/obie">obie</a></b><br><sub>Obie&nbsp;Fernandez</sub><br><br><b>23,944</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/zarpay">zarpay</a></sub><br><sub><a href="https://github.com/obie/claude-on-rails">claude-on-rails</a> ★ 820</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="259" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="279" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/KyleKing"><img src="https://avatars.githubusercontent.com/u/3784339?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/KyleKing">KyleKing</a></b><br><sub>Kyle&nbsp;King</sub> | **21,331** | 6,893 | <a href="https://github.com/KyleKing/mdformat-mkdocs">mdformat-mkdocs</a><br><sub>★ 32</sub> | Coverbase |
 | 5 | <a href="https://github.com/AndrewDryga"><img src="https://avatars.githubusercontent.com/u/1877644?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AndrewDryga">AndrewDryga</a></b><br><sub>Andrew&nbsp;Dryga</sub> | **19,387** | 16,707 | <a href="https://github.com/AndrewDryga/vagrant-box-osx">vagrant-box-osx</a><br><sub>★ 976</sub> | Hire me&#33;<br><sub>Ukraine</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="204" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="224" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/edfloreshz"><img src="https://avatars.githubusercontent.com/u/22224438?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/edfloreshz">edfloreshz</a></b><br><sub>Eduardo&nbsp;Flores</sub> | **2,089** | 1,647 | <a href="https://github.com/edfloreshz/done">done</a><br><sub>★ 276</sub> |  |
 | 52 | <a href="https://github.com/mrkev"><img src="https://avatars.githubusercontent.com/u/1285131?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mrkev">mrkev</a></b><br><sub>Kevin&nbsp;Chavez</sub> | **2,089** | 656 | <a href="https://github.com/mrkev/webgpu-waveform">webgpu-waveform</a><br><sub>★ 118</sub> | <sub>Guadalajara</sub> |

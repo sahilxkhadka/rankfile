@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/fzn0x"><img src="https://avatars.githubusercontent.com/u/50759463?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/fzn0x">fzn0x</a></b><br><sub>functionx.dev</sub><br><br><b>899</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/fzn0x/mixmusic">mixmusic</a> ★ 555</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="183" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="203" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ahmadrosid"><img src="https://avatars.githubusercontent.com/u/29406408?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ahmadrosid">ahmadrosid</a></b> | **892** | 4,818 | <a href="https://github.com/ahmadrosid/nakama">nakama</a><br><sub>★ 899</sub> | <sub>Metro</sub> |
 | 5 | <a href="https://github.com/samsonasik"><img src="https://avatars.githubusercontent.com/u/459648?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/samsonasik">samsonasik</a></b><br><sub>Abdul&nbsp;Malik&nbsp;Ikhsan</sub> | **890** | 7,533 | <a href="https://github.com/samsonasik/ci4-album">ci4-album</a><br><sub>★ 98</sub> | Sitrun Technologies<br><sub>Bandung</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="205" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="225" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/novalagung"><img src="https://avatars.githubusercontent.com/u/982868?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/novalagung">novalagung</a></b><br><sub>Noval&nbsp;Agung&nbsp;Prayogo</sub> | **700** | 320 | <a href="https://github.com/novalagung/dasarpemrogramangolang">dasarpemrogramang…</a><br><sub>★ 2.7k</sub> | CTO &#64; KangarooHealth In…<br><sub>Malang</sub> |
 | 52 | <a href="https://github.com/ccrsxx"><img src="https://avatars.githubusercontent.com/u/55032197?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ccrsxx">ccrsxx</a></b><br><sub>Ami</sub> | **692** | 1,125 | <a href="https://github.com/ccrsxx/twitter-clone">twitter-clone</a><br><sub>★ 955</sub> | Bank Rakyat Indonesia &#40;…<br><sub>Jakarta</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="171" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="191" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/ardianta"><img src="https://avatars.githubusercontent.com/u/4420029?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ardianta">ardianta</a></b><br><sub>Ahmad&nbsp;Muhardian</sub> | **548** | 86 | <a href="https://github.com/ardianta/anime-for-dev">anime-for-dev</a><br><sub>★ 340</sub> | <a href="https://github.com/petanikode">petanikode</a><br><sub>Lombok</sub> |
 | 102 | <a href="https://github.com/faisalman"><img src="https://avatars.githubusercontent.com/u/460302?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/faisalman">faisalman</a></b><br><sub>Faisal&nbsp;Salman</sub> | **547** | 215 | <a href="https://github.com/faisalman/ua-parser-js">ua-parser-js</a><br><sub>★ 10k</sub> | <sub>Bandung</sub> |

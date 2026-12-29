@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/mojtaba-arvin"><img src="https://avatars.githubusercontent.com/u/6056661?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mojtaba-arvin">mojtaba-arvin</a></b><br><sub>Mojtaba&nbsp;Arvin</sub><br><br><b>41,915</b><br><sub>contributions</sub><br><br><sub>Muscat</sub><br><sub><a href="https://github.com/mojtaba-arvin/video-service">video-service</a> ★ 41</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="216" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="236" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Kmahmoudi"><img src="https://avatars.githubusercontent.com/u/12017251?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Kmahmoudi">Kmahmoudi</a></b><br><sub>Kamran&nbsp;Mahmoudi</sub> | **31,684** | 4 | <a href="https://github.com/Kmahmoudi/Neo4J-Graph-DB-Module-in-Visual-Basic">Neo4J-Graph-DB-Mo…</a><br><sub>★ 3</sub> | Bright Palm Solutions L…<br><sub>Muscat</sub> |
 | 5 | <a href="https://github.com/NasserAlbusaidi"><img src="https://avatars.githubusercontent.com/u/74050604?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/NasserAlbusaidi">NasserAlbusaidi</a></b><br><sub>Nasser&nbsp;Albusaidi</sub> | **21,853** | 5,526 | <a href="https://github.com/NasserAlbusaidi/macrofactor-mcp">macrofactor-mcp</a><br><sub>★ 2</sub> | Rihal |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="200" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="220" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/RezaOptic"><img src="https://avatars.githubusercontent.com/u/12297021?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/RezaOptic">RezaOptic</a></b><br><sub>Renzo&nbsp;Nori</sub> | **1,917** | 0 | <a href="https://github.com/RezaOptic/gin-project-structure">gin-project-struc…</a><br><sub>★ 27</sub> | <sub>Muscat</sub> |
 | 52 | <a href="https://github.com/Fahad-Almaani"><img src="https://avatars.githubusercontent.com/u/93158630?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Fahad-Almaani">Fahad-Almaani</a></b><br><sub>Fahad&nbsp;Almaani</sub> | **1,887** | 23 | <a href="https://github.com/Fahad-Almaani/restaurant-ai-agent">restaurant-ai-age…</a><br><sub>★ 2</sub> | Codeline |

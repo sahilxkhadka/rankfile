@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/xufei"><img src="https://avatars.githubusercontent.com/u/2725159?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/xufei">xufei</a></b><br><sub>&nbsp;</sub><br><br><b>126,107</b><br><sub>contributions</sub><br><br><sub>Shanghai</sub><br><sub><a href="https://github.com/xufei/blog">blog</a> ★ 6.6k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="270" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="290" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/yegor256"><img src="https://avatars.githubusercontent.com/u/526301?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yegor256">yegor256</a></b><br><sub>Yegor&nbsp;Bugayenko</sub> | **68,912** | 56,531 | <a href="https://github.com/yegor256/tacit">tacit</a><br><sub>★ 1.9k</sub> | <a href="https://github.com/zerocracy">zerocracy</a> |
 | 5 | <a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yetone">yetone</a></b> | **55,800** | 34,202 | <a href="https://github.com/yetone/magpie">magpie</a><br><sub>★ 53k</sub> |  |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="263" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="283" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/djyde"><img src="https://avatars.githubusercontent.com/u/914329?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/djyde">djyde</a></b><br><sub>Randy</sub> | **3,171** | 308 | <a href="https://github.com/djyde/cusdis">cusdis</a><br><sub>★ 2.8k</sub> | Randynamic Studio<br><sub>Guangzhou</sub> |
 | 52 | <a href="https://github.com/666ghj"><img src="https://avatars.githubusercontent.com/u/110395318?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/666ghj">666ghj</a></b><br><sub>BaiFu</sub> | **3,004** | 280 | <a href="https://github.com/666ghj/MiroFish">MiroFish</a><br><sub>★ 89k</sub> | USTC, BUPT<br><sub>Shanghai</sub> |

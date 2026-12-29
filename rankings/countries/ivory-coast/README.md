@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/papac"><img src="https://avatars.githubusercontent.com/u/9353811?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/papac">papac</a></b><br><sub>Franck&nbsp;DAKIA</sub><br><br><b>721</b><br><sub>points</sub><br><br><sub>&#64;bowphp, &#64;papacandco · Abidjan</sub><br><sub><a href="https://github.com/papac/node-js-app">node-js-app</a> ★ 4</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="178" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="198" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/devakone"><img src="https://avatars.githubusercontent.com/u/582061?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/devakone">devakone</a></b><br><sub>Abou&nbsp;Koné</sub> | **698** | 413 | <a href="https://github.com/devakone/ng-open-cv">ng-open-cv</a><br><sub>★ 45</sub> | <a href="https://github.com/100Kode">100Kode</a><br><sub>Abidjan</sub> |
 | 5 | <a href="https://github.com/sidikfaha"><img src="https://avatars.githubusercontent.com/u/36268779?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sidikfaha">sidikfaha</a></b><br><sub>Aboubakar&nbsp;Sidik&nbsp;Faha</sub> | **677** | 348 | <a href="https://github.com/sidikfaha/nestjs-paginate-mongo">nestjs-paginate-m…</a><br><sub>★ 8</sub> | CEO &#64; Dukify Inc.<br><sub>Abidjan</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="151" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="171" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/alban-okoby"><img src="https://avatars.githubusercontent.com/u/77627170?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alban-okoby">alban-okoby</a></b><br><sub>CerveauPlus</sub> | **499** | 195 | <a href="https://github.com/alban-okoby/ds-free_angular_basics">ds-free&#95;angular&#95;b…</a><br><sub>★ 2</sub> | <sub>Abidjan</sub> |
 | 52 | <a href="https://github.com/TseoH"><img src="https://avatars.githubusercontent.com/u/44835795?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/TseoH">TseoH</a></b><br><sub>LaVigne&#40;Kevin&nbsp;Assi&#41;</sub> | **494** | 31 | <a href="https://github.com/TseoH/state_variable">state&#95;variable</a><br><sub>★ 1</sub> | Djamo<br><sub>Abidjan</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="149" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="169" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Oguidan"><img src="https://avatars.githubusercontent.com/u/59688498?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Oguidan">Oguidan</a></b><br><sub>Michael&nbsp;Oguidan</sub> | **330** | 336 | <a href="https://github.com/Oguidan/C-Programming-Tutorial-for-Beginners">C-Programming-Tut…</a><br><sub>★ 2</sub> | AGL<br><sub>Abidjan</sub> |
 | 102 | <a href="https://github.com/elhalj"><img src="https://avatars.githubusercontent.com/u/67563630?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/elhalj">elhalj</a></b><br><sub>WILSON&nbsp;IKEDA</sub> | **324** | 96 | <a href="https://github.com/elhalj/Tasks_api">Tasks&#95;api</a><br><sub>★ 3</sub> | <sub>Ivory Cost</sub> |

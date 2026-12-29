@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/braboj"><img src="https://avatars.githubusercontent.com/u/66906831?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/braboj">braboj</a></b><br><sub>Branimir&nbsp;Georgiev</sub><br><br><b>10,001</b><br><sub>public contributions</sub><br><br><sub>imbra.io · Varna</sub><br><sub><a href="https://github.com/braboj/tutorial-git">tutorial-git</a> ★ 11</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="189" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="209" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/bbatsov"><img src="https://avatars.githubusercontent.com/u/103882?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bbatsov">bbatsov</a></b><br><sub>Bozhidar&nbsp;Batsov</sub> | **9,901** | 0 | <a href="https://github.com/bbatsov/prelude">prelude</a><br><sub>★ 5.3k</sub> | Toptal &#40;&#64;toptal&#41; |
 | 5 | <a href="https://github.com/spantaleev"><img src="https://avatars.githubusercontent.com/u/388669?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/spantaleev">spantaleev</a></b><br><sub>Slavi&nbsp;Pantaleev</sub> | **9,209** | 5,731 | <a href="https://github.com/spantaleev/matrix-docker-ansible-deploy">matrix-docker-ans…</a><br><sub>★ 6.5k</sub> | Devture Ltd<br><sub>Sofia</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="179" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="199" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Stradivario"><img src="https://avatars.githubusercontent.com/u/19847933?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Stradivario">Stradivario</a></b><br><sub>Kristiqn&nbsp;Tachev</sub> | **678** | 5,520 | <a href="https://github.com/Stradivario/gapi">gapi</a><br><sub>★ 26</sub> | Reactive Solutions LTD<br><sub>Sofia</sub> |
 | 52 | <a href="https://github.com/sldimitrov"><img src="https://avatars.githubusercontent.com/u/135168991?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sldimitrov">sldimitrov</a></b><br><sub>Slavi&nbsp;Dimitrov</sub> | **676** | 268 | <a href="https://github.com/sldimitrov/english_learning_system">english&#95;learning&#95;…</a><br><sub>★ 15</sub> | <a href="https://github.com/HackSoftware">HackSoftware</a> |

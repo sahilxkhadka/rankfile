@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/sajjad-salam"><img src="https://avatars.githubusercontent.com/u/110976991?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/sajjad-salam">sajjad-salam</a></b><br><sub>sajjad&#95;salam</sub><br><br><b>699</b><br><sub>points</sub><br><br><sub>freelancer</sub><br><sub><a href="https://github.com/sajjad-salam/auto-follow-github">auto-follow-github</a> ★ 21</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="177" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="197" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ultradevx"><img src="https://avatars.githubusercontent.com/u/77267002?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ultradevx">ultradevx</a></b><br><sub>Mohammed&nbsp;Khalid</sub> | **688** | 1,431 | <a href="https://github.com/ultradevx/Modern-OpenGL-Course">Modern-OpenGL-Cou…</a><br><sub>★ 21</sub> |  |
 | 5 | <a href="https://github.com/ArinFaraj"><img src="https://avatars.githubusercontent.com/u/13029655?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ArinFaraj">ArinFaraj</a></b><br><sub>Arin&nbsp;Abdulmajeed</sub> | **670** | 1,138 | <a href="https://github.com/ArinFaraj/vmap">vmap</a><br><sub>★ 5</sub> | <a href="https://github.com/ditkrg">ditkrg</a><br><sub>Sulaymaniyah</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="202" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="222" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/mo7AmMeD64"><img src="https://avatars.githubusercontent.com/u/229025345?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mo7AmMeD64">mo7AmMeD64</a></b><br><sub>Mohammeed</sub> | **465** | 624 | <a href="https://github.com/mo7AmMeD64/cloudSTREAM3">cloudSTREAM3</a><br><sub>★ 72</sub> |  |
 | 52 | <a href="https://github.com/RaafatTurki"><img src="https://avatars.githubusercontent.com/u/16624558?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/RaafatTurki">RaafatTurki</a></b><br><sub>Raafat&nbsp;Turki</sub> | **461** | 674 | <a href="https://github.com/RaafatTurki/hex.nvim">hex.nvim</a><br><sub>★ 368</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="135" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="155" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/FalahHAbbas"><img src="https://avatars.githubusercontent.com/u/45371741?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/FalahHAbbas">FalahHAbbas</a></b><br><sub>Falah&nbsp;H.&nbsp;Abbas</sub> | **365** | 34 | <a href="https://github.com/FalahHAbbas/VideoDotnet">VideoDotnet</a><br><sub>★ 1</sub> | Digital logic<br><sub>Baghdad</sub> |
 | 102 | <a href="https://github.com/wesamnabeel99"><img src="https://avatars.githubusercontent.com/u/64896000?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/wesamnabeel99">wesamnabeel99</a></b><br><sub>Wesam&nbsp;Nabeel</sub> | **364** | 74 | <a href="https://github.com/wesamnabeel99/Cart">Cart</a><br><sub>★ 2</sub> | <sub>Baghdad</sub> |

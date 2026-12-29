@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/fxpw"><img src="https://avatars.githubusercontent.com/u/84588274?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/fxpw">fxpw</a></b><br><sub>&nbsp;</sub><br><br><b>15,830</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/fxpw/awesome-sirus-launcher">awesome-sirus-lau…</a> ★ 6</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="273" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="293" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/jakwuh"><img src="https://avatars.githubusercontent.com/u/11235552?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jakwuh">jakwuh</a></b><br><sub>James</sub> | **15,341** | 113 | <a href="https://github.com/jakwuh/webtip">webtip</a><br><sub>★ 44</sub> | Neattech.io |
 | 5 | <a href="https://github.com/kremenevskiy"><img src="https://avatars.githubusercontent.com/u/54023255?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kremenevskiy">kremenevskiy</a></b><br><sub>Vladislav&nbsp;Kremenevskiy</sub> | **9,252** | 87 | <a href="https://github.com/kremenevskiy/ariflame-city">ariflame-city</a><br><sub>★ 2</sub> | BSUIR |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="242" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="262" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Duff89"><img src="https://avatars.githubusercontent.com/u/66443222?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Duff89">Duff89</a></b><br><sub>Serhey&nbsp;Davydovich</sub> | **829** | 74 | <a href="https://github.com/Duff89/parser_avito">parser&#95;avito</a><br><sub>★ 868</sub> | Freelance |
 | 52 | <a href="https://github.com/cyneprepou4uk"><img src="https://avatars.githubusercontent.com/u/59050458?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/cyneprepou4uk">cyneprepou4uk</a></b><br><sub>Cyneprepou4uk</sub> | **799** | 195 | <a href="https://github.com/cyneprepou4uk/NES-Games-Disassembly">NES-Games-Disasse…</a><br><sub>★ 330</sub> | iRomhacker<br><sub>Minsk</sub> |

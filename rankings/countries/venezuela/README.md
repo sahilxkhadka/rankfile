@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/LuisAlejandro"><img src="https://avatars.githubusercontent.com/u/324683?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/LuisAlejandro">LuisAlejandro</a></b><br><sub>Luis&nbsp;Alejandro&nbsp;Martínez</sub><br><br><b>834</b><br><sub>points</sub><br><br><sub>Maracay</sub><br><sub><a href="https://github.com/LuisAlejandro/movie-box">movie-box</a> ★ 26</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="209" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="229" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/jesusgraterol"><img src="https://avatars.githubusercontent.com/u/136823357?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jesusgraterol">jesusgraterol</a></b><br><sub>Jesus&nbsp;Graterol</sub> | **824** | 4,649 | <a href="https://github.com/jesusgraterol/binance-futures-dataset-builder">binance-futures-d…</a><br><sub>★ 12</sub> | <sub>El Yaque</sub> |
 | 5 | <a href="https://github.com/Samueru-sama"><img src="https://avatars.githubusercontent.com/u/36420837?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Samueru-sama">Samueru-sama</a></b><br><sub>Samuel</sub> | **822** | 4,591 | <a href="https://github.com/Samueru-sama/simple-appimage-sandbox">simple-appimage-s…</a><br><sub>★ 33</sub> | Gründer Industries |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="204" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="224" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/justcarlux"><img src="https://avatars.githubusercontent.com/u/131912633?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/justcarlux">justcarlux</a></b><br><sub>JustCarluX</sub> | **549** | 190 | <a href="https://github.com/justcarlux/minecraft-skins">minecraft-skins</a><br><sub>★ 4</sub> | Discord&#58; justcarlux |
 | 52 | <a href="https://github.com/ESTRIN217"><img src="https://avatars.githubusercontent.com/u/199671587?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ESTRIN217">ESTRIN217</a></b><br><sub>Jhon</sub> | **542** | 811 | <a href="https://github.com/ESTRIN217/Terminal">Terminal</a><br><sub>★ 5</sub> |  |

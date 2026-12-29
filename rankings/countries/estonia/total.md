@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/jannehietamaki"><img src="https://avatars.githubusercontent.com/u/62515?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/jannehietamaki">jannehietamaki</a></b><br><sub>Janne&nbsp;Hietamäki</sub><br><br><b>53,466</b><br><sub>contributions</sub><br><br><sub>Tallinn</sub><br><sub><a href="https://github.com/jannehietamaki/mungbean">mungbean</a> ★ 18</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="258" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="278" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/trevorlasn"><img src="https://avatars.githubusercontent.com/u/11220736?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/trevorlasn">trevorlasn</a></b><br><sub>Trevor&nbsp;I.&nbsp;Lasn</sub> | **44,943** | 1,464 | <a href="https://github.com/trevorlasn/simple-trello">simple-trello</a><br><sub>★ 442</sub> | <a href="https://github.com/0xinsider">0xinsider</a><br><sub>Tartu</sub> |
 | 5 | <a href="https://github.com/Siim"><img src="https://avatars.githubusercontent.com/u/44247?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Siim">Siim</a></b><br><sub>Siim&nbsp;Haugas</sub> | **27,494** | 6,014 | <a href="https://github.com/Siim/ftp">ftp</a><br><sub>★ 142</sub> | <a href="https://github.com/haugasdev">haugasdev</a><br><sub>Tallinn</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="261" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="281" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/madisp"><img src="https://avatars.githubusercontent.com/u/1147723?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/madisp">madisp</a></b><br><sub>Madis&nbsp;Pink</sub> | **4,530** | 783 | <a href="https://github.com/madisp/android-chunk-utils">android-chunk-uti…</a><br><sub>★ 301</sub> | emu herder &#64;emulator-wtf |
 | 52 | <a href="https://github.com/boxmein"><img src="https://avatars.githubusercontent.com/u/358714?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/boxmein">boxmein</a></b><br><sub>Johannes&nbsp;Kadak</sub> | **4,530** | 4 | <a href="https://github.com/boxmein/qdb">qdb</a><br><sub>★ 4</sub> | <a href="https://github.com/bolteu">bolteu</a> |

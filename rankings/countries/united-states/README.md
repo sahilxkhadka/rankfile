@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/garrytan"><img src="https://avatars.githubusercontent.com/u/19957?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/garrytan">garrytan</a></b><br><sub>Garry&nbsp;Tan</sub><br><br><b>985</b><br><sub>points</sub><br><br><sub>Y Combinator · San Francisco</sub><br><sub><a href="https://github.com/garrytan/gstack">gstack</a> ★ 146k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="227" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="247" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/wesm"><img src="https://avatars.githubusercontent.com/u/329591?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/wesm">wesm</a></b><br><sub>Wes&nbsp;McKinney</sub> | **980** | 12,552 | <a href="https://github.com/wesm/pydata-book">pydata-book</a><br><sub>★ 25k</sub> | <a href="https://github.com/kenn-io">kenn-io</a><br><sub>Nashville</sub> |
 | 5 | <a href="https://github.com/alex"><img src="https://avatars.githubusercontent.com/u/772?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alex">alex</a></b><br><sub>Alex&nbsp;Gaynor</sub> | **978** | 12,792 | <a href="https://github.com/alex/what-happens-when">what-happens-when</a><br><sub>★ 44k</sub> | Anthropic<br><sub>Washington D.C.</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="229" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="249" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/igrigorik"><img src="https://avatars.githubusercontent.com/u/10652?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/igrigorik">igrigorik</a></b><br><sub>Ilya&nbsp;Grigorik</sub> | **883** | 1,056 | <a href="https://github.com/igrigorik/videospeed">videospeed</a><br><sub>★ 4.5k</sub> | Shopify<br><sub>Portland</sub> |
 | 52 | <a href="https://github.com/ankane"><img src="https://avatars.githubusercontent.com/u/220358?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ankane">ankane</a></b><br><sub>Andrew&nbsp;Kane</sub> | **882** | 6,328 | <a href="https://github.com/ankane/pghero">pghero</a><br><sub>★ 9k</sub> | <sub>San Francisco</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="159" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="179" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/ahmetb"><img src="https://avatars.githubusercontent.com/u/159209?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ahmetb">ahmetb</a></b><br><sub>Ahmet&nbsp;Alp&nbsp;Balkan</sub> | **752** | 430 | <a href="https://github.com/ahmetb/kubectx">kubectx</a><br><sub>★ 20k</sub> | <a href="https://github.com/BasetenLabs">BasetenLabs</a><br><sub>Seattle</sub> |
 | 102 | <a href="https://github.com/OfficialCodeVoyage"><img src="https://avatars.githubusercontent.com/u/72575602?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/OfficialCodeVoyage">OfficialCodeVoyage</a></b><br><sub>Pavlo&nbsp;Bondarenko</sub> | **747** | 424 | <a href="https://github.com/OfficialCodeVoyage/GitHub_Follower_Bot_Automated">GitHub&#95;Follower&#95;B…</a><br><sub>★ 125</sub> | <sub>Denver</sub> |

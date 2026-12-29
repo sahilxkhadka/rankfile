@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="40" height="38" alt="Number 3"><br><img src="../../art/space.svg" width="310" height="1" alt=""><br><a href="https://github.com/ronag"><img src="https://avatars.githubusercontent.com/u/3065230?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/ronag">ronag</a></b><br><sub>Robert&nbsp;Nagy</sub><br><br><b>37,720</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/nxtedition">nxtedition</a> · Malmö</sub><br><sub><a href="https://github.com/ronag/node-perf-presentation">node-perf-present…</a> ★ 6</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="257" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="277" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/fornwall"><img src="https://avatars.githubusercontent.com/u/277251?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/fornwall">fornwall</a></b><br><sub>Fredrik&nbsp;Fornwall</sub> | **36,997** | 7,782 | <a href="https://github.com/fornwall/rust-script">rust-script</a><br><sub>★ 1.7k</sub> | Avanza<br><sub>Stockholm</sub> |
 | 5 | <a href="https://github.com/philpax"><img src="https://avatars.githubusercontent.com/u/707827?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/philpax">philpax</a></b><br><sub>Philpax</sub> | **26,534** | 12,990 | <a href="https://github.com/philpax/borealis">borealis</a><br><sub>★ 151</sub> | Overworld<br><sub>Stockholm</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="281" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="301" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/marcusolsson"><img src="https://avatars.githubusercontent.com/u/8396880?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/marcusolsson">marcusolsson</a></b><br><sub>Marcus&nbsp;Olsson</sub> | **5,088** | 398 | <a href="https://github.com/marcusolsson/goddd">goddd</a><br><sub>★ 2.4k</sub> | <a href="https://github.com/AssemblyAI">AssemblyAI</a><br><sub>Stockholm</sub> |
 | 52 | <a href="https://github.com/eerimoq"><img src="https://avatars.githubusercontent.com/u/176810?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/eerimoq">eerimoq</a></b><br><sub>Erik&nbsp;Moqvist</sub> | **5,076** | 5,076 | <a href="https://github.com/eerimoq/moblin">moblin</a><br><sub>★ 816</sub> | <sub>Linköping</sub> |
