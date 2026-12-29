@@ -10,7 +10,7 @@ export const ProjectLinks = ({ work, says }: { work: Work[]; says: (work: Work) 
     {work.map((project) => {
       const [name, , owner] = project;
       const [by, short] = name.split('/');
-      return <li key={name}><Link href={projectPath(name)}><Mark owner={owner} name={name} size={42} /><span><b>{short}</b><small>{by}</small></span><em>{says(project)}</em></Link></li>;
+      return <li key={name}><Link href={projectPath(name)}><Mark owner={owner} name={name} size={42} /><span><b>{short}</b>{' '}<small>{by}</small></span>{' '}<em>{says(project)}</em></Link></li>;
     })}
   </ul>
 );

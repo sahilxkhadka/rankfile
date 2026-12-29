@@ -79,7 +79,7 @@ function Crew({ commits, people, hands }: Project) {
       <ul className="crew-list">
         {(all ? people : people.slice(0, FIRST)).map((u) => (
           <li key={u.login} data-on={on === u.login || undefined} onPointerEnter={() => setOn(u.login)} onPointerLeave={() => setOn(null)}>
-            <Link href={devPath(u.place.slug, u)}><FlaggedFace id={u.id} login={u.login} size={48} from={u.place} /><span><b>{u.login}</b><small>{plural(u.commits, 'commit')}</small></span><em>{share(u.commits)}</em></Link>
+            <Link href={devPath(u.place.slug, u)}><FlaggedFace id={u.id} login={u.login} size={48} from={u.place} /><span><b>{u.login}</b>{' '}<small>{plural(u.commits, 'commit')}</small></span>{' '}<em>{share(u.commits)}</em></Link>
           </li>
         ))}
       </ul>

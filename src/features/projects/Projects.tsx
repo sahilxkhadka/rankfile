@@ -71,9 +71,9 @@ export function Projects({ rows, count, updatedAt }: { rows: ProjectRow[]; count
                   return (
                     <tr key={p.name}>
                       <td className="rank">{i + 1}</td>
-                      <th scope="row"><Link href={projectPath(p.name)}><Mark owner={p.owner} name={p.name} size={44} /><span><b><i>{owner}/</i><wbr />{name}</b><small>{p.description}</small></span></Link></th>
+                      <th scope="row"><Link href={projectPath(p.name)}><Mark owner={p.owner} name={p.name} size={44} /><span><b><i>{owner}/</i><wbr />{name}</b>{' '}<small>{p.description}</small></span></Link></th>
                       <td className="crew"><Faces people={list.key === 'one' ? p.faces.slice(0, 1) : p.faces} /></td>
-                      <td className="n value">{VALUE[list.key](p)[0]}<small>{VALUE[list.key](p)[1]}</small></td>
+                      <td className="n value">{VALUE[list.key](p)[0]}{' '}<small>{VALUE[list.key](p)[1]}</small></td>
                     </tr>
                   );
                 })}

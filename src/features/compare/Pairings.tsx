@@ -11,7 +11,7 @@ export const Pairings = ({ list, places, pick }: { list: Pairing[]; places: Map<
         <li key={title}>
           <button onClick={() => pick(`${a.country}/${a.login}`, `${b.country}/${b.login}`)}>
             <span className="pair"><FlaggedFace id={a.id} login={a.login} size={64} from={places.get(a.country)} /><FlaggedFace id={b.id} login={b.login} size={64} from={places.get(b.country)} /></span>
-            <span><small>{title}</small><b>{a.login}</b><b>{b.login}</b></span>
+            <span><small>{title}</small>{' '}<b>{a.login}</b>{' '}<b>{b.login}</b></span>
           </button>
         </li>
       ))}

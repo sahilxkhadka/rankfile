@@ -43,7 +43,7 @@ export function RankTable({ users, lens, places, home, moves = false, note, soug
                 <td className="rank">{rank}{moves && <Move by={u.before ? u.before - rank : 0} />}</td>
                 <th scope="row"><Link href={devPath(place.slug, u)}><FlaggedFace id={u.id} login={u.login} size={42} from={mixed ? place : undefined} /><Name user={u} sought={sought} /></Link></th>
                 <td className="wide roomy"><Spark weeks={u.weeks} /></td>
-                <td className="n value">{show(lens, u)}{claude && !claudeUnclear(u) && <small>{claudeShare(u)}% of all</small>}{counts && u.private > 0 && <small>{lens.within ? '' : '+'}{num(u.private)} private</small>}</td>
+                <td className="n value">{show(lens, u)}{claude && !claudeUnclear(u) && <>{' '}<small>{claudeShare(u)}% of all</small></>}{counts && u.private > 0 && <>{' '}<small>{lens.within ? '' : '+'}{num(u.private)} private</small></>}</td>
               </m.tr>
             );
           })}
