@@ -30,9 +30,11 @@ const face = (u, size) => link(home(u), `<img src="https://avatars.githubusercon
 const flag = (c, up, size = 16) => `<img src="${posix.join(up, '../docs/flags', `${c.iso.toLowerCase()}.svg`)}" width="${size}" height="${size}" alt="">`;
 /** A picture that follows the reader's light or dark theme. */
 const picture = (path, alt, size = '') => `<picture><source media="(prefers-color-scheme: dark)" srcset="${path}-dark.svg"><img src="${path}-light.svg" alt="${alt}"${size}></picture>`;
+/** Stretches a table to the full width of the page where there is room, and takes none where there isn't. */
+const fill = (up, width) => `<img align="right" src="${up}art/space.svg" width="${width}" height="1" alt="">`;
 const small = (u, size) => face(u, size).replace('<img', '<img align="center"');
 const under = (top, below) => `${top}${below ? `<br><sub>${below}</sub>` : ''}`;
-const fullName = (u) => (u.name === u.login ? '' : safe(u.name, 24));
+const fullName = (u) => (u.name === u.login ? '' : safe(u.name, 24).replaceAll(' ', '&nbsp;'));
 const who = (u) => under(`<b>${link(home(u), u.login)}</b>`, fullName(u));
 const employer = (u) => {
   const team = u.company.trim().replace(/^[^\p{L}\p{N}@(]+/u, '');
@@ -69,7 +71,7 @@ const UNIT = { score: 'points', contributions: 'public contributions', total: 'c
 /** The best three side by side, like the podium in the logo. */
 function podium(ranked, lens, up, country) {
   const cells = ranked.slice(0, 3).map((u, i) => {
-    const about = [!country ? `${flag(byName.get(u.country), up, 14)} ${byName.get(u.country).name}` : '', employer(u), country && town(u, country)].filter(Boolean).join(' · ') || '&nbsp;';
+    const about = [!country ? `${flag(byName.get(u.country), up, 14).replace('<img', '<img align="texttop"')} ${byName.get(u.country).name}` : '', employer(u), country && town(u, country)].filter(Boolean).join(' · ') || '&nbsp;';
     return `<td align="center" valign="top" width="33%"><img src="${up}art/place-${i + 1}.svg" width="320" alt="Number ${i + 1}"><br><br>${face(u, 104)}<br><b>${link(home(u), u.login)}</b><br><sub>${fullName(u) || '&nbsp;'}</sub><br><br><b>${show(lens, u)}</b><br><sub>${UNIT[lens.key]}</sub><br><br><sub>${about}</sub><br><sub>${u.topRepo ? `${link(`${home(u)}/${u.topRepo.name}`, safe(u.topRepo.name, 18))} ★ ${short(u.topRepo.stars)}` : '&nbsp;'}</sub><br><br></td>`;
   });
   return `<table><tr>\n${cells.join('\n')}\n</tr></table>\n`;
@@ -79,11 +81,11 @@ function podium(ranked, lens, up, country) {
 function rows(ranked, lens, up, country, from, to, moves) {
   const [beside, value] = BESIDE[lens.key];
   return [
-    `| # | ${'&nbsp;'.repeat(9)} | Developer | ${HEAD[lens.key] ?? lens.column} | ${beside} | Known for | ${country ? 'Works at' : 'Country'} |`,
+    `| # | ${'&nbsp;'.repeat(9)} | Developer | ${HEAD[lens.key] ?? lens.column} | ${beside} | Known for | ${country ? 'Works at' : 'Country'}${fill(up, up === 'rankings/' ? 90 : 150)} |`,
     '|:-:|:-:|:--|--:|--:|:--|:--|',
     ...ranked.slice(from, to).map((u, i) => {
       const at = byName.get(u.country);
-      return `| ${from + i + 1}${moves ? move(u, from + i + 1) : ''} | ${face(u, 36)} | ${who(u)} | **${show(lens, u)}** | ${value(u)} | ${project(u)} | ${country ? based(u, country) : `${flag(at, up).replace('<img', '<img align="center"')} [${at.name.replace(/^(\S+) (\S+)$/, '$1&nbsp;$2')}](${up}countries/${at.slug}/README.md)`} |`;
+      return `| ${from + i + 1}${moves ? move(u, from + i + 1) : ''} | ${face(u, 36)} | ${who(u)} | **${show(lens, u)}** | ${value(u)} | ${project(u)} | ${country ? based(u, country) : `${flag(at, up).replace('<img', '<img align="texttop"')} [${at.name.replace(/^(\S+) (\S+)$/, '$1&nbsp;$2')}](${up}countries/${at.slug}/README.md)`} |`;
     }),
   ].join('\n') + '\n';
 }
@@ -105,7 +107,7 @@ const tabs = (current, lenses, up, folder = '') => `<p align="center">\n${lenses
   return lens === current ? image : link(`${folder}${fileOf(lens)}`, image);
 }).join('\n')}\n</p>\n`;
 const fileOf = (lens) => (lens.key === 'score' ? 'README.md' : `${lens.key}.md`);
-const few = (users) => users.map((u) => `${small(u, 24)}&nbsp;${link(home(u), u.login)}`).join(' &nbsp; ');
+const named = (u) => `${small(u, 24)}&nbsp;${link(home(u), u.login)}`;
 
 const NOTES = {
   score: (up) => `The score is out of 1,000: steady days, volume, teamwork, followers and stars. [How it works](${up}../docs/method.md)`,
@@ -132,6 +134,7 @@ function draw(folder, page) {
 // ---- Shared pictures ----
 
 for (const i of [1, 2, 3]) files.set(`art/place-${i}.svg`, place(i));
+files.set('art/space.svg', '<svg xmlns="http://www.w3.org/2000/svg" width="1" height="1"/>\n');
 for (const theme of Object.keys(THEMES)) {
   for (const lens of LENSES) {
     const label = lens.key === 'total' ? 'With private' : lens.title;
@@ -169,7 +172,7 @@ ${tabs(lens, TABS, up)}
 
 ${NOTES[lens.key](up)}${lens.key !== 'score' && c.users.length > 100 ? ' These are the first 100.' : ''}
 `;
-  const board = (title, column, entries) => (entries.length ? `## ${title}\n\n| ${column} | People | Highest ranked |\n|:--|--:|:--|\n${entries.map(([name, users]) => `| ${name} | ${users.length} | ${few(users.slice(0, 3))} |`).join('\n')}\n` : '');
+  const board = (title, column, entries) => (entries.length ? `## ${title}\n\n| ${column} | People | First | Second | Third${fill(up, 190)} |\n|:--|--:|:--|:--|:--|\n${entries.map(([name, users]) => `| ${name} | ${users.length} | ${[0, 1, 2].map((i) => (users[i] ? named(users[i]) : '')).join(' | ')} |`).join('\n')}\n` : '');
   const extra = LENSES.filter((lens) => lens.listed).map((lens) => [lens, rankBy([...c.users], lens).slice(0, 3)]).filter(([, best]) => best.length);
   for (const lens of TABS) {
     const ranked = lens.key === 'score' ? c.users : rankBy([...c.users], lens).slice(0, 100);
@@ -179,9 +182,9 @@ ${lens.key !== 'score' ? '' : `${board('Languages', 'Language', languages.slice(
 ${board('Cities', 'City', cities.map((city) => [safe(city.name), c.users.filter((u) => livesIn(u.location, city.name))]))}
 ## Also leading
 
-| | First | Second | Third |
+| | First | Second | Third${fill(up, 190)} |
 |:--|:--|:--|:--|
-${extra.map(([other, best]) => `| **${other.title === 'Streak' ? 'Longest streak' : other.title === 'Rising' ? 'Rising fastest' : 'Most reviews'}** | ${[0, 1, 2].map((i) => (best[i] ? `${small(best[i], 24)}&nbsp;${link(home(best[i]), best[i].login)}<br><sub>${show(other, best[i])}</sub>` : '')).join(' | ')} |`).join('\n')}
+${extra.map(([other, best]) => `| **${other.title === 'Streak' ? 'Longest streak' : other.title === 'Rising' ? 'Rising fastest' : 'Most reviews'}** | ${[0, 1, 2].map((i) => (best[i] ? `${named(best[i])}<br><sub>${show(other, best[i])}</sub>` : '')).join(' | ')} |`).join('\n')}
 
 ## On this list?
 
@@ -218,7 +221,7 @@ writeFolder('rankings', files);
 
 const up = 'rankings/';
 const grid = (list_) => {
-  const cells = list_.map((c) => `<td width="33%">${flag(c, up, 20).replace('<img', '<img align="center"')} <b>${link(`${up}countries/${c.slug}/README.md`, c.name)}</b><br><sub>${small(c.users[0], 16)} ${c.users[0].login}</sub></td>`);
+  const cells = list_.map((c) => `<td width="33%">${flag(c, up, 20).replace('<img', '<img align="texttop"')} <b>${link(`${up}countries/${c.slug}/README.md`, c.name)}</b><br><sub>${face(c.users[0], 16).replace('<img', '<img align="texttop"')} ${c.users[0].login}</sub></td>`);
   while (cells.length % 3) cells.push('<td width="33%"></td>');
   return `<table>\n${Array.from({ length: cells.length / 3 }, (_, i) => `<tr>${cells.slice(3 * i, 3 * i + 3).join('')}</tr>`).join('\n')}\n</table>`;
 };
