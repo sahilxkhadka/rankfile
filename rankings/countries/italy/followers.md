@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/FiloSottile"><img src="https://avatars.githubusercontent.com/u/1225294?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/FiloSottile">FiloSottile</a></b><br><sub>Filippo&nbsp;Valsorda</sub><br><br><b>9,835</b><br><sub>followers</sub><br><br><sub><a href="https://github.com/Geomys">Geomys</a> · Rome</sub><br><sub><a href="https://github.com/FiloSottile/mkcert">mkcert</a> ★ 60k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/evilsocket"><img src="https://avatars.githubusercontent.com/u/86922?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/evilsocket">evilsocket</a></b><br><sub>Simone&nbsp;Margaritelli</sub> | **9,448** | 839 | <a href="https://github.com/evilsocket/opensnitch">opensnitch</a><br><sub>★ 14k</sub> |  |
 | 5 | <a href="https://github.com/Magicianred"><img src="https://avatars.githubusercontent.com/u/4624113?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Magicianred">Magicianred</a></b><br><sub>Simone&nbsp;Paolucci</sub> | **5,822** | 204 | <a href="https://github.com/Magicianred/old-simple-app">old-simple-app</a><br><sub>★ 23</sub> | Simone Paolucci &#124; simon… |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/bdamele"><img src="https://avatars.githubusercontent.com/u/675322?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bdamele">bdamele</a></b><br><sub>Bernardo&nbsp;Damele&nbsp;A.&nbsp;G.</sub> | **1,088** | 242 | <a href="https://github.com/bdamele/icmpsh">icmpsh</a><br><sub>★ 1.6k</sub> |  |
 | 52 | <a href="https://github.com/volumio"><img src="https://avatars.githubusercontent.com/u/5835489?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/volumio">volumio</a></b><br><sub>Volumio&nbsp;Srl</sub> | **1,081** | 551 | <a href="https://github.com/volumio/Volumio2">Volumio2</a><br><sub>★ 1.4k</sub> | <sub>Firenze - Italia</sub> |

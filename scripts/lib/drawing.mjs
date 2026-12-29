@@ -78,6 +78,6 @@ export function tab(label, on, theme) {
 
 /** First, second and third place in the colours of the logo's three steps. The empty sides stretch the podium to the full width of a page. */
 const PLACES = [['#ffd23f', '#ff9414'], ['#35dccb', '#0b87a8'], ['#ff7a66', '#d92b5e']];
-export const place = (n) => svg(320, 26, `Number ${n}`, `<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="${PLACES[n - 1][0]}"/><stop offset="1" stop-color="${PLACES[n - 1][1]}"/></linearGradient></defs><rect x="140" width="40" height="26" rx="8" fill="url(#g)"/>${text(160, 18.8, String(n), { size: 17, weight: 800, fill: '#081530', align: 0.5 })}`);
+export const place = (n) => svg(320, 38, `Number ${n}`, `<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="${PLACES[n - 1][0]}"/><stop offset="1" stop-color="${PLACES[n - 1][1]}"/></linearGradient></defs><rect x="140" y="12" width="40" height="26" rx="8" fill="url(#g)"/>${text(160, 30.8, String(n), { size: 17, weight: 800, fill: '#081530', align: 0.5 })}`);
 
 export const dot = (colour) => svg(12, 12, 'Colour of the language', `<circle cx="6" cy="6" r="5" fill="${colour}"/>`);

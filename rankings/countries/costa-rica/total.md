@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/jetm"><img src="https://avatars.githubusercontent.com/u/474838?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/jetm">jetm</a></b><br><sub>Javier&nbsp;Tia</sub><br><br><b>25,193</b><br><sub>contributions</sub><br><br><sub>Peridio</sub><br><sub><a href="https://github.com/jetm/mediatek-mt7927-dkms">mediatek-mt7927-d…</a> ★ 306</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/thoughtpunch"><img src="https://avatars.githubusercontent.com/u/140802?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/thoughtpunch">thoughtpunch</a></b><br><sub>Dan&nbsp;Barrett</sub> | **16,642** | 1,402 | <a href="https://github.com/thoughtpunch/claudetube">claudetube</a><br><sub>★ 33</sub> | Aligned |
 | 5 | <a href="https://github.com/elianortega"><img src="https://avatars.githubusercontent.com/u/54898038?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/elianortega">elianortega</a></b><br><sub>Elian&nbsp;Ortega</sub> | **14,899** | 72 | <a href="https://github.com/elianortega/ui-design-challenge">ui-design-challen…</a><br><sub>★ 10</sub> | <sub>San Jose</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/BraCR10"><img src="https://avatars.githubusercontent.com/u/120234671?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BraCR10">BraCR10</a></b><br><sub>Brian&nbsp;Ramirez</sub> | **2,409** | 592 |  |  |
 | 52 | <a href="https://github.com/JosueBrenes"><img src="https://avatars.githubusercontent.com/u/123853174?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/JosueBrenes">JosueBrenes</a></b><br><sub>Josué&nbsp;Brenes</sub> | **2,405** | 810 | <a href="https://github.com/JosueBrenes/Discord-bot">Discord-bot</a><br><sub>★ 3</sub> | ACTA |

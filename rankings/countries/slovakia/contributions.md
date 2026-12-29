@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/mrshu"><img src="https://avatars.githubusercontent.com/u/461491?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mrshu">mrshu</a></b><br><sub>Marek&nbsp;Šuppa</sub><br><br><b>4,697</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/mrshu/github-statuses">github-statuses</a> ★ 584</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/lalinsky"><img src="https://avatars.githubusercontent.com/u/220839?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lalinsky">lalinsky</a></b><br><sub>Lukáš&nbsp;Lalinský</sub> | **4,398** | 1,747 | <a href="https://github.com/lalinsky/zio">zio</a><br><sub>★ 728</sub> | SoundStack, Inc.<br><sub>Trenčín</sub> |
 | 5 | <a href="https://github.com/zdila"><img src="https://avatars.githubusercontent.com/u/636095?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/zdila">zdila</a></b><br><sub>Martin&nbsp;Ždila</sub> | **4,018** | 924 | <a href="https://github.com/zdila/scratch-link-ble-linux">scratch-link-ble-…</a><br><sub>★ 6</sub> | <sub>Košice</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/misohu"><img src="https://avatars.githubusercontent.com/u/17260453?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/misohu">misohu</a></b><br><sub>Michal&nbsp;Hucko</sub> | **630** | 14 | <a href="https://github.com/misohu/kurz_pythonu">kurz&#95;pythonu</a><br><sub>★ 93</sub> | Canonical<br><sub>Bratislava</sub> |
 | 52 | <a href="https://github.com/vojto"><img src="https://avatars.githubusercontent.com/u/50943?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vojto">vojto</a></b><br><sub>Vojtech&nbsp;Rinik</sub> | **621** | 6,724 | <a href="https://github.com/vojto/atmos2">atmos2</a><br><sub>★ 23</sub> | <sub>Kosice</sub> |

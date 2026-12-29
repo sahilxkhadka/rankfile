@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/phanen"><img src="https://avatars.githubusercontent.com/u/91544758?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/phanen">phanen</a></b><br><sub>phanium</sub><br><br><b>766</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/phanen/nvim-suspicious-plugin-scanner">nvim-suspicious-p…</a> ★ 72</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Skalas"><img src="https://avatars.githubusercontent.com/u/5437081?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Skalas">Skalas</a></b><br><sub>Miguel&nbsp;Angel&nbsp;Escalante</sub> | **751** | 744 | <a href="https://github.com/Skalas/NoSQLO23">NoSQLO23</a><br><sub>★ 18</sub> | <sub>San Salvador</sub> |
 | 5 | <a href="https://github.com/SovereignTechnology"><img src="https://avatars.githubusercontent.com/u/260156366?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SovereignTechnology">SovereignTechnology</a></b><br><sub>sovtech</sub> | **744** | 5,327 | <a href="https://github.com/SovereignTechnology/nutflix-pear">nutflix-pear</a><br><sub>★ 8</sub> | 10E7 E964 6578 F41E 693… |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/jerivas"><img src="https://avatars.githubusercontent.com/u/2391102?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jerivas">jerivas</a></b><br><sub>Ed&nbsp;Rivas</sub> | **480** | 13 | <a href="https://github.com/jerivas/django-file-router">django-file-router</a><br><sub>★ 22</sub> |  |
 | 52 | <a href="https://github.com/MN03SGO"><img src="https://avatars.githubusercontent.com/u/146805872?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MN03SGO">MN03SGO</a></b><br><sub>Anthony&nbsp;Manuel&nbsp;Sigarán</sub> | **471** | 490 | <a href="https://github.com/MN03SGO/AuroraBo">AuroraBo</a><br><sub>★ 2</sub> | &#64;Kuskat-code - Freelance<br><sub>San Salvador</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/castillorobin"><img src="https://avatars.githubusercontent.com/u/30296610?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/castillorobin">castillorobin</a></b><br><sub>Robin&nbsp;Castillo</sub> | **330** | 382 |  | Universidad Católica de…<br><sub>Santa Ana</sub> |
 | 102 | <a href="https://github.com/hherzl"><img src="https://avatars.githubusercontent.com/u/7959805?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hherzl">hherzl</a></b><br><sub>HH</sub> | **330** | 62 | <a href="https://github.com/hherzl/EntityFrameworkCoreForTheEnterprise">EntityFrameworkCo…</a><br><sub>★ 150</sub> |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>23%</sub> | 57 | <a href="https://github.com/KevLehman"><img align="center" src="https://avatars.githubusercontent.com/u/11577696?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/KevLehman">KevLehman</a> | <a href="https://github.com/ThomasFarstrike"><img align="center" src="https://avatars.githubusercontent.com/u/111072251?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ThomasFarstrike">ThomasFarstrike</a> | <a href="https://github.com/beihaili"><img align="center" src="https://avatars.githubusercontent.com/u/90946134?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/beihaili">beihaili</a> |
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>22%</sub> | 55 | <a href="https://github.com/SovereignTechnology"><img align="center" src="https://avatars.githubusercontent.com/u/260156366?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/SovereignTechnology">SovereignTechnology</a> | <a href="https://github.com/LemonMantis5571"><img align="center" src="https://avatars.githubusercontent.com/u/85099589?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/LemonMantis5571">LemonMantis5571</a> | <a href="https://github.com/cativo23"><img align="center" src="https://avatars.githubusercontent.com/u/29267136?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/cativo23">cativo23</a> |
@@ -298,7 +298,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="330" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/heycesar"><img align="center" src="https://avatars.githubusercontent.com/u/12446271?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/heycesar">heycesar</a><br><sub>155 days</sub> | <a href="https://github.com/striker25"><img align="center" src="https://avatars.githubusercontent.com/u/23528802?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/striker25">striker25</a><br><sub>130 days</sub> | <a href="https://github.com/sthbryan"><img align="center" src="https://avatars.githubusercontent.com/u/32852885?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sthbryan">sthbryan</a><br><sub>110 days</sub> |
 | **Rising fastest** | <a href="https://github.com/YonaZakkart"><img align="center" src="https://avatars.githubusercontent.com/u/181676310?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/YonaZakkart">YonaZakkart</a><br><sub>+239%</sub> | <a href="https://github.com/REMR11"><img align="center" src="https://avatars.githubusercontent.com/u/74267868?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/REMR11">REMR11</a><br><sub>+225%</sub> | <a href="https://github.com/Forte11Cuba"><img align="center" src="https://avatars.githubusercontent.com/u/113469736?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Forte11Cuba">Forte11Cuba</a><br><sub>+206%</sub> |

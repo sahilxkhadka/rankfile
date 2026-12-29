@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/ChinyangaTL"><img src="https://avatars.githubusercontent.com/u/78881380?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/ChinyangaTL">ChinyangaTL</a></b><br><sub>Les&nbsp;Chinyanga</sub><br><br><b>3,099</b><br><sub>contributions</sub><br><br><sub>&#64;africacodeacademy &#64;who… · Gaborone</sub><br><sub><a href="https://github.com/ChinyangaTL/react-todo">react-todo</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/tiromodibedi"><img src="https://avatars.githubusercontent.com/u/25552978?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tiromodibedi">tiromodibedi</a></b><br><sub>Tiro&nbsp;Modibedi</sub> | **3,067** | 2 |  | <sub>Gaborone</sub> |
 | 5 | <a href="https://github.com/rasali535"><img src="https://avatars.githubusercontent.com/u/222586583?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rasali535">rasali535</a></b><br><sub>Alpheaus&nbsp;Chiwaze</sub> | **3,018** | 3,018 |  | Ras Ali Labs |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ramokhua"><img src="https://avatars.githubusercontent.com/u/181190234?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ramokhua">ramokhua</a></b><br><sub>Boitsholo&nbsp;Ramokhua</sub> | **501** | 185 | <a href="https://github.com/ramokhua/cavista2026">cavista2026</a><br><sub>★ 4</sub> | Student at University o…<br><sub>Gaborone</sub> |
 | 52 | <a href="https://github.com/Waseem-Mosam"><img src="https://avatars.githubusercontent.com/u/36107839?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Waseem-Mosam">Waseem-Mosam</a></b><br><sub>Waseem&nbsp;Mosam</sub> | **498** | 46 |  | <sub>Gaborone</sub> |

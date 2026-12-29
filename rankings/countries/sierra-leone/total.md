@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/butagreeza"><img src="https://avatars.githubusercontent.com/u/10339068?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/butagreeza">butagreeza</a></b><br><sub>Francis&nbsp;Bangura</sub><br><br><b>7,256</b><br><sub>contributions</sub><br><br><sub>Byte Limited</sub><br><sub>&nbsp;</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/saidubundukamara"><img src="https://avatars.githubusercontent.com/u/165312202?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/saidubundukamara">saidubundukamara</a></b><br><sub>Saidu</sub> | **6,870** | 2,382 | <a href="https://github.com/saidubundukamara/osusu-starter">osusu-starter</a><br><sub>★ 2</sub> |  |
 | 5 | <a href="https://github.com/BarrieLAJ"><img src="https://avatars.githubusercontent.com/u/41100890?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BarrieLAJ">BarrieLAJ</a></b><br><sub>Alhaji&nbsp;Abubakarr&nbsp;Barrie</sub> | **5,179** | 95 | <a href="https://github.com/BarrieLAJ/xandeum-pnode-analytics">xandeum-pnode-ana…</a><br><sub>★ 1</sub> | &#64;monimesl , &#64;monime-lab<br><sub>Freetown</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/beodw"><img src="https://avatars.githubusercontent.com/u/48998844?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/beodw">beodw</a></b><br><sub>Beod&nbsp;Wilson</sub> | **248** | 136 | <a href="https://github.com/beodw/web-chess-ai">web-chess-ai</a><br><sub>★ 2</sub> | <sub>Freetown</sub> |
 | 52 | <a href="https://github.com/davidddeveloper"><img src="https://avatars.githubusercontent.com/u/142942999?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/davidddeveloper">davidddeveloper</a></b><br><sub>David&nbsp;Conteh</sub> | **202** | 136 | <a href="https://github.com/davidddeveloper/lifebydesign">lifebydesign</a><br><sub>★ 1</sub> | <sub>Freetown</sub> |

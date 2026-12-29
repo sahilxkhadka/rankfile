@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/sdogruyol"><img src="https://avatars.githubusercontent.com/u/990485?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/sdogruyol">sdogruyol</a></b><br><sub>Serdar&nbsp;Dogruyol&nbsp;-&nbsp;Sedo…</sub><br><br><b>14,425</b><br><sub>public contributions</sub><br><br><sub>&#64;iyilang &#64;kemalcr · Istanbul</sub><br><sub><a href="https://github.com/sdogruyol/awesome-ruby">awesome-ruby</a> ★ 1.3k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Jaex"><img src="https://avatars.githubusercontent.com/u/822090?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Jaex">Jaex</a></b> | **13,967** | 121 | <a href="https://github.com/Jaex/ImageVisualizer">ImageVisualizer</a><br><sub>★ 133</sub> | <a href="https://github.com/ShareX">ShareX</a><br><sub>Turkey</sub> |
 | 5 | <a href="https://github.com/ardamoustafa1"><img src="https://avatars.githubusercontent.com/u/233561772?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ardamoustafa1">ardamoustafa1</a></b><br><sub>Arda</sub> | **10,070** | 2,426 | <a href="https://github.com/ardamoustafa1/ardamoustafa1">ardamoustafa1</a><br><sub>★ 8</sub> | <sub>İstanbul</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Rapter1990"><img src="https://avatars.githubusercontent.com/u/19342017?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Rapter1990">Rapter1990</a></b><br><sub>Sercan&nbsp;Noyan&nbsp;Germiyanoğ…</sub> | **652** | 0 | <a href="https://github.com/Rapter1990/SpringBootMicroservices">SpringBootMicrose…</a><br><sub>★ 158</sub> | Turkcell Group Company…<br><sub>Ankara</sub> |
 | 52 | <a href="https://github.com/Ardakilic"><img src="https://avatars.githubusercontent.com/u/2063957?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Ardakilic">Ardakilic</a></b><br><sub>Arda&nbsp;Kılıçdağı</sub> | **615** | 1,207 | <a href="https://github.com/Ardakilic/alerthub">alerthub</a><br><sub>★ 218</sub> | <sub>Istanbul</sub> |

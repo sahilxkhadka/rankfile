@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/tamnd"><img src="https://avatars.githubusercontent.com/u/1218621?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/tamnd">tamnd</a></b><br><sub>Tam&nbsp;Nguyen&nbsp;Duc</sub><br><br><b>911</b><br><sub>points</sub><br><br><sub>Ho Chi Minh City</sub><br><sub><a href="https://github.com/tamnd/kage">kage</a> ★ 3.6k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/hoangsvit"><img src="https://avatars.githubusercontent.com/u/11882322?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hoangsvit">hoangsvit</a></b><br><sub>David&nbsp;Nguyen</sub> | **902** | 84,753 | <a href="https://github.com/hoangsvit/google-ai">google-ai</a><br><sub>★ 1.4k</sub> | Founder at &#64;ePlus-DEV<br><sub>Ho Chi Minh</sub> |
 | 5 | <a href="https://github.com/hoangvu12"><img src="https://avatars.githubusercontent.com/u/68330291?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hoangvu12">hoangvu12</a></b><br><sub>Vu&nbsp;Nguyen</sub> | **895** | 13,340 | <a href="https://github.com/hoangvu12/subgrid">subgrid</a><br><sub>★ 379</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/tuantutanghuynh"><img src="https://avatars.githubusercontent.com/u/216161041?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tuantutanghuynh">tuantutanghuynh</a></b><br><sub>Tăng&nbsp;Huỳnh&nbsp;Tuấn&nbsp;Tú</sub> | **686** | 1,051 | <a href="https://github.com/tuantutanghuynh/Ebook">Ebook</a><br><sub>★ 3</sub> | <sub>Ho Chi Minh</sub> |
 | 52 | <a href="https://github.com/Khang-NT"><img src="https://avatars.githubusercontent.com/u/13332950?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Khang-NT">Khang-NT</a></b><br><sub>Nguyễn&nbsp;Triết&nbsp;Khang</sub> | **683** | 4,703 | <a href="https://github.com/Khang-NT/Android-Media-Converter">Android-Media-Con…</a><br><sub>★ 277</sub> | KDEV<br><sub>Ho Chi Minh</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/vunb"><img src="https://avatars.githubusercontent.com/u/3768250?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vunb">vunb</a></b><br><sub>Vu&nbsp;Bao&nbsp;Nhu</sub> | **520** | 27 | <a href="https://github.com/vunb/vntk">vntk</a><br><sub>★ 221</sub> | <a href="https://github.com/hsdt">hsdt</a><br><sub>Hanoi</sub> |
 | 102 | <a href="https://github.com/tubackkhoa"><img src="https://avatars.githubusercontent.com/u/5299269?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tubackkhoa">tubackkhoa</a></b><br><sub>Pham&nbsp;Thanh&nbsp;Tu</sub> | **516** | 1,245 | <a href="https://github.com/tubackkhoa/tkframework">tkframework</a><br><sub>★ 83</sub> | Oraichain<br><sub>Ha Noi</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="185" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>21%</sub> | 50 | <a href="https://github.com/hta218"><img align="center" src="https://avatars.githubusercontent.com/u/24975260?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hta218">hta218</a> | <a href="https://github.com/HoangTran0410"><img align="center" src="https://avatars.githubusercontent.com/u/36368107?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/HoangTran0410">HoangTran0410</a> | <a href="https://github.com/A"><img align="center" src="https://avatars.githubusercontent.com/u/1410106?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/A">A</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>18%</sub> | 41 | <a href="https://github.com/hoangsvit"><img align="center" src="https://avatars.githubusercontent.com/u/11882322?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hoangsvit">hoangsvit</a> | <a href="https://github.com/tanbaycu"><img align="center" src="https://avatars.githubusercontent.com/u/166855109?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/tanbaycu">tanbaycu</a> | <a href="https://github.com/vietanhdev"><img align="center" src="https://avatars.githubusercontent.com/u/18329471?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/vietanhdev">vietanhdev</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="294" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Ho Chi Minh | 60 | <a href="https://github.com/tamnd"><img align="center" src="https://avatars.githubusercontent.com/u/1218621?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/tamnd">tamnd</a> | <a href="https://github.com/hoangsvit"><img align="center" src="https://avatars.githubusercontent.com/u/11882322?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hoangsvit">hoangsvit</a> | <a href="https://github.com/ncdai"><img align="center" src="https://avatars.githubusercontent.com/u/10192821?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ncdai">ncdai</a> |
 | Hanoi | 40 | <a href="https://github.com/hunghg255"><img align="center" src="https://avatars.githubusercontent.com/u/42096908?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hunghg255">hunghg255</a> | <a href="https://github.com/rain1024"><img align="center" src="https://avatars.githubusercontent.com/u/1780281?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rain1024">rain1024</a> | <a href="https://github.com/rilwis"><img align="center" src="https://avatars.githubusercontent.com/u/668274?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rilwis">rilwis</a> |
@@ -305,7 +305,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="307" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/hoangsvit"><img align="center" src="https://avatars.githubusercontent.com/u/11882322?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hoangsvit">hoangsvit</a><br><sub>365+ days</sub> | <a href="https://github.com/hunghg255"><img align="center" src="https://avatars.githubusercontent.com/u/42096908?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hunghg255">hunghg255</a><br><sub>365+ days</sub> | <a href="https://github.com/trinhminhtriet"><img align="center" src="https://avatars.githubusercontent.com/u/1650997?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/trinhminhtriet">trinhminhtriet</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/bmd1905"><img align="center" src="https://avatars.githubusercontent.com/u/90423581?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/bmd1905">bmd1905</a><br><sub>+417%</sub> | <a href="https://github.com/NamesMT"><img align="center" src="https://avatars.githubusercontent.com/u/23612546?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NamesMT">NamesMT</a><br><sub>+369%</sub> | <a href="https://github.com/Khangtran94"><img align="center" src="https://avatars.githubusercontent.com/u/146164801?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Khangtran94">Khangtran94</a><br><sub>+314%</sub> |

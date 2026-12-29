@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/mikepenz"><img src="https://avatars.githubusercontent.com/u/1476232?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mikepenz">mikepenz</a></b><br><sub>Mike&nbsp;Penz</sub><br><br><b>5,834</b><br><sub>followers</sub><br><br><sub>Mike Penz · Linz</sub><br><sub><a href="https://github.com/mikepenz/MaterialDrawer">MaterialDrawer</a> ★ 12k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/KrauseFx"><img src="https://avatars.githubusercontent.com/u/869950?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/KrauseFx">KrauseFx</a></b><br><sub>Felix&nbsp;Krause</sub> | **5,641** | 473 | <a href="https://github.com/KrauseFx/TSMessages">TSMessages</a><br><sub>★ 4.8k</sub> | <sub>Vienna</sub> |
 | 5 | <a href="https://github.com/mrousavy"><img src="https://avatars.githubusercontent.com/u/15199031?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mrousavy">mrousavy</a></b><br><sub>Marc&nbsp;Rousavy</sub> | **5,336** | 914 | <a href="https://github.com/mrousavy/react-native-multithreading">react-native-mult…</a><br><sub>★ 1.2k</sub> | CEO at &#64;margelo<br><sub>Vienna</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/githubharald"><img src="https://avatars.githubusercontent.com/u/15148095?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/githubharald">githubharald</a></b><br><sub>Harald&nbsp;Scheidl</sub> | **599** | 287 | <a href="https://github.com/githubharald/SimpleHTR">SimpleHTR</a><br><sub>★ 2.2k</sub> |  |
 | 52 | <a href="https://github.com/enyo"><img src="https://avatars.githubusercontent.com/u/133277?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/enyo">enyo</a></b><br><sub>Mat&nbsp;Simon</sub> | **596** | 683 | <a href="https://github.com/enyo/dropzone">dropzone</a><br><sub>★ 18k</sub> | <sub>Vienna</sub> |

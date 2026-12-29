@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/mabelolivera10"><img src="https://avatars.githubusercontent.com/u/131488004?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mabelolivera10">mabelolivera10</a></b><br><sub>MABEL&nbsp;QUISPE&nbsp;OLIVERA</sub><br><br><b>1,185</b><br><sub>followers</sub><br><br><sub>TITANIC SOFT EIRL · LIMA</sub><br><sub><a href="https://github.com/mabelolivera10/floresamarillasycorazones">floresamarillasyc…</a> ★ 122</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/devaige"><img src="https://avatars.githubusercontent.com/u/8503732?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/devaige">devaige</a></b><br><sub>Aige</sub> | **1,180** | 478 | <a href="https://github.com/devaige/WheelPicker">WheelPicker</a><br><sub>★ 2.6k</sub> | Bill Finance Technology…<br><sub>Pampa de Vaca</sub> |
 | 5 | <a href="https://github.com/jaderytm"><img src="https://avatars.githubusercontent.com/u/44056860?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jaderytm">jaderytm</a></b><br><sub>Jade</sub> | **1,162** | 683 | <a href="https://github.com/jaderytm/JobSync">JobSync</a><br><sub>★ 14</sub> | 10Pearls<br><sub>Lima</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/LaMalditaProgramadora"><img src="https://avatars.githubusercontent.com/u/26855595?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/LaMalditaProgramadora">LaMalditaProgramadora</a></b><br><sub>Jimena&nbsp;Alexandra&nbsp;Ruiz&nbsp;C…</sub> | **227** | 166 | <a href="https://github.com/LaMalditaProgramadora/Proyectos-Progra-Web">Proyectos-Progra-…</a><br><sub>★ 15</sub> | <sub>Lima</sub> |
 | 52 | <a href="https://github.com/cesaracjota"><img src="https://avatars.githubusercontent.com/u/81894363?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/cesaracjota">cesaracjota</a></b><br><sub>Cesar&nbsp;Acjota&nbsp;Merma</sub> | **223** | 293 | <a href="https://github.com/cesaracjota/ServiceDesk-PJ">ServiceDesk-PJ</a><br><sub>★ 3</sub> | TECSUP, UNSA<br><sub>Arequipa</sub> |

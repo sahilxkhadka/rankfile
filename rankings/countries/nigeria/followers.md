@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/calistus-igwilo"><img src="https://avatars.githubusercontent.com/u/53333506?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/calistus-igwilo">calistus-igwilo</a></b><br><sub>Calistus&nbsp;Igwilo</sub><br><br><b>3,030</b><br><sub>followers</sub><br><br><sub>Caltech Integrated Serv…</sub><br><sub><a href="https://github.com/calistus-igwilo/nitda-blockchain-scholarship">nitda-blockchain-…</a> ★ 3.1k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Resolutefemi"><img src="https://avatars.githubusercontent.com/u/198766034?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Resolutefemi">Resolutefemi</a></b><br><sub>Ariyo&nbsp;Oluwafemi</sub> | **2,395** | 642 | <a href="https://github.com/Resolutefemi/devtools-cli">devtools-cli</a><br><sub>★ 77</sub> |  |
 | 5 | <a href="https://github.com/Syipmong"><img src="https://avatars.githubusercontent.com/u/98860942?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Syipmong">Syipmong</a></b><br><sub>YIPMONG</sub> | **2,037** | 561 | <a href="https://github.com/Syipmong/expense-tracker">expense-tracker</a><br><sub>★ 55</sub> | <a href="https://github.com/aetechlabs">aetechlabs</a><br><sub>FCT-Abuja</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/d2alphame"><img src="https://avatars.githubusercontent.com/u/3921722?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/d2alphame">d2alphame</a></b><br><sub>Deji&nbsp;Adegbite</sub> | **520** | 418 | <a href="https://github.com/d2alphame/e6asm">e6asm</a><br><sub>★ 4</sub> | <sub>Lagos</sub> |
 | 52 | <a href="https://github.com/DavidCyrilTech"><img src="https://avatars.githubusercontent.com/u/207528589?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/DavidCyrilTech">DavidCyrilTech</a></b><br><sub>David&nbsp;Cyril</sub> | **517** | 331 | <a href="https://github.com/DavidCyrilTech/Anita-V4">Anita-V4</a><br><sub>★ 587</sub> | <a href="https://github.com/davidcyriltech">davidcyriltech</a><br><sub>Abuja</sub> |

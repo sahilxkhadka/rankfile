@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/b5119"><img src="https://avatars.githubusercontent.com/u/136012453?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/b5119">b5119</a></b><br><sub>Frank&nbsp;Bwalya</sub><br><br><b>319</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/b5119/python-web-scraping-projects">python-web-scrapi…</a> ★ 10</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ritchiemwewa"><img src="https://avatars.githubusercontent.com/u/74001397?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ritchiemwewa">ritchiemwewa</a></b><br><sub>Ritchie&nbsp;Mwewa</sub> | **311** | 550 | <a href="https://github.com/ritchiemwewa/thedevilseye">thedevilseye</a><br><sub>★ 270</sub> |  |
 | 5 | <a href="https://github.com/KMKCODER"><img src="https://avatars.githubusercontent.com/u/66021442?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/KMKCODER">KMKCODER</a></b><br><sub>Kapembwa&nbsp;Kangali</sub> | **254** | 345 | <a href="https://github.com/KMKCODER/portifolio_kmkcoder">portifolio&#95;kmkcod…</a><br><sub>★ 1</sub> | KmkCoder<br><sub>Ndola</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Chizzoz"><img src="https://avatars.githubusercontent.com/u/17289498?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Chizzoz">Chizzoz</a></b><br><sub>Chizzo&nbsp;Cheese</sub> | **65** | 510 | <a href="https://github.com/Chizzoz/mtn-momo-developer-basics">mtn-momo-develope…</a><br><sub>★ 42</sub> | One Ziko, New Revolutio…<br><sub>Lusaka</sub> |
 | 52 | <a href="https://github.com/dennism501"><img src="https://avatars.githubusercontent.com/u/15628660?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dennism501">dennism501</a></b><br><sub>Dennis&nbsp;Mubamba</sub> | **65** | 241 | <a href="https://github.com/dennism501/golang-todo-app">golang-todo-app</a><br><sub>★ 2</sub> | <sub>Lusaka</sub> |

@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/vinta"><img src="https://avatars.githubusercontent.com/u/652070?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/vinta">vinta</a></b><br><sub>Vinta&nbsp;Chen</sub><br><br><b>10,036</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/vinta/awesome-python">awesome-python</a> ★ 343k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/audreyt"><img src="https://avatars.githubusercontent.com/u/20723?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/audreyt">audreyt</a></b><br><sub>唐鳳</sub> | **9,019** | 916 | <a href="https://github.com/audreyt/ethercalc">ethercalc</a><br><sub>★ 3.1k</sub> | <a href="https://github.com/g0v">g0v</a> |
 | 5 | <a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/appleboy">appleboy</a></b><br><sub>Bo-Yi&nbsp;Wu</sub> | **7,594** | 915 | <a href="https://github.com/appleboy/gorush">gorush</a><br><sub>★ 8.8k</sub> | Mediatek<br><sub>Hsinchu</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/yorukot"><img src="https://avatars.githubusercontent.com/u/107802416?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yorukot">yorukot</a></b><br><sub>Yorukot</sub> | **718** | 887 | <a href="https://github.com/yorukot/superfile">superfile</a><br><sub>★ 24k</sub> | <a href="https://github.com/sitcon-tw">sitcon-tw</a> |
 | 52 | <a href="https://github.com/pan93412"><img src="https://avatars.githubusercontent.com/u/28441561?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/pan93412">pan93412</a></b><br><sub>Yi-Jyun&nbsp;Pan</sub> | **712** | 886 | <a href="https://github.com/pan93412/yolo-rs">yolo-rs</a><br><sub>★ 96</sub> | <a href="https://github.com/zeabur">zeabur</a> |

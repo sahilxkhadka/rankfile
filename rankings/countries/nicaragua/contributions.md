@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/fn-cafeina"><img src="https://avatars.githubusercontent.com/u/201848984?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/fn-cafeina">fn-cafeina</a></b><br><sub>Jasmir&nbsp;Medina</sub><br><br><b>2,412</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/fn-cafeina/pi-bareplan">pi-bareplan</a> ★ 7</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Crdzbird"><img src="https://avatars.githubusercontent.com/u/7727498?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Crdzbird">Crdzbird</a></b><br><sub>Luis&nbsp;Cardoza&nbsp;Bird</sub> | **2,290** | 2,496 | <a href="https://github.com/Crdzbird/floaty_chathead">floaty&#95;chathead</a><br><sub>★ 139</sub> | DEVotion<br><sub>Managua</sub> |
 | 5 | <a href="https://github.com/Xch4rt"><img src="https://avatars.githubusercontent.com/u/35347784?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Xch4rt">Xch4rt</a></b><br><sub>Pablo&nbsp;Gutiérrez</sub> | **2,199** | 2,728 | <a href="https://github.com/Xch4rt/my-cross">my-cross</a><br><sub>★ 2</sub> | <sub>Managua</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/rjamador"><img src="https://avatars.githubusercontent.com/u/83928147?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rjamador">rjamador</a></b><br><sub>Roberto&nbsp;Amador</sub> | **215** | 3,749 | <a href="https://github.com/rjamador/GymCheck">GymCheck</a><br><sub>★ 7</sub> |  |
 | 52 | <a href="https://github.com/berroteran"><img src="https://avatars.githubusercontent.com/u/5240404?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/berroteran">berroteran</a></b><br><sub>Omar&nbsp;Berroterán&nbsp;Silva</sub> | **199** | 2,584 | <a href="https://github.com/berroteran/GraphQL-Java-SpringBoot-DEMO">GraphQL-Java-Spri…</a><br><sub>★ 3</sub> | FreeLancer<br><sub>Managua</sub> |

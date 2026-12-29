@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/judeotine"><img src="https://avatars.githubusercontent.com/u/75664161?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/judeotine">judeotine</a></b><br><sub>Judeotine</sub><br><br><b>923</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/judeotine/EnvGuard">EnvGuard</a> ★ 7</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/CryceTruly"><img src="https://avatars.githubusercontent.com/u/20795487?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/CryceTruly">CryceTruly</a></b><br><sub>cryce&nbsp;truly</sub> | **757** | 571 | <a href="https://github.com/CryceTruly/incomeexpensesapi">incomeexpensesapi</a><br><sub>★ 342</sub> | Reputable Tech Company<br><sub>Kampala</sub> |
 | 5 | <a href="https://github.com/jod35"><img src="https://avatars.githubusercontent.com/u/47812529?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jod35">jod35</a></b><br><sub>Jonathan&nbsp;Ssali&nbsp;Kiggundu</sub> | **738** | 695 | <a href="https://github.com/jod35/fastapi-beyond-CRUD">fastapi-beyond-CR…</a><br><sub>★ 484</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/durandlucxn"><img src="https://avatars.githubusercontent.com/u/325112300?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/durandlucxn">durandlucxn</a></b><br><sub>Samuel&nbsp;K.</sub> | **118** | 317 | <a href="https://github.com/durandlucxn/EchoApex">EchoApex</a><br><sub>★ 6</sub> | MTN Uganda<br><sub>Kampala</sub> |
 | 52 | <a href="https://github.com/Cathella"><img src="https://avatars.githubusercontent.com/u/4247740?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Cathella">Cathella</a></b><br><sub>Nakitto&nbsp;Catherine</sub> | **117** | 369 | <a href="https://github.com/Cathella/BooksApp">BooksApp</a><br><sub>★ 5</sub> |  |

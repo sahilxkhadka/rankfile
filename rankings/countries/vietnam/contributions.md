@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/datlechin"><img src="https://avatars.githubusercontent.com/u/56961917?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/datlechin">datlechin</a></b><br><sub>Ngô&nbsp;Quốc&nbsp;Đạt</sub><br><br><b>41,908</b><br><sub>public contributions</sub><br><br><sub><a href="https://github.com/TableProApp">TableProApp</a> · Ho Chi Minh</sub><br><sub><a href="https://github.com/datlechin/filament-menu-builder">filament-menu-bui…</a> ★ 146</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/bigdargon"><img src="https://avatars.githubusercontent.com/u/10969626?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bigdargon">bigdargon</a></b><br><sub>BigDargon</sub> | **29,322** | 0 | <a href="https://github.com/bigdargon/hostsVN">hostsVN</a><br><sub>★ 612</sub> |  |
 | 5 | <a href="https://github.com/mrgoonie"><img src="https://avatars.githubusercontent.com/u/6857382?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mrgoonie">mrgoonie</a></b><br><sub>Duy&nbsp;&#47;zuey&#47;</sub> | **16,521** | 21,720 | <a href="https://github.com/mrgoonie/claudekit-skills">claudekit-skills</a><br><sub>★ 2.3k</sub> | <a href="https://github.com/bestagentkits">bestagentkits</a> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/tuantutanghuynh"><img src="https://avatars.githubusercontent.com/u/216161041?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tuantutanghuynh">tuantutanghuynh</a></b><br><sub>Tăng&nbsp;Huỳnh&nbsp;Tuấn&nbsp;Tú</sub> | **1,051** | 860 | <a href="https://github.com/tuantutanghuynh/Ebook">Ebook</a><br><sub>★ 3</sub> | <sub>Ho Chi Minh</sub> |
 | 52 | <a href="https://github.com/anhtuank7c"><img src="https://avatars.githubusercontent.com/u/3163410?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/anhtuank7c">anhtuank7c</a></b><br><sub>Tuan&nbsp;Nguyen</sub> | **1,028** | 9,324 | <a href="https://github.com/anhtuank7c/react-native-search-box">react-native-sear…</a><br><sub>★ 472</sub> | HQ Groups<br><sub>Hanoi</sub> |

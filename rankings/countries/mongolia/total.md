@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/tortuvshin"><img src="https://avatars.githubusercontent.com/u/9257227?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/tortuvshin">tortuvshin</a></b><br><sub>Turtuvshin&nbsp;Byambaa</sub><br><br><b>20,601</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/tortuvshin/open-apps">open-apps</a> ★ 4.5k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ganbold"><img src="https://avatars.githubusercontent.com/u/704230?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ganbold">ganbold</a></b><br><sub>Ganbold</sub> | **19,237** | 1 |  | Zochil Technology<br><sub>Ulaanbaatar</sub> |
 | 5 | <a href="https://github.com/dolgoonnn"><img src="https://avatars.githubusercontent.com/u/83904398?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dolgoonnn">dolgoonnn</a></b><br><sub>Dolgoon</sub> | **16,800** | 517 | <a href="https://github.com/dolgoonnn/cos">cos</a><br><sub>★ 1</sub> | Numad Labs<br><sub>Ulaanbaatar</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/BeBecpp"><img src="https://avatars.githubusercontent.com/u/190845853?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BeBecpp">BeBecpp</a></b><br><sub>Nero</sub> | **1,489** | 1,383 | <a href="https://github.com/BeBecpp/ZeroDay_CtfPlatform">ZeroDay&#95;CtfPlatfo…</a><br><sub>★ 2</sub> | ZEVQORA |
 | 52 | <a href="https://github.com/Merkzadok"><img src="https://avatars.githubusercontent.com/u/209979010?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Merkzadok">Merkzadok</a></b><br><sub>MerkZadok</sub> | **1,488** | 11 | <a href="https://github.com/Merkzadok/greenery-to-do-list">greenery-to-do-li…</a><br><sub>★ 2</sub> | ECM Billing Center |

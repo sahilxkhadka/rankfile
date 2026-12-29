@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/JahanzaibTayyab"><img src="https://avatars.githubusercontent.com/u/48027944?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/JahanzaibTayyab">JahanzaibTayyab</a></b><br><sub>Jahanzaib&nbsp;Tayyab</sub><br><br><b>12,479</b><br><sub>contributions</sub><br><br><sub>Lahore</sub><br><sub><a href="https://github.com/JahanzaibTayyab/JahanzaibTayyab">JahanzaibTayyab</a> ★ 37</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/waleedcodes"><img src="https://avatars.githubusercontent.com/u/110061477?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/waleedcodes">waleedcodes</a></b><br><sub>Waleed&nbsp;Ishfaq</sub> | **10,506** | 2,779 | <a href="https://github.com/waleedcodes/React_Full_Setup">React&#95;Full&#95;Setup</a><br><sub>★ 35</sub> | <a href="https://github.com/waleed-codes">waleed-codes</a><br><sub>Abbottabad</sub> |
 | 5 | <a href="https://github.com/mashhoodr"><img src="https://avatars.githubusercontent.com/u/890800?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mashhoodr">mashhoodr</a></b><br><sub>Mashhood&nbsp;Rastgar</sub> | **9,557** | 1,393 | <a href="https://github.com/mashhoodr/angular2-multicomponent-form">angular2-multicom…</a><br><sub>★ 15</sub> | <a href="https://github.com/Orenda-Project">Orenda-Project</a><br><sub>Karachi</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/evildevill"><img src="https://avatars.githubusercontent.com/u/66058079?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/evildevill">evildevill</a></b><br><sub>Waseem&nbsp;Akram</sub> | **1,927** | 436 | <a href="https://github.com/evildevill/instahack">instahack</a><br><sub>★ 2k</sub> | Researcher, Pentest, Dev |
 | 52 | <a href="https://github.com/abdulrdeveloper"><img src="https://avatars.githubusercontent.com/u/228225682?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/abdulrdeveloper">abdulrdeveloper</a></b><br><sub>Abdul&nbsp;Rahman</sub> | **1,912** | 1,265 | <a href="https://github.com/abdulrdeveloper/abdulrdeveloper">abdulrdeveloper</a><br><sub>★ 26</sub> | abdulrdeveloper |

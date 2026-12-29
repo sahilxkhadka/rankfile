@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/ElenaRevicheva"><img src="https://avatars.githubusercontent.com/u/112330081?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/ElenaRevicheva">ElenaRevicheva</a></b><br><sub>Elena</sub><br><br><b>7,593</b><br><sub>public contributions</sub><br><br><sub>AIdeazz start-up</sub><br><sub><a href="https://github.com/ElenaRevicheva/AIPA_AITCF">AIPA&#95;AITCF</a> ★ 3</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/reiern70"><img src="https://avatars.githubusercontent.com/u/462655?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/reiern70">reiern70</a></b><br><sub>Ernesto&nbsp;Reinaldo&nbsp;Barrei…</sub> | **6,078** | 93 | <a href="https://github.com/reiern70/antilia-bits">antilia-bits</a><br><sub>★ 18</sub> | Self employed |
 | 5 | <a href="https://github.com/quantumquirkxyz"><img src="https://avatars.githubusercontent.com/u/124087234?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/quantumquirkxyz">quantumquirkxyz</a></b><br><sub>Jhuomar&nbsp;Boskoll&nbsp;Quintero</sub> | **5,734** | 3,398 |  | <a href="https://github.com/InitiumLab">InitiumLab</a> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/antoine-berger"><img src="https://avatars.githubusercontent.com/u/64917674?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/antoine-berger">antoine-berger</a></b><br><sub>Antoine&nbsp;Berger</sub> | **247** | 4,287 | <a href="https://github.com/antoine-berger/AutoLogger">AutoLogger</a><br><sub>★ 3</sub> | <a href="https://github.com/trackit">trackit</a> |
 | 52 | <a href="https://github.com/Iardo"><img src="https://avatars.githubusercontent.com/u/6209460?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Iardo">Iardo</a></b><br><sub>Ivan&nbsp;Ramos</sub> | **242** | 182 | <a href="https://github.com/Iardo/iardo">iardo</a><br><sub>★ 1</sub> |  |

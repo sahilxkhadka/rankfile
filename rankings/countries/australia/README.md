@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/davecheney"><img src="https://avatars.githubusercontent.com/u/7171?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/davecheney">davecheney</a></b><br><sub>Dave&nbsp;Cheney</sub><br><br><b>927</b><br><sub>points</sub><br><br><sub>GitHub · Sydney</sub><br><sub><a href="https://github.com/davecheney/httpstat">httpstat</a> ★ 7.2k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/SimonCropp"><img src="https://avatars.githubusercontent.com/u/122666?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SimonCropp">SimonCropp</a></b><br><sub>Simon&nbsp;Cropp</sub> | **926** | 36,725 | <a href="https://github.com/SimonCropp/Delta">Delta</a><br><sub>★ 1.5k</sub> | <sub>Canberra</sub> |
 | 5 | <a href="https://github.com/jxom"><img src="https://avatars.githubusercontent.com/u/7336481?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jxom">jxom</a></b> | **922** | 10,702 | <a href="https://github.com/jxom/awesome-react-headless-components">awesome-react-hea…</a><br><sub>★ 1.1k</sub> | <sub>Melbourne</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/jborean93"><img src="https://avatars.githubusercontent.com/u/8462645?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jborean93">jborean93</a></b><br><sub>Jordan&nbsp;Borean</sub> | **791** | 1,592 | <a href="https://github.com/jborean93/smbprotocol">smbprotocol</a><br><sub>★ 402</sub> |  |
 | 52 | <a href="https://github.com/boyter"><img src="https://avatars.githubusercontent.com/u/612151?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/boyter">boyter</a></b><br><sub>Ben&nbsp;Boyter</sub> | **780** | 882 | <a href="https://github.com/boyter/scc">scc</a><br><sub>★ 9k</sub> | <sub>Sydney</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/iann0036"><img src="https://avatars.githubusercontent.com/u/4401744?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/iann0036">iann0036</a></b><br><sub>Ian&nbsp;Mckay</sub> | **660** | 115 | <a href="https://github.com/iann0036/iamlive">iamlive</a><br><sub>★ 3.4k</sub> | <a href="https://github.com/KablamoOSS">KablamoOSS</a><br><sub>Sydney</sub> |
 | 102 | <a href="https://github.com/insin"><img src="https://avatars.githubusercontent.com/u/226692?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/insin">insin</a></b><br><sub>Jonny&nbsp;Buchanan</sub> | **656** | 737 | <a href="https://github.com/insin/nwb">nwb</a><br><sub>★ 5.5k</sub> | So It Is Solutions<br><sub>Brisbane</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="178" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>24%</sub> | 58 | <a href="https://github.com/rvagg"><img align="center" src="https://avatars.githubusercontent.com/u/495647?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rvagg">rvagg</a> | <a href="https://github.com/rstacruz"><img align="center" src="https://avatars.githubusercontent.com/u/74385?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rstacruz">rstacruz</a> | <a href="https://github.com/thomasdavis"><img align="center" src="https://avatars.githubusercontent.com/u/416209?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/thomasdavis">thomasdavis</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>18%</sub> | 44 | <a href="https://github.com/mnot"><img align="center" src="https://avatars.githubusercontent.com/u/74384?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mnot">mnot</a> | <a href="https://github.com/GrahamDumpleton"><img align="center" src="https://avatars.githubusercontent.com/u/507637?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/GrahamDumpleton">GrahamDumpleton</a> | <a href="https://github.com/mithro"><img align="center" src="https://avatars.githubusercontent.com/u/21212?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mithro">mithro</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="274" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Sydney | 75 | <a href="https://github.com/davecheney"><img align="center" src="https://avatars.githubusercontent.com/u/7171?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/davecheney">davecheney</a> | <a href="https://github.com/alecthomas"><img align="center" src="https://avatars.githubusercontent.com/u/41767?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/alecthomas">alecthomas</a> | <a href="https://github.com/aaronpowell"><img align="center" src="https://avatars.githubusercontent.com/u/434140?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/aaronpowell">aaronpowell</a> |
 | Melbourne | 61 | <a href="https://github.com/jxom"><img align="center" src="https://avatars.githubusercontent.com/u/7336481?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jxom">jxom</a> | <a href="https://github.com/rstacruz"><img align="center" src="https://avatars.githubusercontent.com/u/74385?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rstacruz">rstacruz</a> | <a href="https://github.com/mnot"><img align="center" src="https://avatars.githubusercontent.com/u/74384?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mnot">mnot</a> |
@@ -308,7 +308,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="302" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/merill"><img align="center" src="https://avatars.githubusercontent.com/u/1288081?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/merill">merill</a><br><sub>365+ days</sub> | <a href="https://github.com/tysoncung"><img align="center" src="https://avatars.githubusercontent.com/u/45380903?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/tysoncung">tysoncung</a><br><sub>365+ days</sub> | <a href="https://github.com/hugomd"><img align="center" src="https://avatars.githubusercontent.com/u/1646536?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hugomd">hugomd</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/alexdolbun"><img align="center" src="https://avatars.githubusercontent.com/u/21699701?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/alexdolbun">alexdolbun</a><br><sub>+478%</sub> | <a href="https://github.com/domesticmouse"><img align="center" src="https://avatars.githubusercontent.com/u/30503?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/domesticmouse">domesticmouse</a><br><sub>+409%</sub> | <a href="https://github.com/kivikakk"><img align="center" src="https://avatars.githubusercontent.com/u/1915?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kivikakk">kivikakk</a><br><sub>+398%</sub> |

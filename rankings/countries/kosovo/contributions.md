@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/gezibash"><img src="https://avatars.githubusercontent.com/u/14827660?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/gezibash">gezibash</a></b><br><sub>Gezim&nbsp;Basha</sub><br><br><b>1,229</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/gezibash/ghostty-ambient">ghostty-ambient</a> ★ 20</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/shkumbinhasani"><img src="https://avatars.githubusercontent.com/u/34962865?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/shkumbinhasani">shkumbinhasani</a></b><br><sub>Shkumbin&nbsp;Hasani</sub> | **833** | 6,733 | <a href="https://github.com/shkumbinhasani/ts-try-catch">ts-try-catch</a><br><sub>★ 8</sub> | <sub>Kosove</sub> |
 | 5 | <a href="https://github.com/Leart2003"><img src="https://avatars.githubusercontent.com/u/113311081?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Leart2003">Leart2003</a></b><br><sub>Leart&nbsp;Maloku</sub> | **783** | 117 | <a href="https://github.com/Leart2003/ProductManagementSystem">ProductManagement…</a><br><sub>★ 1</sub> |  |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/arditbe"><img src="https://avatars.githubusercontent.com/u/88629825?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/arditbe">arditbe</a></b><br><sub>ardit</sub> | **73** | 8,262 | <a href="https://github.com/arditbe/UltronAI">UltronAI</a><br><sub>★ 52</sub> | CTO at Amaro Than Platf… |
 | 52 | <a href="https://github.com/diellidemjaha"><img src="https://avatars.githubusercontent.com/u/26672663?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/diellidemjaha">diellidemjaha</a></b><br><sub>Dielli&nbsp;Demjaha</sub> | **72** | 53 |  | Scantech Group L.L.C<br><sub>Prishtina</sub> |

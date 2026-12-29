@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Amartuvshins0404"><img src="https://avatars.githubusercontent.com/u/65982680?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Amartuvshins0404">Amartuvshins0404</a></b><br><sub>Amartuvshin&nbsp;Surenjav</sub><br><br><b>729</b><br><sub>points</sub><br><br><sub>erxes · Ulaanbaatar</sub><br><sub><a href="https://github.com/Amartuvshins0404/clean-code-skills">clean-code-skills</a> ★ 3</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/darjss"><img src="https://avatars.githubusercontent.com/u/130821636?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/darjss">darjss</a></b><br><sub>Aviddaram</sub> | **727** | 5,376 | <a href="https://github.com/darjss/herdr-orchestrate">herdr-orchestrate</a><br><sub>★ 7</sub> | <sub>Ulaanbaatar</sub> |
 | 5 | <a href="https://github.com/sadespresso"><img src="https://avatars.githubusercontent.com/u/51638223?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sadespresso">sadespresso</a></b><br><sub>Батмэнд&nbsp;Ганбаатар</sub> | **702** | 1,210 | <a href="https://github.com/sadespresso/moment_dart">moment&#95;dart</a><br><sub>★ 21</sub> | <a href="https://github.com/gege-mn">gege-mn</a><br><sub>Ulaanbaatar</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ochko"><img src="https://avatars.githubusercontent.com/u/17640?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ochko">ochko</a></b><br><sub>Ochko</sub> | **440** | 19 | <a href="https://github.com/ochko/markdoc">markdoc</a><br><sub>★ 59</sub> | <sub>Ulaanbaatar</sub> |
 | 52 | <a href="https://github.com/je3f0o"><img src="https://avatars.githubusercontent.com/u/1854769?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/je3f0o">je3f0o</a></b><br><sub>Батхишиг</sub> | **431** | 60 | <a href="https://github.com/je3f0o/42_piscine">42&#95;piscine</a><br><sub>★ 7</sub> | LongBinaryCity |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/telmen87"><img src="https://avatars.githubusercontent.com/u/141427441?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/telmen87">telmen87</a></b><br><sub>Telmen&nbsp;Enkhtuvshin</sub> | **258** | 71 | <a href="https://github.com/telmen87/dbst-sql-tool">dbst-sql-tool</a><br><sub>★ 1</sub> | Rio Tinto<br><sub>Ulaanbaatar</sub> |
 | 102 | <a href="https://github.com/Buyantogtokh"><img src="https://avatars.githubusercontent.com/u/5917302?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Buyantogtokh">Buyantogtokh</a></b> | **251** | 0 |  |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>24%</sub> | 53 | <a href="https://github.com/tortuvshin"><img align="center" src="https://avatars.githubusercontent.com/u/9257227?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/tortuvshin">tortuvshin</a> | <a href="https://github.com/danny-oko"><img align="center" src="https://avatars.githubusercontent.com/u/123633815?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/danny-oko">danny-oko</a> | <a href="https://github.com/Amartuvshins0404"><img align="center" src="https://avatars.githubusercontent.com/u/65982680?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Amartuvshins0404">Amartuvshins0404</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>23%</sub> | 51 | <a href="https://github.com/JinreP"><img align="center" src="https://avatars.githubusercontent.com/u/222339116?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/JinreP">JinreP</a> | <a href="https://github.com/enkhee-Osiris"><img align="center" src="https://avatars.githubusercontent.com/u/14227502?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/enkhee-Osiris">enkhee-Osiris</a> | <a href="https://github.com/blgn94"><img align="center" src="https://avatars.githubusercontent.com/u/63008494?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/blgn94">blgn94</a> |
@@ -297,13 +297,13 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="222" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Ulaanbaatar | 168 | <a href="https://github.com/danny-oko"><img align="center" src="https://avatars.githubusercontent.com/u/123633815?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/danny-oko">danny-oko</a> | <a href="https://github.com/Amartuvshins0404"><img align="center" src="https://avatars.githubusercontent.com/u/65982680?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Amartuvshins0404">Amartuvshins0404</a> | <a href="https://github.com/darjss"><img align="center" src="https://avatars.githubusercontent.com/u/130821636?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/darjss">darjss</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="279" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/themuuln"><img align="center" src="https://avatars.githubusercontent.com/u/75017829?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/themuuln">themuuln</a><br><sub>365+ days</sub> | <a href="https://github.com/ByamB4"><img align="center" src="https://avatars.githubusercontent.com/u/43212232?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ByamB4">ByamB4</a><br><sub>365+ days</sub> | <a href="https://github.com/thedashpuntsag"><img align="center" src="https://avatars.githubusercontent.com/u/86338872?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/thedashpuntsag">thedashpuntsag</a><br><sub>338 days</sub> |
 | **Rising fastest** | <a href="https://github.com/barsboldb"><img align="center" src="https://avatars.githubusercontent.com/u/113093171?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/barsboldb">barsboldb</a><br><sub>+335%</sub> | <a href="https://github.com/xicko"><img align="center" src="https://avatars.githubusercontent.com/u/62279827?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/xicko">xicko</a><br><sub>+318%</sub> | <a href="https://github.com/shinebayar-g"><img align="center" src="https://avatars.githubusercontent.com/u/3091558?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/shinebayar-g">shinebayar-g</a><br><sub>+271%</sub> |

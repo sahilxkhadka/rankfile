@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/devmsh"><img src="https://avatars.githubusercontent.com/u/9499808?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/devmsh">devmsh</a></b><br><sub>Mohammed&nbsp;S&nbsp;Shurrab</sub><br><br><b>33,678</b><br><sub>contributions</sub><br><br><sub>One Studio · Riyadh</sub><br><sub><a href="https://github.com/devmsh/playground">playground</a> ★ 26</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/sajjadjaved01"><img src="https://avatars.githubusercontent.com/u/10374846?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sajjadjaved01">sajjadjaved01</a></b><br><sub>Sajjad&nbsp;Javed</sub> | **25,608** | 16 | <a href="https://github.com/sajjadjaved01/iptv">iptv</a><br><sub>★ 200</sub> | Marllow<br><sub>Jeddah</sub> |
 | 5 | <a href="https://github.com/mo9a7i"><img src="https://avatars.githubusercontent.com/u/1753262?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mo9a7i">mo9a7i</a></b><br><sub>Mohannad&nbsp;Faihan&nbsp;Otaibi</sub> | **21,258** | 21,252 | <a href="https://github.com/mo9a7i/github_stats">github&#95;stats</a><br><sub>★ 8</sub> | <a href="https://github.com/6degrees">6degrees</a> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/AhmedRaafat14"><img src="https://avatars.githubusercontent.com/u/9382867?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AhmedRaafat14">AhmedRaafat14</a></b><br><sub>Ahmad&nbsp;Ra'fat</sub> | **2,453** | 12 | <a href="https://github.com/AhmedRaafat14/Leetcode-problems">Leetcode-problems</a><br><sub>★ 12</sub> | <a href="https://github.com/Bexprt">Bexprt</a><br><sub>Riyadh</sub> |
 | 52 | <a href="https://github.com/Ali-Hassan-Ali"><img src="https://avatars.githubusercontent.com/u/69222334?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Ali-Hassan-Ali">Ali-Hassan-Ali</a></b><br><sub>Ali&nbsp;Hassan&nbsp;Ali</sub> | **2,392** | 76 | <a href="https://github.com/Ali-Hassan-Ali/Project-Laravel-Red-Line">Project-Laravel-R…</a><br><sub>★ 7</sub> | 0D00B0T<br><sub>Riyadh</sub> |

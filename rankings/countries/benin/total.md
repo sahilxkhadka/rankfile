@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Ronaldo-F-dev"><img src="https://avatars.githubusercontent.com/u/92430393?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Ronaldo-F-dev">Ronaldo-F-dev</a></b><br><sub>Ronaldo&nbsp;Awademe</sub><br><br><b>12,342</b><br><sub>contributions</sub><br><br><sub>ronaldodev</sub><br><sub><a href="https://github.com/Ronaldo-F-dev/whatsapp_bottom_bar">whatsapp&#95;bottom&#95;b…</a> ★ 3</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ludndev"><img src="https://avatars.githubusercontent.com/u/54596310?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ludndev">ludndev</a></b><br><sub>Judicaël&nbsp;AHYI</sub> | **11,819** | 221 | <a href="https://github.com/ludndev/tool-backup-emails">tool-backup-emails</a><br><sub>★ 12</sub> | <sub>Cotonou</sub> |
 | 5 | <a href="https://github.com/1i0ne1"><img src="https://avatars.githubusercontent.com/u/71542962?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/1i0ne1">1i0ne1</a></b><br><sub>Lionel&nbsp;SISSO</sub> | **9,222** | 1,472 | <a href="https://github.com/1i0ne1/1i0ne1">1i0ne1</a><br><sub>★ 12</sub> | NSIA ASSURANCE BENIN<br><sub>Cotonou</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/dereck22dev"><img src="https://avatars.githubusercontent.com/u/75257014?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dereck22dev">dereck22dev</a></b><br><sub>amour&nbsp;dahou</sub> | **1,925** | 7 |  |  |
 | 52 | <a href="https://github.com/Souraka229"><img src="https://avatars.githubusercontent.com/u/194852106?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Souraka229">Souraka229</a></b><br><sub>Souraka&nbsp;HAMIDA</sub> | **1,899** | 254 | <a href="https://github.com/Souraka229/-founders-kit-fr">-founders-kit-fr</a><br><sub>★ 7</sub> | Restafy<br><sub>Cotonou</sub> |

@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/marcelo-earth"><img src="https://avatars.githubusercontent.com/u/47821093?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/marcelo-earth">marcelo-earth</a></b><br><sub>Marcelo</sub><br><br><b>18,235</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/marcelo-earth/generative-manim">generative-manim</a> ★ 955</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/sotopro"><img src="https://avatars.githubusercontent.com/u/18444597?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sotopro">sotopro</a></b><br><sub>Daniel&nbsp;Soto</sub> | **17,222** | 99 | <a href="https://github.com/sotopro/newtaskapp">newtaskapp</a><br><sub>★ 10</sub> | <sub>Lima</sub> |
 | 5 | <a href="https://github.com/jaspermayone"><img src="https://avatars.githubusercontent.com/u/65788728?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jaspermayone">jaspermayone</a></b><br><sub>Jasper&nbsp;Mayone</sub> | **15,971** | 3,750 | <a href="https://github.com/jaspermayone/obsidian-ai-tagger">obsidian-ai-tagger</a><br><sub>★ 13</sub> |  |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/joedayz"><img src="https://avatars.githubusercontent.com/u/1118135?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/joedayz">joedayz</a></b><br><sub>José&nbsp;Díaz</sub> | **2,047** | 1,155 | <a href="https://github.com/joedayz/spring-boot-samples">spring-boot-sampl…</a><br><sub>★ 48</sub> | JOEDAYZ |
 | 52 | <a href="https://github.com/aragonc"><img src="https://avatars.githubusercontent.com/u/2940509?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/aragonc">aragonc</a></b><br><sub>Alex&nbsp;Aragon&nbsp;Calixto</sub> | **1,973** | 29 | <a href="https://github.com/aragonc/sistemadeportivo">sistemadeportivo</a><br><sub>★ 1</sub> | <a href="https://github.com/tunqui-pe">tunqui-pe</a><br><sub>Lima</sub> |

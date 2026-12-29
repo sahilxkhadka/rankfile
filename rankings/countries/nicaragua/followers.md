@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Aleejandro26"><img src="https://avatars.githubusercontent.com/u/108318535?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Aleejandro26">Aleejandro26</a></b><br><sub>Aleejandro&nbsp;Lagu.</sub><br><br><b>184</b><br><sub>followers</sub><br><br><sub>Qor Dev · &#91;Rivas</sub><br><sub><a href="https://github.com/Aleejandro26/Calculadora">Calculadora</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/roninJosue"><img src="https://avatars.githubusercontent.com/u/13126579?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/roninJosue">roninJosue</a></b><br><sub>Reynaldo&nbsp;Josué&nbsp;Cano&nbsp;Bár…</sub> | **160** | 181 | <a href="https://github.com/roninJosue/natours">natours</a><br><sub>★ 2</sub> |  |
 | 5 | <a href="https://github.com/14BryanEspinoza"><img src="https://avatars.githubusercontent.com/u/252781788?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/14BryanEspinoza">14BryanEspinoza</a></b><br><sub>Bryan&nbsp;Espinoza</sub> | **152** | 520 | <a href="https://github.com/14BryanEspinoza/fake-store">fake-store</a><br><sub>★ 1</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ruckonic"><img src="https://avatars.githubusercontent.com/u/38381517?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ruckonic">ruckonic</a></b><br><sub>Rene&nbsp;Corrales</sub> | **38** | 324 | <a href="https://github.com/ruckonic/so-bash">so-bash</a><br><sub>★ 2</sub> | <sub>Chinandega</sub> |
 | 52 | <a href="https://github.com/J-Soma"><img src="https://avatars.githubusercontent.com/u/31905398?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/J-Soma">J-Soma</a></b><br><sub>Jeffrey&nbsp;Somarriba</sub> | **38** | 141 | <a href="https://github.com/J-Soma/cs50w-repositorio-de-contenido">cs50w-repositorio…</a><br><sub>★ 12</sub> | <sub>Managua</sub> |

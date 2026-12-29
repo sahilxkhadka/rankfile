@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Kakaymi10"><img src="https://avatars.githubusercontent.com/u/109428479?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Kakaymi10">Kakaymi10</a></b><br><sub>Moussa</sub><br><br><b>57</b><br><sub>followers</sub><br><br><sub>NDjamena</sub><br><sub><a href="https://github.com/Kakaymi10/CampusConnect">CampusConnect</a> ★ 5</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/adoumouangnamouemmanuel"><img src="https://avatars.githubusercontent.com/u/125479958?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/adoumouangnamouemmanuel">adoumouangnamouemmanuel</a></b><br><sub>Emmanuel&nbsp;Adoum</sub> | **28** | 527 | <a href="https://github.com/adoumouangnamouemmanuel/alx-system_engineering-devops">alx-system&#95;engine…</a><br><sub>★ 5</sub> | Ashesi University |
 | 5 | <a href="https://github.com/oumar90"><img src="https://avatars.githubusercontent.com/u/27638731?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/oumar90">oumar90</a></b><br><sub>DJIME&nbsp;OUMAR&nbsp;RATOU</sub> | **16** | 100 | <a href="https://github.com/oumar90/ProjetShell">ProjetShell</a><br><sub>★ 2</sub> | OUDJIRA TECH<br><sub>MOUNDOU</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Mbaigo"><img src="https://avatars.githubusercontent.com/u/16645019?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Mbaigo">Mbaigo</a></b><br><sub>Evrard</sub> | **3** | 219 | <a href="https://github.com/Mbaigo/Mbaigo">Mbaigo</a><br><sub>★ 1</sub> | THTC<br><sub>N'Djamena</sub> |
 | 52 | <a href="https://github.com/TomkerDev"><img src="https://avatars.githubusercontent.com/u/168757921?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/TomkerDev">TomkerDev</a></b><br><sub>TOMTE&nbsp;Hassane</sub> | **3** | 213 | <a href="https://github.com/TomkerDev/Parcours-Master-1-informatique-FSEA-">Parcours-Master-1…</a><br><sub>★ 1</sub> | DemarcheursIT<br><sub>Ndjamena</sub> |

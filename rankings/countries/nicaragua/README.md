@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/CrisLottz">CrisLottz</a></b><br><sub>Cris&nbsp;Lottz</sub><br><br><b>730</b><br><sub>points</sub><br><br><sub>StrivexLabs</sub><br><sub><a href="https://github.com/CrisLottz/workforce-management">workforce-managem…</a> ★ 15</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/victorstein"><img src="https://avatars.githubusercontent.com/u/11080740?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/victorstein">victorstein</a></b><br><sub>Alfonso&nbsp;Emilio&nbsp;Gomez&nbsp;Se…</sub> | **725** | 1,256 | <a href="https://github.com/victorstein/claude-code-usage-statusline">claude-code-usage…</a><br><sub>★ 3</sub> | CleverTech |
 | 5 | <a href="https://github.com/Steven-Mendez"><img src="https://avatars.githubusercontent.com/u/59342976?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Steven-Mendez">Steven-Mendez</a></b><br><sub>Steven&nbsp;Mendez</sub> | **704** | 2,050 | <a href="https://github.com/Steven-Mendez/DameRide">DameRide</a><br><sub>★ 1</sub> | <sub>Managua</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/MiguelHG2351"><img src="https://avatars.githubusercontent.com/u/60478285?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MiguelHG2351">MiguelHG2351</a></b><br><sub>Miguel&nbsp;Hernández&nbsp;Gaitan</sub> | **441** | 15 | <a href="https://github.com/MiguelHG2351/Manage-Pages-landing-master">Manage-Pages-land…</a><br><sub>★ 3</sub> | Netforemost<br><sub>Managua</sub> |
 | 52 | <a href="https://github.com/ferjovel06"><img src="https://avatars.githubusercontent.com/u/98281066?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ferjovel06">ferjovel06</a></b><br><sub>Fernanda&nbsp;Jovel</sub> | **439** | 479 | <a href="https://github.com/ferjovel06/Challenge-Oracle-Decoder">Challenge-Oracle-…</a><br><sub>★ 3</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/CarlosDuarte17"><img src="https://avatars.githubusercontent.com/u/63825298?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/CarlosDuarte17">CarlosDuarte17</a></b><br><sub>Carlos&nbsp;Duarte</sub> | **316** | 0 | <a href="https://github.com/CarlosDuarte17/ndt-livewire-app">ndt-livewire-app</a><br><sub>★ 1</sub> |  |
 | 102 | <a href="https://github.com/Luichix"><img src="https://avatars.githubusercontent.com/u/73667747?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Luichix">Luichix</a></b> | **310** | 21 | <a href="https://github.com/Luichix/finance-manager">finance-manager</a><br><sub>★ 1</sub> | My Free Time |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="179" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>21%</sub> | 52 | <a href="https://github.com/victorstein"><img align="center" src="https://avatars.githubusercontent.com/u/11080740?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/victorstein">victorstein</a> | <a href="https://github.com/Steven-Mendez"><img align="center" src="https://avatars.githubusercontent.com/u/59342976?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Steven-Mendez">Steven-Mendez</a> | <a href="https://github.com/Void-CA"><img align="center" src="https://avatars.githubusercontent.com/u/144168391?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Void-CA">Void-CA</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>20%</sub> | 49 | <a href="https://github.com/williamjmorenor"><img align="center" src="https://avatars.githubusercontent.com/u/3522386?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/williamjmorenor">williamjmorenor</a> | <a href="https://github.com/paulomcnally"><img align="center" src="https://avatars.githubusercontent.com/u/181533?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/paulomcnally">paulomcnally</a> | <a href="https://github.com/oscarMolina1523"><img align="center" src="https://avatars.githubusercontent.com/u/147948173?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/oscarMolina1523">oscarMolina1523</a> |
@@ -297,13 +297,13 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="236" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Managua | 100 | <a href="https://github.com/williamjmorenor"><img align="center" src="https://avatars.githubusercontent.com/u/3522386?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/williamjmorenor">williamjmorenor</a> | <a href="https://github.com/Steven-Mendez"><img align="center" src="https://avatars.githubusercontent.com/u/59342976?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Steven-Mendez">Steven-Mendez</a> | <a href="https://github.com/Xch4rt"><img align="center" src="https://avatars.githubusercontent.com/u/35347784?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Xch4rt">Xch4rt</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="324" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/CrisLottz"><img align="center" src="https://avatars.githubusercontent.com/u/106290528?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/CrisLottz">CrisLottz</a><br><sub>71 days</sub> | <a href="https://github.com/uxvcharlie"><img align="center" src="https://avatars.githubusercontent.com/u/211022677?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/uxvcharlie">uxvcharlie</a><br><sub>56 days</sub> | <a href="https://github.com/BruceLampson"><img align="center" src="https://avatars.githubusercontent.com/u/4557356?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/BruceLampson">BruceLampson</a><br><sub>53 days</sub> |
 | **Rising fastest** | <a href="https://github.com/uxvcharlie"><img align="center" src="https://avatars.githubusercontent.com/u/211022677?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/uxvcharlie">uxvcharlie</a><br><sub>+314%</sub> | <a href="https://github.com/Luis-Palacios"><img align="center" src="https://avatars.githubusercontent.com/u/4844997?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Luis-Palacios">Luis-Palacios</a><br><sub>+254%</sub> | <a href="https://github.com/14BryanEspinoza"><img align="center" src="https://avatars.githubusercontent.com/u/252781788?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/14BryanEspinoza">14BryanEspinoza</a><br><sub>+237%</sub> |

@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/deldesir"><img src="https://avatars.githubusercontent.com/u/16546989?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/deldesir">deldesir</a></b><br><sub>Blondel&nbsp;Mondesir</sub><br><br><b>658</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/deldesir/alva">alva</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/odilson-dev"><img src="https://avatars.githubusercontent.com/u/109919684?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/odilson-dev">odilson-dev</a></b><br><sub>Odilson&nbsp;W.&nbsp;Italis</sub> | **639** | 299 | <a href="https://github.com/odilson-dev/odilson-italis">odilson-italis</a><br><sub>★ 2</sub> | FinansIA<br><sub>Les Cayes</sub> |
 | 5 | <a href="https://github.com/didierganthier"><img src="https://avatars.githubusercontent.com/u/45739963?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/didierganthier">didierganthier</a></b><br><sub>Didier&nbsp;Peran&nbsp;Ganthier</sub> | **611** | 131 | <a href="https://github.com/didierganthier/space-travellers-hub">space-travellers-…</a><br><sub>★ 12</sub> | &#64;reactjs &#64;microverseinc<br><sub>Port-au-prince</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Ing-me"><img src="https://avatars.githubusercontent.com/u/75403621?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Ing-me">Ing-me</a></b><br><sub>Méide&nbsp;Djhymit</sub> | **199** | 33 | <a href="https://github.com/Ing-me/ansible">ansible</a><br><sub>★ 2</sub> | UPAG |
 | 52 | <a href="https://github.com/Schleidens"><img src="https://avatars.githubusercontent.com/u/53914451?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Schleidens">Schleidens</a></b><br><sub>Schleidens&nbsp;Dev</sub> | **197** | 3 | <a href="https://github.com/Schleidens/cleep">cleep</a><br><sub>★ 2</sub> | <a href="https://github.com/AskDevs">AskDevs</a> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Oliver006ug44"><img src="https://avatars.githubusercontent.com/u/154906790?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Oliver006ug44">Oliver006ug44</a></b><br><sub>Oliver</sub> | **102** | 11 | <a href="https://github.com/Oliver006ug44/oliver-readme">oliver-readme</a><br><sub>★ 1</sub> | CD8-company |
 | 102 | <a href="https://github.com/allevoice"><img src="https://avatars.githubusercontent.com/u/39112204?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/allevoice">allevoice</a></b><br><sub>Rodney</sub> | **101** | 10 | <a href="https://github.com/allevoice/ITCGroup_Good">ITCGroup&#95;Good</a><br><sub>★ 1</sub> |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>22%</sub> | 46 | <a href="https://github.com/odilson-dev"><img align="center" src="https://avatars.githubusercontent.com/u/109919684?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/odilson-dev">odilson-dev</a> | <a href="https://github.com/didierganthier"><img align="center" src="https://avatars.githubusercontent.com/u/45739963?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/didierganthier">didierganthier</a> | <a href="https://github.com/jsbeaudry"><img align="center" src="https://avatars.githubusercontent.com/u/44278705?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jsbeaudry">jsbeaudry</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>14%</sub> | 29 | <a href="https://github.com/deldesir"><img align="center" src="https://avatars.githubusercontent.com/u/16546989?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/deldesir">deldesir</a> | <a href="https://github.com/ninjaroot-509"><img align="center" src="https://avatars.githubusercontent.com/u/37494607?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ninjaroot-509">ninjaroot-509</a> | <a href="https://github.com/AD0791"><img align="center" src="https://avatars.githubusercontent.com/u/32604741?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AD0791">AD0791</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="177" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Port-Au-Prince | 64 | <a href="https://github.com/didierganthier"><img align="center" src="https://avatars.githubusercontent.com/u/45739963?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/didierganthier">didierganthier</a> | <a href="https://github.com/jsbeaudry"><img align="center" src="https://avatars.githubusercontent.com/u/44278705?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jsbeaudry">jsbeaudry</a> | <a href="https://github.com/kingsGuillaume99"><img align="center" src="https://avatars.githubusercontent.com/u/149527438?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kingsGuillaume99">kingsGuillaume99</a> |
 | Delmas | 10 | <a href="https://github.com/KeitelDOG"><img align="center" src="https://avatars.githubusercontent.com/u/14042152?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/KeitelDOG">KeitelDOG</a> | <a href="https://github.com/eddo4life"><img align="center" src="https://avatars.githubusercontent.com/u/92237004?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/eddo4life">eddo4life</a> | <a href="https://github.com/jasneljuillet"><img align="center" src="https://avatars.githubusercontent.com/u/40551326?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jasneljuillet">jasneljuillet</a> |
@@ -307,7 +307,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="354" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/jecode93"><img align="center" src="https://avatars.githubusercontent.com/u/45808742?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jecode93">jecode93</a><br><sub>365+ days</sub> | <a href="https://github.com/jkenley"><img align="center" src="https://avatars.githubusercontent.com/u/8725648?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jkenley">jkenley</a><br><sub>60 days</sub> | <a href="https://github.com/deldesir"><img align="center" src="https://avatars.githubusercontent.com/u/16546989?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/deldesir">deldesir</a><br><sub>31 days</sub> |
 | **Rising fastest** | <a href="https://github.com/deldesir"><img align="center" src="https://avatars.githubusercontent.com/u/16546989?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/deldesir">deldesir</a><br><sub>+99%</sub> | <a href="https://github.com/bendy2509"><img align="center" src="https://avatars.githubusercontent.com/u/135654002?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/bendy2509">bendy2509</a><br><sub>+67%</sub> | <a href="https://github.com/FalandyJEAN"><img align="center" src="https://avatars.githubusercontent.com/u/128002258?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/FalandyJEAN">FalandyJEAN</a><br><sub>+46%</sub> |

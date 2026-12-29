@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Gezine"><img src="https://avatars.githubusercontent.com/u/30000519?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Gezine">Gezine</a></b><br><sub>&nbsp;</sub><br><br><b>4,618</b><br><sub>followers</sub><br><br><sub>Seoul</sub><br><sub><a href="https://github.com/Gezine/Y2JB">Y2JB</a> ★ 1.8k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/kdy1"><img src="https://avatars.githubusercontent.com/u/29931815?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kdy1">kdy1</a></b><br><sub>Donny&#47;강동윤</sub> | **4,520** | 926 | <a href="https://github.com/kdy1/rweb">rweb</a><br><sub>★ 359</sub> | <a href="https://github.com/e2e-inc">e2e-inc</a> |
 | 5 | <a href="https://github.com/serranoarevalo"><img src="https://avatars.githubusercontent.com/u/3612017?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/serranoarevalo">serranoarevalo</a></b><br><sub>니콜라스</sub> | **4,208** | 680 | <a href="https://github.com/serranoarevalo/insiderbot">insiderbot</a><br><sub>★ 81</sub> | <a href="https://github.com/nomadcoders">nomadcoders</a><br><sub>Seoul</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/golbin"><img src="https://avatars.githubusercontent.com/u/6277035?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/golbin">golbin</a></b><br><sub>Jin&nbsp;Kim</sub> | **969** | 689 | <a href="https://github.com/golbin/TensorFlow-Tutorials">TensorFlow-Tutori…</a><br><sub>★ 2.1k</sub> | <sub>Seoul</sub> |
 | 52 | <a href="https://github.com/jundot"><img src="https://avatars.githubusercontent.com/u/64250138?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jundot">jundot</a></b><br><sub>Jun&nbsp;Kim</sub> | **959** | 918 | <a href="https://github.com/jundot/omlx">omlx</a><br><sub>★ 26k</sub> | Hugging Face<br><sub>Seoul</sub> |

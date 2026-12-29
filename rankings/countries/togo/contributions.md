@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Georginio-prod"><img src="https://avatars.githubusercontent.com/u/132018437?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Georginio-prod">Georginio-prod</a></b><br><sub>Georginio</sub><br><br><b>3,395</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/Georginio-prod/PrgtDistribu-">PrgtDistribu-</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/horacioskrp"><img src="https://avatars.githubusercontent.com/u/36052706?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/horacioskrp">horacioskrp</a></b><br><sub>Kudayah&nbsp;Sassou&nbsp;Horacio…</sub> | **2,497** | 1,987 | <a href="https://github.com/horacioskrp/architecto">architecto</a><br><sub>★ 4</sub> |  |
 | 5 | <a href="https://github.com/henocn"><img src="https://avatars.githubusercontent.com/u/147044619?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/henocn">henocn</a></b><br><sub>Henoc&nbsp;N'GASAMA</sub> | **1,479** | 1,262 | <a href="https://github.com/henocn/youtube-downloader">youtube-downloader</a><br><sub>★ 4</sub> | <sub>Kara</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Godwin-creator"><img src="https://avatars.githubusercontent.com/u/191675803?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Godwin-creator">Godwin-creator</a></b><br><sub>EDOH&nbsp;BEDI&nbsp;Komi&nbsp;Godwin</sub> | **191** | 1,401 | <a href="https://github.com/Godwin-creator/Neon-survival">Neon-survival</a><br><sub>★ 10</sub> | École Polytechnique de… |
 | 52 | <a href="https://github.com/gervais-amoah"><img src="https://avatars.githubusercontent.com/u/112026241?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/gervais-amoah">gervais-amoah</a></b><br><sub>Yao&nbsp;Gervais&nbsp;Amoah</sub> | **179** | 327 |  | <sub>Lomé</sub> |

@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/iam-veeramalla"><img src="https://avatars.githubusercontent.com/u/43399466?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/iam-veeramalla">iam-veeramalla</a></b><br><sub>Abhishek&nbsp;Veeramalla</sub><br><br><b>35,363</b><br><sub>followers</sub><br><br><sub>Red Hat · Hyderabad</sub><br><sub><a href="https://github.com/iam-veeramalla/aws-devops-zero-to-hero">aws-devops-zero-t…</a> ★ 12k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/in28minutes"><img src="https://avatars.githubusercontent.com/u/14139137?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/in28minutes">in28minutes</a></b> | **15,348** | 469 | <a href="https://github.com/in28minutes/devops-master-class">devops-master-cla…</a><br><sub>★ 3k</sub> | in28Minutes<br><sub>Hyderabad</sub> |
 | 5 | <a href="https://github.com/anuraghazra"><img src="https://avatars.githubusercontent.com/u/35374649?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/anuraghazra">anuraghazra</a></b><br><sub>Anurag&nbsp;Hazra</sub> | **15,007** | 735 | <a href="https://github.com/anuraghazra/github-readme-stats">github-readme-sta…</a><br><sub>★ 80k</sub> | <a href="https://github.com/razorpay">razorpay</a> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/prateek27"><img src="https://avatars.githubusercontent.com/u/5269147?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/prateek27">prateek27</a></b><br><sub>Prateek&nbsp;Narang</sub> | **3,159** | 179 | <a href="https://github.com/prateek27/design-patterns-java">design-patterns-j…</a><br><sub>★ 317</sub> | Google India<br><sub>Bangalore</sub> |
 | 52 | <a href="https://github.com/tanaypratap"><img src="https://avatars.githubusercontent.com/u/10216863?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tanaypratap">tanaypratap</a></b><br><sub>Tanay&nbsp;Pratap</sub> | **3,017** | 502 | <a href="https://github.com/tanaypratap/teamtanay.jobchallenge.dev">teamtanay.jobchal…</a><br><sub>★ 129</sub> | <sub>Bangalore</sub> |

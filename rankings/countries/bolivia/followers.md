@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Jhoel777ar"><img src="https://avatars.githubusercontent.com/u/160800103?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Jhoel777ar">Jhoel777ar</a></b><br><sub>Joel&nbsp;Andres&nbsp;C.</sub><br><br><b>708</b><br><sub>followers</sub><br><br><sub>ARK DEV</sub><br><sub><a href="https://github.com/Jhoel777ar/quantumshield_ark_encrypt">quantumshield&#95;ark…</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ospfranco"><img src="https://avatars.githubusercontent.com/u/1634213?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ospfranco">ospfranco</a></b><br><sub>Oscar&nbsp;Franco</sub> | **582** | 692 | <a href="https://github.com/ospfranco/sol">sol</a><br><sub>★ 3.3k</sub> |  |
 | 5 | <a href="https://github.com/lizarragadev"><img src="https://avatars.githubusercontent.com/u/1924390?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lizarragadev">lizarragadev</a></b><br><sub>Gustavo&nbsp;Lizárraga</sub> | **428** | 437 | <a href="https://github.com/lizarragadev/android-labs-git-github">android-labs-git-…</a><br><sub>★ 13</sub> | <sub>La Paz</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/lorddemon"><img src="https://avatars.githubusercontent.com/u/6675738?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lorddemon">lorddemon</a></b><br><sub>Gonzalo&nbsp;Nina&nbsp;M.</sub> | **59** | 182 | <a href="https://github.com/lorddemon/CVE-2021-41773-PoC">CVE-2021-41773-PoC</a><br><sub>★ 39</sub> | EHC Group |
 | 52 | <a href="https://github.com/igidio"><img src="https://avatars.githubusercontent.com/u/61283392?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/igidio">igidio</a></b><br><sub>Salvador&nbsp;Cáceres&nbsp;C.</sub> | **58** | 490 | <a href="https://github.com/igidio/appvecina">appvecina</a><br><sub>★ 2</sub> |  |

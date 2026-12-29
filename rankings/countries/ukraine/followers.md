@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/tshemsedinov"><img src="https://avatars.githubusercontent.com/u/4405297?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/tshemsedinov">tshemsedinov</a></b><br><sub>Timur&nbsp;Shemsedinov</sub><br><br><b>5,399</b><br><sub>followers</sub><br><br><sub>Leader at Metarhia; Lec… · Earth</sub><br><sub><a href="https://github.com/tshemsedinov/NodeJS-Interview-Questions">NodeJS-Interview-…</a> ★ 516</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/luxplanjay"><img src="https://avatars.githubusercontent.com/u/17479434?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/luxplanjay">luxplanjay</a></b><br><sub>Alexander&nbsp;Repeta</sub> | **5,106** | 492 | <a href="https://github.com/luxplanjay/js-22">js-22</a><br><sub>★ 241</sub> | <a href="https://github.com/goitacademy">goitacademy</a> |
 | 5 | <a href="https://github.com/cosmohacker"><img src="https://avatars.githubusercontent.com/u/25702402?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/cosmohacker">cosmohacker</a></b><br><sub>Yagizcan&nbsp;Yevgeny&nbsp;Yavuz</sub> | **3,376** | 515 | <a href="https://github.com/cosmohacker/SpotifyDownloadManager">SpotifyDownloadMa…</a><br><sub>★ 61</sub> | The National Technical… |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/YaroslavPodorvanov"><img src="https://avatars.githubusercontent.com/u/63663261?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/YaroslavPodorvanov">YaroslavPodorvanov</a></b><br><sub>Yaroslav&nbsp;Podorvanov</sub> | **648** | 707 | <a href="https://github.com/YaroslavPodorvanov/golang-struct-to-elastic-mapping">golang-struct-to-…</a><br><sub>★ 15</sub> | <a href="https://github.com/DocHQ">DocHQ</a><br><sub>Kyiv</sub> |
 | 52 | <a href="https://github.com/le0pard"><img src="https://avatars.githubusercontent.com/u/98444?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/le0pard">le0pard</a></b><br><sub>Oleksii&nbsp;Vasyliev</sub> | **638** | 810 | <a href="https://github.com/le0pard/pgtune">pgtune</a><br><sub>★ 2.8k</sub> | &#64;rwpod &#64;railsware<br><sub>Kyiv</sub> |

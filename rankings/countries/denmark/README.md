@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/crisbeto"><img src="https://avatars.githubusercontent.com/u/4450522?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/crisbeto">crisbeto</a></b><br><sub>Kristiyan&nbsp;Kostadinov</sub><br><br><b>893</b><br><sub>points</sub><br><br><sub>&#64;angular &#64;google · Copenhagen</sub><br><sub><a href="https://github.com/crisbeto/angular-svg-round-progressbar">angular-svg-round…</a> ★ 741</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/klauspost"><img src="https://avatars.githubusercontent.com/u/5663952?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/klauspost">klauspost</a></b><br><sub>Klaus&nbsp;Post</sub> | **892** | 1,282 | <a href="https://github.com/klauspost/compress">compress</a><br><sub>★ 5.8k</sub> | <a href="https://github.com/minio">minio</a> |
 | 5 | <a href="https://github.com/sepandhaghighi"><img src="https://avatars.githubusercontent.com/u/7515099?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sepandhaghighi">sepandhaghighi</a></b><br><sub>Sepand&nbsp;Haghighi</sub> | **891** | 2,822 | <a href="https://github.com/sepandhaghighi/art">art</a><br><sub>★ 2.5k</sub> | Open Science Laboratory<br><sub>Aalborg</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/lorenzo"><img src="https://avatars.githubusercontent.com/u/37621?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lorenzo">lorenzo</a></b><br><sub>José&nbsp;Lorenzo&nbsp;Rodríguez</sub> | **788** | 863 | <a href="https://github.com/lorenzo/pinky">pinky</a><br><sub>★ 291</sub> | Boozt.com<br><sub>Copenhagen</sub> |
 | 52 | <a href="https://github.com/rot256"><img src="https://avatars.githubusercontent.com/u/7559534?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rot256">rot256</a></b><br><sub>Mathias&nbsp;Hall-Andersen</sub> | **787** | 4,373 | <a href="https://github.com/rot256/research-we-kzg">research-we-kzg</a><br><sub>★ 35</sub> | <a href="https://github.com/zksecurity">zksecurity</a> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/brunosan"><img src="https://avatars.githubusercontent.com/u/434029?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/brunosan">brunosan</a></b><br><sub>Bruno&nbsp;Sánchez-Andrade&nbsp;N…</sub> | **596** | 81 | <a href="https://github.com/brunosan/Invitation-System">Invitation-System</a><br><sub>★ 6</sub> | Clay<br><sub>Copenhagen</sub> |
 | 102 | <a href="https://github.com/tyilo"><img src="https://avatars.githubusercontent.com/u/568036?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tyilo">tyilo</a></b><br><sub>Asger&nbsp;Hautop&nbsp;Drewsen</sub> | **596** | 391 | <a href="https://github.com/tyilo/insert_dylib">insert&#95;dylib</a><br><sub>★ 2.1k</sub> | Princh<br><sub>Aarhus</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="152" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>17%</sub> | 42 | <a href="https://github.com/sepandhaghighi"><img align="center" src="https://avatars.githubusercontent.com/u/7515099?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sepandhaghighi">sepandhaghighi</a> | <a href="https://github.com/Daniele-Cangi"><img align="center" src="https://avatars.githubusercontent.com/u/217463740?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Daniele-Cangi">Daniele-Cangi</a> | <a href="https://github.com/KennethEnevoldsen"><img align="center" src="https://avatars.githubusercontent.com/u/23721977?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/KennethEnevoldsen">KennethEnevoldsen</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>13%</sub> | 32 | <a href="https://github.com/crisbeto"><img align="center" src="https://avatars.githubusercontent.com/u/4450522?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/crisbeto">crisbeto</a> | <a href="https://github.com/yoshuawuyts"><img align="center" src="https://avatars.githubusercontent.com/u/2467194?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/yoshuawuyts">yoshuawuyts</a> | <a href="https://github.com/sorenlouv"><img align="center" src="https://avatars.githubusercontent.com/u/209966?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sorenlouv">sorenlouv</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="152" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Copenhagen | 131 | <a href="https://github.com/larshp"><img align="center" src="https://avatars.githubusercontent.com/u/5888506?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/larshp">larshp</a> | <a href="https://github.com/crisbeto"><img align="center" src="https://avatars.githubusercontent.com/u/4450522?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/crisbeto">crisbeto</a> | <a href="https://github.com/lemmih"><img align="center" src="https://avatars.githubusercontent.com/u/1443107?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/lemmih">lemmih</a> |
 | Aarhus | 21 | <a href="https://github.com/KennethEnevoldsen"><img align="center" src="https://avatars.githubusercontent.com/u/23721977?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/KennethEnevoldsen">KennethEnevoldsen</a> | <a href="https://github.com/henrikbrixandersen"><img align="center" src="https://avatars.githubusercontent.com/u/1076226?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/henrikbrixandersen">henrikbrixandersen</a> | <a href="https://github.com/jakobbotsch"><img align="center" src="https://avatars.githubusercontent.com/u/7887810?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jakobbotsch">jakobbotsch</a> |
@@ -305,7 +305,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="333" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/crisbeto"><img align="center" src="https://avatars.githubusercontent.com/u/4450522?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/crisbeto">crisbeto</a><br><sub>365+ days</sub> | <a href="https://github.com/athas"><img align="center" src="https://avatars.githubusercontent.com/u/55833?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/athas">athas</a><br><sub>365+ days</sub> | <a href="https://github.com/niksedk"><img align="center" src="https://avatars.githubusercontent.com/u/1261331?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/niksedk">niksedk</a><br><sub>356 days</sub> |
 | **Rising fastest** | <a href="https://github.com/liphwang"><img align="center" src="https://avatars.githubusercontent.com/u/21019793?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/liphwang">liphwang</a><br><sub>+615%</sub> | <a href="https://github.com/Xiaranest"><img align="center" src="https://avatars.githubusercontent.com/u/16979890?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Xiaranest">Xiaranest</a><br><sub>+508%</sub> | <a href="https://github.com/Baekalfen"><img align="center" src="https://avatars.githubusercontent.com/u/5528170?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Baekalfen">Baekalfen</a><br><sub>+332%</sub> |

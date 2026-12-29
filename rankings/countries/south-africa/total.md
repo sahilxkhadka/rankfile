@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/rizonesoft"><img src="https://avatars.githubusercontent.com/u/8640728?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/rizonesoft">rizonesoft</a></b><br><sub>Derick&nbsp;Payne</sub><br><br><b>35,989</b><br><sub>contributions</sub><br><br><sub>Rizonesoft</sub><br><sub><a href="https://github.com/rizonesoft/Notepad3">Notepad3</a> ★ 6.9k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/tiaanduplessis"><img src="https://avatars.githubusercontent.com/u/18066992?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tiaanduplessis">tiaanduplessis</a></b><br><sub>Tiaan</sub> | **30,841** | 846 | <a href="https://github.com/tiaanduplessis/awesome-react-talks">awesome-react-tal…</a><br><sub>★ 684</sub> | <sub>Cape Town</sub> |
 | 5 | <a href="https://github.com/govert"><img src="https://avatars.githubusercontent.com/u/414659?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/govert">govert</a></b><br><sub>Govert&nbsp;van&nbsp;Drimmelen</sub> | **21,100** | 21,100 | <a href="https://github.com/govert/SQLiteForExcel">SQLiteForExcel</a><br><sub>★ 290</sub> | Excel-DNA<br><sub>Johannesburg</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/NickiMash17"><img src="https://avatars.githubusercontent.com/u/190922533?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/NickiMash17">NickiMash17</a></b><br><sub>Nicolette&nbsp;Mashaba</sub> | **2,960** | 2,631 | <a href="https://github.com/NickiMash17/RealHomes">RealHomes</a><br><sub>★ 8</sub> | Always Enough LLC &#40;Mari… |
 | 52 | <a href="https://github.com/Anri-Lombard"><img src="https://avatars.githubusercontent.com/u/76818211?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Anri-Lombard">Anri-Lombard</a></b><br><sub>Anri&nbsp;Lombard</sub> | **2,928** | 412 | <a href="https://github.com/Anri-Lombard/Deep-Learning-NYU">Deep-Learning-NYU</a><br><sub>★ 60</sub> | ʕ•̫͡•ʔ-̫͡-ʕ•͓͡•ʔ-̫͡-ʔ<br><sub>Cape Town</sub> |

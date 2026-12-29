@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/ezzabuzaid"><img src="https://avatars.githubusercontent.com/u/29958503?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/ezzabuzaid">ezzabuzaid</a></b><br><sub>&nbsp;</sub><br><br><b>10,501</b><br><sub>public contributions</sub><br><br><sub>Equiti Group</sub><br><sub><a href="https://github.com/ezzabuzaid/pwa-icon-generator">pwa-icon-generator</a> ★ 27</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/DefinetlyNotAI"><img src="https://avatars.githubusercontent.com/u/150605201?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/DefinetlyNotAI">DefinetlyNotAI</a></b><br><sub>Shahm&nbsp;Najeeb</sub> | **6,078** | 2,892 | <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">Solidworks-Crack</a><br><sub>★ 344</sub> |  |
 | 5 | <a href="https://github.com/OmarAlJarrah"><img src="https://avatars.githubusercontent.com/u/50204418?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/OmarAlJarrah">OmarAlJarrah</a></b><br><sub>Omar&nbsp;Aljarrah</sub> | **4,208** | 479 | <a href="https://github.com/OmarAlJarrah/Competitive-Programming-Resources">Competitive-Progr…</a><br><sub>★ 6</sub> | &#64;ExpediaGroup &#64;dexpace |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Alhaimouni"><img src="https://avatars.githubusercontent.com/u/108072402?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Alhaimouni">Alhaimouni</a></b><br><sub>Mohammad&nbsp;Al-Haimouni</sub> | **244** | 0 | <a href="https://github.com/Alhaimouni/git">git</a><br><sub>★ 2</sub> | 42Amman<br><sub>Amman</sub> |
 | 52 | <a href="https://github.com/mtahle"><img src="https://avatars.githubusercontent.com/u/3176105?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mtahle">mtahle</a></b><br><sub>Mujahed&nbsp;Altahleh</sub> | **242** | 4,245 | <a href="https://github.com/mtahle/DevOps-Foundation-Roadmap">DevOps-Foundation…</a><br><sub>★ 14</sub> | <sub>Amman</sub> |

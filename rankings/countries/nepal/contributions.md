@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/broisnees"><img src="https://avatars.githubusercontent.com/u/98168009?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/broisnees">broisnees</a></b><br><sub>Nischal&nbsp;Dahal</sub><br><br><b>9,334</b><br><sub>public contributions</sub><br><br><sub>Kathmandu</sub><br><sub><a href="https://github.com/broisnees/prisma-fns">prisma-fns</a> ★ 39</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/lohanidamodar"><img src="https://avatars.githubusercontent.com/u/6360216?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lohanidamodar">lohanidamodar</a></b><br><sub>Damodar&nbsp;Lohani</sub> | **7,908** | 21,340 | <a href="https://github.com/lohanidamodar/flutter_ui_challenges">flutter&#95;ui&#95;challe…</a><br><sub>★ 4.7k</sub> | &#64;appwrite PopupBits<br><sub>Kathmandu</sub> |
 | 5 | <a href="https://github.com/rubiin"><img src="https://avatars.githubusercontent.com/u/8222059?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rubiin">rubiin</a></b><br><sub>Rubin&nbsp;Bhandari</sub> | **5,002** | 4 | <a href="https://github.com/rubiin/ultimate-nest">ultimate-nest</a><br><sub>★ 436</sub> | <a href="https://github.com/TakeoAi">TakeoAi</a><br><sub>Kathmandu</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/samarajyastha"><img src="https://avatars.githubusercontent.com/u/29505124?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/samarajyastha">samarajyastha</a></b><br><sub>Samarajya&nbsp;Shrestha</sub> | **494** | 0 | <a href="https://github.com/samarajyastha/test-app-622">test-app-622</a><br><sub>★ 3</sub> | Dzango<br><sub>Itahari</sub> |
 | 52 | <a href="https://github.com/realsudarshan"><img src="https://avatars.githubusercontent.com/u/128029723?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/realsudarshan">realsudarshan</a></b><br><sub>Sudarshan&nbsp;Dhakal</sub> | **487** | 0 | <a href="https://github.com/realsudarshan/Dotly">Dotly</a><br><sub>★ 9</sub> | <sub>Kathmandu</sub> |

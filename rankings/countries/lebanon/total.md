@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/HadiKhai"><img src="https://avatars.githubusercontent.com/u/35467011?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/HadiKhai">HadiKhai</a></b><br><sub>&nbsp;</sub><br><br><b>20,039</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/HadiKhai/graasp-app-moodle-analytics">graasp-app-moodle…</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/MrPancakes39"><img src="https://avatars.githubusercontent.com/u/41960961?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MrPancakes39">MrPancakes39</a></b><br><sub>Sal&nbsp;Hasan</sub> | **17,494** | 4,566 | <a href="https://github.com/MrPancakes39/Desmos-Offline-Mode">Desmos-Offline-Mo…</a><br><sub>★ 77</sub> | <sub>Aley</sub> |
 | 5 | <a href="https://github.com/KhaledSaeed18"><img src="https://avatars.githubusercontent.com/u/147975926?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/KhaledSaeed18">KhaledSaeed18</a></b><br><sub>Khaled&nbsp;Saeed</sub> | **17,182** | 7,333 | <a href="https://github.com/KhaledSaeed18/node-express-boilerplate">node-express-boil…</a><br><sub>★ 38</sub> |  |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ahmadmeselmani"><img src="https://avatars.githubusercontent.com/u/69538977?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ahmadmeselmani">ahmadmeselmani</a></b><br><sub>Ahmad&nbsp;Meselmani</sub> | **2,349** | 102 | <a href="https://github.com/ahmadmeselmani/nestjs-starter-kit">nestjs-starter-kit</a><br><sub>★ 27</sub> | <a href="https://github.com/meselmanilens">meselmanilens</a> |
 | 52 | <a href="https://github.com/sayad-mallllek"><img src="https://avatars.githubusercontent.com/u/58302539?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sayad-mallllek">sayad-mallllek</a></b><br><sub>Ibrahim&nbsp;ElZein</sub> | **2,339** | 26 | <a href="https://github.com/sayad-mallllek/nestjs-template-with-aws">nestjs-template-w…</a><br><sub>★ 1</sub> | Poyesis |

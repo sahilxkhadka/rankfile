@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/LuisAlejandro"><img src="https://avatars.githubusercontent.com/u/324683?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/LuisAlejandro">LuisAlejandro</a></b><br><sub>Luis&nbsp;Alejandro&nbsp;Martínez</sub><br><br><b>834</b><br><sub>points</sub><br><br><sub>Maracay</sub><br><sub><a href="https://github.com/LuisAlejandro/movie-box">movie-box</a> ★ 26</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/jesusgraterol"><img src="https://avatars.githubusercontent.com/u/136823357?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jesusgraterol">jesusgraterol</a></b><br><sub>Jesus&nbsp;Graterol</sub> | **824** | 4,649 | <a href="https://github.com/jesusgraterol/binance-futures-dataset-builder">binance-futures-d…</a><br><sub>★ 12</sub> | <sub>El Yaque</sub> |
 | 5 | <a href="https://github.com/Samueru-sama"><img src="https://avatars.githubusercontent.com/u/36420837?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Samueru-sama">Samueru-sama</a></b><br><sub>Samuel</sub> | **822** | 4,591 | <a href="https://github.com/Samueru-sama/simple-appimage-sandbox">simple-appimage-s…</a><br><sub>★ 33</sub> | Gründer Industries |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/justcarlux"><img src="https://avatars.githubusercontent.com/u/131912633?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/justcarlux">justcarlux</a></b><br><sub>JustCarluX</sub> | **549** | 190 | <a href="https://github.com/justcarlux/minecraft-skins">minecraft-skins</a><br><sub>★ 4</sub> | Discord&#58; justcarlux |
 | 52 | <a href="https://github.com/ESTRIN217"><img src="https://avatars.githubusercontent.com/u/199671587?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ESTRIN217">ESTRIN217</a></b><br><sub>Jhon</sub> | **542** | 811 | <a href="https://github.com/ESTRIN217/Terminal">Terminal</a><br><sub>★ 5</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/NeftaliYagua"><img src="https://avatars.githubusercontent.com/u/2866454?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/NeftaliYagua">NeftaliYagua</a></b><br><sub>Neftalí&nbsp;Yagua</sub> | **398** | 279 | <a href="https://github.com/NeftaliYagua/laravel-shopping-cart-crud-example">laravel-shopping-…</a><br><sub>★ 9</sub> | <a href="https://github.com/Coderic">Coderic</a><br><sub>San Felipe</sub> |
 | 102 | <a href="https://github.com/aiuoe"><img src="https://avatars.githubusercontent.com/u/29984178?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/aiuoe">aiuoe</a></b><br><sub>rub3n</sub> | **394** | 1 | <a href="https://github.com/aiuoe/aiuoe">aiuoe</a><br><sub>★ 4</sub> |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="183" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>22%</sub> | 53 | <a href="https://github.com/jlcarrascof"><img align="center" src="https://avatars.githubusercontent.com/u/86327867?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jlcarrascof">jlcarrascof</a> | <a href="https://github.com/Jrgil20"><img align="center" src="https://avatars.githubusercontent.com/u/131034722?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Jrgil20">Jrgil20</a> | <a href="https://github.com/orozCoding"><img align="center" src="https://avatars.githubusercontent.com/u/92640684?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/orozCoding">orozCoding</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>20%</sub> | 48 | <a href="https://github.com/LuisAlejandro"><img align="center" src="https://avatars.githubusercontent.com/u/324683?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/LuisAlejandro">LuisAlejandro</a> | <a href="https://github.com/DtxdF"><img align="center" src="https://avatars.githubusercontent.com/u/40880686?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/DtxdF">DtxdF</a> | <a href="https://github.com/ecrespo"><img align="center" src="https://avatars.githubusercontent.com/u/236349?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ecrespo">ecrespo</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="281" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Caracas | 45 | <a href="https://github.com/hrodrig"><img align="center" src="https://avatars.githubusercontent.com/u/105245?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hrodrig">hrodrig</a> | <a href="https://github.com/diangogav"><img align="center" src="https://avatars.githubusercontent.com/u/19440044?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/diangogav">diangogav</a> | <a href="https://github.com/yotkadata"><img align="center" src="https://avatars.githubusercontent.com/u/7913590?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/yotkadata">yotkadata</a> |
 | Maracaibo | 5 | <a href="https://github.com/rockcesar"><img align="center" src="https://avatars.githubusercontent.com/u/5984401?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rockcesar">rockcesar</a> | <a href="https://github.com/rich-97"><img align="center" src="https://avatars.githubusercontent.com/u/19614614?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rich-97">rich-97</a> | <a href="https://github.com/quiKieSamus"><img align="center" src="https://avatars.githubusercontent.com/u/60330366?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/quiKieSamus">quiKieSamus</a> |
@@ -306,7 +306,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="231" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/accessmodifier364"><img align="center" src="https://avatars.githubusercontent.com/u/76869296?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/accessmodifier364">accessmodifier364</a><br><sub>365+ days</sub> | <a href="https://github.com/AlexR1712"><img align="center" src="https://avatars.githubusercontent.com/u/8460736?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AlexR1712">AlexR1712</a><br><sub>93 days</sub> | <a href="https://github.com/danestves"><img align="center" src="https://avatars.githubusercontent.com/u/31737273?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/danestves">danestves</a><br><sub>84 days</sub> |
 | **Rising fastest** | <a href="https://github.com/marsidev"><img align="center" src="https://avatars.githubusercontent.com/u/56328053?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/marsidev">marsidev</a><br><sub>+237%</sub> | <a href="https://github.com/Jalkhov"><img align="center" src="https://avatars.githubusercontent.com/u/36505934?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Jalkhov">Jalkhov</a><br><sub>+228%</sub> | <a href="https://github.com/Jrgil20"><img align="center" src="https://avatars.githubusercontent.com/u/131034722?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Jrgil20">Jrgil20</a><br><sub>+202%</sub> |

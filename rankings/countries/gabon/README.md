@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Yusufibin"><img src="https://avatars.githubusercontent.com/u/71589435?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Yusufibin">Yusufibin</a></b><br><sub>Youssouf&nbsp;⚜️</sub><br><br><b>519</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/Yusufibin/-ath">-ath</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/EbenEzer-MOMBO"><img src="https://avatars.githubusercontent.com/u/120035192?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/EbenEzer-MOMBO">EbenEzer-MOMBO</a></b><br><sub>MOMBO&nbsp;Eben</sub> | **497** | 641 | <a href="https://github.com/EbenEzer-MOMBO/eventime_scan_web">eventime&#95;scan&#95;web</a><br><sub>★ 1</sub> |  |
 | 5 | <a href="https://github.com/DoX-Develop"><img src="https://avatars.githubusercontent.com/u/268625932?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/DoX-Develop">DoX-Develop</a></b><br><sub>DoX</sub> | **467** | 248 | <a href="https://github.com/DoX-Develop/landingPageEcole241">landingPageEcole2…</a><br><sub>★ 1</sub> | Freelance |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/landourenech"><img src="https://avatars.githubusercontent.com/u/116467308?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/landourenech">landourenech</a></b><br><sub>le&nbsp;chat</sub> | **187** | 54 | <a href="https://github.com/landourenech/e-commerce-backend">e-commerce-backend</a><br><sub>★ 1</sub> | <a href="https://github.com/freelance">freelance</a><br><sub>Libreville</sub> |
 | 52 | <a href="https://github.com/Djony-Teby101"><img src="https://avatars.githubusercontent.com/u/111266131?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Djony-Teby101">Djony-Teby101</a></b><br><sub>teby&nbsp;lorince</sub> | **185** | 78 | <a href="https://github.com/Djony-Teby101/prog-formation-junior">prog-formation-ju…</a><br><sub>★ 1</sub> | <sub>Libreville</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/alfran-wei"><img src="https://avatars.githubusercontent.com/u/57835030?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alfran-wei">alfran-wei</a></b> | **86** | 9 | <a href="https://github.com/alfran-wei/african-weather-forecast">african-weather-f…</a><br><sub>★ 1</sub> | coming soon...<br><sub>Libreville</sub> |
 | 102 | <a href="https://github.com/DonTG19"><img src="https://avatars.githubusercontent.com/u/51302982?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/DonTG19">DonTG19</a></b><br><sub>TSIANGA&nbsp;Govane</sub> | **86** | 0 |  | Tidgi<br><sub>Libreville</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/html.svg" width="12" height="12" alt="">&nbsp;HTML&nbsp;<sub>22%</sub> | 41 | <a href="https://github.com/jealife"><img align="center" src="https://avatars.githubusercontent.com/u/83034287?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jealife">jealife</a> | <a href="https://github.com/waly2020"><img align="center" src="https://avatars.githubusercontent.com/u/73435658?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/waly2020">waly2020</a> | <a href="https://github.com/NathanLeFuturMillionaire"><img align="center" src="https://avatars.githubusercontent.com/u/107772584?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NathanLeFuturMillionaire">NathanLeFuturMillionaire</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>20%</sub> | 38 | <a href="https://github.com/DoX-Develop"><img align="center" src="https://avatars.githubusercontent.com/u/268625932?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/DoX-Develop">DoX-Develop</a> | <a href="https://github.com/mendoc"><img align="center" src="https://avatars.githubusercontent.com/u/19912551?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mendoc">mendoc</a> | <a href="https://github.com/stoneC0der"><img align="center" src="https://avatars.githubusercontent.com/u/11365636?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/stoneC0der">stoneC0der</a> |
@@ -297,14 +297,14 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="229" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Libreville | 169 | <a href="https://github.com/Dylan245-droid"><img align="center" src="https://avatars.githubusercontent.com/u/67437542?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Dylan245-droid">Dylan245-droid</a> | <a href="https://github.com/Yusufibin"><img align="center" src="https://avatars.githubusercontent.com/u/71589435?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Yusufibin">Yusufibin</a> | <a href="https://github.com/mendoc"><img align="center" src="https://avatars.githubusercontent.com/u/19912551?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mendoc">mendoc</a> |
 | Port-Gentil | 12 | <a href="https://github.com/YohannObiang"><img align="center" src="https://avatars.githubusercontent.com/u/104835751?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/YohannObiang">YohannObiang</a> | <a href="https://github.com/ebelemignonne"><img align="center" src="https://avatars.githubusercontent.com/u/104303428?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ebelemignonne">ebelemignonne</a> | <a href="https://github.com/GuelorAbel"><img align="center" src="https://avatars.githubusercontent.com/u/70885062?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/GuelorAbel">GuelorAbel</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="263" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/DoX-Develop"><img align="center" src="https://avatars.githubusercontent.com/u/268625932?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/DoX-Develop">DoX-Develop</a><br><sub>17 days</sub> | <a href="https://github.com/nguie2"><img align="center" src="https://avatars.githubusercontent.com/u/96788027?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/nguie2">nguie2</a><br><sub>9 days</sub> | <a href="https://github.com/Dylan245-droid"><img align="center" src="https://avatars.githubusercontent.com/u/67437542?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Dylan245-droid">Dylan245-droid</a><br><sub>8 days</sub> |
 | **Rising fastest** | <a href="https://github.com/yesseboukinda-afk"><img align="center" src="https://avatars.githubusercontent.com/u/244332350?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/yesseboukinda-afk">yesseboukinda-afk</a><br><sub>+245%</sub> | <a href="https://github.com/DoX-Develop"><img align="center" src="https://avatars.githubusercontent.com/u/268625932?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/DoX-Develop">DoX-Develop</a><br><sub>+151%</sub> | <a href="https://github.com/Yusufibin"><img align="center" src="https://avatars.githubusercontent.com/u/71589435?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Yusufibin">Yusufibin</a><br><sub>+101%</sub> |

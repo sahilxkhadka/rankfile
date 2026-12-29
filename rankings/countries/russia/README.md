@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/monosans"><img src="https://avatars.githubusercontent.com/u/76561516?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/monosans">monosans</a></b><br><sub>Almaz</sub><br><br><b>866</b><br><sub>points</sub><br><br><sub>Kazan</sub><br><sub><a href="https://github.com/monosans/proxy-list">proxy-list</a> ★ 1.7k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/bestdeejay-design"><img src="https://avatars.githubusercontent.com/u/243793979?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bestdeejay-design">bestdeejay-design</a></b><br><sub>Sergey&nbsp;Kuzyukov</sub> | **827** | 7,536 | <a href="https://github.com/bestdeejay-design/awesome-ai-handbook">awesome-ai-handbo…</a><br><sub>★ 49</sub> | <a href="https://github.com/axiiom-ru">axiiom-ru</a><br><sub>St. Petersburg</sub> |
 | 5 | <a href="https://github.com/tabuna"><img src="https://avatars.githubusercontent.com/u/5102591?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tabuna">tabuna</a></b><br><sub>Alexandr&nbsp;Chernyaev</sub> | **812** | 2,729 | <a href="https://github.com/tabuna/breadcrumbs">breadcrumbs</a><br><sub>★ 421</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/SunOner"><img src="https://avatars.githubusercontent.com/u/44489132?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SunOner">SunOner</a></b><br><sub>SunOne</sub> | **590** | 217 | <a href="https://github.com/SunOner/sunone_aimbot">sunone&#95;aimbot</a><br><sub>★ 1.1k</sub> | <sub>Moscow</sub> |
 | 52 | <a href="https://github.com/codersgyan"><img src="https://avatars.githubusercontent.com/u/62266237?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/codersgyan">codersgyan</a></b><br><sub>Rakesh&nbsp;K</sub> | **580** | 189 | <a href="https://github.com/codersgyan/realtime-pizza-app-node-express-mongo">realtime-pizza-ap…</a><br><sub>★ 393</sub> | Coders Gyan |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/dkurt"><img src="https://avatars.githubusercontent.com/u/25801568?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dkurt">dkurt</a></b><br><sub>Dmitry&nbsp;Kurtaev</sub> | **406** | 53 | <a href="https://github.com/dkurt/cvpr2019">cvpr2019</a><br><sub>★ 40</sub> | <sub>Nizhny Novgorod</sub> |
 | 102 | <a href="https://github.com/epogrebnyak"><img src="https://avatars.githubusercontent.com/u/9265326?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/epogrebnyak">epogrebnyak</a></b><br><sub>Evgeny&nbsp;Pogrebnyak</sub> | **405** | 168 | <a href="https://github.com/epogrebnyak/justpath">justpath</a><br><sub>★ 354</sub> | MGIMO<br><sub>Moscow</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="159" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>20%</sub> | 48 | <a href="https://github.com/monosans"><img align="center" src="https://avatars.githubusercontent.com/u/76561516?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/monosans">monosans</a> | <a href="https://github.com/K900"><img align="center" src="https://avatars.githubusercontent.com/u/386765?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/K900">K900</a> | <a href="https://github.com/Dvurechensky"><img align="center" src="https://avatars.githubusercontent.com/u/46356631?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Dvurechensky">Dvurechensky</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>12%</sub> | 29 | <a href="https://github.com/bestdeejay-design"><img align="center" src="https://avatars.githubusercontent.com/u/243793979?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/bestdeejay-design">bestdeejay-design</a> | <a href="https://github.com/nin-jin"><img align="center" src="https://avatars.githubusercontent.com/u/442988?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/nin-jin">nin-jin</a> | <a href="https://github.com/floatdrop"><img align="center" src="https://avatars.githubusercontent.com/u/365089?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/floatdrop">floatdrop</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="225" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Moscow | 99 | <a href="https://github.com/K900"><img align="center" src="https://avatars.githubusercontent.com/u/386765?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/K900">K900</a> | <a href="https://github.com/Dvurechensky"><img align="center" src="https://avatars.githubusercontent.com/u/46356631?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Dvurechensky">Dvurechensky</a> | <a href="https://github.com/1t1sCooL"><img align="center" src="https://avatars.githubusercontent.com/u/137305666?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/1t1sCooL">1t1sCooL</a> |
 | Saint Petersburg | 32 | <a href="https://github.com/nin-jin"><img align="center" src="https://avatars.githubusercontent.com/u/442988?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/nin-jin">nin-jin</a> | <a href="https://github.com/mrDIMAS"><img align="center" src="https://avatars.githubusercontent.com/u/2785135?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mrDIMAS">mrDIMAS</a> | <a href="https://github.com/IlyasYOY"><img align="center" src="https://avatars.githubusercontent.com/u/18665585?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/IlyasYOY">IlyasYOY</a> |
@@ -308,7 +308,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="294" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/T8RIN"><img align="center" src="https://avatars.githubusercontent.com/u/52178347?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/T8RIN">T8RIN</a><br><sub>365+ days</sub> | <a href="https://github.com/Zoomish"><img align="center" src="https://avatars.githubusercontent.com/u/99123419?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Zoomish">Zoomish</a><br><sub>365+ days</sub> | <a href="https://github.com/NeilAlishev"><img align="center" src="https://avatars.githubusercontent.com/u/13526045?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NeilAlishev">NeilAlishev</a><br><sub>118 days</sub> |
 | **Rising fastest** | <a href="https://github.com/adw0rd"><img align="center" src="https://avatars.githubusercontent.com/u/546889?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/adw0rd">adw0rd</a><br><sub>+178%</sub> | <a href="https://github.com/Demonrux"><img align="center" src="https://avatars.githubusercontent.com/u/214517475?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Demonrux">Demonrux</a><br><sub>+170%</sub> | <a href="https://github.com/fagci"><img align="center" src="https://avatars.githubusercontent.com/u/8795970?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/fagci">fagci</a><br><sub>+135%</sub> |

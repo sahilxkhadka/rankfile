@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/appwebd"><img src="https://avatars.githubusercontent.com/u/20527169?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/appwebd">appwebd</a></b><br><sub>Patricio&nbsp;Rojas</sub><br><br><b>12,648</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/appwebd/perl-procesamiento-masivo-Microsoft-Office-Primavera-P6-automatizacion-valor-agregado">perl-procesamient…</a> ★ 5</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/montoyamoraga"><img src="https://avatars.githubusercontent.com/u/3926350?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/montoyamoraga">montoyamoraga</a></b><br><sub>aarón&nbsp;montoya-moraga</sub> | **9,982** | 271 | <a href="https://github.com/montoyamoraga/scrapers">scrapers</a><br><sub>★ 52</sub> | <a href="https://github.com/disenoUDP">disenoUDP</a> |
 | 5 | <a href="https://github.com/madkoding"><img src="https://avatars.githubusercontent.com/u/333442?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/madkoding">madkoding</a></b><br><sub>madKoding</sub> | **9,166** | 2,295 | <a href="https://github.com/madkoding/esp32-android-auto-wifi">esp32-android-aut…</a><br><sub>★ 33</sub> | madTrackers |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/CamilaJaviera91"><img src="https://avatars.githubusercontent.com/u/184698841?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/CamilaJaviera91">CamilaJaviera91</a></b><br><sub>Camila&nbsp;Javiera&nbsp;Muñoz&nbsp;Na…</sub> | **686** | 0 | <a href="https://github.com/CamilaJaviera91/mock-data-factory">mock-data-factory</a><br><sub>★ 3</sub> |  |
 | 52 | <a href="https://github.com/Giszmo"><img src="https://avatars.githubusercontent.com/u/96378?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Giszmo">Giszmo</a></b><br><sub>Leo&nbsp;Wandersleb</sub> | **661** | 1 | <a href="https://github.com/Giszmo/nostroid">nostroid</a><br><sub>★ 45</sub> | WalletScrutiny |

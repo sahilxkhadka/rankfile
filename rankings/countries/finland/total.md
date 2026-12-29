@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Dids"><img src="https://avatars.githubusercontent.com/u/3455449?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Dids">Dids</a></b><br><sub>Pauli&nbsp;Jokela</sub><br><br><b>30,465</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/Didstopia">Didstopia</a></sub><br><sub><a href="https://github.com/Dids/clover-builder">clover-builder</a> ★ 1.2k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/rollecode"><img src="https://avatars.githubusercontent.com/u/1534150?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rollecode">rollecode</a></b><br><sub>Rolle&nbsp;Laukkarinen</sub> | **26,621** | 7,187 | <a href="https://github.com/rollecode/mastodon-bird-ui">mastodon-bird-ui</a><br><sub>★ 512</sub> | <a href="https://github.com/digitoimistodude">digitoimistodude</a><br><sub>Jyväskylä</sub> |
 | 5 | <a href="https://github.com/olegp"><img src="https://avatars.githubusercontent.com/u/141192?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/olegp">olegp</a></b><br><sub>Oleg&nbsp;Podsechin</sub> | **25,959** | 17 | <a href="https://github.com/olegp/common-node">common-node</a><br><sub>★ 240</sub> | Toughbyte<br><sub>Helsinki</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/life-exe"><img src="https://avatars.githubusercontent.com/u/68817802?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/life-exe">life-exe</a></b> | **4,033** | 264 | <a href="https://github.com/life-exe/UnrealOpenAIPlugin">UnrealOpenAIPlugin</a><br><sub>★ 186</sub> | <sub>Helsinki</sub> |
 | 52 | <a href="https://github.com/tarlepp"><img src="https://avatars.githubusercontent.com/u/595561?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tarlepp">tarlepp</a></b><br><sub>Tarmo&nbsp;Leppänen</sub> | **3,981** | 3,757 | <a href="https://github.com/tarlepp/angular-sailsjs-boilerplate">angular-sailsjs-b…</a><br><sub>★ 298</sub> | Pinja<br><sub>Jyväskylä</sub> |

@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/prp-e"><img src="https://avatars.githubusercontent.com/u/1078404?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/prp-e">prp-e</a></b><br><sub>Muhammadreza&nbsp;Haghiri</sub><br><br><b>398</b><br><sub>followers</sub><br><br><sub>Mann-E · Muscat</sub><br><sub><a href="https://github.com/prp-e/persian_ocr_project">persian&#95;ocr&#95;proje…</a> ★ 92</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/sweelam"><img src="https://avatars.githubusercontent.com/u/8615066?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sweelam">sweelam</a></b><br><sub>Sweelam</sub> | **386** | 530 | <a href="https://github.com/sweelam/microservices-architecture-talks">microservices-arc…</a><br><sub>★ 43</sub> | Orki |
 | 5 | <a href="https://github.com/salim3dd"><img src="https://avatars.githubusercontent.com/u/19219448?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/salim3dd">salim3dd</a></b><br><sub>Salim3dd</sub> | **287** | 118 | <a href="https://github.com/salim3dd/MPSound_Local">MPSound&#95;Local</a><br><sub>★ 10</sub> | 3DDesignLLC |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/RezaOptic"><img src="https://avatars.githubusercontent.com/u/12297021?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/RezaOptic">RezaOptic</a></b><br><sub>Renzo&nbsp;Nori</sub> | **37** | 236 | <a href="https://github.com/RezaOptic/gin-project-structure">gin-project-struc…</a><br><sub>★ 27</sub> | <sub>Muscat</sub> |
 | 52 | <a href="https://github.com/omr00t"><img src="https://avatars.githubusercontent.com/u/76473301?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/omr00t">omr00t</a></b> | **37** | 91 | <a href="https://github.com/omr00t/flareon10_solutions">flareon10&#95;solutio…</a><br><sub>★ 14</sub> |  |

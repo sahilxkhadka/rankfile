@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Redstoneinvente"><img src="https://avatars.githubusercontent.com/u/45894815?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Redstoneinvente">Redstoneinvente</a></b><br><sub>Doshagyasing&nbsp;Gowardun</sub><br><br><b>2,232</b><br><sub>public contributions</sub><br><br><sub>Redstoneinvente Game St…</sub><br><sub><a href="https://github.com/Redstoneinvente/Scene-Toolbar-Unity">Scene-Toolbar-Uni…</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/eznix86"><img src="https://avatars.githubusercontent.com/u/26553194?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/eznix86">eznix86</a></b><br><sub>Bruno&nbsp;Bernard</sub> | **2,201** | 531 | <a href="https://github.com/eznix86/docker-registry-ui">docker-registry-ui</a><br><sub>★ 254</sub> |  |
 | 5 | <a href="https://github.com/asvinb"><img src="https://avatars.githubusercontent.com/u/31818?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/asvinb">asvinb</a></b><br><sub>Asvin&nbsp;Balloo</sub> | **2,030** | 79 | <a href="https://github.com/asvinb/pixidou">pixidou</a><br><sub>★ 43</sub> | <a href="https://github.com/10up">10up</a> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Anu-bhav"><img src="https://avatars.githubusercontent.com/u/41940586?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Anu-bhav">Anu-bhav</a></b><br><sub>Anubhavsingh&nbsp;Sawdagur</sub> | **109** | 0 | <a href="https://github.com/Anu-bhav/Paraphrasing">Paraphrasing</a><br><sub>★ 28</sub> |  |
 | 52 | <a href="https://github.com/ishwon"><img src="https://avatars.githubusercontent.com/u/3367001?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ishwon">ishwon</a></b><br><sub>Ish&nbsp;Sookun</sub> | **105** | 1,201 | <a href="https://github.com/ishwon/opensuse-tex-beamer-tpl">opensuse-tex-beam…</a><br><sub>★ 10</sub> | <a href="https://github.com/lasentinelle">lasentinelle</a> |

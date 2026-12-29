@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Emmanue707"><img src="https://avatars.githubusercontent.com/u/71161820?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Emmanue707">Emmanue707</a></b><br><sub>Emmanuel&nbsp;Kokele</sub><br><br><b>616</b><br><sub>points</sub><br><br><sub>Waghi Tech · Port Moresby</sub><br><sub><a href="https://github.com/Emmanue707/Emmanue707">Emmanue707</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/BruinGrowly"><img src="https://avatars.githubusercontent.com/u/217932072?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BruinGrowly">BruinGrowly</a></b><br><sub>Wellington&nbsp;Taureka</sub> | **608** | 103 | <a href="https://github.com/BruinGrowly/Python-Code-Harmonizer">Python-Code-Harmo…</a><br><sub>★ 23</sub> | <sub>Port Moresby</sub> |
 | 5 | <a href="https://github.com/jm0535"><img src="https://avatars.githubusercontent.com/u/11036831?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jm0535">jm0535</a></b><br><sub>Jimmy&nbsp;Moses</sub> | **472** | 1,148 | <a href="https://github.com/jm0535/Workshop-Training-Manual">Workshop-Training…</a><br><sub>★ 3</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/TrevorGankarch"><img src="https://avatars.githubusercontent.com/u/65071457?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/TrevorGankarch">TrevorGankarch</a></b><br><sub>Trevor&nbsp;Gankarch</sub> | **128** | 32 |  | <sub>Port Moresby</sub> |
 | 52 | <a href="https://github.com/gbajesns"><img src="https://avatars.githubusercontent.com/u/217513396?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/gbajesns">gbajesns</a></b><br><sub>Gabriel&nbsp;Baje</sub> | **124** | 8 |  | SNS Tech |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/csiwick"><img src="https://avatars.githubusercontent.com/u/8820665?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/csiwick">csiwick</a></b><br><sub>Cain&nbsp;Siwick</sub> | **30** | 1 |  | Gentamo Head Start Scho…<br><sub>Lae</sub> |
 | 102 | <a href="https://github.com/Emperor011"><img src="https://avatars.githubusercontent.com/u/48116068?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Emperor011">Emperor011</a></b><br><sub>Emperor0ii</sub> | **29** | 0 | <a href="https://github.com/Emperor011/nictauas">nictauas</a><br><sub>★ 1</sub> | <sub>Port Moresby</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="149" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/html.svg" width="12" height="12" alt="">&nbsp;HTML&nbsp;<sub>25%</sub> | 34 | <a href="https://github.com/Amesi"><img align="center" src="https://avatars.githubusercontent.com/u/51464486?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Amesi">Amesi</a> | <a href="https://github.com/Sethsam675"><img align="center" src="https://avatars.githubusercontent.com/u/104307838?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Sethsam675">Sethsam675</a> | <a href="https://github.com/rudoq007"><img align="center" src="https://avatars.githubusercontent.com/u/62269969?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rudoq007">rudoq007</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>22%</sub> | 31 | <a href="https://github.com/BruinGrowly"><img align="center" src="https://avatars.githubusercontent.com/u/217932072?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/BruinGrowly">BruinGrowly</a> | <a href="https://github.com/alefsolutions"><img align="center" src="https://avatars.githubusercontent.com/u/161412696?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/alefsolutions">alefsolutions</a> | <a href="https://github.com/nessktn"><img align="center" src="https://avatars.githubusercontent.com/u/130320891?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/nessktn">nessktn</a> |
@@ -297,14 +297,14 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="228" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Port Moresby | 107 | <a href="https://github.com/n30dyn4m1c"><img align="center" src="https://avatars.githubusercontent.com/u/29080183?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/n30dyn4m1c">n30dyn4m1c</a> | <a href="https://github.com/myitsolutionspg"><img align="center" src="https://avatars.githubusercontent.com/u/228201899?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/myitsolutionspg">myitsolutionspg</a> | <a href="https://github.com/Emmanue707"><img align="center" src="https://avatars.githubusercontent.com/u/71161820?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Emmanue707">Emmanue707</a> |
 | Lae | 18 | <a href="https://github.com/jangap411"><img align="center" src="https://avatars.githubusercontent.com/u/77943305?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jangap411">jangap411</a> | <a href="https://github.com/JHEK675"><img align="center" src="https://avatars.githubusercontent.com/u/230714184?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/JHEK675">JHEK675</a> | <a href="https://github.com/Mckenzie-GENZIE"><img align="center" src="https://avatars.githubusercontent.com/u/208890137?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Mckenzie-GENZIE">Mckenzie-GENZIE</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="265" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/myitsolutionspg"><img align="center" src="https://avatars.githubusercontent.com/u/228201899?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/myitsolutionspg">myitsolutionspg</a><br><sub>247 days</sub> | <a href="https://github.com/n30dyn4m1c"><img align="center" src="https://avatars.githubusercontent.com/u/29080183?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/n30dyn4m1c">n30dyn4m1c</a><br><sub>230 days</sub> | <a href="https://github.com/NiuPay-Jason"><img align="center" src="https://avatars.githubusercontent.com/u/61810842?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NiuPay-Jason">NiuPay-Jason</a><br><sub>109 days</sub> |
 | **Rising fastest** | <a href="https://github.com/Amesi"><img align="center" src="https://avatars.githubusercontent.com/u/51464486?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Amesi">Amesi</a><br><sub>+130%</sub> | <a href="https://github.com/Emmanue707"><img align="center" src="https://avatars.githubusercontent.com/u/71161820?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Emmanue707">Emmanue707</a><br><sub>+48%</sub> | <a href="https://github.com/BruinGrowly"><img align="center" src="https://avatars.githubusercontent.com/u/217932072?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/BruinGrowly">BruinGrowly</a><br><sub>+28%</sub> |

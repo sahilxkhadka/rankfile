@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/herroldreal"><img src="https://avatars.githubusercontent.com/u/3398238?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/herroldreal">herroldreal</a></b><br><sub>Herrold&nbsp;H.&nbsp;Real</sub><br><br><b>11,084</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub>&nbsp;</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/donmanueldev"><img src="https://avatars.githubusercontent.com/u/46093689?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/donmanueldev">donmanueldev</a></b><br><sub>Manuel&nbsp;Duarte&nbsp;🌋</sub> | **10,998** | 1,269 | <a href="https://github.com/donmanueldev/nativephp-charts">nativephp-charts</a><br><sub>★ 10</sub> | Momotombo Devs |
 | 5 | <a href="https://github.com/slzno"><img src="https://avatars.githubusercontent.com/u/44006503?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/slzno">slzno</a></b><br><sub>Luis&nbsp;Solorzano</sub> | **9,786** | 176 | <a href="https://github.com/slzno/wickedblocks">wickedblocks</a><br><sub>★ 9</sub> | Homeflow Technologies<br><sub>León</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/davidquintr"><img src="https://avatars.githubusercontent.com/u/93105948?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/davidquintr">davidquintr</a></b><br><sub>David&nbsp;Quintanilla</sub> | **1,586** | 14 | <a href="https://github.com/davidquintr/portfolio">portfolio</a><br><sub>★ 7</sub> |  |
 | 52 | <a href="https://github.com/MiguelHG2351"><img src="https://avatars.githubusercontent.com/u/60478285?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MiguelHG2351">MiguelHG2351</a></b><br><sub>Miguel&nbsp;Hernández&nbsp;Gaitan</sub> | **1,510** | 15 | <a href="https://github.com/MiguelHG2351/Manage-Pages-landing-master">Manage-Pages-land…</a><br><sub>★ 3</sub> | Netforemost<br><sub>Managua</sub> |

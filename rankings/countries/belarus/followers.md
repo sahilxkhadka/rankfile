@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/boykopovar">boykopovar</a></b><br><sub>&nbsp;</sub><br><br><b>1,813</b><br><sub>followers</sub><br><br><sub>BSUIR</sub><br><sub><a href="https://github.com/boykopovar/AnyPS5">AnyPS5</a> ★ 64k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Azimka228"><img src="https://avatars.githubusercontent.com/u/71658005?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Azimka228">Azimka228</a></b><br><sub>Dmitriy&nbsp;Andreevich</sub> | **1,207** | 132 |  |  |
 | 5 | <a href="https://github.com/Nice3point"><img src="https://avatars.githubusercontent.com/u/20504884?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Nice3point">Nice3point</a></b><br><sub>Roman</sub> | **660** | 856 | <a href="https://github.com/Nice3point/RevitTemplates">RevitTemplates</a><br><sub>★ 471</sub> | Kinship<br><sub>Minsk</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Olgasn"><img src="https://avatars.githubusercontent.com/u/11078629?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Olgasn">Olgasn</a></b><br><sub>Asenchik&nbsp;Oleg</sub> | **95** | 243 | <a href="https://github.com/Olgasn/FuelStation">FuelStation</a><br><sub>★ 3</sub> | GSTU IT<br><sub>Gomel</sub> |
 | 52 | <a href="https://github.com/serbod"><img src="https://avatars.githubusercontent.com/u/11455997?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/serbod">serbod</a></b><br><sub>Sergey&nbsp;Bodrov</sub> | **91** | 219 | <a href="https://github.com/serbod/acs">acs</a><br><sub>★ 77</sub> | <sub>Minsk</sub> |

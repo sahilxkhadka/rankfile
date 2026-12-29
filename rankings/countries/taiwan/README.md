@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/audreyt"><img src="https://avatars.githubusercontent.com/u/20723?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/audreyt">audreyt</a></b><br><sub>唐鳳</sub><br><br><b>916</b><br><sub>points</sub><br><br><sub><a href="https://github.com/g0v">g0v</a></sub><br><sub><a href="https://github.com/audreyt/ethercalc">ethercalc</a> ★ 3.1k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/appleboy">appleboy</a></b><br><sub>Bo-Yi&nbsp;Wu</sub> | **915** | 3,644 | <a href="https://github.com/appleboy/gorush">gorush</a><br><sub>★ 8.8k</sub> | Mediatek<br><sub>Hsinchu</sub> |
 | 5 | <a href="https://github.com/narumiruna"><img src="https://avatars.githubusercontent.com/u/4680567?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/narumiruna">narumiruna</a></b><br><sub>なるみ</sub> | **906** | 27,376 | <a href="https://github.com/narumiruna/pi-extensions">pi-extensions</a><br><sub>★ 848</sub> | <sub>Taipei</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/marcusschiesser"><img src="https://avatars.githubusercontent.com/u/17126?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/marcusschiesser">marcusschiesser</a></b><br><sub>Marcus&nbsp;Schiesser</sub> | **791** | 1,069 | <a href="https://github.com/marcusschiesser/ui">ui</a><br><sub>★ 98</sub> | <a href="https://github.com/schiesser-it">schiesser-it</a> |
 | 52 | <a href="https://github.com/chia7712"><img src="https://avatars.githubusercontent.com/u/6234750?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/chia7712">chia7712</a></b><br><sub>Chia-Ping&nbsp;Tsai</sub> | **790** | 1,465 | <a href="https://github.com/chia7712/cquick">cquick</a><br><sub>★ 3</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/hsiangfeng"><img src="https://avatars.githubusercontent.com/u/19990752?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hsiangfeng">hsiangfeng</a></b><br><sub>Ray</sub> | **655** | 831 | <a href="https://github.com/hsiangfeng/APIList">APIList</a><br><sub>★ 289</sub> | 是 Ray 不是 Array<br><sub>Kaohsiung</sub> |
 | 102 | <a href="https://github.com/steward-fu"><img src="https://avatars.githubusercontent.com/u/10125704?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/steward-fu">steward-fu</a></b><br><sub>Steward&nbsp;Fu</sub> | **653** | 874 | <a href="https://github.com/steward-fu/nds">nds</a><br><sub>★ 210</sub> |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="161" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>22%</sub> | 55 | <a href="https://github.com/vinta"><img align="center" src="https://avatars.githubusercontent.com/u/652070?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/vinta">vinta</a> | <a href="https://github.com/narumiruna"><img align="center" src="https://avatars.githubusercontent.com/u/4680567?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/narumiruna">narumiruna</a> | <a href="https://github.com/Nanako0129"><img align="center" src="https://avatars.githubusercontent.com/u/44753291?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Nanako0129">Nanako0129</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>21%</sub> | 51 | <a href="https://github.com/chihsuan"><img align="center" src="https://avatars.githubusercontent.com/u/4344253?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/chihsuan">chihsuan</a> | <a href="https://github.com/jhen0409"><img align="center" src="https://avatars.githubusercontent.com/u/3001525?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jhen0409">jhen0409</a> | <a href="https://github.com/yurenju"><img align="center" src="https://avatars.githubusercontent.com/u/22155?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/yurenju">yurenju</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="256" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Taipei | 112 | <a href="https://github.com/jserv"><img align="center" src="https://avatars.githubusercontent.com/u/478921?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jserv">jserv</a> | <a href="https://github.com/narumiruna"><img align="center" src="https://avatars.githubusercontent.com/u/4680567?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/narumiruna">narumiruna</a> | <a href="https://github.com/doggy8088"><img align="center" src="https://avatars.githubusercontent.com/u/88981?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/doggy8088">doggy8088</a> |
 | Kaohsiung | 8 | <a href="https://github.com/singyichen"><img align="center" src="https://avatars.githubusercontent.com/u/71552060?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/singyichen">singyichen</a> | <a href="https://github.com/Wcc723"><img align="center" src="https://avatars.githubusercontent.com/u/3422575?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Wcc723">Wcc723</a> | <a href="https://github.com/hsiangfeng"><img align="center" src="https://avatars.githubusercontent.com/u/19990752?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hsiangfeng">hsiangfeng</a> |
@@ -306,7 +306,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="352" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/jhen0409"><img align="center" src="https://avatars.githubusercontent.com/u/3001525?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jhen0409">jhen0409</a><br><sub>365+ days</sub> | <a href="https://github.com/ronnywang"><img align="center" src="https://avatars.githubusercontent.com/u/527063?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ronnywang">ronnywang</a><br><sub>365+ days</sub> | <a href="https://github.com/hsiangfeng"><img align="center" src="https://avatars.githubusercontent.com/u/19990752?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hsiangfeng">hsiangfeng</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/runkids"><img align="center" src="https://avatars.githubusercontent.com/u/15520254?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/runkids">runkids</a><br><sub>+431%</sub> | <a href="https://github.com/ceshine"><img align="center" src="https://avatars.githubusercontent.com/u/674501?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ceshine">ceshine</a><br><sub>+420%</sub> | <a href="https://github.com/sc0Vu"><img align="center" src="https://avatars.githubusercontent.com/u/10494397?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sc0Vu">sc0Vu</a><br><sub>+364%</sub> |

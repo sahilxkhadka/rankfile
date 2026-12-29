@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/meziantou"><img src="https://avatars.githubusercontent.com/u/509220?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/meziantou">meziantou</a></b><br><sub>Gérald&nbsp;Barré</sub><br><br><b>27,872</b><br><sub>public contributions</sub><br><br><sub>Montreal</sub><br><sub><a href="https://github.com/meziantou/Meziantou.Analyzer">Meziantou.Analyzer</a> ★ 1.2k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/richlander"><img src="https://avatars.githubusercontent.com/u/2608468?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/richlander">richlander</a></b><br><sub>Rich&nbsp;Lander</sub> | **23,414** | 199 | <a href="https://github.com/richlander/container-workshop">container-workshop</a><br><sub>★ 258</sub> | <a href="https://github.com/dotnet">dotnet</a><br><sub>Seattle</sub> |
 | 5 | <a href="https://github.com/yogthos"><img src="https://avatars.githubusercontent.com/u/121208?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yogthos">yogthos</a></b><br><sub>Dmitri&nbsp;Sotnikov</sub> | **18,956** | 419 | <a href="https://github.com/yogthos/Selmer">Selmer</a><br><sub>★ 1k</sub> | Lumanu<br><sub>Toronto</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/swankjesse"><img src="https://avatars.githubusercontent.com/u/133019?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/swankjesse">swankjesse</a></b><br><sub>Jesse&nbsp;Wilson</sub> | **1,773** | 293 | <a href="https://github.com/swankjesse/hdr-emojis">hdr-emojis</a><br><sub>★ 246</sub> | Wasmo<br><sub>Kitchener</sub> |
 | 52 | <a href="https://github.com/defuse"><img src="https://avatars.githubusercontent.com/u/4211072?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/defuse">defuse</a></b><br><sub>Taylor&nbsp;Hornby</sub> | **1,700** | 0 | <a href="https://github.com/defuse/php-encryption">php-encryption</a><br><sub>★ 3.9k</sub> | Zcash Foundation &#47; Defu…<br><sub>Calgary</sub> |

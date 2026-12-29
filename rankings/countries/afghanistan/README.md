@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/EhsanEhrari"><img src="https://avatars.githubusercontent.com/u/14053575?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/EhsanEhrari">EhsanEhrari</a></b><br><sub>Mohammad&nbsp;Ehsan&nbsp;Ehrari</sub><br><br><b>710</b><br><sub>points</sub><br><br><sub><a href="https://github.com/CodeToInspire">CodeToInspire</a></sub><br><sub><a href="https://github.com/EhsanEhrari/telegramBot">telegramBot</a> ★ 6</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/snavid-dev"><img src="https://avatars.githubusercontent.com/u/58168739?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/snavid-dev">snavid-dev</a></b><br><sub>Sayed&nbsp;Navid&nbsp;Azimi</sub> | **667** | 324 | <a href="https://github.com/snavid-dev/Ehya-Reactjs">Ehya-Reactjs</a><br><sub>★ 5</sub> | Cyborg Tech Creative Ag… |
 | 5 | <a href="https://github.com/YaserZarifi"><img src="https://avatars.githubusercontent.com/u/109222371?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/YaserZarifi">YaserZarifi</a></b><br><sub>Yaser&nbsp;Zarifi</sub> | **664** | 1,139 | <a href="https://github.com/YaserZarifi/TeleDownloader-Telegram-Download-Manager-">TeleDownloader-Te…</a><br><sub>★ 13</sub> | SharifiNeya Travel Serv…<br><sub>Kabul</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/TajMohammadSalemi"><img src="https://avatars.githubusercontent.com/u/136044087?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/TajMohammadSalemi">TajMohammadSalemi</a></b><br><sub>Taj&nbsp;Mohammad</sub> | **463** | 9 | <a href="https://github.com/TajMohammadSalemi/exam_game">exam&#95;game</a><br><sub>★ 13</sub> | AFDA |
 | 52 | <a href="https://github.com/RezaHabibi1001"><img src="https://avatars.githubusercontent.com/u/74239217?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/RezaHabibi1001">RezaHabibi1001</a></b><br><sub>Reza&nbsp;Habibi</sub> | **458** | 24 | <a href="https://github.com/RezaHabibi1001/learningBox">learningBox</a><br><sub>★ 1</sub> | Hindukosh Bridge |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/alihussainzada"><img src="https://avatars.githubusercontent.com/u/181482329?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alihussainzada">alihussainzada</a></b><br><sub>A&nbsp;L&nbsp;I</sub> | **322** | 53 | <a href="https://github.com/alihussainzada/BugHunterMethodology">BugHunterMethodol…</a><br><sub>★ 182</sub> |  |
 | 102 | <a href="https://github.com/HanifullahJamalzai"><img src="https://avatars.githubusercontent.com/u/43265047?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/HanifullahJamalzai">HanifullahJamalzai</a></b><br><sub>Hanifullah&nbsp;Jamalzai</sub> | **320** | 2 | <a href="https://github.com/HanifullahJamalzai/Milestone_Final_blog_Project">Milestone&#95;Final&#95;b…</a><br><sub>★ 9</sub> | Open to Work<br><sub>Kabul</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>42%</sub> | 99 | <a href="https://github.com/Nasratullah-Shafiq"><img align="center" src="https://avatars.githubusercontent.com/u/106862270?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Nasratullah-Shafiq">Nasratullah-Shafiq</a> | <a href="https://github.com/EhsanEhrari"><img align="center" src="https://avatars.githubusercontent.com/u/14053575?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/EhsanEhrari">EhsanEhrari</a> | <a href="https://github.com/snavid-dev"><img align="center" src="https://avatars.githubusercontent.com/u/58168739?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/snavid-dev">snavid-dev</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>12%</sub> | 29 | <a href="https://github.com/YaserZarifi"><img align="center" src="https://avatars.githubusercontent.com/u/109222371?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/YaserZarifi">YaserZarifi</a> | <a href="https://github.com/Satayesh-Esmaily"><img align="center" src="https://avatars.githubusercontent.com/u/206318544?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Satayesh-Esmaily">Satayesh-Esmaily</a> | <a href="https://github.com/mahdijafaridev"><img align="center" src="https://avatars.githubusercontent.com/u/60805406?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mahdijafaridev">mahdijafaridev</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="196" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Kabul | 119 | <a href="https://github.com/ahmadullahmukhlis"><img align="center" src="https://avatars.githubusercontent.com/u/112787367?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ahmadullahmukhlis">ahmadullahmukhlis</a> | <a href="https://github.com/YaserZarifi"><img align="center" src="https://avatars.githubusercontent.com/u/109222371?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/YaserZarifi">YaserZarifi</a> | <a href="https://github.com/ashrafomid2025"><img align="center" src="https://avatars.githubusercontent.com/u/200481600?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ashrafomid2025">ashrafomid2025</a> |
 | Herat | 44 | <a href="https://github.com/EhsanEhrari"><img align="center" src="https://avatars.githubusercontent.com/u/14053575?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/EhsanEhrari">EhsanEhrari</a> | <a href="https://github.com/hamidullah-hamidi"><img align="center" src="https://avatars.githubusercontent.com/u/169015544?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hamidullah-hamidi">hamidullah-hamidi</a> | <a href="https://github.com/AbdulQaharRahmani"><img align="center" src="https://avatars.githubusercontent.com/u/72060828?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AbdulQaharRahmani">AbdulQaharRahmani</a> |
@@ -305,7 +305,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="200" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/Nasratullah-Shafiq"><img align="center" src="https://avatars.githubusercontent.com/u/106862270?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Nasratullah-Shafiq">Nasratullah-Shafiq</a><br><sub>365+ days</sub> | <a href="https://github.com/Hussain-hamim"><img align="center" src="https://avatars.githubusercontent.com/u/94266855?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Hussain-hamim">Hussain-hamim</a><br><sub>115 days</sub> | <a href="https://github.com/YaserZarifi"><img align="center" src="https://avatars.githubusercontent.com/u/109222371?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/YaserZarifi">YaserZarifi</a><br><sub>108 days</sub> |
 | **Rising fastest** | <a href="https://github.com/noorullahazizidxb"><img align="center" src="https://avatars.githubusercontent.com/u/146918490?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/noorullahazizidxb">noorullahazizidxb</a><br><sub>+185%</sub> | <a href="https://github.com/sulimanshams"><img align="center" src="https://avatars.githubusercontent.com/u/155476691?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sulimanshams">sulimanshams</a><br><sub>+143%</sub> | <a href="https://github.com/kazimkayhan"><img align="center" src="https://avatars.githubusercontent.com/u/70243719?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kazimkayhan">kazimkayhan</a><br><sub>+103%</sub> |

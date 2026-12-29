@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Xpirix"><img src="https://avatars.githubusercontent.com/u/43842786?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Xpirix">Xpirix</a></b><br><sub>Lova&nbsp;Andriarimalala</sub><br><br><b>11,882</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/Xpirix/qgis-osint">qgis-osint</a> ★ 80</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/mgcodeur"><img src="https://avatars.githubusercontent.com/u/91603608?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mgcodeur">mgcodeur</a></b><br><sub>Jimmy&nbsp;Raphaël&nbsp;&#40;Iharena&#41;</sub> | **11,286** | 224 | <a href="https://github.com/mgcodeur/laravel-currency-converter">laravel-currency-…</a><br><sub>★ 53</sub> | Paneramg, Mgcodeur |
 | 5 | <a href="https://github.com/josoavj"><img src="https://avatars.githubusercontent.com/u/76913187?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/josoavj">josoavj</a></b><br><sub>Josoa&nbsp;Vonjiniaina</sub> | **10,067** | 8,550 | <a href="https://github.com/josoavj/lvlmindapp">lvlmindapp</a><br><sub>★ 21</sub> | <a href="https://github.com/APEXNovaLabs">APEXNovaLabs</a><br><sub>Antananarivo</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/kenny516"><img src="https://avatars.githubusercontent.com/u/126701465?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kenny516">kenny516</a></b><br><sub>Chan&nbsp;Kenny</sub> | **1,858** | 353 | <a href="https://github.com/kenny516/TextAid">TextAid</a><br><sub>★ 5</sub> |  |
 | 52 | <a href="https://github.com/krishna2206"><img src="https://avatars.githubusercontent.com/u/86867653?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/krishna2206">krishna2206</a></b><br><sub>ANHY&nbsp;Krishna&nbsp;Narayana&nbsp;F…</sub> | **1,838** | 388 | <a href="https://github.com/krishna2206/google-lens-python">google-lens-python</a><br><sub>★ 43</sub> | <sub>Fianarantsoa</sub> |

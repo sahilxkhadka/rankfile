@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/AndersonKouadioDev"><img src="https://avatars.githubusercontent.com/u/97792295?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/AndersonKouadioDev">AndersonKouadioDev</a></b><br><sub>&nbsp;</sub><br><br><b>1,991</b><br><sub>public contributions</sub><br><br><sub>AndersonKouadioDev · Abidjan-Côte d'Ivoire</sub><br><sub>&nbsp;</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/codescooper"><img src="https://avatars.githubusercontent.com/u/63173572?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/codescooper">codescooper</a></b><br><sub>Code&nbsp;Scooper</sub> | **1,399** | 0 | <a href="https://github.com/codescooper/afrocodeurs">afrocodeurs</a><br><sub>★ 6</sub> | AwemA<br><sub>Abidjan</sub> |
 | 5 | <a href="https://github.com/daohassane"><img src="https://avatars.githubusercontent.com/u/20245644?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/daohassane">daohassane</a></b><br><sub>Hassane&nbsp;Dao</sub> | **1,183** | 2,407 |  | Nascent Tech<br><sub>Côte d'ivoire</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ALLOMOH"><img src="https://avatars.githubusercontent.com/u/105246117?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ALLOMOH">ALLOMOH</a></b><br><sub>SaurakiDev</sub> | **185** | 473 | <a href="https://github.com/ALLOMOH/mariage-seydou-habi">mariage-seydou-ha…</a><br><sub>★ 1</sub> | <a href="https://github.com/ITEXPERTS4AFRICA">ITEXPERTS4AFRICA</a><br><sub>Abidjan Macory</sub> |
 | 52 | <a href="https://github.com/felver-dev"><img src="https://avatars.githubusercontent.com/u/160116882?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/felver-dev">felver-dev</a></b><br><sub>Mayandza&nbsp;Ngouala&nbsp;Jules…</sub> | **183** | 3,445 | <a href="https://github.com/felver-dev/whatsapp_clone_mobile_version">whatsapp&#95;clone&#95;mo…</a><br><sub>★ 3</sub> | FinAfrica &#64;MCI-CARE<br><sub>Abidjan</sub> |

@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Zebedeu"><img src="https://avatars.githubusercontent.com/u/12781593?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Zebedeu">Zebedeu</a></b><br><sub>Marcio&nbsp;Zebedeu</sub><br><br><b>724</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/Zebedeu/fastify-sendgrid">fastify-sendgrid</a> ★ 3</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Adyllsxn"><img src="https://avatars.githubusercontent.com/u/193728652?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Adyllsxn">Adyllsxn</a></b><br><sub>Domingos&nbsp;Nascimento</sub> | **713** | 530 | <a href="https://github.com/Adyllsxn/rn-finance-ui">rn-finance-ui</a><br><sub>★ 2</sub> | innovaqui<br><sub>Luanda</sub> |
 | 5 | <a href="https://github.com/FidelMaluto"><img src="https://avatars.githubusercontent.com/u/206902031?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/FidelMaluto">FidelMaluto</a></b> | **675** | 875 | <a href="https://github.com/FidelMaluto/projetoAgenda">projetoAgenda</a><br><sub>★ 5</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/rsambing"><img src="https://avatars.githubusercontent.com/u/89318804?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rsambing">rsambing</a></b><br><sub>Reinaldo&nbsp;Sambinga</sub> | **423** | 88 | <a href="https://github.com/rsambing/smart-tour">smart-tour</a><br><sub>★ 5</sub> | Selenium - Digital Solu…<br><sub>Luanda</sub> |
 | 52 | <a href="https://github.com/dcanhanga"><img src="https://avatars.githubusercontent.com/u/76398540?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dcanhanga">dcanhanga</a></b><br><sub>Domingos&nbsp;Canhanga</sub> | **417** | 11 |  |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/braulio94"><img src="https://avatars.githubusercontent.com/u/20057010?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/braulio94">braulio94</a></b><br><sub>Braulio&nbsp;Cassule</sub> | **302** | 0 | <a href="https://github.com/braulio94/menu_flutter">menu&#95;flutter</a><br><sub>★ 620</sub> | <a href="https://github.com/selenium-digital">selenium-digital</a><br><sub>Luanda</sub> |
 | 102 | <a href="https://github.com/IgorSemed0"><img src="https://avatars.githubusercontent.com/u/144636650?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/IgorSemed0">IgorSemed0</a></b><br><sub>Igor&nbsp;Semedo</sub> | **302** | 142 | <a href="https://github.com/IgorSemed0/casper">casper</a><br><sub>★ 7</sub> | ITEL - Telecomunication…<br><sub>Luanda</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>26%</sub> | 62 | <a href="https://github.com/alberto-rj"><img align="center" src="https://avatars.githubusercontent.com/u/160677568?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/alberto-rj">alberto-rj</a> | <a href="https://github.com/noejunior299"><img align="center" src="https://avatars.githubusercontent.com/u/153394025?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/noejunior299">noejunior299</a> | <a href="https://github.com/Zebedeu"><img align="center" src="https://avatars.githubusercontent.com/u/12781593?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Zebedeu">Zebedeu</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>22%</sub> | 53 | <a href="https://github.com/FidelMaluto"><img align="center" src="https://avatars.githubusercontent.com/u/206902031?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/FidelMaluto">FidelMaluto</a> | <a href="https://github.com/ithustle"><img align="center" src="https://avatars.githubusercontent.com/u/5114680?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ithustle">ithustle</a> | <a href="https://github.com/aurennunes"><img align="center" src="https://avatars.githubusercontent.com/u/64491235?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/aurennunes">aurennunes</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="195" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Luanda | 176 | <a href="https://github.com/alberto-rj"><img align="center" src="https://avatars.githubusercontent.com/u/160677568?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/alberto-rj">alberto-rj</a> | <a href="https://github.com/noejunior299"><img align="center" src="https://avatars.githubusercontent.com/u/153394025?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/noejunior299">noejunior299</a> | <a href="https://github.com/Adyllsxn"><img align="center" src="https://avatars.githubusercontent.com/u/193728652?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Adyllsxn">Adyllsxn</a> |
 | Benguela | 5 | <a href="https://github.com/aldmiropassagem"><img align="center" src="https://avatars.githubusercontent.com/u/40764201?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/aldmiropassagem">aldmiropassagem</a> | <a href="https://github.com/Emanuel-Marques"><img align="center" src="https://avatars.githubusercontent.com/u/70699733?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Emanuel-Marques">Emanuel-Marques</a> | <a href="https://github.com/Francisco-Fetapi"><img align="center" src="https://avatars.githubusercontent.com/u/74926014?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Francisco-Fetapi">Francisco-Fetapi</a> |
@@ -305,7 +305,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="282" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/DumiJDev"><img align="center" src="https://avatars.githubusercontent.com/u/72232653?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/DumiJDev">DumiJDev</a><br><sub>155 days</sub> | <a href="https://github.com/noejunior299"><img align="center" src="https://avatars.githubusercontent.com/u/153394025?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/noejunior299">noejunior299</a><br><sub>24 days</sub> | <a href="https://github.com/JoseCage"><img align="center" src="https://avatars.githubusercontent.com/u/4200487?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/JoseCage">JoseCage</a><br><sub>24 days</sub> |
 | **Rising fastest** | <a href="https://github.com/jedin01"><img align="center" src="https://avatars.githubusercontent.com/u/147453866?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jedin01">jedin01</a><br><sub>+334%</sub> | <a href="https://github.com/Algoritmo2018"><img align="center" src="https://avatars.githubusercontent.com/u/97770449?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Algoritmo2018">Algoritmo2018</a><br><sub>+265%</sub> | <a href="https://github.com/noejunior299"><img align="center" src="https://avatars.githubusercontent.com/u/153394025?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/noejunior299">noejunior299</a><br><sub>+229%</sub> |

@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/EdgarEldy"><img src="https://avatars.githubusercontent.com/u/26207338?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/EdgarEldy">EdgarEldy</a></b><br><sub>EDGAR&nbsp;MUHAMYANGABO</sub><br><br><b>760</b><br><sub>points</sub><br><br><sub><a href="https://github.com/Accenture">Accenture</a></sub><br><sub><a href="https://github.com/EdgarEldy/nodejs-express-sequelize-tutorial">nodejs-express-se…</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/asvinb"><img src="https://avatars.githubusercontent.com/u/31818?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/asvinb">asvinb</a></b><br><sub>Asvin&nbsp;Balloo</sub> | **724** | 2,030 | <a href="https://github.com/asvinb/pixidou">pixidou</a><br><sub>★ 43</sub> | <a href="https://github.com/10up">10up</a> |
 | 5 | <a href="https://github.com/BarbUk"><img src="https://avatars.githubusercontent.com/u/64371?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BarbUk">BarbUk</a></b><br><sub>Julien&nbsp;Virey</sub> | **700** | 728 | <a href="https://github.com/BarbUk/dotfiles">dotfiles</a><br><sub>★ 34</sub> | <a href="https://github.com/oceandba">oceandba</a> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/KingshukChatterjee007"><img src="https://avatars.githubusercontent.com/u/117096809?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/KingshukChatterjee007">KingshukChatterjee007</a></b><br><sub>Lee</sub> | **432** | 512 | <a href="https://github.com/KingshukChatterjee007/Omniray-Avx2-Cpu-based-SLAM-framework">Omniray-Avx2-Cpu-…</a><br><sub>★ 11</sub> | Nexveda<br><sub>quatre bornes</sub> |
 | 52 | <a href="https://github.com/rohan-bhautoo"><img src="https://avatars.githubusercontent.com/u/47154593?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rohan-bhautoo">rohan-bhautoo</a></b><br><sub>Rohan</sub> | **428** | 75 | <a href="https://github.com/rohan-bhautoo/Python-Web-Scraper">Python-Web-Scraper</a><br><sub>★ 4</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Nehal-Bhautoo"><img src="https://avatars.githubusercontent.com/u/66138528?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Nehal-Bhautoo">Nehal-Bhautoo</a></b><br><sub>Nehal&nbsp;Bhautoo</sub> | **273** | 7 | <a href="https://github.com/Nehal-Bhautoo/Flutter-Voice-Control-App">Flutter-Voice-Con…</a><br><sub>★ 6</sub> | Uniicy |
 | 102 | <a href="https://github.com/oleg-nar"><img src="https://avatars.githubusercontent.com/u/286403874?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/oleg-nar">oleg-nar</a></b><br><sub>Oleg&nbsp;Narainen</sub> | **273** | 19 | <a href="https://github.com/oleg-nar/vulnchecker">vulnchecker</a><br><sub>★ 1</sub> | Team Black Reef |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="127" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>22%</sub> | 52 | <a href="https://github.com/VincentChuWaiChow"><img align="center" src="https://avatars.githubusercontent.com/u/15792229?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/VincentChuWaiChow">VincentChuWaiChow</a> | <a href="https://github.com/Abdur-rahmaanJ"><img align="center" src="https://avatars.githubusercontent.com/u/22630684?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Abdur-rahmaanJ">Abdur-rahmaanJ</a> | <a href="https://github.com/w1am"><img align="center" src="https://avatars.githubusercontent.com/u/33353798?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/w1am">w1am</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>17%</sub> | 41 | <a href="https://github.com/cedpoilly"><img align="center" src="https://avatars.githubusercontent.com/u/11003819?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/cedpoilly">cedpoilly</a> | <a href="https://github.com/oliverox"><img align="center" src="https://avatars.githubusercontent.com/u/874858?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/oliverox">oliverox</a> | <a href="https://github.com/Spimy"><img align="center" src="https://avatars.githubusercontent.com/u/34989646?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Spimy">Spimy</a> |
@@ -297,14 +297,14 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="191" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Port Louis | 8 | <a href="https://github.com/percymamedy"><img align="center" src="https://avatars.githubusercontent.com/u/11259669?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/percymamedy">percymamedy</a> | <a href="https://github.com/damevin"><img align="center" src="https://avatars.githubusercontent.com/u/72107589?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/damevin">damevin</a> | <a href="https://github.com/VishSeen"><img align="center" src="https://avatars.githubusercontent.com/u/13452864?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/VishSeen">VishSeen</a> |
 | Quatre Bornes | 3 | <a href="https://github.com/KingshukChatterjee007"><img align="center" src="https://avatars.githubusercontent.com/u/117096809?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/KingshukChatterjee007">KingshukChatterjee007</a> | <a href="https://github.com/hajahim"><img align="center" src="https://avatars.githubusercontent.com/u/6651353?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hajahim">hajahim</a> | <a href="https://github.com/kev1n2001"><img align="center" src="https://avatars.githubusercontent.com/u/20770549?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kev1n2001">kev1n2001</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="238" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/VincentChuWaiChow"><img align="center" src="https://avatars.githubusercontent.com/u/15792229?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/VincentChuWaiChow">VincentChuWaiChow</a><br><sub>90 days</sub> | <a href="https://github.com/Emmastro"><img align="center" src="https://avatars.githubusercontent.com/u/40155399?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Emmastro">Emmastro</a><br><sub>44 days</sub> | <a href="https://github.com/borissedov"><img align="center" src="https://avatars.githubusercontent.com/u/6469157?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/borissedov">borissedov</a><br><sub>43 days</sub> |
 | **Rising fastest** | <a href="https://github.com/cbillowes"><img align="center" src="https://avatars.githubusercontent.com/u/4352871?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/cbillowes">cbillowes</a><br><sub>+337%</sub> | <a href="https://github.com/sleepinzombie"><img align="center" src="https://avatars.githubusercontent.com/u/39788411?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sleepinzombie">sleepinzombie</a><br><sub>+287%</sub> | <a href="https://github.com/zfir"><img align="center" src="https://avatars.githubusercontent.com/u/21692092?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/zfir">zfir</a><br><sub>+238%</sub> |

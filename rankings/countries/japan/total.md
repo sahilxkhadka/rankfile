@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/100yenadmin"><img src="https://avatars.githubusercontent.com/u/239388517?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/100yenadmin">100yenadmin</a></b><br><sub>EVA</sub><br><br><b>60,601</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/electricsheephq">electricsheephq</a> · Tokyo</sub><br><sub><a href="https://github.com/100yenadmin/hermes-plan-mode">hermes-plan-mode</a> ★ 1.5k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/tokuhirom"><img src="https://avatars.githubusercontent.com/u/21084?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tokuhirom">tokuhirom</a></b><br><sub>Tokuhiro&nbsp;Matsuno</sub> | **48,208** | 47,940 | <a href="https://github.com/tokuhirom/plenv">plenv</a><br><sub>★ 541</sub> | Sakura Internet<br><sub>Tokyo</sub> |
 | 5 | <a href="https://github.com/mizchi"><img src="https://avatars.githubusercontent.com/u/73962?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mizchi">mizchi</a></b><br><sub>Kotaro&nbsp;Chikuba</sub> | **45,351** | 39,400 | <a href="https://github.com/mizchi/similarity">similarity</a><br><sub>★ 852</sub> | <sub>Tokyo</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/hajimehoshi"><img src="https://avatars.githubusercontent.com/u/16950?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hajimehoshi">hajimehoshi</a></b><br><sub>Hajime&nbsp;Hoshi</sub> | **9,494** | 6,360 | <a href="https://github.com/hajimehoshi/ebiten">ebiten</a><br><sub>★ 14k</sub> | Odencat<br><sub>Tokyo</sub> |
 | 52 | <a href="https://github.com/seratch"><img src="https://avatars.githubusercontent.com/u/19658?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/seratch">seratch</a></b><br><sub>Kazuhiro&nbsp;Sera</sub> | **9,462** | 3,914 | <a href="https://github.com/seratch/AWScala">AWScala</a><br><sub>★ 727</sub> | OpenAI<br><sub>Tokyo</sub> |

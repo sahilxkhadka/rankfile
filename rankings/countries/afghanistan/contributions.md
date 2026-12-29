@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/basirkhan1995"><img src="https://avatars.githubusercontent.com/u/84018858?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/basirkhan1995">basirkhan1995</a></b><br><sub>Basir&nbsp;Hashimi</sub><br><br><b>4,093</b><br><sub>public contributions</sub><br><br><sub>Zaitoon</sub><br><sub><a href="https://github.com/basirkhan1995/flutter_OneTimeOnboarding">flutter&#95;OneTimeOn…</a> ★ 12</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/khalidafghanmal"><img src="https://avatars.githubusercontent.com/u/77006219?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/khalidafghanmal">khalidafghanmal</a></b><br><sub>khalid&nbsp;afghanmal</sub> | **2,840** | 1,946 | <a href="https://github.com/khalidafghanmal/react-portfolio">react-portfolio</a><br><sub>★ 9</sub> | Smart City Solution ICT |
 | 5 | <a href="https://github.com/alawoddin"><img src="https://avatars.githubusercontent.com/u/160042193?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alawoddin">alawoddin</a></b><br><sub>Alawoddin&nbsp;khedmat</sub> | **2,710** | 0 | <a href="https://github.com/alawoddin/ai-saas-content-platform">ai-saas-content-p…</a><br><sub>★ 8</sub> | tawana<br><sub>kabul</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/MahdiRezaeiDev"><img src="https://avatars.githubusercontent.com/u/50738922?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MahdiRezaeiDev">MahdiRezaeiDev</a></b><br><sub>Mahdi&nbsp;Rezaei</sub> | **128** | 3,865 | <a href="https://github.com/MahdiRezaeiDev/Awesome-books">Awesome-books</a><br><sub>★ 18</sub> | <sub>Kabul</sub> |
 | 52 | <a href="https://github.com/NedaTawakoli"><img src="https://avatars.githubusercontent.com/u/254510489?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/NedaTawakoli">NedaTawakoli</a></b><br><sub>Neda&nbsp;Tawakoli</sub> | **124** | 0 |  |  |

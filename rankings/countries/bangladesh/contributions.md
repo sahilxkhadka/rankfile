@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/NHTanvir"><img src="https://avatars.githubusercontent.com/u/36070006?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/NHTanvir">NHTanvir</a></b><br><sub>Naymul&nbsp;Hasan&nbsp;Tanvir</sub><br><br><b>5,337</b><br><sub>public contributions</sub><br><br><sub><a href="https://github.com/codexpertio">codexpertio</a> · Dhaka</sub><br><sub><a href="https://github.com/NHTanvir/wp-pond">wp-pond</a> ★ 136</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/tracolerd"><img src="https://avatars.githubusercontent.com/u/287740757?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tracolerd">tracolerd</a></b><br><sub>Nurul&nbsp;Faiyaz</sub> | **3,820** | 2,252 | <a href="https://github.com/tracolerd/JAVA-GUI-Calculator">JAVA-GUI-Calculat…</a><br><sub>★ 3</sub> | <sub>Dhaka</sub> |
 | 5 | <a href="https://github.com/Mahmud0808"><img src="https://avatars.githubusercontent.com/u/29881338?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Mahmud0808">Mahmud0808</a></b><br><sub>DrDisagree</sub> | **3,083** | 7,135 | <a href="https://github.com/Mahmud0808/Iconify">Iconify</a><br><sub>★ 3.3k</sub> |  |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/easylearningbd"><img src="https://avatars.githubusercontent.com/u/47516621?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/easylearningbd">easylearningbd</a></b><br><sub>easy&nbsp;Learning</sub> | **502** | 0 | <a href="https://github.com/easylearningbd/advance-ecommerce-project">advance-ecommerce…</a><br><sub>★ 59</sub> | easy Learning |
 | 52 | <a href="https://github.com/msrofficial"><img src="https://avatars.githubusercontent.com/u/103588995?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/msrofficial">msrofficial</a></b><br><sub>MD&nbsp;Sakibur&nbsp;Rahman</sub> | **450** | 383 | <a href="https://github.com/msrofficial/WiFuX">WiFuX</a><br><sub>★ 159</sub> | <sub>Meherpur</sub> |

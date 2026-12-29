@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Dark-Xploit"><img src="https://avatars.githubusercontent.com/u/185170039?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Dark-Xploit">Dark-Xploit</a></b><br><sub>Tylor</sub><br><br><b>26,301</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/Dark-Xploit/CypherX">CypherX</a> ★ 3k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Baraka-Mulumia"><img src="https://avatars.githubusercontent.com/u/65751779?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Baraka-Mulumia">Baraka-Mulumia</a></b><br><sub>Baraka&nbsp;Mulumia</sub> | **19,070** | 398 | <a href="https://github.com/Baraka-Mulumia/Baraka-Mulumia">Baraka-Mulumia</a><br><sub>★ 2</sub> | Mshindi Creations |
 | 5 | <a href="https://github.com/NexusGKSoftwares"><img src="https://avatars.githubusercontent.com/u/186822374?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/NexusGKSoftwares">NexusGKSoftwares</a></b><br><sub>Eng.&nbsp;Gideon&nbsp;Bett</sub> | **18,479** | 1,750 | <a href="https://github.com/NexusGKSoftwares/DJANGO-PROJECT">DJANGO-PROJECT</a><br><sub>★ 11</sub> | Tekvora Systems |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Valentino-Junior"><img src="https://avatars.githubusercontent.com/u/87479153?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Valentino-Junior">Valentino-Junior</a></b><br><sub>Valentino</sub> | **2,238** | 126 | <a href="https://github.com/Valentino-Junior/japanese-snack-blog">japanese-snack-bl…</a><br><sub>★ 4</sub> | &#64;Kiungor &#124;&#64;Valortechhub…<br><sub>Nairobi</sub> |
 | 52 | <a href="https://github.com/programmingChiira"><img src="https://avatars.githubusercontent.com/u/60813291?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/programmingChiira">programmingChiira</a></b><br><sub>Dennis&nbsp;Chiira</sub> | **2,207** | 10 | <a href="https://github.com/programmingChiira/laravel-vue-medical-clinic">laravel-vue-medic…</a><br><sub>★ 10</sub> | Tpping |

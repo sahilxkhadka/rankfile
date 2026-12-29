@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/mkhairi"><img src="https://avatars.githubusercontent.com/u/7901659?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mkhairi">mkhairi</a></b><br><sub>Khairi&nbsp;Adnan</sub><br><br><b>827</b><br><sub>points</sub><br><br><sub><a href="https://github.com/tekno-labs">tekno-labs</a> · Shah Alam</sub><br><sub><a href="https://github.com/mkhairi/materialize-sass">materialize-sass</a> ★ 799</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/wongjiahau"><img src="https://avatars.githubusercontent.com/u/23183656?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/wongjiahau">wongjiahau</a></b><br><sub>WJH</sub> | **819** | 3,038 | <a href="https://github.com/wongjiahau/Displaying-XAML">Displaying-XAML</a><br><sub>★ 44</sub> |  |
 | 5 | <a href="https://github.com/leoloso"><img src="https://avatars.githubusercontent.com/u/1981996?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/leoloso">leoloso</a></b><br><sub>Leonardo&nbsp;Losoviz</sub> | **816** | 13,471 | <a href="https://github.com/leoloso/block-metadata">block-metadata</a><br><sub>★ 12</sub> | Gato GraphQL<br><sub>Kuala Lumpur</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/addisonschultz"><img src="https://avatars.githubusercontent.com/u/42930383?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/addisonschultz">addisonschultz</a></b><br><sub>Addison</sub> | **600** | 422 | <a href="https://github.com/addisonschultz/stencil-framer-components">stencil-framer-co…</a><br><sub>★ 11</sub> | <a href="https://github.com/gitbookIO">gitbookIO</a><br><sub>Tokyo</sub> |
 | 52 | <a href="https://github.com/amirahnasihah"><img src="https://avatars.githubusercontent.com/u/89834315?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/amirahnasihah">amirahnasihah</a></b><br><sub>Amirah&nbsp;Nasihah</sub> | **599** | 659 | <a href="https://github.com/amirahnasihah/frontend-development">frontend-developm…</a><br><sub>★ 8</sub> | <a href="https://github.com/doktahoo">doktahoo</a> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/dark-warlord14"><img src="https://avatars.githubusercontent.com/u/25666147?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dark-warlord14">dark-warlord14</a></b> | **427** | 218 | <a href="https://github.com/dark-warlord14/JSScanner">JSScanner</a><br><sub>★ 269</sub> | deriv |
 | 102 | <a href="https://github.com/darwishathibi"><img src="https://avatars.githubusercontent.com/u/119912350?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/darwishathibi">darwishathibi</a></b><br><sub>Darwis&nbsp;Shathibi</sub> | **424** | 47 | <a href="https://github.com/darwishathibi/claude-audit-agents">claude-audit-agen…</a><br><sub>★ 2</sub> | IIUM |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>20%</sub> | 48 | <a href="https://github.com/dnth"><img align="center" src="https://avatars.githubusercontent.com/u/6821286?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dnth">dnth</a> | <a href="https://github.com/Kiyoraka"><img align="center" src="https://avatars.githubusercontent.com/u/94098971?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Kiyoraka">Kiyoraka</a> | <a href="https://github.com/shuvonsec"><img align="center" src="https://avatars.githubusercontent.com/u/83355567?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/shuvonsec">shuvonsec</a> |
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>15%</sub> | 35 | <a href="https://github.com/farhan-syah"><img align="center" src="https://avatars.githubusercontent.com/u/45132618?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/farhan-syah">farhan-syah</a> | <a href="https://github.com/data-gov-my"><img align="center" src="https://avatars.githubusercontent.com/u/127065101?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/data-gov-my">data-gov-my</a> | <a href="https://github.com/rob0pup"><img align="center" src="https://avatars.githubusercontent.com/u/38285616?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rob0pup">rob0pup</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="217" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Kuala Lumpur | 82 | <a href="https://github.com/leoloso"><img align="center" src="https://avatars.githubusercontent.com/u/1981996?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/leoloso">leoloso</a> | <a href="https://github.com/dnth"><img align="center" src="https://avatars.githubusercontent.com/u/6821286?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dnth">dnth</a> | <a href="https://github.com/iqfareez"><img align="center" src="https://avatars.githubusercontent.com/u/60868965?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/iqfareez">iqfareez</a> |
 | Selangor | 12 | <a href="https://github.com/rc-chuah"><img align="center" src="https://avatars.githubusercontent.com/u/44928288?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rc-chuah">rc-chuah</a> | <a href="https://github.com/bittensorrider"><img align="center" src="https://avatars.githubusercontent.com/u/280573057?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/bittensorrider">bittensorrider</a> | <a href="https://github.com/Darkguyaiman"><img align="center" src="https://avatars.githubusercontent.com/u/204969660?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Darkguyaiman">Darkguyaiman</a> |
@@ -308,7 +308,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="340" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/data-gov-my"><img align="center" src="https://avatars.githubusercontent.com/u/127065101?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/data-gov-my">data-gov-my</a><br><sub>365+ days</sub> | <a href="https://github.com/syarief02"><img align="center" src="https://avatars.githubusercontent.com/u/105992338?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/syarief02">syarief02</a><br><sub>365+ days</sub> | <a href="https://github.com/byte"><img align="center" src="https://avatars.githubusercontent.com/u/61067?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/byte">byte</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/Thevesh"><img align="center" src="https://avatars.githubusercontent.com/u/16397572?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Thevesh">Thevesh</a><br><sub>+242%</sub> | <a href="https://github.com/szeyu"><img align="center" src="https://avatars.githubusercontent.com/u/34510821?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/szeyu">szeyu</a><br><sub>+210%</sub> | <a href="https://github.com/kagesenshi"><img align="center" src="https://avatars.githubusercontent.com/u/480984?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kagesenshi">kagesenshi</a><br><sub>+180%</sub> |

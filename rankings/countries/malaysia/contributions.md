@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/data-gov-my"><img src="https://avatars.githubusercontent.com/u/127065101?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/data-gov-my">data-gov-my</a></b><br><sub>data.gov.my</sub><br><br><b>8,604</b><br><sub>public contributions</sub><br><br><sub>Putrajaya</sub><br><sub><a href="https://github.com/data-gov-my/datagovmy-front">datagovmy-front</a> ★ 159</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/syarief02"><img src="https://avatars.githubusercontent.com/u/105992338?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/syarief02">syarief02</a></b><br><sub>Syarief&nbsp;Azman</sub> | **7,777** | 3,132 | <a href="https://github.com/syarief02/gemini-flow">gemini-flow</a><br><sub>★ 12</sub> | National Pharmaceutical… |
 | 5 | <a href="https://github.com/melvinchia3636"><img src="https://avatars.githubusercontent.com/u/64565584?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/melvinchia3636">melvinchia3636</a></b><br><sub>Melvin&nbsp;Chia</sub> | **7,502** | 1,041 | <a href="https://github.com/melvinchia3636/image-encryption">image-encryption</a><br><sub>★ 19</sub> | <sub>Johor</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/flanfly"><img src="https://avatars.githubusercontent.com/u/5614769?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/flanfly">flanfly</a></b><br><sub>Kai&nbsp;Michaelis</sub> | **476** | 225 | <a href="https://github.com/flanfly/ron-crdt">ron-crdt</a><br><sub>★ 20</sub> | &#64;open-source-firmware,…<br><sub>Kuala Lumpur</sub> |
 | 52 | <a href="https://github.com/Hazqeel09"><img src="https://avatars.githubusercontent.com/u/33782405?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Hazqeel09">Hazqeel09</a></b><br><sub>Hazqeel&nbsp;Afyq</sub> | **471** | 13,393 | <a href="https://github.com/Hazqeel09/ellzaf_ml">ellzaf&#95;ml</a><br><sub>★ 97</sub> | Ellzaf |

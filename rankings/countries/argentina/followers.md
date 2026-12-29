@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/pablokbs"><img src="https://avatars.githubusercontent.com/u/4028336?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/pablokbs">pablokbs</a></b><br><sub>Pablo&nbsp;Fredrikson</sub><br><br><b>3,931</b><br><sub>followers</sub><br><br><sub>Pelado Nerd · Mendoza</sub><br><sub><a href="https://github.com/pablokbs/plex-rpi">plex-rpi</a> ★ 253</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/sammwyy"><img src="https://avatars.githubusercontent.com/u/44925968?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sammwyy">sammwyy</a></b><br><sub>Sammwy</sub> | **2,760** | 884 | <a href="https://github.com/sammwyy/MikuMikuBeam">MikuMikuBeam</a><br><sub>★ 5.9k</sub> | <a href="https://github.com/StarOverlay">StarOverlay</a> |
 | 5 | <a href="https://github.com/majoledesma"><img src="https://avatars.githubusercontent.com/u/55170175?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/majoledesma">majoledesma</a></b><br><sub>Majo&nbsp;Ledesma</sub> | **2,520** | 194 | <a href="https://github.com/majoledesma/BMICalculator">BMICalculator</a><br><sub>★ 8</sub> | <sub>Ciudad de Buenos Aires</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/chinoogawa"><img src="https://avatars.githubusercontent.com/u/4343403?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/chinoogawa">chinoogawa</a></b><br><sub>Gustavo&nbsp;Nicolas&nbsp;Ogawa</sub> | **571** | 160 | <a href="https://github.com/chinoogawa/fbht">fbht</a><br><sub>★ 1.7k</sub> |  |
 | 52 | <a href="https://github.com/unbalancedparentheses"><img src="https://avatars.githubusercontent.com/u/569014?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/unbalancedparentheses">unbalancedparentheses</a></b><br><sub>Federico&nbsp;Carrone</sub> | **549** | 900 | <a href="https://github.com/unbalancedparentheses/spawnedshelter">spawnedshelter</a><br><sub>★ 346</sub> | LambdaClass<br><sub>Buenos Aires</sub> |

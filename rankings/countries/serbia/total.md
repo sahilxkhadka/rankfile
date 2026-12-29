@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/proffesor-for-testing"><img src="https://avatars.githubusercontent.com/u/214853444?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/proffesor-for-testing">proffesor-for-testing</a></b><br><sub>Dragan&nbsp;Spiridonov</sub><br><br><b>20,505</b><br><sub>contributions</sub><br><br><sub>Cognitum One · Petrovaradin</sub><br><sub><a href="https://github.com/proffesor-for-testing/agentic-qe">agentic-qe</a> ★ 551</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/DeeJayElly"><img src="https://avatars.githubusercontent.com/u/15862062?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/DeeJayElly">DeeJayElly</a></b><br><sub>Aleksandar&nbsp;Djordjevic</sub> | **17,055** | 6 | <a href="https://github.com/DeeJayElly/custom-deal-ico-smart-contracts">custom-deal-ico-s…</a><br><sub>★ 6</sub> | Ai Product Architect -…<br><sub>Belgrade</sub> |
 | 5 | <a href="https://github.com/m-jovanovic"><img src="https://avatars.githubusercontent.com/u/34191235?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/m-jovanovic">m-jovanovic</a></b><br><sub>Milan&nbsp;Jovanović</sub> | **13,796** | 1,906 | <a href="https://github.com/m-jovanovic/event-reminder">event-reminder</a><br><sub>★ 395</sub> | <sub>Niš</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Delt06"><img src="https://avatars.githubusercontent.com/u/32465621?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Delt06">Delt06</a></b><br><sub>Vladislav&nbsp;Kantaev</sub> | **2,599** | 2 | <a href="https://github.com/Delt06/toon-rp">toon-rp</a><br><sub>★ 566</sub> | <sub>Belgrade</sub> |
 | 52 | <a href="https://github.com/NotixOfficial"><img src="https://avatars.githubusercontent.com/u/35306998?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/NotixOfficial">NotixOfficial</a></b><br><sub>Dragan&nbsp;Gavrić</sub> | **2,579** | 235 |  | NOTIX<br><sub>Novi Sad</sub> |

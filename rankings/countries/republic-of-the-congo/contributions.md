@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/chrismoussounda"><img src="https://avatars.githubusercontent.com/u/103597226?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/chrismoussounda">chrismoussounda</a></b><br><sub>Christoffert&nbsp;Moussounda</sub><br><br><b>2,392</b><br><sub>public contributions</sub><br><br><sub>Brazzaville</sub><br><sub>&nbsp;</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Osiris-Balonga"><img src="https://avatars.githubusercontent.com/u/160490248?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Osiris-Balonga">Osiris-Balonga</a></b><br><sub>Emmanuel&nbsp;Osiris&nbsp;Balonga</sub> | **2,216** | 0 | <a href="https://github.com/Osiris-Balonga/wobbi">wobbi</a><br><sub>★ 43</sub> | <sub>Brazzaville</sub> |
 | 5 | <a href="https://github.com/elyseeMB"><img src="https://avatars.githubusercontent.com/u/145755911?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/elyseeMB">elyseeMB</a></b><br><sub>EMM'Elysee</sub> | **2,110** | 73 | <a href="https://github.com/elyseeMB/safecoffi-landing">safecoffi-landing</a><br><sub>★ 5</sub> | <sub>Brazzaville</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/lysdesharon"><img src="https://avatars.githubusercontent.com/u/160033879?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lysdesharon">lysdesharon</a></b><br><sub>lys&nbsp;de&nbsp;sharon&nbsp;MEURIC&nbsp;DE…</sub> | **88** | 0 |  | <sub>Brazzaville</sub> |
 | 52 | <a href="https://github.com/MG-PIANO"><img src="https://avatars.githubusercontent.com/u/245819127?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MG-PIANO">MG-PIANO</a></b> | **88** | 0 |  | HERO-SERVICES<br><sub>Brazzaville</sub> |

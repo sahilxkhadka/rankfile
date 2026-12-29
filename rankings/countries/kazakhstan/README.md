@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/D00mch"><img src="https://avatars.githubusercontent.com/u/14236531?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/D00mch">D00mch</a></b><br><sub>Artur&nbsp;Dumchev</sub><br><br><b>801</b><br><sub>points</sub><br><br><sub>Self</sub><br><sub><a href="https://github.com/D00mch/DartClojure">DartClojure</a> ★ 103</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/IlyaGulya"><img src="https://avatars.githubusercontent.com/u/668727?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/IlyaGulya">IlyaGulya</a></b><br><sub>Ilya&nbsp;Gulya</sub> | **796** | 6,336 | <a href="https://github.com/IlyaGulya/TodoAppDecomposeMviKotlin">TodoAppDecomposeM…</a><br><sub>★ 113</sub> | inDriver<br><sub>Almaty</sub> |
 | 5 | <a href="https://github.com/PhysShell"><img src="https://avatars.githubusercontent.com/u/45852143?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/PhysShell">PhysShell</a></b> | **791** | 3,527 | <a href="https://github.com/PhysShell/qubix">qubix</a><br><sub>★ 5</sub> | <sub>Almaty</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ZhymabekRoman"><img src="https://avatars.githubusercontent.com/u/61125068?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ZhymabekRoman">ZhymabekRoman</a></b><br><sub>Zhymabek&nbsp;Roman</sub> | **558** | 199 | <a href="https://github.com/ZhymabekRoman/Exagear-For-Termux">Exagear-For-Termux</a><br><sub>★ 216</sub> |  |
 | 52 | <a href="https://github.com/aianov"><img src="https://avatars.githubusercontent.com/u/122548754?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/aianov">aianov</a></b> | **552** | 83 | <a href="https://github.com/aianov/rustlings-plus">rustlings-plus</a><br><sub>★ 13</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/alexeiva"><img src="https://avatars.githubusercontent.com/u/16634089?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alexeiva">alexeiva</a></b><br><sub>Alexei&nbsp;Vanyashin</sub> | **398** | 283 | <a href="https://github.com/alexeiva/Arsenal">Arsenal</a><br><sub>★ 17</sub> | Cyreal Type Foundry<br><sub>Almaty</sub> |
 | 102 | <a href="https://github.com/ntaizhan"><img src="https://avatars.githubusercontent.com/u/78167331?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ntaizhan">ntaizhan</a></b><br><sub>Taizhanov&nbsp;Nurbek</sub> | **396** | 224 | <a href="https://github.com/ntaizhan/maxi_or_kairat">maxi&#95;or&#95;kairat</a><br><sub>★ 3</sub> | <sub>Shymkent</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="163" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>26%</sub> | 62 | <a href="https://github.com/PhysShell"><img align="center" src="https://avatars.githubusercontent.com/u/45852143?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/PhysShell">PhysShell</a> | <a href="https://github.com/emil14"><img align="center" src="https://avatars.githubusercontent.com/u/6453537?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/emil14">emil14</a> | <a href="https://github.com/adiletpn"><img align="center" src="https://avatars.githubusercontent.com/u/249669826?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/adiletpn">adiletpn</a> |
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>14%</sub> | 33 | <a href="https://github.com/rldyourmnd"><img align="center" src="https://avatars.githubusercontent.com/u/102828838?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rldyourmnd">rldyourmnd</a> | <a href="https://github.com/anuveyatsu"><img align="center" src="https://avatars.githubusercontent.com/u/17809581?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/anuveyatsu">anuveyatsu</a> | <a href="https://github.com/wsehl"><img align="center" src="https://avatars.githubusercontent.com/u/47861945?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/wsehl">wsehl</a> |
@@ -297,14 +297,14 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="305" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Almaty | 127 | <a href="https://github.com/a1batross"><img align="center" src="https://avatars.githubusercontent.com/u/3213697?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/a1batross">a1batross</a> | <a href="https://github.com/IlyaGulya"><img align="center" src="https://avatars.githubusercontent.com/u/668727?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/IlyaGulya">IlyaGulya</a> | <a href="https://github.com/PhysShell"><img align="center" src="https://avatars.githubusercontent.com/u/45852143?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/PhysShell">PhysShell</a> |
 | Nur-Sultan | 3 | <a href="https://github.com/emporteme"><img align="center" src="https://avatars.githubusercontent.com/u/74313179?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/emporteme">emporteme</a> | <a href="https://github.com/justadlet"><img align="center" src="https://avatars.githubusercontent.com/u/54316639?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/justadlet">justadlet</a> | <a href="https://github.com/Ademaove"><img align="center" src="https://avatars.githubusercontent.com/u/58460164?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Ademaove">Ademaove</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="347" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/rldyourmnd"><img align="center" src="https://avatars.githubusercontent.com/u/102828838?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rldyourmnd">rldyourmnd</a><br><sub>216 days</sub> | <a href="https://github.com/enganese"><img align="center" src="https://avatars.githubusercontent.com/u/69082498?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/enganese">enganese</a><br><sub>110 days</sub> | <a href="https://github.com/rodion-m"><img align="center" src="https://avatars.githubusercontent.com/u/36400912?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rodion-m">rodion-m</a><br><sub>90 days</sub> |
 | **Rising fastest** | <a href="https://github.com/vasyapym"><img align="center" src="https://avatars.githubusercontent.com/u/76589061?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/vasyapym">vasyapym</a><br><sub>+461%</sub> | <a href="https://github.com/Lazynx"><img align="center" src="https://avatars.githubusercontent.com/u/101097952?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Lazynx">Lazynx</a><br><sub>+179%</sub> | <a href="https://github.com/BratishkaErik"><img align="center" src="https://avatars.githubusercontent.com/u/25210740?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/BratishkaErik">BratishkaErik</a><br><sub>+179%</sub> |

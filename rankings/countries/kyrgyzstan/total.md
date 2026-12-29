@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/songhee24"><img src="https://avatars.githubusercontent.com/u/44497623?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/songhee24">songhee24</a></b><br><sub>Azamat</sub><br><br><b>14,384</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/songhee24/react-chrome-extension">react-chrome-exte…</a> ★ 5</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Elkhan2003"><img src="https://avatars.githubusercontent.com/u/98739225?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Elkhan2003">Elkhan2003</a></b><br><sub>Elkhan&nbsp;Sharshenbekov</sub> | **12,569** | 76 | <a href="https://github.com/Elkhan2003/Next-Dentist">Next-Dentist</a><br><sub>★ 8</sub> | WeDevX &#38;&#38; UniCorn<br><sub>Karakol</sub> |
 | 5 | <a href="https://github.com/metalagman"><img src="https://avatars.githubusercontent.com/u/1983796?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/metalagman">metalagman</a></b><br><sub>Alexey&nbsp;Samoylov</sub> | **12,269** | 6,069 | <a href="https://github.com/metalagman/agent-skills">agent-skills</a><br><sub>★ 27</sub> | <a href="https://github.com/baldaworks">baldaworks</a><br><sub>Bishkek</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/arzybekb"><img src="https://avatars.githubusercontent.com/u/82923090?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/arzybekb">arzybekb</a></b><br><sub>Arzybek</sub> | **1,453** | 4 | <a href="https://github.com/arzybekb/pokemon-api">pokemon-api</a><br><sub>★ 2</sub> | <a href="https://github.com/getpickedupgpu">getpickedupgpu</a><br><sub>Bishkek</sub> |
 | 52 | <a href="https://github.com/tkas9mbek"><img src="https://avatars.githubusercontent.com/u/22130883?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tkas9mbek">tkas9mbek</a></b><br><sub>Kasymbek&nbsp;R.&nbsp;Tashbaev</sub> | **1,450** | 141 | <a href="https://github.com/tkas9mbek/flutter_sound_processing">flutter&#95;sound&#95;pro…</a><br><sub>★ 3</sub> | <sub>Jalal-Abad</sub> |

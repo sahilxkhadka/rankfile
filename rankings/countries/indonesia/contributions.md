@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/samsonasik"><img src="https://avatars.githubusercontent.com/u/459648?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/samsonasik">samsonasik</a></b><br><sub>Abdul&nbsp;Malik&nbsp;Ikhsan</sub><br><br><b>7,533</b><br><sub>public contributions</sub><br><br><sub>Sitrun Technologies · Bandung</sub><br><sub><a href="https://github.com/samsonasik/ci4-album">ci4-album</a> ★ 98</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/fzn0x"><img src="https://avatars.githubusercontent.com/u/50759463?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/fzn0x">fzn0x</a></b><br><sub>functionx.dev</sub> | **7,370** | 7,318 | <a href="https://github.com/fzn0x/mixmusic">mixmusic</a><br><sub>★ 555</sub> |  |
 | 5 | <a href="https://github.com/goFrendiAsgard"><img src="https://avatars.githubusercontent.com/u/883662?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/goFrendiAsgard">goFrendiAsgard</a></b><br><sub>Go&nbsp;Frendi&nbsp;Gunawan</sub> | **6,984** | 2,544 | <a href="https://github.com/goFrendiAsgard/No-CMS">No-CMS</a><br><sub>★ 296</sub> | <a href="https://github.com/state-alchemists">state-alchemists</a><br><sub>Malang</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Faizpi"><img src="https://avatars.githubusercontent.com/u/143463503?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Faizpi">Faizpi</a></b><br><sub>Muhammad&nbsp;Faiz&nbsp;Bintang&nbsp;P…</sub> | **843** | 0 | <a href="https://github.com/Faizpi/bank-sampah">bank-sampah</a><br><sub>★ 451</sub> | Universitas Sultan Agen…<br><sub>Tangerang</sub> |
 | 52 | <a href="https://github.com/enjelhutasoit"><img src="https://avatars.githubusercontent.com/u/28510687?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/enjelhutasoit">enjelhutasoit</a></b><br><sub>Enjel&nbsp;Hutasoit</sub> | **841** | 1,804 | <a href="https://github.com/enjelhutasoit/musicable">musicable</a><br><sub>★ 7</sub> | <a href="https://github.com/enjelhutasoit-com">enjelhutasoit-com</a> |

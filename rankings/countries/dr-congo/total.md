@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Abarchibody"><img src="https://avatars.githubusercontent.com/u/35777982?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Abarchibody">Abarchibody</a></b><br><sub>Archimede&nbsp;Body</sub><br><br><b>30,321</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/nevolut">nevolut</a> · Kinshasa</sub><br><sub><a href="https://github.com/Abarchibody/ovpn">ovpn</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/guillainbisimwa"><img src="https://avatars.githubusercontent.com/u/10418211?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/guillainbisimwa">guillainbisimwa</a></b><br><sub>Guillain&nbsp;bisimwa</sub> | **19,461** | 1,286 | <a href="https://github.com/guillainbisimwa/bomoko-app">bomoko-app</a><br><sub>★ 11</sub> | <a href="https://github.com/Wezalab">Wezalab</a><br><sub>DRC</sub> |
 | 5 | <a href="https://github.com/SudiDav"><img src="https://avatars.githubusercontent.com/u/18256136?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SudiDav">SudiDav</a></b><br><sub>Sudi&nbsp;David</sub> | **16,141** | 1,043 | <a href="https://github.com/SudiDav/e-commerce-mern">e-commerce-mern</a><br><sub>★ 2</sub> | Almafrica SAS<br><sub>Lubumbashi-DRC</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/dekensruz"><img src="https://avatars.githubusercontent.com/u/168957571?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dekensruz">dekensruz</a></b><br><sub>Dekens&nbsp;Ruzuba</sub> | **2,214** | 186 | <a href="https://github.com/dekensruz/cv_flutter_dekens">cv&#95;flutter&#95;dekens</a><br><sub>★ 2</sub> | <sub>DRC</sub> |
 | 52 | <a href="https://github.com/Frdrcpeter007"><img src="https://avatars.githubusercontent.com/u/29696048?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Frdrcpeter007">Frdrcpeter007</a></b><br><sub>Peter&nbsp;Ndengo</sub> | **2,194** | 0 | <a href="https://github.com/Frdrcpeter007/Socket.IO">Socket.IO</a><br><sub>★ 2</sub> | <a href="https://github.com/Frdrcpeter007">Frdrcpeter007</a><br><sub>Kinshasa</sub> |

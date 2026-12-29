@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/izadoesdev"><img src="https://avatars.githubusercontent.com/u/59828082?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/izadoesdev">izadoesdev</a></b><br><sub>iza</sub><br><br><b>18,647</b><br><sub>contributions</sub><br><br><sub>Databuddy</sub><br><sub><a href="https://github.com/izadoesdev/keypal">keypal</a> ★ 210</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/skmail"><img src="https://avatars.githubusercontent.com/u/3670810?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/skmail">skmail</a></b> | **13,304** | 512 | <a href="https://github.com/skmail/responsive-viewer">responsive-viewer</a><br><sub>★ 849</sub> |  |
 | 5 | <a href="https://github.com/muhammedelessi"><img src="https://avatars.githubusercontent.com/u/80157265?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/muhammedelessi">muhammedelessi</a></b><br><sub>Muhammed&nbsp;Elessi</sub> | **9,724** | 64 | <a href="https://github.com/muhammedelessi/witness-app">witness-app</a><br><sub>★ 3</sub> | Islamic University of G… |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/salahamassi"><img src="https://avatars.githubusercontent.com/u/17902030?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/salahamassi">salahamassi</a></b><br><sub>Salah&nbsp;Nahed</sub> | **956** | 24 | <a href="https://github.com/salahamassi/Android-Mask-Date-EditText">Android-Mask-Date…</a><br><sub>★ 22</sub> | WINCH - Logistics Solut… |
 | 52 | <a href="https://github.com/yahyashqair"><img src="https://avatars.githubusercontent.com/u/37252929?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yahyashqair">yahyashqair</a></b><br><sub>Yahya&nbsp;Shqair</sub> | **948** | 6 | <a href="https://github.com/yahyashqair/react-in-action">react-in-action</a><br><sub>★ 1</sub> |  |

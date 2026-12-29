@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Heathclifffs"><img src="https://avatars.githubusercontent.com/u/105719415?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Heathclifffs">Heathclifffs</a></b><br><sub>Yipene&nbsp;Harold&nbsp;BASSOLE</sub><br><br><b>164</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/Heathclifffs/DI-Bootcamp">DI-Bootcamp</a> ★ 3</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/codebadolo"><img src="https://avatars.githubusercontent.com/u/122725139?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/codebadolo">codebadolo</a></b><br><sub>Badolo&nbsp;Geofroy</sub> | **119** | 444 | <a href="https://github.com/codebadolo/codebadolo">codebadolo</a><br><sub>★ 6</sub> | carythmaosc |
 | 5 | <a href="https://github.com/Y4NN777"><img src="https://avatars.githubusercontent.com/u/171065166?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Y4NN777">Y4NN777</a></b><br><sub>Ragnang-Newende&nbsp;Yanis&nbsp;A…</sub> | **118** | 698 | <a href="https://github.com/Y4NN777/7codagents-orch">7codagents-orch</a><br><sub>★ 4</sub> | <a href="https://github.com/Y7-Labs">Y7-Labs</a> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ouedyan"><img src="https://avatars.githubusercontent.com/u/61683979?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ouedyan">ouedyan</a></b><br><sub>Yan&nbsp;Ouedraogo</sub> | **15** | 383 | <a href="https://github.com/ouedyan/flutter-mobile-app-template">flutter-mobile-ap…</a><br><sub>★ 48</sub> | <a href="https://github.com/Zalisoft">Zalisoft</a> |
 | 52 | <a href="https://github.com/rikudosama"><img src="https://avatars.githubusercontent.com/u/20500592?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rikudosama">rikudosama</a></b><br><sub>Lengam&nbsp;jean&nbsp;bonaventure</sub> | **15** | 232 | <a href="https://github.com/rikudosama/Eboom">Eboom</a><br><sub>★ 1</sub> | Taariam technologie<br><sub>Ouagadougou</sub> |

@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Espoir-Loem"><img src="https://avatars.githubusercontent.com/u/108950035?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Espoir-Loem">Espoir-Loem</a></b><br><sub>Espoir&nbsp;LOEMBA</sub><br><br><b>8,116</b><br><sub>contributions</sub><br><br><sub>125878454587877D · R.Congo</sub><br><sub><a href="https://github.com/Espoir-Loem/FlexyUI">FlexyUI</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Flammeduciel"><img src="https://avatars.githubusercontent.com/u/187904627?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Flammeduciel">Flammeduciel</a></b><br><sub>Flamme&nbsp;Du&nbsp;Ciel&nbsp;WASS</sub> | **5,981** | 540 | <a href="https://github.com/Flammeduciel/wow-mail">wow-mail</a><br><sub>★ 3</sub> | <sub>Brazzaville CG</sub> |
 | 5 | <a href="https://github.com/RICKOLLAS12"><img src="https://avatars.githubusercontent.com/u/192689209?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/RICKOLLAS12">RICKOLLAS12</a></b><br><sub>rick&nbsp;ollas</sub> | **5,734** | 368 | <a href="https://github.com/RICKOLLAS12/BoomDesktop">BoomDesktop</a><br><sub>★ 1</sub> | <a href="https://github.com/akieni-tech">akieni-tech</a><br><sub>brazzaville</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Styven-Emmanuel-Dev"><img src="https://avatars.githubusercontent.com/u/277920392?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Styven-Emmanuel-Dev">Styven-Emmanuel-Dev</a></b><br><sub>Styven&nbsp;Emmanuel</sub> | **249** | 249 | <a href="https://github.com/Styven-Emmanuel-Dev/Base-WhatsAppBot">Base-WhatsAppBot</a><br><sub>★ 9</sub> | https&#58;&#47;&#47;github.com&#47;Tria…<br><sub>Congo-Brazzaville</sub> |
 | 52 | <a href="https://github.com/Christ-Moungabio"><img src="https://avatars.githubusercontent.com/u/168725546?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Christ-Moungabio">Christ-Moungabio</a></b><br><sub>Christ-Henoc&nbsp;MOUNGABIO</sub> | **240** | 240 |  | MG IT Solutions<br><sub>Congo</sub> |

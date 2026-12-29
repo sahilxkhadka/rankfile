@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/fordimalanda"><img src="https://avatars.githubusercontent.com/u/131183274?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/fordimalanda">fordimalanda</a></b><br><sub>Fordi&nbsp;Malanda</sub><br><br><b>777</b><br><sub>points</sub><br><br><sub>Fordima Inc. · Kinshasa</sub><br><sub><a href="https://github.com/fordimalanda/Delta">Delta</a> ★ 3</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/atheon006"><img src="https://avatars.githubusercontent.com/u/271720845?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/atheon006">atheon006</a></b><br><sub>𝕷</sub> | **696** | 1,140 | <a href="https://github.com/atheon006/caelestia-desktop-hud">caelestia-desktop…</a><br><sub>★ 25</sub> | COPA<br><sub>Goma</sub> |
 | 5 | <a href="https://github.com/SudiDav"><img src="https://avatars.githubusercontent.com/u/18256136?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SudiDav">SudiDav</a></b><br><sub>Sudi&nbsp;David</sub> | **692** | 1,043 | <a href="https://github.com/SudiDav/e-commerce-mern">e-commerce-mern</a><br><sub>★ 2</sub> | Almafrica SAS<br><sub>Lubumbashi-DRC</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Bope142"><img src="https://avatars.githubusercontent.com/u/66695064?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Bope142">Bope142</a></b><br><sub>Norbert&nbsp;Le&nbsp;Geek</sub> | **505** | 83 | <a href="https://github.com/Bope142/movie-chill">movie-chill</a><br><sub>★ 3</sub> | <a href="https://github.com/nulevices">nulevices</a><br><sub>Kinshasa DRC</sub> |
 | 52 | <a href="https://github.com/Samuel11s"><img src="https://avatars.githubusercontent.com/u/98274760?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Samuel11s">Samuel11s</a></b><br><sub>Samuel&nbsp;BITINGINGWA</sub> | **499** | 468 | <a href="https://github.com/Samuel11s/ICT1202-CW1-G31">ICT1202-CW1-G31</a><br><sub>★ 3</sub> | &#64;FreeDev-Group, &#64;Freela…<br><sub>127.0.0.1 😁 Bukavu</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/ged-flod"><img src="https://avatars.githubusercontent.com/u/51865914?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ged-flod">ged-flod</a></b><br><sub>Gedeon&nbsp;Mutshipayi</sub> | **359** | 45 | <a href="https://github.com/ged-flod/google_gemini">google&#95;gemini</a><br><sub>★ 22</sub> | Menttor IO<br><sub>kinshasa DRC</sub> |
 | 102 | <a href="https://github.com/ethanpyth"><img src="https://avatars.githubusercontent.com/u/59839311?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ethanpyth">ethanpyth</a></b><br><sub>Excellence&nbsp;KAWEJ</sub> | **358** | 103 | <a href="https://github.com/ethanpyth/doc_expiration_app">doc&#95;expiration&#95;app</a><br><sub>★ 2</sub> | <a href="https://github.com/Tulivia-SARL">Tulivia-SARL</a><br><sub>Lubumbashi</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="167" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>28%</sub> | 68 | <a href="https://github.com/NdekoCode"><img align="center" src="https://avatars.githubusercontent.com/u/85836702?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NdekoCode">NdekoCode</a> | <a href="https://github.com/guillainbisimwa"><img align="center" src="https://avatars.githubusercontent.com/u/10418211?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/guillainbisimwa">guillainbisimwa</a> | <a href="https://github.com/oesukam"><img align="center" src="https://avatars.githubusercontent.com/u/17350127?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/oesukam">oesukam</a> |
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>16%</sub> | 39 | <a href="https://github.com/fordimalanda"><img align="center" src="https://avatars.githubusercontent.com/u/131183274?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/fordimalanda">fordimalanda</a> | <a href="https://github.com/Theodorebinda"><img align="center" src="https://avatars.githubusercontent.com/u/133812059?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Theodorebinda">Theodorebinda</a> | <a href="https://github.com/Johnkat-Mj"><img align="center" src="https://avatars.githubusercontent.com/u/59884686?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Johnkat-Mj">Johnkat-Mj</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="198" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Kinshasa | 117 | <a href="https://github.com/NdekoCode"><img align="center" src="https://avatars.githubusercontent.com/u/85836702?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NdekoCode">NdekoCode</a> | <a href="https://github.com/coolbeatz71"><img align="center" src="https://avatars.githubusercontent.com/u/25999336?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/coolbeatz71">coolbeatz71</a> | <a href="https://github.com/fordimalanda"><img align="center" src="https://avatars.githubusercontent.com/u/131183274?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/fordimalanda">fordimalanda</a> |
 | Lubumbashi | 57 | <a href="https://github.com/SudiDav"><img align="center" src="https://avatars.githubusercontent.com/u/18256136?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/SudiDav">SudiDav</a> | <a href="https://github.com/Tresor-Kasenda"><img align="center" src="https://avatars.githubusercontent.com/u/34010260?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Tresor-Kasenda">Tresor-Kasenda</a> | <a href="https://github.com/yveskalume"><img align="center" src="https://avatars.githubusercontent.com/u/55670723?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/yveskalume">yveskalume</a> |
@@ -307,7 +307,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="322" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/esaiemuhasa"><img align="center" src="https://avatars.githubusercontent.com/u/95530551?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/esaiemuhasa">esaiemuhasa</a><br><sub>288 days</sub> | <a href="https://github.com/SudiDav"><img align="center" src="https://avatars.githubusercontent.com/u/18256136?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/SudiDav">SudiDav</a><br><sub>184 days</sub> | <a href="https://github.com/JoeM1990"><img align="center" src="https://avatars.githubusercontent.com/u/70669743?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/JoeM1990">JoeM1990</a><br><sub>183 days</sub> |
 | **Rising fastest** | <a href="https://github.com/vanotis720"><img align="center" src="https://avatars.githubusercontent.com/u/51024128?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/vanotis720">vanotis720</a><br><sub>+253%</sub> | <a href="https://github.com/Balick"><img align="center" src="https://avatars.githubusercontent.com/u/68236786?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Balick">Balick</a><br><sub>+221%</sub> | <a href="https://github.com/GUELORD-MWENDERWA"><img align="center" src="https://avatars.githubusercontent.com/u/177535461?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/GUELORD-MWENDERWA">GUELORD-MWENDERWA</a><br><sub>+166%</sub> |

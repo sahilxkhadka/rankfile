@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/snicoll"><img src="https://avatars.githubusercontent.com/u/490484?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/snicoll">snicoll</a></b><br><sub>Stéphane&nbsp;Nicoll</sub><br><br><b>904</b><br><sub>points</sub><br><br><sub>Broadcom · Liège</sub><br><sub><a href="https://github.com/snicoll/spring-boot-daemon">spring-boot-daemon</a> ★ 234</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/JoviDeCroock"><img src="https://avatars.githubusercontent.com/u/17125876?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/JoviDeCroock">JoviDeCroock</a></b><br><sub>Jovi&nbsp;De&nbsp;Croock</sub> | **901** | 14,550 | <a href="https://github.com/JoviDeCroock/pracht">pracht</a><br><sub>★ 120</sub> | <a href="https://github.com/Shopify">Shopify</a> |
 | 5 | <a href="https://github.com/mariusandra"><img src="https://avatars.githubusercontent.com/u/53387?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mariusandra">mariusandra</a></b><br><sub>Marius&nbsp;Andra</sub> | **898** | 6,487 | <a href="https://github.com/mariusandra/pigeon-maps">pigeon-maps</a><br><sub>★ 3.5k</sub> | PostHog<br><sub>Leuven</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/gillesdemey"><img src="https://avatars.githubusercontent.com/u/868844?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/gillesdemey">gillesdemey</a></b><br><sub>Gilles&nbsp;De&nbsp;Mey</sub> | **751** | 896 | <a href="https://github.com/gillesdemey/Cumulus">Cumulus</a><br><sub>★ 1.5k</sub> | <a href="https://github.com/grafana">grafana</a><br><sub>Ghent</sub> |
 | 52 | <a href="https://github.com/cecton"><img src="https://avatars.githubusercontent.com/u/3018448?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/cecton">cecton</a></b><br><sub>Cecile&nbsp;Tonglet</sub> | **749** | 1,403 | <a href="https://github.com/cecton/git-tools">git-tools</a><br><sub>★ 25</sub> | <a href="https://github.com/rustminded">rustminded</a> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/AndrewRadev"><img src="https://avatars.githubusercontent.com/u/124255?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AndrewRadev">AndrewRadev</a></b><br><sub>Andrew&nbsp;Radev</sub> | **612** | 524 | <a href="https://github.com/AndrewRadev/splitjoin.vim">splitjoin.vim</a><br><sub>★ 2k</sub> | <sub>Leuven</sub> |
 | 102 | <a href="https://github.com/RubenVerborgh"><img src="https://avatars.githubusercontent.com/u/675313?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/RubenVerborgh">RubenVerborgh</a></b><br><sub>Ruben&nbsp;Verborgh</sub> | **609** | 43 | <a href="https://github.com/RubenVerborgh/SPARQL.js">SPARQL.js</a><br><sub>★ 364</sub> |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="210" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>22%</sub> | 53 | <a href="https://github.com/NielsRogge"><img align="center" src="https://avatars.githubusercontent.com/u/48327001?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NielsRogge">NielsRogge</a> | <a href="https://github.com/boegel"><img align="center" src="https://avatars.githubusercontent.com/u/620876?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/boegel">boegel</a> | <a href="https://github.com/burtenshaw"><img align="center" src="https://avatars.githubusercontent.com/u/19620375?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/burtenshaw">burtenshaw</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>16%</sub> | 39 | <a href="https://github.com/mariusandra"><img align="center" src="https://avatars.githubusercontent.com/u/53387?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mariusandra">mariusandra</a> | <a href="https://github.com/wardpeet"><img align="center" src="https://avatars.githubusercontent.com/u/1120926?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/wardpeet">wardpeet</a> | <a href="https://github.com/zbeyens"><img align="center" src="https://avatars.githubusercontent.com/u/19695832?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/zbeyens">zbeyens</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="289" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Brussels | 37 | <a href="https://github.com/burtenshaw"><img align="center" src="https://avatars.githubusercontent.com/u/19620375?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/burtenshaw">burtenshaw</a> | <a href="https://github.com/zbeyens"><img align="center" src="https://avatars.githubusercontent.com/u/19695832?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/zbeyens">zbeyens</a> | <a href="https://github.com/xdamman"><img align="center" src="https://avatars.githubusercontent.com/u/74358?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/xdamman">xdamman</a> |
 | Antwerp | 22 | <a href="https://github.com/freekmurze"><img align="center" src="https://avatars.githubusercontent.com/u/483853?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/freekmurze">freekmurze</a> | <a href="https://github.com/estruyf"><img align="center" src="https://avatars.githubusercontent.com/u/2900833?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/estruyf">estruyf</a> | <a href="https://github.com/maartenba"><img align="center" src="https://avatars.githubusercontent.com/u/485230?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/maartenba">maartenba</a> |
@@ -306,7 +306,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="323" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/JoviDeCroock"><img align="center" src="https://avatars.githubusercontent.com/u/17125876?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/JoviDeCroock">JoviDeCroock</a><br><sub>365+ days</sub> | <a href="https://github.com/duggytuxy"><img align="center" src="https://avatars.githubusercontent.com/u/61513268?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/duggytuxy">duggytuxy</a><br><sub>365+ days</sub> | <a href="https://github.com/mehd-io"><img align="center" src="https://avatars.githubusercontent.com/u/19834862?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mehd-io">mehd-io</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/glouppe"><img align="center" src="https://avatars.githubusercontent.com/u/477771?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/glouppe">glouppe</a><br><sub>+361%</sub> | <a href="https://github.com/JorenSix"><img align="center" src="https://avatars.githubusercontent.com/u/60453?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/JorenSix">JorenSix</a><br><sub>+318%</sub> | <a href="https://github.com/MichaelDeBoey"><img align="center" src="https://avatars.githubusercontent.com/u/6643991?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MichaelDeBoey">MichaelDeBoey</a><br><sub>+292%</sub> |

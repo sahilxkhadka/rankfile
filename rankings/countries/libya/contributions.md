@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/mohn93"><img src="https://avatars.githubusercontent.com/u/11969733?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mohn93">mohn93</a></b><br><sub>Mohaned&nbsp;Benmesken</sub><br><br><b>2,832</b><br><sub>public contributions</sub><br><br><sub>Libyan Spider</sub><br><sub><a href="https://github.com/mohn93/AdvancedPageControl">AdvancedPageContr…</a> ★ 667</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/khengari77"><img src="https://avatars.githubusercontent.com/u/56775117?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/khengari77">khengari77</a></b><br><sub>Abdulrahman&nbsp;Khengari</sub> | **2,283** | 404 | <a href="https://github.com/khengari77/PyParsec">PyParsec</a><br><sub>★ 7</sub> | <sub>Tripoli</sub> |
 | 5 | <a href="https://github.com/AbdurahmanAlmehdi"><img src="https://avatars.githubusercontent.com/u/56024526?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AbdurahmanAlmehdi">AbdurahmanAlmehdi</a></b><br><sub>Abdurahman&nbsp;Ibrahem</sub> | **1,866** | 5,914 | <a href="https://github.com/AbdurahmanAlmehdi/x-path">x-path</a><br><sub>★ 2</sub> |  |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/MajedAshmela"><img src="https://avatars.githubusercontent.com/u/39376069?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MajedAshmela">MajedAshmela</a></b><br><sub>Majed&nbsp;Ashmela</sub> | **137** | 129 | <a href="https://github.com/MajedAshmela/security-tool">security-tool</a><br><sub>★ 1</sub> |  |
 | 52 | <a href="https://github.com/alma3lol"><img src="https://avatars.githubusercontent.com/u/46169717?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alma3lol">alma3lol</a></b><br><sub>Omar&nbsp;Almalol</sub> | **135** | 529 | <a href="https://github.com/alma3lol/zellij-bar">zellij-bar</a><br><sub>★ 11</sub> | I'm not a founder, not…<br><sub>Tripoli</sub> |

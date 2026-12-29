@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Kobzol"><img src="https://avatars.githubusercontent.com/u/4539057?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Kobzol">Kobzol</a></b><br><sub>Jakub&nbsp;Beránek</sub><br><br><b>917</b><br><sub>points</sub><br><br><sub>Rust Project · Czech Republic</sub><br><sub><a href="https://github.com/Kobzol/hardware-effects">hardware-effects</a> ★ 3k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/panva"><img src="https://avatars.githubusercontent.com/u/241506?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/panva">panva</a></b><br><sub>Filip&nbsp;Skokan</sub> | **916** | 3,643 | <a href="https://github.com/panva/jose">jose</a><br><sub>★ 8k</sub> | <sub>Czech Republic</sub> |
 | 5 | <a href="https://github.com/kvaps"><img src="https://avatars.githubusercontent.com/u/7556217?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kvaps">kvaps</a></b><br><sub>Andrei&nbsp;Kvapil</sub> | **907** | 8,221 | <a href="https://github.com/kvaps/kubectl-node-shell">kubectl-node-shell</a><br><sub>★ 1.8k</sub> | <a href="https://github.com/aenix-io">aenix-io</a><br><sub>Czech republic</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/yasanglass"><img src="https://avatars.githubusercontent.com/u/41836211?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yasanglass">yasanglass</a></b><br><sub>Yasan&nbsp;Glass</sub> | **759** | 1,337 | <a href="https://github.com/yasanglass/tehro-android">tehro-android</a><br><sub>★ 26</sub> | &#64;kiwicom &#64;lawnchairlaun…<br><sub>Prague</sub> |
 | 52 | <a href="https://github.com/martinrotter"><img src="https://avatars.githubusercontent.com/u/1255302?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/martinrotter">martinrotter</a></b> | **758** | 1,399 | <a href="https://github.com/martinrotter/rssguard">rssguard</a><br><sub>★ 2.9k</sub> | <sub>Svésedlice</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/ondras"><img src="https://avatars.githubusercontent.com/u/192172?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ondras">ondras</a></b><br><sub>Ondřej&nbsp;Žára</sub> | **634** | 265 | <a href="https://github.com/ondras/my-mind">my-mind</a><br><sub>★ 3.4k</sub> | Seznam.cz, a.s.<br><sub>Prague</sub> |
 | 102 | <a href="https://github.com/catalinmiron"><img src="https://avatars.githubusercontent.com/u/2805320?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/catalinmiron">catalinmiron</a></b><br><sub>Catalin&nbsp;Miron</sub> | **632** | 93 | <a href="https://github.com/catalinmiron/react-native-dribbble-app">react-native-drib…</a><br><sub>★ 2.1k</sub> | www.animatereactnative.…<br><sub>Prague</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="196" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>19%</sub> | 48 | <a href="https://github.com/Borda"><img align="center" src="https://avatars.githubusercontent.com/u/6035284?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Borda">Borda</a> | <a href="https://github.com/Stranger6667"><img align="center" src="https://avatars.githubusercontent.com/u/1236561?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Stranger6667">Stranger6667</a> | <a href="https://github.com/nijel"><img align="center" src="https://avatars.githubusercontent.com/u/212189?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/nijel">nijel</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>11%</sub> | 28 | <a href="https://github.com/char0n"><img align="center" src="https://avatars.githubusercontent.com/u/193286?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/char0n">char0n</a> | <a href="https://github.com/dqbd"><img align="center" src="https://avatars.githubusercontent.com/u/1443449?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dqbd">dqbd</a> | <a href="https://github.com/capaj"><img align="center" src="https://avatars.githubusercontent.com/u/1305378?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/capaj">capaj</a> |
@@ -297,14 +297,14 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="310" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Prague | 130 | <a href="https://github.com/Borda"><img align="center" src="https://avatars.githubusercontent.com/u/6035284?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Borda">Borda</a> | <a href="https://github.com/TomasVotruba"><img align="center" src="https://avatars.githubusercontent.com/u/924196?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/TomasVotruba">TomasVotruba</a> | <a href="https://github.com/Stranger6667"><img align="center" src="https://avatars.githubusercontent.com/u/1236561?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Stranger6667">Stranger6667</a> |
 | Brno | 36 | <a href="https://github.com/lemenkov"><img align="center" src="https://avatars.githubusercontent.com/u/41835?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/lemenkov">lemenkov</a> | <a href="https://github.com/korczis"><img align="center" src="https://avatars.githubusercontent.com/u/373331?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/korczis">korczis</a> | <a href="https://github.com/webknjaz"><img align="center" src="https://avatars.githubusercontent.com/u/578543?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/webknjaz">webknjaz</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="311" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/TomasVotruba"><img align="center" src="https://avatars.githubusercontent.com/u/924196?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/TomasVotruba">TomasVotruba</a><br><sub>365+ days</sub> | <a href="https://github.com/scholzj"><img align="center" src="https://avatars.githubusercontent.com/u/5658439?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/scholzj">scholzj</a><br><sub>365+ days</sub> | <a href="https://github.com/darthdeus"><img align="center" src="https://avatars.githubusercontent.com/u/123374?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/darthdeus">darthdeus</a><br><sub>260 days</sub> |
 | **Rising fastest** | <a href="https://github.com/omonimus1"><img align="center" src="https://avatars.githubusercontent.com/u/23085146?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/omonimus1">omonimus1</a><br><sub>+283%</sub> | <a href="https://github.com/MilosKozak"><img align="center" src="https://avatars.githubusercontent.com/u/11146458?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MilosKozak">MilosKozak</a><br><sub>+262%</sub> | <a href="https://github.com/alban"><img align="center" src="https://avatars.githubusercontent.com/u/27575?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/alban">alban</a><br><sub>+207%</sub> |

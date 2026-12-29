@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/emilushi"><img src="https://avatars.githubusercontent.com/u/3394343?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/emilushi">emilushi</a></b><br><sub>Eduard&nbsp;Milushi</sub><br><br><b>11,701</b><br><sub>contributions</sub><br><br><sub>Freelancer</sub><br><sub><a href="https://github.com/emilushi/prereview">prereview</a> ★ 3</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Jorgo55"><img src="https://avatars.githubusercontent.com/u/106196037?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Jorgo55">Jorgo55</a></b><br><sub>Jorgo&nbsp;Bardho</sub> | **10,140** | 1 |  |  |
 | 5 | <a href="https://github.com/ezekaj"><img src="https://avatars.githubusercontent.com/u/109224674?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ezekaj">ezekaj</a></b><br><sub>Elvi&nbsp;Zekaj</sub> | **9,521** | 956 | <a href="https://github.com/ezekaj/library-system-school">library-system-sc…</a><br><sub>★ 1</sub> | <a href="https://github.com/zedigitaltech">zedigitaltech</a><br><sub>Tirana</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/devklajd"><img src="https://avatars.githubusercontent.com/u/145049182?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/devklajd">devklajd</a></b><br><sub>Klajd&nbsp;Belishaku</sub> | **1,962** | 7 |  | <sub>Tirana</sub> |
 | 52 | <a href="https://github.com/Anest2009"><img src="https://avatars.githubusercontent.com/u/103149273?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Anest2009">Anest2009</a></b><br><sub>Anest</sub> | **1,888** | 89 | <a href="https://github.com/Anest2009/artcoffejunction">artcoffejunction</a><br><sub>★ 1</sub> |  |

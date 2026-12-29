@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/gpbaculio"><img src="https://avatars.githubusercontent.com/u/17801912?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/gpbaculio">gpbaculio</a></b><br><sub>Glendon&nbsp;Philipp&nbsp;Baculio</sub><br><br><b>225</b><br><sub>followers</sub><br><br><sub>Zone 3</sub><br><sub><a href="https://github.com/gpbaculio/rgr">rgr</a> ★ 8</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/D3Portillo"><img src="https://avatars.githubusercontent.com/u/26236985?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/D3Portillo">D3Portillo</a></b><br><sub>Denny&nbsp;Portillo</sub> | **199** | 629 | <a href="https://github.com/D3Portillo/goodies4devs">goodies4devs</a><br><sub>★ 13</sub> | <a href="https://github.com/Coding-Bastards">Coding-Bastards</a> |
 | 5 | <a href="https://github.com/baylagas"><img src="https://avatars.githubusercontent.com/u/38702996?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/baylagas">baylagas</a></b><br><sub>Balbino&nbsp;Aylagas</sub> | **185** | 305 | <a href="https://github.com/baylagas/gamefest-py-invaders">gamefest-py-invad…</a><br><sub>★ 2</sub> | jobbi.me<br><sub>San Salvador</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/guseducampos"><img src="https://avatars.githubusercontent.com/u/12926527?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/guseducampos">guseducampos</a></b><br><sub>Gustavo&nbsp;Campos</sub> | **47** | 400 | <a href="https://github.com/guseducampos/JustNetworking">JustNetworking</a><br><sub>★ 5</sub> |  |
 | 52 | <a href="https://github.com/allexiusw"><img src="https://avatars.githubusercontent.com/u/1195551?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/allexiusw">allexiusw</a></b><br><sub>Allex&nbsp;Ventura</sub> | **47** | 171 | <a href="https://github.com/allexiusw/allexiusw">allexiusw</a><br><sub>★ 2</sub> | Salamanca Cloud |

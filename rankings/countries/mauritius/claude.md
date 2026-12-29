@@ -18,7 +18,7 @@ Public commits in the past year that name Claude as co-author. We check the high
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/k3ii"><img src="https://avatars.githubusercontent.com/u/48174999?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/k3ii">k3ii</a></b><br><sub>Jain&nbsp;Ramchurn</sub><br><br><b>208</b><br><sub>commits with Claude</sub><br><br><sub><a href="https://github.com/RingierIMU">RingierIMU</a></sub><br><sub><a href="https://github.com/k3ii/revq">revq</a> ★ 34</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/arbxz"><img src="https://avatars.githubusercontent.com/u/91611231?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/arbxz">arbxz</a></b><br><sub>Arbaaz&nbsp;Mowlabucus</sub> | **171** | 64% | <a href="https://github.com/arbxz/fujin">fujin</a><br><sub>★ 1</sub> | <a href="https://github.com/shadowscript-studios">shadowscript-studios</a> |
 | 5 | <a href="https://github.com/amatterkhan"><img src="https://avatars.githubusercontent.com/u/94637256?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/amatterkhan">amatterkhan</a></b><br><sub>Mohammad&nbsp;Asad&nbsp;Atterkhan</sub> | **149** | 55.8% |  | Checkout.com |

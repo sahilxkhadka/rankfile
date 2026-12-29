@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/gndx"><img src="https://avatars.githubusercontent.com/u/10554486?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/gndx">gndx</a></b><br><sub>Oscar&nbsp;Barajas&nbsp;Tavares</sub><br><br><b>3,270</b><br><sub>followers</sub><br><br><sub>Learning Engineer at &#64;p…</sub><br><sub><a href="https://github.com/gndx/gndx-challenges">gndx-challenges</a> ★ 229</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/guevaraStian"><img src="https://avatars.githubusercontent.com/u/22348210?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/guevaraStian">guevaraStian</a></b><br><sub>GuevaraStian</sub> | **2,943** | 625 | <a href="https://github.com/guevaraStian/Proyectos_Python">Proyectos&#95;Python</a><br><sub>★ 22</sub> |  |
 | 5 | <a href="https://github.com/juandc"><img src="https://avatars.githubusercontent.com/u/15987317?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/juandc">juandc</a></b><br><sub>Juan&nbsp;David&nbsp;Castro</sub> | **1,740** | 171 | <a href="https://github.com/juandc/platzi-curso-practico-javascript">platzi-curso-prac…</a><br><sub>★ 34</sub> | <a href="https://github.com/Platzi">Platzi</a><br><sub>Bogota</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/davidjose47sudo"><img src="https://avatars.githubusercontent.com/u/78758821?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/davidjose47sudo">davidjose47sudo</a></b><br><sub>David&nbsp;Silva</sub> | **312** | 284 | <a href="https://github.com/davidjose47sudo/extension-para-navegador">extension-para-na…</a><br><sub>★ 4</sub> | Plataforma50<br><sub>Barranquilla</sub> |
 | 52 | <a href="https://github.com/edsadr"><img src="https://avatars.githubusercontent.com/u/1189785?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/edsadr">edsadr</a></b><br><sub>Adrián&nbsp;Estrada</sub> | **309** | 619 | <a href="https://github.com/edsadr/pomodorize.me">pomodorize.me</a><br><sub>★ 23</sub> | MedellinJS<br><sub>Medellin</sub> |

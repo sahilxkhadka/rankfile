@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/DialloYoussef"><img src="https://avatars.githubusercontent.com/u/127842379?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/DialloYoussef">DialloYoussef</a></b><br><sub>Youssouf</sub><br><br><b>10,282</b><br><sub>contributions</sub><br><br><sub>Freelancer · Guinée</sub><br><sub><a href="https://github.com/DialloYoussef/Flutter_Wireframe">Flutter&#95;Wireframe</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/korbonya"><img src="https://avatars.githubusercontent.com/u/61054482?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/korbonya">korbonya</a></b><br><sub>Mamadou&nbsp;Alpha&nbsp;Baldé</sub> | **7,556** | 28 | <a href="https://github.com/korbonya/gespharma">gespharma</a><br><sub>★ 2</sub> | Smart Sarl<br><sub>Conakry</sub> |
 | 5 | <a href="https://github.com/koulibalyamadou10"><img src="https://avatars.githubusercontent.com/u/175713981?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/koulibalyamadou10">koulibalyamadou10</a></b><br><sub>Koulibaly</sub> | **6,402** | 261 |  | KInnovate<br><sub>Conakry</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ibrahimadiegobalde1-cpu"><img src="https://avatars.githubusercontent.com/u/340341687?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ibrahimadiegobalde1-cpu">ibrahimadiegobalde1-cpu</a></b><br><sub>Balde</sub> | **73** | 69 | <a href="https://github.com/ibrahimadiegobalde1-cpu/diegointellegence224">diegointellegence…</a><br><sub>★ 2</sub> | DIEGO INTELLIGENCE 224<br><sub>Guinée Conakry</sub> |
 | 52 | <a href="https://github.com/BekoSagno"><img src="https://avatars.githubusercontent.com/u/174546579?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BekoSagno">BekoSagno</a></b> | **72** | 72 |  | <sub>Conakry</sub> |

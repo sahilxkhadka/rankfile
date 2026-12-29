@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/kristianmandrup"><img src="https://avatars.githubusercontent.com/u/125005?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/kristianmandrup">kristianmandrup</a></b><br><sub>Kristian&nbsp;Mandrup</sub><br><br><b>28,149</b><br><sub>contributions</sub><br><br><sub>Freelancer · Copenhagen</sub><br><sub><a href="https://github.com/kristianmandrup/cantango">cantango</a> ★ 398</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/marktopper"><img src="https://avatars.githubusercontent.com/u/2232539?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/marktopper">marktopper</a></b><br><sub>Mark&nbsp;Topper</sub> | **25,315** | 5,630 | <a href="https://github.com/marktopper/doctrine-dbal-timestamp-type">doctrine-dbal-tim…</a><br><sub>★ 49</sub> | <a href="https://github.com/Ulties">Ulties</a> |
 | 5 | <a href="https://github.com/simonbs"><img src="https://avatars.githubusercontent.com/u/830995?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/simonbs">simonbs</a></b><br><sub>Simon&nbsp;B.&nbsp;Støvring</sub> | **21,349** | 1,181 | <a href="https://github.com/simonbs/Runestone">Runestone</a><br><sub>★ 3.3k</sub> | <a href="https://github.com/shapehq">shapehq</a> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/henrikbjorn"><img src="https://avatars.githubusercontent.com/u/19725?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/henrikbjorn">henrikbjorn</a></b><br><sub>Henrik&nbsp;Hauge&nbsp;Bjørnskov</sub> | **3,820** | 240 | <a href="https://github.com/henrikbjorn/GravatarBundle">GravatarBundle</a><br><sub>★ 125</sub> | <a href="https://github.com/Relatel">Relatel</a><br><sub>Copenhagen</sub> |
 | 52 | <a href="https://github.com/liphwang"><img src="https://avatars.githubusercontent.com/u/21019793?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/liphwang">liphwang</a></b> | **3,680** | 3,680 | <a href="https://github.com/liphwang/Stablecoin-Peg-Controller">Stablecoin-Peg-Co…</a><br><sub>★ 1</sub> | DataMinds<br><sub>Copenhagen</sub> |

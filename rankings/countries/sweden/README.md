@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/juliusmarminge"><img src="https://avatars.githubusercontent.com/u/51714798?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/juliusmarminge">juliusmarminge</a></b><br><sub>Julius&nbsp;Marminge</sub><br><br><b>937</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/juliusmarminge/acme-corp">acme-corp</a> ★ 1.2k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/bagder"><img src="https://avatars.githubusercontent.com/u/177011?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bagder">bagder</a></b><br><sub>Daniel&nbsp;Stenberg</sub> | **932** | 4,168 | <a href="https://github.com/bagder/http2-explained">http2-explained</a><br><sub>★ 2.3k</sub> | <a href="https://github.com/wolfSSL">wolfSSL</a><br><sub>the curl factory</sub> |
 | 5 | <a href="https://github.com/arvidn"><img src="https://avatars.githubusercontent.com/u/661450?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/arvidn">arvidn</a></b><br><sub>Arvid&nbsp;Norberg</sub> | **920** | 4,067 | <a href="https://github.com/arvidn/libtorrent">libtorrent</a><br><sub>★ 6.2k</sub> | Chia Net<br><sub>Stockholm</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/icyJoseph"><img src="https://avatars.githubusercontent.com/u/21013447?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/icyJoseph">icyJoseph</a></b><br><sub>Joseph</sub> | **805** | 1,476 | <a href="https://github.com/icyJoseph/icyJoseph">icyJoseph</a><br><sub>★ 13</sub> | <a href="https://github.com/vercel">vercel</a><br><sub>Stockholm</sub> |
 | 52 | <a href="https://github.com/ErikHellman"><img src="https://avatars.githubusercontent.com/u/72444?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ErikHellman">ErikHellman</a></b><br><sub>Erik&nbsp;Hellman</sub> | **804** | 2,120 | <a href="https://github.com/ErikHellman/kiri">kiri</a><br><sub>★ 126</sub> | Hellsoft<br><sub>Älvsjö</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/alexlarsson"><img src="https://avatars.githubusercontent.com/u/990736?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alexlarsson">alexlarsson</a></b><br><sub>Alexander&nbsp;Larsson</sub> | **655** | 1,258 | <a href="https://github.com/alexlarsson/xdg-app">xdg-app</a><br><sub>★ 106</sub> |  |
 | 102 | <a href="https://github.com/killauxy"><img src="https://avatars.githubusercontent.com/u/164388833?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/killauxy">killauxy</a></b><br><sub>Erik</sub> | **646** | 709 | <a href="https://github.com/killauxy/NeuralConsensus">NeuralConsensus</a><br><sub>★ 1</sub> | Spotible<br><sub>Stockholm</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="163" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>19%</sub> | 46 | <a href="https://github.com/LinusU"><img align="center" src="https://avatars.githubusercontent.com/u/189580?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/LinusU">LinusU</a> | <a href="https://github.com/glrodasz"><img align="center" src="https://avatars.githubusercontent.com/u/1431663?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/glrodasz">glrodasz</a> | <a href="https://github.com/foolip"><img align="center" src="https://avatars.githubusercontent.com/u/498917?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/foolip">foolip</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>11%</sub> | 27 | <a href="https://github.com/ewels"><img align="center" src="https://avatars.githubusercontent.com/u/465550?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ewels">ewels</a> | <a href="https://github.com/ErikBjare"><img align="center" src="https://avatars.githubusercontent.com/u/1405370?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ErikBjare">ErikBjare</a> | <a href="https://github.com/fredrikaverpil"><img align="center" src="https://avatars.githubusercontent.com/u/994357?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/fredrikaverpil">fredrikaverpil</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="198" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Stockholm | 122 | <a href="https://github.com/hrydgard"><img align="center" src="https://avatars.githubusercontent.com/u/130929?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hrydgard">hrydgard</a> | <a href="https://github.com/emilk"><img align="center" src="https://avatars.githubusercontent.com/u/1148717?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/emilk">emilk</a> | <a href="https://github.com/arvidn"><img align="center" src="https://avatars.githubusercontent.com/u/661450?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/arvidn">arvidn</a> |
 | Gothenburg | 13 | <a href="https://github.com/ericmj"><img align="center" src="https://avatars.githubusercontent.com/u/316890?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ericmj">ericmj</a> | <a href="https://github.com/killercup"><img align="center" src="https://avatars.githubusercontent.com/u/20063?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/killercup">killercup</a> | <a href="https://github.com/MHSanaei"><img align="center" src="https://avatars.githubusercontent.com/u/33454419?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MHSanaei">MHSanaei</a> |
@@ -306,7 +306,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="316" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/foolip"><img align="center" src="https://avatars.githubusercontent.com/u/498917?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/foolip">foolip</a><br><sub>365+ days</sub> | <a href="https://github.com/ronag"><img align="center" src="https://avatars.githubusercontent.com/u/3065230?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ronag">ronag</a><br><sub>153 days</sub> | <a href="https://github.com/awesomekling"><img align="center" src="https://avatars.githubusercontent.com/u/5954907?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/awesomekling">awesomekling</a><br><sub>143 days</sub> |
 | **Rising fastest** | <a href="https://github.com/johannilsson"><img align="center" src="https://avatars.githubusercontent.com/u/43943?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/johannilsson">johannilsson</a><br><sub>+407%</sub> | <a href="https://github.com/zcorpan"><img align="center" src="https://avatars.githubusercontent.com/u/244772?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/zcorpan">zcorpan</a><br><sub>+327%</sub> | <a href="https://github.com/ivargrimstad"><img align="center" src="https://avatars.githubusercontent.com/u/149188?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ivargrimstad">ivargrimstad</a><br><sub>+246%</sub> |

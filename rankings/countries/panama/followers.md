@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/ErickAgrazal"><img src="https://avatars.githubusercontent.com/u/2469331?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/ErickAgrazal">ErickAgrazal</a></b><br><sub>Erick&nbsp;Agrazal</sub><br><br><b>204</b><br><sub>followers</sub><br><br><sub>peqa.ai</sub><br><sub><a href="https://github.com/ErickAgrazal/agrazal-erick-2025-1GS221">agrazal-erick-202…</a> ★ 6</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/migueesc123"><img src="https://avatars.githubusercontent.com/u/9544580?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/migueesc123">migueesc123</a></b><br><sub>Miguel&nbsp;Escobar</sub> | **133** | 240 | <a href="https://github.com/migueesc123/PowerBIRESTAPI">PowerBIRESTAPI</a><br><sub>★ 258</sub> |  |
 | 5 | <a href="https://github.com/apimercantil"><img src="https://avatars.githubusercontent.com/u/57667535?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/apimercantil">apimercantil</a></b><br><sub>Mercantil&nbsp;Banco</sub> | **122** | 102 | <a href="https://github.com/apimercantil/api-playground">api-playground</a><br><sub>★ 21</sub> | Mercantil Banco CA<br><sub>Venezuala</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/juanzeta33"><img src="https://avatars.githubusercontent.com/u/36899684?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/juanzeta33">juanzeta33</a></b><br><sub>Juan&nbsp;Antonio&nbsp;Zamora&nbsp;Aro…</sub> | **37** | 245 | <a href="https://github.com/juanzeta33/JuegoSerioFisc2021">JuegoSerioFisc2021</a><br><sub>★ 2</sub> | Universidad Tecnológica… |
 | 52 | <a href="https://github.com/majakudlicka"><img src="https://avatars.githubusercontent.com/u/23139974?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/majakudlicka">majakudlicka</a></b><br><sub>Maja&nbsp;Kudlicka</sub> | **37** | 187 | <a href="https://github.com/majakudlicka/Gallant">Gallant</a><br><sub>★ 2</sub> |  |

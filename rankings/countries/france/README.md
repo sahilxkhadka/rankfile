@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/benoitc"><img src="https://avatars.githubusercontent.com/u/14498?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/benoitc">benoitc</a></b><br><sub>Benoit&nbsp;Chesneau</sub><br><br><b>947</b><br><sub>points</sub><br><br><sub>Enki Multimedia · Creil</sub><br><sub><a href="https://github.com/benoitc/gunicorn">gunicorn</a> ★ 11k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/samber"><img src="https://avatars.githubusercontent.com/u/2951285?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/samber">samber</a></b><br><sub>Samuel&nbsp;Berthe</sub> | **945** | 8,483 | <a href="https://github.com/samber/lo">lo</a><br><sub>★ 21k</sub> | <sub>Nantes</sub> |
 | 5 | <a href="https://github.com/fasterthanlime"><img src="https://avatars.githubusercontent.com/u/7998310?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/fasterthanlime">fasterthanlime</a></b><br><sub>Amos&nbsp;Wenger</sub> | **939** | 16,610 | <a href="https://github.com/fasterthanlime/jsmad">jsmad</a><br><sub>★ 754</sub> | <a href="https://github.com/bearcove">bearcove</a><br><sub>Lyon</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Carreau"><img src="https://avatars.githubusercontent.com/u/335567?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Carreau">Carreau</a></b><br><sub>M&nbsp;Bussonnier</sub> | **851** | 2,986 | <a href="https://github.com/Carreau/ipython-wiki">ipython-wiki</a><br><sub>★ 55</sub> | <a href="https://github.com/Quansight-Labs">Quansight-Labs</a> |
 | 52 | <a href="https://github.com/ArthurSonzogni"><img src="https://avatars.githubusercontent.com/u/4759106?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ArthurSonzogni">ArthurSonzogni</a></b><br><sub>Arthur&nbsp;Sonzogni</sub> | **849** | 3,718 | <a href="https://github.com/ArthurSonzogni/FTXUI">FTXUI</a><br><sub>★ 11k</sub> | <sub>Paris</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/slavaGanzin"><img src="https://avatars.githubusercontent.com/u/1011721?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/slavaGanzin">slavaGanzin</a></b><br><sub>Slava</sub> | **723** | 417 | <a href="https://github.com/slavaGanzin/await">await</a><br><sub>★ 291</sub> | <sub>Nice</sub> |
 | 102 | <a href="https://github.com/potatoqualitee"><img src="https://avatars.githubusercontent.com/u/8278033?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/potatoqualitee">potatoqualitee</a></b><br><sub>Chrissy&nbsp;LeMaire</sub> | **721** | 1,171 | <a href="https://github.com/potatoqualitee/eol-dr">eol-dr</a><br><sub>★ 5.3k</sub> | dbatools.pro |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>23%</sub> | 56 | <a href="https://github.com/luongnv89"><img align="center" src="https://avatars.githubusercontent.com/u/3288457?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/luongnv89">luongnv89</a> | <a href="https://github.com/benoitc"><img align="center" src="https://avatars.githubusercontent.com/u/14498?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/benoitc">benoitc</a> | <a href="https://github.com/enjoy-digital"><img align="center" src="https://avatars.githubusercontent.com/u/1450143?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/enjoy-digital">enjoy-digital</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>17%</sub> | 43 | <a href="https://github.com/gregberge"><img align="center" src="https://avatars.githubusercontent.com/u/266302?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/gregberge">gregberge</a> | <a href="https://github.com/jeromeetienne"><img align="center" src="https://avatars.githubusercontent.com/u/252962?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jeromeetienne">jeromeetienne</a> | <a href="https://github.com/4ian"><img align="center" src="https://avatars.githubusercontent.com/u/1280130?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/4ian">4ian</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="229" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Paris | 101 | <a href="https://github.com/luongnv89"><img align="center" src="https://avatars.githubusercontent.com/u/3288457?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/luongnv89">luongnv89</a> | <a href="https://github.com/maziyarpanahi"><img align="center" src="https://avatars.githubusercontent.com/u/5762953?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/maziyarpanahi">maziyarpanahi</a> | <a href="https://github.com/gregberge"><img align="center" src="https://avatars.githubusercontent.com/u/266302?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/gregberge">gregberge</a> |
 | Lyon | 14 | <a href="https://github.com/fasterthanlime"><img align="center" src="https://avatars.githubusercontent.com/u/7998310?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/fasterthanlime">fasterthanlime</a> | <a href="https://github.com/CorentinTh"><img align="center" src="https://avatars.githubusercontent.com/u/25065347?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/CorentinTh">CorentinTh</a> | <a href="https://github.com/mnapoli"><img align="center" src="https://avatars.githubusercontent.com/u/720328?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mnapoli">mnapoli</a> |
@@ -312,7 +312,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="334" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/scraly"><img align="center" src="https://avatars.githubusercontent.com/u/2543381?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/scraly">scraly</a><br><sub>365+ days</sub> | <a href="https://github.com/vietj"><img align="center" src="https://avatars.githubusercontent.com/u/225674?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/vietj">vietj</a><br><sub>365+ days</sub> | <a href="https://github.com/BrunoLevy"><img align="center" src="https://avatars.githubusercontent.com/u/19478253?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/BrunoLevy">BrunoLevy</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/Johann-S"><img align="center" src="https://avatars.githubusercontent.com/u/1689750?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Johann-S">Johann-S</a><br><sub>+590%</sub> | <a href="https://github.com/michael-dm"><img align="center" src="https://avatars.githubusercontent.com/u/26444186?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/michael-dm">michael-dm</a><br><sub>+327%</sub> | <a href="https://github.com/SiegfriedBz"><img align="center" src="https://avatars.githubusercontent.com/u/99029880?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/SiegfriedBz">SiegfriedBz</a><br><sub>+311%</sub> |

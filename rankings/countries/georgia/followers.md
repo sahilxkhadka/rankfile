@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/catherineisonline"><img src="https://avatars.githubusercontent.com/u/63928803?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/catherineisonline">catherineisonline</a></b><br><sub>Ekaterine&nbsp;Mitagvaria</sub><br><br><b>2,308</b><br><sub>followers</sub><br><br><sub><a href="https://github.com/Focus-Bear">Focus-Bear</a> · From Tbilisi</sub><br><sub><a href="https://github.com/catherineisonline/all-projects-directory">all-projects-dire…</a> ★ 157</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/heinodendal"><img src="https://avatars.githubusercontent.com/u/98295046?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/heinodendal">heinodendal</a></b><br><sub>Hein&nbsp;Odendal</sub> | **944** | 113 | <a href="https://github.com/heinodendal/heinodendal">heinodendal</a><br><sub>★ 6</sub> | <a href="https://github.com/reverseable">reverseable</a><br><sub>Tbilisi</sub> |
 | 5 | <a href="https://github.com/AlakhiarovSalekh"><img src="https://avatars.githubusercontent.com/u/293670084?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AlakhiarovSalekh">AlakhiarovSalekh</a></b><br><sub>Salekh&nbsp;Alakhiarov</sub> | **927** | 502 | <a href="https://github.com/AlakhiarovSalekh/Sticky-Notes-macOS-">Sticky-Notes-macO…</a><br><sub>★ 30</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Paxa"><img src="https://avatars.githubusercontent.com/u/26019?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Paxa">Paxa</a></b><br><sub>Pavel&nbsp;Evstigneev</sub> | **143** | 668 | <a href="https://github.com/Paxa/postbird">postbird</a><br><sub>★ 1.7k</sub> | Resume.io<br><sub>Batumi</sub> |
 | 52 | <a href="https://github.com/Yoh0xFF"><img src="https://avatars.githubusercontent.com/u/3826072?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Yoh0xFF">Yoh0xFF</a></b><br><sub>Ioram&nbsp;Gordadze</sub> | **140** | 267 | <a href="https://github.com/Yoh0xFF/graphql-example">graphql-example</a><br><sub>★ 33</sub> | Remote<br><sub>Tbilisi</sub> |

@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/bruno-keiko"><img src="https://avatars.githubusercontent.com/u/93909709?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/bruno-keiko">bruno-keiko</a></b><br><sub>Bruno</sub><br><br><b>9,127</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/bruno-keiko/Restaurant-app">Restaurant-app</a> ★ 21</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/arslanAta"><img src="https://avatars.githubusercontent.com/u/151555819?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/arslanAta">arslanAta</a></b><br><sub>Arslan</sub> | **7,437** | 20 | <a href="https://github.com/arslanAta/python-pdf">python-pdf</a><br><sub>★ 3</sub> | Parlak Nesil |
 | 5 | <a href="https://github.com/beglishamy"><img src="https://avatars.githubusercontent.com/u/86604270?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/beglishamy">beglishamy</a></b><br><sub>Begli&nbsp;Şamy</sub> | **7,409** | 3 |  |  |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/zemtsow"><img src="https://avatars.githubusercontent.com/u/57963205?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/zemtsow">zemtsow</a></b><br><sub>Nikolay&nbsp;Zemtsow</sub> | **628** | 10 | <a href="https://github.com/zemtsow/what-the-stack">what-the-stack</a><br><sub>★ 2</sub> |  |
 | 52 | <a href="https://github.com/rovshen99"><img src="https://avatars.githubusercontent.com/u/80780914?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rovshen99">rovshen99</a></b> | **611** | 1 |  | <sub>Ashgabat</sub> |

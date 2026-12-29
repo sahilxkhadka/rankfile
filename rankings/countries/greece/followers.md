@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/XhmikosR"><img src="https://avatars.githubusercontent.com/u/349621?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/XhmikosR">XhmikosR</a></b><br><sub>&nbsp;</sub><br><br><b>3,478</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/XhmikosR/notepad2-mod">notepad2-mod</a> ★ 1.5k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Chalarangelo"><img src="https://avatars.githubusercontent.com/u/8281875?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Chalarangelo">Chalarangelo</a></b><br><sub>Angelos&nbsp;Chalaris</sub> | **3,379** | 654 | <a href="https://github.com/Chalarangelo/30-seconds-of-code">30-seconds-of-code</a><br><sub>★ 130k</sub> | Skroutz S.A.<br><sub>Athens</sub> |
 | 5 | <a href="https://github.com/g1f1"><img src="https://avatars.githubusercontent.com/u/15780862?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/g1f1">g1f1</a></b><br><sub>George&nbsp;Filippas</sub> | **1,992** | 175 | <a href="https://github.com/g1f1/HelloWorld">HelloWorld</a><br><sub>★ 52</sub> | CEO JetinAI - Beyond In…<br><sub>Agrinio</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/maxbyz"><img src="https://avatars.githubusercontent.com/u/13717208?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/maxbyz">maxbyz</a></b><br><sub>Gkoran&nbsp;Stoilkovits</sub> | **384** | 89 | <a href="https://github.com/maxbyz/OpxFlow">OpxFlow</a><br><sub>★ 1</sub> | Atelier Stoilkovits<br><sub>Porto Heli</sub> |
 | 52 | <a href="https://github.com/SpySioutis"><img src="https://avatars.githubusercontent.com/u/92426132?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SpySioutis">SpySioutis</a></b><br><sub>Spyridon&nbsp;Sioutis</sub> | **383** | 463 | <a href="https://github.com/SpySioutis/KafkaErrorStream">KafkaErrorStream</a><br><sub>★ 4</sub> | LAS Solutions<br><sub>Athens</sub> |

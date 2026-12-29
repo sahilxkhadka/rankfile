@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/michaelliao"><img src="https://avatars.githubusercontent.com/u/470058?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/michaelliao">michaelliao</a></b><br><sub>Crypto&nbsp;Michael</sub><br><br><b>38,743</b><br><sub>followers</sub><br><br><sub>Beijing</sub><br><sub><a href="https://github.com/michaelliao/learn-python3">learn-python3</a> ★ 6.5k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/liyupi"><img src="https://avatars.githubusercontent.com/u/26037703?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/liyupi">liyupi</a></b><br><sub>程序员鱼皮</sub> | **25,277** | 722 | <a href="https://github.com/liyupi/ai-guide">ai-guide</a><br><sub>★ 23k</sub> | AI + 编程学习公众号【程序员鱼皮】 |
 | 5 | <a href="https://github.com/daimajia"><img src="https://avatars.githubusercontent.com/u/2503423?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/daimajia">daimajia</a></b><br><sub>代码家</sub> | **24,958** | 728 | <a href="https://github.com/daimajia/AndroidViewAnimations">AndroidViewAnimat…</a><br><sub>★ 12k</sub> | <sub>Beijing</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/i5ting"><img src="https://avatars.githubusercontent.com/u/3118295?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/i5ting">i5ting</a></b><br><sub>狼叔</sub> | **9,198** | 402 | <a href="https://github.com/i5ting/How-to-learn-node-correctly">How-to-learn-node…</a><br><sub>★ 4.5k</sub> | ex&#58;bytedance, alibaba |
 | 52 | <a href="https://github.com/dyc87112"><img src="https://avatars.githubusercontent.com/u/3391170?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dyc87112">dyc87112</a></b><br><sub>程序猿DD</sub> | **9,070** | 883 | <a href="https://github.com/dyc87112/SpringBoot-Learning">SpringBoot-Learni…</a><br><sub>★ 16k</sub> | <sub>Shanghai</sub> |

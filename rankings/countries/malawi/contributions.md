@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/jelome265"><img src="https://avatars.githubusercontent.com/u/130139884?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/jelome265">jelome265</a></b><br><sub>Jelome&nbsp;Ngamuti</sub><br><br><b>1,828</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/jelome265/nullwarden">nullwarden</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/zikani03"><img src="https://avatars.githubusercontent.com/u/1501387?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/zikani03">zikani03</a></b><br><sub>Zikani&nbsp;Nyirenda&nbsp;Mwase</sub> | **1,672** | 1,638 | <a href="https://github.com/zikani03/groupby">groupby</a><br><sub>★ 74</sub> | <a href="https://github.com/nndi-tech">nndi-tech</a><br><sub>Lilongwe</sub> |
 | 5 | <a href="https://github.com/lawreay"><img src="https://avatars.githubusercontent.com/u/166345939?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lawreay">lawreay</a></b><br><sub>LAWRENCE&nbsp;PHUKA&nbsp;CHIKAPA</sub> | **1,427** | 963 | <a href="https://github.com/lawreay/fastphunzira">fastphunzira</a><br><sub>★ 10</sub> | Lawreay Tech |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/jonace-mpelule"><img src="https://avatars.githubusercontent.com/u/109021760?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jonace-mpelule">jonace-mpelule</a></b><br><sub>Jonace&nbsp;Mpelule</sub> | **117** | 501 | <a href="https://github.com/jonace-mpelule/the-express-boilerplate">the-express-boile…</a><br><sub>★ 54</sub> | <a href="https://github.com/TheHalftoneCompany">TheHalftoneCompany</a><br><sub>Lilongwe</sub> |
 | 52 | <a href="https://github.com/riley071"><img src="https://avatars.githubusercontent.com/u/81653537?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/riley071">riley071</a></b><br><sub>Immanuel&nbsp;matewere</sub> | **114** | 290 | <a href="https://github.com/riley071/Gym-management-system">Gym-management-sy…</a><br><sub>★ 6</sub> | ModriTechSolutions<br><sub>Blantyre</sub> |

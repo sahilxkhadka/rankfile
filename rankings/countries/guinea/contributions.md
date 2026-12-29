@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Cecedjibrilpricemou"><img src="https://avatars.githubusercontent.com/u/133204841?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Cecedjibrilpricemou">Cecedjibrilpricemou</a></b><br><sub>Pricemou&nbsp;Cece&nbsp;Djibril</sub><br><br><b>1,802</b><br><sub>public contributions</sub><br><br><sub>Guinee · Conakry Kipe</sub><br><sub>&nbsp;</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/GYOM15"><img src="https://avatars.githubusercontent.com/u/116668599?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/GYOM15">GYOM15</a></b><br><sub>Guy&nbsp;Olivier&nbsp;Millimouno</sub> | **1,269** | 12,263 | <a href="https://github.com/GYOM15/rag-vector-hybrid-graph">rag-vector-hybrid…</a><br><sub>★ 1</sub> |  |
 | 5 | <a href="https://github.com/moribac27-netizen"><img src="https://avatars.githubusercontent.com/u/274276938?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/moribac27-netizen">moribac27-netizen</a></b><br><sub>Condé&nbsp;Moriba</sub> | **718** | 0 |  | MBG<br><sub>CONAKRY</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/nlbkc2025-cell"><img src="https://avatars.githubusercontent.com/u/247511079?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/nlbkc2025-cell">nlbkc2025-cell</a></b><br><sub>Nabybk</sub> | **31** | 0 |  | Ycan Group<br><sub>Conakry</sub> |
 | 52 | <a href="https://github.com/MoDev-dev"><img src="https://avatars.githubusercontent.com/u/280052466?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MoDev-dev">MoDev-dev</a></b><br><sub>Mohamed</sub> | **31** | 0 |  | <sub>Conakry</sub> |

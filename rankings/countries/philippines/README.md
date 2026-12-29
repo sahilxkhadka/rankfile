@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/warengonzaga"><img src="https://avatars.githubusercontent.com/u/15052701?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/warengonzaga">warengonzaga</a></b><br><sub>Waren&nbsp;Gonzaga</sub><br><br><b>889</b><br><sub>points</sub><br><br><sub>&#64;wgtechlabs &#64;amihantech…</sub><br><sub><a href="https://github.com/warengonzaga/css-text-portrait-builder">css-text-portrait…</a> ★ 375</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/jasperblues"><img src="https://avatars.githubusercontent.com/u/430321?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jasperblues">jasperblues</a></b><br><sub>Jasper&nbsp;Blues</sub> | **871** | 15,640 | <a href="https://github.com/jasperblues/Round-and-Round-Kit">Round-and-Round-K…</a><br><sub>★ 52</sub> | <sub>Earth</sub> |
 | 5 | <a href="https://github.com/jofftiquez"><img src="https://avatars.githubusercontent.com/u/8638243?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jofftiquez">jofftiquez</a></b><br><sub>Joff&nbsp;Tiquez</sub> | **866** | 3,240 | <a href="https://github.com/jofftiquez/vue-croppie">vue-croppie</a><br><sub>★ 262</sub> | MYCURE Inc.<br><sub>Manila</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/carl-alberto"><img src="https://avatars.githubusercontent.com/u/5098765?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/carl-alberto">carl-alberto</a></b><br><sub>Carl&nbsp;Alberto</sub> | **644** | 149 | <a href="https://github.com/carl-alberto/wp-simple-custom-admin">wp-simple-custom-…</a><br><sub>★ 4</sub> |  |
 | 52 | <a href="https://github.com/rn-santos227"><img src="https://avatars.githubusercontent.com/u/24487055?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rn-santos227">rn-santos227</a></b><br><sub>Rn&nbsp;Santos</sub> | **642** | 9,182 | <a href="https://github.com/rn-santos227/Bus-App-Flutter">Bus-App-Flutter</a><br><sub>★ 3</sub> | Department of Science a… |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/jaggy"><img src="https://avatars.githubusercontent.com/u/1993075?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jaggy">jaggy</a></b><br><sub>Jaggy</sub> | **496** | 16 | <a href="https://github.com/jaggy/vue-pusher">vue-pusher</a><br><sub>★ 43</sub> | <a href="https://github.com/humans">humans</a> |
 | 102 | <a href="https://github.com/JMBodz"><img src="https://avatars.githubusercontent.com/u/83792304?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/JMBodz">JMBodz</a></b><br><sub>John&nbsp;Mark&nbsp;Bodegas</sub> | **496** | 39 | <a href="https://github.com/JMBodz/JMBodz">JMBodz</a><br><sub>★ 2</sub> |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="207" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>24%</sub> | 56 | <a href="https://github.com/Qard"><img align="center" src="https://avatars.githubusercontent.com/u/205482?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Qard">Qard</a> | <a href="https://github.com/warengonzaga"><img align="center" src="https://avatars.githubusercontent.com/u/15052701?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/warengonzaga">warengonzaga</a> | <a href="https://github.com/jofftiquez"><img align="center" src="https://avatars.githubusercontent.com/u/8638243?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jofftiquez">jofftiquez</a> |
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>18%</sub> | 42 | <a href="https://github.com/lxsmnsyc"><img align="center" src="https://avatars.githubusercontent.com/u/4783372?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/lxsmnsyc">lxsmnsyc</a> | <a href="https://github.com/smmariquit"><img align="center" src="https://avatars.githubusercontent.com/u/137183321?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/smmariquit">smmariquit</a> | <a href="https://github.com/lodev09"><img align="center" src="https://avatars.githubusercontent.com/u/6686328?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/lodev09">lodev09</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="227" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Manila | 37 | <a href="https://github.com/Qard"><img align="center" src="https://avatars.githubusercontent.com/u/205482?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Qard">Qard</a> | <a href="https://github.com/jofftiquez"><img align="center" src="https://avatars.githubusercontent.com/u/8638243?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jofftiquez">jofftiquez</a> | <a href="https://github.com/macalinao"><img align="center" src="https://avatars.githubusercontent.com/u/401263?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/macalinao">macalinao</a> |
 | Cebu | 13 | <a href="https://github.com/dotnize"><img align="center" src="https://avatars.githubusercontent.com/u/48910077?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dotnize">dotnize</a> | <a href="https://github.com/joebertcerezo"><img align="center" src="https://avatars.githubusercontent.com/u/104471296?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/joebertcerezo">joebertcerezo</a> | <a href="https://github.com/Mark20042"><img align="center" src="https://avatars.githubusercontent.com/u/162074901?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Mark20042">Mark20042</a> |
@@ -308,7 +308,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="254" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/lucifron28"><img align="center" src="https://avatars.githubusercontent.com/u/151751739?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/lucifron28">lucifron28</a><br><sub>365+ days</sub> | <a href="https://github.com/worksinshadow"><img align="center" src="https://avatars.githubusercontent.com/u/46703268?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/worksinshadow">worksinshadow</a><br><sub>365+ days</sub> | <a href="https://github.com/godkingjay"><img align="center" src="https://avatars.githubusercontent.com/u/89616705?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/godkingjay">godkingjay</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/AnimMouse"><img align="center" src="https://avatars.githubusercontent.com/u/40349541?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AnimMouse">AnimMouse</a><br><sub>+262%</sub> | <a href="https://github.com/nyebe"><img align="center" src="https://avatars.githubusercontent.com/u/63905022?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/nyebe">nyebe</a><br><sub>+219%</sub> | <a href="https://github.com/jasperblues"><img align="center" src="https://avatars.githubusercontent.com/u/430321?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jasperblues">jasperblues</a><br><sub>+193%</sub> |

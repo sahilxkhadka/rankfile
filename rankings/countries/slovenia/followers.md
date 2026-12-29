@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/gto76"><img src="https://avatars.githubusercontent.com/u/1396046?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/gto76">gto76</a></b><br><sub>Jure&nbsp;Šorn</sub><br><br><b>1,242</b><br><sub>followers</sub><br><br><sub>Ljubljana</sub><br><sub><a href="https://github.com/gto76/python-cheatsheet">python-cheatsheet</a> ★ 39k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/luksa"><img src="https://avatars.githubusercontent.com/u/823581?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/luksa">luksa</a></b><br><sub>Marko&nbsp;Lukša</sub> | **1,124** | 296 | <a href="https://github.com/luksa/kubernetes-in-action">kubernetes-in-act…</a><br><sub>★ 2k</sub> | Independent contractor |
 | 5 | <a href="https://github.com/andrejbauer"><img src="https://avatars.githubusercontent.com/u/646599?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/andrejbauer">andrejbauer</a></b><br><sub>Andrej&nbsp;Bauer</sub> | **944** | 601 | <a href="https://github.com/andrejbauer/plzoo">plzoo</a><br><sub>★ 1.6k</sub> | University of Ljubljana |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/sunderee"><img src="https://avatars.githubusercontent.com/u/67547990?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sunderee">sunderee</a></b><br><sub>Peter&nbsp;Aleksander&nbsp;Bizjak</sub> | **118** | 683 | <a href="https://github.com/sunderee/carbide">carbide</a><br><sub>★ 11</sub> | Peter Aleksander Bizjak…<br><sub>Piran</sub> |
 | 52 | <a href="https://github.com/kostko"><img src="https://avatars.githubusercontent.com/u/543739?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kostko">kostko</a></b><br><sub>Jernej&nbsp;Kos</sub> | **116** | 603 | <a href="https://github.com/kostko/dsc-it100">dsc-it100</a><br><sub>★ 8</sub> |  |

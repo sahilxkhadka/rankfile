@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/tavisrudd"><img src="https://avatars.githubusercontent.com/u/236886?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/tavisrudd">tavisrudd</a></b><br><sub>Tavis&nbsp;Rudd</sub><br><br><b>35,468</b><br><sub>contributions</sub><br><br><sub>Vancouver</sub><br><sub><a href="https://github.com/tavisrudd/ergodis">ergodis</a> ★ 27</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/standardgalactic"><img src="https://avatars.githubusercontent.com/u/43516554?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/standardgalactic">standardgalactic</a></b><br><sub>Cogito&nbsp;Ergo&nbsp;Sum</sub> | **29,578** | 29,578 | <a href="https://github.com/standardgalactic/alphabet">alphabet</a><br><sub>★ 292</sub> | Xanadu |
 | 5 | <a href="https://github.com/meziantou"><img src="https://avatars.githubusercontent.com/u/509220?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/meziantou">meziantou</a></b><br><sub>Gérald&nbsp;Barré</sub> | **27,872** | 27,872 | <a href="https://github.com/meziantou/Meziantou.Analyzer">Meziantou.Analyzer</a><br><sub>★ 1.2k</sub> | <sub>Montreal</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/UdaraJay"><img src="https://avatars.githubusercontent.com/u/1122227?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/UdaraJay">UdaraJay</a></b><br><sub>Udara&nbsp;Jay</sub> | **4,822** | 20 | <a href="https://github.com/UdaraJay/Pile">Pile</a><br><sub>★ 3.1k</sub> |  |
 | 52 | <a href="https://github.com/tsawler"><img src="https://avatars.githubusercontent.com/u/441913?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tsawler">tsawler</a></b><br><sub>Trevor&nbsp;Sawler</sub> | **4,804** | 541 | <a href="https://github.com/tsawler/go-microservices">go-microservices</a><br><sub>★ 177</sub> |  |

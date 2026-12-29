@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/robertodevs"><img src="https://avatars.githubusercontent.com/u/48741699?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/robertodevs">robertodevs</a></b><br><sub>Roberto&nbsp;Juarez</sub><br><br><b>305</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/robertodevs/flutter_ecommerce_template">flutter&#95;ecommerce…</a> ★ 1.6k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/tuxtor"><img src="https://avatars.githubusercontent.com/u/126580?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tuxtor">tuxtor</a></b><br><sub>Víctor&nbsp;Orozco</sub> | **299** | 372 | <a href="https://github.com/tuxtor/devsecops-oci">devsecops-oci</a><br><sub>★ 13</sub> |  |
 | 5 | <a href="https://github.com/bryan967132"><img src="https://avatars.githubusercontent.com/u/81400332?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bryan967132">bryan967132</a></b><br><sub>Bryan&nbsp;Tejaxún</sub> | **273** | 104 | <a href="https://github.com/bryan967132/LFPA_1S2025_EjemplosDeClase">LFPA&#95;1S2025&#95;Ejemp…</a><br><sub>★ 3</sub> | Universidad De San Carl… |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/oschrenk"><img src="https://avatars.githubusercontent.com/u/52898?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/oschrenk">oschrenk</a></b><br><sub>Oliver&nbsp;Schrenk</sub> | **60** | 739 | <a href="https://github.com/oschrenk/moderncv-template">moderncv-template</a><br><sub>★ 40</sub> | oschrenk |
 | 52 | <a href="https://github.com/Tropicalrambler"><img src="https://avatars.githubusercontent.com/u/16600935?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Tropicalrambler">Tropicalrambler</a></b><br><sub>Tropicalrambler&nbsp;&#40;Alain…</sub> | **60** | 382 | <a href="https://github.com/Tropicalrambler/pdf-barcode-label-gen">pdf-barcode-label…</a><br><sub>★ 14</sub> | <a href="https://github.com/sihaysistema">sihaysistema</a> |

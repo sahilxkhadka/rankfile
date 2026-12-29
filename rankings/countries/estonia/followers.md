@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/ersinkoc">ersinkoc</a></b><br><sub>Ersin&nbsp;KOÇ</sub><br><br><b>1,339</b><br><sub>followers</sub><br><br><sub>OXOGNET OÜ · Tallinn</sub><br><sub><a href="https://github.com/ersinkoc/phonebox">phonebox</a> ★ 21k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/krambertech"><img src="https://avatars.githubusercontent.com/u/10474869?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/krambertech">krambertech</a></b><br><sub>Kateryna</sub> | **1,049** | 811 | <a href="https://github.com/krambertech/react-essential-course">react-essential-c…</a><br><sub>★ 466</sub> | Buffer<br><sub>Tallinn</sub> |
 | 5 | <a href="https://github.com/joe-bell"><img src="https://avatars.githubusercontent.com/u/7349341?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/joe-bell">joe-bell</a></b><br><sub>Joe&nbsp;Bell</sub> | **1,032** | 761 | <a href="https://github.com/joe-bell/cva">cva</a><br><sub>★ 6.9k</sub> | <sub>Tallinn</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Emaasit"><img src="https://avatars.githubusercontent.com/u/7738216?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Emaasit">Emaasit</a></b><br><sub>Daniel&nbsp;Emaasit</sub> | **171** | 104 | <a href="https://github.com/Emaasit/meetups">meetups</a><br><sub>★ 18</sub> | <sub>Nairobi &#38; Tallinn</sub> |
 | 52 | <a href="https://github.com/taivop"><img src="https://avatars.githubusercontent.com/u/5147210?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/taivop">taivop</a></b><br><sub>Taivo&nbsp;Pungas</sub> | **167** | 545 | <a href="https://github.com/taivop/joke-dataset">joke-dataset</a><br><sub>★ 627</sub> | Pactum AI |

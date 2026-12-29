@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/mkantem"><img src="https://avatars.githubusercontent.com/u/17012616?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mkantem">mkantem</a></b><br><sub>Kante&nbsp;Mahamadou</sub><br><br><b>118</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/mkantem/tikzedt">tikzedt</a> ★ 26</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Lookingfor00"><img src="https://avatars.githubusercontent.com/u/74411135?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Lookingfor00">Lookingfor00</a></b><br><sub>Allassane&nbsp;Dicko</sub> | **68** | 368 | <a href="https://github.com/Lookingfor00/Meet-Africans-Android">Meet-Africans-And…</a><br><sub>★ 12</sub> | Microverse<br><sub>Algeria</sub> |
 | 5 | <a href="https://github.com/IvinoDev"><img src="https://avatars.githubusercontent.com/u/56479227?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/IvinoDev">IvinoDev</a></b><br><sub>Mariam&nbsp;Kayantao</sub> | **65** | 308 | <a href="https://github.com/IvinoDev/TikODC">TikODC</a><br><sub>★ 6</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Abbv75"><img src="https://avatars.githubusercontent.com/u/69138625?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Abbv75">Abbv75</a></b><br><sub>Younouss&nbsp;Boré</sub> | **12** | 627 | <a href="https://github.com/Abbv75/younouss">younouss</a><br><sub>★ 4</sub> | HorizonFuture<br><sub>Bamako</sub> |
 | 52 | <a href="https://github.com/ADIAWIAKOYE"><img src="https://avatars.githubusercontent.com/u/104629696?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ADIAWIAKOYE">ADIAWIAKOYE</a></b> | **12** | 172 | <a href="https://github.com/ADIAWIAKOYE/apibackendmalitourist">apibackendmalitou…</a><br><sub>★ 2</sub> |  |

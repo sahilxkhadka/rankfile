@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/AliOsm"><img src="https://avatars.githubusercontent.com/u/7662492?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/AliOsm">AliOsm</a></b><br><sub>Ali&nbsp;Hamdi&nbsp;Ali&nbsp;Fadel</sub><br><br><b>838</b><br><sub>points</sub><br><br><sub>MilkStraw AI</sub><br><sub><a href="https://github.com/AliOsm/CompetitiveProgramming">CompetitiveProgra…</a> ★ 139</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/aaronshaf"><img src="https://avatars.githubusercontent.com/u/122654?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/aaronshaf">aaronshaf</a></b><br><sub>Aaron&nbsp;Shafovaloff</sub> | **834** | 2,777 | <a href="https://github.com/aaronshaf/dynamodb-admin">dynamodb-admin</a><br><sub>★ 1.5k</sub> | <a href="https://github.com/instructure">instructure</a> |
 | 5 | <a href="https://github.com/DefinetlyNotAI"><img src="https://avatars.githubusercontent.com/u/150605201?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/DefinetlyNotAI">DefinetlyNotAI</a></b><br><sub>Shahm&nbsp;Najeeb</sub> | **824** | 6,078 | <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">Solidworks-Crack</a><br><sub>★ 344</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/swami1302"><img src="https://avatars.githubusercontent.com/u/78146309?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/swami1302">swami1302</a></b><br><sub>Swaminathan&nbsp;B</sub> | **524** | 98 | <a href="https://github.com/swami1302/Expense_tracker-State-Management-">Expense&#95;tracker-S…</a><br><sub>★ 1</sub> | Cartrabbit<br><sub>Bannari Amman Institute…</sub> |
 | 52 | <a href="https://github.com/RaedGhazal"><img src="https://avatars.githubusercontent.com/u/29174647?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/RaedGhazal">RaedGhazal</a></b><br><sub>Raed&nbsp;Ghazal</sub> | **523** | 13 | <a href="https://github.com/RaedGhazal/kotlinx-datetime-ext">kotlinx-datetime-…</a><br><sub>★ 39</sub> | <a href="https://github.com/Jodel">Jodel</a><br><sub>Amman</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/YousefKurchaloy"><img src="https://avatars.githubusercontent.com/u/73313583?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/YousefKurchaloy">YousefKurchaloy</a></b><br><sub>Yousef&nbsp;Alshishani</sub> | **336** | 94 | <a href="https://github.com/YousefKurchaloy/Portfol.io">Portfol.io</a><br><sub>★ 6</sub> |  |
 | 102 | <a href="https://github.com/yahyaalbashar"><img src="https://avatars.githubusercontent.com/u/8474368?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yahyaalbashar">yahyaalbashar</a></b><br><sub>yahya&nbsp;albashar</sub> | **332** | 63 | <a href="https://github.com/yahyaalbashar/phinx-skills">phinx-skills</a><br><sub>★ 2</sub> | Equevu<br><sub>Amman</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>20%</sub> | 49 | <a href="https://github.com/aaronshaf"><img align="center" src="https://avatars.githubusercontent.com/u/122654?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/aaronshaf">aaronshaf</a> | <a href="https://github.com/samertall"><img align="center" src="https://avatars.githubusercontent.com/u/52387110?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/samertall">samertall</a> | <a href="https://github.com/mkurkar"><img align="center" src="https://avatars.githubusercontent.com/u/84540534?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mkurkar">mkurkar</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>15%</sub> | 37 | <a href="https://github.com/AliOsm"><img align="center" src="https://avatars.githubusercontent.com/u/7662492?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AliOsm">AliOsm</a> | <a href="https://github.com/DefinetlyNotAI"><img align="center" src="https://avatars.githubusercontent.com/u/150605201?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/DefinetlyNotAI">DefinetlyNotAI</a> | <a href="https://github.com/darwinz"><img align="center" src="https://avatars.githubusercontent.com/u/13704128?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/darwinz">darwinz</a> |
@@ -297,14 +297,14 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="187" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Amman | 149 | <a href="https://github.com/Natshah"><img align="center" src="https://avatars.githubusercontent.com/u/1641992?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Natshah">Natshah</a> | <a href="https://github.com/MKAbuMattar"><img align="center" src="https://avatars.githubusercontent.com/u/18540082?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MKAbuMattar">MKAbuMattar</a> | <a href="https://github.com/AliOsm"><img align="center" src="https://avatars.githubusercontent.com/u/7662492?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AliOsm">AliOsm</a> |
 | Irbid | 5 | <a href="https://github.com/Mohammed-jalamneh"><img align="center" src="https://avatars.githubusercontent.com/u/234012929?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Mohammed-jalamneh">Mohammed-jalamneh</a> | <a href="https://github.com/adwoakwabrown"><img align="center" src="https://avatars.githubusercontent.com/u/305814630?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/adwoakwabrown">adwoakwabrown</a> | <a href="https://github.com/Technawi"><img align="center" src="https://avatars.githubusercontent.com/u/35456716?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Technawi">Technawi</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="270" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/samertall"><img align="center" src="https://avatars.githubusercontent.com/u/52387110?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/samertall">samertall</a><br><sub>365+ days</sub> | <a href="https://github.com/saedyousef"><img align="center" src="https://avatars.githubusercontent.com/u/11349715?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/saedyousef">saedyousef</a><br><sub>238 days</sub> | <a href="https://github.com/aaronshaf"><img align="center" src="https://avatars.githubusercontent.com/u/122654?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/aaronshaf">aaronshaf</a><br><sub>218 days</sub> |
 | **Rising fastest** | <a href="https://github.com/Osama-Nimer"><img align="center" src="https://avatars.githubusercontent.com/u/123979168?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Osama-Nimer">Osama-Nimer</a><br><sub>+368%</sub> | <a href="https://github.com/IbraheemTuffaha"><img align="center" src="https://avatars.githubusercontent.com/u/33587724?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/IbraheemTuffaha">IbraheemTuffaha</a><br><sub>+262%</sub> | <a href="https://github.com/mabumusa1"><img align="center" src="https://avatars.githubusercontent.com/u/12627658?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mabumusa1">mabumusa1</a><br><sub>+206%</sub> |

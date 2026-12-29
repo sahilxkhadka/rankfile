@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/SergioRibera"><img src="https://avatars.githubusercontent.com/u/56278796?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/SergioRibera">SergioRibera</a></b><br><sub>Sergio&nbsp;Alejandro&nbsp;Ribera…</sub><br><br><b>7,294</b><br><sub>public contributions</sub><br><br><sub><a href="https://github.com/RustLangES">RustLangES</a> · Santa Cruz de la Sierra</sub><br><sub><a href="https://github.com/SergioRibera/sss">sss</a> ★ 141</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/jassielof"><img src="https://avatars.githubusercontent.com/u/110270993?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jassielof">jassielof</a></b><br><sub>Jassiel&nbsp;Ovando</sub> | **2,936** | 850 | <a href="https://github.com/jassielof/typst-templates">typst-templates</a><br><sub>★ 54</sub> | <sub>Santa Cruz de la Sierra</sub> |
 | 5 | <a href="https://github.com/OscarGauss"><img src="https://avatars.githubusercontent.com/u/6438307?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/OscarGauss">OscarGauss</a></b><br><sub>Oscar&nbsp;Gauss&nbsp;Carvajal&nbsp;Yu…</sub> | **2,661** | 4,266 | <a href="https://github.com/OscarGauss/fan-match">fan-match</a><br><sub>★ 2</sub> | <sub>La Paz</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/monoald"><img src="https://avatars.githubusercontent.com/u/67347256?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/monoald">monoald</a></b><br><sub>Carlos&nbsp;Sanjines&nbsp;Aldazosa</sub> | **323** | 2,399 | <a href="https://github.com/monoald/monoald.github.io">monoald.github.io</a><br><sub>★ 6</sub> |  |
 | 52 | <a href="https://github.com/borispacex"><img src="https://avatars.githubusercontent.com/u/40006498?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/borispacex">borispacex</a></b><br><sub>Boris&nbsp;Vargas</sub> | **321** | 0 | <a href="https://github.com/borispacex/273">273</a><br><sub>★ 23</sub> |  |

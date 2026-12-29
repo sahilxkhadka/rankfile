@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/has2k1"><img src="https://avatars.githubusercontent.com/u/780341?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/has2k1">has2k1</a></b><br><sub>Hassan&nbsp;Kibirige</sub><br><br><b>818</b><br><sub>points</sub><br><br><sub>Posit, PBC · Kampala</sub><br><sub><a href="https://github.com/has2k1/plotnine">plotnine</a> ★ 4.8k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/GenoJ83"><img src="https://avatars.githubusercontent.com/u/133131809?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/GenoJ83">GenoJ83</a></b><br><sub>Geno&nbsp;Joshua</sub> | **815** | 7,443 | <a href="https://github.com/GenoJ83/dns-exfil-detector">dns-exfil-detector</a><br><sub>★ 2</sub> | <sub>Kampala</sub> |
 | 5 | <a href="https://github.com/danielmarv"><img src="https://avatars.githubusercontent.com/u/103020028?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/danielmarv">danielmarv</a></b><br><sub>Daniel&nbsp;Ntege</sub> | **793** | 2,553 | <a href="https://github.com/danielmarv/Rental-ms">Rental-ms</a><br><sub>★ 5</sub> | <a href="https://github.com/OpenElements">OpenElements</a><br><sub>Kampala</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/kidde60"><img src="https://avatars.githubusercontent.com/u/95461386?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kidde60">kidde60</a></b><br><sub>GEORGE&nbsp;WILLIAM&nbsp;KIDDE</sub> | **532** | 488 | <a href="https://github.com/kidde60/Awesome-books">Awesome-books</a><br><sub>★ 6</sub> | Microverse<br><sub>KAMPALA</sub> |
 | 52 | <a href="https://github.com/AshabaJasper"><img src="https://avatars.githubusercontent.com/u/106011252?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AshabaJasper">AshabaJasper</a></b><br><sub>Ashaba&nbsp;Jasper</sub> | **531** | 355 | <a href="https://github.com/AshabaJasper/30_Days_Of_Python">30&#95;Days&#95;Of&#95;Python</a><br><sub>★ 3</sub> | <a href="https://github.com/Learnnovate-Africa">Learnnovate-Africa</a> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/byaruhaf"><img src="https://avatars.githubusercontent.com/u/4116539?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/byaruhaf">byaruhaf</a></b><br><sub>Franklin&nbsp;Byaruhanga</sub> | **414** | 80 | <a href="https://github.com/byaruhaf/RWiOSBootcamp">RWiOSBootcamp</a><br><sub>★ 5</sub> | AppBantu |
 | 102 | <a href="https://github.com/phillipahereza"><img src="https://avatars.githubusercontent.com/u/13383422?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/phillipahereza">phillipahereza</a></b> | **414** | 21 | <a href="https://github.com/phillipahereza/mattermost-plugin-digitalocean">mattermost-plugin…</a><br><sub>★ 14</sub> | <sub>Kampala</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>29%</sub> | 72 | <a href="https://github.com/danielmarv"><img align="center" src="https://avatars.githubusercontent.com/u/103020028?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/danielmarv">danielmarv</a> | <a href="https://github.com/Baalmart"><img align="center" src="https://avatars.githubusercontent.com/u/1590213?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Baalmart">Baalmart</a> | <a href="https://github.com/mherman22"><img align="center" src="https://avatars.githubusercontent.com/u/47120265?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mherman22">mherman22</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>21%</sub> | 51 | <a href="https://github.com/has2k1"><img align="center" src="https://avatars.githubusercontent.com/u/780341?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/has2k1">has2k1</a> | <a href="https://github.com/GenoJ83"><img align="center" src="https://avatars.githubusercontent.com/u/133131809?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/GenoJ83">GenoJ83</a> | <a href="https://github.com/PerezChris99"><img align="center" src="https://avatars.githubusercontent.com/u/48088622?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/PerezChris99">PerezChris99</a> |
@@ -297,14 +297,14 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="274" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Kampala | 175 | <a href="https://github.com/MUKE-coder"><img align="center" src="https://avatars.githubusercontent.com/u/64189841?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MUKE-coder">MUKE-coder</a> | <a href="https://github.com/GaspardKirira"><img align="center" src="https://avatars.githubusercontent.com/u/172499022?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/GaspardKirira">GaspardKirira</a> | <a href="https://github.com/has2k1"><img align="center" src="https://avatars.githubusercontent.com/u/780341?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/has2k1">has2k1</a> |
 | Mbarara | 3 | <a href="https://github.com/Hotchapu13"><img align="center" src="https://avatars.githubusercontent.com/u/144183939?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Hotchapu13">Hotchapu13</a> | <a href="https://github.com/kimrichies"><img align="center" src="https://avatars.githubusercontent.com/u/6340688?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kimrichies">kimrichies</a> | <a href="https://github.com/Bornittah"><img align="center" src="https://avatars.githubusercontent.com/u/31854631?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Bornittah">Bornittah</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="292" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/Ronlin1"><img align="center" src="https://avatars.githubusercontent.com/u/66623378?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Ronlin1">Ronlin1</a><br><sub>156 days</sub> | <a href="https://github.com/danielmarv"><img align="center" src="https://avatars.githubusercontent.com/u/103020028?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/danielmarv">danielmarv</a><br><sub>84 days</sub> | <a href="https://github.com/Ndacyayisenga-droid"><img align="center" src="https://avatars.githubusercontent.com/u/58124613?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Ndacyayisenga-droid">Ndacyayisenga-droid</a><br><sub>38 days</sub> |
 | **Rising fastest** | <a href="https://github.com/mherman22"><img align="center" src="https://avatars.githubusercontent.com/u/47120265?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mherman22">mherman22</a><br><sub>+133%</sub> | <a href="https://github.com/kigongo-vincent"><img align="center" src="https://avatars.githubusercontent.com/u/117367357?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kigongo-vincent">kigongo-vincent</a><br><sub>+129%</sub> | <a href="https://github.com/AshabaJasper"><img align="center" src="https://avatars.githubusercontent.com/u/106011252?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AshabaJasper">AshabaJasper</a><br><sub>+119%</sub> |

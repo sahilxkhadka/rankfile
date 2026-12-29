@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/OrfeasZ"><img src="https://avatars.githubusercontent.com/u/1216709?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/OrfeasZ">OrfeasZ</a></b><br><sub>Orfeas&nbsp;Zafeiris</sub><br><br><b>41,666</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/PointLimit">PointLimit</a></sub><br><sub><a href="https://github.com/OrfeasZ/ZHMModSDK">ZHMModSDK</a> ★ 303</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/epappas"><img src="https://avatars.githubusercontent.com/u/434149?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/epappas">epappas</a></b><br><sub>Evangelos&nbsp;Pappas</sub> | **35,148** | 1,850 | <a href="https://github.com/epappas/erl_streams">erl&#95;streams</a><br><sub>★ 51</sub> | epappas.eth<br><sub>Edinburgh</sub> |
 | 5 | <a href="https://github.com/pablof7z"><img src="https://avatars.githubusercontent.com/u/779813?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/pablof7z">pablof7z</a></b><br><sub>Pablo&nbsp;Fernandez</sub> | **27,375** | 24,975 | <a href="https://github.com/pablof7z/chardin.js">chardin.js</a><br><sub>★ 4.9k</sub> | Sanity Island<br><sub>Kalymnos</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/xtonousou"><img src="https://avatars.githubusercontent.com/u/9947828?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/xtonousou">xtonousou</a></b><br><sub>Sotirios&nbsp;Roussis</sub> | **2,877** | 829 | <a href="https://github.com/xtonousou/xfce4-genmon-scripts">xfce4-genmon-scri…</a><br><sub>★ 191</sub> | &#64;Synapsecom &#64;xtermium<br><sub>Athens</sub> |
 | 52 | <a href="https://github.com/octoper"><img src="https://avatars.githubusercontent.com/u/6823226?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/octoper">octoper</a></b><br><sub>Evan&nbsp;Yfantis</sub> | **2,871** | 148 | <a href="https://github.com/octoper/go-ray">go-ray</a><br><sub>★ 21</sub> | <sub>Heraklion</sub> |

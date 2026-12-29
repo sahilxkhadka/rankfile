@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/TomkerDev"><img src="https://avatars.githubusercontent.com/u/168757921?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/TomkerDev">TomkerDev</a></b><br><sub>TOMTE&nbsp;Hassane</sub><br><br><b>259</b><br><sub>public contributions</sub><br><br><sub>DemarcheursIT · Ndjamena</sub><br><sub><a href="https://github.com/TomkerDev/Parcours-Master-1-informatique-FSEA-">Parcours-Master-1…</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Alfredtakene09"><img src="https://avatars.githubusercontent.com/u/184862113?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Alfredtakene09">Alfredtakene09</a></b> | **252** | 0 |  | <sub>Tchad</sub> |
 | 5 | <a href="https://github.com/hamidbong"><img src="https://avatars.githubusercontent.com/u/117206678?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hamidbong">hamidbong</a></b><br><sub>Hamid&nbsp;Bong&nbsp;Brahim</sub> | **251** | 0 | <a href="https://github.com/hamidbong/devops-project">devops-project</a><br><sub>★ 1</sub> | Other<br><sub>Ndjamena</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/djonzoumbek"><img src="https://avatars.githubusercontent.com/u/101951918?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/djonzoumbek">djonzoumbek</a></b><br><sub>Kamis&nbsp;Laybé&nbsp;Djonzoumbé</sub> | **24** | 77 |  | <sub>Tchad</sub> |
 | 52 | <a href="https://github.com/khalilmht"><img src="https://avatars.githubusercontent.com/u/87223800?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/khalilmht">khalilmht</a></b><br><sub>Mahamat&nbsp;Khalil&nbsp;Yacoub</sub> | **23** | 0 |  | <sub>Tchad</sub> |

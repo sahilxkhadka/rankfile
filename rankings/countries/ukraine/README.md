@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/mourner"><img src="https://avatars.githubusercontent.com/u/25395?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mourner">mourner</a></b><br><sub>Volodymyr&nbsp;Agafonkin</sub><br><br><b>891</b><br><sub>points</sub><br><br><sub>Mapbox · Kyiv</sub><br><sub><a href="https://github.com/mourner/suncalc">suncalc</a> ★ 3.5k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/tshemsedinov"><img src="https://avatars.githubusercontent.com/u/4405297?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tshemsedinov">tshemsedinov</a></b><br><sub>Timur&nbsp;Shemsedinov</sub> | **869** | 2,467 | <a href="https://github.com/tshemsedinov/NodeJS-Interview-Questions">NodeJS-Interview-…</a><br><sub>★ 516</sub> | Leader at Metarhia; Lec…<br><sub>Earth</sub> |
 | 5 | <a href="https://github.com/LyoSU"><img src="https://avatars.githubusercontent.com/u/37080625?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/LyoSU">LyoSU</a></b><br><sub>Yuri&nbsp;Ly</sub> | **858** | 5,746 | <a href="https://github.com/LyoSU/quote-bot">quote-bot</a><br><sub>★ 414</sub> | Ly |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/AntyaDev"><img src="https://avatars.githubusercontent.com/u/1080518?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AntyaDev">AntyaDev</a></b><br><sub>Anton&nbsp;Moldovan</sub> | **680** | 754 | <a href="https://github.com/AntyaDev/KingAOP">KingAOP</a><br><sub>★ 260</sub> | https&#58;&#47;&#47;twitter.com&#47;Ant… |
 | 52 | <a href="https://github.com/doom369"><img src="https://avatars.githubusercontent.com/u/1536494?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/doom369">doom369</a></b><br><sub>Dmytro&nbsp;Dumanskiy</sub> | **679** | 170 | <a href="https://github.com/doom369/java-micro-optimizations">java-micro-optimi…</a><br><sub>★ 36</sub> | Blynk<br><sub>Kyiv</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/arriven"><img src="https://avatars.githubusercontent.com/u/20084245?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/arriven">arriven</a></b><br><sub>Bohdan&nbsp;Ivashko</sub> | **503** | 6 | <a href="https://github.com/arriven/db1000n">db1000n</a><br><sub>★ 1.1k</sub> | Cyberhaven<br><sub>Kyiv</sub> |
 | 102 | <a href="https://github.com/Domaman202"><img src="https://avatars.githubusercontent.com/u/51743763?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Domaman202">Domaman202</a></b><br><sub>DomamaN202</sub> | **503** | 427 | <a href="https://github.com/Domaman202/Project-Pihta">Project-Pihta</a><br><sub>★ 23</sub> | DmNS-ON<br><sub>Russia</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="213" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>21%</sub> | 49 | <a href="https://github.com/web-padawan"><img align="center" src="https://avatars.githubusercontent.com/u/10589913?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/web-padawan">web-padawan</a> | <a href="https://github.com/mourner"><img align="center" src="https://avatars.githubusercontent.com/u/25395?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mourner">mourner</a> | <a href="https://github.com/tshemsedinov"><img align="center" src="https://avatars.githubusercontent.com/u/4405297?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/tshemsedinov">tshemsedinov</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>15%</sub> | 36 | <a href="https://github.com/Latand"><img align="center" src="https://avatars.githubusercontent.com/u/36363097?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Latand">Latand</a> | <a href="https://github.com/webknjaz"><img align="center" src="https://avatars.githubusercontent.com/u/578543?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/webknjaz">webknjaz</a> | <a href="https://github.com/msoedov"><img align="center" src="https://avatars.githubusercontent.com/u/1958116?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/msoedov">msoedov</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="240" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Kyiv | 75 | <a href="https://github.com/mourner"><img align="center" src="https://avatars.githubusercontent.com/u/25395?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mourner">mourner</a> | <a href="https://github.com/tshemsedinov"><img align="center" src="https://avatars.githubusercontent.com/u/4405297?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/tshemsedinov">tshemsedinov</a> | <a href="https://github.com/webknjaz"><img align="center" src="https://avatars.githubusercontent.com/u/578543?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/webknjaz">webknjaz</a> |
 | Kharkiv | 14 | <a href="https://github.com/echasnovski"><img align="center" src="https://avatars.githubusercontent.com/u/24854248?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/echasnovski">echasnovski</a> | <a href="https://github.com/frol"><img align="center" src="https://avatars.githubusercontent.com/u/304265?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/frol">frol</a> | <a href="https://github.com/arturovt"><img align="center" src="https://avatars.githubusercontent.com/u/7337691?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/arturovt">arturovt</a> |
@@ -306,7 +306,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="291" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/qwerty541"><img align="center" src="https://avatars.githubusercontent.com/u/53787217?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/qwerty541">qwerty541</a><br><sub>365+ days</sub> | <a href="https://github.com/Arhell"><img align="center" src="https://avatars.githubusercontent.com/u/26163841?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Arhell">Arhell</a><br><sub>365+ days</sub> | <a href="https://github.com/MikhailKasimov"><img align="center" src="https://avatars.githubusercontent.com/u/7167300?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MikhailKasimov">MikhailKasimov</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/andriyor"><img align="center" src="https://avatars.githubusercontent.com/u/11459840?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/andriyor">andriyor</a><br><sub>+607%</sub> | <a href="https://github.com/SergeyPirogov"><img align="center" src="https://avatars.githubusercontent.com/u/4622856?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/SergeyPirogov">SergeyPirogov</a><br><sub>+466%</sub> | <a href="https://github.com/andykarpov"><img align="center" src="https://avatars.githubusercontent.com/u/147979?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/andykarpov">andykarpov</a><br><sub>+366%</sub> |

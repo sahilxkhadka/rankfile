@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/oschrenk"><img src="https://avatars.githubusercontent.com/u/52898?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/oschrenk">oschrenk</a></b><br><sub>Oliver&nbsp;Schrenk</sub><br><br><b>739</b><br><sub>points</sub><br><br><sub>oschrenk</sub><br><sub><a href="https://github.com/oschrenk/moderncv-template">moderncv-template</a> ★ 40</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/yoelfme"><img src="https://avatars.githubusercontent.com/u/4493680?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yoelfme">yoelfme</a></b><br><sub>Yoel</sub> | **739** | 1,579 | <a href="https://github.com/yoelfme/ReposityLaravel">ReposityLaravel</a><br><sub>★ 3</sub> |  |
 | 5 | <a href="https://github.com/marcosbondel"><img src="https://avatars.githubusercontent.com/u/62123356?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/marcosbondel">marcosbondel</a></b><br><sub>Marcos&nbsp;Bonifasi</sub> | **719** | 1,946 | <a href="https://github.com/marcosbondel/QATestingConf">QATestingConf</a><br><sub>★ 1</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/franzueto"><img src="https://avatars.githubusercontent.com/u/7606077?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/franzueto">franzueto</a></b><br><sub>Francisco&nbsp;Anzueto</sub> | **446** | 343 | <a href="https://github.com/franzueto/edxAndroidPro1">edxAndroidPro1</a><br><sub>★ 16</sub> | Mobile Tech Lead &#124; ex-P… |
 | 52 | <a href="https://github.com/edman-cota"><img src="https://avatars.githubusercontent.com/u/54090748?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/edman-cota">edman-cota</a></b><br><sub>edmancota</sub> | **445** | 33 |  | Universidad del Valle d… |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/jorge-luis-perez-canto"><img src="https://avatars.githubusercontent.com/u/70923213?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jorge-luis-perez-canto">jorge-luis-perez-canto</a></b><br><sub>Jorge&nbsp;Luis&nbsp;Pérez&nbsp;Canto</sub> | **299** | 58 | <a href="https://github.com/jorge-luis-perez-canto/remix-jokes">remix-jokes</a><br><sub>★ 1</sub> | Cybersecurity &#124; Banking… |
 | 102 | <a href="https://github.com/jorgeAML"><img src="https://avatars.githubusercontent.com/u/20332148?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jorgeAML">jorgeAML</a></b><br><sub>Jorge&nbsp;aml</sub> | **298** | 38 | <a href="https://github.com/jorgeAML/MedicinaResourcesApp">MedicinaResources…</a><br><sub>★ 1</sub> | USAC |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>24%</sub> | 60 | <a href="https://github.com/anndreloopez012"><img align="center" src="https://avatars.githubusercontent.com/u/33384889?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/anndreloopez012">anndreloopez012</a> | <a href="https://github.com/albizures"><img align="center" src="https://avatars.githubusercontent.com/u/6843073?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/albizures">albizures</a> | <a href="https://github.com/yoelfme"><img align="center" src="https://avatars.githubusercontent.com/u/4493680?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/yoelfme">yoelfme</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>16%</sub> | 38 | <a href="https://github.com/jpcarranza94"><img align="center" src="https://avatars.githubusercontent.com/u/52012198?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jpcarranza94">jpcarranza94</a> | <a href="https://github.com/aalonzolu"><img align="center" src="https://avatars.githubusercontent.com/u/5524124?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/aalonzolu">aalonzolu</a> | <a href="https://github.com/xtsebas"><img align="center" src="https://avatars.githubusercontent.com/u/98429532?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/xtsebas">xtsebas</a> |
@@ -297,13 +297,13 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="274" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Quetzaltenango | 7 | <a href="https://github.com/elmergustavo"><img align="center" src="https://avatars.githubusercontent.com/u/42653934?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/elmergustavo">elmergustavo</a> | <a href="https://github.com/taro-0"><img align="center" src="https://avatars.githubusercontent.com/u/5248306?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/taro-0">taro-0</a> | <a href="https://github.com/pblinux"><img align="center" src="https://avatars.githubusercontent.com/u/9780676?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/pblinux">pblinux</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="310" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/josealvarez97"><img align="center" src="https://avatars.githubusercontent.com/u/21250471?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/josealvarez97">josealvarez97</a><br><sub>69 days</sub> | <a href="https://github.com/NeurAlch"><img align="center" src="https://avatars.githubusercontent.com/u/2329117?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NeurAlch">NeurAlch</a><br><sub>64 days</sub> | <a href="https://github.com/anndreloopez012"><img align="center" src="https://avatars.githubusercontent.com/u/33384889?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/anndreloopez012">anndreloopez012</a><br><sub>30 days</sub> |
 | **Rising fastest** | <a href="https://github.com/ykro"><img align="center" src="https://avatars.githubusercontent.com/u/398169?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ykro">ykro</a><br><sub>+485%</sub> | <a href="https://github.com/Chofito"><img align="center" src="https://avatars.githubusercontent.com/u/15962745?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Chofito">Chofito</a><br><sub>+454%</sub> | <a href="https://github.com/AlvaroG13191704"><img align="center" src="https://avatars.githubusercontent.com/u/97930556?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AlvaroG13191704">AlvaroG13191704</a><br><sub>+418%</sub> |

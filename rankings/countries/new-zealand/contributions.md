@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/ndbroadbent"><img src="https://avatars.githubusercontent.com/u/139536?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/ndbroadbent">ndbroadbent</a></b><br><sub>Nathan&nbsp;Broadbent</sub><br><br><b>14,610</b><br><sub>public contributions</sub><br><br><sub><a href="https://github.com/DocSpring">DocSpring</a> · Paihia</sub><br><sub><a href="https://github.com/ndbroadbent/turbo-sprockets-rails3">turbo-sprockets-r…</a> ★ 970</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ChanMeng666"><img src="https://avatars.githubusercontent.com/u/150320866?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ChanMeng666">ChanMeng666</a></b><br><sub>Chan&nbsp;Meng</sub> | **14,558** | 13,759 | <a href="https://github.com/ChanMeng666/archlang">archlang</a><br><sub>★ 484</sub> | Lincoln University &#40;NZ&#41; |
 | 5 | <a href="https://github.com/abnegate"><img src="https://avatars.githubusercontent.com/u/5857008?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/abnegate">abnegate</a></b><br><sub>Jake&nbsp;Barnby</sub> | **13,139** | 19,519 | <a href="https://github.com/abnegate/magents">magents</a><br><sub>★ 17</sub> | <a href="https://github.com/appwrite">appwrite</a><br><sub>Tauranga</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/bnolan"><img src="https://avatars.githubusercontent.com/u/17499?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bnolan">bnolan</a></b><br><sub>Ben&nbsp;Nolan</sub> | **1,236** | 0 | <a href="https://github.com/bnolan/capt">capt</a><br><sub>★ 293</sub> | voxels.com<br><sub>Wellington</sub> |
 | 52 | <a href="https://github.com/edgurgel"><img src="https://avatars.githubusercontent.com/u/30873?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/edgurgel">edgurgel</a></b><br><sub>Eduardo&nbsp;Gurgel</sub> | **1,225** | 611 | <a href="https://github.com/edgurgel/httpoison">httpoison</a><br><sub>★ 2.3k</sub> | <a href="https://github.com/supabase">supabase</a> |

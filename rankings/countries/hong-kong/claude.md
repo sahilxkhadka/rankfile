@@ -18,7 +18,7 @@ Public commits in the past year that name Claude as co-author. We check the high
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/0xsongsu"><img src="https://avatars.githubusercontent.com/u/66813860?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/0xsongsu">0xsongsu</a></b><br><sub>songsu</sub><br><br><b>421</b><br><sub>commits with Claude</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/0xsongsu/dailytask">dailytask</a> ★ 610</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/mr-kelly"><img src="https://avatars.githubusercontent.com/u/520852?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mr-kelly">mr-kelly</a></b><br><sub>Kelly&nbsp;Peilin&nbsp;Chan</sub> | **316** | 22.5% | <a href="https://github.com/mr-kelly/KSFramework">KSFramework</a><br><sub>★ 1.8k</sub> |  |
 | 5 | <a href="https://github.com/elliothux"><img src="https://avatars.githubusercontent.com/u/23466520?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/elliothux">elliothux</a></b><br><sub>Elliot</sub> | **88** | 5.8% | <a href="https://github.com/elliothux/open-compute">open-compute</a><br><sub>★ 5k</sub> | COCAST LIMITED |

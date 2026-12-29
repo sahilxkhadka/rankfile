@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/oetiker"><img src="https://avatars.githubusercontent.com/u/429279?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/oetiker">oetiker</a></b><br><sub>Tobias&nbsp;Oetiker</sub><br><br><b>920</b><br><sub>points</sub><br><br><sub>OETIKER+PARTNER AG · Olten</sub><br><sub><a href="https://github.com/oetiker/SmokePing">SmokePing</a> ★ 2k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/hediet"><img src="https://avatars.githubusercontent.com/u/2931520?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hediet">hediet</a></b><br><sub>Henning&nbsp;Dieterichs</sub> | **919** | 3,814 | <a href="https://github.com/hediet/vscode-drawio">vscode-drawio</a><br><sub>★ 9.5k</sub> | Microsoft<br><sub>Zurich</sub> |
 | 5 | <a href="https://github.com/MrNeRF"><img src="https://avatars.githubusercontent.com/u/33876434?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MrNeRF">MrNeRF</a></b><br><sub>janusch</sub> | **917** | 5,597 | <a href="https://github.com/MrNeRF/awesome-3D-gaussian-splatting">awesome-3D-gaussi…</a><br><sub>★ 9.1k</sub> | <sub>Basel</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/lewtun"><img src="https://avatars.githubusercontent.com/u/26859204?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lewtun">lewtun</a></b> | **791** | 1,048 | <a href="https://github.com/lewtun/dslectures">dslectures</a><br><sub>★ 65</sub> | <a href="https://github.com/huggingface">huggingface</a><br><sub>Bern</sub> |
 | 52 | <a href="https://github.com/tarsius"><img src="https://avatars.githubusercontent.com/u/25046?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tarsius">tarsius</a></b><br><sub>Jonas&nbsp;Bernoulli</sub> | **791** | 3,525 | <a href="https://github.com/tarsius/hl-todo">hl-todo</a><br><sub>★ 469</sub> | <sub>Basel</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/joaomoreno"><img src="https://avatars.githubusercontent.com/u/22350?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/joaomoreno">joaomoreno</a></b><br><sub>João&nbsp;Moreno</sub> | **669** | 684 | <a href="https://github.com/joaomoreno/gifcap">gifcap</a><br><sub>★ 1.7k</sub> | Google<br><sub>Zurich</sub> |
 | 102 | <a href="https://github.com/The-Compiler"><img src="https://avatars.githubusercontent.com/u/625793?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/The-Compiler">The-Compiler</a></b><br><sub>Freya&nbsp;Bruhin</sub> | **666** | 335 | <a href="https://github.com/The-Compiler/pytest-vw">pytest-vw</a><br><sub>★ 135</sub> | Bruhin Software<br><sub>Winterthur</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>21%</sub> | 53 | <a href="https://github.com/MrNeRF"><img align="center" src="https://avatars.githubusercontent.com/u/33876434?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MrNeRF">MrNeRF</a> | <a href="https://github.com/fabaff"><img align="center" src="https://avatars.githubusercontent.com/u/116184?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/fabaff">fabaff</a> | <a href="https://github.com/cclauss"><img align="center" src="https://avatars.githubusercontent.com/u/3709715?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/cclauss">cclauss</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>11%</sub> | 27 | <a href="https://github.com/mafintosh"><img align="center" src="https://avatars.githubusercontent.com/u/376661?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mafintosh">mafintosh</a> | <a href="https://github.com/aeschli"><img align="center" src="https://avatars.githubusercontent.com/u/6461412?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/aeschli">aeschli</a> | <a href="https://github.com/targos"><img align="center" src="https://avatars.githubusercontent.com/u/2352663?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/targos">targos</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="154" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Zurich | 111 | <a href="https://github.com/JonnyBurger"><img align="center" src="https://avatars.githubusercontent.com/u/1629785?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/JonnyBurger">JonnyBurger</a> | <a href="https://github.com/hediet"><img align="center" src="https://avatars.githubusercontent.com/u/2931520?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hediet">hediet</a> | <a href="https://github.com/wcandillon"><img align="center" src="https://avatars.githubusercontent.com/u/306134?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/wcandillon">wcandillon</a> |
 | Basel | 9 | <a href="https://github.com/MrNeRF"><img align="center" src="https://avatars.githubusercontent.com/u/33876434?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MrNeRF">MrNeRF</a> | <a href="https://github.com/marcoroth"><img align="center" src="https://avatars.githubusercontent.com/u/6411752?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/marcoroth">marcoroth</a> | <a href="https://github.com/tarsius"><img align="center" src="https://avatars.githubusercontent.com/u/25046?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/tarsius">tarsius</a> |
@@ -308,7 +308,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="310" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/intellectronica"><img align="center" src="https://avatars.githubusercontent.com/u/46264?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/intellectronica">intellectronica</a><br><sub>330 days</sub> | <a href="https://github.com/dbrrt"><img align="center" src="https://avatars.githubusercontent.com/u/15275110?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dbrrt">dbrrt</a><br><sub>201 days</sub> | <a href="https://github.com/denysvitali"><img align="center" src="https://avatars.githubusercontent.com/u/4939519?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/denysvitali">denysvitali</a><br><sub>185 days</sub> |
 | **Rising fastest** | <a href="https://github.com/JohnCoene"><img align="center" src="https://avatars.githubusercontent.com/u/7833796?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/JohnCoene">JohnCoene</a><br><sub>+289%</sub> | <a href="https://github.com/adamralph"><img align="center" src="https://avatars.githubusercontent.com/u/677704?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/adamralph">adamralph</a><br><sub>+286%</sub> | <a href="https://github.com/FujiwaraChoki"><img align="center" src="https://avatars.githubusercontent.com/u/78088687?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/FujiwaraChoki">FujiwaraChoki</a><br><sub>+236%</sub> |

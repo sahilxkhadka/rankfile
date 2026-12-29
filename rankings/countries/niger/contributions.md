@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/akaletekoffilevis"><img src="https://avatars.githubusercontent.com/u/194287490?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/akaletekoffilevis">akaletekoffilevis</a></b><br><sub>&nbsp;</sub><br><br><b>2,439</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/akaletekoffilevis/my-sweet-portfolio">my-sweet-portfolio</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/kidasniger"><img src="https://avatars.githubusercontent.com/u/321551555?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kidasniger">kidasniger</a></b><br><sub>Aboubacar&nbsp;Sidik&nbsp;Moussa…</sub> | **2,086** | 0 | <a href="https://github.com/kidasniger/CodeAgent">CodeAgent</a><br><sub>★ 2</sub> |  |
 | 5 | <a href="https://github.com/FadelMamar"><img src="https://avatars.githubusercontent.com/u/52602628?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/FadelMamar">FadelMamar</a></b><br><sub>Fadel</sub> | **898** | 0 | <a href="https://github.com/FadelMamar/wildetect">wildetect</a><br><sub>★ 7</sub> |  |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Ileri005"><img src="https://avatars.githubusercontent.com/u/123390832?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Ileri005">Ileri005</a></b><br><sub>Ilerioluwase&nbsp;Adebayo</sub> | **54** | 0 |  | Federal University of T…<br><sub>Minna</sub> |
 | 52 | <a href="https://github.com/ibfarukk"><img src="https://avatars.githubusercontent.com/u/88953169?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ibfarukk">ibfarukk</a></b><br><sub>Isah&nbsp;Bala&nbsp;faruk</sub> | **54** | 0 |  | Pmelab Technology Limit…<br><sub>Office 9</sub> |

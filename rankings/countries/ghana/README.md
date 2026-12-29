@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/sedegah"><img src="https://avatars.githubusercontent.com/u/171694895?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/sedegah">sedegah</a></b><br><sub>Kimathi&nbsp;Sedegah</sub><br><br><b>779</b><br><sub>points</sub><br><br><sub>Rehotech &#38; Tayenn</sub><br><sub><a href="https://github.com/sedegah/Lumen">Lumen</a> ★ 5</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Mmabiaa"><img src="https://avatars.githubusercontent.com/u/163312213?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Mmabiaa">Mmabiaa</a></b><br><sub>Boateng&nbsp;Prince&nbsp;Agyenim</sub> | **775** | 1,491 | <a href="https://github.com/Mmabiaa/Cpp-Beginner-Projects">Cpp-Beginner-Proj…</a><br><sub>★ 33</sub> | Mmabiaa CS |
 | 5 | <a href="https://github.com/mhiskall282"><img src="https://avatars.githubusercontent.com/u/112992966?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mhiskall282">mhiskall282</a></b><br><sub>John&nbsp;Okyere</sub> | **774** | 15,450 | <a href="https://github.com/mhiskall282/novice-dev-with-ai">novice-dev-with-ai</a><br><sub>★ 31</sub> | https&#58;&#47;&#47;johnokyere.xyz |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/JKomieter"><img src="https://avatars.githubusercontent.com/u/121212150?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/JKomieter">JKomieter</a></b><br><sub>Joel&nbsp;Adjetey&nbsp;Komieter</sub> | **578** | 844 | <a href="https://github.com/JKomieter/Inspiro-draw">Inspiro-draw</a><br><sub>★ 8</sub> | PlanIT |
 | 52 | <a href="https://github.com/mclintprojects"><img src="https://avatars.githubusercontent.com/u/18232142?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mclintprojects">mclintprojects</a></b><br><sub>Clinton</sub> | **569** | 29 | <a href="https://github.com/mclintprojects/actioncable-vue">actioncable-vue</a><br><sub>★ 185</sub> | <a href="https://github.com/rockets-hq">rockets-hq</a><br><sub>Accra</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/AsumVictor"><img src="https://avatars.githubusercontent.com/u/105683075?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AsumVictor">AsumVictor</a></b><br><sub>Asum&nbsp;Victor</sub> | **447** | 395 | <a href="https://github.com/AsumVictor/profile">profile</a><br><sub>★ 5</sub> | <a href="https://github.com/microverseinc">microverseinc</a><br><sub>Accra</sub> |
 | 102 | <a href="https://github.com/ayequill"><img src="https://avatars.githubusercontent.com/u/54719123?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ayequill">ayequill</a></b><br><sub>Siaw&nbsp;A.&nbsp;Nicholas</sub> | **442** | 26 | <a href="https://github.com/ayequill/XPS-7390-Hackintosh">XPS-7390-Hackinto…</a><br><sub>★ 2</sub> | <a href="https://github.com/bitcorelab">bitcorelab</a><br><sub>Tema</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="157" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>28%</sub> | 69 | <a href="https://github.com/0x15BA88FF"><img align="center" src="https://avatars.githubusercontent.com/u/86390213?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/0x15BA88FF">0x15BA88FF</a> | <a href="https://github.com/Burkifa23"><img align="center" src="https://avatars.githubusercontent.com/u/97257798?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Burkifa23">Burkifa23</a> | <a href="https://github.com/1mos-droid"><img align="center" src="https://avatars.githubusercontent.com/u/225914462?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/1mos-droid">1mos-droid</a> |
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>16%</sub> | 38 | <a href="https://github.com/mhiskall282"><img align="center" src="https://avatars.githubusercontent.com/u/112992966?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mhiskall282">mhiskall282</a> | <a href="https://github.com/mychidarko"><img align="center" src="https://avatars.githubusercontent.com/u/26604242?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mychidarko">mychidarko</a> | <a href="https://github.com/arkhurst"><img align="center" src="https://avatars.githubusercontent.com/u/42737537?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/arkhurst">arkhurst</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="325" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Accra | 125 | <a href="https://github.com/mhiskall282"><img align="center" src="https://avatars.githubusercontent.com/u/112992966?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mhiskall282">mhiskall282</a> | <a href="https://github.com/kurtiz"><img align="center" src="https://avatars.githubusercontent.com/u/61732071?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kurtiz">kurtiz</a> | <a href="https://github.com/thedumbtechguy"><img align="center" src="https://avatars.githubusercontent.com/u/923493?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/thedumbtechguy">thedumbtechguy</a> |
 | Kumasi | 11 | <a href="https://github.com/Randynot"><img align="center" src="https://avatars.githubusercontent.com/u/201289103?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Randynot">Randynot</a> | <a href="https://github.com/Sami64"><img align="center" src="https://avatars.githubusercontent.com/u/18492770?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Sami64">Sami64</a> | <a href="https://github.com/Tabari-Linus"><img align="center" src="https://avatars.githubusercontent.com/u/68056745?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Tabari-Linus">Tabari-Linus</a> |
@@ -305,7 +305,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="317" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/kevin2-cyber"><img align="center" src="https://avatars.githubusercontent.com/u/73193206?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kevin2-cyber">kevin2-cyber</a><br><sub>365+ days</sub> | <a href="https://github.com/Qharny"><img align="center" src="https://avatars.githubusercontent.com/u/107959408?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Qharny">Qharny</a><br><sub>365+ days</sub> | <a href="https://github.com/Cedric-Raichand"><img align="center" src="https://avatars.githubusercontent.com/u/172207564?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Cedric-Raichand">Cedric-Raichand</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/habibaadam"><img align="center" src="https://avatars.githubusercontent.com/u/119977316?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/habibaadam">habibaadam</a><br><sub>+287%</sub> | <a href="https://github.com/samtoya"><img align="center" src="https://avatars.githubusercontent.com/u/20547136?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/samtoya">samtoya</a><br><sub>+230%</sub> | <a href="https://github.com/abena07"><img align="center" src="https://avatars.githubusercontent.com/u/62352130?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/abena07">abena07</a><br><sub>+209%</sub> |

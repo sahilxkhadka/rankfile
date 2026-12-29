@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/MariyaSha"><img src="https://avatars.githubusercontent.com/u/32107652?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/MariyaSha">MariyaSha</a></b><br><sub>Mariya</sub><br><br><b>6,462</b><br><sub>followers</sub><br><br><sub>Python Simplified · Sofia</sub><br><sub><a href="https://github.com/MariyaSha/WebscrapingInstagram">WebscrapingInstag…</a> ★ 275</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/bbatsov"><img src="https://avatars.githubusercontent.com/u/103882?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bbatsov">bbatsov</a></b><br><sub>Bozhidar&nbsp;Batsov</sub> | **4,835** | 958 | <a href="https://github.com/bbatsov/prelude">prelude</a><br><sub>★ 5.3k</sub> | Toptal &#40;&#64;toptal&#41; |
 | 5 | <a href="https://github.com/ivaylokenov"><img src="https://avatars.githubusercontent.com/u/3391906?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ivaylokenov">ivaylokenov</a></b><br><sub>Ivaylo&nbsp;Kenov</sub> | **3,765** | 243 | <a href="https://github.com/ivaylokenov/MyTested.AspNetCore.Mvc">MyTested.AspNetCo…</a><br><sub>★ 1.7k</sub> | <sub>Sofia</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ivo0509"><img src="https://avatars.githubusercontent.com/u/55908650?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ivo0509">ivo0509</a></b><br><sub>Ivan&nbsp;Yordanov</sub> | **355** | 335 | <a href="https://github.com/ivo0509/QA-SoftUni">QA-SoftUni</a><br><sub>★ 6</sub> | <sub>Plovdiv</sub> |
 | 52 | <a href="https://github.com/sebaxakerhtc"><img src="https://avatars.githubusercontent.com/u/32651506?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sebaxakerhtc">sebaxakerhtc</a></b> | **349** | 340 | <a href="https://github.com/sebaxakerhtc/rdpwrap.ini">rdpwrap.ini</a><br><sub>★ 4k</sub> |  |

@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/smixs"><img src="https://avatars.githubusercontent.com/u/32239508?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/smixs">smixs</a></b><br><sub>serge&nbsp;shima</sub><br><br><b>756</b><br><sub>points</sub><br><br><sub>aimasters.me · Tashkent</sub><br><sub><a href="https://github.com/smixs/pohuy">pohuy</a> ★ 1.5k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/bahrom04"><img src="https://avatars.githubusercontent.com/u/116780481?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bahrom04">bahrom04</a></b> | **740** | 1,889 | <a href="https://github.com/bahrom04/bahrom04">bahrom04</a><br><sub>★ 6</sub> | Member of oss team at &#64;… |
 | 5 | <a href="https://github.com/ismoilovdevml"><img src="https://avatars.githubusercontent.com/u/107093598?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ismoilovdevml">ismoilovdevml</a></b><br><sub>Otabek&nbsp;Ismoilov</sub> | **719** | 3,514 | <a href="https://github.com/ismoilovdevml/devops-journey">devops-journey</a><br><sub>★ 143</sub> | Ucell<br><sub>Tashkent</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/olimsaidov"><img src="https://avatars.githubusercontent.com/u/228747?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/olimsaidov">olimsaidov</a></b><br><sub>Olim&nbsp;Saidov</sub> | **526** | 312 | <a href="https://github.com/olimsaidov/pixeden-stroke-7-icon">pixeden-stroke-7-…</a><br><sub>★ 83</sub> | Software Engineer at &#64;H…<br><sub>Tashkent</sub> |
 | 52 | <a href="https://github.com/yakohere"><img src="https://avatars.githubusercontent.com/u/48793508?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yakohere">yakohere</a></b><br><sub>Yako</sub> | **518** | 94 | <a href="https://github.com/yakohere/shopify-theme-devtools">shopify-theme-dev…</a><br><sub>★ 17</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/khamdullaevuz"><img src="https://avatars.githubusercontent.com/u/81905341?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/khamdullaevuz">khamdullaevuz</a></b><br><sub>Elbek&nbsp;Khamdullaev</sub> | **369** | 71 | <a href="https://github.com/khamdullaevuz/mvc">mvc</a><br><sub>★ 24</sub> | BM Electronics<br><sub>Tashkent</sub> |
 | 102 | <a href="https://github.com/samandar-me"><img src="https://avatars.githubusercontent.com/u/95674842?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/samandar-me">samandar-me</a></b><br><sub>Samandar&nbsp;Asiydinov</sub> | **368** | 149 | <a href="https://github.com/samandar-me/palov">palov</a><br><sub>★ 51</sub> | <sub>Tashkent</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>26%</sub> | 62 | <a href="https://github.com/Abdumajidov2005"><img align="center" src="https://avatars.githubusercontent.com/u/199851141?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Abdumajidov2005">Abdumajidov2005</a> | <a href="https://github.com/mukhammadyn"><img align="center" src="https://avatars.githubusercontent.com/u/77844899?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mukhammadyn">mukhammadyn</a> | <a href="https://github.com/azamjonbro"><img align="center" src="https://avatars.githubusercontent.com/u/110798985?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/azamjonbro">azamjonbro</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>25%</sub> | 60 | <a href="https://github.com/smixs"><img align="center" src="https://avatars.githubusercontent.com/u/32239508?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/smixs">smixs</a> | <a href="https://github.com/bekzod818"><img align="center" src="https://avatars.githubusercontent.com/u/68016071?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/bekzod818">bekzod818</a> | <a href="https://github.com/abdullaabdukulov"><img align="center" src="https://avatars.githubusercontent.com/u/95611906?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/abdullaabdukulov">abdullaabdukulov</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="125" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Tashkent | 126 | <a href="https://github.com/professorDeveloper"><img align="center" src="https://avatars.githubusercontent.com/u/108933534?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/professorDeveloper">professorDeveloper</a> | <a href="https://github.com/smixs"><img align="center" src="https://avatars.githubusercontent.com/u/32239508?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/smixs">smixs</a> | <a href="https://github.com/ismoilovdevml"><img align="center" src="https://avatars.githubusercontent.com/u/107093598?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ismoilovdevml">ismoilovdevml</a> |
 | Namangan | 11 | <a href="https://github.com/azamjonbro"><img align="center" src="https://avatars.githubusercontent.com/u/110798985?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/azamjonbro">azamjonbro</a> | <a href="https://github.com/Muhammadsiddiq-code"><img align="center" src="https://avatars.githubusercontent.com/u/188060275?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Muhammadsiddiq-code">Muhammadsiddiq-code</a> | <a href="https://github.com/dioo1505"><img align="center" src="https://avatars.githubusercontent.com/u/144683277?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dioo1505">dioo1505</a> |
@@ -308,7 +308,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="191" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/bekzod818"><img align="center" src="https://avatars.githubusercontent.com/u/68016071?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/bekzod818">bekzod818</a><br><sub>365+ days</sub> | <a href="https://github.com/ibragimov-owner"><img align="center" src="https://avatars.githubusercontent.com/u/233426522?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ibragimov-owner">ibragimov-owner</a><br><sub>365+ days</sub> | <a href="https://github.com/shakhruz"><img align="center" src="https://avatars.githubusercontent.com/u/6615?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/shakhruz">shakhruz</a><br><sub>192 days</sub> |
 | **Rising fastest** | <a href="https://github.com/jzr-supove"><img align="center" src="https://avatars.githubusercontent.com/u/26520665?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jzr-supove">jzr-supove</a><br><sub>+456%</sub> | <a href="https://github.com/Nodirbek-Abdulaxadov"><img align="center" src="https://avatars.githubusercontent.com/u/66748319?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Nodirbek-Abdulaxadov">Nodirbek-Abdulaxadov</a><br><sub>+210%</sub> | <a href="https://github.com/abbossth"><img align="center" src="https://avatars.githubusercontent.com/u/86142294?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/abbossth">abbossth</a><br><sub>+192%</sub> |

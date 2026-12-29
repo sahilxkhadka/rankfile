@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/bricelam"><img src="https://avatars.githubusercontent.com/u/1226749?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/bricelam">bricelam</a></b><br><sub>Brice&nbsp;Lambson</sub><br><br><b>760</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/bricelam/ImageResizer">ImageResizer</a> ★ 1k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Asaqa988"><img src="https://avatars.githubusercontent.com/u/85874863?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Asaqa988">Asaqa988</a></b><br><sub>Abedalraheem</sub> | **740** | 285 | <a href="https://github.com/Asaqa988/apiTestringPSUT">apiTestringPSUT</a><br><sub>★ 2</sub> | international arab isla…<br><sub>Amman</sub> |
 | 5 | <a href="https://github.com/Adel-Nasim"><img src="https://avatars.githubusercontent.com/u/47911085?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Adel-Nasim">Adel-Nasim</a></b><br><sub>Adel&nbsp;Nasim&nbsp;Adel&nbsp;Suleiman</sub> | **719** | 301 | <a href="https://github.com/Adel-Nasim/Data-Structures">Data-Structures</a><br><sub>★ 212</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/eqbal"><img src="https://avatars.githubusercontent.com/u/81959?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/eqbal">eqbal</a></b><br><sub>Eqbal&nbsp;Eki</sub> | **99** | 265 | <a href="https://github.com/eqbal/rails-poros-toptal-blog">rails-poros-topta…</a><br><sub>★ 19</sub> | www.toptal.com |
 | 52 | <a href="https://github.com/ameer2468"><img src="https://avatars.githubusercontent.com/u/33054370?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ameer2468">ameer2468</a></b><br><sub>Ameer&nbsp;Al&nbsp;Ashhab</sub> | **97** | 254 | <a href="https://github.com/ameer2468/invoiceproject">invoiceproject</a><br><sub>★ 2</sub> | <sub>Amman</sub> |

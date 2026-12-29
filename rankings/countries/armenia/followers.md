@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/vardan444"><img src="https://avatars.githubusercontent.com/u/119045624?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/vardan444">vardan444</a></b><br><sub>&nbsp;</sub><br><br><b>1,111</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/vardan444/base-doncrypto">base-doncrypto</a> ★ 10</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/TaronVardanyan"><img src="https://avatars.githubusercontent.com/u/87315789?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/TaronVardanyan">TaronVardanyan</a></b><br><sub>Taron&nbsp;Vardanyan</sub> | **1,103** | 593 | <a href="https://github.com/TaronVardanyan/JourneyAdvisor">JourneyAdvisor</a><br><sub>★ 24</sub> | Civitta<br><sub>Yerevan</sub> |
 | 5 | <a href="https://github.com/Gor-Hoveyan"><img src="https://avatars.githubusercontent.com/u/89770925?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Gor-Hoveyan">Gor-Hoveyan</a></b><br><sub>Gor&nbsp;Hoveyan</sub> | **929** | 347 | <a href="https://github.com/Gor-Hoveyan/react-quiz-platform">react-quiz-platfo…</a><br><sub>★ 17</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/vardanator"><img src="https://avatars.githubusercontent.com/u/10207370?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vardanator">vardanator</a></b><br><sub>Vardan&nbsp;Grigoryan</sub> | **133** | 198 | <a href="https://github.com/vardanator/google-2017-sticker">google-2017-stick…</a><br><sub>★ 4</sub> |  |
 | 52 | <a href="https://github.com/RealyUniqueName"><img src="https://avatars.githubusercontent.com/u/3155708?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/RealyUniqueName">RealyUniqueName</a></b><br><sub>Aleksandr&nbsp;Kuzmenko</sub> | **133** | 128 | <a href="https://github.com/RealyUniqueName/StablexUI">StablexUI</a><br><sub>★ 338</sub> |  |

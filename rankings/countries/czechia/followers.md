@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Borda"><img src="https://avatars.githubusercontent.com/u/6035284?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Borda">Borda</a></b><br><sub>Jirka&nbsp;Borovec</sub><br><br><b>4,109</b><br><sub>followers</sub><br><br><sub>Prague</sub><br><sub><a href="https://github.com/Borda/pyImSegm">pyImSegm</a> ★ 378</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/photopea"><img src="https://avatars.githubusercontent.com/u/15955558?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/photopea">photopea</a></b><br><sub>Photopea</sub> | **2,967** | 342 | <a href="https://github.com/photopea/photopea">photopea</a><br><sub>★ 8.6k</sub> | <sub>Prague</sub> |
 | 5 | <a href="https://github.com/catalinmiron"><img src="https://avatars.githubusercontent.com/u/2805320?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/catalinmiron">catalinmiron</a></b><br><sub>Catalin&nbsp;Miron</sub> | **2,858** | 632 | <a href="https://github.com/catalinmiron/react-native-dribbble-app">react-native-drib…</a><br><sub>★ 2.1k</sub> | www.animatereactnative.…<br><sub>Prague</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/instafluff"><img src="https://avatars.githubusercontent.com/u/35773245?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/instafluff">instafluff</a></b><br><sub>Instafluff</sub> | **499** | 637 | <a href="https://github.com/instafluff/ComfyJS">ComfyJS</a><br><sub>★ 439</sub> | Instafluff<br><sub>Prague</sub> |
 | 52 | <a href="https://github.com/filiptronicek"><img src="https://avatars.githubusercontent.com/u/29888641?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/filiptronicek">filiptronicek</a></b><br><sub>Filip&nbsp;Troníček</sub> | **492** | 700 | <a href="https://github.com/filiptronicek/filiptronicek">filiptronicek</a><br><sub>★ 85</sub> | <sub>Prague</sub> |

@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/houssenedao"><img src="https://avatars.githubusercontent.com/u/16049399?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/houssenedao">houssenedao</a></b><br><sub>Houssene&nbsp;Dao</sub><br><br><b>245</b><br><sub>followers</sub><br><br><sub>Nascent Tech · Côte d'ivoire</sub><br><sub><a href="https://github.com/houssenedao/upload-service">upload-service</a> ★ 4</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/devakone"><img src="https://avatars.githubusercontent.com/u/582061?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/devakone">devakone</a></b><br><sub>Abou&nbsp;Koné</sub> | **156** | 698 | <a href="https://github.com/devakone/ng-open-cv">ng-open-cv</a><br><sub>★ 45</sub> | <a href="https://github.com/100Kode">100Kode</a><br><sub>Abidjan</sub> |
 | 5 | <a href="https://github.com/codecaiine"><img src="https://avatars.githubusercontent.com/u/6615394?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/codecaiine">codecaiine</a></b><br><sub>Yannick-Noël&nbsp;AKA</sub> | **154** | 406 | <a href="https://github.com/codecaiine/codecaiine">codecaiine</a><br><sub>★ 7</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/yobright"><img src="https://avatars.githubusercontent.com/u/35266427?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yobright">yobright</a></b><br><sub>Gérald&nbsp;M'Bahia</sub> | **34** | 305 | <a href="https://github.com/yobright/aws-architecture-examples">aws-architecture-…</a><br><sub>★ 4</sub> | Bright Studio<br><sub>Abidjan</sub> |
 | 52 | <a href="https://github.com/lux10n"><img src="https://avatars.githubusercontent.com/u/52467281?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lux10n">lux10n</a></b><br><sub>Ehui&nbsp;Michel&nbsp;ADOU</sub> | **33** | 151 | <a href="https://github.com/lux10n/combolists-tools">combolists-tools</a><br><sub>★ 8</sub> | DevLabs<br><sub>Abidjan</sub> |

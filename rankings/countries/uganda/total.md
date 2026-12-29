@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/GenoJ83"><img src="https://avatars.githubusercontent.com/u/133131809?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/GenoJ83">GenoJ83</a></b><br><sub>Geno&nbsp;Joshua</sub><br><br><b>16,983</b><br><sub>contributions</sub><br><br><sub>Kampala</sub><br><sub><a href="https://github.com/GenoJ83/dns-exfil-detector">dns-exfil-detector</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/baliksjosay"><img src="https://avatars.githubusercontent.com/u/33752813?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/baliksjosay">baliksjosay</a></b><br><sub>Joseph&nbsp;Balikuddembe</sub> | **16,194** | 5 | <a href="https://github.com/baliksjosay/audio_recogition_system">audio&#95;recogition&#95;…</a><br><sub>★ 100</sub> | GDExperts LTD<br><sub>Kampala</sub> |
 | 5 | <a href="https://github.com/MUKE-coder"><img src="https://avatars.githubusercontent.com/u/64189841?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MUKE-coder">MUKE-coder</a></b><br><sub>MUKE&nbsp;JOHNBAPTIST</sub> | **12,155** | 4,157 | <a href="https://github.com/MUKE-coder/grit">grit</a><br><sub>★ 174</sub> | Deisishub Technologies |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/mwakaambrose"><img src="https://avatars.githubusercontent.com/u/8328295?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mwakaambrose">mwakaambrose</a></b><br><sub>Mwaka&nbsp;Ambrose</sub> | **2,451** | 131 | <a href="https://github.com/mwakaambrose/ussd-simulator">ussd-simulator</a><br><sub>★ 3</sub> | &#64;TrustFinity Technologi…<br><sub>Kampala</sub> |
 | 52 | <a href="https://github.com/NtaleStephen"><img src="https://avatars.githubusercontent.com/u/191731516?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/NtaleStephen">NtaleStephen</a></b><br><sub>Ntale&nbsp;Stephen</sub> | **2,339** | 186 | <a href="https://github.com/NtaleStephen/Prime_Bot">Prime&#95;Bot</a><br><sub>★ 2</sub> | Soko &#124; codevertex.studio<br><sub>kampala</sub> |

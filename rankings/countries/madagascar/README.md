@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/DavFilsDev"><img src="https://avatars.githubusercontent.com/u/167893149?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/DavFilsDev">DavFilsDev</a></b><br><sub>F.&nbsp;Miharisoa&nbsp;David&nbsp;Fils…</sub><br><br><b>807</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/DavFilsDev/zenithAI-backend">zenithAI-backend</a> ★ 35</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Mathieu-bot"><img src="https://avatars.githubusercontent.com/u/199898191?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Mathieu-bot">Mathieu-bot</a></b><br><sub>Tafita&nbsp;Mathieu</sub> | **806** | 2,765 | <a href="https://github.com/Mathieu-bot/croquis">croquis</a><br><sub>★ 7</sub> |  |
 | 5 | <a href="https://github.com/Xpirix"><img src="https://avatars.githubusercontent.com/u/43842786?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Xpirix">Xpirix</a></b><br><sub>Lova&nbsp;Andriarimalala</sub> | **803** | 4,329 | <a href="https://github.com/Xpirix/qgis-osint">qgis-osint</a><br><sub>★ 80</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/yunisuthn"><img src="https://avatars.githubusercontent.com/u/47241138?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yunisuthn">yunisuthn</a></b><br><sub>Onisoa&nbsp;Tahina</sub> | **551** | 231 | <a href="https://github.com/yunisuthn/App-patte">App-patte</a><br><sub>★ 2</sub> | SOLUMADA |
 | 52 | <a href="https://github.com/MaminirinaEdwino"><img src="https://avatars.githubusercontent.com/u/159411990?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MaminirinaEdwino">MaminirinaEdwino</a></b><br><sub>Edwino&nbsp;maminirina</sub> | **549** | 1,506 | <a href="https://github.com/MaminirinaEdwino/cup_of_tea">cup&#95;of&#95;tea</a><br><sub>★ 5</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Moucchi"><img src="https://avatars.githubusercontent.com/u/120130815?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Moucchi">Moucchi</a></b><br><sub>Emmanuel&nbsp;Rafidinjanahary</sub> | **412** | 175 | <a href="https://github.com/Moucchi/m1p12mean-Emmanuel-Nohan">m1p12mean-Emmanue…</a><br><sub>★ 2</sub> | RANEW |
 | 102 | <a href="https://github.com/Efabien"><img src="https://avatars.githubusercontent.com/u/26218790?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Efabien">Efabien</a></b> | **405** | 330 | <a href="https://github.com/Efabien/hack-a-song">hack-a-song</a><br><sub>★ 3</sub> | <sub>Mahajanga</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>23%</sub> | 57 | <a href="https://github.com/GhosTHaise"><img align="center" src="https://avatars.githubusercontent.com/u/68249758?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/GhosTHaise">GhosTHaise</a> | <a href="https://github.com/gigasandwich"><img align="center" src="https://avatars.githubusercontent.com/u/155570344?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/gigasandwich">gigasandwich</a> | <a href="https://github.com/tsanta22Kyle"><img align="center" src="https://avatars.githubusercontent.com/u/152197350?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/tsanta22Kyle">tsanta22Kyle</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>19%</sub> | 48 | <a href="https://github.com/NajoroRabiaza"><img align="center" src="https://avatars.githubusercontent.com/u/152031478?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NajoroRabiaza">NajoroRabiaza</a> | <a href="https://github.com/fetrafaneva"><img align="center" src="https://avatars.githubusercontent.com/u/114089063?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/fetrafaneva">fetrafaneva</a> | <a href="https://github.com/Heramamo"><img align="center" src="https://avatars.githubusercontent.com/u/111340769?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Heramamo">Heramamo</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="261" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Antananarivo | 122 | <a href="https://github.com/tsirysndr"><img align="center" src="https://avatars.githubusercontent.com/u/15877106?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/tsirysndr">tsirysndr</a> | <a href="https://github.com/josoavj"><img align="center" src="https://avatars.githubusercontent.com/u/76913187?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/josoavj">josoavj</a> | <a href="https://github.com/DavFilsDev"><img align="center" src="https://avatars.githubusercontent.com/u/167893149?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/DavFilsDev">DavFilsDev</a> |
 | Fianarantsoa | 9 | <a href="https://github.com/krishna2206"><img align="center" src="https://avatars.githubusercontent.com/u/86867653?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/krishna2206">krishna2206</a> | <a href="https://github.com/rivon0507"><img align="center" src="https://avatars.githubusercontent.com/u/107705903?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rivon0507">rivon0507</a> | <a href="https://github.com/Nandrianinaraobelina"><img align="center" src="https://avatars.githubusercontent.com/u/196411582?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Nandrianinaraobelina">Nandrianinaraobelina</a> |
@@ -306,7 +306,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="322" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/Xpirix"><img align="center" src="https://avatars.githubusercontent.com/u/43842786?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Xpirix">Xpirix</a><br><sub>365+ days</sub> | <a href="https://github.com/GhosTHaise"><img align="center" src="https://avatars.githubusercontent.com/u/68249758?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/GhosTHaise">GhosTHaise</a><br><sub>365+ days</sub> | <a href="https://github.com/mgcodeur"><img align="center" src="https://avatars.githubusercontent.com/u/91603608?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mgcodeur">mgcodeur</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/fetrarij"><img align="center" src="https://avatars.githubusercontent.com/u/5467852?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/fetrarij">fetrarij</a><br><sub>+282%</sub> | <a href="https://github.com/Online13"><img align="center" src="https://avatars.githubusercontent.com/u/50442872?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Online13">Online13</a><br><sub>+221%</sub> | <a href="https://github.com/RaveloMevaSoavina"><img align="center" src="https://avatars.githubusercontent.com/u/39854735?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/RaveloMevaSoavina">RaveloMevaSoavina</a><br><sub>+167%</sub> |

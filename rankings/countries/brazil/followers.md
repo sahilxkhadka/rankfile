@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/filipedeschamps"><img src="https://avatars.githubusercontent.com/u/4248081?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/filipedeschamps">filipedeschamps</a></b><br><sub>Filipe&nbsp;Deschamps</sub><br><br><b>40,799</b><br><sub>followers</sub><br><br><sub>Brasil</sub><br><sub><a href="https://github.com/filipedeschamps/tabnews.com.br">tabnews.com.br</a> ★ 6.4k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/diego3g"><img src="https://avatars.githubusercontent.com/u/2254731?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/diego3g">diego3g</a></b><br><sub>Diego&nbsp;Fernandes</sub> | **32,770** | 649 | <a href="https://github.com/diego3g/rocketredis">rocketredis</a><br><sub>★ 1.9k</sub> | <a href="https://github.com/duohapp">duohapp</a> |
 | 5 | <a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/akitaonrails">akitaonrails</a></b><br><sub>Fabio&nbsp;Akita</sub> | **23,896** | 972 | <a href="https://github.com/akitaonrails/ai-memory">ai-memory</a><br><sub>★ 17k</sub> | Codeminer 42 |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/vaamonde"><img src="https://avatars.githubusercontent.com/u/21218780?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vaamonde">vaamonde</a></b><br><sub>Robson&nbsp;Vaamonde</sub> | **3,812** | 401 | <a href="https://github.com/vaamonde/ubuntu-2204">ubuntu-2204</a><br><sub>★ 665</sub> | Procedimentos em TI<br><sub>São Paulo</sub> |
 | 52 | <a href="https://github.com/JeffersonRPM"><img src="https://avatars.githubusercontent.com/u/48998618?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/JeffersonRPM">JeffersonRPM</a></b><br><sub>Jefferson&nbsp;Martines</sub> | **3,714** | 185 | <a href="https://github.com/JeffersonRPM/Landing-page-anime">Landing-page-anime</a><br><sub>★ 52</sub> | <sub>SP - Brasil</sub> |

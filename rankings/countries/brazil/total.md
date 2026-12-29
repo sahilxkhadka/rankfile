@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/cezaraugusto"><img src="https://avatars.githubusercontent.com/u/4672033?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/cezaraugusto">cezaraugusto</a></b><br><sub>Cezar&nbsp;Augusto</sub><br><br><b>33,891</b><br><sub>contributions</sub><br><br><sub>Rio de Janeiro</sub><br><sub><a href="https://github.com/cezaraugusto/mklicense">mklicense</a> ★ 208</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/guilhermesilveira"><img src="https://avatars.githubusercontent.com/u/51391?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/guilhermesilveira">guilhermesilveira</a></b><br><sub>Guilherme&nbsp;Silveira</sub> | **30,144** | 336 | <a href="https://github.com/guilhermesilveira/machine-learning">machine-learning</a><br><sub>★ 49</sub> | Alura<br><sub>São Paulo</sub> |
 | 5 | <a href="https://github.com/rodrigooler"><img src="https://avatars.githubusercontent.com/u/5496931?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rodrigooler">rodrigooler</a></b><br><sub>Oler</sub> | **19,659** | 845 | <a href="https://github.com/rodrigooler/i18nh">i18nh</a><br><sub>★ 40</sub> | Prismapay<br><sub>Remote</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/vsouza"><img src="https://avatars.githubusercontent.com/u/484656?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vsouza">vsouza</a></b><br><sub>Vinicius&nbsp;Souza</sub> | **4,111** | 84 | <a href="https://github.com/vsouza/awesome-ios">awesome-ios</a><br><sub>★ 54k</sub> | <a href="https://github.com/ifood">ifood</a> |
 | 52 | <a href="https://github.com/Jhonatan-de-Souza"><img src="https://avatars.githubusercontent.com/u/25695108?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Jhonatan-de-Souza">Jhonatan-de-Souza</a></b><br><sub>Jhonatan&nbsp;de&nbsp;Souza</sub> | **4,053** | 66 | <a href="https://github.com/Jhonatan-de-Souza/ClaudeMods">ClaudeMods</a><br><sub>★ 40</sub> | www.devaprender.com<br><sub>SC</sub> |

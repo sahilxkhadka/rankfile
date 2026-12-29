@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/sickn33"><img src="https://avatars.githubusercontent.com/u/184072420?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/sickn33">sickn33</a></b><br><sub>Nick</sub><br><br><b>916</b><br><sub>points</sub><br><br><sub>Agentic Awesome Skills</sub><br><sub><a href="https://github.com/sickn33/agentic-awesome-skills">agentic-awesome-s…</a> ★ 56k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/rock3r"><img src="https://avatars.githubusercontent.com/u/153802?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rock3r">rock3r</a></b><br><sub>Sebastiano&nbsp;Poggi</sub> | **908** | 16,785 | <a href="https://github.com/rock3r/deep-clean">deep-clean</a><br><sub>★ 964</sub> | <a href="https://github.com/Google">Google</a> |
 | 5 | <a href="https://github.com/rennf93"><img src="https://avatars.githubusercontent.com/u/45401804?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rennf93">rennf93</a></b><br><sub>Renzo&nbsp;Franceschini</sub> | **907** | 10,413 | <a href="https://github.com/rennf93/roboco">roboco</a><br><sub>★ 218</sub> | Guard Core |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/BernardoGiordano"><img src="https://avatars.githubusercontent.com/u/17624378?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BernardoGiordano">BernardoGiordano</a></b><br><sub>Bernardo&nbsp;Giordano</sub> | **788** | 1,414 | <a href="https://github.com/BernardoGiordano/Checkpoint">Checkpoint</a><br><sub>★ 3.2k</sub> |  |
 | 52 | <a href="https://github.com/bonzini"><img src="https://avatars.githubusercontent.com/u/42082?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bonzini">bonzini</a></b><br><sub>Paolo&nbsp;Bonzini</sub> | **786** | 1,311 | <a href="https://github.com/bonzini/qboot">qboot</a><br><sub>★ 720</sub> | Red Hat<br><sub>Milan</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/CastagnaIT"><img src="https://avatars.githubusercontent.com/u/3257156?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/CastagnaIT">CastagnaIT</a></b><br><sub>Stefano&nbsp;Gottardo</sub> | **637** | 410 | <a href="https://github.com/CastagnaIT/plugin.video.netflix">plugin.video.netf…</a><br><sub>★ 2k</sub> | <sub>Venice</sub> |
 | 102 | <a href="https://github.com/lucavallin"><img src="https://avatars.githubusercontent.com/u/14332663?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lucavallin">lucavallin</a></b><br><sub>Luca&nbsp;Cavallin</sub> | **636** | 931 | <a href="https://github.com/lucavallin/barco">barco</a><br><sub>★ 1.5k</sub> | Xebia<br><sub>Treviso</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="177" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>22%</sub> | 54 | <a href="https://github.com/rennf93"><img align="center" src="https://avatars.githubusercontent.com/u/45401804?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rennf93">rennf93</a> | <a href="https://github.com/mirkobrombin"><img align="center" src="https://avatars.githubusercontent.com/u/9479903?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mirkobrombin">mirkobrombin</a> | <a href="https://github.com/jamescalam"><img align="center" src="https://avatars.githubusercontent.com/u/35938317?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jamescalam">jamescalam</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>16%</sub> | 39 | <a href="https://github.com/mcollina"><img align="center" src="https://avatars.githubusercontent.com/u/52195?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mcollina">mcollina</a> | <a href="https://github.com/sickn33"><img align="center" src="https://avatars.githubusercontent.com/u/184072420?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sickn33">sickn33</a> | <a href="https://github.com/WebReflection"><img align="center" src="https://avatars.githubusercontent.com/u/85749?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/WebReflection">WebReflection</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="219" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Rome | 31 | <a href="https://github.com/LukeMathWalker"><img align="center" src="https://avatars.githubusercontent.com/u/20745048?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/LukeMathWalker">LukeMathWalker</a> | <a href="https://github.com/jamescalam"><img align="center" src="https://avatars.githubusercontent.com/u/35938317?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jamescalam">jamescalam</a> | <a href="https://github.com/FiloSottile"><img align="center" src="https://avatars.githubusercontent.com/u/1225294?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/FiloSottile">FiloSottile</a> |
 | Milan | 29 | <a href="https://github.com/mirkobrombin"><img align="center" src="https://avatars.githubusercontent.com/u/9479903?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mirkobrombin">mirkobrombin</a> | <a href="https://github.com/WebReflection"><img align="center" src="https://avatars.githubusercontent.com/u/85749?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/WebReflection">WebReflection</a> | <a href="https://github.com/gcanti"><img align="center" src="https://avatars.githubusercontent.com/u/878912?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/gcanti">gcanti</a> |
@@ -310,7 +310,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="340" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/mcollina"><img align="center" src="https://avatars.githubusercontent.com/u/52195?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mcollina">mcollina</a><br><sub>365+ days</sub> | <a href="https://github.com/edoardottt"><img align="center" src="https://avatars.githubusercontent.com/u/35783570?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/edoardottt">edoardottt</a><br><sub>365+ days</sub> | <a href="https://github.com/lpinca"><img align="center" src="https://avatars.githubusercontent.com/u/1443911?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/lpinca">lpinca</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/galeone"><img align="center" src="https://avatars.githubusercontent.com/u/8427788?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/galeone">galeone</a><br><sub>+382%</sub> | <a href="https://github.com/riccardoperra"><img align="center" src="https://avatars.githubusercontent.com/u/37072694?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/riccardoperra">riccardoperra</a><br><sub>+380%</sub> | <a href="https://github.com/szaghi"><img align="center" src="https://avatars.githubusercontent.com/u/1661942?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/szaghi">szaghi</a><br><sub>+251%</sub> |

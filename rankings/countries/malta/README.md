@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/camilamacedo86"><img src="https://avatars.githubusercontent.com/u/7708031?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/camilamacedo86">camilamacedo86</a></b><br><sub>Camila&nbsp;Macedo</sub><br><br><b>815</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/camilamacedo86/users-api">users-api</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/mbj"><img src="https://avatars.githubusercontent.com/u/117966?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mbj">mbj</a></b><br><sub>Markus&nbsp;Schirp</sub> | **814** | 1,262 | <a href="https://github.com/mbj/mutant">mutant</a><br><sub>★ 2.2k</sub> | Schirp DSO LTD |
 | 5 | <a href="https://github.com/jonathan-vella"><img src="https://avatars.githubusercontent.com/u/25802147?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jonathan-vella">jonathan-vella</a></b><br><sub>Jonathan&nbsp;Vella</sub> | **800** | 5,123 | <a href="https://github.com/jonathan-vella/apex">apex</a><br><sub>★ 220</sub> | <a href="https://github.com/Microsoft">Microsoft</a> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/MarkCiliaVincenti"><img src="https://avatars.githubusercontent.com/u/25120736?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MarkCiliaVincenti">MarkCiliaVincenti</a></b><br><sub>Mark&nbsp;Cilia&nbsp;Vincenti</sub> | **468** | 472 | <a href="https://github.com/MarkCiliaVincenti/AsyncKeyedLock">AsyncKeyedLock</a><br><sub>★ 352</sub> | <sub>Mqabba</sub> |
 | 52 | <a href="https://github.com/pmartelletti"><img src="https://avatars.githubusercontent.com/u/557390?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/pmartelletti">pmartelletti</a></b><br><sub>Pablo&nbsp;Maria&nbsp;Martelletti</sub> | **464** | 20 | <a href="https://github.com/pmartelletti/Prode-Amigos">Prode-Amigos</a><br><sub>★ 4</sub> | <a href="https://github.com/vmeretail">vmeretail</a> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/diegomarzo"><img src="https://avatars.githubusercontent.com/u/4606005?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/diegomarzo">diegomarzo</a></b><br><sub>Diego&nbsp;Marzo</sub> | **312** | 10 | <a href="https://github.com/diegomarzo/subredes-ipv4">subredes-ipv4</a><br><sub>★ 1</sub> | MrQ |
 | 102 | <a href="https://github.com/KPull"><img src="https://avatars.githubusercontent.com/u/5477536?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/KPull">KPull</a></b><br><sub>Kyle&nbsp;Pullicino</sub> | **309** | 53 | <a href="https://github.com/KPull/eth-membership-tokens">eth-membership-to…</a><br><sub>★ 6</sub> | Phalanx Software Ltd. |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>22%</sub> | 53 | <a href="https://github.com/jonathan-vella"><img align="center" src="https://avatars.githubusercontent.com/u/25802147?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jonathan-vella">jonathan-vella</a> | <a href="https://github.com/stephenlautier"><img align="center" src="https://avatars.githubusercontent.com/u/3908723?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/stephenlautier">stephenlautier</a> | <a href="https://github.com/XedinUnknown"><img align="center" src="https://avatars.githubusercontent.com/u/1428973?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/XedinUnknown">XedinUnknown</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>14%</sub> | 34 | <a href="https://github.com/novatechflow"><img align="center" src="https://avatars.githubusercontent.com/u/1323575?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/novatechflow">novatechflow</a> | <a href="https://github.com/terranc"><img align="center" src="https://avatars.githubusercontent.com/u/224353?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/terranc">terranc</a> | <a href="https://github.com/SijanC147"><img align="center" src="https://avatars.githubusercontent.com/u/13831460?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/SijanC147">SijanC147</a> |
@@ -297,13 +297,13 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="335" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Valletta | 4 | <a href="https://github.com/zcourts"><img align="center" src="https://avatars.githubusercontent.com/u/692396?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/zcourts">zcourts</a> | <a href="https://github.com/Alain-Bearez"><img align="center" src="https://avatars.githubusercontent.com/u/479120?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Alain-Bearez">Alain-Bearez</a> | <a href="https://github.com/tailorvj"><img align="center" src="https://avatars.githubusercontent.com/u/1202692?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/tailorvj">tailorvj</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="257" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/mattbeedle"><img align="center" src="https://avatars.githubusercontent.com/u/2170?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mattbeedle">mattbeedle</a><br><sub>330 days</sub> | <a href="https://github.com/angusgee"><img align="center" src="https://avatars.githubusercontent.com/u/108215590?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/angusgee">angusgee</a><br><sub>162 days</sub> | <a href="https://github.com/fairmutex"><img align="center" src="https://avatars.githubusercontent.com/u/4706582?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/fairmutex">fairmutex</a><br><sub>95 days</sub> |
 | **Rising fastest** | <a href="https://github.com/BatuhanYilmaz26"><img align="center" src="https://avatars.githubusercontent.com/u/65656783?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/BatuhanYilmaz26">BatuhanYilmaz26</a><br><sub>+256%</sub> | <a href="https://github.com/ClementGuerin"><img align="center" src="https://avatars.githubusercontent.com/u/1357503?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ClementGuerin">ClementGuerin</a><br><sub>+216%</sub> | <a href="https://github.com/wecet"><img align="center" src="https://avatars.githubusercontent.com/u/73174341?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/wecet">wecet</a><br><sub>+203%</sub> |

@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/selimaj-dev"><img src="https://avatars.githubusercontent.com/u/103524696?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/selimaj-dev">selimaj-dev</a></b><br><sub>Klesti&nbsp;Selimaj</sub><br><br><b>742</b><br><sub>points</sub><br><br><sub>Founder &#64;velucid-dev</sub><br><sub><a href="https://github.com/selimaj-dev/linear-linux">linear-linux</a> ★ 43</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/AnXh3L0"><img src="https://avatars.githubusercontent.com/u/25004151?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AnXh3L0">AnXh3L0</a></b><br><sub>Anxhelo&nbsp;Lushka</sub> | **713** | 733 | <a href="https://github.com/AnXh3L0/blocklist">blocklist</a><br><sub>★ 17</sub> | <a href="https://github.com/americanlabs">americanlabs</a> |
 | 5 | <a href="https://github.com/kristiker"><img src="https://avatars.githubusercontent.com/u/26466974?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kristiker">kristiker</a></b><br><sub>Kristi&nbsp;K</sub> | **700** | 657 | <a href="https://github.com/kristiker/source1import">source1import</a><br><sub>★ 74</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/MaryOJob"><img src="https://avatars.githubusercontent.com/u/25005583?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MaryOJob">MaryOJob</a></b><br><sub>Mary&nbsp;Mojisola&nbsp;Job</sub> | **432** | 369 |  | HDY Haus<br><sub>Durres</sub> |
 | 52 | <a href="https://github.com/IcyDrae"><img src="https://avatars.githubusercontent.com/u/35934418?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/IcyDrae">IcyDrae</a></b> | **430** | 433 | <a href="https://github.com/IcyDrae/vaults">vaults</a><br><sub>★ 36</sub> | <sub>Tirana</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/en3a"><img src="https://avatars.githubusercontent.com/u/32363946?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/en3a">en3a</a></b><br><sub>Enea&nbsp;Dede</sub> | **294** | 0 |  | Elite Station |
 | 102 | <a href="https://github.com/ezhupa99"><img src="https://avatars.githubusercontent.com/u/34006441?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ezhupa99">ezhupa99</a></b><br><sub>Emanuel&nbsp;Zhupa</sub> | **293** | 43 | <a href="https://github.com/ezhupa99/ezhupa99">ezhupa99</a><br><sub>★ 2</sub> | EPAM<br><sub>Tirana</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="216" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>26%</sub> | 60 | <a href="https://github.com/ilirhushi"><img align="center" src="https://avatars.githubusercontent.com/u/10850562?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ilirhushi">ilirhushi</a> | <a href="https://github.com/endrilickollari"><img align="center" src="https://avatars.githubusercontent.com/u/32954585?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/endrilickollari">endrilickollari</a> | <a href="https://github.com/ElisBushaj"><img align="center" src="https://avatars.githubusercontent.com/u/98659192?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ElisBushaj">ElisBushaj</a> |
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>15%</sub> | 34 | <a href="https://github.com/kukalajet"><img align="center" src="https://avatars.githubusercontent.com/u/20740821?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kukalajet">kukalajet</a> | <a href="https://github.com/eneajaho"><img align="center" src="https://avatars.githubusercontent.com/u/25394362?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/eneajaho">eneajaho</a> | <a href="https://github.com/silverlila"><img align="center" src="https://avatars.githubusercontent.com/u/23219173?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/silverlila">silverlila</a> |
@@ -297,14 +297,14 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="317" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Tirana | 120 | <a href="https://github.com/okanerturan"><img align="center" src="https://avatars.githubusercontent.com/u/59735073?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/okanerturan">okanerturan</a> | <a href="https://github.com/enesbala5"><img align="center" src="https://avatars.githubusercontent.com/u/47826227?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/enesbala5">enesbala5</a> | <a href="https://github.com/hisuic"><img align="center" src="https://avatars.githubusercontent.com/u/130957043?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hisuic">hisuic</a> |
 | Durres | 7 | <a href="https://github.com/MaryOJob"><img align="center" src="https://avatars.githubusercontent.com/u/25005583?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MaryOJob">MaryOJob</a> | <a href="https://github.com/edisonneza"><img align="center" src="https://avatars.githubusercontent.com/u/21251453?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/edisonneza">edisonneza</a> | <a href="https://github.com/RediMuharremi"><img align="center" src="https://avatars.githubusercontent.com/u/29483149?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/RediMuharremi">RediMuharremi</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="357" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/redispade"><img align="center" src="https://avatars.githubusercontent.com/u/34771407?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/redispade">redispade</a><br><sub>350 days</sub> | <a href="https://github.com/hisuic"><img align="center" src="https://avatars.githubusercontent.com/u/130957043?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hisuic">hisuic</a><br><sub>235 days</sub> | <a href="https://github.com/ergishasani"><img align="center" src="https://avatars.githubusercontent.com/u/93652055?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ergishasani">ergishasani</a><br><sub>205 days</sub> |
 | **Rising fastest** | <a href="https://github.com/alekslime"><img align="center" src="https://avatars.githubusercontent.com/u/181327137?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/alekslime">alekslime</a><br><sub>+339%</sub> | <a href="https://github.com/MaryOJob"><img align="center" src="https://avatars.githubusercontent.com/u/25005583?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MaryOJob">MaryOJob</a><br><sub>+186%</sub> | <a href="https://github.com/ezekaj"><img align="center" src="https://avatars.githubusercontent.com/u/109224674?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ezekaj">ezekaj</a><br><sub>+177%</sub> |

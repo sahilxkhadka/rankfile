@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/GulomovCreative"><img src="https://avatars.githubusercontent.com/u/20814058?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/GulomovCreative">GulomovCreative</a></b><br><sub>Bakhtovar&nbsp;Gulomov</sub><br><br><b>1,204</b><br><sub>public contributions</sub><br><br><sub>Dushanbe</sub><br><sub><a href="https://github.com/GulomovCreative/FetchIt">FetchIt</a> ★ 22</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/NazirovJr"><img src="https://avatars.githubusercontent.com/u/69512372?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/NazirovJr">NazirovJr</a></b><br><sub>Nazirov&nbsp;Ilhomjon</sub> | **1,088** | 0 |  | BMSTU &#40;МГТУ имени Н.Э.Б…<br><sub>Penjikent</sub> |
 | 5 | <a href="https://github.com/bekov0004"><img src="https://avatars.githubusercontent.com/u/116736021?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bekov0004">bekov0004</a></b><br><sub>Bekov&nbsp;Anushevon</sub> | **1,034** | 1,520 | <a href="https://github.com/bekov0004/Folio.AspNetCore">Folio.AspNetCore</a><br><sub>★ 3</sub> | Saiph Tech |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Abdushakhidov07"><img src="https://avatars.githubusercontent.com/u/147158343?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Abdushakhidov07">Abdushakhidov07</a></b><br><sub>Abdushakhidov&nbsp;Abdullo</sub> | **89** | 42 | <a href="https://github.com/Abdushakhidov07/project-volunteer-hub">project-volunteer…</a><br><sub>★ 3</sub> | Softclub.tj<br><sub>Dushanbe</sub> |
 | 52 | <a href="https://github.com/MukumovMuhammad"><img src="https://avatars.githubusercontent.com/u/119093041?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MukumovMuhammad">MukumovMuhammad</a></b><br><sub>Muhammad</sub> | **82** | 44 | <a href="https://github.com/MukumovMuhammad/MukumovMuhammad">MukumovMuhammad</a><br><sub>★ 1</sub> |  |

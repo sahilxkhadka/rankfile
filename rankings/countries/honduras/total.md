@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/MGeovany"><img src="https://avatars.githubusercontent.com/u/37640685?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/MGeovany">MGeovany</a></b><br><sub>Marlon&nbsp;Geovany&nbsp;Castro</sub><br><br><b>11,939</b><br><sub>contributions</sub><br><br><sub>&#64;savvly &#64;fndrs</sub><br><sub><a href="https://github.com/MGeovany/cei-web-portal">cei-web-portal</a> ★ 11</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/drshotyou"><img src="https://avatars.githubusercontent.com/u/24842567?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/drshotyou">drshotyou</a></b><br><sub>Alden&nbsp;Rivera</sub> | **11,711** | 10 | <a href="https://github.com/drshotyou/LeetCode-Practice">LeetCode-Practice</a><br><sub>★ 3</sub> | <sub>San Pedro Sula</sub> |
 | 5 | <a href="https://github.com/jepz20"><img src="https://avatars.githubusercontent.com/u/4315829?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jepz20">jepz20</a></b><br><sub>Jose&nbsp;Eduardo&nbsp;Perdomo</sub> | **10,260** | 0 | <a href="https://github.com/jepz20/vue-challenge-w2">vue-challenge-w2</a><br><sub>★ 1</sub> | X-Team<br><sub>Tegucigalpa</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/RonyVidaur"><img src="https://avatars.githubusercontent.com/u/10663167?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/RonyVidaur">RonyVidaur</a></b><br><sub>Rony&nbsp;Vidaur</sub> | **1,454** | 6 | <a href="https://github.com/RonyVidaur/WPA">WPA</a><br><sub>★ 3</sub> | <a href="https://github.com/seis-inc">seis-inc</a><br><sub>Valle de Ángeles</sub> |
 | 52 | <a href="https://github.com/Dio77799"><img src="https://avatars.githubusercontent.com/u/118329763?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Dio77799">Dio77799</a></b><br><sub>James&nbsp;V</sub> | **1,449** | 668 | <a href="https://github.com/Dio77799/top-github-users-honduras">top-github-users-…</a><br><sub>★ 1</sub> |  |

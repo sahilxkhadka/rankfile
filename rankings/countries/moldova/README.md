@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/icaliman"><img src="https://avatars.githubusercontent.com/u/4498933?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/icaliman">icaliman</a></b><br><sub>Ion&nbsp;Căliman</sub><br><br><b>781</b><br><sub>points</sub><br><br><sub>XLITE DEV</sub><br><sub><a href="https://github.com/icaliman/parse-cheerio">parse-cheerio</a> ★ 11</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Nemo-Illusionist"><img src="https://avatars.githubusercontent.com/u/7287182?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Nemo-Illusionist">Nemo-Illusionist</a></b><br><sub>Peter&nbsp;Radilov</sub> | **775** | 2,129 | <a href="https://github.com/Nemo-Illusionist/claude-code-account-switcher">claude-code-accou…</a><br><sub>★ 40</sub> | <a href="https://github.com/ApprovalMax">ApprovalMax</a> |
 | 5 | <a href="https://github.com/Aragas"><img src="https://avatars.githubusercontent.com/u/5411011?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Aragas">Aragas</a></b><br><sub>Vitalii&nbsp;Mikhailov</sub> | **762** | 2,305 | <a href="https://github.com/Aragas/Bannerlord.MBOptionScreen">Bannerlord.MBOpti…</a><br><sub>★ 53</sub> | <a href="https://github.com/Nexus-Mods">Nexus-Mods</a><br><sub>Chisinau</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/DemerNkardaz"><img src="https://avatars.githubusercontent.com/u/92405785?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/DemerNkardaz">DemerNkardaz</a></b><br><sub>Я́лла&nbsp;Нкарда́з&nbsp;д͏е&nbsp;Туде…</sub> | **529** | 930 | <a href="https://github.com/DemerNkardaz/Typst-Book-Template">Typst-Book-Templa…</a><br><sub>★ 1</sub> |  |
 | 52 | <a href="https://github.com/BazMaster"><img src="https://avatars.githubusercontent.com/u/2923303?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BazMaster">BazMaster</a></b><br><sub>Vasili&nbsp;Stoleicov</sub> | **521** | 420 | <a href="https://github.com/BazMaster/todolist">todolist</a><br><sub>★ 1</sub> | <a href="https://github.com/BazMaster">BazMaster</a> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/danielavornic"><img src="https://avatars.githubusercontent.com/u/29648694?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/danielavornic">danielavornic</a></b><br><sub>Daniela&nbsp;Vornic</sub> | **371** | 5 | <a href="https://github.com/danielavornic/dotfiles">dotfiles</a><br><sub>★ 2</sub> | <sub>Chișinău</sub> |
 | 102 | <a href="https://github.com/NiceArti"><img src="https://avatars.githubusercontent.com/u/29579602?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/NiceArti">NiceArti</a></b> | **367** | 261 | <a href="https://github.com/NiceArti/webLearn">webLearn</a><br><sub>★ 1</sub> | <a href="https://github.com/Flowscape-UI">Flowscape-UI</a> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>19%</sub> | 43 | <a href="https://github.com/GabsEdits"><img align="center" src="https://avatars.githubusercontent.com/u/110247388?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/GabsEdits">GabsEdits</a> | <a href="https://github.com/hobroker"><img align="center" src="https://avatars.githubusercontent.com/u/4361921?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hobroker">hobroker</a> | <a href="https://github.com/wanoo21"><img align="center" src="https://avatars.githubusercontent.com/u/6537167?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/wanoo21">wanoo21</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>14%</sub> | 33 | <a href="https://github.com/kron4eg"><img align="center" src="https://avatars.githubusercontent.com/u/30984?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kron4eg">kron4eg</a> | <a href="https://github.com/ivanm696"><img align="center" src="https://avatars.githubusercontent.com/u/59553806?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ivanm696">ivanm696</a> | <a href="https://github.com/evisoft"><img align="center" src="https://avatars.githubusercontent.com/u/664064?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/evisoft">evisoft</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="286" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Chisinau | 125 | <a href="https://github.com/texpert"><img align="center" src="https://avatars.githubusercontent.com/u/2990033?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/texpert">texpert</a> | <a href="https://github.com/Aragas"><img align="center" src="https://avatars.githubusercontent.com/u/5411011?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Aragas">Aragas</a> | <a href="https://github.com/TimurCravtov"><img align="center" src="https://avatars.githubusercontent.com/u/138227305?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/TimurCravtov">TimurCravtov</a> |
 | Tiraspol | 10 | <a href="https://github.com/hipot"><img align="center" src="https://avatars.githubusercontent.com/u/2675569?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hipot">hipot</a> | <a href="https://github.com/karapetyansa"><img align="center" src="https://avatars.githubusercontent.com/u/16304753?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/karapetyansa">karapetyansa</a> | <a href="https://github.com/Eclips4"><img align="center" src="https://avatars.githubusercontent.com/u/80244920?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Eclips4">Eclips4</a> |
@@ -305,7 +305,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="333" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/ramzes13"><img align="center" src="https://avatars.githubusercontent.com/u/2761359?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ramzes13">ramzes13</a><br><sub>365+ days</sub> | <a href="https://github.com/MihaiCulbida"><img align="center" src="https://avatars.githubusercontent.com/u/206561296?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MihaiCulbida">MihaiCulbida</a><br><sub>339 days</sub> | <a href="https://github.com/nickmessing"><img align="center" src="https://avatars.githubusercontent.com/u/1633826?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/nickmessing">nickmessing</a><br><sub>80 days</sub> |
 | **Rising fastest** | <a href="https://github.com/strdr4605"><img align="center" src="https://avatars.githubusercontent.com/u/16056918?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/strdr4605">strdr4605</a><br><sub>+324%</sub> | <a href="https://github.com/vsilent"><img align="center" src="https://avatars.githubusercontent.com/u/42473?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/vsilent">vsilent</a><br><sub>+303%</sub> | <a href="https://github.com/MaxNoragami"><img align="center" src="https://avatars.githubusercontent.com/u/76247935?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MaxNoragami">MaxNoragami</a><br><sub>+296%</sub> |

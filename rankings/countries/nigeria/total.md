@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/olotintemitope"><img src="https://avatars.githubusercontent.com/u/14159435?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/olotintemitope">olotintemitope</a></b><br><sub>Temitope&nbsp;Olotin</sub><br><br><b>18,181</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/andela">andela</a> · Lagos</sub><br><sub><a href="https://github.com/olotintemitope/locator">locator</a> ★ 19</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/amirsanni"><img src="https://avatars.githubusercontent.com/u/6107185?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/amirsanni">amirsanni</a></b><br><sub>Amir</sub> | **17,513** | 33 | <a href="https://github.com/amirsanni/Video-Call-App-NodeJS">Video-Call-App-No…</a><br><sub>★ 699</sub> |  |
 | 5 | <a href="https://github.com/dohoudaniel"><img src="https://avatars.githubusercontent.com/u/106144737?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dohoudaniel">dohoudaniel</a></b><br><sub>Daniel&nbsp;Favour&nbsp;Dohou</sub> | **15,319** | 629 | <a href="https://github.com/dohoudaniel/dohoudaniel">dohoudaniel</a><br><sub>★ 3</sub> | &#64;Algorithmia-SE &#64;Lune-H… |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/techadam"><img src="https://avatars.githubusercontent.com/u/20526844?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/techadam">techadam</a></b><br><sub>Abdulrahman</sub> | **2,529** | 0 | <a href="https://github.com/techadam/Sleekadmin">Sleekadmin</a><br><sub>★ 56</sub> | Code resource<br><sub>Kano</sub> |
 | 52 | <a href="https://github.com/JayWebtech"><img src="https://avatars.githubusercontent.com/u/45628811?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/JayWebtech">JayWebtech</a></b><br><sub>Adamu&nbsp;Jethro</sub> | **2,518** | 1,228 | <a href="https://github.com/JayWebtech/autoshorts">autoshorts</a><br><sub>★ 1.6k</sub> | Software Developer |

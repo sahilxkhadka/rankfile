@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/cmwrxh"><img src="https://avatars.githubusercontent.com/u/94879757?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/cmwrxh">cmwrxh</a></b><br><sub>The&nbsp;Brilliant&nbsp;Unicorn</sub><br><br><b>6,811</b><br><sub>public contributions</sub><br><br><sub>Brilliant Unicorn Ltd · Nairobi</sub><br><sub><a href="https://github.com/cmwrxh/Resilient-quant-engine">Resilient-quant-e…</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Victor-Kipruto-Rop"><img src="https://avatars.githubusercontent.com/u/183915391?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Victor-Kipruto-Rop">Victor-Kipruto-Rop</a></b><br><sub>Victor&nbsp;kipruto&nbsp;Rop</sub> | **5,330** | 5,604 | <a href="https://github.com/Victor-Kipruto-Rop/TELIXO">TELIXO</a><br><sub>★ 47</sub> | https&#58;&#47;&#47;github.com&#47;code…<br><sub>Nairobi</sub> |
 | 5 | <a href="https://github.com/fbiego"><img src="https://avatars.githubusercontent.com/u/45796740?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/fbiego">fbiego</a></b><br><sub>Felix&nbsp;Biego</sub> | **4,499** | 911 | <a href="https://github.com/fbiego/esp32-c3-mini">esp32-c3-mini</a><br><sub>★ 564</sub> | LVGL kft &#64;lvgl |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/PKOOOO"><img src="https://avatars.githubusercontent.com/u/108320347?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/PKOOOO">PKOOOO</a></b><br><sub>PIUS&nbsp;KHAINJA&nbsp;ONGARO</sub> | **541** | 6 | <a href="https://github.com/PKOOOO/NETPORT_SERVER">NETPORT&#95;SERVER</a><br><sub>★ 2</sub> |  |
 | 52 | <a href="https://github.com/vertigo0628"><img src="https://avatars.githubusercontent.com/u/212186644?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vertigo0628">vertigo0628</a></b><br><sub>vertiGO.</sub> | **540** | 1,790 | <a href="https://github.com/vertigo0628/fileHunter">fileHunter</a><br><sub>★ 8</sub> | ConnectInc-Official |

@@ -2,7 +2,7 @@
 // Writes the rankings as Markdown: README.md's generated part and everything in rankings/.
 import { readFileSync } from 'node:fs';
 import { join, posix } from 'node:path';
-import { cover, dot, place, tab, THEMES } from './lib/drawing.mjs';
+import { cover, dot, place, tab, THEMES, widthOf } from './lib/drawing.mjs';
 import { LENSES, cityBoards, claudeCommits, claudeShare, livesIn, rankBy, streakText, totalContributions } from './lib/metrics.mjs';
 import { ROOT, countries, loadAll, uniqueUsers, write, writeFolder } from './lib/store.mjs';
 
@@ -28,6 +28,10 @@ const link = (to, inside) => `<a href="${to}">${inside}</a>`;
 const home = (u) => `https://github.com/${u.login}`;
 const face = (u, size) => link(home(u), `<img src="https://avatars.githubusercontent.com/u/${u.id}?s=${size * 2}" width="${size}" height="${size}" alt="">`);
 const flag = (c, up, size = 16) => `<img src="${posix.join(up, '../docs/flags', `${c.iso.toLowerCase()}.svg`)}" width="${size}" height="${size}" alt="">`;
+/** What the last column needs for a table to reach the page's edge (768 px), from the longest text in each of the others. */
+const rest = (columns) => Math.max(120, Math.round(747 - columns.reduce((sum, texts) => sum + 21 + Math.max(...texts.map((t) => widthOf(t, 16))), 0)));
+/** The first two places' columns: a face takes as much room as three letters. */
+const pair = (lists) => [0, 1].map((i) => ['Second', ...lists.map((users) => (users[i] ? `mm${users[i].login}` : ''))]);
 /** A picture that follows the reader's light or dark theme. */
 const picture = (path, alt, size = '') => `<picture><source media="(prefers-color-scheme: dark)" srcset="${path}-dark.svg"><img src="${path}-light.svg" alt="${alt}"${size}></picture>`;
 /** Stretches a table to the full width of the page where there is room, and takes none where there isn't. */
@@ -81,7 +85,7 @@ function podium(ranked, lens, up, country) {
 function rows(ranked, lens, up, country, from, to, moves) {
   const [beside, value] = BESIDE[lens.key];
   return [
-    `| # | ${'&nbsp;'.repeat(9)} | Developer | ${HEAD[lens.key] ?? lens.column} | ${beside} | Known for | ${country ? 'Works at' : 'Country'}${fill(up, up === 'rankings/' ? 90 : 150)} |`,
+    `| # | ${'&nbsp;'.repeat(9)} | Developer | ${HEAD[lens.key] ?? lens.column} | ${beside} | Known for | ${country ? 'Works at' : 'Country'}${fill(up, up === 'rankings/' ? 100 : 165)} |`,
     '|:-:|:-:|:--|--:|--:|:--|:--|',
     ...ranked.slice(from, to).map((u, i) => {
       const at = byName.get(u.country);
@@ -172,17 +176,17 @@ ${tabs(lens, TABS, up)}
 
 ${NOTES[lens.key](up)}${lens.key !== 'score' && c.users.length > 100 ? ' These are the first 100.' : ''}
 `;
-  const board = (title, column, entries) => (entries.length ? `## ${title}\n\n| ${column} | People | First | Second | Third${fill(up, 190)} |\n|:--|--:|:--|:--|:--|\n${entries.map(([name, users]) => `| ${name} | ${users.length} | ${[0, 1, 2].map((i) => (users[i] ? named(users[i]) : '')).join(' | ')} |`).join('\n')}\n` : '');
+  const board = (title, column, entries) => (entries.length ? `## ${title}\n\n| ${column} | People | First | Second | Third${fill(up, rest([[column, ...entries.map(([, , plain]) => plain)], ['People'], ...pair(entries.map(([, users]) => users))]))} |\n|:--|--:|:--|:--|:--|\n${entries.map(([name, users]) => `| ${name} | ${users.length} | ${[0, 1, 2].map((i) => (users[i] ? named(users[i]) : '')).join(' | ')} |`).join('\n')}\n` : '');
   const extra = LENSES.filter((lens) => lens.listed).map((lens) => [lens, rankBy([...c.users], lens).slice(0, 3)]).filter(([, best]) => best.length);
   for (const lens of TABS) {
     const ranked = lens.key === 'score' ? c.users : rankBy([...c.users], lens).slice(0, 100);
     files.set(`${folder}/${fileOf(lens)}`, `${head(lens)}
 ${list(ranked, lens, up, { country: c, moves: lens.key === 'score' })}
-${lens.key !== 'score' ? '' : `${board('Languages', 'Language', languages.slice(0, 8).map(([name, users]) => [`${language(name, up)}&nbsp;<sub>${Math.round((users.length / spoken) * 100)}%</sub>`, users]))}
-${board('Cities', 'City', cities.map((city) => [safe(city.name), c.users.filter((u) => livesIn(u.location, city.name))]))}
+${lens.key !== 'score' ? '' : `${board('Languages', 'Language', languages.slice(0, 8).map(([name, users]) => [`${language(name, up)}&nbsp;<sub>${Math.round((users.length / spoken) * 100)}%</sub>`, users, `mm${name}25`]))}
+${board('Cities', 'City', cities.map((city) => [safe(city.name), c.users.filter((u) => livesIn(u.location, city.name)), city.name]))}
 ## Also leading
 
-| | First | Second | Third${fill(up, 190)} |
+| | First | Second | Third${fill(up, rest([['Longest streak'], ...pair(extra.map(([, best]) => best))]))} |
 |:--|:--|:--|:--|
 ${extra.map(([other, best]) => `| **${other.title === 'Streak' ? 'Longest streak' : other.title === 'Rising' ? 'Rising fastest' : 'Most reviews'}** | ${[0, 1, 2].map((i) => (best[i] ? `${named(best[i])}<br><sub>${show(other, best[i])}</sub>` : '')).join(' | ')} |`).join('\n')}
 
@@ -221,8 +225,8 @@ writeFolder('rankings', files);
 
 const up = 'rankings/';
 const grid = (list_) => {
-  const cells = list_.map((c) => `<td width="33%">${flag(c, up, 20).replace('<img', '<img align="texttop"')} <b>${link(`${up}countries/${c.slug}/README.md`, c.name)}</b><br><sub>${face(c.users[0], 16).replace('<img', '<img align="texttop"')} ${c.users[0].login}</sub></td>`);
-  while (cells.length % 3) cells.push('<td width="33%"></td>');
+  const cells = list_.map((c, i) => `<td width="33%">${flag(c, up, 20).replace('<img', '<img align="texttop"')} <b>${link(`${up}countries/${c.slug}/README.md`, c.name)}</b><br><sub>${face(c.users[0], 16).replace('<img', '<img align="texttop"')} ${c.users[0].login}</sub>${i < 3 ? fill(up, 190) : ''}</td>`);
+  while (cells.length % 3) cells.push(`<td width="33%">${cells.length < 3 ? fill(up, 190) : ''}</td>`);
   return `<table>\n${Array.from({ length: cells.length / 3 }, (_, i) => `<tr>${cells.slice(3 * i, 3 * i + 3).join('')}</tr>`).join('\n')}\n</table>`;
 };
 const [score, claude] = ['score', 'claude'].map((key) => LENSES.find((lens) => lens.key === key));

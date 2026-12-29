@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/rnrnshn"><img src="https://avatars.githubusercontent.com/u/26844915?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/rnrnshn">rnrnshn</a></b><br><sub>rurushu</sub><br><br><b>634</b><br><sub>points</sub><br><br><sub><a href="https://github.com/Maputo-Frontenders">Maputo-Frontenders</a></sub><br><sub><a href="https://github.com/rnrnshn/dotsync">dotsync</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/gmahota"><img src="https://avatars.githubusercontent.com/u/5019560?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/gmahota">gmahota</a></b><br><sub>Guimaraes&nbsp;Mahota&nbsp;Jr.</sub> | **626** | 279 | <a href="https://github.com/gmahota/strapi-sales-app">strapi-sales-app</a><br><sub>★ 7</sub> | <sub>Maputo</sub> |
 | 5 | <a href="https://github.com/PauloPhagula"><img src="https://avatars.githubusercontent.com/u/6130991?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/PauloPhagula">PauloPhagula</a></b><br><sub>Paulo&nbsp;Phagula</sub> | **596** | 49 | <a href="https://github.com/PauloPhagula/awesome-mpesa">awesome-mpesa</a><br><sub>★ 39</sub> | <a href="https://github.com/factorialco">factorialco</a><br><sub>Maputo</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/reizen-desu"><img src="https://avatars.githubusercontent.com/u/13621066?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/reizen-desu">reizen-desu</a></b><br><sub>Reizen&nbsp;dos&nbsp;Santos</sub> | **386** | 2 | <a href="https://github.com/reizen-desu/exercicios-pw">exercicios-pw</a><br><sub>★ 1</sub> | <sub>Maputo</sub> |
 | 52 | <a href="https://github.com/henck"><img src="https://avatars.githubusercontent.com/u/10880501?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/henck">henck</a></b><br><sub>Alexander&nbsp;van&nbsp;Oostenrijk</sub> | **383** | 649 | <a href="https://github.com/henck/rtf-html-php">rtf-html-php</a><br><sub>★ 106</sub> | Independent Software<br><sub>Maputo</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/luis-seia"><img src="https://avatars.githubusercontent.com/u/103361233?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/luis-seia">luis-seia</a></b><br><sub>Luis&nbsp;Seia</sub> | **248** | 58 | <a href="https://github.com/luis-seia/App-ExchangeRatesApi-Retrofit">App-ExchangeRates…</a><br><sub>★ 1</sub> |  |
 | 102 | <a href="https://github.com/FaruqueBraimo"><img src="https://avatars.githubusercontent.com/u/42444957?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/FaruqueBraimo">FaruqueBraimo</a></b><br><sub>Faruque&nbsp;Braimo</sub> | **246** | 0 | <a href="https://github.com/FaruqueBraimo/AweAudio">AweAudio</a><br><sub>★ 3</sub> | Consultant |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="152" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>19%</sub> | 46 | <a href="https://github.com/gmahota"><img align="center" src="https://avatars.githubusercontent.com/u/5019560?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/gmahota">gmahota</a> | <a href="https://github.com/enoqueJonas"><img align="center" src="https://avatars.githubusercontent.com/u/76396858?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/enoqueJonas">enoqueJonas</a> | <a href="https://github.com/joseseie"><img align="center" src="https://avatars.githubusercontent.com/u/18400142?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/joseseie">joseseie</a> |
 | <img src="../../art/languages/java.svg" width="12" height="12" alt="">&nbsp;Java&nbsp;<sub>18%</sub> | 44 | <a href="https://github.com/CelsoDeCarvalho"><img align="center" src="https://avatars.githubusercontent.com/u/64174170?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/CelsoDeCarvalho">CelsoDeCarvalho</a> | <a href="https://github.com/herquiloidehele"><img align="center" src="https://avatars.githubusercontent.com/u/23740775?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/herquiloidehele">herquiloidehele</a> | <a href="https://github.com/HTAJnr"><img align="center" src="https://avatars.githubusercontent.com/u/108238845?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/HTAJnr">HTAJnr</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="273" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Maputo | 171 | <a href="https://github.com/gmahota"><img align="center" src="https://avatars.githubusercontent.com/u/5019560?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/gmahota">gmahota</a> | <a href="https://github.com/PauloPhagula"><img align="center" src="https://avatars.githubusercontent.com/u/6130991?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/PauloPhagula">PauloPhagula</a> | <a href="https://github.com/CelsoDeCarvalho"><img align="center" src="https://avatars.githubusercontent.com/u/64174170?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/CelsoDeCarvalho">CelsoDeCarvalho</a> |
 | Beira | 15 | <a href="https://github.com/Uanela"><img align="center" src="https://avatars.githubusercontent.com/u/104281989?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Uanela">Uanela</a> | <a href="https://github.com/AghastyGD"><img align="center" src="https://avatars.githubusercontent.com/u/95558305?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AghastyGD">AghastyGD</a> | <a href="https://github.com/KevenGoncalves"><img align="center" src="https://avatars.githubusercontent.com/u/80492657?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/KevenGoncalves">KevenGoncalves</a> |
@@ -307,7 +307,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="247" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/JoneBulande"><img align="center" src="https://avatars.githubusercontent.com/u/40224762?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/JoneBulande">JoneBulande</a><br><sub>235 days</sub> | <a href="https://github.com/joseseie"><img align="center" src="https://avatars.githubusercontent.com/u/18400142?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/joseseie">joseseie</a><br><sub>115 days</sub> | <a href="https://github.com/emagombe"><img align="center" src="https://avatars.githubusercontent.com/u/33861085?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/emagombe">emagombe</a><br><sub>36 days</sub> |
 | **Rising fastest** | <a href="https://github.com/KevenGoncalves"><img align="center" src="https://avatars.githubusercontent.com/u/80492657?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/KevenGoncalves">KevenGoncalves</a><br><sub>+124%</sub> | <a href="https://github.com/HTAJnr"><img align="center" src="https://avatars.githubusercontent.com/u/108238845?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/HTAJnr">HTAJnr</a><br><sub>+105%</sub> | <a href="https://github.com/enoqueJonas"><img align="center" src="https://avatars.githubusercontent.com/u/76396858?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/enoqueJonas">enoqueJonas</a><br><sub>+94%</sub> |

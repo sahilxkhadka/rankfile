@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Toktorov"><img src="https://avatars.githubusercontent.com/u/80959454?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Toktorov">Toktorov</a></b><br><sub>Toktorov&nbsp;Kurmanbek</sub><br><br><b>381</b><br><sub>followers</sub><br><br><sub>Founder &#38; CEO &#64;CodexKG</sub><br><sub><a href="https://github.com/Toktorov/telegram_bot_aiogram">telegram&#95;bot&#95;aiog…</a> ★ 15</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Maksbicoin"><img src="https://avatars.githubusercontent.com/u/55776817?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Maksbicoin">Maksbicoin</a></b><br><sub>Cryptopunk13&#40;soon1&#41;</sub> | **377** | 127 | <a href="https://github.com/Maksbicoin/Pdebank">Pdebank</a><br><sub>★ 19</sub> |  |
 | 5 | <a href="https://github.com/anatoly-bobrovsky"><img src="https://avatars.githubusercontent.com/u/45330762?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/anatoly-bobrovsky">anatoly-bobrovsky</a></b><br><sub>Anatoly&nbsp;Bobrovsky</sub> | **243** | 286 | <a href="https://github.com/anatoly-bobrovsky/taming-llm-with-langgraph">taming-llm-with-l…</a><br><sub>★ 3</sub> | <sub>Bishkek</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/umidzhondev"><img src="https://avatars.githubusercontent.com/u/81963255?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/umidzhondev">umidzhondev</a></b><br><sub>Umidjon&nbsp;Karabaev</sub> | **56** | 185 | <a href="https://github.com/umidzhondev/Turk-Web-Site">Turk-Web-Site</a><br><sub>★ 5</sub> | <sub>Kyrgystan</sub> |
 | 52 | <a href="https://github.com/Nurbolottop"><img src="https://avatars.githubusercontent.com/u/108578199?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Nurbolottop">Nurbolottop</a></b><br><sub>Нурболот</sub> | **54** | 434 | <a href="https://github.com/Nurbolottop/April-lilac">April-lilac</a><br><sub>★ 3</sub> | GEEKS |

@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Swader"><img src="https://avatars.githubusercontent.com/u/1430603?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Swader">Swader</a></b><br><sub>Bruno&nbsp;Škvorc</sub><br><br><b>21,753</b><br><sub>contributions</sub><br><br><sub>Bitfalls.com · Zagreb</sub><br><sub><a href="https://github.com/Swader/nofw">nofw</a> ★ 212</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/flauc"><img src="https://avatars.githubusercontent.com/u/4489834?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/flauc">flauc</a></b><br><sub>Filip&nbsp;Lauc</sub> | **20,947** | 329 | <a href="https://github.com/flauc/angular2-notifications">angular2-notifica…</a><br><sub>★ 737</sub> | Jaspero<br><sub>Osijek</sub> |
 | 5 | <a href="https://github.com/edisinovcic"><img src="https://avatars.githubusercontent.com/u/16107679?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/edisinovcic">edisinovcic</a></b><br><sub>Edi&nbsp;Sinovcic</sub> | **20,117** | 5 |  | SpaceShard |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ivpusic"><img src="https://avatars.githubusercontent.com/u/450140?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ivpusic">ivpusic</a></b><br><sub>Ivan&nbsp;Pusic</sub> | **2,871** | 243 | <a href="https://github.com/ivpusic/react-native-image-crop-picker">react-native-imag…</a><br><sub>★ 6.3k</sub> | <a href="https://github.com/duneanalytics">duneanalytics</a><br><sub>Zagreb</sub> |
 | 52 | <a href="https://github.com/Tinche"><img src="https://avatars.githubusercontent.com/u/1909233?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Tinche">Tinche</a></b><br><sub>Tin&nbsp;Tvrtković</sub> | **2,760** | 153 | <a href="https://github.com/Tinche/aiofiles">aiofiles</a><br><sub>★ 3.3k</sub> | <sub>Zagreb</sub> |

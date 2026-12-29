@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/michsethowusu"><img src="https://avatars.githubusercontent.com/u/200200197?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/michsethowusu">michsethowusu</a></b><br><sub>Mich-Seth&nbsp;Owusu</sub><br><br><b>696</b><br><sub>points</sub><br><br><sub>Lilongwe</sub><br><sub><a href="https://github.com/michsethowusu/kasanoma">kasanoma</a> ★ 13</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/hopesain"><img src="https://avatars.githubusercontent.com/u/161680198?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hopesain">hopesain</a></b><br><sub>Hope&nbsp;Sain</sub> | **682** | 681 | <a href="https://github.com/hopesain/django-pawapay-integration">django-pawapay-in…</a><br><sub>★ 3</sub> |  |
 | 5 | <a href="https://github.com/melodykellys"><img src="https://avatars.githubusercontent.com/u/194480268?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/melodykellys">melodykellys</a></b><br><sub>Kelly</sub> | **656** | 351 | <a href="https://github.com/melodykellys/melodykellys">melodykellys</a><br><sub>★ 9</sub> | Dell |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/macneil265"><img src="https://avatars.githubusercontent.com/u/33123884?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/macneil265">macneil265</a></b><br><sub>Mac&nbsp;Neil</sub> | **449** | 113 | <a href="https://github.com/macneil265/macneil265">macneil265</a><br><sub>★ 2</sub> | Mac Neil<br><sub>Lilongwe</sub> |
 | 52 | <a href="https://github.com/ben041"><img src="https://avatars.githubusercontent.com/u/107699448?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ben041">ben041</a></b><br><sub>Ben&nbsp;Malunga</sub> | **448** | 30 | <a href="https://github.com/ben041/ForestFireDetectionSystem">ForestFireDetecti…</a><br><sub>★ 3</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/XeBastian"><img src="https://avatars.githubusercontent.com/u/42617594?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/XeBastian">XeBastian</a></b><br><sub>Ernest&nbsp;Sebastian</sub> | **300** | 91 |  | &#64;Sygenmw &#64;Paychangu-Lim… |
 | 102 | <a href="https://github.com/chrispharaoh1"><img src="https://avatars.githubusercontent.com/u/103731659?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/chrispharaoh1">chrispharaoh1</a></b><br><sub>Chris&nbsp;Pharaoh</sub> | **299** | 79 | <a href="https://github.com/chrispharaoh1/chrispharaoh11">chrispharaoh11</a><br><sub>★ 1</sub> | University of Malawi |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="146" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>20%</sub> | 47 | <a href="https://github.com/Iankulani"><img align="center" src="https://avatars.githubusercontent.com/u/161088906?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Iankulani">Iankulani</a> | <a href="https://github.com/michsethowusu"><img align="center" src="https://avatars.githubusercontent.com/u/200200197?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/michsethowusu">michsethowusu</a> | <a href="https://github.com/melodykellys"><img align="center" src="https://avatars.githubusercontent.com/u/194480268?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/melodykellys">melodykellys</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>20%</sub> | 47 | <a href="https://github.com/Valent-p"><img align="center" src="https://avatars.githubusercontent.com/u/206994758?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Valent-p">Valent-p</a> | <a href="https://github.com/dominickasanga"><img align="center" src="https://avatars.githubusercontent.com/u/30271530?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dominickasanga">dominickasanga</a> | <a href="https://github.com/nedieyassin"><img align="center" src="https://avatars.githubusercontent.com/u/67947969?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/nedieyassin">nedieyassin</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="274" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Lilongwe | 81 | <a href="https://github.com/zikani03"><img align="center" src="https://avatars.githubusercontent.com/u/1501387?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/zikani03">zikani03</a> | <a href="https://github.com/michsethowusu"><img align="center" src="https://avatars.githubusercontent.com/u/200200197?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/michsethowusu">michsethowusu</a> | <a href="https://github.com/melodykellys"><img align="center" src="https://avatars.githubusercontent.com/u/194480268?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/melodykellys">melodykellys</a> |
 | Blantyre | 55 | <a href="https://github.com/darlingson"><img align="center" src="https://avatars.githubusercontent.com/u/62630338?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/darlingson">darlingson</a> | <a href="https://github.com/ACT91"><img align="center" src="https://avatars.githubusercontent.com/u/123127143?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ACT91">ACT91</a> | <a href="https://github.com/Mphoola"><img align="center" src="https://avatars.githubusercontent.com/u/45689438?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Mphoola">Mphoola</a> |
@@ -306,7 +306,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="295" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/IsaacKalambo22"><img align="center" src="https://avatars.githubusercontent.com/u/95420213?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/IsaacKalambo22">IsaacKalambo22</a><br><sub>365+ days</sub> | <a href="https://github.com/Valent-p"><img align="center" src="https://avatars.githubusercontent.com/u/206994758?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Valent-p">Valent-p</a><br><sub>295 days</sub> | <a href="https://github.com/melodykellys"><img align="center" src="https://avatars.githubusercontent.com/u/194480268?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/melodykellys">melodykellys</a><br><sub>52 days</sub> |
 | **Rising fastest** | <a href="https://github.com/Takondwa-tebac"><img align="center" src="https://avatars.githubusercontent.com/u/52909456?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Takondwa-tebac">Takondwa-tebac</a><br><sub>+212%</sub> | <a href="https://github.com/yambanso"><img align="center" src="https://avatars.githubusercontent.com/u/48060844?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/yambanso">yambanso</a><br><sub>+122%</sub> | <a href="https://github.com/uniquedj95"><img align="center" src="https://avatars.githubusercontent.com/u/20181125?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/uniquedj95">uniquedj95</a><br><sub>+102%</sub> |

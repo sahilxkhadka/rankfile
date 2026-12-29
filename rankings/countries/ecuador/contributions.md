@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/wachin"><img src="https://avatars.githubusercontent.com/u/8564259?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/wachin">wachin</a></b><br><sub>Washington&nbsp;Indacochea&nbsp;D…</sub><br><br><b>3,314</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/wachin/wps-office-all-mui-win-language">wps-office-all-mu…</a> ★ 80</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/statick88"><img src="https://avatars.githubusercontent.com/u/4395506?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/statick88">statick88</a></b><br><sub>Diego&nbsp;Medardo&nbsp;Saavedra…</sub> | **3,114** | 570 | <a href="https://github.com/statick88/TiendaVirtual">TiendaVirtual</a><br><sub>★ 3</sub> | <sub>Loja</sub> |
 | 5 | <a href="https://github.com/mikehardy"><img src="https://avatars.githubusercontent.com/u/782704?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mikehardy">mikehardy</a></b><br><sub>Mike&nbsp;Hardy</sub> | **2,677** | 1,732 | <a href="https://github.com/mikehardy/jetifier">jetifier</a><br><sub>★ 791</sub> | Independent Developer<br><sub>Cuenca</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/duzhi5368"><img src="https://avatars.githubusercontent.com/u/4105816?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/duzhi5368">duzhi5368</a></b><br><sub>Frankie</sub> | **341** | 155 | <a href="https://github.com/duzhi5368/AwesomeAllInOne">AwesomeAllInOne</a><br><sub>★ 152</sub> | Electronic Arts |
 | 52 | <a href="https://github.com/anthonymanotoa"><img src="https://avatars.githubusercontent.com/u/76223962?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/anthonymanotoa">anthonymanotoa</a></b><br><sub>Anthony&nbsp;Ismael&nbsp;Manotoa…</sub> | **334** | 12,015 | <a href="https://github.com/anthonymanotoa/telegrambot-btc">telegrambot-btc</a><br><sub>★ 19</sub> | <a href="https://github.com/Trafilea">Trafilea</a> |

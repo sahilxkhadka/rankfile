@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/camilocbarrera"><img src="https://avatars.githubusercontent.com/u/85809276?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/camilocbarrera">camilocbarrera</a></b><br><sub>Cris</sub><br><br><b>5,298</b><br><sub>public contributions</sub><br><br><sub>Peru</sub><br><sub><a href="https://github.com/camilocbarrera/git2026">git2026</a> ★ 67</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/hulkike"><img src="https://avatars.githubusercontent.com/u/1154819?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hulkike">hulkike</a></b><br><sub>Hernando&nbsp;Enrique&nbsp;Moreno…</sub> | **4,157** | 646 | <a href="https://github.com/hulkike/3311941-ceet">3311941-ceet</a><br><sub>★ 1</sub> |  |
 | 5 | <a href="https://github.com/dfbustosus"><img src="https://avatars.githubusercontent.com/u/66847915?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dfbustosus">dfbustosus</a></b><br><sub>David&nbsp;Bustos&nbsp;Usta</sub> | **4,010** | 28,381 | <a href="https://github.com/dfbustosus/AI-Evoolve">AI-Evoolve</a><br><sub>★ 51</sub> | CLX |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/SebasYe05"><img src="https://avatars.githubusercontent.com/u/139504148?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SebasYe05">SebasYe05</a></b><br><sub>Sebastian&nbsp;Sotomayor</sub> | **515** | 270 | <a href="https://github.com/SebasYe05/backend-photobogota">backend-photobogo…</a><br><sub>★ 3</sub> |  |
 | 52 | <a href="https://github.com/arendondiosa"><img src="https://avatars.githubusercontent.com/u/14989202?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/arendondiosa">arendondiosa</a></b><br><sub>Alejandro&nbsp;E.&nbsp;Rendon</sub> | **513** | 3,334 | <a href="https://github.com/arendondiosa/react-cero-a-experto">react-cero-a-expe…</a><br><sub>★ 3</sub> | <a href="https://github.com/GenLogs">GenLogs</a> |

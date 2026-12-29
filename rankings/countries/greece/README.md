@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/XhmikosR"><img src="https://avatars.githubusercontent.com/u/349621?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/XhmikosR">XhmikosR</a></b><br><sub>&nbsp;</sub><br><br><b>889</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/XhmikosR/notepad2-mod">notepad2-mod</a> ★ 1.5k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/sdroege"><img src="https://avatars.githubusercontent.com/u/301846?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sdroege">sdroege</a></b><br><sub>Sebastian&nbsp;Dröge</sub> | **864** | 3,877 | <a href="https://github.com/sdroege/gstreamer-rs">gstreamer-rs</a><br><sub>★ 598</sub> | Centricular Ltd &#64;centri…<br><sub>Thessaloniki</sub> |
 | 5 | <a href="https://github.com/ggozad"><img src="https://avatars.githubusercontent.com/u/183103?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ggozad">ggozad</a></b><br><sub>Yiorgis&nbsp;Gozadinos</sub> | **853** | 3,802 | <a href="https://github.com/ggozad/oterm">oterm</a><br><sub>★ 2.5k</sub> | haiku<br><sub>Athens</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/proditis"><img src="https://avatars.githubusercontent.com/u/4373752?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/proditis">proditis</a></b><br><sub>Pantelis&nbsp;Roditis</sub> | **682** | 894 | <a href="https://github.com/proditis/bugbounty-cicd">bugbounty-cicd</a><br><sub>★ 29</sub> | <a href="https://github.com/echothrust">echothrust</a> |
 | 52 | <a href="https://github.com/kataras"><img src="https://avatars.githubusercontent.com/u/22900943?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kataras">kataras</a></b><br><sub>Gerasimos&nbsp;&#40;Makis&#41;&nbsp;Marop…</sub> | **680** | 272 | <a href="https://github.com/kataras/iris">iris</a><br><sub>★ 26k</sub> | &#64;EndoMedical &#64;golang &#64;i… |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/xtonousou"><img src="https://avatars.githubusercontent.com/u/9947828?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/xtonousou">xtonousou</a></b><br><sub>Sotirios&nbsp;Roussis</sub> | **532** | 829 | <a href="https://github.com/xtonousou/xfce4-genmon-scripts">xfce4-genmon-scri…</a><br><sub>★ 191</sub> | &#64;Synapsecom &#64;xtermium<br><sub>Athens</sub> |
 | 102 | <a href="https://github.com/angelhof"><img src="https://avatars.githubusercontent.com/u/12186758?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/angelhof">angelhof</a></b><br><sub>Konstantinos&nbsp;Kallas</sub> | **528** | 242 | <a href="https://github.com/angelhof/flumina">flumina</a><br><sub>★ 17</sub> | UCLA Computer Science<br><sub>Los Angeles</sub> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="281" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Athens | 112 | <a href="https://github.com/ggozad"><img align="center" src="https://avatars.githubusercontent.com/u/183103?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ggozad">ggozad</a> | <a href="https://github.com/geoand"><img align="center" src="https://avatars.githubusercontent.com/u/4374975?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/geoand">geoand</a> | <a href="https://github.com/kostis-codefresh"><img align="center" src="https://avatars.githubusercontent.com/u/39800303?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kostis-codefresh">kostis-codefresh</a> |
 | Thessaloniki | 21 | <a href="https://github.com/gakonst"><img align="center" src="https://avatars.githubusercontent.com/u/17802178?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/gakonst">gakonst</a> | <a href="https://github.com/sdroege"><img align="center" src="https://avatars.githubusercontent.com/u/301846?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sdroege">sdroege</a> | <a href="https://github.com/skorokithakis"><img align="center" src="https://avatars.githubusercontent.com/u/23648?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/skorokithakis">skorokithakis</a> |
@@ -306,7 +306,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="317" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/epappas"><img align="center" src="https://avatars.githubusercontent.com/u/434149?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/epappas">epappas</a><br><sub>260 days</sub> | <a href="https://github.com/gakonst"><img align="center" src="https://avatars.githubusercontent.com/u/17802178?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/gakonst">gakonst</a><br><sub>149 days</sub> | <a href="https://github.com/chatziko"><img align="center" src="https://avatars.githubusercontent.com/u/362089?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/chatziko">chatziko</a><br><sub>134 days</sub> |
 | **Rising fastest** | <a href="https://github.com/georgesimos"><img align="center" src="https://avatars.githubusercontent.com/u/20260392?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/georgesimos">georgesimos</a><br><sub>+547%</sub> | <a href="https://github.com/fevangelou"><img align="center" src="https://avatars.githubusercontent.com/u/1301787?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/fevangelou">fevangelou</a><br><sub>+485%</sub> | <a href="https://github.com/acidvegas"><img align="center" src="https://avatars.githubusercontent.com/u/14335118?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/acidvegas">acidvegas</a><br><sub>+473%</sub> |

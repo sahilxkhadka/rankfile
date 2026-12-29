@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/FindMalek"><img src="https://avatars.githubusercontent.com/u/74460583?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/FindMalek">FindMalek</a></b><br><sub>Malek&nbsp;Gara-Hellal</sub><br><br><b>6,564</b><br><sub>public contributions</sub><br><br><sub><a href="https://github.com/Jobflow-io">Jobflow-io</a></sub><br><sub><a href="https://github.com/FindMalek/Syncify">Syncify</a> ★ 31</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/thevpc"><img src="https://avatars.githubusercontent.com/u/10106809?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/thevpc">thevpc</a></b> | **6,245** | 5,540 | <a href="https://github.com/thevpc/nuts">nuts</a><br><sub>★ 162</sub> | Core Techs Solutions |
 | 5 | <a href="https://github.com/omarbounawarapy"><img src="https://avatars.githubusercontent.com/u/288121441?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/omarbounawarapy">omarbounawarapy</a></b><br><sub>Omar&nbsp;Bounawara</sub> | **5,365** | 568 | <a href="https://github.com/omarbounawarapy/CrawlViz">CrawlViz</a><br><sub>★ 14</sub> |  |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/jaafar-harabi"><img src="https://avatars.githubusercontent.com/u/112388036?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jaafar-harabi">jaafar-harabi</a></b><br><sub>Jaafar&nbsp;Harabi</sub> | **353** | 94 | <a href="https://github.com/jaafar-harabi/skills-secure-repository-supply-chain">skills-secure-rep…</a><br><sub>★ 1</sub> | Enquire AI |
 | 52 | <a href="https://github.com/koukibadr"><img src="https://avatars.githubusercontent.com/u/36043466?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/koukibadr">koukibadr</a></b><br><sub>Kouki&nbsp;Badr</sub> | **341** | 1,200 | <a href="https://github.com/koukibadr/Elegant-Notification">Elegant-Notificat…</a><br><sub>★ 52</sub> | Nventive |

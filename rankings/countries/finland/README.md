@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/hugovk"><img src="https://avatars.githubusercontent.com/u/1324225?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/hugovk">hugovk</a></b><br><sub>Hugo&nbsp;van&nbsp;Kemenade</sub><br><br><b>898</b><br><sub>points</sub><br><br><sub>Helsinki</sub><br><sub><a href="https://github.com/hugovk/em-keyboard">em-keyboard</a> ★ 335</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/dalathegreat"><img src="https://avatars.githubusercontent.com/u/26695010?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dalathegreat">dalathegreat</a></b><br><sub>Daniel&nbsp;Öster</sub> | **894** | 2,534 | <a href="https://github.com/dalathegreat/Battery-Emulator">Battery-Emulator</a><br><sub>★ 3.1k</sub> | Dala's EV Repair<br><sub>Vaasa</sub> |
 | 5 | <a href="https://github.com/kijai"><img src="https://avatars.githubusercontent.com/u/40791699?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kijai">kijai</a></b><br><sub>Jukka&nbsp;Seppänen</sub> | **871** | 1,260 | <a href="https://github.com/kijai/ComfyUI-WanVideoWrapper">ComfyUI-WanVideoW…</a><br><sub>★ 6.9k</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/zmofei"><img src="https://avatars.githubusercontent.com/u/3351337?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/zmofei">zmofei</a></b><br><sub>Mofei&nbsp;Zhu</sub> | **733** | 637 | <a href="https://github.com/zmofei/coronavirus-2019-demo">coronavirus-2019-…</a><br><sub>★ 37</sub> | <a href="https://github.com/mapbox">mapbox</a> |
 | 52 | <a href="https://github.com/Jakousa"><img src="https://avatars.githubusercontent.com/u/6400208?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Jakousa">Jakousa</a></b><br><sub>Jami&nbsp;Kousa</sub> | **730** | 643 | <a href="https://github.com/Jakousa/pannugit">pannugit</a><br><sub>★ 2</sub> | &#64;Unity-Technologies and… |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Gekkio"><img src="https://avatars.githubusercontent.com/u/94033?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Gekkio">Gekkio</a></b><br><sub>Joonas&nbsp;Javanainen</sub> | **595** | 93 | <a href="https://github.com/Gekkio/mooneye-gb">mooneye-gb</a><br><sub>★ 969</sub> | Merulogic Oy<br><sub>Espoo</sub> |
 | 102 | <a href="https://github.com/Mikaela"><img src="https://avatars.githubusercontent.com/u/831184?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Mikaela">Mikaela</a></b><br><sub>Aminda&nbsp;Suomalainen&nbsp;⚧</sub> | **595** | 664 | <a href="https://github.com/Mikaela/shell-things">shell-things</a><br><sub>★ 27</sub> | <sub>Helsinki</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="239" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>18%</sub> | 44 | <a href="https://github.com/hugovk"><img align="center" src="https://avatars.githubusercontent.com/u/1324225?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hugovk">hugovk</a> | <a href="https://github.com/kijai"><img align="center" src="https://avatars.githubusercontent.com/u/40791699?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kijai">kijai</a> | <a href="https://github.com/scop"><img align="center" src="https://avatars.githubusercontent.com/u/109152?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/scop">scop</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>17%</sub> | 41 | <a href="https://github.com/bebraw"><img align="center" src="https://avatars.githubusercontent.com/u/166921?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/bebraw">bebraw</a> | <a href="https://github.com/eemeli"><img align="center" src="https://avatars.githubusercontent.com/u/617000?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/eemeli">eemeli</a> | <a href="https://github.com/staltz"><img align="center" src="https://avatars.githubusercontent.com/u/90512?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/staltz">staltz</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="317" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Helsinki | 97 | <a href="https://github.com/hugovk"><img align="center" src="https://avatars.githubusercontent.com/u/1324225?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hugovk">hugovk</a> | <a href="https://github.com/skx"><img align="center" src="https://avatars.githubusercontent.com/u/735291?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/skx">skx</a> | <a href="https://github.com/jussisaurio"><img align="center" src="https://avatars.githubusercontent.com/u/22619982?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jussisaurio">jussisaurio</a> |
 | Espoo | 20 | <a href="https://github.com/lhotari"><img align="center" src="https://avatars.githubusercontent.com/u/66864?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/lhotari">lhotari</a> | <a href="https://github.com/osdnk"><img align="center" src="https://avatars.githubusercontent.com/u/25709300?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/osdnk">osdnk</a> | <a href="https://github.com/HollowMan6"><img align="center" src="https://avatars.githubusercontent.com/u/43995067?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/HollowMan6">HollowMan6</a> |
@@ -308,7 +308,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="386" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/rollecode"><img align="center" src="https://avatars.githubusercontent.com/u/1534150?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rollecode">rollecode</a><br><sub>365+ days</sub> | <a href="https://github.com/tarlepp"><img align="center" src="https://avatars.githubusercontent.com/u/595561?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/tarlepp">tarlepp</a><br><sub>190 days</sub> | <a href="https://github.com/olegp"><img align="center" src="https://avatars.githubusercontent.com/u/141192?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/olegp">olegp</a><br><sub>151 days</sub> |
 | **Rising fastest** | <a href="https://github.com/zululima"><img align="center" src="https://avatars.githubusercontent.com/u/31825085?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/zululima">zululima</a><br><sub>+553%</sub> | <a href="https://github.com/lewtds"><img align="center" src="https://avatars.githubusercontent.com/u/1055960?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/lewtds">lewtds</a><br><sub>+314%</sub> | <a href="https://github.com/dherault"><img align="center" src="https://avatars.githubusercontent.com/u/4154003?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dherault">dherault</a><br><sub>+261%</sub> |

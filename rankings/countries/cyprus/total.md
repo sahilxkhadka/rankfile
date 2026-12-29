@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Anber"><img src="https://avatars.githubusercontent.com/u/148258?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Anber">Anber</a></b><br><sub>Anton&nbsp;Evzhakov</sub><br><br><b>28,106</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/Anber/django-schedule-field">django-schedule-f…</a> ★ 5</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Surzhikov"><img src="https://avatars.githubusercontent.com/u/7311895?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Surzhikov">Surzhikov</a></b><br><sub>Andrey&nbsp;Surzhikov</sub> | **22,677** | 74 | <a href="https://github.com/Surzhikov/Telegram-Site-Helper-2.0">Telegram-Site-Hel…</a><br><sub>★ 307</sub> | HonestWriter |
 | 5 | <a href="https://github.com/ei-grad"><img src="https://avatars.githubusercontent.com/u/78607?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ei-grad">ei-grad</a></b><br><sub>Andrew&nbsp;Grigorev</sub> | **22,557** | 1,260 | <a href="https://github.com/ei-grad/flask-shell-ipython">flask-shell-ipyth…</a><br><sub>★ 194</sub> | FaceApp<br><sub>Limassol</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/skypher"><img src="https://avatars.githubusercontent.com/u/20184?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/skypher">skypher</a></b><br><sub>LP</sub> | **3,369** | 3,369 | <a href="https://github.com/skypher/weblocks">weblocks</a><br><sub>★ 105</sub> |  |
 | 52 | <a href="https://github.com/sakno"><img src="https://avatars.githubusercontent.com/u/1043452?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sakno">sakno</a></b><br><sub>Roman&nbsp;Sakno</sub> | **3,289** | 3,199 | <a href="https://github.com/sakno/asyncscript">asyncscript</a><br><sub>★ 7</sub> | Kurrent.io<br><sub>Nicosia</sub> |

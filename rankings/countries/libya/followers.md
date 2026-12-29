@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/absholi7ly"><img src="https://avatars.githubusercontent.com/u/72062217?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/absholi7ly">absholi7ly</a></b><br><sub>Abdualhadi&nbsp;khalifa</sub><br><br><b>135</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/absholi7ly/POC-CVE-2025-24813">POC-CVE-2025-24813</a> ★ 195</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/badriyahaddad"><img src="https://avatars.githubusercontent.com/u/92321855?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/badriyahaddad">badriyahaddad</a></b><br><sub>Badriya&nbsp;Haddad</sub> | **127** | 482 | <a href="https://github.com/badriyahaddad/badriyahaddad1">badriyahaddad1</a><br><sub>★ 3</sub> | <sub>Benghazi</sub> |
 | 5 | <a href="https://github.com/MohamedFarag6"><img src="https://avatars.githubusercontent.com/u/176765276?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MohamedFarag6">MohamedFarag6</a></b><br><sub>Mohamed&nbsp;Farag</sub> | **120** | 412 | <a href="https://github.com/MohamedFarag6/my-shop-nextjs">my-shop-nextjs</a><br><sub>★ 2</sub> | <sub>Benghazi</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/SofianSaleh"><img src="https://avatars.githubusercontent.com/u/56444632?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SofianSaleh">SofianSaleh</a></b><br><sub>Sofian&nbsp;Saleh</sub> | **34** | 488 | <a href="https://github.com/SofianSaleh/sofian-portfolio">sofian-portfolio</a><br><sub>★ 1</sub> | <sub>Gharyan</sub> |
 | 52 | <a href="https://github.com/lKryml"><img src="https://avatars.githubusercontent.com/u/103531991?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lKryml">lKryml</a></b><br><sub>Krym</sub> | **34** | 280 |  | Freelancer |

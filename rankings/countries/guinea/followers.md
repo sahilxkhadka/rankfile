@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/evanxg852000"><img src="https://avatars.githubusercontent.com/u/468277?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/evanxg852000">evanxg852000</a></b><br><sub>Evance&nbsp;Soumaoro</sub><br><br><b>86</b><br><sub>followers</sub><br><br><sub>Evansofts</sub><br><sub><a href="https://github.com/evanxg852000/simpledb-go">simpledb-go</a> ★ 22</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/hadpro24"><img src="https://avatars.githubusercontent.com/u/36333565?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hadpro24">hadpro24</a></b><br><sub>Harouna&nbsp;Diallo</sub> | **75** | 616 | <a href="https://github.com/hadpro24/django-forms-fieldset">django-forms-fiel…</a><br><sub>★ 12</sub> | Software Engineer<br><sub>Guinée</sub> |
 | 5 | <a href="https://github.com/aradradev"><img src="https://avatars.githubusercontent.com/u/67812267?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/aradradev">aradradev</a></b><br><sub>Abdourahmane&nbsp;Jalloh</sub> | **66** | 177 | <a href="https://github.com/aradradev/abdulsportfolio">abdulsportfolio</a><br><sub>★ 8</sub> | Full-Stack Developer<br><sub>Conakry</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ibdems"><img src="https://avatars.githubusercontent.com/u/142596630?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ibdems">ibdems</a></b><br><sub>Ibrahima&nbsp;Diallo</sub> | **4** | 80 |  | Nimba Solution<br><sub>Guinée Conakry</sub> |
 | 52 | <a href="https://github.com/sbskalan"><img src="https://avatars.githubusercontent.com/u/13420269?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sbskalan">sbskalan</a></b><br><sub>Sally&nbsp;Bilaly&nbsp;Sow</sub> | **4** | 35 | <a href="https://github.com/sbskalan/devoir">devoir</a><br><sub>★ 1</sub> | BIL ACADEMY<br><sub>Guinée-Conakry</sub> |

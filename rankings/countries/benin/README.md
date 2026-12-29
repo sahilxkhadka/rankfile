@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/7Bhil"><img src="https://avatars.githubusercontent.com/u/187159523?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/7Bhil">7Bhil</a></b><br><sub>Bhilal.&nbsp;Chitou</sub><br><br><b>742</b><br><sub>points</sub><br><br><sub>Porto-Novo</sub><br><sub><a href="https://github.com/7Bhil/killerprocess">killerprocess</a> ★ 7</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/1i0ne1"><img src="https://avatars.githubusercontent.com/u/71542962?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/1i0ne1">1i0ne1</a></b><br><sub>Lionel&nbsp;SISSO</sub> | **735** | 1,472 | <a href="https://github.com/1i0ne1/1i0ne1">1i0ne1</a><br><sub>★ 12</sub> | NSIA ASSURANCE BENIN<br><sub>Cotonou</sub> |
 | 5 | <a href="https://github.com/yamdev07"><img src="https://avatars.githubusercontent.com/u/155230968?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yamdev07">yamdev07</a></b><br><sub>Yoann&nbsp;yamd</sub> | **723** | 1,660 | <a href="https://github.com/yamdev07/Customer_Mg">Customer&#95;Mg</a><br><sub>★ 18</sub> | <sub>Cotonou</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/nazifbara"><img src="https://avatars.githubusercontent.com/u/57366738?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/nazifbara">nazifbara</a></b><br><sub>Nazif&nbsp;Barassounon</sub> | **474** | 592 | <a href="https://github.com/nazifbara/repos-timeline">repos-timeline</a><br><sub>★ 75</sub> |  |
 | 52 | <a href="https://github.com/Charlot-DEDJINOU"><img src="https://avatars.githubusercontent.com/u/110141632?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Charlot-DEDJINOU">Charlot-DEDJINOU</a></b><br><sub>Charlot&nbsp;DEDJINOU</sub> | **473** | 142 | <a href="https://github.com/Charlot-DEDJINOU/Stock-Master">Stock-Master</a><br><sub>★ 6</sub> | <sub>Abomey-Calavi</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/baba-mandef"><img src="https://avatars.githubusercontent.com/u/50630643?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/baba-mandef">baba-mandef</a></b><br><sub>Abiodoun&nbsp;Paraïso</sub> | **320** | 84 | <a href="https://github.com/baba-mandef/air-codes">air-codes</a><br><sub>★ 4</sub> | <a href="https://github.com/Rezolusoft">Rezolusoft</a><br><sub>Adjarra</sub> |
 | 102 | <a href="https://github.com/Owedjangdev"><img src="https://avatars.githubusercontent.com/u/175989158?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Owedjangdev">Owedjangdev</a></b><br><sub>Epiphane&nbsp;Houehanou</sub> | **319** | 151 | <a href="https://github.com/Owedjangdev/todoln">todoln</a><br><sub>★ 2</sub> |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>19%</sub> | 45 | <a href="https://github.com/devalade"><img align="center" src="https://avatars.githubusercontent.com/u/74435372?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/devalade">devalade</a> | <a href="https://github.com/wilfriedago"><img align="center" src="https://avatars.githubusercontent.com/u/68906789?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/wilfriedago">wilfriedago</a> | <a href="https://github.com/tcisse"><img align="center" src="https://avatars.githubusercontent.com/u/97899569?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/tcisse">tcisse</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>17%</sub> | 41 | <a href="https://github.com/Tednoob17"><img align="center" src="https://avatars.githubusercontent.com/u/93818186?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Tednoob17">Tednoob17</a> | <a href="https://github.com/octavebahoun"><img align="center" src="https://avatars.githubusercontent.com/u/204796358?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/octavebahoun">octavebahoun</a> | <a href="https://github.com/Marcellin752"><img align="center" src="https://avatars.githubusercontent.com/u/234269276?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Marcellin752">Marcellin752</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="212" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Cotonou | 141 | <a href="https://github.com/koladev32"><img align="center" src="https://avatars.githubusercontent.com/u/32314456?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/koladev32">koladev32</a> | <a href="https://github.com/Ronaldo-F-dev"><img align="center" src="https://avatars.githubusercontent.com/u/92430393?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Ronaldo-F-dev">Ronaldo-F-dev</a> | <a href="https://github.com/1i0ne1"><img align="center" src="https://avatars.githubusercontent.com/u/71542962?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/1i0ne1">1i0ne1</a> |
 | Abomey | 29 | <a href="https://github.com/Godwin-AKAKPO"><img align="center" src="https://avatars.githubusercontent.com/u/170632541?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Godwin-AKAKPO">Godwin-AKAKPO</a> | <a href="https://github.com/thekiller-dev"><img align="center" src="https://avatars.githubusercontent.com/u/213607740?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/thekiller-dev">thekiller-dev</a> | <a href="https://github.com/Ferdinaelectro1"><img align="center" src="https://avatars.githubusercontent.com/u/173790937?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Ferdinaelectro1">Ferdinaelectro1</a> |
@@ -305,7 +305,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="286" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/Ronaldo-F-dev"><img align="center" src="https://avatars.githubusercontent.com/u/92430393?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Ronaldo-F-dev">Ronaldo-F-dev</a><br><sub>182 days</sub> | <a href="https://github.com/tcisse"><img align="center" src="https://avatars.githubusercontent.com/u/97899569?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/tcisse">tcisse</a><br><sub>121 days</sub> | <a href="https://github.com/koladev32"><img align="center" src="https://avatars.githubusercontent.com/u/32314456?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/koladev32">koladev32</a><br><sub>90 days</sub> |
 | **Rising fastest** | <a href="https://github.com/Iso-Doss"><img align="center" src="https://avatars.githubusercontent.com/u/21062528?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Iso-Doss">Iso-Doss</a><br><sub>+373%</sub> | <a href="https://github.com/Amen-pixel"><img align="center" src="https://avatars.githubusercontent.com/u/290152884?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Amen-pixel">Amen-pixel</a><br><sub>+245%</sub> | <a href="https://github.com/ChafikHadjAbdouRazack"><img align="center" src="https://avatars.githubusercontent.com/u/24951221?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ChafikHadjAbdouRazack">ChafikHadjAbdouRazack</a><br><sub>+239%</sub> |

@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/emiliano-go"><img src="https://avatars.githubusercontent.com/u/104856039?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/emiliano-go">emiliano-go</a></b><br><sub>Emiliano&nbsp;G.O.</sub><br><br><b>11,813</b><br><sub>public contributions</sub><br><br><sub>Eclipse Labs · Montevideo</sub><br><sub><a href="https://github.com/emiliano-go/trustsight">trustsight</a> ★ 58</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/daedalus"><img src="https://avatars.githubusercontent.com/u/115175?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/daedalus">daedalus</a></b><br><sub>Darío&nbsp;Clavijo</sub> | **8,584** | 104 | <a href="https://github.com/daedalus/carhacking">carhacking</a><br><sub>★ 126</sub> | <sub>Montevideo</sub> |
 | 5 | <a href="https://github.com/dcadenas"><img src="https://avatars.githubusercontent.com/u/18184?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dcadenas">dcadenas</a></b><br><sub>Daniel&nbsp;Cadenas</sub> | **6,864** | 15,163 | <a href="https://github.com/dcadenas/rubydeps">rubydeps</a><br><sub>★ 146</sub> | <sub>Montevideo</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/mirland"><img src="https://avatars.githubusercontent.com/u/8472881?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mirland">mirland</a></b><br><sub>Matías&nbsp;Irland</sub> | **539** | 4,553 | <a href="https://github.com/mirland/rrpaa">rrpaa</a><br><sub>★ 6</sub> | <a href="https://github.com/xmartlabs">xmartlabs</a> |
 | 52 | <a href="https://github.com/enmanuel52"><img src="https://avatars.githubusercontent.com/u/102194318?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/enmanuel52">enmanuel52</a></b><br><sub>Enmanuel&nbsp;Delgado</sub> | **538** | 0 | <a href="https://github.com/enmanuel52/Path-Power">Path-Power</a><br><sub>★ 109</sub> | <sub>Montevideo</sub> |

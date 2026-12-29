@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/jameswol-ai"><img src="https://avatars.githubusercontent.com/u/207107002?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/jameswol-ai">jameswol-ai</a></b><br><sub>James&nbsp;Wol</sub><br><br><b>5,210</b><br><sub>contributions</sub><br><br><sub>Creative Studios · Juba</sub><br><sub><a href="https://github.com/jameswol-ai/cityscout">cityscout</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/riek27"><img src="https://avatars.githubusercontent.com/u/206612708?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/riek27">riek27</a></b><br><sub>Riek&nbsp;Gatluak&nbsp;Geka&nbsp;Reat</sub> | **2,212** | 2,212 | <a href="https://github.com/riek27/ADB-Constructions">ADB-Constructions</a><br><sub>★ 1</sub> | <sub>Juba</sub> |
 | 5 | <a href="https://github.com/puoch1of1"><img src="https://avatars.githubusercontent.com/u/136756243?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/puoch1of1">puoch1of1</a></b><br><sub>Puoch&nbsp;Mabor&nbsp;Makuei</sub> | **985** | 561 | <a href="https://github.com/puoch1of1/software-construction-Git-and-Github-Audit-">software-construc…</a><br><sub>★ 4</sub> |  |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/De-greenBird"><img src="https://avatars.githubusercontent.com/u/184330407?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/De-greenBird">De-greenBird</a></b><br><sub>Emmanuel&nbsp;khamis&nbsp;Victor…</sub> | **29** | 29 |  | University of Juba<br><sub>Juba</sub> |
 | 52 | <a href="https://github.com/healthfocus-hub"><img src="https://avatars.githubusercontent.com/u/359305268?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/healthfocus-hub">healthfocus-hub</a></b><br><sub>Emmanuel</sub> | **28** | 28 |  | Health Focus Internatio…<br><sub>Juba</sub> |

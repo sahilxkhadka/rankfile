@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/sudoping01"><img src="https://avatars.githubusercontent.com/u/84201601?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/sudoping01">sudoping01</a></b><br><sub>sed</sub><br><br><b>707</b><br><sub>points</sub><br><br><sub>Bamako</sub><br><sub><a href="https://github.com/sudoping01/aws-kvs-webrtc-stream-dockerised">aws-kvs-webrtc-st…</a> ★ 10</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/MFOF7310"><img src="https://avatars.githubusercontent.com/u/177466279?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MFOF7310">MFOF7310</a></b><br><sub>MFOFANA</sub> | **628** | 4,734 | <a href="https://github.com/MFOF7310/archon-bot">archon-bot</a><br><sub>★ 7</sub> | <sub>Bamako</sub> |
 | 5 | <a href="https://github.com/Abbv75"><img src="https://avatars.githubusercontent.com/u/69138625?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Abbv75">Abbv75</a></b><br><sub>Younouss&nbsp;Boré</sub> | **627** | 439 | <a href="https://github.com/Abbv75/younouss">younouss</a><br><sub>★ 4</sub> | HorizonFuture<br><sub>Bamako</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/macktb"><img src="https://avatars.githubusercontent.com/u/42482243?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/macktb">macktb</a></b><br><sub>Mamadou&nbsp;Makadji&nbsp;DIARRA</sub> | **300** | 6 | <a href="https://github.com/macktb/customer-feedback-service">customer-feedback…</a><br><sub>★ 1</sub> | <a href="https://github.com/CAISFF">CAISFF</a> |
 | 52 | <a href="https://github.com/Abdoul03"><img src="https://avatars.githubusercontent.com/u/101934271?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Abdoul03">Abdoul03</a></b><br><sub>Abdoul&nbsp;Ibrahima&nbsp;Samaké</sub> | **299** | 177 | <a href="https://github.com/Abdoul03/Food_mobil_app">Food&#95;mobil&#95;app</a><br><sub>★ 1</sub> | <sub>Bamako</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/mohdiop"><img src="https://avatars.githubusercontent.com/u/122661826?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mohdiop">mohdiop</a></b><br><sub>Mohamed&nbsp;Diop</sub> | **150** | 31 | <a href="https://github.com/mohdiop/finkup-rest-api">finkup-rest-api</a><br><sub>★ 4</sub> | Irrex Consulting |
 | 102 | <a href="https://github.com/hashtag91"><img src="https://avatars.githubusercontent.com/u/29471909?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hashtag91">hashtag91</a></b><br><sub>Yacouba&nbsp;Camara</sub> | **147** | 28 | <a href="https://github.com/hashtag91/csv_reader">csv&#95;reader</a><br><sub>★ 1</sub> | <sub>Bamako</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="121" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>17%</sub> | 37 | <a href="https://github.com/MFOF7310"><img align="center" src="https://avatars.githubusercontent.com/u/177466279?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MFOF7310">MFOF7310</a> | <a href="https://github.com/THIOYE97"><img align="center" src="https://avatars.githubusercontent.com/u/140411803?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/THIOYE97">THIOYE97</a> | <a href="https://github.com/Alhoussen"><img align="center" src="https://avatars.githubusercontent.com/u/95430554?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Alhoussen">Alhoussen</a> |
 | <img src="../../art/languages/html.svg" width="12" height="12" alt="">&nbsp;HTML&nbsp;<sub>15%</sub> | 33 | <a href="https://github.com/mkantem"><img align="center" src="https://avatars.githubusercontent.com/u/17012616?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mkantem">mkantem</a> | <a href="https://github.com/Tomota113"><img align="center" src="https://avatars.githubusercontent.com/u/189792901?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Tomota113">Tomota113</a> | <a href="https://github.com/sanogomamadou"><img align="center" src="https://avatars.githubusercontent.com/u/155233565?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sanogomamadou">sanogomamadou</a> |
@@ -297,14 +297,14 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="319" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Bamako | 173 | <a href="https://github.com/Dioman-Keita"><img align="center" src="https://avatars.githubusercontent.com/u/179656446?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Dioman-Keita">Dioman-Keita</a> | <a href="https://github.com/rgaudin"><img align="center" src="https://avatars.githubusercontent.com/u/57929?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rgaudin">rgaudin</a> | <a href="https://github.com/sudoping01"><img align="center" src="https://avatars.githubusercontent.com/u/84201601?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sudoping01">sudoping01</a> |
 | Kati | 5 | <a href="https://github.com/diallobakary4"><img align="center" src="https://avatars.githubusercontent.com/u/13533717?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/diallobakary4">diallobakary4</a> | <a href="https://github.com/CIBDO"><img align="center" src="https://avatars.githubusercontent.com/u/126619657?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/CIBDO">CIBDO</a> | <a href="https://github.com/fatoudiallo16"><img align="center" src="https://avatars.githubusercontent.com/u/270954768?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/fatoudiallo16">fatoudiallo16</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="325" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/dione24"><img align="center" src="https://avatars.githubusercontent.com/u/10039997?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dione24">dione24</a><br><sub>102 days</sub> | <a href="https://github.com/SekouSallah"><img align="center" src="https://avatars.githubusercontent.com/u/125995875?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/SekouSallah">SekouSallah</a><br><sub>24 days</sub> | <a href="https://github.com/Tomota113"><img align="center" src="https://avatars.githubusercontent.com/u/189792901?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Tomota113">Tomota113</a><br><sub>18 days</sub> |
 | **Rising fastest** | <a href="https://github.com/Tomota113"><img align="center" src="https://avatars.githubusercontent.com/u/189792901?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Tomota113">Tomota113</a><br><sub>+315%</sub> | <a href="https://github.com/Asunoke"><img align="center" src="https://avatars.githubusercontent.com/u/178122410?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Asunoke">Asunoke</a><br><sub>+288%</sub> | <a href="https://github.com/ibrahimasamake"><img align="center" src="https://avatars.githubusercontent.com/u/115491419?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ibrahimasamake">ibrahimasamake</a><br><sub>+271%</sub> |

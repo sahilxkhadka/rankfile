@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/HelgeSverre"><img src="https://avatars.githubusercontent.com/u/1089652?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/HelgeSverre">HelgeSverre</a></b><br><sub>Helge&nbsp;Sverre</sub><br><br><b>25,479</b><br><sub>public contributions</sub><br><br><sub>Crescat AS · Bergen</sub><br><sub><a href="https://github.com/HelgeSverre/ollama-gui">ollama-gui</a> ★ 1.3k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Starefossen"><img src="https://avatars.githubusercontent.com/u/968267?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Starefossen">Starefossen</a></b><br><sub>Hans&nbsp;Kristian&nbsp;Flaatten</sub> | **16,444** | 14,031 | <a href="https://github.com/Starefossen/docker-github-pages">docker-github-pag…</a><br><sub>★ 198</sub> | &#64;nais &#64;navikt |
 | 5 | <a href="https://github.com/eonist"><img src="https://avatars.githubusercontent.com/u/11816788?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/eonist">eonist</a></b><br><sub>André&nbsp;J</sub> | **13,060** | 17,640 | <a href="https://github.com/eonist/Element">Element</a><br><sub>★ 847</sub> |  |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/mhjensen"><img src="https://avatars.githubusercontent.com/u/2732953?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mhjensen">mhjensen</a></b><br><sub>Morten&nbsp;Hjorth-Jensen</sub> | **1,632** | 0 | <a href="https://github.com/mhjensen/Physics321">Physics321</a><br><sub>★ 38</sub> | University of Oslo<br><sub>Oslo</sub> |
 | 52 | <a href="https://github.com/LunarWatcher"><img src="https://avatars.githubusercontent.com/u/29489988?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/LunarWatcher">LunarWatcher</a></b><br><sub>Olivia&nbsp;&#40;Zoe&#41;</sub> | **1,600** | 0 | <a href="https://github.com/LunarWatcher/auto-pairs">auto-pairs</a><br><sub>★ 181</sub> |  |

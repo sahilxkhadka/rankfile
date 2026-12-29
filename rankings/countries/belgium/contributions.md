@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/dsebastien"><img src="https://avatars.githubusercontent.com/u/89887?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/dsebastien">dsebastien</a></b><br><sub>Sebastien&nbsp;Dubois</sub><br><br><b>13,120</b><br><sub>public contributions</sub><br><br><sub>DeveloPassion</sub><br><sub><a href="https://github.com/dsebastien/obsidian-life-tracker-base-view">obsidian-life-tra…</a> ★ 247</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/maleadt"><img src="https://avatars.githubusercontent.com/u/383068?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/maleadt">maleadt</a></b><br><sub>Tim&nbsp;Besard</sub> | **12,382** | 1,913 | <a href="https://github.com/maleadt/juliacon21-gpu_workshop">juliacon21-gpu&#95;wo…</a><br><sub>★ 183</sub> | <a href="https://github.com/JuliaComputing">JuliaComputing</a> |
 | 5 | <a href="https://github.com/freekmurze"><img src="https://avatars.githubusercontent.com/u/483853?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/freekmurze">freekmurze</a></b><br><sub>Freek&nbsp;Van&nbsp;der&nbsp;Herten</sub> | **12,093** | 15,408 | <a href="https://github.com/freekmurze/dotfiles">dotfiles</a><br><sub>★ 1k</sub> | <a href="https://github.com/spatie">spatie</a><br><sub>Antwerp</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/pietercolpaert"><img src="https://avatars.githubusercontent.com/u/347073?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/pietercolpaert">pietercolpaert</a></b><br><sub>Pieter&nbsp;Colpaert</sub> | **1,457** | 0 | <a href="https://github.com/pietercolpaert/hardf">hardf</a><br><sub>★ 38</sub> | imec - Ghent University…<br><sub>Gent</sub> |
 | 52 | <a href="https://github.com/cr0hn"><img src="https://avatars.githubusercontent.com/u/4076390?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/cr0hn">cr0hn</a></b><br><sub>Daniel&nbsp;Alfocea</sub> | **1,452** | 24,194 | <a href="https://github.com/cr0hn/dockerscan">dockerscan</a><br><sub>★ 1.7k</sub> | Daniel Alfocea |

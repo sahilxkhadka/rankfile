@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/ken0225"><img src="https://avatars.githubusercontent.com/u/61583324?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/ken0225">ken0225</a></b><br><sub>Ke"Ken"WANG</sub><br><br><b>427</b><br><sub>followers</sub><br><br><sub>Universidade Politécnic…</sub><br><sub><a href="https://github.com/ken0225/RIS-Codes-Collection">RIS-Codes-Collect…</a> ★ 1.5k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/spiritLHLS"><img src="https://avatars.githubusercontent.com/u/103393591?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/spiritLHLS">spiritLHLS</a></b><br><sub>spiritlhl</sub> | **408** | 767 | <a href="https://github.com/spiritLHLS/ecs">ecs</a><br><sub>★ 7.4k</sub> |  |
 | 5 | <a href="https://github.com/godbout"><img src="https://avatars.githubusercontent.com/u/121373?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/godbout">godbout</a></b><br><sub>G.</sub> | **225** | 724 | <a href="https://github.com/godbout/kindaVim.blahblah">kindaVim.blahblah</a><br><sub>★ 1k</sub> | <a href="https://github.com/Sleeplessmind-Ltd">Sleeplessmind-Ltd</a><br><sub>Macao</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/gustavsant"><img src="https://avatars.githubusercontent.com/u/95528216?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/gustavsant">gustavsant</a></b><br><sub>Gustavo&nbsp;Santana</sub> | **33** | 215 | <a href="https://github.com/gustavsant/go-crud">go-crud</a><br><sub>★ 1</sub> |  |
 | 52 | <a href="https://github.com/kinman0224"><img src="https://avatars.githubusercontent.com/u/22775665?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kinman0224">kinman0224</a></b><br><sub>Kinman&nbsp;Lei</sub> | **33** | 207 | <a href="https://github.com/kinman0224/PUZZLE-AE">PUZZLE-AE</a><br><sub>★ 9</sub> | Tsinghua University |

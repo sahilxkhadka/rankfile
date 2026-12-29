@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Rajivhost"><img src="https://avatars.githubusercontent.com/u/3539984?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Rajivhost">Rajivhost</a></b><br><sub>Rajiv&nbsp;Mounguengue</sub><br><br><b>92</b><br><sub>followers</sub><br><br><sub>FunctionalStack · Brazzaville</sub><br><sub><a href="https://github.com/Rajivhost/FunctionalDomainCentric">FunctionalDomainC…</a> ★ 5</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/btr-ss"><img src="https://avatars.githubusercontent.com/u/208699445?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/btr-ss">btr-ss</a></b><br><sub>Marcky&nbsp;BITORI</sub> | **74** | 331 |  | Triinfinity<br><sub>Congo Brazzaville</sub> |
 | 5 | <a href="https://github.com/josuebrunel"><img src="https://avatars.githubusercontent.com/u/1620640?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/josuebrunel">josuebrunel</a></b><br><sub>Josue&nbsp;Kouka</sub> | **69** | 684 | <a href="https://github.com/josuebrunel/yahoo-oauth">yahoo-oauth</a><br><sub>★ 66</sub> | <sub>Pointe-Noire</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/1blessoff"><img src="https://avatars.githubusercontent.com/u/200461928?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/1blessoff">1blessoff</a></b><br><sub>Christ&nbsp;Gloire&nbsp;Kouka</sub> | **6** | 207 | <a href="https://github.com/1blessoff/laughing-rotary-phone">laughing-rotary-p…</a><br><sub>★ 4</sub> | Freelance<br><sub>Pointe-noire</sub> |
 | 52 | <a href="https://github.com/THALY-NGORO"><img src="https://avatars.githubusercontent.com/u/217209953?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/THALY-NGORO">THALY-NGORO</a></b><br><sub>𝐓𝐇𝐀𝐋𝐘⚜️</sub> | **6** | 73 |  | <sub>République du Congo</sub> |

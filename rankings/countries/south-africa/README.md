@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/peterp"><img src="https://avatars.githubusercontent.com/u/44849?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/peterp">peterp</a></b><br><sub>Peter&nbsp;Pistorius</sub><br><br><b>875</b><br><sub>points</sub><br><br><sub>180 Studios</sub><br><sub><a href="https://github.com/peterp/react-native-tags">react-native-tags</a> ★ 281</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/rebelchris"><img src="https://avatars.githubusercontent.com/u/554874?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rebelchris">rebelchris</a></b><br><sub>Chris&nbsp;Bongers</sub> | **836** | 1,834 | <a href="https://github.com/rebelchris/HTML-Tailwind-Starter">HTML-Tailwind-Sta…</a><br><sub>★ 92</sub> | daily.dev<br><sub>Cape Town</sub> |
 | 5 | <a href="https://github.com/alexmojaki"><img src="https://avatars.githubusercontent.com/u/3627481?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alexmojaki">alexmojaki</a></b><br><sub>Alex&nbsp;Hall</sub> | **825** | 1,358 | <a href="https://github.com/alexmojaki/heartrate">heartrate</a><br><sub>★ 1.8k</sub> | <a href="https://github.com/pydantic">pydantic</a> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/dirkbrnd"><img src="https://avatars.githubusercontent.com/u/51947788?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dirkbrnd">dirkbrnd</a></b><br><sub>Dirk&nbsp;Brand</sub> | **652** | 279 | <a href="https://github.com/dirkbrnd/resistance_coup">resistance&#95;coup</a><br><sub>★ 2</sub> | <a href="https://github.com/volter-ai">volter-ai</a><br><sub>Stellenbosch</sub> |
 | 52 | <a href="https://github.com/AlexJuca"><img src="https://avatars.githubusercontent.com/u/5229195?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AlexJuca">AlexJuca</a></b><br><sub>Alexandre&nbsp;Antonio&nbsp;Juca</sub> | **648** | 110 | <a href="https://github.com/AlexJuca/SpectrumVisualizer">SpectrumVisualizer</a><br><sub>★ 83</sub> | Currently a Software En… |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/chemeris"><img src="https://avatars.githubusercontent.com/u/361090?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/chemeris">chemeris</a></b><br><sub>Alexander&nbsp;Chemeris</sub> | **474** | 675 | <a href="https://github.com/chemeris/msinttypes">msinttypes</a><br><sub>★ 55</sub> | Langotime<br><sub>Cape Town</sub> |
 | 102 | <a href="https://github.com/okmich"><img src="https://avatars.githubusercontent.com/u/4775672?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/okmich">okmich</a></b><br><sub>Michael&nbsp;E.</sub> | **473** | 341 | <a href="https://github.com/okmich/cca175notes">cca175notes</a><br><sub>★ 18</sub> | Okmich<br><sub>Johannesburg</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>21%</sub> | 51 | <a href="https://github.com/schalkneethling"><img align="center" src="https://avatars.githubusercontent.com/u/10350960?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/schalkneethling">schalkneethling</a> | <a href="https://github.com/peterp"><img align="center" src="https://avatars.githubusercontent.com/u/44849?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/peterp">peterp</a> | <a href="https://github.com/awinogradov"><img align="center" src="https://avatars.githubusercontent.com/u/982072?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/awinogradov">awinogradov</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>21%</sub> | 50 | <a href="https://github.com/alexmojaki"><img align="center" src="https://avatars.githubusercontent.com/u/3627481?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/alexmojaki">alexmojaki</a> | <a href="https://github.com/BioGeek"><img align="center" src="https://avatars.githubusercontent.com/u/59344?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/BioGeek">BioGeek</a> | <a href="https://github.com/rizonesoft"><img align="center" src="https://avatars.githubusercontent.com/u/8640728?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rizonesoft">rizonesoft</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="221" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Cape Town | 76 | <a href="https://github.com/mattleibow"><img align="center" src="https://avatars.githubusercontent.com/u/1096616?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mattleibow">mattleibow</a> | <a href="https://github.com/rebelchris"><img align="center" src="https://avatars.githubusercontent.com/u/554874?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rebelchris">rebelchris</a> | <a href="https://github.com/awinogradov"><img align="center" src="https://avatars.githubusercontent.com/u/982072?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/awinogradov">awinogradov</a> |
 | Johannesburg | 41 | <a href="https://github.com/roryp"><img align="center" src="https://avatars.githubusercontent.com/u/6388864?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/roryp">roryp</a> | <a href="https://github.com/govert"><img align="center" src="https://avatars.githubusercontent.com/u/414659?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/govert">govert</a> | <a href="https://github.com/Raphasha27"><img align="center" src="https://avatars.githubusercontent.com/u/220842167?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Raphasha27">Raphasha27</a> |
@@ -306,7 +306,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="333" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/limbopro"><img align="center" src="https://avatars.githubusercontent.com/u/53378607?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/limbopro">limbopro</a><br><sub>365+ days</sub> | <a href="https://github.com/sakhileln"><img align="center" src="https://avatars.githubusercontent.com/u/186979464?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sakhileln">sakhileln</a><br><sub>365+ days</sub> | <a href="https://github.com/alekcz"><img align="center" src="https://avatars.githubusercontent.com/u/11717556?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/alekcz">alekcz</a><br><sub>175 days</sub> |
 | **Rising fastest** | <a href="https://github.com/leonvanzyl"><img align="center" src="https://avatars.githubusercontent.com/u/78896180?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/leonvanzyl">leonvanzyl</a><br><sub>+339%</sub> | <a href="https://github.com/akserg"><img align="center" src="https://avatars.githubusercontent.com/u/1400409?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/akserg">akserg</a><br><sub>+131%</sub> | <a href="https://github.com/bshongwe"><img align="center" src="https://avatars.githubusercontent.com/u/126109055?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/bshongwe">bshongwe</a><br><sub>+99%</sub> |

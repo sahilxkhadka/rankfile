@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/kosalgeek"><img src="https://avatars.githubusercontent.com/u/14054607?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/kosalgeek">kosalgeek</a></b><br><sub>KosalGeek</sub><br><br><b>484</b><br><sub>followers</sub><br><br><sub>KosalGeek · Phnom Penh</sub><br><sub><a href="https://github.com/kosalgeek/PhotoUtil">PhotoUtil</a> ★ 32</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/seanghay"><img src="https://avatars.githubusercontent.com/u/15277233?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/seanghay">seanghay</a></b><br><sub>Seanghay&nbsp;Yath</sub> | **411** | 725 | <a href="https://github.com/seanghay/vector-drawable-nextjs">vector-drawable-n…</a><br><sub>★ 328</sub> | Netra Studio |
 | 5 | <a href="https://github.com/Kampotboy"><img src="https://avatars.githubusercontent.com/u/111836496?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Kampotboy">Kampotboy</a></b><br><sub>Sothach&nbsp;Ly</sub> | **394** | 89 | <a href="https://github.com/Kampotboy/Kampotboy">Kampotboy</a><br><sub>★ 1</sub> | <sub>Kampot</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/RathanakSreang"><img src="https://avatars.githubusercontent.com/u/12246079?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/RathanakSreang">RathanakSreang</a></b><br><sub>Sreang&nbsp;Rathanak</sub> | **66** | 291 | <a href="https://github.com/RathanakSreang/KhmerWordSegmentation">KhmerWordSegmenta…</a><br><sub>★ 14</sub> | <sub>Phnom Penh</sub> |
 | 52 | <a href="https://github.com/lykheang1"><img src="https://avatars.githubusercontent.com/u/38646804?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lykheang1">lykheang1</a></b><br><sub>MOEURN&nbsp;Lykheang</sub> | **64** | 192 |  | Quant researcher &#38; algo… |

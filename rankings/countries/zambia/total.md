@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/c00p75"><img src="https://avatars.githubusercontent.com/u/78291662?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/c00p75">c00p75</a></b><br><sub>George&nbsp;M'sapenda</sub><br><br><b>10,265</b><br><sub>contributions</sub><br><br><sub>Lusaka</sub><br><sub><a href="https://github.com/c00p75/Space-Travelers-Hub">Space-Travelers-H…</a> ★ 6</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/S4INT25"><img src="https://avatars.githubusercontent.com/u/77964601?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/S4INT25">S4INT25</a></b><br><sub>luckson</sub> | **7,843** | 1 | <a href="https://github.com/S4INT25/Ktor-http-api">Ktor-http-api</a><br><sub>★ 2</sub> |  |
 | 5 | <a href="https://github.com/AaronMk44"><img src="https://avatars.githubusercontent.com/u/77462566?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AaronMk44">AaronMk44</a></b><br><sub>Aaron&nbsp;Mkandawire</sub> | **6,633** | 486 | <a href="https://github.com/AaronMk44/ci4-db-backup">ci4-db-backup</a><br><sub>★ 5</sub> | Zambia Flying Doctor Se…<br><sub>Ndola</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/namz182"><img src="https://avatars.githubusercontent.com/u/142816118?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/namz182">namz182</a></b><br><sub>Mainza&nbsp;Namangani</sub> | **1,602** | 295 | <a href="https://github.com/namz182/michoplay">michoplay</a><br><sub>★ 11</sub> | <sub>Ndola</sub> |
 | 52 | <a href="https://github.com/harrybanda"><img src="https://avatars.githubusercontent.com/u/25469312?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/harrybanda">harrybanda</a></b><br><sub>Harry&nbsp;Banda</sub> | **1,530** | 46 | <a href="https://github.com/harrybanda/Rabbit-Coder">Rabbit-Coder</a><br><sub>★ 29</sub> | <sub>Lusaka</sub> |

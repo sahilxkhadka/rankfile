@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/kasparsd"><img src="https://avatars.githubusercontent.com/u/169055?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/kasparsd">kasparsd</a></b><br><sub>Kaspars&nbsp;Dambis</sub><br><br><b>835</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/kasparsd/php-7-debian">php-7-debian</a> ★ 346</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ar2rsawseen"><img src="https://avatars.githubusercontent.com/u/399992?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ar2rsawseen">ar2rsawseen</a></b><br><sub>Arturs&nbsp;Sosins</sub> | **819** | 2,611 | <a href="https://github.com/ar2rsawseen/GiderosCodingEasy">GiderosCodingEasy</a><br><sub>★ 27</sub> | <a href="https://github.com/Countly">Countly</a> |
 | 5 | <a href="https://github.com/yarlson"><img src="https://avatars.githubusercontent.com/u/751584?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yarlson">yarlson</a></b><br><sub>Yar&nbsp;Kravtsov</sub> | **799** | 2,207 | <a href="https://github.com/yarlson/lnk">lnk</a><br><sub>★ 661</sub> | <sub>Riga</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/slikts"><img src="https://avatars.githubusercontent.com/u/137872?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/slikts">slikts</a></b><br><sub>Reinis&nbsp;Ivanovs</sub> | **563** | 1,052 | <a href="https://github.com/slikts/js-equality-game">js-equality-game</a><br><sub>★ 366</sub> | <sub>Riga</sub> |
 | 52 | <a href="https://github.com/dmitrijs-balcers"><img src="https://avatars.githubusercontent.com/u/2266310?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dmitrijs-balcers">dmitrijs-balcers</a></b><br><sub>Dmitrijs&nbsp;Balcers</sub> | **559** | 69 | <a href="https://github.com/dmitrijs-balcers/parcel-transformer-ts-css-modules">parcel-transforme…</a><br><sub>★ 3</sub> | Evolution Gaming<br><sub>Riga</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/klavs"><img src="https://avatars.githubusercontent.com/u/832923?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/klavs">klavs</a></b><br><sub>Klāvs&nbsp;Priedītis</sub> | **406** | 3 | <a href="https://github.com/klavs/advanced-webpack-commons-chunk-example">advanced-webpack-…</a><br><sub>★ 2</sub> |  |
 | 102 | <a href="https://github.com/nspavlo"><img src="https://avatars.githubusercontent.com/u/5214134?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/nspavlo">nspavlo</a></b><br><sub>Jans&nbsp;Pavlovs</sub> | **401** | 15 | <a href="https://github.com/nspavlo/MaterialActivityIndicator">MaterialActivityI…</a><br><sub>★ 117</sub> |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="185" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>22%</sub> | 52 | <a href="https://github.com/kasparsd"><img align="center" src="https://avatars.githubusercontent.com/u/169055?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kasparsd">kasparsd</a> | <a href="https://github.com/Marcisbee"><img align="center" src="https://avatars.githubusercontent.com/u/16621507?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Marcisbee">Marcisbee</a> | <a href="https://github.com/mbrock"><img align="center" src="https://avatars.githubusercontent.com/u/8154?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mbrock">mbrock</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>16%</sub> | 38 | <a href="https://github.com/victory-sokolov"><img align="center" src="https://avatars.githubusercontent.com/u/11943459?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/victory-sokolov">victory-sokolov</a> | <a href="https://github.com/kamikaze"><img align="center" src="https://avatars.githubusercontent.com/u/52880?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kamikaze">kamikaze</a> | <a href="https://github.com/klejejs"><img align="center" src="https://avatars.githubusercontent.com/u/24546950?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/klejejs">klejejs</a> |
@@ -297,13 +297,13 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="394" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Riga | 140 | <a href="https://github.com/puikinsh"><img align="center" src="https://avatars.githubusercontent.com/u/3451398?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/puikinsh">puikinsh</a> | <a href="https://github.com/yarlson"><img align="center" src="https://avatars.githubusercontent.com/u/751584?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/yarlson">yarlson</a> | <a href="https://github.com/nezvers"><img align="center" src="https://avatars.githubusercontent.com/u/26794315?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/nezvers">nezvers</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="288" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/skibish"><img align="center" src="https://avatars.githubusercontent.com/u/5479211?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/skibish">skibish</a><br><sub>365+ days</sub> | <a href="https://github.com/MarkDemidovs"><img align="center" src="https://avatars.githubusercontent.com/u/171565723?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MarkDemidovs">MarkDemidovs</a><br><sub>253 days</sub> | <a href="https://github.com/k7d"><img align="center" src="https://avatars.githubusercontent.com/u/181645?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/k7d">k7d</a><br><sub>65 days</sub> |
 | **Rising fastest** | <a href="https://github.com/TheWWWorm"><img align="center" src="https://avatars.githubusercontent.com/u/24833170?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/TheWWWorm">TheWWWorm</a><br><sub>+464%</sub> | <a href="https://github.com/denis-g"><img align="center" src="https://avatars.githubusercontent.com/u/771963?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/denis-g">denis-g</a><br><sub>+326%</sub> | <a href="https://github.com/dedalik"><img align="center" src="https://avatars.githubusercontent.com/u/5513495?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dedalik">dedalik</a><br><sub>+299%</sub> |

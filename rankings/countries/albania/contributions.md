@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/alekslime"><img src="https://avatars.githubusercontent.com/u/181327137?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/alekslime">alekslime</a></b><br><sub>Aleks&nbsp;Lime</sub><br><br><b>3,824</b><br><sub>public contributions</sub><br><br><sub>tirana</sub><br><sub><a href="https://github.com/alekslime/Sentry">Sentry</a> ★ 6</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/selimaj-dev"><img src="https://avatars.githubusercontent.com/u/103524696?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/selimaj-dev">selimaj-dev</a></b><br><sub>Klesti&nbsp;Selimaj</sub> | **3,294** | 429 | <a href="https://github.com/selimaj-dev/linear-linux">linear-linux</a><br><sub>★ 43</sub> | Founder &#64;velucid-dev |
 | 5 | <a href="https://github.com/GentBajko"><img src="https://avatars.githubusercontent.com/u/59751573?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/GentBajko">GentBajko</a></b><br><sub>Gent&nbsp;Bajko</sub> | **2,690** | 2,156 | <a href="https://github.com/GentBajko/capstone">capstone</a><br><sub>★ 5</sub> | <a href="https://github.com/DiceMasterIO">DiceMasterIO</a><br><sub>Tirana</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ElisBushaj"><img src="https://avatars.githubusercontent.com/u/98659192?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ElisBushaj">ElisBushaj</a></b> | **98** | 6,707 | <a href="https://github.com/ElisBushaj/tubehive">tubehive</a><br><sub>★ 2</sub> |  |
 | 52 | <a href="https://github.com/omega0verride"><img src="https://avatars.githubusercontent.com/u/64291401?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/omega0verride">omega0verride</a></b><br><sub>Indrit&nbsp;Breti</sub> | **91** | 137 | <a href="https://github.com/omega0verride/Python-Realtime-Audio-Visualizer">Python-Realtime-A…</a><br><sub>★ 18</sub> | CData Software<br><sub>Tirana</sub> |

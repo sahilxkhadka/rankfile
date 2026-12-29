@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/mgorny"><img src="https://avatars.githubusercontent.com/u/110765?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mgorny">mgorny</a></b><br><sub>Michał&nbsp;Górny</sub><br><br><b>40,230</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/Quansight-Labs">Quansight-Labs</a></sub><br><sub><a href="https://github.com/mgorny/vpnc">vpnc</a> ★ 3</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/kitze"><img src="https://avatars.githubusercontent.com/u/1160594?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kitze">kitze</a></b><br><sub>kitze&nbsp;🚀</sub> | **35,869** | 3,612 | <a href="https://github.com/kitze/react-hanger">react-hanger</a><br><sub>★ 1.9k</sub> | Zekit<br><sub>Gdansk</sub> |
 | 5 | <a href="https://github.com/lesnitsky"><img src="https://avatars.githubusercontent.com/u/6261302?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lesnitsky">lesnitsky</a></b><br><sub>Andrei&nbsp;Lesnitsky</sub> | **30,964** | 1 | <a href="https://github.com/lesnitsky/git-tutor">git-tutor</a><br><sub>★ 382</sub> | FlutterFlow |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/piecioshka"><img src="https://avatars.githubusercontent.com/u/244935?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/piecioshka">piecioshka</a></b><br><sub>Piotr&nbsp;Kowalski</sub> | **4,932** | 4,932 | <a href="https://github.com/piecioshka/simple-data-table">simple-data-table</a><br><sub>★ 168</sub> | <sub>Warsaw</sub> |
 | 52 | <a href="https://github.com/adamw"><img src="https://avatars.githubusercontent.com/u/60503?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/adamw">adamw</a></b><br><sub>Adam&nbsp;Warski</sub> | **4,595** | 2,883 | <a href="https://github.com/adamw/reactmq">reactmq</a><br><sub>★ 110</sub> | https&#58;&#47;&#47;www.softwaremil…<br><sub>Warsaw</sub> |

@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/bagder"><img src="https://avatars.githubusercontent.com/u/177011?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/bagder">bagder</a></b><br><sub>Daniel&nbsp;Stenberg</sub><br><br><b>8,171</b><br><sub>followers</sub><br><br><sub><a href="https://github.com/wolfSSL">wolfSSL</a> · the curl factory</sub><br><sub><a href="https://github.com/bagder/http2-explained">http2-explained</a> ★ 2.3k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/emmabostian"><img src="https://avatars.githubusercontent.com/u/7671983?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/emmabostian">emmabostian</a></b><br><sub>Emma&nbsp;Bostian</sub> | **8,090** | 220 | <a href="https://github.com/emmabostian/developer-portfolios">developer-portfol…</a><br><sub>★ 28k</sub> | Spotify<br><sub>Stockholm</sub> |
 | 5 | <a href="https://github.com/hrydgard"><img src="https://avatars.githubusercontent.com/u/130929?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hrydgard">hrydgard</a></b><br><sub>Henrik&nbsp;Rydgård</sub> | **7,284** | 961 | <a href="https://github.com/hrydgard/ppsspp">ppsspp</a><br><sub>★ 15k</sub> | <sub>Stockholm</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ivanpaulovich"><img src="https://avatars.githubusercontent.com/u/7133698?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ivanpaulovich">ivanpaulovich</a></b><br><sub>Ivan&nbsp;Paulovich</sub> | **1,203** | 640 | <a href="https://github.com/ivanpaulovich/clean-architecture-manga">clean-architectur…</a><br><sub>★ 4.4k</sub> | <a href="https://github.com/lunarway">lunarway</a><br><sub>Stockholm</sub> |
 | 52 | <a href="https://github.com/killauxy"><img src="https://avatars.githubusercontent.com/u/164388833?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/killauxy">killauxy</a></b><br><sub>Erik</sub> | **1,148** | 646 | <a href="https://github.com/killauxy/NeuralConsensus">NeuralConsensus</a><br><sub>★ 1</sub> | Spotible<br><sub>Stockholm</sub> |

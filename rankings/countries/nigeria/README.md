@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/DominusKelvin"><img src="https://avatars.githubusercontent.com/u/24433274?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/DominusKelvin">DominusKelvin</a></b><br><sub>Kelvin&nbsp;Oghenerhoro&nbsp;Omer…</sub><br><br><b>853</b><br><sub>points</sub><br><br><sub><a href="https://github.com/sailscastshq">sailscastshq</a></sub><br><sub><a href="https://github.com/DominusKelvin/omereshone.com">omereshone.com</a> ★ 10</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/adelowo"><img src="https://avatars.githubusercontent.com/u/12677701?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/adelowo">adelowo</a></b><br><sub>Lanre&nbsp;Adelowo</sub> | **841** | 1,482 | <a href="https://github.com/adelowo/onecache">onecache</a><br><sub>★ 135</sub> | <sub>Lagos</sub> |
 | 5 | <a href="https://github.com/Oluwaseyi89"><img src="https://avatars.githubusercontent.com/u/96322419?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Oluwaseyi89">Oluwaseyi89</a></b><br><sub>Isenewo&nbsp;Oluwaseyi&nbsp;Ephra…</sub> | **838** | 6,470 | <a href="https://github.com/Oluwaseyi89/queue-as-a-service">queue-as-a-service</a><br><sub>★ 4</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/FeezyHendrix"><img src="https://avatars.githubusercontent.com/u/27918971?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/FeezyHendrix">FeezyHendrix</a></b><br><sub>HNDRX</sub> | **631** | 94 | <a href="https://github.com/FeezyHendrix/Insta-mass-account-creator">Insta-mass-accoun…</a><br><sub>★ 1.2k</sub> | <sub>Lagos</sub> |
 | 52 | <a href="https://github.com/mtellect"><img src="https://avatars.githubusercontent.com/u/29234654?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mtellect">mtellect</a></b><br><sub>Maugost&nbsp;&#40;MG&#41;</sub> | **625** | 687 | <a href="https://github.com/mtellect/Flutter-Ecommerce-App">Flutter-Ecommerce…</a><br><sub>★ 176</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Ze-Austin"><img src="https://avatars.githubusercontent.com/u/75252387?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Ze-Austin">Ze-Austin</a></b><br><sub>Austin&nbsp;Wopara</sub> | **449** | 173 | <a href="https://github.com/Ze-Austin/altschool-python">altschool-python</a><br><sub>★ 10</sub> | Parsewave<br><sub>Lagos</sub> |
 | 102 | <a href="https://github.com/paularah"><img src="https://avatars.githubusercontent.com/u/37967706?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/paularah">paularah</a></b><br><sub>Paul&nbsp;Arah</sub> | **448** | 135 | <a href="https://github.com/paularah/node-traefik">node-traefik</a><br><sub>★ 10</sub> | Isovalent<br><sub>Lagos</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="168" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>28%</sub> | 63 | <a href="https://github.com/Wealthometer"><img align="center" src="https://avatars.githubusercontent.com/u/184154682?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Wealthometer">Wealthometer</a> | <a href="https://github.com/Timonwa"><img align="center" src="https://avatars.githubusercontent.com/u/63044364?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Timonwa">Timonwa</a> | <a href="https://github.com/JayWebtech"><img align="center" src="https://avatars.githubusercontent.com/u/45628811?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/JayWebtech">JayWebtech</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>14%</sub> | 31 | <a href="https://github.com/brianobot"><img align="center" src="https://avatars.githubusercontent.com/u/64747636?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/brianobot">brianobot</a> | <a href="https://github.com/Nwokike"><img align="center" src="https://avatars.githubusercontent.com/u/194400238?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Nwokike">Nwokike</a> | <a href="https://github.com/LifeJiggy"><img align="center" src="https://avatars.githubusercontent.com/u/141562589?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/LifeJiggy">LifeJiggy</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="230" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Lagos | 105 | <a href="https://github.com/appcypher"><img align="center" src="https://avatars.githubusercontent.com/u/20358651?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/appcypher">appcypher</a> | <a href="https://github.com/adelowo"><img align="center" src="https://avatars.githubusercontent.com/u/12677701?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/adelowo">adelowo</a> | <a href="https://github.com/Timonwa"><img align="center" src="https://avatars.githubusercontent.com/u/63044364?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Timonwa">Timonwa</a> |
 | Ibadan | 8 | <a href="https://github.com/devhammed"><img align="center" src="https://avatars.githubusercontent.com/u/22827908?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/devhammed">devhammed</a> | <a href="https://github.com/mercyharbo"><img align="center" src="https://avatars.githubusercontent.com/u/64808015?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mercyharbo">mercyharbo</a> | <a href="https://github.com/Aysuarex"><img align="center" src="https://avatars.githubusercontent.com/u/99369085?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Aysuarex">Aysuarex</a> |
@@ -306,7 +306,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="183" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/Wealthometer"><img align="center" src="https://avatars.githubusercontent.com/u/184154682?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Wealthometer">Wealthometer</a><br><sub>365+ days</sub> | <a href="https://github.com/aniebietafia"><img align="center" src="https://avatars.githubusercontent.com/u/54312052?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/aniebietafia">aniebietafia</a><br><sub>282 days</sub> | <a href="https://github.com/timigod"><img align="center" src="https://avatars.githubusercontent.com/u/8492819?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/timigod">timigod</a><br><sub>186 days</sub> |
 | **Rising fastest** | <a href="https://github.com/jalasem"><img align="center" src="https://avatars.githubusercontent.com/u/7319749?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jalasem">jalasem</a><br><sub>+193%</sub> | <a href="https://github.com/abdulboyprogramming-arch"><img align="center" src="https://avatars.githubusercontent.com/u/227305340?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/abdulboyprogramming-arch">abdulboyprogramming-arch</a><br><sub>+117%</sub> | <a href="https://github.com/KoxyG"><img align="center" src="https://avatars.githubusercontent.com/u/106968712?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/KoxyG">KoxyG</a><br><sub>+80%</sub> |

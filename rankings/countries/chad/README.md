@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Helionux"><img src="https://avatars.githubusercontent.com/u/161780751?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Helionux">Helionux</a></b><br><sub>Deoule-Allah&nbsp;Madjitolou…</sub><br><br><b>443</b><br><sub>points</sub><br><br><sub>Tchad</sub><br><sub><a href="https://github.com/Helionux/librairy-glo-project">librairy-glo-proj…</a> ★ 4</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/cherifissa"><img src="https://avatars.githubusercontent.com/u/86322317?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/cherifissa">cherifissa</a></b><br><sub>Mahamt&nbsp;cherif&nbsp;issa</sub> | **280** | 26 | <a href="https://github.com/cherifissa/free-nextjs-admin-dashboard-main">free-nextjs-admin…</a><br><sub>★ 1</sub> | TchadiCash<br><sub>TCHAD</sub> |
 | 5 | <a href="https://github.com/Abdelkerim516"><img src="https://avatars.githubusercontent.com/u/165716982?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Abdelkerim516">Abdelkerim516</a></b><br><sub>ABDEL&#95;ABBO</sub> | **277** | 40 | <a href="https://github.com/Abdelkerim516/Int-gration-et-Sauvegarde-Automatis-e-des-Solutions-Exercism.">Int-gration-et-Sa…</a><br><sub>★ 4</sub> | AbboTech<br><sub>N'djamena</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Ahlam-Brahim"><img src="https://avatars.githubusercontent.com/u/186453443?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Ahlam-Brahim">Ahlam-Brahim</a></b><br><sub>Ahlam&nbsp;Brahim</sub> | **131** | 47 |  | <sub>N'Djaména-Tchad</sub> |
 | 52 | <a href="https://github.com/fmarazi"><img src="https://avatars.githubusercontent.com/u/219822104?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/fmarazi">fmarazi</a></b><br><sub>Florian&nbsp;Ndjerie&nbsp;Marazi</sub> | **130** | 38 |  | UNICEF |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Oussamn"><img src="https://avatars.githubusercontent.com/u/124361657?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Oussamn">Oussamn</a></b><br><sub>OUSMANE&nbsp;YAYA</sub> | **41** | 2 |  | <sub>tchad</sub> |
 | 102 | <a href="https://github.com/OumarEpiData"><img src="https://avatars.githubusercontent.com/u/291994585?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/OumarEpiData">OumarEpiData</a></b><br><sub>EpiData.Solutions</sub> | **39** | 3 |  | EpiData.Solution |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/html.svg" width="12" height="12" alt="">&nbsp;HTML&nbsp;<sub>20%</sub> | 29 | <a href="https://github.com/Abdelkerim516"><img align="center" src="https://avatars.githubusercontent.com/u/165716982?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Abdelkerim516">Abdelkerim516</a> | <a href="https://github.com/ABAKAR5"><img align="center" src="https://avatars.githubusercontent.com/u/190851678?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ABAKAR5">ABAKAR5</a> | <a href="https://github.com/IDontAName"><img align="center" src="https://avatars.githubusercontent.com/u/193642604?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/IDontAName">IDontAName</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>14%</sub> | 20 | <a href="https://github.com/cherifissa"><img align="center" src="https://avatars.githubusercontent.com/u/86322317?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/cherifissa">cherifissa</a> | <a href="https://github.com/Wusa01"><img align="center" src="https://avatars.githubusercontent.com/u/252774550?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Wusa01">Wusa01</a> | <a href="https://github.com/yayayou47"><img align="center" src="https://avatars.githubusercontent.com/u/251191616?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/yayayou47">yayayou47</a> |
@@ -297,14 +297,14 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="242" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | N'djamena | 83 | <a href="https://github.com/Abdelkerim516"><img align="center" src="https://avatars.githubusercontent.com/u/165716982?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Abdelkerim516">Abdelkerim516</a> | <a href="https://github.com/yayayou47"><img align="center" src="https://avatars.githubusercontent.com/u/251191616?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/yayayou47">yayayou47</a> | <a href="https://github.com/BenjosMB235"><img align="center" src="https://avatars.githubusercontent.com/u/166937143?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/BenjosMB235">BenjosMB235</a> |
 | Moundou | 6 | <a href="https://github.com/doudouabdoulaye"><img align="center" src="https://avatars.githubusercontent.com/u/207456339?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/doudouabdoulaye">doudouabdoulaye</a> | <a href="https://github.com/DJEKONBE"><img align="center" src="https://avatars.githubusercontent.com/u/226684533?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/DJEKONBE">DJEKONBE</a> | <a href="https://github.com/oumar90"><img align="center" src="https://avatars.githubusercontent.com/u/27638731?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/oumar90">oumar90</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="123" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/Helionux"><img align="center" src="https://avatars.githubusercontent.com/u/161780751?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Helionux">Helionux</a><br><sub>10 days</sub> | <a href="https://github.com/mittb1g"><img align="center" src="https://avatars.githubusercontent.com/u/67843213?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mittb1g">mittb1g</a><br><sub>6 days</sub> | <a href="https://github.com/asraaznarulrich-glitch"><img align="center" src="https://avatars.githubusercontent.com/u/249941256?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/asraaznarulrich-glitch">asraaznarulrich-glitch</a><br><sub>2 days</sub> |
 | **Rising fastest** | <a href="https://github.com/Sanusihassan"><img align="center" src="https://avatars.githubusercontent.com/u/60857931?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Sanusihassan">Sanusihassan</a><br><sub>+36%</sub> |  |  |

@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/zkochan"><img src="https://avatars.githubusercontent.com/u/1927579?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/zkochan">zkochan</a></b><br><sub>Zoltan&nbsp;Kochan</sub><br><br><b>30,144</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/teambit">teambit</a> · Budapest 🇭🇺</sub><br><sub><a href="https://github.com/zkochan/packages">packages</a> ★ 105</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/sagikazarmark"><img src="https://avatars.githubusercontent.com/u/1226384?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sagikazarmark">sagikazarmark</a></b><br><sub>Márk&nbsp;Sági-Kazár</sub> | **29,101** | 11,291 | <a href="https://github.com/sagikazarmark/modern-go-application">modern-go-applica…</a><br><sub>★ 1.9k</sub> | <sub>Budapest</sub> |
 | 5 | <a href="https://github.com/istvan-ujjmeszaros"><img src="https://avatars.githubusercontent.com/u/1273763?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/istvan-ujjmeszaros">istvan-ujjmeszaros</a></b><br><sub>István&nbsp;Ujj-Mészáros</sub> | **21,651** | 8 | <a href="https://github.com/istvan-ujjmeszaros/bootstrap-duallistbox">bootstrap-duallis…</a><br><sub>★ 623</sub> | Radaptor LLC |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Gismo8"><img src="https://avatars.githubusercontent.com/u/14174276?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Gismo8">Gismo8</a></b><br><sub>George&nbsp;Szabo</sub> | **2,437** | 1 | <a href="https://github.com/Gismo8/Android_Basics_Nanodegree_by_Google-My_10_Projects">Android&#95;Basics&#95;Na…</a><br><sub>★ 176</sub> | NewStore Inc. |
 | 52 | <a href="https://github.com/bonifaido"><img src="https://avatars.githubusercontent.com/u/23779?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bonifaido">bonifaido</a></b><br><sub>Nándor&nbsp;István&nbsp;Krácser</sub> | **2,373** | 403 | <a href="https://github.com/bonifaido/rust-zookeeper">rust-zookeeper</a><br><sub>★ 209</sub> | <a href="https://github.com/riptideslabs">riptideslabs</a><br><sub>Budapest</sub> |

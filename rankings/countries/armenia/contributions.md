@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/wKich"><img src="https://avatars.githubusercontent.com/u/6397708?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/wKich">wKich</a></b><br><sub>Dmitriy&nbsp;Lazarev</sub><br><br><b>9,734</b><br><sub>public contributions</sub><br><br><sub><a href="https://github.com/thefrontside">thefrontside</a></sub><br><sub><a href="https://github.com/wKich/maki-plugin-tps">maki-plugin-tps</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Armen5570"><img src="https://avatars.githubusercontent.com/u/286051936?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Armen5570">Armen5570</a></b><br><sub>Programmer</sub> | **8,376** | 0 | <a href="https://github.com/Armen5570/Taxes_Utilities.">Taxes&#95;Utilities.</a><br><sub>★ 137</sub> |  |
 | 5 | <a href="https://github.com/ashvardanian"><img src="https://avatars.githubusercontent.com/u/1983160?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ashvardanian">ashvardanian</a></b><br><sub>Ash&nbsp;Vardanian</sub> | **7,383** | 608 | <a href="https://github.com/ashvardanian/StringZilla">StringZilla</a><br><sub>★ 3.6k</sub> | Benevolent Dictator For…<br><sub>London</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/olsh"><img src="https://avatars.githubusercontent.com/u/3613592?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/olsh">olsh</a></b><br><sub>Oleg&nbsp;Shevchenko</sub> | **571** | 6,319 | <a href="https://github.com/olsh/Feedly-Notifier">Feedly-Notifier</a><br><sub>★ 312</sub> | <sub>Yerevan</sub> |
 | 52 | <a href="https://github.com/bruno-gelb"><img src="https://avatars.githubusercontent.com/u/855706?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bruno-gelb">bruno-gelb</a></b><br><sub>Bruno&nbsp;Gelb</sub> | **532** | 2,661 | <a href="https://github.com/bruno-gelb/awesome-old-games-modern-displays">awesome-old-games…</a><br><sub>★ 16</sub> |  |

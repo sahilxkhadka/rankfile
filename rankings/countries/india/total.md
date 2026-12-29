@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/farhan7reza7"><img src="https://avatars.githubusercontent.com/u/108195448?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/farhan7reza7">farhan7reza7</a></b><br><sub>Farhan&nbsp;Reza</sub><br><br><b>67,199</b><br><sub>contributions</sub><br><br><sub>&#64;scaleqo &#38; &#64;quranbookk · New Delhi</sub><br><sub><a href="https://github.com/farhan7reza7/diff-ymd-package">diff-ymd-package</a> ★ 45</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/amitshekhariitbhu"><img src="https://avatars.githubusercontent.com/u/9877145?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/amitshekhariitbhu">amitshekhariitbhu</a></b><br><sub>AMIT&nbsp;SHEKHAR</sub> | **19,209** | 1,858 | <a href="https://github.com/amitshekhariitbhu/android-interview-questions">android-interview…</a><br><sub>★ 12k</sub> | <a href="https://github.com/OutcomeSchool">OutcomeSchool</a><br><sub>Bangalore</sub> |
 | 5 | <a href="https://github.com/marketcalls"><img src="https://avatars.githubusercontent.com/u/8728989?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/marketcalls">marketcalls</a></b><br><sub>Marketcalls</sub> | **14,380** | 12,420 | <a href="https://github.com/marketcalls/openalgo">openalgo</a><br><sub>★ 3.2k</sub> | Marketcalls |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/JayantGoel001"><img src="https://avatars.githubusercontent.com/u/54479676?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/JayantGoel001">JayantGoel001</a></b><br><sub>Jayant&nbsp;Goel</sub> | **2,089** | 1,723 | <a href="https://github.com/JayantGoel001/A_REPO_WITH_295_STARS_AND_44_FORKS">A&#95;REPO&#95;WITH&#95;295&#95;S…</a><br><sub>★ 266</sub> | &#64;adobe &#64;Swiggy &#64;Publici…<br><sub>Ghaziabad</sub> |
 | 52 | <a href="https://github.com/siddzzzz"><img src="https://avatars.githubusercontent.com/u/145382876?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/siddzzzz">siddzzzz</a></b><br><sub>Siddharth&nbsp;Sahay</sub> | **2,083** | 954 | <a href="https://github.com/siddzzzz/Tarsier">Tarsier</a><br><sub>★ 33</sub> |  |

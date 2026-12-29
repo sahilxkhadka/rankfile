@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Alan-TheGentleman"><img src="https://avatars.githubusercontent.com/u/6935240?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Alan-TheGentleman">Alan-TheGentleman</a></b><br><sub>Alan&nbsp;Buscaglia</sub><br><br><b>12,814</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/Alan-TheGentleman/prompts-dev">prompts-dev</a> ★ 217</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Kikobeats"><img src="https://avatars.githubusercontent.com/u/2096101?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Kikobeats">Kikobeats</a></b><br><sub>Jose&nbsp;Francisco&nbsp;'Kiko'&nbsp;V…</sub> | **9,965** | 3,008 | <a href="https://github.com/Kikobeats/awesome-api">awesome-api</a><br><sub>★ 3k</sub> | <a href="https://github.com/microlinkhq">microlinkhq</a><br><sub>Murcia</sub> |
 | 5 | <a href="https://github.com/gaborcsardi"><img src="https://avatars.githubusercontent.com/u/660288?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/gaborcsardi">gaborcsardi</a></b><br><sub>Gábor&nbsp;Csárdi</sub> | **9,532** | 1,235 | <a href="https://github.com/gaborcsardi/prompt">prompt</a><br><sub>★ 232</sub> | <a href="https://github.com/posit-pbc">posit-pbc</a><br><sub>Barcelona</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/astrojuanlu"><img src="https://avatars.githubusercontent.com/u/316517?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/astrojuanlu">astrojuanlu</a></b><br><sub>Juan&nbsp;Luis&nbsp;Cano&nbsp;Rodríguez</sub> | **1,687** | 208 | <a href="https://github.com/astrojuanlu/talk-dataframes">talk-dataframes</a><br><sub>★ 37</sub> | <a href="https://github.com/canonical">canonical</a> |
 | 52 | <a href="https://github.com/alvarosabu"><img src="https://avatars.githubusercontent.com/u/4699008?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alvarosabu">alvarosabu</a></b><br><sub>Alvaro&nbsp;Saburido</sub> | **1,682** | 1,468 | <a href="https://github.com/alvarosabu/vitesome">vitesome</a><br><sub>★ 262</sub> | <sub>Barcelona</sub> |

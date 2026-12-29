@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/boykopovar">boykopovar</a></b><br><sub>&nbsp;</sub><br><br><b>821</b><br><sub>points</sub><br><br><sub>BSUIR</sub><br><sub><a href="https://github.com/boykopovar/AnyPS5">AnyPS5</a> ★ 64k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/pavelpikta"><img src="https://avatars.githubusercontent.com/u/9392033?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/pavelpikta">pavelpikta</a></b><br><sub>Pavel&nbsp;Pikta</sub> | **803** | 2,137 | <a href="https://github.com/pavelpikta/docker-jacred-fdb">docker-jacred-fdb</a><br><sub>★ 17</sub> | &#64;epam &#64;lean-delivery &#64;j…<br><sub>Grodno</sub> |
 | 5 | <a href="https://github.com/AndreiDrang"><img src="https://avatars.githubusercontent.com/u/16991365?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AndreiDrang">AndreiDrang</a></b><br><sub>Andrei</sub> | **767** | 2,074 | <a href="https://github.com/AndreiDrang/python3-anticaptcha">python3-anticaptc…</a><br><sub>★ 163</sub> | Home<br><sub>Minsk</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/InfiniteCoder01"><img src="https://avatars.githubusercontent.com/u/66557254?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/InfiniteCoder01">InfiniteCoder01</a></b><br><sub>InfiniteCoder</sub> | **476** | 222 | <a href="https://github.com/InfiniteCoder01/orco">orco</a><br><sub>★ 24</sub> |  |
 | 52 | <a href="https://github.com/reven86"><img src="https://avatars.githubusercontent.com/u/276251?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/reven86">reven86</a></b><br><sub>Andrew&nbsp;Karpushin</sub> | **466** | 14 | <a href="https://github.com/reven86/wot-battle-assistant">wot-battle-assist…</a><br><sub>★ 30</sub> | <sub>Minsk</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/SilEdge"><img src="https://avatars.githubusercontent.com/u/193354124?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SilEdge">SilEdge</a></b><br><sub>Nikita&nbsp;Silin</sub> | **313** | 114 | <a href="https://github.com/SilEdge/Spadchina">Spadchina</a><br><sub>★ 1</sub> | SilEdge<br><sub>Gomel</sub> |
 | 102 | <a href="https://github.com/EldarMuradau"><img src="https://avatars.githubusercontent.com/u/101048266?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/EldarMuradau">EldarMuradau</a></b><br><sub>Eldar&nbsp;Muradau</sub> | **312** | 111 | <a href="https://github.com/EldarMuradau/EraEngine">EraEngine</a><br><sub>★ 198</sub> | Press Fire Games |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="142" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>14%</sub> | 33 | <a href="https://github.com/pavelpikta"><img align="center" src="https://avatars.githubusercontent.com/u/9392033?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/pavelpikta">pavelpikta</a> | <a href="https://github.com/vitaly-zdanevich"><img align="center" src="https://avatars.githubusercontent.com/u/3514015?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/vitaly-zdanevich">vitaly-zdanevich</a> | <a href="https://github.com/Viiprogrammer"><img align="center" src="https://avatars.githubusercontent.com/u/17622604?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Viiprogrammer">Viiprogrammer</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>14%</sub> | 33 | <a href="https://github.com/AndreiDrang"><img align="center" src="https://avatars.githubusercontent.com/u/16991365?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AndreiDrang">AndreiDrang</a> | <a href="https://github.com/kirich1409"><img align="center" src="https://avatars.githubusercontent.com/u/2403657?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kirich1409">kirich1409</a> | <a href="https://github.com/koloideal"><img align="center" src="https://avatars.githubusercontent.com/u/154599184?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/koloideal">koloideal</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="279" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Minsk | 161 | <a href="https://github.com/Nice3point"><img align="center" src="https://avatars.githubusercontent.com/u/20504884?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Nice3point">Nice3point</a> | <a href="https://github.com/ermig1979"><img align="center" src="https://avatars.githubusercontent.com/u/11633100?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ermig1979">ermig1979</a> | <a href="https://github.com/AndreiDrang"><img align="center" src="https://avatars.githubusercontent.com/u/16991365?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AndreiDrang">AndreiDrang</a> |
 | Gomel | 6 | <a href="https://github.com/NexiusTailer"><img align="center" src="https://avatars.githubusercontent.com/u/13169094?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NexiusTailer">NexiusTailer</a> | <a href="https://github.com/KebiLab"><img align="center" src="https://avatars.githubusercontent.com/u/220215881?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/KebiLab">KebiLab</a> | <a href="https://github.com/SilEdge"><img align="center" src="https://avatars.githubusercontent.com/u/193354124?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/SilEdge">SilEdge</a> |
@@ -307,7 +307,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="311" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/pavelpikta"><img align="center" src="https://avatars.githubusercontent.com/u/9392033?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/pavelpikta">pavelpikta</a><br><sub>365+ days</sub> | <a href="https://github.com/AlexeyShpavda"><img align="center" src="https://avatars.githubusercontent.com/u/33182715?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AlexeyShpavda">AlexeyShpavda</a><br><sub>365+ days</sub> | <a href="https://github.com/jakwuh"><img align="center" src="https://avatars.githubusercontent.com/u/11235552?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jakwuh">jakwuh</a><br><sub>268 days</sub> |
 | **Rising fastest** | <a href="https://github.com/koloideal"><img align="center" src="https://avatars.githubusercontent.com/u/154599184?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/koloideal">koloideal</a><br><sub>+369%</sub> | <a href="https://github.com/aandrewww"><img align="center" src="https://avatars.githubusercontent.com/u/5621952?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/aandrewww">aandrewww</a><br><sub>+281%</sub> | <a href="https://github.com/Vadimohka"><img align="center" src="https://avatars.githubusercontent.com/u/32556101?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Vadimohka">Vadimohka</a><br><sub>+269%</sub> |

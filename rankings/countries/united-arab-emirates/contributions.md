@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Gaurav-Gosain"><img src="https://avatars.githubusercontent.com/u/55647468?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Gaurav-Gosain">Gaurav-Gosain</a></b><br><sub>Gaurav&nbsp;Gosain</sub><br><br><b>19,112</b><br><sub>public contributions</sub><br><br><sub>DMT · Abu Dhabi</sub><br><sub><a href="https://github.com/Gaurav-Gosain/tuios">tuios</a> ★ 7.1k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/NdekoCode"><img src="https://avatars.githubusercontent.com/u/85836702?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/NdekoCode">NdekoCode</a></b><br><sub>Arick&nbsp;B</sub> | **10,703** | 4,777 | <a href="https://github.com/NdekoCode/spotify-app">spotify-app</a><br><sub>★ 16</sub> | <a href="https://github.com/ever-co">ever-co</a><br><sub>Kigali</sub> |
 | 5 | <a href="https://github.com/fahdi"><img src="https://avatars.githubusercontent.com/u/434134?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/fahdi">fahdi</a></b><br><sub>Fahad&nbsp;Murtaza&nbsp;aka&nbsp;iSupe…</sub> | **9,390** | 45,209 | <a href="https://github.com/fahdi/resume-builder-chatgpt">resume-builder-ch…</a><br><sub>★ 14</sub> | Toptal<br><sub>Dubai</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/akshatcoder-hash"><img src="https://avatars.githubusercontent.com/u/69577224?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/akshatcoder-hash">akshatcoder-hash</a></b><br><sub>akshat&nbsp;sharma</sub> | **926** | 3,162 | <a href="https://github.com/akshatcoder-hash/soon-migrate">soon-migrate</a><br><sub>★ 10</sub> | <sub>Dubai</sub> |
 | 52 | <a href="https://github.com/itzmeanjan"><img src="https://avatars.githubusercontent.com/u/45074836?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/itzmeanjan">itzmeanjan</a></b><br><sub>Anjan&nbsp;Roy</sub> | **836** | 1,050 | <a href="https://github.com/itzmeanjan/ette">ette</a><br><sub>★ 274</sub> |  |

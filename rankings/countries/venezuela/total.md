@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/aiuoe"><img src="https://avatars.githubusercontent.com/u/29984178?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/aiuoe">aiuoe</a></b><br><sub>rub3n</sub><br><br><b>20,492</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/aiuoe/aiuoe">aiuoe</a> ★ 4</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/davidadc"><img src="https://avatars.githubusercontent.com/u/33961923?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/davidadc">davidadc</a></b><br><sub>David&nbsp;Delgado</sub> | **13,656** | 125 | <a href="https://github.com/davidadc/davidadc">davidadc</a><br><sub>★ 1</sub> | <a href="https://github.com/Crazy-Imagine">Crazy-Imagine</a><br><sub>Táchira</sub> |
 | 5 | <a href="https://github.com/JAfricanoT"><img src="https://avatars.githubusercontent.com/u/25782170?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/JAfricanoT">JAfricanoT</a></b><br><sub>Africano</sub> | **12,705** | 480 | <a href="https://github.com/JAfricanoT/Archfrican">Archfrican</a><br><sub>★ 4</sub> | LIDA |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/SantiiRepair"><img src="https://avatars.githubusercontent.com/u/94815926?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SantiiRepair">SantiiRepair</a></b><br><sub>Santiago&nbsp;Ramirez</sub> | **2,120** | 232 | <a href="https://github.com/SantiiRepair/GGoS">GGoS</a><br><sub>★ 11</sub> | malla.<br><sub>Merida</sub> |
 | 52 | <a href="https://github.com/ehiber"><img src="https://avatars.githubusercontent.com/u/56272634?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ehiber">ehiber</a></b><br><sub>Ehiber&nbsp;Graterol</sub> | **2,003** | 1,152 | <a href="https://github.com/ehiber/backend-project">backend-project</a><br><sub>★ 3</sub> |  |

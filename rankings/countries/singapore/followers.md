@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/seehiong"><img src="https://avatars.githubusercontent.com/u/6965893?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/seehiong">seehiong</a></b><br><sub>&nbsp;</sub><br><br><b>16,230</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/seehiong/hdb-price-predictor">hdb-price-predict…</a> ★ 278</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/DIYgod"><img src="https://avatars.githubusercontent.com/u/8266075?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/DIYgod">DIYgod</a></b> | **16,170** | 924 | <a href="https://github.com/DIYgod/RSSHub">RSSHub</a><br><sub>★ 48k</sub> | Natural Selection Labs |
 | 5 | <a href="https://github.com/rustdesk"><img src="https://avatars.githubusercontent.com/u/71636191?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rustdesk">rustdesk</a></b><br><sub>RustDesk</sub> | **10,502** | 872 | <a href="https://github.com/rustdesk/rustdesk">rustdesk</a><br><sub>★ 138k</sub> | Purslane Tech Pte. Ltd. |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Bin-Huang"><img src="https://avatars.githubusercontent.com/u/20723142?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Bin-Huang">Bin-Huang</a></b><br><sub>Benn&nbsp;Huang</sub> | **1,510** | 764 | <a href="https://github.com/Bin-Huang/camoufox-cli">camoufox-cli</a><br><sub>★ 371</sub> |  |
 | 52 | <a href="https://github.com/ritchieng"><img src="https://avatars.githubusercontent.com/u/11657655?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ritchieng">ritchieng</a></b><br><sub>Ritchie&nbsp;Ng</sub> | **1,486** | 541 | <a href="https://github.com/ritchieng/the-incredible-pytorch">the-incredible-py…</a><br><sub>★ 13k</sub> | Imperial College London… |

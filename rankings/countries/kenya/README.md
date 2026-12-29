@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/StanleyMasinde"><img src="https://avatars.githubusercontent.com/u/35426405?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/StanleyMasinde">StanleyMasinde</a></b><br><sub>Stanley&nbsp;Masinde</sub><br><br><b>806</b><br><sub>points</sub><br><br><sub>&#64;opensource254, &#64;Stanle…</sub><br><sub><a href="https://github.com/StanleyMasinde/twitter">twitter</a> ★ 61</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/wangerekaharun"><img src="https://avatars.githubusercontent.com/u/15122455?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/wangerekaharun">wangerekaharun</a></b><br><sub>Harun&nbsp;Wangereka</sub> | **806** | 1,415 | <a href="https://github.com/wangerekaharun/AndroidPagingWithCoroutines">AndroidPagingWith…</a><br><sub>★ 93</sub> | Smile ID<br><sub>Nairobi</sub> |
 | 5 | <a href="https://github.com/fbiego"><img src="https://avatars.githubusercontent.com/u/45796740?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/fbiego">fbiego</a></b><br><sub>Felix&nbsp;Biego</sub> | **802** | 4,499 | <a href="https://github.com/fbiego/esp32-c3-mini">esp32-c3-mini</a><br><sub>★ 564</sub> | LVGL kft &#64;lvgl |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Mechantchulo"><img src="https://avatars.githubusercontent.com/u/108677764?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Mechantchulo">Mechantchulo</a></b><br><sub>Erick&nbsp;Mutua</sub> | **597** | 320 | <a href="https://github.com/Mechantchulo/devrestore">devrestore</a><br><sub>★ 2</sub> | <sub>Nakuru</sub> |
 | 52 | <a href="https://github.com/CHEGEBB"><img src="https://avatars.githubusercontent.com/u/123733116?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/CHEGEBB">CHEGEBB</a></b><br><sub>&#64;BrianChege</sub> | **595** | 887 | <a href="https://github.com/CHEGEBB/IMEI-TRACKER">IMEI-TRACKER</a><br><sub>★ 309</sub> | Dedan Kimathi University<br><sub>Nairobi</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/heisallaki"><img src="https://avatars.githubusercontent.com/u/170179971?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/heisallaki">heisallaki</a></b><br><sub>Alvin&nbsp;Langat</sub> | **469** | 214 | <a href="https://github.com/heisallaki/Portfolio">Portfolio</a><br><sub>★ 122</sub> |  |
 | 102 | <a href="https://github.com/otsembo"><img src="https://avatars.githubusercontent.com/u/38042565?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/otsembo">otsembo</a></b><br><sub>Ian&nbsp;Otsembo</sub> | **468** | 75 | <a href="https://github.com/otsembo/ruby-daraja">ruby-daraja</a><br><sub>★ 11</sub> | One Acre Fund<br><sub>Nairobi</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="143" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>26%</sub> | 64 | <a href="https://github.com/cmwrxh"><img align="center" src="https://avatars.githubusercontent.com/u/94879757?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/cmwrxh">cmwrxh</a> | <a href="https://github.com/Allankw-dev"><img align="center" src="https://avatars.githubusercontent.com/u/234766466?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Allankw-dev">Allankw-dev</a> | <a href="https://github.com/Victor-Kipruto-Rop"><img align="center" src="https://avatars.githubusercontent.com/u/183915391?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Victor-Kipruto-Rop">Victor-Kipruto-Rop</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>25%</sub> | 62 | <a href="https://github.com/nejidevelops"><img align="center" src="https://avatars.githubusercontent.com/u/79839603?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/nejidevelops">nejidevelops</a> | <a href="https://github.com/achingachris"><img align="center" src="https://avatars.githubusercontent.com/u/50122165?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/achingachris">achingachris</a> | <a href="https://github.com/Nemwel-Boniface"><img align="center" src="https://avatars.githubusercontent.com/u/86318284?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Nemwel-Boniface">Nemwel-Boniface</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="215" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Nairobi | 166 | <a href="https://github.com/akabiru"><img align="center" src="https://avatars.githubusercontent.com/u/17295175?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/akabiru">akabiru</a> | <a href="https://github.com/maikofelix47"><img align="center" src="https://avatars.githubusercontent.com/u/9912327?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/maikofelix47">maikofelix47</a> | <a href="https://github.com/wangerekaharun"><img align="center" src="https://avatars.githubusercontent.com/u/15122455?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/wangerekaharun">wangerekaharun</a> |
 | Mombasa | 8 | <a href="https://github.com/waynegakuo"><img align="center" src="https://avatars.githubusercontent.com/u/30318171?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/waynegakuo">waynegakuo</a> | <a href="https://github.com/ochiengbrian"><img align="center" src="https://avatars.githubusercontent.com/u/68417924?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ochiengbrian">ochiengbrian</a> | <a href="https://github.com/BILLKOLOS"><img align="center" src="https://avatars.githubusercontent.com/u/117803237?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/BILLKOLOS">BILLKOLOS</a> |
@@ -308,7 +308,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="304" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/fbiego"><img align="center" src="https://avatars.githubusercontent.com/u/45796740?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/fbiego">fbiego</a><br><sub>365+ days</sub> | <a href="https://github.com/Obraims"><img align="center" src="https://avatars.githubusercontent.com/u/194851135?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Obraims">Obraims</a><br><sub>365+ days</sub> | <a href="https://github.com/iamvikshan"><img align="center" src="https://avatars.githubusercontent.com/u/103361575?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/iamvikshan">iamvikshan</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/s4ntrx"><img align="center" src="https://avatars.githubusercontent.com/u/328856308?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/s4ntrx">s4ntrx</a><br><sub>+409%</sub> | <a href="https://github.com/Rogendo"><img align="center" src="https://avatars.githubusercontent.com/u/62094358?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Rogendo">Rogendo</a><br><sub>+272%</sub> | <a href="https://github.com/Mulandii"><img align="center" src="https://avatars.githubusercontent.com/u/133756414?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Mulandii">Mulandii</a><br><sub>+193%</sub> |

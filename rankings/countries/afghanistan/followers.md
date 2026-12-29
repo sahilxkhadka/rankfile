@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/imranmalakzai"><img src="https://avatars.githubusercontent.com/u/207894927?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/imranmalakzai">imranmalakzai</a></b><br><sub>Imran&nbsp;Malakzai</sub><br><br><b>696</b><br><sub>followers</sub><br><br><sub>Hendra.com</sub><br><sub><a href="https://github.com/imranmalakzai/shortly-flags-API">shortly-flags-API</a> ★ 8</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/UstadYasin"><img src="https://avatars.githubusercontent.com/u/195287241?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/UstadYasin">UstadYasin</a></b><br><sub>Muhammad&nbsp;Yasin&nbsp;Jamal</sub> | **437** | 292 | <a href="https://github.com/UstadYasin/KharGosh">KharGosh</a><br><sub>★ 2</sub> | <sub>Kabul</sub> |
 | 5 | <a href="https://github.com/SanaTameem"><img src="https://avatars.githubusercontent.com/u/71990110?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SanaTameem">SanaTameem</a></b><br><sub>Sana&nbsp;Tameem</sub> | **428** | 329 | <a href="https://github.com/SanaTameem/SanaTameem">SanaTameem</a><br><sub>★ 5</sub> | Afghan Relief |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/emadrasooli"><img src="https://avatars.githubusercontent.com/u/155413103?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/emadrasooli">emadrasooli</a></b><br><sub>Emad&nbsp;Rasooli</sub> | **70** | 596 | <a href="https://github.com/emadrasooli/Emad-Portfolio">Emad-Portfolio</a><br><sub>★ 3</sub> | RahaErtebat<br><sub>Herat</sub> |
 | 52 | <a href="https://github.com/mahfoza-sultani"><img src="https://avatars.githubusercontent.com/u/130636225?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mahfoza-sultani">mahfoza-sultani</a></b><br><sub>Mahfoza</sub> | **70** | 243 | <a href="https://github.com/mahfoza-sultani/Sultani2023">Sultani2023</a><br><sub>★ 2</sub> | Booky &#124; Islamic Bank of…<br><sub>Kabul</sub> |

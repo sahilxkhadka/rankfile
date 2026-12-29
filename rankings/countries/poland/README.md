@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/thymikee"><img src="https://avatars.githubusercontent.com/u/5106466?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/thymikee">thymikee</a></b><br><sub>Michał&nbsp;Pierzchała</sub><br><br><b>912</b><br><sub>points</sub><br><br><sub><a href="https://github.com/callstack">callstack</a> · Krakow</sub><br><sub><a href="https://github.com/thymikee/jest-preset-angular">jest-preset-angul…</a> ★ 916</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/wojtekmaj"><img src="https://avatars.githubusercontent.com/u/5426427?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/wojtekmaj">wojtekmaj</a></b><br><sub>Wojciech&nbsp;Maj</sub> | **907** | 3,239 | <a href="https://github.com/wojtekmaj/react-pdf">react-pdf</a><br><sub>★ 11k</sub> | Rewardo<br><sub>Kraków</sub> |
 | 5 | <a href="https://github.com/kamilmysliwiec"><img src="https://avatars.githubusercontent.com/u/23244943?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kamilmysliwiec">kamilmysliwiec</a></b><br><sub>Kamil&nbsp;Mysliwiec</sub> | **899** | 5,577 | <a href="https://github.com/kamilmysliwiec/nest-cqrs-example">nest-cqrs-example</a><br><sub>★ 543</sub> | <a href="https://github.com/nestjs">nestjs</a> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/stared"><img src="https://avatars.githubusercontent.com/u/1001610?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/stared">stared</a></b><br><sub>Piotr&nbsp;Migdał</sub> | **810** | 2,873 | <a href="https://github.com/stared/science-based-games-list">science-based-gam…</a><br><sub>★ 1.7k</sub> | ex&#58; Quantum Flytrap CTO…<br><sub>Warsaw</sub> |
 | 52 | <a href="https://github.com/adamsitnik"><img src="https://avatars.githubusercontent.com/u/6011991?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/adamsitnik">adamsitnik</a></b><br><sub>Adam&nbsp;Sitnik</sub> | **809** | 1,001 | <a href="https://github.com/adamsitnik/awesome-dot-net-performance">awesome-dot-net-p…</a><br><sub>★ 3.3k</sub> | <a href="https://github.com/Microsoft">Microsoft</a><br><sub>Gdańsk</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/cube2222"><img src="https://avatars.githubusercontent.com/u/7013055?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/cube2222">cube2222</a></b><br><sub>Kuba&nbsp;Martin</sub> | **668** | 252 | <a href="https://github.com/cube2222/octosql">octosql</a><br><sub>★ 5.3k</sub> | <sub>Warsaw</sub> |
 | 102 | <a href="https://github.com/hasherezade"><img src="https://avatars.githubusercontent.com/u/3115348?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hasherezade">hasherezade</a></b> | **666** | 755 | <a href="https://github.com/hasherezade/pe-sieve">pe-sieve</a><br><sub>★ 4k</sub> |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="159" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>18%</sub> | 43 | <a href="https://github.com/thymikee"><img align="center" src="https://avatars.githubusercontent.com/u/5106466?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/thymikee">thymikee</a> | <a href="https://github.com/Andarist"><img align="center" src="https://avatars.githubusercontent.com/u/9800850?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Andarist">Andarist</a> | <a href="https://github.com/satya164"><img align="center" src="https://avatars.githubusercontent.com/u/1174278?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/satya164">satya164</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>11%</sub> | 27 | <a href="https://github.com/keszybz"><img align="center" src="https://avatars.githubusercontent.com/u/349618?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/keszybz">keszybz</a> | <a href="https://github.com/MarshalX"><img align="center" src="https://avatars.githubusercontent.com/u/15520314?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MarshalX">MarshalX</a> | <a href="https://github.com/findepi"><img align="center" src="https://avatars.githubusercontent.com/u/144328?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/findepi">findepi</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="266" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Warsaw | 68 | <a href="https://github.com/bartlomieju"><img align="center" src="https://avatars.githubusercontent.com/u/13602871?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/bartlomieju">bartlomieju</a> | <a href="https://github.com/potiuk"><img align="center" src="https://avatars.githubusercontent.com/u/595491?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/potiuk">potiuk</a> | <a href="https://github.com/pivovarit"><img align="center" src="https://avatars.githubusercontent.com/u/2182533?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/pivovarit">pivovarit</a> |
 | Krakow | 25 | <a href="https://github.com/josevalim"><img align="center" src="https://avatars.githubusercontent.com/u/9582?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/josevalim">josevalim</a> | <a href="https://github.com/thymikee"><img align="center" src="https://avatars.githubusercontent.com/u/5106466?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/thymikee">thymikee</a> | <a href="https://github.com/wojtekmaj"><img align="center" src="https://avatars.githubusercontent.com/u/5426427?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/wojtekmaj">wojtekmaj</a> |
@@ -309,7 +309,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="398" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/Simek"><img align="center" src="https://avatars.githubusercontent.com/u/719641?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Simek">Simek</a><br><sub>365+ days</sub> | <a href="https://github.com/mgorny"><img align="center" src="https://avatars.githubusercontent.com/u/110765?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mgorny">mgorny</a><br><sub>365+ days</sub> | <a href="https://github.com/PrzemyslawKlys"><img align="center" src="https://avatars.githubusercontent.com/u/15063294?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/PrzemyslawKlys">PrzemyslawKlys</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/piomin"><img align="center" src="https://avatars.githubusercontent.com/u/2892502?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/piomin">piomin</a><br><sub>+448%</sub> | <a href="https://github.com/qarmin"><img align="center" src="https://avatars.githubusercontent.com/u/41945903?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/qarmin">qarmin</a><br><sub>+321%</sub> | <a href="https://github.com/kacperkapusciak"><img align="center" src="https://avatars.githubusercontent.com/u/39658211?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kacperkapusciak">kacperkapusciak</a><br><sub>+265%</sub> |

@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/ChiragAgg5k"><img src="https://avatars.githubusercontent.com/u/110609663?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/ChiragAgg5k">ChiragAgg5k</a></b><br><sub>Chirag&nbsp;Aggarwal</sub><br><br><b>25,669</b><br><sub>public contributions</sub><br><br><sub>University of Limerick · Limerick</sub><br><sub><a href="https://github.com/ChiragAgg5k/cal-buddy">cal-buddy</a> ★ 71</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/v0l"><img src="https://avatars.githubusercontent.com/u/1172179?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/v0l">v0l</a></b><br><sub>Kieran</sub> | **19,977** | 810 | <a href="https://github.com/v0l/snort">snort</a><br><sub>★ 352</sub> |  |
 | 5 | <a href="https://github.com/bact"><img src="https://avatars.githubusercontent.com/u/128572?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bact">bact</a></b><br><sub>Arthit&nbsp;Suriyawongkul</sub> | **16,298** | 0 | <a href="https://github.com/bact/constitution">constitution</a><br><sub>★ 11</sub> | SPDX AI Working Group<br><sub>Dublin and Bangkok</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/tsee"><img src="https://avatars.githubusercontent.com/u/87995?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tsee">tsee</a></b><br><sub>Steffen&nbsp;Müller</sub> | **705** | 0 | <a href="https://github.com/tsee/Games-Lacuna-Client">Games-Lacuna-Clie…</a><br><sub>★ 43</sub> | <a href="https://github.com/Google">Google</a><br><sub>Dublin</sub> |
 | 52 | <a href="https://github.com/stephenc"><img src="https://avatars.githubusercontent.com/u/209336?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/stephenc">stephenc</a></b><br><sub>Stephen&nbsp;Connolly</sub> | **698** | 582 | <a href="https://github.com/stephenc/high-scale-lib">high-scale-lib</a><br><sub>★ 165</sub> | Ori<br><sub>Dublin</sub> |

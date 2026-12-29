@@ -18,7 +18,7 @@ Public commits in the past year that name Claude as co-author. We check the high
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/ibrahimasamake"><img src="https://avatars.githubusercontent.com/u/115491419?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/ibrahimasamake">ibrahimasamake</a></b><br><sub>Ibrahima&nbsp;Samake</sub><br><br><b>100</b><br><sub>commits with Claude</sub><br><br><sub>Sougba · Bengaluru</sub><br><sub>&nbsp;</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/THIOYE97"><img src="https://avatars.githubusercontent.com/u/140411803?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/THIOYE97">THIOYE97</a></b><br><sub>Thy</sub> | **94** | 35.9% | <a href="https://github.com/THIOYE97/sankore">sankore</a><br><sub>★ 1</sub> | Cartezi TECHNOLOGY<br><sub>Bamako</sub> |
 | 5 | <a href="https://github.com/dione24"><img src="https://avatars.githubusercontent.com/u/10039997?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dione24">dione24</a></b><br><sub>Niangaly&nbsp;Abdoulaye</sub> | **88** | 49.4% | <a href="https://github.com/dione24/streamly">streamly</a><br><sub>★ 1</sub> | SahelPAY |

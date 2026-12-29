@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Walkercito"><img src="https://avatars.githubusercontent.com/u/98364425?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Walkercito">Walkercito</a></b><br><sub>&nbsp;</sub><br><br><b>14,559</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/nuntio-technologies">nuntio-technologies</a> · 🌍 Coding from Cienfuegos</sub><br><sub><a href="https://github.com/Walkercito/CopyClip">CopyClip</a> ★ 59</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/sito8943"><img src="https://avatars.githubusercontent.com/u/40501794?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sito8943">sito8943</a></b><br><sub>Sito</sub> | **11,734** | 6,507 | <a href="https://github.com/sito8943/wordle-clone">wordle-clone</a><br><sub>★ 12</sub> | Harbour Space<br><sub>Barcelona</sub> |
 | 5 | <a href="https://github.com/frarteaga"><img src="https://avatars.githubusercontent.com/u/18072082?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/frarteaga">frarteaga</a></b><br><sub>Frank&nbsp;Rafael&nbsp;Arteaga&nbsp;Sa…</sub> | **8,579** | 7 |  |  |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/lesclaz"><img src="https://avatars.githubusercontent.com/u/22064368?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lesclaz">lesclaz</a></b> | **1,465** | 267 | <a href="https://github.com/lesclaz/selibrary">selibrary</a><br><sub>★ 10</sub> | MarilaSoft |
 | 52 | <a href="https://github.com/Armando284"><img src="https://avatars.githubusercontent.com/u/72764913?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Armando284">Armando284</a></b><br><sub>Armando</sub> | **1,439** | 468 | <a href="https://github.com/Armando284/nodejs-vs-go-sorting-algorithms">nodejs-vs-go-sort…</a><br><sub>★ 7</sub> | <sub>Banes</sub> |

@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/nezvers"><img src="https://avatars.githubusercontent.com/u/26794315?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/nezvers">nezvers</a></b><br><sub>Agnis&nbsp;Aldiņš&nbsp;"NeZvērs"</sub><br><br><b>4,958</b><br><sub>public contributions</sub><br><br><sub>Riga</sub><br><sub><a href="https://github.com/nezvers/Godot-GameTemplate">Godot-GameTemplate</a> ★ 1.7k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/k0d3r1s"><img src="https://avatars.githubusercontent.com/u/38725938?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/k0d3r1s">k0d3r1s</a></b><br><sub>Dāvis&nbsp;Zālītis</sub> | **4,910** | 29,963 |  | <a href="https://github.com/valksor">valksor</a><br><sub>Rīga</sub> |
 | 5 | <a href="https://github.com/puikinsh"><img src="https://avatars.githubusercontent.com/u/3451398?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/puikinsh">puikinsh</a></b><br><sub>Aigars&nbsp;Silkalns</sub> | **3,886** | 27,416 | <a href="https://github.com/puikinsh/Adminator-admin-dashboard">Adminator-admin-d…</a><br><sub>★ 4.7k</sub> | Divilab<br><sub>Riga</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/tontonsb"><img src="https://avatars.githubusercontent.com/u/16481303?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tontonsb">tontonsb</a></b><br><sub>Džuris</sub> | **391** | 802 | <a href="https://github.com/tontonsb/laravel-bester-practices">laravel-bester-pr…</a><br><sub>★ 25</sub> | <a href="https://github.com/GlaivePro">GlaivePro</a><br><sub>Riga</sub> |
 | 52 | <a href="https://github.com/agrism"><img src="https://avatars.githubusercontent.com/u/33702214?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/agrism">agrism</a></b><br><sub>agris</sub> | **384** | 1,721 | <a href="https://github.com/agrism/books">books</a><br><sub>★ 303</sub> |  |

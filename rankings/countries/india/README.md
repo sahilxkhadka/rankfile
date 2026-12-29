@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/marketcalls"><img src="https://avatars.githubusercontent.com/u/8728989?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/marketcalls">marketcalls</a></b><br><sub>Marketcalls</sub><br><br><b>915</b><br><sub>points</sub><br><br><sub>Marketcalls</sub><br><sub><a href="https://github.com/marketcalls/openalgo">openalgo</a> ★ 3.2k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/mr-karan"><img src="https://avatars.githubusercontent.com/u/5689132?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mr-karan">mr-karan</a></b><br><sub>Karan&nbsp;Sharma</sub> | **910** | 5,608 | <a href="https://github.com/mr-karan/doggo">doggo</a><br><sub>★ 4.6k</sub> | <a href="https://github.com/zerodha">zerodha</a><br><sub>Bangalore</sub> |
 | 5 | <a href="https://github.com/sayakpaul"><img src="https://avatars.githubusercontent.com/u/22957388?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sayakpaul">sayakpaul</a></b><br><sub>Sayak&nbsp;Paul</sub> | **899** | 2,704 | <a href="https://github.com/sayakpaul/diffusers-torchao">diffusers-torchao</a><br><sub>★ 397</sub> | <a href="https://github.com/huggingface">huggingface</a> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/SamirPaulb"><img src="https://avatars.githubusercontent.com/u/77569653?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SamirPaulb">SamirPaulb</a></b><br><sub>Samir&nbsp;Paul</sub> | **689** | 362 | <a href="https://github.com/SamirPaulb/DSAlgo">DSAlgo</a><br><sub>★ 2.6k</sub> | Texas Instruments<br><sub>Bengaluru</sub> |
 | 52 | <a href="https://github.com/khemssharma"><img src="https://avatars.githubusercontent.com/u/92461803?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/khemssharma">khemssharma</a></b><br><sub>Ayush&nbsp;Sharma</sub> | **687** | 952 | <a href="https://github.com/khemssharma/Chess">Chess</a><br><sub>★ 27</sub> | spacademy.ai<br><sub>Bhopal</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/campusx-official"><img src="https://avatars.githubusercontent.com/u/53361867?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/campusx-official">campusx-official</a></b><br><sub>CampusX</sub> | **508** | 242 | <a href="https://github.com/campusx-official/100-days-of-machine-learning">100-days-of-machi…</a><br><sub>★ 3.4k</sub> | CampusX<br><sub>Gurgaon</sub> |
 | 102 | <a href="https://github.com/hi-manshu"><img src="https://avatars.githubusercontent.com/u/13928586?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hi-manshu">hi-manshu</a></b><br><sub>Himanshu&nbsp;Singh</sub> | **507** | 331 | <a href="https://github.com/hi-manshu/charty">charty</a><br><sub>★ 1.3k</sub> |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>23%</sub> | 55 | <a href="https://github.com/Pradumnasaraf"><img align="center" src="https://avatars.githubusercontent.com/u/51878265?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Pradumnasaraf">Pradumnasaraf</a> | <a href="https://github.com/thetutlage"><img align="center" src="https://avatars.githubusercontent.com/u/1706381?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/thetutlage">thetutlage</a> | <a href="https://github.com/jamesgeorge007"><img align="center" src="https://avatars.githubusercontent.com/u/25279263?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jamesgeorge007">jamesgeorge007</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>17%</sub> | 41 | <a href="https://github.com/debpalash"><img align="center" src="https://avatars.githubusercontent.com/u/4178343?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/debpalash">debpalash</a> | <a href="https://github.com/marketcalls"><img align="center" src="https://avatars.githubusercontent.com/u/8728989?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/marketcalls">marketcalls</a> | <a href="https://github.com/sayakpaul"><img align="center" src="https://avatars.githubusercontent.com/u/22957388?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sayakpaul">sayakpaul</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="157" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Bangalore | 35 | <a href="https://github.com/marketcalls"><img align="center" src="https://avatars.githubusercontent.com/u/8728989?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/marketcalls">marketcalls</a> | <a href="https://github.com/mr-karan"><img align="center" src="https://avatars.githubusercontent.com/u/5689132?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mr-karan">mr-karan</a> | <a href="https://github.com/avinassh"><img align="center" src="https://avatars.githubusercontent.com/u/640792?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/avinassh">avinassh</a> |
 | Delhi | 23 | <a href="https://github.com/shivaylamba"><img align="center" src="https://avatars.githubusercontent.com/u/19529592?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/shivaylamba">shivaylamba</a> | <a href="https://github.com/farhan7reza7"><img align="center" src="https://avatars.githubusercontent.com/u/108195448?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/farhan7reza7">farhan7reza7</a> | <a href="https://github.com/Prince-Mendiratta"><img align="center" src="https://avatars.githubusercontent.com/u/54077356?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Prince-Mendiratta">Prince-Mendiratta</a> |
@@ -312,7 +312,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="248" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/SAPTARSHI-coder"><img align="center" src="https://avatars.githubusercontent.com/u/202814373?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/SAPTARSHI-coder">SAPTARSHI-coder</a><br><sub>365+ days</sub> | <a href="https://github.com/kovidgoyal"><img align="center" src="https://avatars.githubusercontent.com/u/1308621?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kovidgoyal">kovidgoyal</a><br><sub>365+ days</sub> | <a href="https://github.com/JayantGoel001"><img align="center" src="https://avatars.githubusercontent.com/u/54479676?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/JayantGoel001">JayantGoel001</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/AIAnytime"><img align="center" src="https://avatars.githubusercontent.com/u/30049737?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AIAnytime">AIAnytime</a><br><sub>+363%</sub> | <a href="https://github.com/Gathin23"><img align="center" src="https://avatars.githubusercontent.com/u/94786511?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Gathin23">Gathin23</a><br><sub>+300%</sub> | <a href="https://github.com/thetutlage"><img align="center" src="https://avatars.githubusercontent.com/u/1706381?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/thetutlage">thetutlage</a><br><sub>+245%</sub> |

@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/alberto-rj"><img src="https://avatars.githubusercontent.com/u/160677568?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/alberto-rj">alberto-rj</a></b><br><sub>Alberto&nbsp;José</sub><br><br><b>2,322</b><br><sub>public contributions</sub><br><br><sub>Luanda</sub><br><sub><a href="https://github.com/alberto-rj/audiophile">audiophile</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/skillmio"><img src="https://avatars.githubusercontent.com/u/251497778?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/skillmio">skillmio</a></b><br><sub>Skillmio</sub> | **2,034** | 350 | <a href="https://github.com/skillmio/adr">adr</a><br><sub>★ 18</sub> |  |
 | 5 | <a href="https://github.com/jormaedes"><img src="https://avatars.githubusercontent.com/u/118800141?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jormaedes">jormaedes</a></b><br><sub>Jormaedes&nbsp;Luís</sub> | **1,403** | 158 | <a href="https://github.com/jormaedes/cv-app">cv-app</a><br><sub>★ 17</sub> |  |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Tsiangana"><img src="https://avatars.githubusercontent.com/u/128613939?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Tsiangana">Tsiangana</a></b><br><sub>Tsiangana&nbsp;Zau</sub> | **130** | 452 | <a href="https://github.com/Tsiangana/AOFlix">AOFlix</a><br><sub>★ 15</sub> | 42 Luanda |
 | 52 | <a href="https://github.com/DevDario"><img src="https://avatars.githubusercontent.com/u/101002847?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/DevDario">DevDario</a></b><br><sub>Dário&nbsp;Silva</sub> | **130** | 790 | <a href="https://github.com/DevDario/PurpleBird">PurpleBird</a><br><sub>★ 5</sub> | Angoway ORG<br><sub>Luanda</sub> |

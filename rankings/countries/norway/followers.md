@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/inconvergent"><img src="https://avatars.githubusercontent.com/u/404858?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/inconvergent">inconvergent</a></b><br><sub>ncnvrgnt</sub><br><br><b>4,545</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/inconvergent/weird">weird</a> ★ 1.6k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/sdushantha"><img src="https://avatars.githubusercontent.com/u/27065646?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sdushantha">sdushantha</a></b><br><sub>Siddharth&nbsp;Dushantha</sub> | **2,718** | 675 | <a href="https://github.com/sdushantha/tmpmail">tmpmail</a><br><sub>★ 4.2k</sub> | <a href="https://github.com/sherlock-project">sherlock-project</a> |
 | 5 | <a href="https://github.com/bep"><img src="https://avatars.githubusercontent.com/u/394382?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bep">bep</a></b><br><sub>Bjørn&nbsp;Erik&nbsp;Pedersen</sub> | **2,539** | 883 | <a href="https://github.com/bep/docuapi">docuapi</a><br><sub>★ 784</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/alexeyzimarev"><img src="https://avatars.githubusercontent.com/u/2821205?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alexeyzimarev">alexeyzimarev</a></b><br><sub>Alexey&nbsp;Zimarev</sub> | **609** | 861 | <a href="https://github.com/alexeyzimarev/ddd-book">ddd-book</a><br><sub>★ 188</sub> | <a href="https://github.com/Eventuous">Eventuous</a><br><sub>Larvik</sub> |
 | 52 | <a href="https://github.com/auduno"><img src="https://avatars.githubusercontent.com/u/1588066?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/auduno">auduno</a></b><br><sub>Audun&nbsp;Mathias&nbsp;Øygard</sub> | **592** | 174 | <a href="https://github.com/auduno/clmtrackr">clmtrackr</a><br><sub>★ 6.5k</sub> | <sub>Oslo</sub> |

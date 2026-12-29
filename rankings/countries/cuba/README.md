@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/AlexSanchez-bit"><img src="https://avatars.githubusercontent.com/u/67154693?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/AlexSanchez-bit">AlexSanchez-bit</a></b><br><sub>Alex&nbsp;Sánchez</sub><br><br><b>732</b><br><sub>points</sub><br><br><sub>University of Havana</sub><br><sub><a href="https://github.com/AlexSanchez-bit/WebProject">WebProject</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/kaelthasmanu"><img src="https://avatars.githubusercontent.com/u/39976595?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kaelthasmanu">kaelthasmanu</a></b><br><sub>Manuel&nbsp;Gorrin</sub> | **718** | 2,128 | <a href="https://github.com/kaelthasmanu/SquidStats">SquidStats</a><br><sub>★ 50</sub> | Universidad de Matanzas |
 | 5 | <a href="https://github.com/rodnye"><img src="https://avatars.githubusercontent.com/u/89946391?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rodnye">rodnye</a></b><br><sub>Rodny&nbsp;Estrada&nbsp;León</sub> | **661** | 1,696 | <a href="https://github.com/rodnye/codepicker">codepicker</a><br><sub>★ 17</sub> | <a href="https://github.com/cujaeredsocial">cujaeredsocial</a><br><sub>La Habana</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/DarkHater01"><img src="https://avatars.githubusercontent.com/u/114360004?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/DarkHater01">DarkHater01</a></b><br><sub>K4L1NUX</sub> | **464** | 453 | <a href="https://github.com/DarkHater01/slopbench">slopbench</a><br><sub>★ 16</sub> | <a href="https://github.com/batdev-of">batdev-of</a> |
 | 52 | <a href="https://github.com/stdevPavelmc"><img src="https://avatars.githubusercontent.com/u/42220093?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/stdevPavelmc">stdevPavelmc</a></b><br><sub>Pavel&nbsp;Milanes&nbsp;&#40;CO7WT&#41;</sub> | **455** | 271 | <a href="https://github.com/stdevPavelmc/FAASGS">FAASGS</a><br><sub>★ 68</sub> | MailAD<br><sub>Camagüey</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/AlainCartaya"><img src="https://avatars.githubusercontent.com/u/43996475?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AlainCartaya">AlainCartaya</a></b><br><sub>Alain&nbsp;Cartaya&nbsp;Salabarría</sub> | **346** | 0 |  | <sub>Havana</sub> |
 | 102 | <a href="https://github.com/luisiafk"><img src="https://avatars.githubusercontent.com/u/123537232?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/luisiafk">luisiafk</a></b><br><sub>Luis&nbsp;Enrique&nbsp;Cohalla</sub> | **345** | 121 | <a href="https://github.com/luisiafk/dynamic-model-of-love">dynamic-model-of-…</a><br><sub>★ 2</sub> |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>30%</sub> | 70 | <a href="https://github.com/apiad"><img align="center" src="https://avatars.githubusercontent.com/u/1778204?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/apiad">apiad</a> | <a href="https://github.com/AlexSanchez-bit"><img align="center" src="https://avatars.githubusercontent.com/u/67154693?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AlexSanchez-bit">AlexSanchez-bit</a> | <a href="https://github.com/kaelthasmanu"><img align="center" src="https://avatars.githubusercontent.com/u/39976595?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kaelthasmanu">kaelthasmanu</a> |
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>18%</sub> | 42 | <a href="https://github.com/sito8943"><img align="center" src="https://avatars.githubusercontent.com/u/40501794?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sito8943">sito8943</a> | <a href="https://github.com/rodnye"><img align="center" src="https://avatars.githubusercontent.com/u/89946391?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rodnye">rodnye</a> | <a href="https://github.com/joanmat117"><img align="center" src="https://avatars.githubusercontent.com/u/229201137?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/joanmat117">joanmat117</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="163" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Havana | 53 | <a href="https://github.com/AlexSanchez-bit"><img align="center" src="https://avatars.githubusercontent.com/u/67154693?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AlexSanchez-bit">AlexSanchez-bit</a> | <a href="https://github.com/danielorlando97"><img align="center" src="https://avatars.githubusercontent.com/u/58240840?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/danielorlando97">danielorlando97</a> | <a href="https://github.com/josePereiro"><img align="center" src="https://avatars.githubusercontent.com/u/44244693?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/josePereiro">josePereiro</a> |
 | Holguin | 13 | <a href="https://github.com/saulin18"><img align="center" src="https://avatars.githubusercontent.com/u/148368921?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/saulin18">saulin18</a> | <a href="https://github.com/Armando284"><img align="center" src="https://avatars.githubusercontent.com/u/72764913?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Armando284">Armando284</a> | <a href="https://github.com/MiguelAntonioRS"><img align="center" src="https://avatars.githubusercontent.com/u/159189630?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MiguelAntonioRS">MiguelAntonioRS</a> |
@@ -306,7 +306,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="190" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="279" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/EduardoProfe666"><img align="center" src="https://avatars.githubusercontent.com/u/119138695?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/EduardoProfe666">EduardoProfe666</a><br><sub>365+ days</sub> | <a href="https://github.com/CfM47"><img align="center" src="https://avatars.githubusercontent.com/u/127993286?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/CfM47">CfM47</a><br><sub>322 days</sub> | <a href="https://github.com/rblez"><img align="center" src="https://avatars.githubusercontent.com/u/218554081?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rblez">rblez</a><br><sub>101 days</sub> |
 | **Rising fastest** | <a href="https://github.com/gorvet"><img align="center" src="https://avatars.githubusercontent.com/u/50590402?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/gorvet">gorvet</a><br><sub>+285%</sub> | <a href="https://github.com/UserZero075"><img align="center" src="https://avatars.githubusercontent.com/u/98463850?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/UserZero075">UserZero075</a><br><sub>+208%</sub> | <a href="https://github.com/rblez"><img align="center" src="https://avatars.githubusercontent.com/u/218554081?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rblez">rblez</a><br><sub>+179%</sub> |

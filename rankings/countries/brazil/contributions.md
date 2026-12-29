@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/akitaonrails">akitaonrails</a></b><br><sub>Fabio&nbsp;Akita</sub><br><br><b>15,016</b><br><sub>public contributions</sub><br><br><sub>Codeminer 42</sub><br><sub><a href="https://github.com/akitaonrails/ai-memory">ai-memory</a> ★ 17k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/cezaraugusto"><img src="https://avatars.githubusercontent.com/u/4672033?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/cezaraugusto">cezaraugusto</a></b><br><sub>Cezar&nbsp;Augusto</sub> | **13,947** | 19,944 | <a href="https://github.com/cezaraugusto/mklicense">mklicense</a><br><sub>★ 208</sub> | <sub>Rio de Janeiro</sub> |
 | 5 | <a href="https://github.com/tomast1337"><img src="https://avatars.githubusercontent.com/u/15125899?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tomast1337">tomast1337</a></b><br><sub>Nicolas&nbsp;Vyčas&nbsp;Nery</sub> | **8,557** | 3,054 | <a href="https://github.com/tomast1337/More-Sponges-Mod">More-Sponges-Mod</a><br><sub>★ 18</sub> | Scissero<br><sub>Rio de Janeiro</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/lvgalvao"><img src="https://avatars.githubusercontent.com/u/20580715?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lvgalvao">lvgalvao</a></b><br><sub>Luciano&nbsp;Filho</sub> | **483** | 0 | <a href="https://github.com/lvgalvao/data-engineering-roadmap">data-engineering-…</a><br><sub>★ 1.5k</sub> | <sub>Rio de Janeiro</sub> |
 | 52 | <a href="https://github.com/anabastos"><img src="https://avatars.githubusercontent.com/u/10088900?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/anabastos">anabastos</a></b><br><sub>Ana&nbsp;Luiza&nbsp;Portello&nbsp;Bast…</sub> | **471** | 787 | <a href="https://github.com/anabastos/node4noobs">node4noobs</a><br><sub>★ 487</sub> | <sub>São Paulo</sub> |

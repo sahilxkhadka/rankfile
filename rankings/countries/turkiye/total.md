@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Zer0-Bug"><img src="https://avatars.githubusercontent.com/u/144340711?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Zer0-Bug">Zer0-Bug</a></b><br><sub>Efe&nbsp;E.</sub><br><br><b>65,548</b><br><sub>contributions</sub><br><br><sub>fraud.com · Turkey &#38; UK</sub><br><sub><a href="https://github.com/Zer0-Bug/RealEstateWebsite">RealEstateWebsite</a> ★ 15</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/buger"><img src="https://avatars.githubusercontent.com/u/14009?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/buger">buger</a></b><br><sub>Leonid&nbsp;Bugaev</sub> | **33,461** | 3,929 | <a href="https://github.com/buger/jsonparser">jsonparser</a><br><sub>★ 5.7k</sub> | Tyk.io<br><sub>Istanbul</sub> |
 | 5 | <a href="https://github.com/keyiflerolsun"><img src="https://avatars.githubusercontent.com/u/57468649?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/keyiflerolsun">keyiflerolsun</a></b><br><sub>Ömer&nbsp;Faruk&nbsp;Sancak</sub> | **32,184** | 2,019 | <a href="https://github.com/keyiflerolsun/KekikStream">KekikStream</a><br><sub>★ 56</sub> | <a href="https://github.com/KekikAkademi">KekikAkademi</a><br><sub>İstanbul</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ismcagdas"><img src="https://avatars.githubusercontent.com/u/4133525?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ismcagdas">ismcagdas</a></b><br><sub>İsmail&nbsp;ÇAĞDAŞ</sub> | **4,161** | 455 |  | Volosoft<br><sub>Istanbul</sub> |
 | 52 | <a href="https://github.com/umutphp"><img src="https://avatars.githubusercontent.com/u/3245166?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/umutphp">umutphp</a></b><br><sub>Umut&nbsp;Işık</sub> | **4,139** | 106 | <a href="https://github.com/umutphp/awesome-cli">awesome-cli</a><br><sub>★ 873</sub> | <sub>Istanbul</sub> |
