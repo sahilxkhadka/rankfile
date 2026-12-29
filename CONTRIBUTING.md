@@ -12,22 +12,20 @@ npm run build      # every page as a plain file, in out/
 
 ## Where things are
 
-| Path | What it holds |
-|:--|:--|
-| `config/countries.json` | Countries, their search terms and cities |
-| `scripts/collect.mjs` | Reads GitHub and writes `data/countries` |
-| `scripts/lib/metrics.mjs` | The score, streaks and rankings, shared with the website |
-| `scripts/render.mjs` | Writes `rankings/` and the tables in the README |
-| `scripts/lib/drawing.mjs` | Draws the headers, tabs and place marks of those pages. Text is drawn from `letters.json`, because GitHub shows an SVG without web fonts |
-| `docs/flags/` | A round flag for each country, from circle-flags. A new country needs its file here |
-| `guides/` | The articles on the website, a Markdown file each |
-| `src/app/` | The website's addresses ([Next.js](https://nextjs.org) App Router). Each page picks its data and features and does little else |
-| `src/server/` | Reads `data/` at build time. Nothing here reaches the browser |
-| `src/features/` | One folder per part of the site: home, rankings, profile, compare, search and the shell around them |
-| `src/components/` | Pieces that more than one feature uses |
-| `src/components/ui/` | [shadcn/ui](https://ui.shadcn.com) components (Base UI version) in the site's colours |
-| `functions/` | The function that draws README badges |
-| `src/styles/` | One stylesheet per feature, loaded only by the pages that use it. Every colour is in `themes.css` |
+- `config/countries.json`: Countries, their search terms and cities
+- `scripts/collect.mjs`: Reads GitHub and writes `data/countries`
+- `scripts/lib/metrics.mjs`: The score, streaks and rankings, shared with the website
+- `scripts/render.mjs`: Writes `rankings/` and the tables in the README
+- `scripts/lib/drawing.mjs`: Draws the headers, tabs and place marks of those pages. Text is drawn from `letters.json`, because GitHub shows an SVG without web fonts
+- `docs/flags/`: A round flag for each country, from circle-flags. A new country needs its file here
+- `guides/`: The articles on the website, a Markdown file each
+- `src/app/`: The website's addresses ([Next.js](https://nextjs.org) App Router). Each page picks its data and features and does little else
+- `src/server/`: Reads `data/` at build time. Nothing here reaches the browser
+- `src/features/`: One folder per part of the site: home, rankings, profile, compare, search and the shell around them
+- `src/components/`: Pieces that more than one feature uses
+- `src/components/ui/`: [shadcn/ui](https://ui.shadcn.com) components (Base UI version) in the site's colours
+- `functions/`: The function that draws README badges
+- `src/styles/`: One stylesheet per feature, loaded only by the pages that use it. Every colour is in `themes.css`
 
 `data/`, `rankings/` and the README's tables are generated. Change the scripts, not the files.
 
@@ -59,13 +57,11 @@ A token without any scopes is enough.
 
 Add a Markdown file to `guides/`. Its name is its address, and the block at the top holds:
 
-| Line | What it is |
-|:--|:--|
-| `title` | The question people would type, and the page's heading |
-| `short` | Its name in lists |
-| `description` | One or two sentences for lists and search results |
-| `kind` | The group it belongs to, from `KINDS` in `src/server/guides.ts` |
-| `published` | The date, as `2026-12-29` |
+- `title`: The question people would type, and the page's heading
+- `short`: Its name in lists
+- `description`: One or two sentences for lists and search results
+- `kind`: The group it belongs to, from `KINDS` in `src/server/guides.ts`
+- `published`: The date, as `2026-12-29`
 
 Answer the question in the first paragraph, and link to where you checked a claim. Don't type a number from our data: `{{name}}` puts in one from `src/server/facts.ts`, so it stays right after every refresh. The list, sitemap, feed, link preview and plain-text version follow by themselves.
 
