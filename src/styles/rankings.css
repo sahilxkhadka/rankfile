@@ -18,10 +18,25 @@
   /* Ranking tabs, with the filters at the end of the same line where there is room */
   .toolbar { position: sticky; z-index: 10; top: var(--bar); margin: 0 calc(-1 * var(--gutter)); background: var(--sky); }
   .toolbar .line-tabs { padding-inline: calc(var(--gutter) - 12px); overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
-  .filters { display: flex; align-items: center; justify-content: flex-end; gap: 10px; margin: 12px 0 16px; }
+  .filters { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 10px; margin: 12px 0 16px; scroll-margin-top: calc(var(--bar) + 58px); }
   .filters .btn { height: 40px; }
-  @media (min-width: 1000px) {
-    .filters { position: sticky; z-index: 11; top: calc(var(--bar) + 5px); width: fit-content; margin: -44px 0 26px auto; }
+  .picks { display: flex; align-items: center; justify-content: flex-end; gap: inherit; min-width: 0; margin-left: auto; }
+  /* The search box: a pill that lights up and opens a little when it is in use. */
+  .sift { display: flex; flex: 1 1 128px; align-items: center; gap: 8px; min-width: 0; height: 40px; padding: 0 5px 0 11px; border: 1px solid var(--line); border-radius: 99px; background: var(--card); color: var(--soft); cursor: text; transition: border-color 0.2s, box-shadow 0.2s, background 0.2s, width 0.35s var(--ease); }
+  .sift:focus-within { border-color: var(--signal-ink); background: var(--sky); box-shadow: 0 0 0 4px color-mix(in srgb, var(--signal-ink) 18%, transparent); }
+  .sift input { flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: none; color: var(--text); font-size: 1rem; font-weight: 500; text-overflow: ellipsis; }
+  .sift input::placeholder { color: var(--soft); opacity: 1; }
+  .sift input::-webkit-search-cancel-button { display: none; }
+  .sift button { display: grid; place-items: center; flex: none; width: 30px; height: 30px; border: 0; border-radius: 50%; background: none; color: inherit; cursor: pointer; }
+  .sift button svg { width: 16px; height: 16px; }
+  @media (hover: hover) { .sift:hover:not(:focus-within) { border-color: color-mix(in srgb, var(--soft) 55%, var(--line)); } .sift button:hover { background: var(--key); color: var(--text); } }
+  @media (min-width: 861px) { .sift { flex: 0 1 260px; } }
+  .filters .btn { max-width: 180px; }
+  @media (min-width: 1240px) {
+    .filters { position: sticky; z-index: 11; top: calc(var(--bar) + 5px); flex-wrap: nowrap; width: fit-content; max-width: calc(100% - 450px); margin: -44px 0 26px auto; }
+    .sift { flex: 0 1 auto; width: 190px; height: 38px; }
+    .picks { flex: none; }
+    .filters:not(:has(.segments)) .sift:is(:focus-within, :has(input:not(:placeholder-shown))) { width: 250px; }
     .filters .btn { height: 38px; }
     .filters .segments button { height: 34px; }
   }
@@ -32,6 +47,8 @@
   .board .empty button { padding: 0; border: 0; background: none; color: var(--signal-ink); font: inherit; font-weight: 600; cursor: pointer; }
   .board .more { width: 100%; height: 50px; border: 0; border-top: 1px solid var(--line); background: var(--head); color: var(--text); font-weight: 600; cursor: pointer; transition: background 0.2s; }
   .board .more:focus-visible { outline-offset: -3px; }
+  /* Room for the box to stay put under the tabs while the list beneath it gets short. */
+  .pane[data-sought='true'] { min-height: calc(100dvh - var(--bar) - 120px); }
   .pane > * { transition: opacity 0.2s; }
   .pane[aria-busy='true'] > :not(.loader) { opacity: 0.35; }
   /* Takes no room, and stays in sight however long the table is. */
@@ -54,6 +71,8 @@
   .ranks tbody td a { position: relative; z-index: 1; }
   .ranks tbody th a { display: flex; align-items: center; gap: 14px; text-decoration: none; }
   .ranks tbody th b { display: block; line-height: 1.25; overflow-wrap: anywhere; }
+  .ranks tbody th small { display: block; font-size: 0.85rem; color: var(--soft); }
+  .ranks mark { border-radius: 3px; background: color-mix(in srgb, var(--signal-ink) 26%, transparent); color: inherit; box-shadow: 0 0 0 1px color-mix(in srgb, var(--signal-ink) 26%, transparent); }
   .ranks .roomy { width: 200px; }
   .ranks .value { width: 170px; font-size: 1.2rem; font-weight: var(--strong); }
   .ranks .value small { display: block; font-size: 0.8rem; font-weight: 500; color: var(--soft); }
@@ -70,7 +89,7 @@
     .arrival { padding-block: 20px 16px; }
     .arrival h1 { font-size: clamp(1.6rem, 7.6vw, 2.4rem); }
     .wide-only { display: none; }
-    .filters { gap: 8px; margin: 10px 0; }
+    .filters { gap: 7px; margin: 10px 0; }
     .filters .btn { padding-inline: 10px; }
     .filters .segments button { padding-inline: 10px; }
     .mix { margin-top: 18px; }

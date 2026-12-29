@@ -8,6 +8,7 @@ import { Button } from '@/components/ui/button';
 import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from '@/components/ui/command';
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
 import { Drawer, DrawerContent, DrawerTitle } from '@/components/ui/drawer';
+import { plain, useDebounced } from '@/lib/debounce';
 import { useGo } from '@/lib/leaving';
 import { loadSearch } from '@/lib/load';
 import { usePhone } from '@/lib/media';
@@ -16,17 +17,17 @@ import { devPath } from '@/lib/site';
 import type { SearchIndex } from '@/lib/types';
 import { recents, remember, type Recent } from './recent';
 
-type Props = { open: boolean; onClose: () => void; /** "country/login" of whoever was picked. */ onPick?: (id: string) => void };
+type Props = { open: boolean; onClose: () => void; /** What the box starts with. */ start?: string; /** "country/login" of whoever was picked. */ onPick?: (id: string) => void };
 
 /** Finds a developer or a country. With `onPick` it only offers developers and hands the choice back. */
-export function Search({ open, onClose, onPick }: Props) {
+export function Search({ open, start, onClose, onPick }: Props) {
   const phone = usePhone();
   const input = useRef<HTMLInputElement>(null);
   const title = onPick ? 'Pick a developer' : 'Find a developer or country';
   // Asked for here, because the list below is gone once the search has closed.
   const go = useGo();
   useEffect(() => (open ? holdPage() : undefined), [open]);
-  const body = <Finder input={input} onClose={onClose} onPick={onPick} onGo={go} />;
+  const body = <Finder input={input} start={start} onClose={onClose} onPick={onPick} onGo={go} />;
   const change = (next: boolean) => { if (!next) onClose(); };
   return phone ? (
     <Drawer open={open} onOpenChange={change}><DrawerContent className="h-[calc(100dvh-3.5rem)]" initialFocus={input}><DrawerTitle className="sr-only">{title}</DrawerTitle>{body}</DrawerContent></Drawer>
@@ -37,12 +38,13 @@ export function Search({ open, onClose, onPick }: Props) {
 
 const NONE: SearchIndex = { countries: [], people: [] };
 
-function Finder({ input, onClose, onPick, onGo }: Omit<Props, 'open'> & { input: React.RefObject<HTMLInputElement | null>; onGo: (to: string) => void }) {
+function Finder({ input, start = '', onClose, onPick, onGo }: Omit<Props, 'open'> & { input: React.RefObject<HTMLInputElement | null>; onGo: (to: string) => void }) {
   const [index, setIndex] = useState<SearchIndex | null>(null);
   const [failed, setFailed] = useState(false);
-  const [text, setText] = useState('');
+  const [text, setText] = useState(start);
   const [recent] = useState(recents);
-  const q = text.trim().toLowerCase().replace(/^@/, '');
+  const { settled, waiting, settle } = useDebounced(text);
+  const q = plain(settled);
   useEffect(() => { loadSearch().then(setIndex, () => setFailed(true)); }, []);
 
   const { countries, people } = index ?? NONE;
@@ -65,6 +67,22 @@ function Finder({ input, onClose, onPick, onGo }: Omit<Props, 'open'> & { input:
     remember(hit);
     onGo(hit.to);
   };
+  // Enter pressed before the results for what was typed are here takes the first of them once they are.
+  const hurry = useRef(false);
+  const early = (e: React.KeyboardEvent) => {
+    hurry.current = false;
+    if (e.key !== 'Enter' || !text || (index && !waiting)) return;
+    e.preventDefault();
+    e.stopPropagation();
+    hurry.current = true;
+    settle();
+  };
+  useEffect(() => {
+    if (!hurry.current || !index || waiting) return;
+    hurry.current = false;
+    const first = foundPlaces[0] ?? foundPeople[0];
+    if (first) pick(first);
+  });
   const group = (heading: string, hits: Recent[]) => hits.length > 0 && (
     <CommandGroup heading={heading}>
       {hits.map((hit) => (
@@ -78,7 +96,7 @@ function Finder({ input, onClose, onPick, onGo }: Omit<Props, 'open'> & { input:
 
   return (
     <Command shouldFilter={false} loop label="Search">
-      <CommandInput ref={input} value={text} onValueChange={setText} placeholder={onPick ? 'GitHub username' : 'Username or country'} autoCapitalize="none" enterKeyHint="go">
+      <CommandInput ref={input} busy={waiting || (!index && !failed)} value={text} onValueChange={setText} onKeyDownCapture={early} placeholder={onPick ? 'GitHub username' : 'Username or country'} autoCapitalize="none" enterKeyHint="go">
         <Button variant="ghost" onClick={onClose}>Close</Button>
       </CommandInput>
       <CommandList className="max-md:max-h-none max-md:flex-1">
@@ -87,7 +105,7 @@ function Finder({ input, onClose, onPick, onGo }: Omit<Props, 'open'> & { input:
         {group('Developers', foundPeople)}
         {!index && !failed && <Loader size={72} className="py-10" />}
         {failed ? <CommandEmpty>Search didn't load. Close this and try again.</CommandEmpty>
-          : index && q && <CommandEmpty>No one ranked matches “{text}”. Rankings start from each country's most-followed developers. <Link href="/how#join" onClick={onClose}>You can add yourself</Link>.</CommandEmpty>}
+          : index && q && <CommandEmpty>No one ranked matches “{settled.trim()}”. Rankings start from each country's most-followed developers. <Link href="/how#join" onClick={onClose}>You can add yourself</Link>.</CommandEmpty>}
       </CommandList>
     </Command>
   );

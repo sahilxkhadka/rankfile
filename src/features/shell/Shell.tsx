@@ -3,7 +3,7 @@ import { LazyMotion, MotionConfig } from 'motion/react';
 import dynamic from 'next/dynamic';
 import { useEffect, type ReactNode } from 'react';
 import { Veil } from '@/components/Loader';
-import { searching } from '@/features/search/open';
+import { closeSearch, openSearch, searching } from '@/features/search/open';
 import { useLeaving } from '@/lib/leaving';
 import { smoothWheel } from '@/lib/smooth';
 import { Nav } from './Nav';
@@ -41,12 +41,11 @@ function SiteSearch() {
   useEffect(() => {
     const key = (e: KeyboardEvent) => {
       const typing = (e.target as HTMLElement).closest?.('input, textarea, select');
-      if ((e.key === 'k' && (e.metaKey || e.ctrlKey)) || (e.key === '/' && !typing)) { e.preventDefault(); searching.set({ now: !searching.get().now, ever: true }); }
+      if ((e.key === 'k' && (e.metaKey || e.ctrlKey)) || (e.key === '/' && !typing)) { e.preventDefault(); if (searching.get().now) closeSearch(); else openSearch(); }
     };
     addEventListener('keydown', key);
     return () => removeEventListener('keydown', key);
   }, []);
   // Search downloads the first time it is opened, then stays so it can animate out.
-  return open.ever && <Search open={open.now} onClose={closeSearch} />;
+  return open.ever && <Search open={open.now} start={open.text} onClose={closeSearch} />;
 }
-const closeSearch = () => searching.set({ now: false, ever: true });

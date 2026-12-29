@@ -1,5 +1,6 @@
 import { Combobox as ComboboxPrimitive } from '@base-ui/react/combobox';
-import { CheckIcon, ChevronsUpDownIcon, SearchIcon } from 'lucide-react';
+import { CheckIcon, ChevronsUpDownIcon } from 'lucide-react';
+import { SearchGlass } from '@/components/SearchGlass';
 import { InputGroup, InputGroupAddon, InputGroupInput } from '@/components/ui/input-group';
 import { cn } from '@/lib/utils';
 
@@ -14,10 +15,10 @@ function ComboboxTrigger({ className, children, ...props }: ComboboxPrimitive.Tr
   );
 }
 
-function ComboboxInput({ className, ...props }: ComboboxPrimitive.Input.Props) {
+function ComboboxInput({ className, busy = false, ...props }: ComboboxPrimitive.Input.Props & { busy?: boolean }) {
   return (
     <InputGroup className={cn('shrink-0 dark:bg-background', className as string)}>
-      <InputGroupAddon><SearchIcon /></InputGroupAddon>
+      <InputGroupAddon><SearchGlass busy={busy} /></InputGroupAddon>
       <ComboboxPrimitive.Input render={<InputGroupInput autoCapitalize="none" autoCorrect="off" spellCheck={false} enterKeyHint="search" />} {...props} />
     </InputGroup>
   );

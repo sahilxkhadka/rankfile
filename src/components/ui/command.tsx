@@ -1,17 +1,17 @@
 import { Command as CommandPrimitive } from 'cmdk';
-import { SearchIcon } from 'lucide-react';
 import type { ComponentProps, ReactNode } from 'react';
+import { SearchGlass } from '@/components/SearchGlass';
 import { cn } from '@/lib/utils';
 
 function Command({ className, ...props }: ComponentProps<typeof CommandPrimitive>) {
   return <CommandPrimitive data-slot="command" className={cn('flex size-full min-h-0 flex-col overflow-hidden', className)} {...props} />;
 }
 
-/** `children` sit after the field, for a close button. */
-function CommandInput({ className, children, ...props }: Omit<ComponentProps<typeof CommandPrimitive.Input>, 'children'> & { children?: ReactNode }) {
+/** `children` sit after the field, for a close button. `busy` is while its results are on their way. */
+function CommandInput({ className, busy = false, children, ...props }: Omit<ComponentProps<typeof CommandPrimitive.Input>, 'children'> & { busy?: boolean; children?: ReactNode }) {
   return (
     <div data-slot="command-input-wrapper" className="flex shrink-0 items-center gap-3 border-b border-border py-2 pr-2 pl-5">
-      <SearchIcon className="size-5 shrink-0 text-muted-foreground" />
+      <span className="text-muted-foreground"><SearchGlass busy={busy} /></span>
       <CommandPrimitive.Input data-slot="command-input" className={cn('h-12 min-w-0 flex-1 bg-transparent text-xl font-semibold outline-none placeholder:font-medium placeholder:text-muted-foreground', className)} {...props} />
       {children}
     </div>

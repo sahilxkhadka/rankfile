@@ -114,6 +114,15 @@
   @keyframes climb-1 { 0%, 83.3%, 100% { translate: 0 0; } 16.7%, 66.7% { translate: 0 76px; } 33.3%, 50% { translate: 0 106px; } }
   @keyframes climb-2 { 0%, 16.7%, 100% { translate: 0 0; } 33.3%, 83.3% { translate: 0 -30px; } 50%, 66.7% { translate: 0 -106px; } }
   .busy { overflow: hidden; }
+  /* In a search box it starts at once, already standing, since typing pauses for only a moment. */
+  .glass { position: relative; display: grid; place-items: center; flex: none; width: 24px; height: 24px; }
+  .glass > svg { width: 20px; height: 20px; transition: opacity 0.15s, scale 0.15s; }
+  .glass[data-busy] > svg { opacity: 0; scale: 0.6; }
+  .glass .loader { position: absolute; inset: 0; animation: appear 0.12s backwards; }
+  @media (prefers-reduced-motion: no-preference) {
+    .glass .loader .climb { animation: var(--climb) 1.8s var(--spring) infinite; }
+    .glass .loader path { animation: none; }
+  }
 
   /* Navigation */
   .nav { position: sticky; z-index: 30; top: 0; display: flex; align-items: center; gap: 22px; height: var(--bar); padding: 0 var(--gutter); background: var(--sky); border-bottom: 1px solid var(--line); }

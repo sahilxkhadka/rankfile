@@ -22,9 +22,11 @@ export type RankTableProps = {
   moves?: boolean;
   /** A fact about these people, to go with what the ranking counts. */
   note?: string;
+  /** What was searched for, to mark where it matches. */
+  sought?: string;
 };
 
-export function RankTable({ users, lens, places, home, moves = false, note }: RankTableProps) {
+export function RankTable({ users, lens, places, home, moves = false, note, sought = '' }: RankTableProps) {
   const mixed = home instanceof Map;
   const claude = lens.key === 'claude';
   const counts = tabOf(lens) === 'contributions';
@@ -39,7 +41,7 @@ export function RankTable({ users, lens, places, home, moves = false, note }: Ra
             return (
               <m.tr key={u.login} layout={i < 30 ? 'position' : false} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0, transition: { duration: 0.08 } }} transition={{ type: 'spring', stiffness: 380, damping: 40 }}>
                 <td className="rank">{rank}{moves && <Move by={u.before ? u.before - rank : 0} />}</td>
-                <th scope="row"><Link href={devPath(place.slug, u)}><FlaggedFace id={u.id} login={u.login} size={42} from={mixed ? place : undefined} /><b>{u.login}</b></Link></th>
+                <th scope="row"><Link href={devPath(place.slug, u)}><FlaggedFace id={u.id} login={u.login} size={42} from={mixed ? place : undefined} /><Name user={u} sought={sought} /></Link></th>
                 <td className="wide roomy"><Spark weeks={u.weeks} /></td>
                 <td className="n value">{show(lens, u)}{claude && !claudeUnclear(u) && <small>{claudeShare(u)}% of all</small>}{counts && u.private > 0 && <small>{lens.within ? '' : '+'}{num(u.private)} private</small>}</td>
               </m.tr>
@@ -49,6 +51,13 @@ export function RankTable({ users, lens, places, home, moves = false, note }: Ra
       </tbody>
     </table>
   );
+}
+
+/** The username, with the letters that were searched for marked. The person's name shows only when that is what matched. */
+function Name({ user: { login, name }, sought }: { user: Row; sought: string }) {
+  const at = sought ? login.toLowerCase().indexOf(sought) : -1;
+  if (at < 0) return <span><b>{login}</b>{sought && <small>{name}</small>}</span>;
+  return <span><b>{login.slice(0, at)}<mark>{login.slice(at, at + sought.length)}</mark>{login.slice(at + sought.length)}</b></span>;
 }
 
 /** What the numbers in the last column count. */

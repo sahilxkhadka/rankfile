@@ -36,7 +36,7 @@ export function Nav() {
           {MAIN.map(({ to, label }) => <Link key={to} href={to} {...state(to)}>{label}{lit(to) && <m.i layoutId="here" className="here" />}</Link>)}
         </nav>
         <div className="flex gap-2">
-          <Button variant="secondary" size="round" className="max-[860px]:hidden" onClick={openSearch} aria-label="Search" title="Search (press /)"><SearchIcon /></Button>
+          <Button variant="secondary" size="round" className="max-[860px]:hidden" onClick={() => openSearch()} aria-label="Search" title="Search (press /)"><SearchIcon /></Button>
           <Theme />
         </div>
       </header>
@@ -48,7 +48,7 @@ export function Nav() {
             <span>{lit(to) && <m.i layoutId="tab" transition={{ type: 'spring', stiffness: 500, damping: 38 }} />}<Icon size={21} aria-hidden="true" /></span>{label}
           </Link>
         ))}
-        <button onClick={openSearch}><span><SearchIcon size={21} aria-hidden="true" /></span>Search</button>
+        <button onClick={() => openSearch()}><span><SearchIcon size={21} aria-hidden="true" /></span>Search</button>
       </nav>
     </>
   );
