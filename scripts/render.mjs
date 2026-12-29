@@ -199,7 +199,7 @@ ${board('Cities', cities.map((city) => { const users = c.users.filter((u) => liv
 ## Also leading
 
 <table>
-${extra.map(([other, best], i) => `<tr><td><b>${other.title === 'Streak' ? 'Longest streak' : other.title === 'Rising' ? 'Rising fastest' : 'Most reviews'}</b></td><td>${best.map((u) => `${named(u, show(other, u).replaceAll(' ', '&nbsp;'))}`).join(' ')}${i ? '' : fill(up)}</td></tr>`).join('\n')}
+${extra.map(([other, best], i) => `<tr><td><b>${other.title === 'Streak' ? 'Longest streak' : other.title === 'Rising' ? 'Rising fastest' : 'Most reviews'}</b></td><td>${best.map((u) => `${named(u, show(other, u).replaceAll(' ', '&nbsp;'))}`).join(' ')}${i ? '' : fill(up, 840)}</td></tr>`).join('\n')}
 </table>
 
 ## On this list?
