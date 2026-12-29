@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/huseinzol05"><img src="https://avatars.githubusercontent.com/u/19810909?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/huseinzol05">huseinzol05</a></b><br><sub>HUSEIN&nbsp;ZOLKEPLI</sub><br><br><b>1,906</b><br><sub>followers</sub><br><br><sub>Kedah</sub><br><sub><a href="https://github.com/huseinzol05/Stock-Prediction-Models">Stock-Prediction-…</a> ★ 9.5k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/crynobone"><img src="https://avatars.githubusercontent.com/u/172966?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/crynobone">crynobone</a></b><br><sub>Mior&nbsp;Muhammad&nbsp;Zaki</sub> | **1,793** | 814 | <a href="https://github.com/crynobone/mailtracker">mailtracker</a><br><sub>★ 6</sub> | <a href="https://github.com/laravel">laravel</a> |
 | 5 | <a href="https://github.com/rc-chuah"><img src="https://avatars.githubusercontent.com/u/44928288?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rc-chuah">rc-chuah</a></b><br><sub>RC&nbsp;Chuah</sub> | **1,786** | 716 | <a href="https://github.com/rc-chuah/Kali-Nethunter-In-Termux">Kali-Nethunter-In…</a><br><sub>★ 319</sub> | &#64;RaynerSec &#64;Design-Engi…<br><sub>Shah Alam</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/dosm-malaysia"><img src="https://avatars.githubusercontent.com/u/105629152?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dosm-malaysia">dosm-malaysia</a></b><br><sub>Department&nbsp;of&nbsp;Statistic…</sub> | **216** | 235 | <a href="https://github.com/dosm-malaysia/opendosm-front">opendosm-front</a><br><sub>★ 50</sub> | <sub>Putrajaya</sub> |
 | 52 | <a href="https://github.com/zulhfreelancer"><img src="https://avatars.githubusercontent.com/u/3416976?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/zulhfreelancer">zulhfreelancer</a></b><br><sub>Zulhilmi&nbsp;Zainudin</sub> | **215** | 123 | <a href="https://github.com/zulhfreelancer/aws-codepipeline-action">aws-codepipeline-…</a><br><sub>★ 23</sub> |  |

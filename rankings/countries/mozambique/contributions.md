@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/KainNhantumbo"><img src="https://avatars.githubusercontent.com/u/94811573?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/KainNhantumbo">KainNhantumbo</a></b><br><sub>Ubelloch</sub><br><br><b>979</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/KainNhantumbo/maron-themes">maron-themes</a> ★ 9</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/rnrnshn"><img src="https://avatars.githubusercontent.com/u/26844915?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rnrnshn">rnrnshn</a></b><br><sub>rurushu</sub> | **731** | 2,053 | <a href="https://github.com/rnrnshn/dotsync">dotsync</a><br><sub>★ 2</sub> | <a href="https://github.com/Maputo-Frontenders">Maputo-Frontenders</a> |
 | 5 | <a href="https://github.com/henck"><img src="https://avatars.githubusercontent.com/u/10880501?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/henck">henck</a></b><br><sub>Alexander&nbsp;van&nbsp;Oostenrijk</sub> | **649** | 324 | <a href="https://github.com/henck/rtf-html-php">rtf-html-php</a><br><sub>★ 106</sub> | Independent Software<br><sub>Maputo</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/marinoricardo"><img src="https://avatars.githubusercontent.com/u/74591655?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/marinoricardo">marinoricardo</a></b><br><sub>Marino&nbsp;Ricardo</sub> | **69** | 0 | <a href="https://github.com/marinoricardo/divisoes-administrativas-api">divisoes-administ…</a><br><sub>★ 7</sub> | Aprender a Programar |
 | 52 | <a href="https://github.com/Delson24"><img src="https://avatars.githubusercontent.com/u/226465610?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Delson24">Delson24</a></b><br><sub>Delson&nbsp;Mafumo</sub> | **67** | 0 | <a href="https://github.com/Delson24/Aula-Python">Aula-Python</a><br><sub>★ 3</sub> |  |

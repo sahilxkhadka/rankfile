@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/nazt"><img src="https://avatars.githubusercontent.com/u/89108?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/nazt">nazt</a></b><br><sub>Nat</sub><br><br><b>23,028</b><br><sub>public contributions</sub><br><br><sub>Chiang Mai Maker Club · Chiang Mai</sub><br><sub><a href="https://github.com/nazt/weyermann-malt-productpage">weyermann-malt-pr…</a> ★ 13</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/bflatastic"><img src="https://avatars.githubusercontent.com/u/46063141?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bflatastic">bflatastic</a></b><br><sub>BFlat</sub> | **20,748** | 11,956 | <a href="https://github.com/bflatastic/craftops">craftops</a><br><sub>★ 2</sub> | <sub>Bangkok</sub> |
 | 5 | <a href="https://github.com/bact"><img src="https://avatars.githubusercontent.com/u/128572?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bact">bact</a></b><br><sub>Arthit&nbsp;Suriyawongkul</sub> | **16,299** | 0 | <a href="https://github.com/bact/constitution">constitution</a><br><sub>★ 11</sub> | SPDX AI Working Group<br><sub>Dublin and Bangkok</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ocodo"><img src="https://avatars.githubusercontent.com/u/71587?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ocodo">ocodo</a></b> | **996** | 0 | <a href="https://github.com/ocodo/autothemer">autothemer</a><br><sub>★ 145</sub> | <a href="https://github.com/ocodo-labs">ocodo-labs</a> |
 | 52 | <a href="https://github.com/PoomSmart"><img src="https://avatars.githubusercontent.com/u/3608783?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/PoomSmart">PoomSmart</a></b><br><sub>Thatchapon&nbsp;Unprasert</sub> | **987** | 1 | <a href="https://github.com/PoomSmart/IDAObjcTypes">IDAObjcTypes</a><br><sub>★ 430</sub> | Agoda<br><sub>Bangkok</sub> |

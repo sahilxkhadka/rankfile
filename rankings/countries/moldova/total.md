@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/icaliman"><img src="https://avatars.githubusercontent.com/u/4498933?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/icaliman">icaliman</a></b><br><sub>Ion&nbsp;Căliman</sub><br><br><b>17,365</b><br><sub>contributions</sub><br><br><sub>XLITE DEV</sub><br><sub><a href="https://github.com/icaliman/parse-cheerio">parse-cheerio</a> ★ 11</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/danlapteacru"><img src="https://avatars.githubusercontent.com/u/6186169?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/danlapteacru">danlapteacru</a></b><br><sub>Dan&nbsp;Lapteacru</sub> | **15,481** | 2,278 | <a href="https://github.com/danlapteacru/facetwp-local-json">facetwp-local-json</a><br><sub>★ 4</sub> | <sub>Ungheni</sub> |
 | 5 | <a href="https://github.com/Nemo-Illusionist"><img src="https://avatars.githubusercontent.com/u/7287182?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Nemo-Illusionist">Nemo-Illusionist</a></b><br><sub>Peter&nbsp;Radilov</sub> | **12,615** | 2,129 | <a href="https://github.com/Nemo-Illusionist/claude-code-account-switcher">claude-code-accou…</a><br><sub>★ 40</sub> | <a href="https://github.com/ApprovalMax">ApprovalMax</a> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/georgeciubotaru"><img src="https://avatars.githubusercontent.com/u/8217518?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/georgeciubotaru">georgeciubotaru</a></b><br><sub>George&nbsp;Ciubotaru</sub> | **1,643** | 52 | <a href="https://github.com/georgeciubotaru/novajeti.io">novajeti.io</a><br><sub>★ 4</sub> | <sub>Chisinau</sub> |
 | 52 | <a href="https://github.com/hoqua"><img src="https://avatars.githubusercontent.com/u/11320835?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hoqua">hoqua</a></b><br><sub>Dmitrii&nbsp;Zolotuhin</sub> | **1,633** | 367 | <a href="https://github.com/hoqua/full-stack">full-stack</a><br><sub>★ 36</sub> |  |

@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/ammarahm-ed"><img src="https://avatars.githubusercontent.com/u/40239442?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/ammarahm-ed">ammarahm-ed</a></b><br><sub>Ammar&nbsp;Ahmed</sub><br><br><b>865</b><br><sub>points</sub><br><br><sub><a href="https://github.com/streetwriters">streetwriters</a></sub><br><sub><a href="https://github.com/ammarahm-ed/react-native-actions-sheet">react-native-acti…</a> ★ 2.2k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Dani-8"><img src="https://avatars.githubusercontent.com/u/156370366?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Dani-8">Dani-8</a></b><br><sub>Daniyal</sub> | **865** | 9,133 | <a href="https://github.com/Dani-8/DevGarden">DevGarden</a><br><sub>★ 57</sub> | <sub>Karachi</sub> |
 | 5 | <a href="https://github.com/shanraisshan"><img src="https://avatars.githubusercontent.com/u/11731897?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/shanraisshan">shanraisshan</a></b><br><sub>Shayan&nbsp;Rais</sub> | **858** | 2,202 | <a href="https://github.com/shanraisshan/claude-code-best-practice">claude-code-best-…</a><br><sub>★ 77k</sub> | disrupt.com<br><sub>Karachi</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ZainRk"><img src="https://avatars.githubusercontent.com/u/72198369?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ZainRk">ZainRk</a></b><br><sub>ZAINKEEPSCODE</sub> | **597** | 21 | <a href="https://github.com/ZainRk/Personal-Portfolio-React">Personal-Portfoli…</a><br><sub>★ 298</sub> | ZAINKEEPSCODE |
 | 52 | <a href="https://github.com/connect2abdulaziz"><img src="https://avatars.githubusercontent.com/u/141150154?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/connect2abdulaziz">connect2abdulaziz</a></b><br><sub>Abdul&nbsp;Aziz</sub> | **590** | 134 | <a href="https://github.com/connect2abdulaziz/legaldivorcedocs">legaldivorcedocs</a><br><sub>★ 1</sub> | <a href="https://github.com/Ace-Roadside">Ace-Roadside</a><br><sub>Lahore</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/JaffarAman"><img src="https://avatars.githubusercontent.com/u/65033254?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/JaffarAman">JaffarAman</a></b><br><sub>Jaffar&nbsp;Aman</sub> | **456** | 108 | <a href="https://github.com/JaffarAman/SMIT-batch09-MWF">SMIT-batch09-MWF</a><br><sub>★ 13</sub> | HiringMine<br><sub>Karachi</sub> |
 | 102 | <a href="https://github.com/ali-faraz-py"><img src="https://avatars.githubusercontent.com/u/241420226?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ali-faraz-py">ali-faraz-py</a></b><br><sub>Syed&nbsp;Muhammad&nbsp;Ali&nbsp;Faraz</sub> | **450** | 515 | <a href="https://github.com/ali-faraz-py/deepfake-detector">deepfake-detector</a><br><sub>★ 34</sub> | <sub>Lahore</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="214" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>27%</sub> | 67 | <a href="https://github.com/Dani-8"><img align="center" src="https://avatars.githubusercontent.com/u/156370366?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Dani-8">Dani-8</a> | <a href="https://github.com/SENODROOM"><img align="center" src="https://avatars.githubusercontent.com/u/136210526?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/SENODROOM">SENODROOM</a> | <a href="https://github.com/waleedcodes"><img align="center" src="https://avatars.githubusercontent.com/u/110061477?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/waleedcodes">waleedcodes</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>22%</sub> | 53 | <a href="https://github.com/AhmadHassan-BTed"><img align="center" src="https://avatars.githubusercontent.com/u/123323526?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AhmadHassan-BTed">AhmadHassan-BTed</a> | <a href="https://github.com/EimanTahir027"><img align="center" src="https://avatars.githubusercontent.com/u/277070735?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/EimanTahir027">EimanTahir027</a> | <a href="https://github.com/shanraisshan"><img align="center" src="https://avatars.githubusercontent.com/u/11731897?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/shanraisshan">shanraisshan</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="136" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="310" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Karachi | 78 | <a href="https://github.com/Dani-8"><img align="center" src="https://avatars.githubusercontent.com/u/156370366?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Dani-8">Dani-8</a> | <a href="https://github.com/shanraisshan"><img align="center" src="https://avatars.githubusercontent.com/u/11731897?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/shanraisshan">shanraisshan</a> | <a href="https://github.com/mashhoodr"><img align="center" src="https://avatars.githubusercontent.com/u/890800?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mashhoodr">mashhoodr</a> |
 | Lahore | 42 | <a href="https://github.com/SENODROOM"><img align="center" src="https://avatars.githubusercontent.com/u/136210526?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/SENODROOM">SENODROOM</a> | <a href="https://github.com/farhanashrafdev"><img align="center" src="https://avatars.githubusercontent.com/u/53370109?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/farhanashrafdev">farhanashrafdev</a> | <a href="https://github.com/naveed-ahmad"><img align="center" src="https://avatars.githubusercontent.com/u/701567?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/naveed-ahmad">naveed-ahmad</a> |
@@ -307,7 +307,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="286" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="466" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/Dani-8"><img align="center" src="https://avatars.githubusercontent.com/u/156370366?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Dani-8">Dani-8</a><br><sub>365+ days</sub> | <a href="https://github.com/waleedcodes"><img align="center" src="https://avatars.githubusercontent.com/u/110061477?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/waleedcodes">waleedcodes</a><br><sub>365+ days</sub> | <a href="https://github.com/AsharibAli"><img align="center" src="https://avatars.githubusercontent.com/u/102221198?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AsharibAli">AsharibAli</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/thecodrr"><img align="center" src="https://avatars.githubusercontent.com/u/7473959?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/thecodrr">thecodrr</a><br><sub>+320%</sub> | <a href="https://github.com/sx4im"><img align="center" src="https://avatars.githubusercontent.com/u/128062316?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sx4im">sx4im</a><br><sub>+236%</sub> | <a href="https://github.com/osamaayub"><img align="center" src="https://avatars.githubusercontent.com/u/77015981?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/osamaayub">osamaayub</a><br><sub>+173%</sub> |

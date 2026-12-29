@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/romankh3"><img src="https://avatars.githubusercontent.com/u/16310793?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/romankh3">romankh3</a></b><br><sub>Roman&nbsp;Beskrovnyi</sub><br><br><b>1,666</b><br><sub>followers</sub><br><br><sub>UzumTech · Tashkent</sub><br><sub><a href="https://github.com/romankh3/image-comparison">image-comparison</a> ★ 402</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Zuhriddin2010"><img src="https://avatars.githubusercontent.com/u/233602085?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Zuhriddin2010">Zuhriddin2010</a></b><br><sub>zuhriddin</sub> | **981** | 448 | <a href="https://github.com/Zuhriddin2010/Vorislar_darslari_9">Vorislar&#95;darslari…</a><br><sub>★ 19</sub> | IT park |
 | 5 | <a href="https://github.com/foregroundUser"><img src="https://avatars.githubusercontent.com/u/123409030?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/foregroundUser">foregroundUser</a></b><br><sub>Khasan</sub> | **940** | 481 | <a href="https://github.com/foregroundUser/modachi-crm">modachi-crm</a><br><sub>★ 1</sub> | Sozo |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ismoilovdevml"><img src="https://avatars.githubusercontent.com/u/107093598?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ismoilovdevml">ismoilovdevml</a></b><br><sub>Otabek&nbsp;Ismoilov</sub> | **218** | 719 | <a href="https://github.com/ismoilovdevml/devops-journey">devops-journey</a><br><sub>★ 143</sub> | Ucell<br><sub>Tashkent</sub> |
 | 52 | <a href="https://github.com/wahidustoz"><img src="https://avatars.githubusercontent.com/u/30383473?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/wahidustoz">wahidustoz</a></b><br><sub>Wahid&nbsp;Abduhakimov</sub> | **217** | 333 | <a href="https://github.com/wahidustoz/durgerking">durgerking</a><br><sub>★ 5</sub> | &#64;gluwa, &#64;ilmhub-uz<br><sub>South Korea</sub> |

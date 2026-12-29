@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/fairbird"><img src="https://avatars.githubusercontent.com/u/1761779?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/fairbird">fairbird</a></b><br><sub>RAED</sub><br><br><b>120</b><br><sub>followers</sub><br><br><sub>&#40;Enigma2 Developer&#41;</sub><br><sub><a href="https://github.com/fairbird/NCam">NCam</a> ★ 33</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/burhan"><img src="https://avatars.githubusercontent.com/u/603112?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/burhan">burhan</a></b><br><sub>Burhan&nbsp;Khalid</sub> | **114** | 235 | <a href="https://github.com/burhan/knet-client">knet-client</a><br><sub>★ 16</sub> |  |
 | 5 | <a href="https://github.com/0xRar"><img src="https://avatars.githubusercontent.com/u/33517160?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/0xRar">0xRar</a></b> | **113** | 137 | <a href="https://github.com/0xRar/VT-CLI">VT-CLI</a><br><sub>★ 18</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/jyaserysf"><img src="https://avatars.githubusercontent.com/u/87940187?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jyaserysf">jyaserysf</a></b><br><sub>Jood&nbsp;AlYusuf</sub> | **19** | 48 | <a href="https://github.com/jyaserysf/333-Project">333-Project</a><br><sub>★ 1</sub> | University of Bahrain |
 | 52 | <a href="https://github.com/ov-tron"><img src="https://avatars.githubusercontent.com/u/48655846?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ov-tron">ov-tron</a></b><br><sub>ov&nbsp;-&nbsp;Tron</sub> | **18** | 507 | <a href="https://github.com/ov-tron/altV-Manager">altV-Manager</a><br><sub>★ 11</sub> | <a href="https://github.com/ov-studio">ov-studio</a><br><sub>Amwaj</sub> |

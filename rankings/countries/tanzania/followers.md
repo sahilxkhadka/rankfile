@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/lykmapipo"><img src="https://avatars.githubusercontent.com/u/1610857?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/lykmapipo">lykmapipo</a></b><br><sub>lally&nbsp;elias</sub><br><br><b>1,131</b><br><sub>followers</sub><br><br><sub>&#64;tehamalab &#64;anzalab &#64;Co… · Dar es salaam</sub><br><sub><a href="https://github.com/lykmapipo/kue-scheduler">kue-scheduler</a> ★ 240</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/karimshaban01"><img src="https://avatars.githubusercontent.com/u/94116967?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/karimshaban01">karimshaban01</a></b><br><sub>Karim&nbsp;S.&nbsp;Haruna</sub> | **1,068** | 306 | <a href="https://github.com/karimshaban01/karimshaban01">karimshaban01</a><br><sub>★ 6</sub> | <sub>ARUSHA</sub> |
 | 5 | <a href="https://github.com/avict18"><img src="https://avatars.githubusercontent.com/u/153264648?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/avict18">avict18</a></b><br><sub>Aaron&nbsp;Vic</sub> | **1,025** | 169 | <a href="https://github.com/avict18/wifite-3.0">wifite-3.0</a><br><sub>★ 36</sub> | Ziplies |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Shija-cmd"><img src="https://avatars.githubusercontent.com/u/82152746?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Shija-cmd">Shija-cmd</a></b><br><sub>Shija</sub> | **100** | 308 |  | MITSOL |
 | 52 | <a href="https://github.com/MrishoLukamba"><img src="https://avatars.githubusercontent.com/u/69342343?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MrishoLukamba">MrishoLukamba</a></b><br><sub>Mrisho&nbsp;Lukamba</sub> | **100** | 303 | <a href="https://github.com/MrishoLukamba/succinct-summer-2.5">succinct-summer-2…</a><br><sub>★ 4</sub> | <sub>Dar es salaam</sub> |

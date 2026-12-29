@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Beefy-py"><img src="https://avatars.githubusercontent.com/u/52549888?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Beefy-py">Beefy-py</a></b><br><sub>Kenny&nbsp;Hoft</sub><br><br><b>525</b><br><sub>points</sub><br><br><sub>The Key Initiative · Commwijne</sub><br><sub><a href="https://github.com/Beefy-py/local_covid_dara_sender_with_Twilio">local&#95;covid&#95;dara&#95;…</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/giannisanni"><img src="https://avatars.githubusercontent.com/u/115853836?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/giannisanni">giannisanni</a></b><br><sub>Gianni&nbsp;Sanrochman</sub> | **519** | 701 | <a href="https://github.com/giannisanni/pulsar">pulsar</a><br><sub>★ 245</sub> | <sub>Paramaribo</sub> |
 | 5 | <a href="https://github.com/SynoSoftware"><img src="https://avatars.githubusercontent.com/u/186799761?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SynoSoftware">SynoSoftware</a></b><br><sub>Mario&nbsp;S.</sub> | **508** | 1,734 | <a href="https://github.com/SynoSoftware/TinyTorrent2">TinyTorrent2</a><br><sub>★ 5</sub> | Synapse N.V.<br><sub>Paramaribo</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/vhisham-singh"><img src="https://avatars.githubusercontent.com/u/359939788?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vhisham-singh">vhisham-singh</a></b><br><sub>Vhisham&nbsp;Singh</sub> | **114** | 14 |  |  |
 | 52 | <a href="https://github.com/Zakkur17"><img src="https://avatars.githubusercontent.com/u/74941919?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Zakkur17">Zakkur17</a></b><br><sub>Zakkur&nbsp;Lie-A-Ling</sub> | **114** | 2 |  |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/VeditamB"><img src="https://avatars.githubusercontent.com/u/140553329?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/VeditamB">VeditamB</a></b><br><sub>Veditam&nbsp;Bishoen</sub> | **36** | 0 |  | <sub>Paramaribo</sub> |
 | 102 | <a href="https://github.com/Karijoleksono-Hanif"><img src="https://avatars.githubusercontent.com/u/84481365?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Karijoleksono-Hanif">Karijoleksono-Hanif</a></b><br><sub>Hanif&nbsp;Karijoleksono</sub> | **34** | 0 |  |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="122" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="296" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>21%</sub> | 27 | <a href="https://github.com/SuriRent"><img align="center" src="https://avatars.githubusercontent.com/u/252101088?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/SuriRent">SuriRent</a> | <a href="https://github.com/nerkarso"><img align="center" src="https://avatars.githubusercontent.com/u/25533683?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/nerkarso">nerkarso</a> | <a href="https://github.com/pawiromitchel"><img align="center" src="https://avatars.githubusercontent.com/u/11035568?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/pawiromitchel">pawiromitchel</a> |
 | <img src="../../art/languages/html.svg" width="12" height="12" alt="">&nbsp;HTML&nbsp;<sub>20%</sub> | 26 | <a href="https://github.com/Karel95"><img align="center" src="https://avatars.githubusercontent.com/u/162202243?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Karel95">Karel95</a> | <a href="https://github.com/Wir2494"><img align="center" src="https://avatars.githubusercontent.com/u/43324412?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Wir2494">Wir2494</a> | <a href="https://github.com/ShawnMeo"><img align="center" src="https://avatars.githubusercontent.com/u/153553004?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ShawnMeo">ShawnMeo</a> |
@@ -297,13 +297,13 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="302" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="476" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Paramaribo | 92 | <a href="https://github.com/rafageist"><img align="center" src="https://avatars.githubusercontent.com/u/25892480?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rafageist">rafageist</a> | <a href="https://github.com/giannisanni"><img align="center" src="https://avatars.githubusercontent.com/u/115853836?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/giannisanni">giannisanni</a> | <a href="https://github.com/SynoSoftware"><img align="center" src="https://avatars.githubusercontent.com/u/186799761?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/SynoSoftware">SynoSoftware</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="354" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="534" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/rafageist"><img align="center" src="https://avatars.githubusercontent.com/u/25892480?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rafageist">rafageist</a><br><sub>365+ days</sub> | <a href="https://github.com/doctorneon"><img align="center" src="https://avatars.githubusercontent.com/u/20304263?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/doctorneon">doctorneon</a><br><sub>92 days</sub> | <a href="https://github.com/ragnarok22"><img align="center" src="https://avatars.githubusercontent.com/u/8838803?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ragnarok22">ragnarok22</a><br><sub>29 days</sub> |
 | **Rising fastest** | <a href="https://github.com/Sh1vZ"><img align="center" src="https://avatars.githubusercontent.com/u/38445188?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Sh1vZ">Sh1vZ</a><br><sub>+12%</sub> | <a href="https://github.com/nerkarso"><img align="center" src="https://avatars.githubusercontent.com/u/25533683?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/nerkarso">nerkarso</a><br><sub>+6%</sub> | <a href="https://github.com/rafageist"><img align="center" src="https://avatars.githubusercontent.com/u/25892480?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rafageist">rafageist</a><br><sub>+4%</sub> |

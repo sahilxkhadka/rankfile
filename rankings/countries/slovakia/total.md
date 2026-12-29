@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/filippofilip95"><img src="https://avatars.githubusercontent.com/u/10739349?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/filippofilip95">filippofilip95</a></b><br><sub>Filip&nbsp;Papranec</sub><br><br><b>19,048</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/Digitaliko">Digitaliko</a></sub><br><sub><a href="https://github.com/filippofilip95/car-logos-dataset">car-logos-dataset</a> ★ 277</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/bazo"><img src="https://avatars.githubusercontent.com/u/181588?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bazo">bazo</a></b><br><sub>Martin&nbsp;Bazik</sub> | **18,333** | 105 | <a href="https://github.com/bazo/satis-gui">satis-gui</a><br><sub>★ 13</sub> |  |
 | 5 | <a href="https://github.com/mrshu"><img src="https://avatars.githubusercontent.com/u/461491?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mrshu">mrshu</a></b><br><sub>Marek&nbsp;Šuppa</sub> | **18,254** | 4,697 | <a href="https://github.com/mrshu/github-statuses">github-statuses</a><br><sub>★ 584</sub> |  |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/michalkvasnicak"><img src="https://avatars.githubusercontent.com/u/174716?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/michalkvasnicak">michalkvasnicak</a></b><br><sub>Michal&nbsp;Kvasničák</sub> | **3,097** | 648 | <a href="https://github.com/michalkvasnicak/aws-lambda-graphql">aws-lambda-graphql</a><br><sub>★ 458</sub> | <a href="https://github.com/brosoft-sk">brosoft-sk</a><br><sub>Trnava</sub> |
 | 52 | <a href="https://github.com/xar"><img src="https://avatars.githubusercontent.com/u/184865?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/xar">xar</a></b><br><sub>Samuel</sub> | **3,012** | 202 | <a href="https://github.com/xar/queryline">queryline</a><br><sub>★ 19</sub> | <sub>Bratislava</sub> |

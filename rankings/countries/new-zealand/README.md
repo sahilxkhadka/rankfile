@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/ioquatix"><img src="https://avatars.githubusercontent.com/u/30030?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/ioquatix">ioquatix</a></b><br><sub>Samuel&nbsp;Williams</sub><br><br><b>897</b><br><sub>points</sub><br><br><sub>Orion Transfer Ltd · Ōtautahi</sub><br><sub><a href="https://github.com/ioquatix/relaxo">relaxo</a> ★ 181</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ryanbr"><img src="https://avatars.githubusercontent.com/u/1659004?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ryanbr">ryanbr</a></b><br><sub>Fanboynz</sub> | **895** | 64,606 | <a href="https://github.com/ryanbr/fanboy-adblock">fanboy-adblock</a><br><sub>★ 368</sub> | <a href="https://github.com/Brave">Brave</a> |
 | 5 | <a href="https://github.com/ChanMeng666"><img src="https://avatars.githubusercontent.com/u/150320866?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ChanMeng666">ChanMeng666</a></b><br><sub>Chan&nbsp;Meng</sub> | **891** | 14,558 | <a href="https://github.com/ChanMeng666/archlang">archlang</a><br><sub>★ 484</sub> | Lincoln University &#40;NZ&#41; |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/elalish"><img src="https://avatars.githubusercontent.com/u/1649964?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/elalish">elalish</a></b><br><sub>Emmett&nbsp;Lalish</sub> | **745** | 780 | <a href="https://github.com/elalish/manifold">manifold</a><br><sub>★ 2.6k</sub> | <sub>Wellington</sub> |
 | 52 | <a href="https://github.com/nathanpeck"><img src="https://avatars.githubusercontent.com/u/3495674?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/nathanpeck">nathanpeck</a></b><br><sub>Nathan&nbsp;Peck</sub> | **743** | 1,556 | <a href="https://github.com/nathanpeck/awesome-ecs">awesome-ecs</a><br><sub>★ 2.9k</sub> | <a href="https://github.com/portainer">portainer</a><br><sub>Auckland</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/fujin"><img src="https://avatars.githubusercontent.com/u/6873?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/fujin">fujin</a></b><br><sub>AJ&nbsp;Christensen</sub> | **585** | 78 | <a href="https://github.com/fujin/pylon">pylon</a><br><sub>★ 25</sub> | <sub>Rotorua</sub> |
 | 102 | <a href="https://github.com/iiiyu"><img src="https://avatars.githubusercontent.com/u/1130144?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/iiiyu">iiiyu</a></b><br><sub>Ewan&nbsp;Xiao</sub> | **584** | 161 | <a href="https://github.com/iiiyu/SIDownloader">SIDownloader</a><br><sub>★ 49</sub> | OhMyApps |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="205" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="379" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>16%</sub> | 39 | <a href="https://github.com/ryanbr"><img align="center" src="https://avatars.githubusercontent.com/u/1659004?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ryanbr">ryanbr</a> | <a href="https://github.com/igorcosta"><img align="center" src="https://avatars.githubusercontent.com/u/1169752?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/igorcosta">igorcosta</a> | <a href="https://github.com/RichardLitt"><img align="center" src="https://avatars.githubusercontent.com/u/910753?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/RichardLitt">RichardLitt</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>16%</sub> | 39 | <a href="https://github.com/hardbyte"><img align="center" src="https://avatars.githubusercontent.com/u/855189?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hardbyte">hardbyte</a> | <a href="https://github.com/lee101"><img align="center" src="https://avatars.githubusercontent.com/u/2122616?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/lee101">lee101</a> | <a href="https://github.com/benhoyt"><img align="center" src="https://avatars.githubusercontent.com/u/999033?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/benhoyt">benhoyt</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="234" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="408" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Auckland | 73 | <a href="https://github.com/al8n"><img align="center" src="https://avatars.githubusercontent.com/u/42351146?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/al8n">al8n</a> | <a href="https://github.com/PlagueHO"><img align="center" src="https://avatars.githubusercontent.com/u/7589164?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/PlagueHO">PlagueHO</a> | <a href="https://github.com/alanrsoares"><img align="center" src="https://avatars.githubusercontent.com/u/273334?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/alanrsoares">alanrsoares</a> |
 | Wellington | 52 | <a href="https://github.com/jesserockz"><img align="center" src="https://avatars.githubusercontent.com/u/3060199?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jesserockz">jesserockz</a> | <a href="https://github.com/pH-7"><img align="center" src="https://avatars.githubusercontent.com/u/1325411?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/pH-7">pH-7</a> | <a href="https://github.com/joshk"><img align="center" src="https://avatars.githubusercontent.com/u/8701?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/joshk">joshk</a> |
@@ -307,7 +307,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="240" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="420" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/ryanbr"><img align="center" src="https://avatars.githubusercontent.com/u/1659004?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ryanbr">ryanbr</a><br><sub>365+ days</sub> | <a href="https://github.com/jwulf"><img align="center" src="https://avatars.githubusercontent.com/u/406975?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jwulf">jwulf</a><br><sub>365+ days</sub> | <a href="https://github.com/ahdinosaur"><img align="center" src="https://avatars.githubusercontent.com/u/719605?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ahdinosaur">ahdinosaur</a><br><sub>170 days</sub> |
 | **Rising fastest** | <a href="https://github.com/christophercrouzet"><img align="center" src="https://avatars.githubusercontent.com/u/1691255?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/christophercrouzet">christophercrouzet</a><br><sub>+364%</sub> | <a href="https://github.com/oieduardorabelo"><img align="center" src="https://avatars.githubusercontent.com/u/829902?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/oieduardorabelo">oieduardorabelo</a><br><sub>+338%</sub> | <a href="https://github.com/RichardLitt"><img align="center" src="https://avatars.githubusercontent.com/u/910753?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/RichardLitt">RichardLitt</a><br><sub>+272%</sub> |

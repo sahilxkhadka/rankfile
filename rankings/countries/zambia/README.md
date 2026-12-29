@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Isaac-Zimba-J"><img src="https://avatars.githubusercontent.com/u/74758329?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Isaac-Zimba-J">Isaac-Zimba-J</a></b><br><sub>Isaac&nbsp;J&nbsp;Zimba</sub><br><br><b>674</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/Isaac-Zimba-J/Academic-Project-Repository">Academic-Project-…</a> ★ 5</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/boniface"><img src="https://avatars.githubusercontent.com/u/550236?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/boniface">boniface</a></b><br><sub>Boniface&nbsp;Kabaso</sub> | **665** | 276 | <a href="https://github.com/boniface/payrail">payrail</a><br><sub>★ 3</sub> | Zambia<br><sub>Lusaka</sub> |
 | 5 | <a href="https://github.com/b5119"><img src="https://avatars.githubusercontent.com/u/136012453?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/b5119">b5119</a></b><br><sub>Frank&nbsp;Bwalya</sub> | **658** | 528 | <a href="https://github.com/b5119/python-web-scraping-projects">python-web-scrapi…</a><br><sub>★ 10</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/WazDevZm"><img src="https://avatars.githubusercontent.com/u/121240982?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/WazDevZm">WazDevZm</a></b><br><sub>&#95;bittensor</sub> | **433** | 300 | <a href="https://github.com/WazDevZm/ZedMathAI">ZedMathAI</a><br><sub>★ 5</sub> | BongoHive AI Lab |
 | 52 | <a href="https://github.com/makayi"><img src="https://avatars.githubusercontent.com/u/16419710?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/makayi">makayi</a></b><br><sub>Mbuyu&nbsp;Makayi</sub> | **429** | 36 | <a href="https://github.com/makayi/express-tdd-tutorial">express-tdd-tutor…</a><br><sub>★ 21</sub> | <a href="https://github.com/ChipperCash">ChipperCash</a> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/SokoJames"><img src="https://avatars.githubusercontent.com/u/187570048?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SokoJames">SokoJames</a></b><br><sub>James&nbsp;Soko</sub> | **328** | 189 | <a href="https://github.com/SokoJames/SokoJames">SokoJames</a><br><sub>★ 4</sub> | <a href="https://github.com/sokonalysis">sokonalysis</a><br><sub>Lusaka</sub> |
 | 102 | <a href="https://github.com/Chuma04"><img src="https://avatars.githubusercontent.com/u/45572359?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Chuma04">Chuma04</a></b><br><sub>Chuma&nbsp;M'hango</sub> | **324** | 31 | <a href="https://github.com/Chuma04/VehicleSpeedControlSystem">VehicleSpeedContr…</a><br><sub>★ 1</sub> | Pistis Foundation Limit…<br><sub>Lusaka</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="139" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="313" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>32%</sub> | 78 | <a href="https://github.com/c00p75"><img align="center" src="https://avatars.githubusercontent.com/u/78291662?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/c00p75">c00p75</a> | <a href="https://github.com/marksikaundi"><img align="center" src="https://avatars.githubusercontent.com/u/58531374?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/marksikaundi">marksikaundi</a> | <a href="https://github.com/Doreen2002"><img align="center" src="https://avatars.githubusercontent.com/u/50717922?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Doreen2002">Doreen2002</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>15%</sub> | 36 | <a href="https://github.com/engineervix"><img align="center" src="https://avatars.githubusercontent.com/u/7713776?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/engineervix">engineervix</a> | <a href="https://github.com/b5119"><img align="center" src="https://avatars.githubusercontent.com/u/136012453?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/b5119">b5119</a> | <a href="https://github.com/namz182"><img align="center" src="https://avatars.githubusercontent.com/u/142816118?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/namz182">namz182</a> |
@@ -297,14 +297,14 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="336" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="510" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Lusaka | 164 | <a href="https://github.com/c00p75"><img align="center" src="https://avatars.githubusercontent.com/u/78291662?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/c00p75">c00p75</a> | <a href="https://github.com/engineervix"><img align="center" src="https://avatars.githubusercontent.com/u/7713776?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/engineervix">engineervix</a> | <a href="https://github.com/Isaac-Zimba-J"><img align="center" src="https://avatars.githubusercontent.com/u/74758329?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Isaac-Zimba-J">Isaac-Zimba-J</a> |
 | Ndola | 10 | <a href="https://github.com/namz182"><img align="center" src="https://avatars.githubusercontent.com/u/142816118?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/namz182">namz182</a> | <a href="https://github.com/AaronMk44"><img align="center" src="https://avatars.githubusercontent.com/u/77462566?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AaronMk44">AaronMk44</a> | <a href="https://github.com/mosesmwila"><img align="center" src="https://avatars.githubusercontent.com/u/17261110?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mosesmwila">mosesmwila</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="281" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="461" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/marksikaundi"><img align="center" src="https://avatars.githubusercontent.com/u/58531374?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/marksikaundi">marksikaundi</a><br><sub>45 days</sub> | <a href="https://github.com/S4INT25"><img align="center" src="https://avatars.githubusercontent.com/u/77964601?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/S4INT25">S4INT25</a><br><sub>44 days</sub> | <a href="https://github.com/mwala-zm"><img align="center" src="https://avatars.githubusercontent.com/u/66120792?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mwala-zm">mwala-zm</a><br><sub>27 days</sub> |
 | **Rising fastest** | <a href="https://github.com/b5119"><img align="center" src="https://avatars.githubusercontent.com/u/136012453?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/b5119">b5119</a><br><sub>+444%</sub> | <a href="https://github.com/mwan9ilwa"><img align="center" src="https://avatars.githubusercontent.com/u/31941232?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mwan9ilwa">mwan9ilwa</a><br><sub>+162%</sub> | <a href="https://github.com/ElijahMwambazi"><img align="center" src="https://avatars.githubusercontent.com/u/62639996?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ElijahMwambazi">ElijahMwambazi</a><br><sub>+123%</sub> |

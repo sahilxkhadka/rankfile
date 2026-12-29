@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/WaelTarabishi"><img src="https://avatars.githubusercontent.com/u/110033974?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/WaelTarabishi">WaelTarabishi</a></b><br><sub>Wael&nbsp;Tarabishi</sub><br><br><b>331</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/WaelTarabishi/Casecobra">Casecobra</a> ★ 4</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/SedrAlex"><img src="https://avatars.githubusercontent.com/u/145951659?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SedrAlex">SedrAlex</a></b><br><sub>Sedra&nbsp;Mhanna</sub> | **321** | 450 | <a href="https://github.com/SedrAlex/Java-script-Fund-Me">Java-script-Fund-…</a><br><sub>★ 9</sub> | Seven Technologies<br><sub>Damascus</sub> |
 | 5 | <a href="https://github.com/Rakwan007"><img src="https://avatars.githubusercontent.com/u/118732869?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Rakwan007">Rakwan007</a></b><br><sub>Rakwan</sub> | **309** | 115 | <a href="https://github.com/Rakwan007/supermarcket-python">supermarcket-pyth…</a><br><sub>★ 20</sub> | Rako |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/YamanQD"><img src="https://avatars.githubusercontent.com/u/58234003?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/YamanQD">YamanQD</a></b><br><sub>Yaman&nbsp;Qassas</sub> | **51** | 101 | <a href="https://github.com/YamanQD/AntWare">AntWare</a><br><sub>★ 84</sub> | DVCOM Technology<br><sub>Damascus</sub> |
 | 52 | <a href="https://github.com/Red1C3"><img src="https://avatars.githubusercontent.com/u/39406076?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Red1C3">Red1C3</a></b><br><sub>Mohammad&nbsp;Issawi</sub> | **48** | 226 | <a href="https://github.com/Red1C3/go-pong">go-pong</a><br><sub>★ 32</sub> | PrimeTech<br><sub>Damascus</sub> |

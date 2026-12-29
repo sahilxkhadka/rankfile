@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/sfcheung"><img src="https://avatars.githubusercontent.com/u/7019263?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/sfcheung">sfcheung</a></b><br><sub>Shu&nbsp;Fai&nbsp;Cheung</sub><br><br><b>760</b><br><sub>points</sub><br><br><sub>University of Macau · Macao</sub><br><sub><a href="https://github.com/sfcheung/semptools">semptools</a> ★ 8</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/sou350121"><img src="https://avatars.githubusercontent.com/u/26254602?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sou350121">sou350121</a></b><br><sub>KenSou</sub> | **753** | 6,567 | <a href="https://github.com/sou350121/VLA-Handbook">VLA-Handbook</a><br><sub>★ 832</sub> |  |
 | 5 | <a href="https://github.com/godbout"><img src="https://avatars.githubusercontent.com/u/121373?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/godbout">godbout</a></b><br><sub>G.</sub> | **724** | 759 | <a href="https://github.com/godbout/kindaVim.blahblah">kindaVim.blahblah</a><br><sub>★ 1k</sub> | <a href="https://github.com/Sleeplessmind-Ltd">Sleeplessmind-Ltd</a><br><sub>Macao</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ken0225"><img src="https://avatars.githubusercontent.com/u/61583324?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ken0225">ken0225</a></b><br><sub>Ke"Ken"WANG</sub> | **382** | 218 | <a href="https://github.com/ken0225/RIS-Codes-Collection">RIS-Codes-Collect…</a><br><sub>★ 1.5k</sub> | Universidade Politécnic… |
 | 52 | <a href="https://github.com/HansiChan"><img src="https://avatars.githubusercontent.com/u/20923601?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/HansiChan">HansiChan</a></b><br><sub>Colin</sub> | **381** | 30 | <a href="https://github.com/HansiChan/SoccerPredictor">SoccerPredictor</a><br><sub>★ 64</sub> | Sands |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Carsonn-Liu"><img src="https://avatars.githubusercontent.com/u/61925840?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Carsonn-Liu">Carsonn-Liu</a></b><br><sub>Liu&nbsp;Xingchen</sub> | **235** | 101 | <a href="https://github.com/Carsonn-Liu/B3BPFN">B3BPFN</a><br><sub>★ 1</sub> | Macao Polytechnic Unive… |
 | 102 | <a href="https://github.com/lyz05"><img src="https://avatars.githubusercontent.com/u/11796777?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lyz05">lyz05</a></b><br><sub>Yuanzhe&nbsp;Liu</sub> | **235** | 17 | <a href="https://github.com/lyz05/danmaku">danmaku</a><br><sub>★ 132</sub> | <sub>Macao</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="221" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="395" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>44%</sub> | 104 | <a href="https://github.com/RyanKung"><img align="center" src="https://avatars.githubusercontent.com/u/662346?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/RyanKung">RyanKung</a> | <a href="https://github.com/sou350121"><img align="center" src="https://avatars.githubusercontent.com/u/26254602?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sou350121">sou350121</a> | <a href="https://github.com/KRYPTON0078"><img align="center" src="https://avatars.githubusercontent.com/u/142139028?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/KRYPTON0078">KRYPTON0078</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>12%</sub> | 28 | <a href="https://github.com/wahengchang"><img align="center" src="https://avatars.githubusercontent.com/u/5538753?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/wahengchang">wahengchang</a> | <a href="https://github.com/1orZero"><img align="center" src="https://avatars.githubusercontent.com/u/53516684?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/1orZero">1orZero</a> | <a href="https://github.com/LunchBox"><img align="center" src="https://avatars.githubusercontent.com/u/37430?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/LunchBox">LunchBox</a> |
@@ -298,7 +298,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="279" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="459" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/KRYPTON0078"><img align="center" src="https://avatars.githubusercontent.com/u/142139028?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/KRYPTON0078">KRYPTON0078</a><br><sub>365+ days</sub> | <a href="https://github.com/K4Lok"><img align="center" src="https://avatars.githubusercontent.com/u/82365010?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/K4Lok">K4Lok</a><br><sub>227 days</sub> | <a href="https://github.com/1orZero"><img align="center" src="https://avatars.githubusercontent.com/u/53516684?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/1orZero">1orZero</a><br><sub>177 days</sub> |
 | **Rising fastest** | <a href="https://github.com/Abner199"><img align="center" src="https://avatars.githubusercontent.com/u/16055614?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Abner199">Abner199</a><br><sub>+356%</sub> | <a href="https://github.com/LHappyCureall"><img align="center" src="https://avatars.githubusercontent.com/u/84890121?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/LHappyCureall">LHappyCureall</a><br><sub>+149%</sub> | <a href="https://github.com/Boom5426"><img align="center" src="https://avatars.githubusercontent.com/u/83391363?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Boom5426">Boom5426</a><br><sub>+121%</sub> |

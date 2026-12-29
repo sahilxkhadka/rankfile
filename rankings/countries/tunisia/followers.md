@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/mdhachem"><img src="https://avatars.githubusercontent.com/u/18026408?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mdhachem">mdhachem</a></b><br><sub>Mohamed&nbsp;Dhia&nbsp;Hachem</sub><br><br><b>2,576</b><br><sub>followers</sub><br><br><sub>Vermeg · Tunise</sub><br><sub><a href="https://github.com/mdhachem/mdhachem">mdhachem</a> ★ 12</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/SelimHorri"><img src="https://avatars.githubusercontent.com/u/40203497?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SelimHorri">SelimHorri</a></b><br><sub>Selim&nbsp;Horri</sub> | **2,291** | 268 | <a href="https://github.com/SelimHorri/ecommerce-microservice-backend-app">ecommerce-microse…</a><br><sub>★ 315</sub> | Oodrive |
 | 5 | <a href="https://github.com/www-root"><img src="https://avatars.githubusercontent.com/u/47294326?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/www-root">www-root</a></b><br><sub>⚞&nbsp;Asyrm&nbsp;⚟</sub> | **1,762** | 123 | <a href="https://github.com/www-root/www-root">www-root</a><br><sub>★ 7</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/yosrikhiari"><img src="https://avatars.githubusercontent.com/u/148056014?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yosrikhiari">yosrikhiari</a></b><br><sub>Yosri&nbsp;Khiari</sub> | **256** | 674 | <a href="https://github.com/yosrikhiari/Versatile">Versatile</a><br><sub>★ 8</sub> | <sub>Kelibia</sub> |
 | 52 | <a href="https://github.com/Loukious"><img src="https://avatars.githubusercontent.com/u/24696530?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Loukious">Loukious</a></b> | **254** | 728 | <a href="https://github.com/Loukious/StreamLabsTikTokStreamKeyGenerator">StreamLabsTikTokS…</a><br><sub>★ 466</sub> |  |

@@ -18,7 +18,7 @@ Public commits in the past year that name Claude as co-author. We check the high
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Ndikuma"><img src="https://avatars.githubusercontent.com/u/114569011?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Ndikuma">Ndikuma</a></b><br><sub>Idris&nbsp;Ndikumana</sub><br><br><b>12</b><br><sub>commits with Claude</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/Ndikuma/Gevent">Gevent</a> ★ 4</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/AlexandervonWu"><img src="https://avatars.githubusercontent.com/u/44125342?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AlexandervonWu">AlexandervonWu</a></b><br><sub>Guanxuan&nbsp;Wu</sub> | **2** | 0.4% | <a href="https://github.com/AlexandervonWu/ACGN">ACGN</a><br><sub>★ 1</sub> | <a href="https://github.com/University-of-Wild-Chicken">University-of-Wild-Chicken</a><br><sub>Under The Banana Tree</sub> |
 

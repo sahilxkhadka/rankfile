@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/sdogruyol"><img src="https://avatars.githubusercontent.com/u/990485?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/sdogruyol">sdogruyol</a></b><br><sub>Serdar&nbsp;Dogruyol&nbsp;-&nbsp;Sedo…</sub><br><br><b>902</b><br><sub>points</sub><br><br><sub>&#64;iyilang &#64;kemalcr · Istanbul</sub><br><sub><a href="https://github.com/sdogruyol/awesome-ruby">awesome-ruby</a> ★ 1.3k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ardatan"><img src="https://avatars.githubusercontent.com/u/20847995?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ardatan">ardatan</a></b><br><sub>Arda&nbsp;TANRIKULU</sub> | **891** | 2,497 | <a href="https://github.com/ardatan/graphql-tools">graphql-tools</a><br><sub>★ 5.4k</sub> | <sub>Karşıyaka</sub> |
 | 5 | <a href="https://github.com/cobanov"><img src="https://avatars.githubusercontent.com/u/29142615?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/cobanov">cobanov</a></b><br><sub>Mert&nbsp;Cobanov</sub> | **890** | 3,474 | <a href="https://github.com/cobanov/PS5LM">PS5LM</a><br><sub>★ 954</sub> | <a href="https://github.com/RefikAnadolStudio">RefikAnadolStudio</a><br><sub>Kocaeli</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Fcakiroglu16"><img src="https://avatars.githubusercontent.com/u/46678087?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Fcakiroglu16">Fcakiroglu16</a></b><br><sub>Fatih&nbsp;Çakıroğlu</sub> | **696** | 393 | <a href="https://github.com/Fcakiroglu16/onion-architecture-cqrs-example">onion-architectur…</a><br><sub>★ 69</sub> | Home Office<br><sub>Ankara</sub> |
 | 52 | <a href="https://github.com/enderahmetyurt"><img src="https://avatars.githubusercontent.com/u/447588?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/enderahmetyurt">enderahmetyurt</a></b><br><sub>Ender&nbsp;Ahmet&nbsp;Yurt</sub> | **687** | 264 | <a href="https://github.com/enderahmetyurt/bilisim_sozlugu">bilisim&#95;sozlugu</a><br><sub>★ 30</sub> | <a href="https://github.com/teamtailor">teamtailor</a><br><sub>Ünye</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/CSD-1993"><img src="https://avatars.githubusercontent.com/u/58990722?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/CSD-1993">CSD-1993</a></b><br><sub>C&nbsp;ve&nbsp;Sistem&nbsp;Programcıla…</sub> | **513** | 480 | <a href="https://github.com/CSD-1993/KursNotlari">KursNotlari</a><br><sub>★ 898</sub> | C ve Sistem Programcıla…<br><sub>İstanbul</sub> |
 | 102 | <a href="https://github.com/alirizaadiyahsi"><img src="https://avatars.githubusercontent.com/u/4375000?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alirizaadiyahsi">alirizaadiyahsi</a></b> | **511** | 9 | <a href="https://github.com/alirizaadiyahsi/refactoring-guide-in-turkish">refactoring-guide…</a><br><sub>★ 646</sub> | <sub>İstanbul</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="292" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>17%</sub> | 42 | <a href="https://github.com/buger"><img align="center" src="https://avatars.githubusercontent.com/u/14009?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/buger">buger</a> | <a href="https://github.com/f"><img align="center" src="https://avatars.githubusercontent.com/u/196477?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/f">f</a> | <a href="https://github.com/saadeghi"><img align="center" src="https://avatars.githubusercontent.com/u/7342023?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/saadeghi">saadeghi</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>16%</sub> | 40 | <a href="https://github.com/cobanov"><img align="center" src="https://avatars.githubusercontent.com/u/29142615?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/cobanov">cobanov</a> | <a href="https://github.com/onuralpszr"><img align="center" src="https://avatars.githubusercontent.com/u/1688848?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/onuralpszr">onuralpszr</a> | <a href="https://github.com/fcakyon"><img align="center" src="https://avatars.githubusercontent.com/u/34196005?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/fcakyon">fcakyon</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="273" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="447" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Istanbul | 119 | <a href="https://github.com/buger"><img align="center" src="https://avatars.githubusercontent.com/u/14009?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/buger">buger</a> | <a href="https://github.com/f"><img align="center" src="https://avatars.githubusercontent.com/u/196477?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/f">f</a> | <a href="https://github.com/sdogruyol"><img align="center" src="https://avatars.githubusercontent.com/u/990485?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sdogruyol">sdogruyol</a> |
 | Ankara | 27 | <a href="https://github.com/ramincsy"><img align="center" src="https://avatars.githubusercontent.com/u/34828058?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ramincsy">ramincsy</a> | <a href="https://github.com/fcakyon"><img align="center" src="https://avatars.githubusercontent.com/u/34196005?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/fcakyon">fcakyon</a> | <a href="https://github.com/bahattinyunus"><img align="center" src="https://avatars.githubusercontent.com/u/83650878?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/bahattinyunus">bahattinyunus</a> |
@@ -308,7 +308,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="320" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="500" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/sdogruyol"><img align="center" src="https://avatars.githubusercontent.com/u/990485?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sdogruyol">sdogruyol</a><br><sub>365+ days</sub> | <a href="https://github.com/onuralpszr"><img align="center" src="https://avatars.githubusercontent.com/u/1688848?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/onuralpszr">onuralpszr</a><br><sub>365+ days</sub> | <a href="https://github.com/themiralay"><img align="center" src="https://avatars.githubusercontent.com/u/53035239?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/themiralay">themiralay</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/Milad-Akarie"><img align="center" src="https://avatars.githubusercontent.com/u/55059449?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Milad-Akarie">Milad-Akarie</a><br><sub>+633%</sub> | <a href="https://github.com/malibayram"><img align="center" src="https://avatars.githubusercontent.com/u/18294669?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/malibayram">malibayram</a><br><sub>+335%</sub> | <a href="https://github.com/eser"><img align="center" src="https://avatars.githubusercontent.com/u/866558?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/eser">eser</a><br><sub>+314%</sub> |

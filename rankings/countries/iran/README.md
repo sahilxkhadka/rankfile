@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/ali-master"><img src="https://avatars.githubusercontent.com/u/9049092?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/ali-master">ali-master</a></b><br><sub>Ali&nbsp;Torki</sub><br><br><b>754</b><br><sub>points</sub><br><br><sub>Mom.ir · Tehran</sub><br><sub><a href="https://github.com/ali-master/rule-engine">rule-engine</a> ★ 367</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/VIDAKHOSHPEY22"><img src="https://avatars.githubusercontent.com/u/162012108?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/VIDAKHOSHPEY22">VIDAKHOSHPEY22</a></b><br><sub>Vida&nbsp;Khoshpey</sub> | **731** | 3,054 | <a href="https://github.com/VIDAKHOSHPEY22/Atari-Racer">Atari-Racer</a><br><sub>★ 116</sub> |  |
 | 5 | <a href="https://github.com/Hordekiller"><img src="https://avatars.githubusercontent.com/u/23414458?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Hordekiller">Hordekiller</a></b> | **719** | 1,776 | <a href="https://github.com/Hordekiller/build-your-own-x-ru">build-your-own-x-…</a><br><sub>★ 49</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/amir-azimi-dev"><img src="https://avatars.githubusercontent.com/u/128592171?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/amir-azimi-dev">amir-azimi-dev</a></b><br><sub>Amir&nbsp;Azimi</sub> | **494** | 25 | <a href="https://github.com/amir-azimi-dev/Amir-Azimi-dev">Amir-Azimi-dev</a><br><sub>★ 4</sub> | <sub>Tehran</sub> |
 | 52 | <a href="https://github.com/ariaesm"><img src="https://avatars.githubusercontent.com/u/79230068?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ariaesm">ariaesm</a></b><br><sub>Aria&nbsp;Esmaeilzadeh</sub> | **487** | 338 | <a href="https://github.com/ariaesm/python-program-to-convert-speech-to-text">python-program-to…</a><br><sub>★ 12</sub> | Techvibe |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/MobinaJafarian"><img src="https://avatars.githubusercontent.com/u/107479955?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MobinaJafarian">MobinaJafarian</a></b><br><sub>Mobina&nbsp;Jafarian</sub> | **369** | 2 | <a href="https://github.com/MobinaJafarian/OnlineNewsSite">OnlineNewsSite</a><br><sub>★ 97</sub> |  |
 | 102 | <a href="https://github.com/FoadTeymoori"><img src="https://avatars.githubusercontent.com/u/155805725?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/FoadTeymoori">FoadTeymoori</a></b><br><sub>Foad</sub> | **367** | 254 | <a href="https://github.com/FoadTeymoori/SynF-X">SynF-X</a><br><sub>★ 13</sub> |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="269" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>23%</sub> | 56 | <a href="https://github.com/hatamiarash7"><img align="center" src="https://avatars.githubusercontent.com/u/16325641?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hatamiarash7">hatamiarash7</a> | <a href="https://github.com/Arash-abraham"><img align="center" src="https://avatars.githubusercontent.com/u/82562395?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Arash-abraham">Arash-abraham</a> | <a href="https://github.com/EhsanShahbazii"><img align="center" src="https://avatars.githubusercontent.com/u/93768870?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/EhsanShahbazii">EhsanShahbazii</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>20%</sub> | 49 | <a href="https://github.com/Alizjahan"><img align="center" src="https://avatars.githubusercontent.com/u/282556082?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Alizjahan">Alizjahan</a> | <a href="https://github.com/Royatvand"><img align="center" src="https://avatars.githubusercontent.com/u/211873539?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Royatvand">Royatvand</a> | <a href="https://github.com/nainemom"><img align="center" src="https://avatars.githubusercontent.com/u/7989231?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/nainemom">nainemom</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="261" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="435" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Tehran | 94 | <a href="https://github.com/hatamiarash7"><img align="center" src="https://avatars.githubusercontent.com/u/16325641?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hatamiarash7">hatamiarash7</a> | <a href="https://github.com/ali-master"><img align="center" src="https://avatars.githubusercontent.com/u/9049092?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ali-master">ali-master</a> | <a href="https://github.com/EhsanShahbazii"><img align="center" src="https://avatars.githubusercontent.com/u/93768870?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/EhsanShahbazii">EhsanShahbazii</a> |
 | Mashhad | 12 | <a href="https://github.com/seramo"><img align="center" src="https://avatars.githubusercontent.com/u/23317510?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/seramo">seramo</a> | <a href="https://github.com/hesaridev"><img align="center" src="https://avatars.githubusercontent.com/u/127418624?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hesaridev">hesaridev</a> | <a href="https://github.com/hoseinabedi"><img align="center" src="https://avatars.githubusercontent.com/u/8780457?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hoseinabedi">hoseinabedi</a> |
@@ -308,7 +308,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="236" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="416" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/EhsanShahbazii"><img align="center" src="https://avatars.githubusercontent.com/u/93768870?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/EhsanShahbazii">EhsanShahbazii</a><br><sub>365+ days</sub> | <a href="https://github.com/yasinkarimzadehgh"><img align="center" src="https://avatars.githubusercontent.com/u/95045563?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/yasinkarimzadehgh">yasinkarimzadehgh</a><br><sub>365+ days</sub> | <a href="https://github.com/ALIILAPRO"><img align="center" src="https://avatars.githubusercontent.com/u/27723504?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ALIILAPRO">ALIILAPRO</a><br><sub>263 days</sub> |
 | **Rising fastest** | <a href="https://github.com/ah-nemati"><img align="center" src="https://avatars.githubusercontent.com/u/68587481?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ah-nemati">ah-nemati</a><br><sub>+249%</sub> | <a href="https://github.com/ArdeshirV"><img align="center" src="https://avatars.githubusercontent.com/u/46844576?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ArdeshirV">ArdeshirV</a><br><sub>+246%</sub> | <a href="https://github.com/ghost1372"><img align="center" src="https://avatars.githubusercontent.com/u/9213496?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ghost1372">ghost1372</a><br><sub>+244%</sub> |

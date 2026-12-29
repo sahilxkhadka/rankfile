@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/yujincheng08"><img src="https://avatars.githubusercontent.com/u/5022927?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/yujincheng08">yujincheng08</a></b><br><sub>LoveSy</sub><br><br><b>5,886</b><br><sub>followers</sub><br><br><sub>Zhejiang University</sub><br><sub><a href="https://github.com/yujincheng08/BiliRoaming">BiliRoaming</a> ★ 12k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/roboticcam"><img src="https://avatars.githubusercontent.com/u/13326498?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/roboticcam">roboticcam</a></b><br><sub>Prof&nbsp;Richard&nbsp;Xu&nbsp;徐亦达教授</sub> | **5,515** | 304 | <a href="https://github.com/roboticcam/machine-learning-notes">machine-learning-…</a><br><sub>★ 10k</sub> | Department of Mathemati… |
 | 5 | <a href="https://github.com/hunkim"><img src="https://avatars.githubusercontent.com/u/901975?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hunkim">hunkim</a></b><br><sub>Sung&nbsp;Kim</sub> | **4,068** | 588 | <a href="https://github.com/hunkim/DeepLearningZeroToAll">DeepLearningZeroT…</a><br><sub>★ 4.5k</sub> | HKUST |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/nttstar"><img src="https://avatars.githubusercontent.com/u/97733?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/nttstar">nttstar</a></b><br><sub>Jia&nbsp;Guo</sub> | **569** | 304 | <a href="https://github.com/nttstar/inswapper-512-live">inswapper-512-live</a><br><sub>★ 13</sub> |  |
 | 52 | <a href="https://github.com/warren618"><img src="https://avatars.githubusercontent.com/u/127300695?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/warren618">warren618</a></b><br><sub>Haozhe&nbsp;Wu</sub> | **543** | 837 | <a href="https://github.com/warren618/AlphaForge">AlphaForge</a><br><sub>★ 48</sub> | The University Of Hong… |

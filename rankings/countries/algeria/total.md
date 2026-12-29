@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/aimen08"><img src="https://avatars.githubusercontent.com/u/32209952?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/aimen08">aimen08</a></b><br><sub>Aymen&nbsp;Hamza</sub><br><br><b>12,021</b><br><sub>contributions</sub><br><br><sub>Tote&#38;Carry</sub><br><sub><a href="https://github.com/aimen08/noty">noty</a> ★ 542</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/PiusSunday"><img src="https://avatars.githubusercontent.com/u/83255462?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/PiusSunday">PiusSunday</a></b><br><sub>Sunnythesage</sub> | **11,249** | 217 | <a href="https://github.com/PiusSunday/mac-cleanup">mac-cleanup</a><br><sub>★ 14</sub> | <a href="https://github.com/GROUPREV">GROUPREV</a><br><sub>Constantine</sub> |
 | 5 | <a href="https://github.com/useCallback"><img src="https://avatars.githubusercontent.com/u/67844770?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/useCallback">useCallback</a></b><br><sub>Mohamed&nbsp;El&nbsp;Mehdi&nbsp;Khalfo…</sub> | **7,664** | 25 | <a href="https://github.com/useCallback/dijkstras">dijkstras</a><br><sub>★ 4</sub> |  |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/amine-kherroubi"><img src="https://avatars.githubusercontent.com/u/96725056?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/amine-kherroubi">amine-kherroubi</a></b><br><sub>Amine&nbsp;Kherroubi</sub> | **1,824** | 802 | <a href="https://github.com/amine-kherroubi/lexy">lexy</a><br><sub>★ 4</sub> | École Nationale Supérie…<br><sub>Algiers</sub> |
 | 52 | <a href="https://github.com/CaddyDz"><img src="https://avatars.githubusercontent.com/u/13698160?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/CaddyDz">CaddyDz</a></b><br><sub>Salim&nbsp;Djerbouh</sub> | **1,781** | 141 | <a href="https://github.com/CaddyDz/dotfiles">dotfiles</a><br><sub>★ 22</sub> | <a href="https://github.com/Crazytel-AU">Crazytel-AU</a> |

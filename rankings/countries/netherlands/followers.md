@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/barryvdh"><img src="https://avatars.githubusercontent.com/u/973269?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/barryvdh">barryvdh</a></b><br><sub>Barry&nbsp;vd.&nbsp;Heuvel</sub><br><br><b>6,938</b><br><sub>followers</sub><br><br><sub><a href="https://github.com/fruitcake">fruitcake</a> · Noord-Brabant</sub><br><sub><a href="https://github.com/barryvdh/laravel-ide-helper">laravel-ide-helper</a> ★ 15k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/timneutkens"><img src="https://avatars.githubusercontent.com/u/6324199?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/timneutkens">timneutkens</a></b><br><sub>Tim&nbsp;Neutkens</sub> | **6,188** | 860 | <a href="https://github.com/timneutkens/micro-graphql">micro-graphql</a><br><sub>★ 71</sub> | Vercel |
 | 5 | <a href="https://github.com/pi0"><img src="https://avatars.githubusercontent.com/u/5158436?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/pi0">pi0</a></b><br><sub>Pooya&nbsp;Parsa</sub> | **5,373** | 931 | <a href="https://github.com/pi0/config-dir">config-dir</a><br><sub>★ 769</sub> | &#64;unjs . &#64;nitrojs . &#64;h3j… |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/TheAlexLichter"><img src="https://avatars.githubusercontent.com/u/640208?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/TheAlexLichter">TheAlexLichter</a></b><br><sub>Alexander&nbsp;Lichter</sub> | **2,048** | 831 | <a href="https://github.com/TheAlexLichter/lichter.io">lichter.io</a><br><sub>★ 207</sub> | <a href="https://github.com/voidzero-dev">voidzero-dev</a><br><sub>Amsterdam</sub> |
 | 52 | <a href="https://github.com/thaJeztah"><img src="https://avatars.githubusercontent.com/u/1804568?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/thaJeztah">thaJeztah</a></b><br><sub>Sebastiaan&nbsp;van&nbsp;Stijn</sub> | **2,004** | 905 | <a href="https://github.com/thaJeztah/pgadmin4-docker">pgadmin4-docker</a><br><sub>★ 227</sub> | thaJeztah |

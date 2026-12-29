@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/thc1006"><img src="https://avatars.githubusercontent.com/u/84045975?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/thc1006">thc1006</a></b><br><sub>秀吉</sub><br><br><b>39,549</b><br><sub>contributions</sub><br><br><sub>Taipei City Hospital, Y… · No. 155</sub><br><sub><a href="https://github.com/thc1006/qwen3.6-speculative-decoding-rtx3090">qwen3.6-speculati…</a> ★ 34</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/jigsawye"><img src="https://avatars.githubusercontent.com/u/8567270?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jigsawye">jigsawye</a></b><br><sub>Evan&nbsp;Ye</sub> | **30,362** | 64 | <a href="https://github.com/jigsawye/swagit">swagit</a><br><sub>★ 23</sub> | <a href="https://github.com/Dcard">Dcard</a><br><sub>Taipei</sub> |
 | 5 | <a href="https://github.com/narumiruna"><img src="https://avatars.githubusercontent.com/u/4680567?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/narumiruna">narumiruna</a></b><br><sub>なるみ</sub> | **27,376** | 27,376 | <a href="https://github.com/narumiruna/pi-extensions">pi-extensions</a><br><sub>★ 848</sub> | <sub>Taipei</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ronnywang"><img src="https://avatars.githubusercontent.com/u/527063?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ronnywang">ronnywang</a></b><br><sub>Ronny&nbsp;Wang</sub> | **6,114** | 6,114 | <a href="https://github.com/ronnywang/pdf-table-extractor">pdf-table-extract…</a><br><sub>★ 213</sub> | https&#58;&#47;&#47;ronny.tw&#47; |
 | 52 | <a href="https://github.com/lltx"><img src="https://avatars.githubusercontent.com/u/50090230?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lltx">lltx</a></b><br><sub>leng&nbsp;leng</sub> | **5,996** | 679 | <a href="https://github.com/lltx/learn-alibaba">learn-alibaba</a><br><sub>★ 110</sub> |  |

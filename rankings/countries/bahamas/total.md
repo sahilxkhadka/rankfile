@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/dbraganca"><img src="https://avatars.githubusercontent.com/u/46991155?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/dbraganca">dbraganca</a></b><br><sub>&nbsp;</sub><br><br><b>4,107</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/dbraganca/python-integer-powers">python-integer-po…</a> ★ 5</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/KINGH242"><img src="https://avatars.githubusercontent.com/u/876963?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/KINGH242">KINGH242</a></b><br><sub>Hareem&nbsp;Adderley</sub> | **3,900** | 2,577 | <a href="https://github.com/KINGH242/pccontext">pccontext</a><br><sub>★ 3</sub> | <a href="https://github.com/Kingpin-Apps">Kingpin-Apps</a> |
 | 5 | <a href="https://github.com/tamarpinder"><img src="https://avatars.githubusercontent.com/u/116103464?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tamarpinder">tamarpinder</a></b><br><sub>Tamar&nbsp;Pinder</sub> | **3,347** | 8 |  | Kleverr |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/caynetic"><img src="https://avatars.githubusercontent.com/u/230409794?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/caynetic">caynetic</a></b><br><sub>Caynetic</sub> | **40** | 40 | <a href="https://github.com/caynetic/cayvpn">cayvpn</a><br><sub>★ 1</sub> | Caynetic Ltd.<br><sub>Nassau</sub> |
 | 52 | <a href="https://github.com/amci1203"><img src="https://avatars.githubusercontent.com/u/17077820?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/amci1203">amci1203</a></b><br><sub>Allen&nbsp;A.&nbsp;McIntosh&nbsp;II</sub> | **38** | 2 |  | Ministry of Health<br><sub>Nassau</sub> |

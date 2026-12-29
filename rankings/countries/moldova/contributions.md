@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/sighook"><img src="https://avatars.githubusercontent.com/u/1980640?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/sighook">sighook</a></b><br><sub>Alex&nbsp;Savca</sub><br><br><b>4,065</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/sighook/pixload">pixload</a> ★ 1.3k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/TimurCravtov"><img src="https://avatars.githubusercontent.com/u/138227305?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/TimurCravtov">TimurCravtov</a></b><br><sub>Timur&nbsp;Сravtov</sub> | **3,592** | 1,527 | <a href="https://github.com/TimurCravtov/Readahead">Readahead</a><br><sub>★ 40</sub> | <sub>Chisinau</sub> |
 | 5 | <a href="https://github.com/icaliman"><img src="https://avatars.githubusercontent.com/u/4498933?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/icaliman">icaliman</a></b><br><sub>Ion&nbsp;Căliman</sub> | **3,476** | 13,889 | <a href="https://github.com/icaliman/parse-cheerio">parse-cheerio</a><br><sub>★ 11</sub> | XLITE DEV |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/lao9s"><img src="https://avatars.githubusercontent.com/u/3392129?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lao9s">lao9s</a></b><br><sub>Dima&nbsp;Botezatu</sub> | **327** | 2,250 | <a href="https://github.com/lao9s/livewire-modal-twitter">livewire-modal-tw…</a><br><sub>★ 14</sub> | <a href="https://github.com/inovector">inovector</a> |
 | 52 | <a href="https://github.com/Ywxig"><img src="https://avatars.githubusercontent.com/u/82500877?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Ywxig">Ywxig</a></b> | **327** | 60 | <a href="https://github.com/Ywxig/crypto">crypto</a><br><sub>★ 9</sub> |  |

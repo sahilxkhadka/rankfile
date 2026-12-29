@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/bnjox"><img src="https://avatars.githubusercontent.com/u/61359802?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/bnjox">bnjox</a></b><br><sub>Ben</sub><br><br><b>675</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/bnjox/selah">selah</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/walonCode"><img src="https://avatars.githubusercontent.com/u/193446375?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/walonCode">walonCode</a></b><br><sub>Mohamed&nbsp;Lamin&nbsp;Walon&nbsp;Jal…</sub> | **652** | 1,825 | <a href="https://github.com/walonCode/startup_directory">startup&#95;directory</a><br><sub>★ 1</sub> | Walon-Foundation |
 | 5 | <a href="https://github.com/EmmanuelKeifala"><img src="https://avatars.githubusercontent.com/u/54929076?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/EmmanuelKeifala">EmmanuelKeifala</a></b><br><sub>Emmanuel&nbsp;Keifala</sub> | **612** | 438 | <a href="https://github.com/EmmanuelKeifala/libgen-ts">libgen-ts</a><br><sub>★ 2</sub> | <sub>Freetown</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Kondeh1"><img src="https://avatars.githubusercontent.com/u/152665217?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Kondeh1">Kondeh1</a></b><br><sub>Moriba&nbsp;Sahr&nbsp;Kondeh</sub> | **242** | 72 | <a href="https://github.com/Kondeh1/Learning-Django-Rest-Framework">Learning-Django-R…</a><br><sub>★ 1</sub> |  |
 | 52 | <a href="https://github.com/beodw"><img src="https://avatars.githubusercontent.com/u/48998844?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/beodw">beodw</a></b><br><sub>Beod&nbsp;Wilson</sub> | **236** | 136 | <a href="https://github.com/beodw/web-chess-ai">web-chess-ai</a><br><sub>★ 2</sub> | <sub>Freetown</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/ahmedisankoh1"><img src="https://avatars.githubusercontent.com/u/142759143?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ahmedisankoh1">ahmedisankoh1</a></b><br><sub>Ahmed&nbsp;Ibrahim&nbsp;Sankoh</sub> | **120** | 7 | <a href="https://github.com/ahmedisankoh1/To-Do-List">To-Do-List</a><br><sub>★ 2</sub> | Tech Inspire SL<br><sub>Freetown</sub> |
 | 102 | <a href="https://github.com/Devcossam"><img src="https://avatars.githubusercontent.com/u/128811109?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Devcossam">Devcossam</a></b><br><sub>Cossam&nbsp;Soko</sub> | **119** | 22 |  | Sunda International<br><sub>Zambia . Lusaka . Makeni</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="281" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>24%</sub> | 47 | <a href="https://github.com/EmmanuelKeifala"><img align="center" src="https://avatars.githubusercontent.com/u/54929076?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/EmmanuelKeifala">EmmanuelKeifala</a> | <a href="https://github.com/samuelmoiwa"><img align="center" src="https://avatars.githubusercontent.com/u/38554511?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/samuelmoiwa">samuelmoiwa</a> | <a href="https://github.com/mmsesay"><img align="center" src="https://avatars.githubusercontent.com/u/39523312?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mmsesay">mmsesay</a> |
 | <img src="../../art/languages/html.svg" width="12" height="12" alt="">&nbsp;HTML&nbsp;<sub>24%</sub> | 46 | <a href="https://github.com/Dumbuya1475"><img align="center" src="https://avatars.githubusercontent.com/u/148585277?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Dumbuya1475">Dumbuya1475</a> | <a href="https://github.com/abu-bakarr"><img align="center" src="https://avatars.githubusercontent.com/u/22318580?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/abu-bakarr">abu-bakarr</a> | <a href="https://github.com/joemrnice"><img align="center" src="https://avatars.githubusercontent.com/u/148826159?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/joemrnice">joemrnice</a> |
@@ -297,14 +297,14 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="226" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="400" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Freetown | 130 | <a href="https://github.com/mkk2026"><img align="center" src="https://avatars.githubusercontent.com/u/175357468?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mkk2026">mkk2026</a> | <a href="https://github.com/EmmanuelKeifala"><img align="center" src="https://avatars.githubusercontent.com/u/54929076?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/EmmanuelKeifala">EmmanuelKeifala</a> | <a href="https://github.com/BarrieLAJ"><img align="center" src="https://avatars.githubusercontent.com/u/41100890?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/BarrieLAJ">BarrieLAJ</a> |
 | Makeni | 15 | <a href="https://github.com/yusifu-m-barrie"><img align="center" src="https://avatars.githubusercontent.com/u/34960874?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/yusifu-m-barrie">yusifu-m-barrie</a> | <a href="https://github.com/awbah"><img align="center" src="https://avatars.githubusercontent.com/u/100131014?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/awbah">awbah</a> | <a href="https://github.com/anwarrturay"><img align="center" src="https://avatars.githubusercontent.com/u/111454005?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/anwarrturay">anwarrturay</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="267" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="447" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/pythonnelson"><img align="center" src="https://avatars.githubusercontent.com/u/77267910?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/pythonnelson">pythonnelson</a><br><sub>34 days</sub> | <a href="https://github.com/alphashaw"><img align="center" src="https://avatars.githubusercontent.com/u/14175735?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/alphashaw">alphashaw</a><br><sub>30 days</sub> | <a href="https://github.com/Barrie20"><img align="center" src="https://avatars.githubusercontent.com/u/65796868?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Barrie20">Barrie20</a><br><sub>26 days</sub> |
 | **Rising fastest** | <a href="https://github.com/kode-magic"><img align="center" src="https://avatars.githubusercontent.com/u/81019317?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kode-magic">kode-magic</a><br><sub>+127%</sub> | <a href="https://github.com/Dennis2340"><img align="center" src="https://avatars.githubusercontent.com/u/113228672?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Dennis2340">Dennis2340</a><br><sub>+115%</sub> | <a href="https://github.com/walonCode"><img align="center" src="https://avatars.githubusercontent.com/u/193446375?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/walonCode">walonCode</a><br><sub>+37%</sub> |

@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/LubosD"><img src="https://avatars.githubusercontent.com/u/878801?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/LubosD">LubosD</a></b><br><sub>Luboš&nbsp;Doležel</sub><br><br><b>23,291</b><br><sub>public contributions</sub><br><br><sub>Czech Republic</sub><br><sub><a href="https://github.com/LubosD/twinkle">twinkle</a> ★ 203</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/TomasVotruba"><img src="https://avatars.githubusercontent.com/u/924196?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/TomasVotruba">TomasVotruba</a></b><br><sub>Tomas&nbsp;Votruba</sub> | **18,186** | 0 | <a href="https://github.com/TomasVotruba/lines">lines</a><br><sub>★ 351</sub> | <a href="https://github.com/rectorphp">rectorphp</a><br><sub>Prague</sub> |
 | 5 | <a href="https://github.com/pasky"><img src="https://avatars.githubusercontent.com/u/18439?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/pasky">pasky</a></b><br><sub>Petr&nbsp;Baudis</sub> | **17,293** | 2,470 | <a href="https://github.com/pasky/chrome-cdp-skill">chrome-cdp-skill</a><br><sub>★ 3.3k</sub> | <sub>Prague</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/frdel"><img src="https://avatars.githubusercontent.com/u/38891707?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/frdel">frdel</a></b><br><sub>Jan&nbsp;Tomášek</sub> | **1,480** | 0 | <a href="https://github.com/frdel/python-vscode-debug">python-vscode-deb…</a><br><sub>★ 15</sub> | Jan Tomášek<br><sub>Czech Republic</sub> |
 | 52 | <a href="https://github.com/t8m"><img src="https://avatars.githubusercontent.com/u/7125407?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/t8m">t8m</a></b><br><sub>Tomáš&nbsp;Mráz</sub> | **1,468** | 0 |  | <a href="https://github.com/openssl">openssl</a><br><sub>Czech Republic</sub> |

@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/holasoymalva"><img src="https://avatars.githubusercontent.com/u/13058234?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/holasoymalva">holasoymalva</a></b><br><sub>Leon&nbsp;Martin</sub><br><br><b>2,261</b><br><sub>followers</sub><br><br><sub><a href="https://github.com/nexcar-ai">nexcar-ai</a></sub><br><sub><a href="https://github.com/holasoymalva/deepseek-cli">deepseek-cli</a> ★ 337</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/anncode1"><img src="https://avatars.githubusercontent.com/u/11036504?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/anncode1">anncode1</a></b><br><sub>Anahí&nbsp;Salgado</sub> | **2,245** | 167 | <a href="https://github.com/anncode1/Curso-de-Flutter-Avanzado-en-Platzi">Curso-de-Flutter-…</a><br><sub>★ 125</sub> |  |
 | 5 | <a href="https://github.com/marcosrivasr"><img src="https://avatars.githubusercontent.com/u/641704?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/marcosrivasr">marcosrivasr</a></b><br><sub>Marcos&nbsp;Rivas&nbsp;R&nbsp;&#64;vidamrr</sub> | **1,716** | 414 | <a href="https://github.com/marcosrivasr/Curso-PHP-MySQL">Curso-PHP-MySQL</a><br><sub>★ 702</sub> | <a href="https://github.com/microsoft">microsoft</a> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/joecohens"><img src="https://avatars.githubusercontent.com/u/1803556?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/joecohens">joecohens</a></b><br><sub>Joe&nbsp;Cohen</sub> | **392** | 315 | <a href="https://github.com/joecohens/epoch">epoch</a><br><sub>★ 113</sub> |  |
 | 52 | <a href="https://github.com/BrunoSobrino"><img src="https://avatars.githubusercontent.com/u/90165013?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BrunoSobrino">BrunoSobrino</a></b> | **376** | 581 | <a href="https://github.com/BrunoSobrino/TheMystic-Bot-MD">TheMystic-Bot-MD</a><br><sub>★ 904</sub> | The Shadow Brokers - TE… |

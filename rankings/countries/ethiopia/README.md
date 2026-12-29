@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/game-ale"><img src="https://avatars.githubusercontent.com/u/186712687?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/game-ale">game-ale</a></b><br><sub>Gemechu&nbsp;Alemu&nbsp;Bedasa</sub><br><br><b>794</b><br><sub>points</sub><br><br><sub>Adama Science and Techn…</sub><br><sub><a href="https://github.com/game-ale/game-ale">game-ale</a> ★ 7</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/TadesseAsrie"><img src="https://avatars.githubusercontent.com/u/223765537?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/TadesseAsrie">TadesseAsrie</a></b><br><sub>Tadesse&nbsp;Asrie</sub> | **794** | 1,533 | <a href="https://github.com/TadesseAsrie/student-register-telegram-bot">student-register-…</a><br><sub>★ 7</sub> |  |
 | 5 | <a href="https://github.com/frectonz"><img src="https://avatars.githubusercontent.com/u/53809656?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/frectonz">frectonz</a></b><br><sub>Fraol&nbsp;Lemecha</sub> | **776** | 1,585 | <a href="https://github.com/frectonz/sql-studio">sql-studio</a><br><sub>★ 3.7k</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/eyoblabs"><img src="https://avatars.githubusercontent.com/u/157361748?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/eyoblabs">eyoblabs</a></b><br><sub>Eyob</sub> | **551** | 517 | <a href="https://github.com/eyoblabs/vexor-sdks">vexor-sdks</a><br><sub>★ 3</sub> | <a href="https://github.com/EOTCOpenSource">EOTCOpenSource</a><br><sub>Addis Abeba</sub> |
 | 52 | <a href="https://github.com/Eliphaz21"><img src="https://avatars.githubusercontent.com/u/176462637?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Eliphaz21">Eliphaz21</a></b><br><sub>Yeabsra&nbsp;Andnet</sub> | **548** | 1,916 | <a href="https://github.com/Eliphaz21/job-sphere">job-sphere</a><br><sub>★ 2</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/banadawit"><img src="https://avatars.githubusercontent.com/u/129886937?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/banadawit">banadawit</a></b><br><sub>Bana&nbsp;Dawit</sub> | **455** | 291 | <a href="https://github.com/banadawit/Family-Memories-Hub">Family-Memories-H…</a><br><sub>★ 7</sub> | Haramaya University<br><sub>Harar</sub> |
 | 102 | <a href="https://github.com/natanmuletahunde"><img src="https://avatars.githubusercontent.com/u/144028875?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/natanmuletahunde">natanmuletahunde</a></b><br><sub>ruthhabitamu</sub> | **455** | 135 | <a href="https://github.com/natanmuletahunde/Food_delivery">Food&#95;delivery</a><br><sub>★ 2</sub> | <sub>Adama</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="161" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="335" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>32%</sub> | 78 | <a href="https://github.com/yared2124"><img align="center" src="https://avatars.githubusercontent.com/u/219840869?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/yared2124">yared2124</a> | <a href="https://github.com/TadesseAsrie"><img align="center" src="https://avatars.githubusercontent.com/u/223765537?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/TadesseAsrie">TadesseAsrie</a> | <a href="https://github.com/MelakuDemeke"><img align="center" src="https://avatars.githubusercontent.com/u/38818398?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MelakuDemeke">MelakuDemeke</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>18%</sub> | 44 | <a href="https://github.com/game-ale"><img align="center" src="https://avatars.githubusercontent.com/u/186712687?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/game-ale">game-ale</a> | <a href="https://github.com/mikilezen"><img align="center" src="https://avatars.githubusercontent.com/u/87323234?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mikilezen">mikilezen</a> | <a href="https://github.com/Maxd646"><img align="center" src="https://avatars.githubusercontent.com/u/184818393?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Maxd646">Maxd646</a> |
@@ -297,14 +297,14 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="243" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="417" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
-| Addis Ababa | 155 | <a href="https://github.com/vernu"><img align="center" src="https://avatars.githubusercontent.com/u/7479824?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/vernu">vernu</a> | <a href="https://github.com/TadesseAsrie"><img align="center" src="https://avatars.githubusercontent.com/u/223765537?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/TadesseAsrie">TadesseAsrie</a> | <a href="https://github.com/yonana-sahile"><img align="center" src="https://avatars.githubusercontent.com/u/196822720?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/yonana-sahile">yonana-sahile</a> |
+| Addis&nbsp;Ababa | 155 | <a href="https://github.com/vernu"><img align="center" src="https://avatars.githubusercontent.com/u/7479824?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/vernu">vernu</a> | <a href="https://github.com/TadesseAsrie"><img align="center" src="https://avatars.githubusercontent.com/u/223765537?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/TadesseAsrie">TadesseAsrie</a> | <a href="https://github.com/yonana-sahile"><img align="center" src="https://avatars.githubusercontent.com/u/196822720?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/yonana-sahile">yonana-sahile</a> |
 | Adama | 8 | <a href="https://github.com/Tommy-devgit"><img align="center" src="https://avatars.githubusercontent.com/u/201990122?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Tommy-devgit">Tommy-devgit</a> | <a href="https://github.com/dawitlabs"><img align="center" src="https://avatars.githubusercontent.com/u/144016968?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dawitlabs">dawitlabs</a> | <a href="https://github.com/Joshz-090"><img align="center" src="https://avatars.githubusercontent.com/u/198375774?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Joshz-090">Joshz-090</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="308" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="488" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/Micky373"><img align="center" src="https://avatars.githubusercontent.com/u/59280162?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Micky373">Micky373</a><br><sub>365+ days</sub> | <a href="https://github.com/Jafar610"><img align="center" src="https://avatars.githubusercontent.com/u/208929524?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Jafar610">Jafar610</a><br><sub>133 days</sub> | <a href="https://github.com/dKibru"><img align="center" src="https://avatars.githubusercontent.com/u/32495495?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dKibru">dKibru</a><br><sub>127 days</sub> |
 | **Rising fastest** | <a href="https://github.com/dawitlabs"><img align="center" src="https://avatars.githubusercontent.com/u/144016968?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dawitlabs">dawitlabs</a><br><sub>+247%</sub> | <a href="https://github.com/BinaDev29"><img align="center" src="https://avatars.githubusercontent.com/u/201996932?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/BinaDev29">BinaDev29</a><br><sub>+226%</sub> | <a href="https://github.com/hgusweldeyowhanes"><img align="center" src="https://avatars.githubusercontent.com/u/158445585?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hgusweldeyowhanes">hgusweldeyowhanes</a><br><sub>+207%</sub> |

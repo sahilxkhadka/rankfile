@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/hahwul"><img src="https://avatars.githubusercontent.com/u/13212227?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/hahwul">hahwul</a></b><br><sub>&nbsp;</sub><br><br><b>34,021</b><br><sub>public contributions</sub><br><br><sub>Republic of Korea</sub><br><sub><a href="https://github.com/hahwul/dalfox">dalfox</a> ★ 5.5k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/easylogic"><img src="https://avatars.githubusercontent.com/u/591983?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/easylogic">easylogic</a></b><br><sub>jinho&nbsp;park</sub> | **30,276** | 48 | <a href="https://github.com/easylogic/sapa">sapa</a><br><sub>★ 76</sub> | &#64;summernote &#64;easylogic…<br><sub>korea</sub> |
 | 5 | <a href="https://github.com/samchon"><img src="https://avatars.githubusercontent.com/u/13158709?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/samchon">samchon</a></b><br><sub>Jeongho&nbsp;Nam</sub> | **27,037** | 12,573 | <a href="https://github.com/samchon/typia">typia</a><br><sub>★ 6k</sub> | Wrtn Technologies<br><sub>Seoul</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/jacking75"><img src="https://avatars.githubusercontent.com/u/1384152?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jacking75">jacking75</a></b><br><sub>Choi&nbsp;HeungBae</sub> | **1,520** | 0 | <a href="https://github.com/jacking75/NewbieGameServerProgrammerLearningMaterials">NewbieGameServerP…</a><br><sub>★ 219</sub> | com2us<br><sub>Seoul</sub> |
 | 52 | <a href="https://github.com/terryum"><img src="https://avatars.githubusercontent.com/u/12528769?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/terryum">terryum</a></b><br><sub>Terry&nbsp;Taewoong&nbsp;Um</sub> | **1,473** | 851 | <a href="https://github.com/terryum/awesome-deep-learning-papers">awesome-deep-lear…</a><br><sub>★ 26k</sub> | Cosmax<br><sub>Seoul</sub> |

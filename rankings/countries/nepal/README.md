@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/QaidVoid"><img src="https://avatars.githubusercontent.com/u/12017109?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/QaidVoid">QaidVoid</a></b><br><sub>Rabindra&nbsp;Dhakal</sub><br><br><b>867</b><br><sub>points</sub><br><br><sub><a href="https://github.com/pkgforge">pkgforge</a></sub><br><sub><a href="https://github.com/QaidVoid/Complete-Single-GPU-Passthrough">Complete-Single-G…</a> ★ 1.1k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/adityathebe"><img src="https://avatars.githubusercontent.com/u/13419481?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/adityathebe">adityathebe</a></b><br><sub>Aditya&nbsp;Thebe</sub> | **851** | 4,761 | <a href="https://github.com/adityathebe/telegramForwarder">telegramForwarder</a><br><sub>★ 172</sub> | <a href="https://github.com/flanksource">flanksource</a><br><sub>Kathmandu</sub> |
 | 5 | <a href="https://github.com/broisnees"><img src="https://avatars.githubusercontent.com/u/98168009?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/broisnees">broisnees</a></b><br><sub>Nischal&nbsp;Dahal</sub> | **851** | 9,334 | <a href="https://github.com/broisnees/prisma-fns">prisma-fns</a><br><sub>★ 39</sub> | <sub>Kathmandu</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/thenishantsapkota"><img src="https://avatars.githubusercontent.com/u/60746512?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/thenishantsapkota">thenishantsapkota</a></b><br><sub>Nishant&nbsp;Sapkota</sub> | **626** | 847 | <a href="https://github.com/thenishantsapkota/spotbee">spotbee</a><br><sub>★ 12</sub> | 2002 |
 | 52 | <a href="https://github.com/dineshdb"><img src="https://avatars.githubusercontent.com/u/12275521?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dineshdb">dineshdb</a></b><br><sub>Dinesh&nbsp;Bhattarai</sub> | **623** | 664 | <a href="https://github.com/dineshdb/photomanager">photomanager</a><br><sub>★ 9</sub> | <sub>Kathmandu</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/SushanShakya"><img src="https://avatars.githubusercontent.com/u/53656009?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SushanShakya">SushanShakya</a></b><br><sub>Sushan&nbsp;Shakya</sub> | **486** | 27 | <a href="https://github.com/SushanShakya/text_recognition_flutter">text&#95;recognition&#95;…</a><br><sub>★ 14</sub> | <sub>Patan</sub> |
 | 102 | <a href="https://github.com/raijin-asr"><img src="https://avatars.githubusercontent.com/u/97660344?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/raijin-asr">raijin-asr</a></b><br><sub>Ameer&nbsp;Sampang&nbsp;Rai</sub> | **485** | 122 | <a href="https://github.com/raijin-asr/Regression-implementation-with-gradient-descent">Regression-implem…</a><br><sub>★ 3</sub> | <sub>Kathmandu</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="121" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="295" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>30%</sub> | 72 | <a href="https://github.com/adityathebe"><img align="center" src="https://avatars.githubusercontent.com/u/13419481?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/adityathebe">adityathebe</a> | <a href="https://github.com/twlite"><img align="center" src="https://avatars.githubusercontent.com/u/46562212?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/twlite">twlite</a> | <a href="https://github.com/shreemaan-abhishek"><img align="center" src="https://avatars.githubusercontent.com/u/61597896?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/shreemaan-abhishek">shreemaan-abhishek</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>18%</sub> | 43 | <a href="https://github.com/CaffeineDuck"><img align="center" src="https://avatars.githubusercontent.com/u/64601348?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/CaffeineDuck">CaffeineDuck</a> | <a href="https://github.com/kshitijrajsharma"><img align="center" src="https://avatars.githubusercontent.com/u/36752999?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kshitijrajsharma">kshitijrajsharma</a> | <a href="https://github.com/sudipnext"><img align="center" src="https://avatars.githubusercontent.com/u/84361080?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sudipnext">sudipnext</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="191" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="365" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Kathmandu | 114 | <a href="https://github.com/lohanidamodar"><img align="center" src="https://avatars.githubusercontent.com/u/6360216?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/lohanidamodar">lohanidamodar</a> | <a href="https://github.com/adityathebe"><img align="center" src="https://avatars.githubusercontent.com/u/13419481?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/adityathebe">adityathebe</a> | <a href="https://github.com/broisnees"><img align="center" src="https://avatars.githubusercontent.com/u/98168009?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/broisnees">broisnees</a> |
 | Pokhara | 11 | <a href="https://github.com/kshitijrajsharma"><img align="center" src="https://avatars.githubusercontent.com/u/36752999?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kshitijrajsharma">kshitijrajsharma</a> | <a href="https://github.com/theoctober19th"><img align="center" src="https://avatars.githubusercontent.com/u/25663267?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/theoctober19th">theoctober19th</a> | <a href="https://github.com/hari"><img align="center" src="https://avatars.githubusercontent.com/u/17984567?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hari">hari</a> |
@@ -307,7 +307,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="275" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="455" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/Azathothas"><img align="center" src="https://avatars.githubusercontent.com/u/58171889?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Azathothas">Azathothas</a><br><sub>365+ days</sub> | <a href="https://github.com/Roshan-Metrix"><img align="center" src="https://avatars.githubusercontent.com/u/79070796?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Roshan-Metrix">Roshan-Metrix</a><br><sub>365+ days</sub> | <a href="https://github.com/comethrusws"><img align="center" src="https://avatars.githubusercontent.com/u/123973908?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/comethrusws">comethrusws</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/springmusk026"><img align="center" src="https://avatars.githubusercontent.com/u/85071855?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/springmusk026">springmusk026</a><br><sub>+512%</sub> | <a href="https://github.com/sanamhub"><img align="center" src="https://avatars.githubusercontent.com/u/31341013?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sanamhub">sanamhub</a><br><sub>+351%</sub> | <a href="https://github.com/aashish254"><img align="center" src="https://avatars.githubusercontent.com/u/145881415?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/aashish254">aashish254</a><br><sub>+334%</sub> |

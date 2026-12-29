@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/josuebrunel"><img src="https://avatars.githubusercontent.com/u/1620640?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/josuebrunel">josuebrunel</a></b><br><sub>Josue&nbsp;Kouka</sub><br><br><b>684</b><br><sub>points</sub><br><br><sub>Pointe-Noire</sub><br><sub><a href="https://github.com/josuebrunel/yahoo-oauth">yahoo-oauth</a> ★ 66</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/elyseeMB"><img src="https://avatars.githubusercontent.com/u/145755911?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/elyseeMB">elyseeMB</a></b><br><sub>EMM'Elysee</sub> | **679** | 2,110 | <a href="https://github.com/elyseeMB/safecoffi-landing">safecoffi-landing</a><br><sub>★ 5</sub> | <sub>Brazzaville</sub> |
 | 5 | <a href="https://github.com/Espoir-Loem"><img src="https://avatars.githubusercontent.com/u/108950035?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Espoir-Loem">Espoir-Loem</a></b><br><sub>Espoir&nbsp;LOEMBA</sub> | **675** | 7,964 | <a href="https://github.com/Espoir-Loem/FlexyUI">FlexyUI</a><br><sub>★ 2</sub> | 125878454587877D<br><sub>R.Congo</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Degrace15"><img src="https://avatars.githubusercontent.com/u/244089503?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Degrace15">Degrace15</a></b><br><sub>Degrace</sub> | **263** | 50 | <a href="https://github.com/Degrace15/apitester">apitester</a><br><sub>★ 1</sub> | <sub>Congo</sub> |
 | 52 | <a href="https://github.com/Loutaladio"><img src="https://avatars.githubusercontent.com/u/131503573?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Loutaladio">Loutaladio</a></b><br><sub>LOUTALADIO&nbsp;Danick&nbsp;Arcel</sub> | **259** | 114 | <a href="https://github.com/Loutaladio/LokalPayCongo">LokalPayCongo</a><br><sub>★ 2</sub> | DG Club<br><sub>Pointe-Noire</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/michelbercy"><img src="https://avatars.githubusercontent.com/u/22750785?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/michelbercy">michelbercy</a></b><br><sub>Bercy&nbsp;Michel&nbsp;Madzou</sub> | **120** | 37 |  | Nteam Solutions<br><sub>Brazzaville</sub> |
 | 102 | <a href="https://github.com/Ibongo-collab"><img src="https://avatars.githubusercontent.com/u/70143533?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Ibongo-collab">Ibongo-collab</a></b><br><sub>IBONGO&nbsp;Okiessi&nbsp;Bénit</sub> | **118** | 23 |  | <sub>Pointe-Noire</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="168" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="342" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>20%</sub> | 36 | <a href="https://github.com/chrismoussounda"><img align="center" src="https://avatars.githubusercontent.com/u/103597226?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/chrismoussounda">chrismoussounda</a> | <a href="https://github.com/elyseeMB"><img align="center" src="https://avatars.githubusercontent.com/u/145755911?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/elyseeMB">elyseeMB</a> | <a href="https://github.com/lepresk"><img align="center" src="https://avatars.githubusercontent.com/u/10780686?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/lepresk">lepresk</a> |
 | <img src="../../art/languages/html.svg" width="12" height="12" alt="">&nbsp;HTML&nbsp;<sub>18%</sub> | 33 | <a href="https://github.com/Espoir-Loem"><img align="center" src="https://avatars.githubusercontent.com/u/108950035?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Espoir-Loem">Espoir-Loem</a> | <a href="https://github.com/OrionWambert"><img align="center" src="https://avatars.githubusercontent.com/u/31405783?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/OrionWambert">OrionWambert</a> | <a href="https://github.com/Saintrick-FM"><img align="center" src="https://avatars.githubusercontent.com/u/55754974?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Saintrick-FM">Saintrick-FM</a> |
@@ -297,14 +297,14 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="230" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="404" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Brazzaville | 202 | <a href="https://github.com/bruxx-6243"><img align="center" src="https://avatars.githubusercontent.com/u/81830567?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/bruxx-6243">bruxx-6243</a> | <a href="https://github.com/chrismoussounda"><img align="center" src="https://avatars.githubusercontent.com/u/103597226?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/chrismoussounda">chrismoussounda</a> | <a href="https://github.com/elyseeMB"><img align="center" src="https://avatars.githubusercontent.com/u/145755911?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/elyseeMB">elyseeMB</a> |
-| Pointe Noire | 50 | <a href="https://github.com/josuebrunel"><img align="center" src="https://avatars.githubusercontent.com/u/1620640?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/josuebrunel">josuebrunel</a> | <a href="https://github.com/louzolo123"><img align="center" src="https://avatars.githubusercontent.com/u/156509693?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/louzolo123">louzolo123</a> | <a href="https://github.com/yannick20"><img align="center" src="https://avatars.githubusercontent.com/u/37401491?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/yannick20">yannick20</a> |
+| Pointe&nbsp;Noire | 50 | <a href="https://github.com/josuebrunel"><img align="center" src="https://avatars.githubusercontent.com/u/1620640?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/josuebrunel">josuebrunel</a> | <a href="https://github.com/louzolo123"><img align="center" src="https://avatars.githubusercontent.com/u/156509693?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/louzolo123">louzolo123</a> | <a href="https://github.com/yannick20"><img align="center" src="https://avatars.githubusercontent.com/u/37401491?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/yannick20">yannick20</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="275" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="455" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/sancty007"><img align="center" src="https://avatars.githubusercontent.com/u/118308514?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sancty007">sancty007</a><br><sub>351 days</sub> | <a href="https://github.com/Rajivhost"><img align="center" src="https://avatars.githubusercontent.com/u/3539984?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Rajivhost">Rajivhost</a><br><sub>60 days</sub> | <a href="https://github.com/Flammeduciel"><img align="center" src="https://avatars.githubusercontent.com/u/187904627?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Flammeduciel">Flammeduciel</a><br><sub>49 days</sub> |
 | **Rising fastest** | <a href="https://github.com/Espoir-Loem"><img align="center" src="https://avatars.githubusercontent.com/u/108950035?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Espoir-Loem">Espoir-Loem</a><br><sub>+367%</sub> | <a href="https://github.com/MakVieSAinte"><img align="center" src="https://avatars.githubusercontent.com/u/125467048?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MakVieSAinte">MakVieSAinte</a><br><sub>+113%</sub> | <a href="https://github.com/Flammeduciel"><img align="center" src="https://avatars.githubusercontent.com/u/187904627?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Flammeduciel">Flammeduciel</a><br><sub>+72%</sub> |

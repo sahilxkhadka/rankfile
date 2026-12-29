@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/sagikazarmark"><img src="https://avatars.githubusercontent.com/u/1226384?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/sagikazarmark">sagikazarmark</a></b><br><sub>Márk&nbsp;Sági-Kazár</sub><br><br><b>11,291</b><br><sub>public contributions</sub><br><br><sub>Budapest</sub><br><sub><a href="https://github.com/sagikazarmark/modern-go-application">modern-go-applica…</a> ★ 1.9k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/xobotyi"><img src="https://avatars.githubusercontent.com/u/6178739?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/xobotyi">xobotyi</a></b><br><sub>Anton&nbsp;Zinovyev</sub> | **9,032** | 0 | <a href="https://github.com/xobotyi/react-scrollbars-custom">react-scrollbars-…</a><br><sub>★ 850</sub> | Gaijin KFT<br><sub>Budapest</sub> |
 | 5 | <a href="https://github.com/tevelee"><img src="https://avatars.githubusercontent.com/u/443078?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tevelee">tevelee</a></b><br><sub>Laszlo&nbsp;Teveli</sub> | **5,898** | 3,017 | <a href="https://github.com/tevelee/SwiftUI-Flow">SwiftUI-Flow</a><br><sub>★ 748</sub> | <sub>Budapest</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/conan513"><img src="https://avatars.githubusercontent.com/u/459246?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/conan513">conan513</a></b><br><sub>ConanHUN</sub> | **857** | 257 | <a href="https://github.com/conan513/spp-legion-patch">spp-legion-patch</a><br><sub>★ 21</sub> | Single Player Project<br><sub>Dalmand</sub> |
 | 52 | <a href="https://github.com/Aylur"><img src="https://avatars.githubusercontent.com/u/104676705?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Aylur">Aylur</a></b><br><sub>Kristóf&nbsp;Demeter</sub> | **837** | 851 | <a href="https://github.com/Aylur/ags">ags</a><br><sub>★ 3.1k</sub> |  |

@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Ammar-1993"><img src="https://avatars.githubusercontent.com/u/91396720?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Ammar-1993">Ammar-1993</a></b><br><sub>Ammar&nbsp;Al-Najjar</sub><br><br><b>2,167</b><br><sub>public contributions</sub><br><br><sub>Freelance &#124; Full-Stack…</sub><br><sub><a href="https://github.com/Ammar-1993/lawprosystem">lawprosystem</a> ★ 39</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/w3ntao"><img src="https://avatars.githubusercontent.com/u/6308795?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/w3ntao">w3ntao</a></b><br><sub>Wentao&nbsp;Liu</sub> | **1,528** | 909 | <a href="https://github.com/w3ntao/pbrt-minus">pbrt-minus</a><br><sub>★ 23</sub> |  |
 | 5 | <a href="https://github.com/hishamco"><img src="https://avatars.githubusercontent.com/u/3237266?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hishamco">hishamco</a></b><br><sub>Hisham&nbsp;Bin&nbsp;Ateya</sub> | **1,227** | 533 | <a href="https://github.com/hishamco/My.Extensions.Localization.Json">My.Extensions.Loc…</a><br><sub>★ 122</sub> |  |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/akramghaleb"><img src="https://avatars.githubusercontent.com/u/46090581?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/akramghaleb">akramghaleb</a></b><br><sub>Akram&nbsp;Ghaleb</sub> | **114** | 4,880 | <a href="https://github.com/akramghaleb/Route-Rider-System">Route-Rider-System</a><br><sub>★ 17</sub> | Mlsoon AI |
 | 52 | <a href="https://github.com/Hamza-Mughales"><img src="https://avatars.githubusercontent.com/u/63534017?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Hamza-Mughales">Hamza-Mughales</a></b><br><sub>Hamza&nbsp;Mughales</sub> | **109** | 3,196 | <a href="https://github.com/Hamza-Mughales/Hamza-Mughales">Hamza-Mughales</a><br><sub>★ 2</sub> |  |

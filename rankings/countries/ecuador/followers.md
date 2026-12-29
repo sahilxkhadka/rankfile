@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/monster555"><img src="https://avatars.githubusercontent.com/u/32662133?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/monster555">monster555</a></b><br><sub>Daniel&nbsp;Coyula</sub><br><br><b>625</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/monster555/flutter_elastic_list_view">flutter&#95;elastic&#95;l…</a> ★ 68</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/olabini"><img src="https://avatars.githubusercontent.com/u/6158?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/olabini">olabini</a></b><br><sub>Ola&nbsp;Bini</sub> | **618** | 261 | <a href="https://github.com/olabini/paipr">paipr</a><br><sub>★ 208</sub> | Centro de Autonomía Dig…<br><sub>Quito</sub> |
 | 5 | <a href="https://github.com/GataNina-Li"><img src="https://avatars.githubusercontent.com/u/96250885?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/GataNina-Li">GataNina-Li</a></b><br><sub>Gata&nbsp;Dios</sub> | **592** | 188 | <a href="https://github.com/GataNina-Li/GataBot-MD">GataBot-MD</a><br><sub>★ 682</sub> | <a href="https://github.com/Evolution-Global-Bots">Evolution-Global-Bots</a> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/jreyes33"><img src="https://avatars.githubusercontent.com/u/117723?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jreyes33">jreyes33</a></b><br><sub>Jonathan&nbsp;Reyes</sub> | **80** | 239 | <a href="https://github.com/jreyes33/leedor">leedor</a><br><sub>★ 3</sub> | <sub>Quito</sub> |
 | 52 | <a href="https://github.com/midrovo"><img src="https://avatars.githubusercontent.com/u/108381738?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/midrovo">midrovo</a></b><br><sub>Mauricio&nbsp;Idrovo&nbsp;Macias</sub> | **79** | 168 | <a href="https://github.com/midrovo/productos_app">productos&#95;app</a><br><sub>★ 7</sub> | Manexware<br><sub>Guayaquil</sub> |

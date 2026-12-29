@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/walonCode"><img src="https://avatars.githubusercontent.com/u/193446375?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/walonCode">walonCode</a></b><br><sub>Mohamed&nbsp;Lamin&nbsp;Walon&nbsp;Jal…</sub><br><br><b>1,825</b><br><sub>public contributions</sub><br><br><sub>Walon-Foundation</sub><br><sub><a href="https://github.com/walonCode/startup_directory">startup&#95;directory</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/bnjox"><img src="https://avatars.githubusercontent.com/u/61359802?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bnjox">bnjox</a></b><br><sub>Ben</sub> | **979** | 2,815 | <a href="https://github.com/bnjox/selah">selah</a><br><sub>★ 2</sub> |  |
 | 5 | <a href="https://github.com/stElmitchay"><img src="https://avatars.githubusercontent.com/u/106969604?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/stElmitchay">stElmitchay</a></b><br><sub>Mitch</sub> | **934** | 0 | <a href="https://github.com/stElmitchay/bc-bootcamp">bc-bootcamp</a><br><sub>★ 2</sub> | Christex Foundation |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/anwarrturay"><img src="https://avatars.githubusercontent.com/u/111454005?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/anwarrturay">anwarrturay</a></b><br><sub>Anwarr&nbsp;O.B&nbsp;Turay</sub> | **64** | 0 | <a href="https://github.com/anwarrturay/MySkul">MySkul</a><br><sub>★ 3</sub> |  |
 | 52 | <a href="https://github.com/mjames21"><img src="https://avatars.githubusercontent.com/u/11080309?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mjames21">mjames21</a></b><br><sub>Mohamed&nbsp;James</sub> | **63** | 2,633 |  | Office Of The President |

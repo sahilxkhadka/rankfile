@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/itechdom"><img src="https://avatars.githubusercontent.com/u/12499719?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/itechdom">itechdom</a></b><br><sub>Osama&nbsp;Alghanmi</sub><br><br><b>33,543</b><br><sub>contributions</sub><br><br><sub>Almadar · Ljubljana</sub><br><sub><a href="https://github.com/itechdom/itechdom-blog">itechdom-blog</a> ★ 5</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Meemaw"><img src="https://avatars.githubusercontent.com/u/8524109?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Meemaw">Meemaw</a></b><br><sub>Matej&nbsp;Šnuderl</sub> | **21,452** | 161 | <a href="https://github.com/Meemaw/next-aws-lambda">next-aws-lambda</a><br><sub>★ 40</sub> | OpenSea<br><sub>Maribor</sub> |
 | 5 | <a href="https://github.com/domengabrovsek"><img src="https://avatars.githubusercontent.com/u/25017633?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/domengabrovsek">domengabrovsek</a></b><br><sub>Domen&nbsp;Gabrovšek</sub> | **16,901** | 831 | <a href="https://github.com/domengabrovsek/agent-config">agent-config</a><br><sub>★ 26</sub> | <sub>Ljubljana</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/miharekar"><img src="https://avatars.githubusercontent.com/u/986645?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/miharekar">miharekar</a></b><br><sub>Miha&nbsp;Rekar</sub> | **2,755** | 915 | <a href="https://github.com/miharekar/visualizer">visualizer</a><br><sub>★ 165</sub> | <a href="https://github.com/redguava">redguava</a><br><sub>Ljubljana</sub> |
 | 52 | <a href="https://github.com/hickscorp"><img src="https://avatars.githubusercontent.com/u/822933?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hickscorp">hickscorp</a></b><br><sub>Pierre&nbsp;Martin</sub> | **2,719** | 685 | <a href="https://github.com/hickscorp/knotex">knotex</a><br><sub>★ 7</sub> | Consilience Ventures<br><sub>Ljubljana</sub> |

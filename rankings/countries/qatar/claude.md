@@ -18,7 +18,7 @@ Public commits in the past year that name Claude as co-author. We check the high
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/altyebv"><img src="https://avatars.githubusercontent.com/u/193164502?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/altyebv">altyebv</a></b><br><sub>Altayeb&nbsp;Abdeljalil</sub><br><br><b>1,464</b><br><sub>commits with Claude</sub><br><br><sub>Doha</sub><br><sub><a href="https://github.com/altyebv/Nafeer">Nafeer</a> ★ 55</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/nirzaf"><img src="https://avatars.githubusercontent.com/u/18024930?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/nirzaf">nirzaf</a></b><br><sub>M.F.M&nbsp;Fazrin</sub> | **429** | 4.1% | <a href="https://github.com/nirzaf/merconiq">merconiq</a><br><sub>★ 56</sub> | Primary Health Care Cor… |
 | 5 | <a href="https://github.com/Snowy7"><img src="https://avatars.githubusercontent.com/u/97126807?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Snowy7">Snowy7</a></b><br><sub>Snowy</sub> | **386** | 6% | <a href="https://github.com/Snowy7/Island-Generator">Island-Generator</a><br><sub>★ 4</sub> |  |

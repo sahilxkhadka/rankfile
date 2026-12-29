@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/indrajithbandara"><img src="https://avatars.githubusercontent.com/u/22976806?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/indrajithbandara">indrajithbandara</a></b><br><sub>Indrajith&nbsp;Bandara</sub><br><br><b>1,467</b><br><sub>followers</sub><br><br><sub>CISCO Networking Academy · Diyathalawa</sub><br><sub><a href="https://github.com/indrajithbandara/Privacy-Lock-App">Privacy-Lock-App</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/devnavodhimsara"><img src="https://avatars.githubusercontent.com/u/221843379?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/devnavodhimsara">devnavodhimsara</a></b><br><sub>Navod&nbsp;Himsara</sub> | **1,282** | 278 | <a href="https://github.com/devnavodhimsara/ECommese-Web-application-php">ECommese-Web-appl…</a><br><sub>★ 11</sub> | <sub>Edinburgh</sub> |
 | 5 | <a href="https://github.com/nisalgunawardhana"><img src="https://avatars.githubusercontent.com/u/127661397?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/nisalgunawardhana">nisalgunawardhana</a></b><br><sub>Nisal&nbsp;Gunawardhana</sub> | **1,250** | 541 | <a href="https://github.com/nisalgunawardhana/Github-for-beginners">Github-for-beginn…</a><br><sub>★ 608</sub> | <a href="https://github.com/campus-experts">campus-experts</a> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/kakopappa"><img src="https://avatars.githubusercontent.com/u/7474406?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kakopappa">kakopappa</a></b><br><sub>Aruna&nbsp;Tennakoon</sub> | **354** | 637 | <a href="https://github.com/kakopappa/arduino-esp8266-alexa-multiple-wemo-switch">arduino-esp8266-a…</a><br><sub>★ 312</sub> | Sinric |
 | 52 | <a href="https://github.com/Safnaj"><img src="https://avatars.githubusercontent.com/u/37530024?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Safnaj">Safnaj</a></b><br><sub>Ahamed&nbsp;Safnaj</sub> | **349** | 487 | <a href="https://github.com/Safnaj/School-Management-System">School-Management…</a><br><sub>★ 81</sub> | <a href="https://github.com/SyscoCorporation">SyscoCorporation</a><br><sub>Colombo</sub> |

@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/samuelmbabhazi"><img src="https://avatars.githubusercontent.com/u/111171386?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/samuelmbabhazi">samuelmbabhazi</a></b><br><sub>Samuel&nbsp;Mbabhazi</sub><br><br><b>782</b><br><sub>points</sub><br><br><sub><a href="https://github.com/ever-co">ever-co</a></sub><br><sub><a href="https://github.com/samuelmbabhazi/samuelmbabhazi">samuelmbabhazi</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/AlineHub-tech"><img src="https://avatars.githubusercontent.com/u/218368977?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AlineHub-tech">AlineHub-tech</a></b><br><sub>Umugwaneza&nbsp;Aline</sub> | **774** | 24,960 | <a href="https://github.com/AlineHub-tech/ByteFlow-Ltd">ByteFlow-Ltd</a><br><sub>★ 8</sub> | ByteFlow Ltd<br><sub>Kigali</sub> |
 | 5 | <a href="https://github.com/Goal651"><img src="https://avatars.githubusercontent.com/u/151470917?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Goal651">Goal651</a></b><br><sub>Wilson&nbsp;Goal&nbsp;BUGIRI</sub> | **757** | 2,194 | <a href="https://github.com/Goal651/kordian">kordian</a><br><sub>★ 9</sub> | <a href="https://github.com/Echo-Sols-Ltd">Echo-Sols-Ltd</a> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Alpha-Dev001"><img src="https://avatars.githubusercontent.com/u/237717521?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Alpha-Dev001">Alpha-Dev001</a></b><br><sub>Alpha</sub> | **604** | 578 | <a href="https://github.com/Alpha-Dev001/MySort">MySort</a><br><sub>★ 9</sub> |  |
 | 52 | <a href="https://github.com/hbapte"><img src="https://avatars.githubusercontent.com/u/103334815?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hbapte">hbapte</a></b><br><sub>ISHIMWE&nbsp;Jean&nbsp;Baptiste</sub> | **602** | 189 | <a href="https://github.com/hbapte/dentrw-alx">dentrw-alx</a><br><sub>★ 7</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/u-leslie"><img src="https://avatars.githubusercontent.com/u/167741941?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/u-leslie">u-leslie</a></b><br><sub>U.&nbsp;Leslie</sub> | **453** | 63 | <a href="https://github.com/u-leslie/Kin_voice_assistant">Kin&#95;voice&#95;assista…</a><br><sub>★ 24</sub> |  |
 | 102 | <a href="https://github.com/Byiringiro-saad"><img src="https://avatars.githubusercontent.com/u/61246755?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Byiringiro-saad">Byiringiro-saad</a></b><br><sub>Byiringiro&nbsp;Saad</sub> | **452** | 110 | <a href="https://github.com/Byiringiro-saad/Sparkcinema-frontend">Sparkcinema-front…</a><br><sub>★ 1</sub> | Freelancer |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="294" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>46%</sub> | 113 | <a href="https://github.com/NdekoCode"><img align="center" src="https://avatars.githubusercontent.com/u/85836702?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NdekoCode">NdekoCode</a> | <a href="https://github.com/CREDO23"><img align="center" src="https://avatars.githubusercontent.com/u/103337221?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/CREDO23">CREDO23</a> | <a href="https://github.com/AlineHub-tech"><img align="center" src="https://avatars.githubusercontent.com/u/218368977?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AlineHub-tech">AlineHub-tech</a> |
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>23%</sub> | 58 | <a href="https://github.com/samuelmbabhazi"><img align="center" src="https://avatars.githubusercontent.com/u/111171386?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/samuelmbabhazi">samuelmbabhazi</a> | <a href="https://github.com/Goal651"><img align="center" src="https://avatars.githubusercontent.com/u/151470917?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Goal651">Goal651</a> | <a href="https://github.com/Manzi-Elvis"><img align="center" src="https://avatars.githubusercontent.com/u/141098290?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Manzi-Elvis">Manzi-Elvis</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="260" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="434" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Kigali | 177 | <a href="https://github.com/NdekoCode"><img align="center" src="https://avatars.githubusercontent.com/u/85836702?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NdekoCode">NdekoCode</a> | <a href="https://github.com/AlineHub-tech"><img align="center" src="https://avatars.githubusercontent.com/u/218368977?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AlineHub-tech">AlineHub-tech</a> | <a href="https://github.com/Goal651"><img align="center" src="https://avatars.githubusercontent.com/u/151470917?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Goal651">Goal651</a> |
 | Kicukiro | 5 | <a href="https://github.com/mugisha12john"><img align="center" src="https://avatars.githubusercontent.com/u/167216174?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mugisha12john">mugisha12john</a> | <a href="https://github.com/DIVINEakisa"><img align="center" src="https://avatars.githubusercontent.com/u/197286680?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/DIVINEakisa">DIVINEakisa</a> | <a href="https://github.com/Perfectizihirwe"><img align="center" src="https://avatars.githubusercontent.com/u/98801724?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Perfectizihirwe">Perfectizihirwe</a> |
@@ -306,7 +306,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="310" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="490" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/Nsoro-Allan"><img align="center" src="https://avatars.githubusercontent.com/u/135638821?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Nsoro-Allan">Nsoro-Allan</a><br><sub>245 days</sub> | <a href="https://github.com/Gali-Abdias"><img align="center" src="https://avatars.githubusercontent.com/u/191967893?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Gali-Abdias">Gali-Abdias</a><br><sub>167 days</sub> | <a href="https://github.com/NdekoCode"><img align="center" src="https://avatars.githubusercontent.com/u/85836702?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NdekoCode">NdekoCode</a><br><sub>50 days</sub> |
 | **Rising fastest** | <a href="https://github.com/Goal651"><img align="center" src="https://avatars.githubusercontent.com/u/151470917?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Goal651">Goal651</a><br><sub>+239%</sub> | <a href="https://github.com/Alpha-Dev001"><img align="center" src="https://avatars.githubusercontent.com/u/237717521?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Alpha-Dev001">Alpha-Dev001</a><br><sub>+131%</sub> | <a href="https://github.com/joel-kalema"><img align="center" src="https://avatars.githubusercontent.com/u/57408419?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/joel-kalema">joel-kalema</a><br><sub>+102%</sub> |

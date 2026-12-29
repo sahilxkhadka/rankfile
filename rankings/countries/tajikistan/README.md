@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/burhon97"><img src="https://avatars.githubusercontent.com/u/75688980?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/burhon97">burhon97</a></b><br><sub>Burhonkhon&nbsp;Idriskhonov</sub><br><br><b>640</b><br><sub>points</sub><br><br><sub>Dushanbe</sub><br><sub><a href="https://github.com/burhon97/verifiable-credentials.w3c">verifiable-creden…</a> ★ 11</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ifteakhor"><img src="https://avatars.githubusercontent.com/u/77550379?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ifteakhor">ifteakhor</a></b> | **621** | 337 | <a href="https://github.com/ifteakhor/mini-alpine">mini-alpine</a><br><sub>★ 7</sub> | <a href="https://github.com/iftech-team">iftech-team</a> |
 | 5 | <a href="https://github.com/shyn1ck"><img src="https://avatars.githubusercontent.com/u/159446422?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/shyn1ck">shyn1ck</a></b><br><sub>Parvizjon&nbsp;Hasanov</sub> | **619** | 207 |  | DC-TechHQ<br><sub>Taikistan</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/rustamovy9"><img src="https://avatars.githubusercontent.com/u/177996453?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rustamovy9">rustamovy9</a></b><br><sub>Rustamov&nbsp;Yusuf</sub> | **402** | 437 | <a href="https://github.com/rustamovy9/Js">Js</a><br><sub>★ 1</sub> | SoftClub<br><sub>Dushanbe</sub> |
 | 52 | <a href="https://github.com/D1lsh0D"><img src="https://avatars.githubusercontent.com/u/101351230?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/D1lsh0D">D1lsh0D</a></b><br><sub>Dilshod&nbsp;Hojiboev</sub> | **393** | 3 |  | <a href="https://github.com/Silk-Road-Professionals">Silk-Road-Professionals</a><br><sub>Khujand</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Firuz43"><img src="https://avatars.githubusercontent.com/u/78402417?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Firuz43">Firuz43</a></b><br><sub>Firuz&nbsp;Chamarov</sub> | **274** | 155 | <a href="https://github.com/Firuz43/golang-backend">golang-backend</a><br><sub>★ 1</sub> | <sub>Dushanbe</sub> |
 | 102 | <a href="https://github.com/KhairiddinSakhiev"><img src="https://avatars.githubusercontent.com/u/93430063?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/KhairiddinSakhiev">KhairiddinSakhiev</a></b><br><sub>Khairiddin&nbsp;Sakhiev</sub> | **274** | 53 | <a href="https://github.com/KhairiddinSakhiev/dockerdrf">dockerdrf</a><br><sub>★ 1</sub> | SoftClub |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="191" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="365" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/csharp.svg" width="12" height="12" alt="">&nbsp;C&#35;&nbsp;<sub>18%</sub> | 42 | <a href="https://github.com/Bohirjon"><img align="center" src="https://avatars.githubusercontent.com/u/17494227?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Bohirjon">Bohirjon</a> | <a href="https://github.com/AkhmedovSanjar"><img align="center" src="https://avatars.githubusercontent.com/u/169757766?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AkhmedovSanjar">AkhmedovSanjar</a> | <a href="https://github.com/bekov0004"><img align="center" src="https://avatars.githubusercontent.com/u/116736021?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/bekov0004">bekov0004</a> |
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>17%</sub> | 39 | <a href="https://github.com/burhon97"><img align="center" src="https://avatars.githubusercontent.com/u/75688980?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/burhon97">burhon97</a> | <a href="https://github.com/mirora95"><img align="center" src="https://avatars.githubusercontent.com/u/75768325?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mirora95">mirora95</a> | <a href="https://github.com/itsisoev"><img align="center" src="https://avatars.githubusercontent.com/u/100797336?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/itsisoev">itsisoev</a> |
@@ -297,14 +297,14 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="302" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="476" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Dushanbe | 145 | <a href="https://github.com/Amsurur"><img align="center" src="https://avatars.githubusercontent.com/u/138652787?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Amsurur">Amsurur</a> | <a href="https://github.com/burhon97"><img align="center" src="https://avatars.githubusercontent.com/u/75688980?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/burhon97">burhon97</a> | <a href="https://github.com/shyn1ck"><img align="center" src="https://avatars.githubusercontent.com/u/159446422?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/shyn1ck">shyn1ck</a> |
 | Khujand | 27 | <a href="https://github.com/UMARJO9"><img align="center" src="https://avatars.githubusercontent.com/u/147089850?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/UMARJO9">UMARJO9</a> | <a href="https://github.com/FTursunboy"><img align="center" src="https://avatars.githubusercontent.com/u/107097209?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/FTursunboy">FTursunboy</a> | <a href="https://github.com/AkhmedovSanjar"><img align="center" src="https://avatars.githubusercontent.com/u/169757766?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AkhmedovSanjar">AkhmedovSanjar</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="304" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="484" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/UMARJO9"><img align="center" src="https://avatars.githubusercontent.com/u/147089850?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/UMARJO9">UMARJO9</a><br><sub>53 days</sub> | <a href="https://github.com/sr-44"><img align="center" src="https://avatars.githubusercontent.com/u/128609088?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sr-44">sr-44</a><br><sub>38 days</sub> | <a href="https://github.com/dev-muhammad"><img align="center" src="https://avatars.githubusercontent.com/u/63408454?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dev-muhammad">dev-muhammad</a><br><sub>25 days</sub> |
 | **Rising fastest** | <a href="https://github.com/komilovsg"><img align="center" src="https://avatars.githubusercontent.com/u/130964745?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/komilovsg">komilovsg</a><br><sub>+191%</sub> | <a href="https://github.com/faridun-dev"><img align="center" src="https://avatars.githubusercontent.com/u/121972180?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/faridun-dev">faridun-dev</a><br><sub>+171%</sub> | <a href="https://github.com/FTursunboy"><img align="center" src="https://avatars.githubusercontent.com/u/107097209?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/FTursunboy">FTursunboy</a><br><sub>+154%</sub> |

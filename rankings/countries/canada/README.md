@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/nicobailon"><img src="https://avatars.githubusercontent.com/u/2958133?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/nicobailon">nicobailon</a></b><br><sub>Nico&nbsp;Bailon</sub><br><br><b>946</b><br><sub>points</sub><br><br><sub>Pika Labs · Vancouver</sub><br><sub><a href="https://github.com/nicobailon/visual-explainer">visual-explainer</a> ★ 12k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/rich-iannone"><img src="https://avatars.githubusercontent.com/u/5612024?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rich-iannone">rich-iannone</a></b><br><sub>Richard&nbsp;Iannone</sub> | **934** | 35,915 | <a href="https://github.com/rich-iannone/DiagrammeR">DiagrammeR</a><br><sub>★ 1.8k</sub> | <a href="https://github.com/posit-dev">posit-dev</a><br><sub>Toronto</sub> |
 | 5 | <a href="https://github.com/lemire"><img src="https://avatars.githubusercontent.com/u/391987?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lemire">lemire</a></b><br><sub>Daniel&nbsp;Lemire</sub> | **933** | 4,979 | <a href="https://github.com/lemire/Code-used-on-Daniel-Lemire-s-blog">Code-used-on-Dani…</a><br><sub>★ 981</sub> | Université du Québec &#40;T…<br><sub>Montreal</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ldionne"><img src="https://avatars.githubusercontent.com/u/700834?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ldionne">ldionne</a></b><br><sub>Louis&nbsp;Dionne</sub> | **832** | 2,294 | <a href="https://github.com/ldionne/dyno">dyno</a><br><sub>★ 1k</sub> | Apple<br><sub>Quebec</sub> |
 | 52 | <a href="https://github.com/ruyadorno"><img src="https://avatars.githubusercontent.com/u/220900?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ruyadorno">ruyadorno</a></b><br><sub>Ruy&nbsp;Adorno</sub> | **831** | 1,036 | <a href="https://github.com/ruyadorno/ntl">ntl</a><br><sub>★ 964</sub> | vlt.sh<br><sub>Montreal</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/joshwcomeau"><img src="https://avatars.githubusercontent.com/u/6692932?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/joshwcomeau">joshwcomeau</a></b><br><sub>Joshua&nbsp;Comeau</sub> | **675** | 115 | <a href="https://github.com/joshwcomeau/react-flip-move">react-flip-move</a><br><sub>★ 4.1k</sub> | <sub>Montreal</sub> |
 | 102 | <a href="https://github.com/Ylarod"><img src="https://avatars.githubusercontent.com/u/30978685?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Ylarod">Ylarod</a></b> | **668** | 766 | <a href="https://github.com/Ylarod/Florida">Florida</a><br><sub>★ 2.3k</sub> |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="178" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="352" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>23%</sub> | 56 | <a href="https://github.com/airyland"><img align="center" src="https://avatars.githubusercontent.com/u/559179?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/airyland">airyland</a> | <a href="https://github.com/steveseguin"><img align="center" src="https://avatars.githubusercontent.com/u/2575698?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/steveseguin">steveseguin</a> | <a href="https://github.com/benvinegar"><img align="center" src="https://avatars.githubusercontent.com/u/2153?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/benvinegar">benvinegar</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>18%</sub> | 44 | <a href="https://github.com/wiseodd"><img align="center" src="https://avatars.githubusercontent.com/u/2296722?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/wiseodd">wiseodd</a> | <a href="https://github.com/Mariatta"><img align="center" src="https://avatars.githubusercontent.com/u/5844587?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Mariatta">Mariatta</a> | <a href="https://github.com/brettcannon"><img align="center" src="https://avatars.githubusercontent.com/u/54418?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/brettcannon">brettcannon</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="264" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="438" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Toronto | 78 | <a href="https://github.com/thedaviddias"><img align="center" src="https://avatars.githubusercontent.com/u/237229?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/thedaviddias">thedaviddias</a> | <a href="https://github.com/airyland"><img align="center" src="https://avatars.githubusercontent.com/u/559179?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/airyland">airyland</a> | <a href="https://github.com/rich-iannone"><img align="center" src="https://avatars.githubusercontent.com/u/5612024?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rich-iannone">rich-iannone</a> |
 | Vancouver | 38 | <a href="https://github.com/nicobailon"><img align="center" src="https://avatars.githubusercontent.com/u/2958133?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/nicobailon">nicobailon</a> | <a href="https://github.com/backmeupplz"><img align="center" src="https://avatars.githubusercontent.com/u/3192028?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/backmeupplz">backmeupplz</a> | <a href="https://github.com/jennybc"><img align="center" src="https://avatars.githubusercontent.com/u/599454?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jennybc">jennybc</a> |
@@ -309,7 +309,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="303" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="483" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/airyland"><img align="center" src="https://avatars.githubusercontent.com/u/559179?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/airyland">airyland</a><br><sub>365+ days</sub> | <a href="https://github.com/michaelklishin"><img align="center" src="https://avatars.githubusercontent.com/u/1090?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/michaelklishin">michaelklishin</a><br><sub>365+ days</sub> | <a href="https://github.com/jennybc"><img align="center" src="https://avatars.githubusercontent.com/u/599454?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jennybc">jennybc</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/lmcinnes"><img align="center" src="https://avatars.githubusercontent.com/u/11962885?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/lmcinnes">lmcinnes</a><br><sub>+536%</sub> | <a href="https://github.com/graydon"><img align="center" src="https://avatars.githubusercontent.com/u/14097?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/graydon">graydon</a><br><sub>+345%</sub> | <a href="https://github.com/ahmedkhaleel2004"><img align="center" src="https://avatars.githubusercontent.com/u/111161052?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ahmedkhaleel2004">ahmedkhaleel2004</a><br><sub>+291%</sub> |

@@ -18,7 +18,7 @@ Public commits in the past year that name Claude as co-author. We check the high
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/dsfaccini"><img src="https://avatars.githubusercontent.com/u/64162682?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/dsfaccini">dsfaccini</a></b><br><sub>David&nbsp;SF</sub><br><br><b>577</b><br><sub>commits with Claude</sub><br><br><sub>alecs</sub><br><sub><a href="https://github.com/dsfaccini/cloudflare-nodes">cloudflare-nodes</a> ★ 8</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/demogar"><img src="https://avatars.githubusercontent.com/u/94550?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/demogar">demogar</a></b><br><sub>Demostenes&nbsp;Garcia&nbsp;G.</sub> | **349** | 81.5% | <a href="https://github.com/demogar/tmhOAuth-codeigniter">tmhOAuth-codeigni…</a><br><sub>★ 10</sub> |  |
 | 5 | <a href="https://github.com/kingg22"><img src="https://avatars.githubusercontent.com/u/89825425?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kingg22">kingg22</a></b><br><sub>Rey</sub> | **181** | 13.4% | <a href="https://github.com/kingg22/ktorgen">ktorgen</a><br><sub>★ 33</sub> |  |

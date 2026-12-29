@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/DavFilsDev"><img src="https://avatars.githubusercontent.com/u/167893149?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/DavFilsDev">DavFilsDev</a></b><br><sub>F.&nbsp;Miharisoa&nbsp;David&nbsp;Fils…</sub><br><br><b>628</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/DavFilsDev/zenithAI-backend">zenithAI-backend</a> ★ 35</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/tsirysndr"><img src="https://avatars.githubusercontent.com/u/15877106?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tsirysndr">tsirysndr</a></b><br><sub>Tsiry&nbsp;Sandratraina</sub> | **616** | 846 | <a href="https://github.com/tsirysndr/music-player">music-player</a><br><sub>★ 543</sub> | <a href="https://github.com/fluentci-io">fluentci-io</a><br><sub>Antananarivo</sub> |
 | 5 | <a href="https://github.com/mattnix4"><img src="https://avatars.githubusercontent.com/u/60849130?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mattnix4">mattnix4</a></b><br><sub>Nix&nbsp;Ra</sub> | **416** | 287 | <a href="https://github.com/mattnix4/gisa">gisa</a><br><sub>★ 11</sub> | <sub>Antananarivo</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/kenny516"><img src="https://avatars.githubusercontent.com/u/126701465?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kenny516">kenny516</a></b><br><sub>Chan&nbsp;Kenny</sub> | **73** | 648 | <a href="https://github.com/kenny516/TextAid">TextAid</a><br><sub>★ 5</sub> |  |
 | 52 | <a href="https://github.com/fetraand"><img src="https://avatars.githubusercontent.com/u/88385351?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/fetraand">fetraand</a></b><br><sub>Fetra&nbsp;Andria</sub> | **69** | 362 | <a href="https://github.com/fetraand/skills-introduction-to-git">skills-introducti…</a><br><sub>★ 1</sub> | <sub>Antananarivo</sub> |

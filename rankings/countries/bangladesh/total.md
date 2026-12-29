@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/NazmusSayad"><img src="https://avatars.githubusercontent.com/u/87106526?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/NazmusSayad">NazmusSayad</a></b><br><sub>Nazmus&nbsp;Sayad</sub><br><br><b>19,136</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/OiPer">OiPer</a> · Khulna</sub><br><sub><a href="https://github.com/NazmusSayad/.dotfiles">.dotfiles</a> ★ 146</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Shipu"><img src="https://avatars.githubusercontent.com/u/4118421?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Shipu">Shipu</a></b><br><sub>Shipu&nbsp;Ahamed</sub> | **18,924** | 95 | <a href="https://github.com/Shipu/themevel">themevel</a><br><sub>★ 344</sub> | 10 Minute School<br><sub>Dhaka</sub> |
 | 5 | <a href="https://github.com/NHTanvir"><img src="https://avatars.githubusercontent.com/u/36070006?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/NHTanvir">NHTanvir</a></b><br><sub>Naymul&nbsp;Hasan&nbsp;Tanvir</sub> | **18,678** | 5,337 | <a href="https://github.com/NHTanvir/wp-pond">wp-pond</a><br><sub>★ 136</sub> | <a href="https://github.com/codexpertio">codexpertio</a><br><sub>Dhaka</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/mdrijoanmaruf"><img src="https://avatars.githubusercontent.com/u/78620963?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mdrijoanmaruf">mdrijoanmaruf</a></b><br><sub>Md&nbsp;Rijoan&nbsp;Maruf</sub> | **1,803** | 640 | <a href="https://github.com/mdrijoanmaruf/mdrijoanmaruf">mdrijoanmaruf</a><br><sub>★ 17</sub> | Bytewave International |
 | 52 | <a href="https://github.com/rafidahmed870"><img src="https://avatars.githubusercontent.com/u/291723866?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rafidahmed870">rafidahmed870</a></b><br><sub>Rafid&nbsp;Ahmed</sub> | **1,738** | 648 | <a href="https://github.com/rafidahmed870/queue-jobs-worker">queue-jobs-worker</a><br><sub>★ 27</sub> | <sub>Jatrabari</sub> |

@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/EdgarJFA"><img src="https://avatars.githubusercontent.com/u/62776977?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/EdgarJFA">EdgarJFA</a></b><br><sub>Edgar&nbsp;Amado</sub><br><br><b>297</b><br><sub>followers</sub><br><br><sub>FastTeam</sub><br><sub><a href="https://github.com/EdgarJFA/Stack-NRR">Stack-NRR</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/joseseie"><img src="https://avatars.githubusercontent.com/u/18400142?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/joseseie">joseseie</a></b><br><sub>Jose&nbsp;Seie</sub> | **283** | 563 | <a href="https://github.com/joseseie/js-script-ubuntu">js-script-ubuntu</a><br><sub>★ 9</sub> | Explicador Inc, LDA.<br><sub>Maputo</sub> |
 | 5 | <a href="https://github.com/gabrielmjr"><img src="https://avatars.githubusercontent.com/u/89402675?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/gabrielmjr">gabrielmjr</a></b><br><sub>Gabriel&nbsp;Mucacho&nbsp;Júnior</sub> | **227** | 418 | <a href="https://github.com/gabrielmjr/Terminal-Local-Chat">Terminal-Local-Ch…</a><br><sub>★ 4</sub> | <sub>Maputo</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/edsonmichaque"><img src="https://avatars.githubusercontent.com/u/6823987?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/edsonmichaque">edsonmichaque</a></b><br><sub>Edson&nbsp;Michaque</sub> | **51** | 477 | <a href="https://github.com/edsonmichaque/edsonmichaque.com">edsonmichaque.com</a><br><sub>★ 2</sub> |  |
 | 52 | <a href="https://github.com/emagombe"><img src="https://avatars.githubusercontent.com/u/33861085?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/emagombe">emagombe</a></b><br><sub>Edson&nbsp;Magombe</sub> | **51** | 452 | <a href="https://github.com/emagombe/mpesa-api">mpesa-api</a><br><sub>★ 30</sub> | <a href="https://github.com/stackmeteor">stackmeteor</a> |

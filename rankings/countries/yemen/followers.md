@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/SaraAhmed1999"><img src="https://avatars.githubusercontent.com/u/125925124?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/SaraAhmed1999">SaraAhmed1999</a></b><br><sub>Sara&nbsp;Ahmed</sub><br><br><b>892</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub>&nbsp;</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Asbaharoon"><img src="https://avatars.githubusercontent.com/u/98842320?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Asbaharoon">Asbaharoon</a></b><br><sub>Abdullah&nbsp;Baharoon</sub> | **690** | 111 | <a href="https://github.com/Asbaharoon/Algorithms-">Algorithms-</a><br><sub>★ 2</sub> | &#64;openjdk and &#64;graalvm |
 | 5 | <a href="https://github.com/AbdulrhmanBashammmakh"><img src="https://avatars.githubusercontent.com/u/73081256?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AbdulrhmanBashammmakh">AbdulrhmanBashammmakh</a></b><br><sub>AB238</sub> | **593** | 247 | <a href="https://github.com/AbdulrhmanBashammmakh/POSebda3">POSebda3</a><br><sub>★ 7</sub> | Yemen Soft Co. |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/AhmedSaadi0"><img src="https://avatars.githubusercontent.com/u/68832470?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AhmedSaadi0">AhmedSaadi0</a></b><br><sub>Ahmed&nbsp;Alsaadi</sub> | **58** | 679 | <a href="https://github.com/AhmedSaadi0/NibrasShell">NibrasShell</a><br><sub>★ 790</sub> | <sub>Sanaa</sub> |
 | 52 | <a href="https://github.com/LoayCpp"><img src="https://avatars.githubusercontent.com/u/252481758?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/LoayCpp">LoayCpp</a></b><br><sub>Luai&nbsp;Alarify</sub> | **58** | 474 | <a href="https://github.com/LoayCpp/Tic-Tac-Toe-Csharp">Tic-Tac-Toe-Csharp</a><br><sub>★ 1</sub> |  |

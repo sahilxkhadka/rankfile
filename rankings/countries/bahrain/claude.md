@@ -18,7 +18,7 @@ Public commits in the past year that name Claude as co-author. We check the high
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/sfoulad"><img src="https://avatars.githubusercontent.com/u/53208725?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/sfoulad">sfoulad</a></b><br><sub>Sameh&nbsp;Foulad</sub><br><br><b>370</b><br><sub>commits with Claude</sub><br><br><sub>Foulad</sub><br><sub><a href="https://github.com/sfoulad/midad-by-foulad">midad-by-foulad</a> ★ 44</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/halalgami"><img src="https://avatars.githubusercontent.com/u/136950?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/halalgami">halalgami</a></b><br><sub>Algam</sub> | **141** | 73.8% | <a href="https://github.com/halalgami/CodingAgentCommander">CodingAgentComman…</a><br><sub>★ 2</sub> |  |
 | 5 | <a href="https://github.com/ExTBH"><img src="https://avatars.githubusercontent.com/u/84900328?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ExTBH">ExTBH</a></b><br><sub>Natheer&nbsp;Radhi</sub> | **57** | 42.5% | <a href="https://github.com/ExTBH/JodelEmproved">JodelEmproved</a><br><sub>★ 57</sub> | Bahrain Polytechnic |

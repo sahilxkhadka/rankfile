@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/akaletekoffilevis"><img src="https://avatars.githubusercontent.com/u/194287490?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/akaletekoffilevis">akaletekoffilevis</a></b><br><sub>&nbsp;</sub><br><br><b>627</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/akaletekoffilevis/my-sweet-portfolio">my-sweet-portfolio</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/mohamedoumarougarba-til227"><img src="https://avatars.githubusercontent.com/u/232219145?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mohamedoumarougarba-til227">mohamedoumarougarba-til227</a></b><br><sub>OUMAROU&nbsp;GARBA&nbsp;Mohamed</sub> | **579** | 328 | <a href="https://github.com/mohamedoumarougarba-til227/nutritional-zscore-calculator">nutritional-zscor…</a><br><sub>★ 5</sub> | Tout Informatique Lazar…<br><sub>Niamey</sub> |
 | 5 | <a href="https://github.com/feyroozecode"><img src="https://avatars.githubusercontent.com/u/43380715?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/feyroozecode">feyroozecode</a></b><br><sub>Ibrahim&nbsp;Ahmad&nbsp;&#40;feyrooze…</sub> | **563** | 124 | <a href="https://github.com/feyroozecode/dabara_lang_project">dabara&#95;lang&#95;proje…</a><br><sub>★ 14</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Godisouleymane"><img src="https://avatars.githubusercontent.com/u/117613536?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Godisouleymane">Godisouleymane</a></b><br><sub>Souleymane&nbsp;Sabiou</sub> | **235** | 13 | <a href="https://github.com/Godisouleymane/caly-mobile">caly-mobile</a><br><sub>★ 1</sub> | <a href="https://github.com/Sakona-Ne">Sakona-Ne</a> |
 | 52 | <a href="https://github.com/mocy111"><img src="https://avatars.githubusercontent.com/u/57912421?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mocy111">mocy111</a></b><br><sub>Moctar&nbsp;Yonli</sub> | **235** | 0 | <a href="https://github.com/mocy111/M-guida">M-guida</a><br><sub>★ 1</sub> | <a href="https://github.com/Kamamini">Kamamini</a><br><sub>Niamey</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/chibugo389"><img src="https://avatars.githubusercontent.com/u/210157765?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/chibugo389">chibugo389</a></b><br><sub>Chibugo&nbsp;Anyamutaku</sub> | **106** | 14 |  |  |
 | 102 | <a href="https://github.com/KenikiDraken"><img src="https://avatars.githubusercontent.com/u/171498058?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/KenikiDraken">KenikiDraken</a></b><br><sub>Moussa&nbsp;Djibrillou&nbsp;Omar</sub> | **106** | 15 |  |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>21%</sub> | 39 | <a href="https://github.com/mohamedoumarougarba-til227"><img align="center" src="https://avatars.githubusercontent.com/u/232219145?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mohamedoumarougarba-til227">mohamedoumarougarba-til227</a> | <a href="https://github.com/KhalidMujahid"><img align="center" src="https://avatars.githubusercontent.com/u/66231619?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/KhalidMujahid">KhalidMujahid</a> | <a href="https://github.com/Mahamadou-Nouridine"><img align="center" src="https://avatars.githubusercontent.com/u/98597449?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Mahamadou-Nouridine">Mahamadou-Nouridine</a> |
 | <img src="../../art/languages/html.svg" width="12" height="12" alt="">&nbsp;HTML&nbsp;<sub>19%</sub> | 37 | <a href="https://github.com/Transega"><img align="center" src="https://avatars.githubusercontent.com/u/66330859?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Transega">Transega</a> | <a href="https://github.com/jamilbachard"><img align="center" src="https://avatars.githubusercontent.com/u/90614993?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jamilbachard">jamilbachard</a> | <a href="https://github.com/docteur-charles"><img align="center" src="https://avatars.githubusercontent.com/u/41432642?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/docteur-charles">docteur-charles</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="251" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="425" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Niamey | 102 | <a href="https://github.com/Yacine-ai-tech"><img align="center" src="https://avatars.githubusercontent.com/u/146183381?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Yacine-ai-tech">Yacine-ai-tech</a> | <a href="https://github.com/akaletekoffilevis"><img align="center" src="https://avatars.githubusercontent.com/u/194287490?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/akaletekoffilevis">akaletekoffilevis</a> | <a href="https://github.com/mohamedoumarougarba-til227"><img align="center" src="https://avatars.githubusercontent.com/u/232219145?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mohamedoumarougarba-til227">mohamedoumarougarba-til227</a> |
 | Tahoua | 3 | <a href="https://github.com/AbdoulRDaddy"><img align="center" src="https://avatars.githubusercontent.com/u/98594433?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AbdoulRDaddy">AbdoulRDaddy</a> | <a href="https://github.com/mb151"><img align="center" src="https://avatars.githubusercontent.com/u/35920099?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mb151">mb151</a> | <a href="https://github.com/rzakfirst"><img align="center" src="https://avatars.githubusercontent.com/u/57506168?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rzakfirst">rzakfirst</a> |
@@ -305,7 +305,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="274" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="454" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/petrozavodsky"><img align="center" src="https://avatars.githubusercontent.com/u/2689829?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/petrozavodsky">petrozavodsky</a><br><sub>365+ days</sub> | <a href="https://github.com/Yacine-ai-tech"><img align="center" src="https://avatars.githubusercontent.com/u/146183381?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Yacine-ai-tech">Yacine-ai-tech</a><br><sub>83 days</sub> | <a href="https://github.com/feyroozecode"><img align="center" src="https://avatars.githubusercontent.com/u/43380715?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/feyroozecode">feyroozecode</a><br><sub>26 days</sub> |
 | **Rising fastest** | <a href="https://github.com/CSampebgo333"><img align="center" src="https://avatars.githubusercontent.com/u/125475124?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/CSampebgo333">CSampebgo333</a><br><sub>+356%</sub> | <a href="https://github.com/kidasniger"><img align="center" src="https://avatars.githubusercontent.com/u/321551555?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kidasniger">kidasniger</a><br><sub>+163%</sub> | <a href="https://github.com/Carbouba"><img align="center" src="https://avatars.githubusercontent.com/u/173389986?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Carbouba">Carbouba</a><br><sub>+93%</sub> |

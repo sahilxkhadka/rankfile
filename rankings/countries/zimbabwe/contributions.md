@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/mrfr8nk"><img src="https://avatars.githubusercontent.com/u/206129473?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mrfr8nk">mrfr8nk</a></b><br><sub>𝐃𝐀𝐑𝐑𝐄𝐋𝐋&nbsp;𝐌𝐔𝐂𝐇𝐄𝐑𝐈&nbsp;⚡</sub><br><br><b>4,409</b><br><sub>public contributions</sub><br><br><sub>Synapex</sub><br><sub><a href="https://github.com/mrfr8nk/WA-OTP-BOT">WA-OTP-BOT</a> ★ 10</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/PraiseTechzw"><img src="https://avatars.githubusercontent.com/u/156639155?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/PraiseTechzw">PraiseTechzw</a></b><br><sub>Praise&nbsp;Masunga</sub> | **3,566** | 3,364 | <a href="https://github.com/PraiseTechzw/autopilot-cli">autopilot-cli</a><br><sub>★ 18</sub> | Founder &#64; Campus Market<br><sub>Chinhoyi</sub> |
 | 5 | <a href="https://github.com/tate2301"><img src="https://avatars.githubusercontent.com/u/16937098?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tate2301">tate2301</a></b><br><sub>Atipamara</sub> | **3,041** | 2,905 | <a href="https://github.com/tate2301/paynow-react">paynow-react</a><br><sub>★ 11</sub> | <sub>Masvingo</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/musungare-tanaka"><img src="https://avatars.githubusercontent.com/u/115931503?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/musungare-tanaka">musungare-tanaka</a></b><br><sub>Tanaka&nbsp;Musungare&nbsp;Wonder</sub> | **233** | 1,012 | <a href="https://github.com/musungare-tanaka/Backend">Backend</a><br><sub>★ 4</sub> | <sub>Harare</sub> |
 | 52 | <a href="https://github.com/menelisingwenya"><img src="https://avatars.githubusercontent.com/u/265855313?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/menelisingwenya">menelisingwenya</a></b><br><sub>Menelisi&nbsp;Ngwenya</sub> | **233** | 0 | <a href="https://github.com/menelisingwenya/my-website">my-website</a><br><sub>★ 2</sub> |  |

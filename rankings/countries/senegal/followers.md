@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/daoodaba975"><img src="https://avatars.githubusercontent.com/u/46088908?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/daoodaba975">daoodaba975</a></b><br><sub>Daouda&nbsp;BA</sub><br><br><b>284</b><br><sub>followers</sub><br><br><sub>Dakar</sub><br><sub><a href="https://github.com/daoodaba975/exlogrn">exlogrn</a> ★ 50</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/orbitturner"><img src="https://avatars.githubusercontent.com/u/39173514?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/orbitturner">orbitturner</a></b><br><sub>Orbit&nbsp;Turner</sub> | **269** | 398 | <a href="https://github.com/orbitturner/osm">osm</a><br><sub>★ 14</sub> | FUTURIZE WORLD<br><sub>Dakar</sub> |
 | 5 | <a href="https://github.com/elias-ba"><img src="https://avatars.githubusercontent.com/u/86059666?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/elias-ba">elias-ba</a></b><br><sub>Elias&nbsp;Waly&nbsp;Ba</sub> | **239** | 771 | <a href="https://github.com/elias-ba/ask">ask</a><br><sub>★ 51</sub> | <a href="https://github.com/OpenFn">OpenFn</a><br><sub>Dakar</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/aliounekanoute"><img src="https://avatars.githubusercontent.com/u/32100236?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/aliounekanoute">aliounekanoute</a></b><br><sub>Alioune&nbsp;Kanoute</sub> | **71** | 279 | <a href="https://github.com/aliounekanoute/flutter_connectivity_bloc">flutter&#95;connectiv…</a><br><sub>★ 13</sub> |  |
 | 52 | <a href="https://github.com/mouhamedsylla"><img src="https://avatars.githubusercontent.com/u/84444144?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mouhamedsylla">mouhamedsylla</a></b><br><sub>Mouhamed&nbsp;Sylla</sub> | **70** | 453 | <a href="https://github.com/mouhamedsylla/pilot">pilot</a><br><sub>★ 2</sub> |  |

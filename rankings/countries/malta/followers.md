@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/nothingismagick"><img src="https://avatars.githubusercontent.com/u/35242872?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/nothingismagick">nothingismagick</a></b><br><sub>&nbsp;</sub><br><br><b>608</b><br><sub>followers</sub><br><br><sub><a href="https://github.com/tauri-apps">tauri-apps</a></sub><br><sub><a href="https://github.com/nothingismagick/quasar-starter-ssr-pwa-jest-cypress">quasar-starter-ss…</a> ★ 48</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/PaulKabyn"><img src="https://avatars.githubusercontent.com/u/239605457?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/PaulKabyn">PaulKabyn</a></b><br><sub>Paul&nbsp;Kabyn</sub> | **577** | 158 |  | Doxis GmbH, PogRay&#33;<br><sub>Frankfurt am Main</sub> |
 | 5 | <a href="https://github.com/ChintanTrivedi"><img src="https://avatars.githubusercontent.com/u/15974320?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ChintanTrivedi">ChintanTrivedi</a></b><br><sub>Chintan&nbsp;Trivedi</sub> | **549** | 216 | <a href="https://github.com/ChintanTrivedi/DeepGamingAI_FIFA">DeepGamingAI&#95;FIFA</a><br><sub>★ 513</sub> | DG AI Research Lab |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ap-tech"><img src="https://avatars.githubusercontent.com/u/8796500?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ap-tech">ap-tech</a></b><br><sub>Anthony&nbsp;Pirotta</sub> | **53** | 140 | <a href="https://github.com/ap-tech/Getting-started-with-the-TSL1401CL-linescan-camera-with-arduino-and-processing.-">Getting-started-w…</a><br><sub>★ 8</sub> | AP Tech |
 | 52 | <a href="https://github.com/ozgeonec"><img src="https://avatars.githubusercontent.com/u/53258721?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ozgeonec">ozgeonec</a></b><br><sub>Özge&nbsp;Öneç-Erkmen</sub> | **53** | 90 | <a href="https://github.com/ozgeonec/aviator-betting-game-clone">aviator-betting-g…</a><br><sub>★ 36</sub> | Finance Incorporated Lt…<br><sub>St.Julians</sub> |

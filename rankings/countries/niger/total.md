@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/mohamedoumarougarba-til227"><img src="https://avatars.githubusercontent.com/u/232219145?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mohamedoumarougarba-til227">mohamedoumarougarba-til227</a></b><br><sub>OUMAROU&nbsp;GARBA&nbsp;Mohamed</sub><br><br><b>4,614</b><br><sub>contributions</sub><br><br><sub>Tout Informatique Lazar… · Niamey</sub><br><sub><a href="https://github.com/mohamedoumarougarba-til227/nutritional-zscore-calculator">nutritional-zscor…</a> ★ 5</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/feyroozecode"><img src="https://avatars.githubusercontent.com/u/43380715?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/feyroozecode">feyroozecode</a></b><br><sub>Ibrahim&nbsp;Ahmad&nbsp;&#40;feyrooze…</sub> | **4,348** | 124 | <a href="https://github.com/feyroozecode/dabara_lang_project">dabara&#95;lang&#95;proje…</a><br><sub>★ 14</sub> |  |
 | 5 | <a href="https://github.com/idris-md"><img src="https://avatars.githubusercontent.com/u/16309414?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/idris-md">idris-md</a></b><br><sub>Idris&nbsp;Muhammad</sub> | **4,281** | 2 | <a href="https://github.com/idris-md/IBBU-Student-Mobile-APP">IBBU-Student-Mobi…</a><br><sub>★ 1</sub> | NorthWave System<br><sub>Minna</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/clean-kodes001"><img src="https://avatars.githubusercontent.com/u/168261262?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/clean-kodes001">clean-kodes001</a></b><br><sub>Miracle&nbsp;Adah</sub> | **217** | 217 |  | Kudipoint<br><sub>Minna</sub> |
 | 52 | <a href="https://github.com/aboubacar-sadik"><img src="https://avatars.githubusercontent.com/u/80213601?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/aboubacar-sadik">aboubacar-sadik</a></b><br><sub>Aboubacar&nbsp;Sadik</sub> | **188** | 64 | <a href="https://github.com/aboubacar-sadik/GPT-3">GPT-3</a><br><sub>★ 1</sub> |  |

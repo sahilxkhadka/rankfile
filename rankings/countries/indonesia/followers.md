@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/deaafrizal"><img src="https://avatars.githubusercontent.com/u/43339356?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/deaafrizal">deaafrizal</a></b><br><sub>D.A</sub><br><br><b>5,013</b><br><sub>followers</sub><br><br><sub>Bandung</sub><br><sub><a href="https://github.com/deaafrizal/cuyuniverse-forum">cuyuniverse-forum</a> ★ 212</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/khannedy"><img src="https://avatars.githubusercontent.com/u/70091?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/khannedy">khannedy</a></b><br><sub>Eko&nbsp;Kurniawan&nbsp;Khannedy</sub> | **4,271** | 715 | <a href="https://github.com/khannedy/golang-clean-architecture">golang-clean-arch…</a><br><sub>★ 1.1k</sub> | <sub>Jakarta</sub> |
 | 5 | <a href="https://github.com/KOSASIH"><img src="https://avatars.githubusercontent.com/u/4611581?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/KOSASIH">KOSASIH</a></b> | **3,214** | 725 | <a href="https://github.com/KOSASIH/pi-nexus-autonomous-banking-network">pi-nexus-autonomo…</a><br><sub>★ 551</sub> | &#64;KOSASIH-CORP &#64;Arthemax… |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/AzharRivaldi"><img src="https://avatars.githubusercontent.com/u/46733833?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AzharRivaldi">AzharRivaldi</a></b><br><sub>Azhar&nbsp;Rivaldi</sub> | **836** | 231 | <a href="https://github.com/AzharRivaldi/Laundry-App">Laundry-App</a><br><sub>★ 60</sub> | <sub>Jakarta</sub> |
 | 52 | <a href="https://github.com/bert093"><img src="https://avatars.githubusercontent.com/u/103609643?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bert093">bert093</a></b> | **813** | 478 | <a href="https://github.com/bert093/vscode-config">vscode-config</a><br><sub>★ 18</sub> | CS Student &#64;BumigoraUni… |

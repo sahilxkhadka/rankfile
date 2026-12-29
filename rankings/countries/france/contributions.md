@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/FGRibreau"><img src="https://avatars.githubusercontent.com/u/138050?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/FGRibreau">FGRibreau</a></b><br><sub>Francois-Guillaume&nbsp;Ribr…</sub><br><br><b>17,789</b><br><sub>public contributions</sub><br><br><sub>&#64;nobullshitbooks &#64;hook0…</sub><br><sub><a href="https://github.com/FGRibreau/mailchecker">mailchecker</a> ★ 1.9k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/fasterthanlime"><img src="https://avatars.githubusercontent.com/u/7998310?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/fasterthanlime">fasterthanlime</a></b><br><sub>Amos&nbsp;Wenger</sub> | **16,610** | 32,587 | <a href="https://github.com/fasterthanlime/jsmad">jsmad</a><br><sub>★ 754</sub> | <a href="https://github.com/bearcove">bearcove</a><br><sub>Lyon</sub> |
 | 5 | <a href="https://github.com/crazy-max"><img src="https://avatars.githubusercontent.com/u/1951866?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/crazy-max">crazy-max</a></b><br><sub>CrazyMax</sub> | **16,321** | 1,629 | <a href="https://github.com/crazy-max/WindowsSpyBlocker">WindowsSpyBlocker</a><br><sub>★ 5.3k</sub> | <a href="https://github.com/docker">docker</a> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/gre"><img src="https://avatars.githubusercontent.com/u/211411?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/gre">gre</a></b><br><sub>&#64;greweb</sub> | **2,534** | 1,603 | <a href="https://github.com/gre/gl-react">gl-react</a><br><sub>★ 3k</sub> | <sub>Paris</sub> |
 | 52 | <a href="https://github.com/maelle"><img src="https://avatars.githubusercontent.com/u/8360597?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/maelle">maelle</a></b><br><sub>Maëlle&nbsp;Salmon</sub> | **2,396** | 361 | <a href="https://github.com/maelle/testbook">testbook</a><br><sub>★ 47</sub> | <a href="https://github.com/ropensci">ropensci</a><br><sub>Nancy</sub> |

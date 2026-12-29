@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/LeminEly"><img src="https://avatars.githubusercontent.com/u/208537302?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/LeminEly">LeminEly</a></b><br><sub>Lemin</sub><br><br><b>579</b><br><sub>points</sub><br><br><sub>Aman Technologies</sub><br><sub><a href="https://github.com/LeminEly/supnum-scan">supnum-scan</a> ★ 16</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/LhacenMed"><img src="https://avatars.githubusercontent.com/u/134001661?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/LhacenMed">LhacenMed</a></b><br><sub>Lhacen&nbsp;Med</sub> | **575** | 1,583 | <a href="https://github.com/LhacenMed/Sona">Sona</a><br><sub>★ 19</sub> | <sub>Nouakchott</sub> |
 | 5 | <a href="https://github.com/BechirAhmed"><img src="https://avatars.githubusercontent.com/u/18298101?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BechirAhmed">BechirAhmed</a></b><br><sub>Bechir&nbsp;Ahmed</sub> | **555** | 104 |  | <sub>Nouakchott</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/oumarhadrami"><img src="https://avatars.githubusercontent.com/u/20189452?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/oumarhadrami">oumarhadrami</a></b><br><sub>Mohamed&nbsp;EL&nbsp;Hadramy&nbsp;Oumar</sub> | **248** | 0 |  | <sub>Nouakchott</sub> |
 | 52 | <a href="https://github.com/7assen-coder"><img src="https://avatars.githubusercontent.com/u/86810094?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/7assen-coder">7assen-coder</a></b><br><sub>Mohammed&nbsp;Hassen</sub> | **247** | 41 | <a href="https://github.com/7assen-coder/portfolio">portfolio</a><br><sub>★ 1</sub> | <sub>Nouakchott</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/ahmed-cheikh"><img src="https://avatars.githubusercontent.com/u/12860696?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ahmed-cheikh">ahmed-cheikh</a></b><br><sub>Ahmed&nbsp;Cheikh</sub> | **143** | 1 |  | <sub>Nouakchott</sub> |
 | 102 | <a href="https://github.com/MohamedAhmeddiye"><img src="https://avatars.githubusercontent.com/u/107327320?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MohamedAhmeddiye">MohamedAhmeddiye</a></b><br><sub>Mohamed&nbsp;Ahmed</sub> | **140** | 28 |  |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="339" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>19%</sub> | 38 | <a href="https://github.com/Hashimi01"><img align="center" src="https://avatars.githubusercontent.com/u/175608995?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Hashimi01">Hashimi01</a> | <a href="https://github.com/aadeina"><img align="center" src="https://avatars.githubusercontent.com/u/100243770?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/aadeina">aadeina</a> | <a href="https://github.com/TheRootBaba"><img align="center" src="https://avatars.githubusercontent.com/u/258647462?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/TheRootBaba">TheRootBaba</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>18%</sub> | 37 | <a href="https://github.com/LeminEly"><img align="center" src="https://avatars.githubusercontent.com/u/208537302?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/LeminEly">LeminEly</a> | <a href="https://github.com/mohameden19961"><img align="center" src="https://avatars.githubusercontent.com/u/205305118?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mohameden19961">mohameden19961</a> | <a href="https://github.com/hkairi"><img align="center" src="https://avatars.githubusercontent.com/u/28127?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hkairi">hkairi</a> |
@@ -297,14 +297,14 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="176" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="350" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Nouakchott | 142 | <a href="https://github.com/OussamaTeyib"><img align="center" src="https://avatars.githubusercontent.com/u/103289000?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/OussamaTeyib">OussamaTeyib</a> | <a href="https://github.com/ahmed-abdat"><img align="center" src="https://avatars.githubusercontent.com/u/102254583?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ahmed-abdat">ahmed-abdat</a> | <a href="https://github.com/LhacenMed"><img align="center" src="https://avatars.githubusercontent.com/u/134001661?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/LhacenMed">LhacenMed</a> |
 | Nouadhibou | 4 | <a href="https://github.com/memehoueibib"><img align="center" src="https://avatars.githubusercontent.com/u/38425746?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/memehoueibib">memehoueibib</a> | <a href="https://github.com/OusmaneGueye4993"><img align="center" src="https://avatars.githubusercontent.com/u/193437530?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/OusmaneGueye4993">OusmaneGueye4993</a> | <a href="https://github.com/Toulfih-dev"><img align="center" src="https://avatars.githubusercontent.com/u/359979299?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Toulfih-dev">Toulfih-dev</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="282" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="462" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/medsabbar"><img align="center" src="https://avatars.githubusercontent.com/u/69307808?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/medsabbar">medsabbar</a><br><sub>121 days</sub> | <a href="https://github.com/memehoueibib"><img align="center" src="https://avatars.githubusercontent.com/u/38425746?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/memehoueibib">memehoueibib</a><br><sub>85 days</sub> | <a href="https://github.com/ahmed-abdat"><img align="center" src="https://avatars.githubusercontent.com/u/102254583?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ahmed-abdat">ahmed-abdat</a><br><sub>43 days</sub> |
 | **Rising fastest** | <a href="https://github.com/AymanMady"><img align="center" src="https://avatars.githubusercontent.com/u/126827455?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AymanMady">AymanMady</a><br><sub>+128%</sub> | <a href="https://github.com/LhacenMed"><img align="center" src="https://avatars.githubusercontent.com/u/134001661?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/LhacenMed">LhacenMed</a><br><sub>+124%</sub> | <a href="https://github.com/FOFANA12"><img align="center" src="https://avatars.githubusercontent.com/u/31351331?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/FOFANA12">FOFANA12</a><br><sub>+88%</sub> |

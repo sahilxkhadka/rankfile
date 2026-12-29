@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/kirich1409"><img src="https://avatars.githubusercontent.com/u/2403657?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/kirich1409">kirich1409</a></b><br><sub>Kirill&nbsp;Rozov</sub><br><br><b>3,750</b><br><sub>public contributions</sub><br><br><sub><a href="https://github.com/androidbroadcast">androidbroadcast</a> · Grodno</sub><br><sub><a href="https://github.com/kirich1409/maven-mcp">maven-mcp</a> ★ 39</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/michail-nikolaev"><img src="https://avatars.githubusercontent.com/u/2277142?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/michail-nikolaev">michail-nikolaev</a></b><br><sub>Mikhail&nbsp;Nikalayeu</sub> | **3,547** | 0 | <a href="https://github.com/michail-nikolaev/task-force-arma-3-radio">task-force-arma-3…</a><br><sub>★ 322</sub> |  |
 | 5 | <a href="https://github.com/Ri0n"><img src="https://avatars.githubusercontent.com/u/52379?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Ri0n">Ri0n</a></b><br><sub>Sergei&nbsp;Ilinykh</sub> | **3,448** | 0 | <a href="https://github.com/Ri0n/AnyKeep">AnyKeep</a><br><sub>★ 22</sub> | Yadro<br><sub>Minsk</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/lexanachile"><img src="https://avatars.githubusercontent.com/u/200634787?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lexanachile">lexanachile</a></b><br><sub>Aliaksei</sub> | **253** | 223 |  | BSU FAMCS<br><sub>Minsk</sub> |
 | 52 | <a href="https://github.com/Rulexec"><img src="https://avatars.githubusercontent.com/u/497420?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Rulexec">Rulexec</a></b><br><sub>Alexander&nbsp;Ruliov</sub> | **249** | 0 | <a href="https://github.com/Rulexec/primary-law">primary-law</a><br><sub>★ 6</sub> | an5wer<br><sub>Minsk</sub> |

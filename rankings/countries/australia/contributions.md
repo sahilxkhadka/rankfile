@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Hona"><img src="https://avatars.githubusercontent.com/u/10430890?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Hona">Hona</a></b><br><sub>Luke&nbsp;Parker</sub><br><br><b>30,023</b><br><sub>public contributions</sub><br><br><sub>Brisbane</sub><br><sub><a href="https://github.com/Hona/opencode-ralph">opencode-ralph</a> ★ 131</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/harlan-zw"><img src="https://avatars.githubusercontent.com/u/5326365?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/harlan-zw">harlan-zw</a></b><br><sub>Harlan&nbsp;Wilton</sub> | **17,045** | 15,357 | <a href="https://github.com/harlan-zw/unlighthouse">unlighthouse</a><br><sub>★ 5k</sub> | Myself |
 | 5 | <a href="https://github.com/jph00"><img src="https://avatars.githubusercontent.com/u/346999?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jph00">jph00</a></b><br><sub>Jeremy&nbsp;Howard</sub> | **15,410** | 0 | <a href="https://github.com/jph00/latex-ppt">latex-ppt</a><br><sub>★ 221</sub> | <a href="https://github.com/answerdotai">answerdotai</a><br><sub>Brisbane</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/daftspunk"><img src="https://avatars.githubusercontent.com/u/1392869?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/daftspunk">daftspunk</a></b><br><sub>daft</sub> | **1,876** | 2,040 | <a href="https://github.com/daftspunk/laravel-config-writer">laravel-config-wr…</a><br><sub>★ 176</sub> | <sub>Canberra</sub> |
 | 52 | <a href="https://github.com/atomiks"><img src="https://avatars.githubusercontent.com/u/22450188?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/atomiks">atomiks</a></b> | **1,808** | 298 | <a href="https://github.com/atomiks/tippyjs">tippyjs</a><br><sub>★ 12k</sub> | <sub>Gold Coast</sub> |

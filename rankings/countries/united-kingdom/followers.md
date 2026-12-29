@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/angelabauer"><img src="https://avatars.githubusercontent.com/u/8798027?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/angelabauer">angelabauer</a></b><br><sub>Angela&nbsp;Yu</sub><br><br><b>20,615</b><br><sub>followers</sub><br><br><sub><a href="https://github.com/appbrewery">appbrewery</a> · London</sub><br><sub><a href="https://github.com/angelabauer/web-development-bootcamp">web-development-b…</a> ★ 442</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/developedbyed"><img src="https://avatars.githubusercontent.com/u/31110235?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/developedbyed">developedbyed</a></b><br><sub>Simo&nbsp;Edwin</sub> | **20,586** | 446 | <a href="https://github.com/developedbyed/glass-website">glass-website</a><br><sub>★ 916</sub> | developedbyed<br><sub>Scotland</sub> |
 | 5 | <a href="https://github.com/chrisbanes"><img src="https://avatars.githubusercontent.com/u/227486?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/chrisbanes">chrisbanes</a></b><br><sub>Chris&nbsp;Banes</sub> | **18,953** | 971 | <a href="https://github.com/chrisbanes/Android-PullToRefresh">Android-PullToRef…</a><br><sub>★ 8.6k</sub> | Software Engineer<br><sub>Bath</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Torantulino"><img src="https://avatars.githubusercontent.com/u/22963551?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Torantulino">Torantulino</a></b><br><sub>Toran&nbsp;Bruce&nbsp;Richards</sub> | **3,596** | 747 | <a href="https://github.com/Torantulino/AI-Functions">AI-Functions</a><br><sub>★ 935</sub> | <sub>UK</sub> |
 | 52 | <a href="https://github.com/photonstorm"><img src="https://avatars.githubusercontent.com/u/164476?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/photonstorm">photonstorm</a></b><br><sub>Richard&nbsp;Davey</sub> | **3,586** | 685 | <a href="https://github.com/photonstorm/Flixel-Power-Tools">Flixel-Power-Tools</a><br><sub>★ 249</sub> | <a href="https://github.com/phaserjs">phaserjs</a><br><sub>UK</sub> |

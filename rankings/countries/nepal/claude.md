@@ -18,7 +18,7 @@ Public commits in the past year that name Claude as co-author. We check the high
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/broisnees"><img src="https://avatars.githubusercontent.com/u/98168009?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/broisnees">broisnees</a></b><br><sub>Nischal&nbsp;Dahal</sub><br><br><b>1,051</b><br><sub>commits with Claude</sub><br><br><sub>Kathmandu</sub><br><sub><a href="https://github.com/broisnees/prisma-fns">prisma-fns</a> ★ 39</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/cdrrazan"><img src="https://avatars.githubusercontent.com/u/12929901?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/cdrrazan">cdrrazan</a></b><br><sub>Rajan&nbsp;Bhattarai</sub> | **947** | 90.2% | <a href="https://github.com/cdrrazan/awesome-ROR-interview-questions">awesome-ROR-inter…</a><br><sub>★ 28</sub> | Danphe Software Labs |
 | 5 | <a href="https://github.com/erluxman"><img src="https://avatars.githubusercontent.com/u/6260014?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/erluxman">erluxman</a></b><br><sub>Laxman&nbsp;Bhattarai</sub> | **266** | 75.4% | <a href="https://github.com/erluxman/awesomefluttertips">awesomefluttertips</a><br><sub>★ 2.9k</sub> | Freelancer |
@@ -70,7 +70,7 @@ Public commits in the past year that name Claude as co-author. We check the high
 
 <details><summary><b>51 to 52</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/thegauravgiri"><img src="https://avatars.githubusercontent.com/u/64427471?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/thegauravgiri">thegauravgiri</a></b><br><sub>Gaurav&nbsp;Giri</sub> | **1** | 0.3% | <a href="https://github.com/thegauravgiri/aitihasik-katha">aitihasik-katha</a><br><sub>★ 7</sub> |  |
 | 52 | <a href="https://github.com/samarajyastha"><img src="https://avatars.githubusercontent.com/u/29505124?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/samarajyastha">samarajyastha</a></b><br><sub>Samarajya&nbsp;Shrestha</sub> | **1** | 0.2% | <a href="https://github.com/samarajyastha/test-app-622">test-app-622</a><br><sub>★ 3</sub> | Dzango<br><sub>Itahari</sub> |

@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/emagombe"><img src="https://avatars.githubusercontent.com/u/33861085?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/emagombe">emagombe</a></b><br><sub>Edson&nbsp;Magombe</sub><br><br><b>9,164</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/stackmeteor">stackmeteor</a></sub><br><sub><a href="https://github.com/emagombe/mpesa-api">mpesa-api</a> ★ 30</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/JoneBulande"><img src="https://avatars.githubusercontent.com/u/40224762?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/JoneBulande">JoneBulande</a></b><br><sub>Jone</sub> | **6,814** | 42 | <a href="https://github.com/JoneBulande/JogoDosFeriadosDeMocambique">JogoDosFeriadosDe…</a><br><sub>★ 6</sub> | <sub>Maputo</sub> |
 | 5 | <a href="https://github.com/Uanela"><img src="https://avatars.githubusercontent.com/u/104281989?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Uanela">Uanela</a></b><br><sub>Uanela&nbsp;Como</sub> | **6,247** | 3,672 | <a href="https://github.com/Uanela/arkos">arkos</a><br><sub>★ 91</sub> | Technoplus Lda<br><sub>Beira</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/gelsonmatavela"><img src="https://avatars.githubusercontent.com/u/151793134?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/gelsonmatavela">gelsonmatavela</a></b> | **1,075** | 69 | <a href="https://github.com/gelsonmatavela/hoze">hoze</a><br><sub>★ 2</sub> | Grupo Mesquita, mz |
 | 52 | <a href="https://github.com/Urassamx7"><img src="https://avatars.githubusercontent.com/u/128416567?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Urassamx7">Urassamx7</a></b><br><sub>Marvin&nbsp;Mussacate</sub> | **1,039** | 299 | <a href="https://github.com/Urassamx7/Urassamx7">Urassamx7</a><br><sub>★ 1</sub> |  |

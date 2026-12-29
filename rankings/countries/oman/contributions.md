@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/prp-e"><img src="https://avatars.githubusercontent.com/u/1078404?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/prp-e">prp-e</a></b><br><sub>Muhammadreza&nbsp;Haghiri</sub><br><br><b>18,266</b><br><sub>public contributions</sub><br><br><sub>Mann-E · Muscat</sub><br><sub><a href="https://github.com/prp-e/persian_ocr_project">persian&#95;ocr&#95;proje…</a> ★ 92</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/NasserAlbusaidi"><img src="https://avatars.githubusercontent.com/u/74050604?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/NasserAlbusaidi">NasserAlbusaidi</a></b><br><sub>Nasser&nbsp;Albusaidi</sub> | **5,526** | 16,327 | <a href="https://github.com/NasserAlbusaidi/macrofactor-mcp">macrofactor-mcp</a><br><sub>★ 2</sub> | Rihal |
 | 5 | <a href="https://github.com/ashrafjr-n"><img src="https://avatars.githubusercontent.com/u/250116877?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ashrafjr-n">ashrafjr-n</a></b><br><sub>ASHRAF&nbsp;AL-JARABEAH</sub> | **3,825** | 13,701 | <a href="https://github.com/ashrafjr-n/REJOX">REJOX</a><br><sub>★ 3</sub> | Student<br><sub>Muscat</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Astroa7m"><img src="https://avatars.githubusercontent.com/u/90382113?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Astroa7m">Astroa7m</a></b><br><sub>Ahmed&nbsp;Samir</sub> | **183** | 987 | <a href="https://github.com/Astroa7m/Reels">Reels</a><br><sub>★ 60</sub> | Orki<br><sub>Muscat</sub> |
 | 52 | <a href="https://github.com/Noursaidd"><img src="https://avatars.githubusercontent.com/u/173972733?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Noursaidd">Noursaidd</a></b><br><sub>Noor&nbsp;Said&nbsp;Al-shamsi</sub> | **182** | 0 | <a href="https://github.com/Noursaidd/Matjar">Matjar</a><br><sub>★ 2</sub> |  |

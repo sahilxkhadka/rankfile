@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Ndikuma"><img src="https://avatars.githubusercontent.com/u/114569011?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Ndikuma">Ndikuma</a></b><br><sub>Idris&nbsp;Ndikumana</sub><br><br><b>555</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/Ndikuma/Gevent">Gevent</a> ★ 4</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Mutimanwa"><img src="https://avatars.githubusercontent.com/u/162204531?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Mutimanwa">Mutimanwa</a></b><br><sub>calvinDev</sub> | **530** | 597 | <a href="https://github.com/Mutimanwa/peria">peria</a><br><sub>★ 2</sub> | <a href="https://github.com/uhuru-Market">uhuru-Market</a> |
 | 5 | <a href="https://github.com/INGANZAMARUMPU"><img src="https://avatars.githubusercontent.com/u/38755447?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/INGANZAMARUMPU">INGANZAMARUMPU</a></b><br><sub>NKURUNZIZA</sub> | **529** | 72 | <a href="https://github.com/INGANZAMARUMPU/ZKTeco-API">ZKTeco-API</a><br><sub>★ 10</sub> | hogitugende<br><sub>Bujumbura</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/NiBienvenu"><img src="https://avatars.githubusercontent.com/u/106779334?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/NiBienvenu">NiBienvenu</a></b><br><sub>Bienvenu&nbsp;Nicimpaye</sub> | **259** | 221 | <a href="https://github.com/NiBienvenu/ktor_crud">ktor&#95;crud</a><br><sub>★ 1</sub> | <sub>Bujumbura</sub> |
 | 52 | <a href="https://github.com/JoshNzighali"><img src="https://avatars.githubusercontent.com/u/79741804?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/JoshNzighali">JoshNzighali</a></b><br><sub>Nzighali</sub> | **257** | 8 | <a href="https://github.com/JoshNzighali/Mukoppo_app">Mukoppo&#95;app</a><br><sub>★ 2</sub> | Tujenge Pamoja<br><sub>Bujumbura</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/jessedavn1"><img src="https://avatars.githubusercontent.com/u/156295249?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jessedavn1">jessedavn1</a></b><br><sub>Jesse&nbsp;David&nbsp;NSENGIYUMVA</sub> | **146** | 45 |  | U.S Embassy Burundi<br><sub>Bujumbura</sub> |
 | 102 | <a href="https://github.com/MuhireMax"><img src="https://avatars.githubusercontent.com/u/152541406?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MuhireMax">MuhireMax</a></b> | **146** | 11 | <a href="https://github.com/MuhireMax/tungana">tungana</a><br><sub>★ 3</sub> | ASYST<br><sub>Bujumbura</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="151" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="325" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/html.svg" width="12" height="12" alt="">&nbsp;HTML&nbsp;<sub>25%</sub> | 54 | <a href="https://github.com/blasius"><img align="center" src="https://avatars.githubusercontent.com/u/14139534?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/blasius">blasius</a> | <a href="https://github.com/dieudonnecostes"><img align="center" src="https://avatars.githubusercontent.com/u/77072137?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dieudonnecostes">dieudonnecostes</a> | <a href="https://github.com/klauskira07"><img align="center" src="https://avatars.githubusercontent.com/u/92312934?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/klauskira07">klauskira07</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>21%</sub> | 45 | <a href="https://github.com/Mutimanwa"><img align="center" src="https://avatars.githubusercontent.com/u/162204531?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Mutimanwa">Mutimanwa</a> | <a href="https://github.com/Advaxe"><img align="center" src="https://avatars.githubusercontent.com/u/105533385?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Advaxe">Advaxe</a> | <a href="https://github.com/butofleury"><img align="center" src="https://avatars.githubusercontent.com/u/6383219?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/butofleury">butofleury</a> |
@@ -297,14 +297,14 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="220" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="394" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Bujumbura | 151 | <a href="https://github.com/muco-rolle"><img align="center" src="https://avatars.githubusercontent.com/u/43722815?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/muco-rolle">muco-rolle</a> | <a href="https://github.com/INGANZAMARUMPU"><img align="center" src="https://avatars.githubusercontent.com/u/38755447?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/INGANZAMARUMPU">INGANZAMARUMPU</a> | <a href="https://github.com/butofleury"><img align="center" src="https://avatars.githubusercontent.com/u/6383219?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/butofleury">butofleury</a> |
 | Gitega | 12 | <a href="https://github.com/Advaxe"><img align="center" src="https://avatars.githubusercontent.com/u/105533385?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Advaxe">Advaxe</a> | <a href="https://github.com/miguelandy875"><img align="center" src="https://avatars.githubusercontent.com/u/102045298?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/miguelandy875">miguelandy875</a> | <a href="https://github.com/Dahl23"><img align="center" src="https://avatars.githubusercontent.com/u/140157630?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Dahl23">Dahl23</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="271" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="451" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/muco-rolle"><img align="center" src="https://avatars.githubusercontent.com/u/43722815?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/muco-rolle">muco-rolle</a><br><sub>10 days</sub> | <a href="https://github.com/clevercreativeofficial"><img align="center" src="https://avatars.githubusercontent.com/u/107514372?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/clevercreativeofficial">clevercreativeofficial</a><br><sub>9 days</sub> | <a href="https://github.com/tertcoder"><img align="center" src="https://avatars.githubusercontent.com/u/82041184?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/tertcoder">tertcoder</a><br><sub>7 days</sub> |
 | **Rising fastest** | <a href="https://github.com/Dylan-io"><img align="center" src="https://avatars.githubusercontent.com/u/270315390?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Dylan-io">Dylan-io</a><br><sub>+213%</sub> | <a href="https://github.com/luckson-dev"><img align="center" src="https://avatars.githubusercontent.com/u/164260676?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/luckson-dev">luckson-dev</a><br><sub>+72%</sub> | <a href="https://github.com/Janeirohurley"><img align="center" src="https://avatars.githubusercontent.com/u/93239335?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Janeirohurley">Janeirohurley</a><br><sub>+17%</sub> |

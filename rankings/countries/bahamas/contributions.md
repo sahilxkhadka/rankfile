@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/JayRKyd"><img src="https://avatars.githubusercontent.com/u/63754188?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/JayRKyd">JayRKyd</a></b><br><sub>Jay&nbsp;Knowles</sub><br><br><b>566</b><br><sub>public contributions</sub><br><br><sub>100Devs · Grand Bahama</sub><br><sub>&nbsp;</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Tec4Sho"><img src="https://avatars.githubusercontent.com/u/143420949?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Tec4Sho">Tec4Sho</a></b><br><sub>Ziona</sub> | **526** | 0 | <a href="https://github.com/Tec4Sho/android_device_alps_tb8163p3_bsp">android&#95;device&#95;al…</a><br><sub>★ 2</sub> | <sub>Nassau</sub> |
 | 5 | <a href="https://github.com/gtsbahamas"><img src="https://avatars.githubusercontent.com/u/164244816?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/gtsbahamas">gtsbahamas</a></b><br><sub>Ty&nbsp;Wells</sub> | **503** | 0 | <a href="https://github.com/gtsbahamas/intent-capsule">intent-capsule</a><br><sub>★ 4</sub> | FrankLabs<br><sub>Nassau</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Clearwood"><img src="https://avatars.githubusercontent.com/u/11144110?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Clearwood">Clearwood</a></b> | **6** | 641 | <a href="https://github.com/Clearwood/grin-mining-docker">grin-mining-docker</a><br><sub>★ 6</sub> |  |
 | 52 | <a href="https://github.com/Ragdeap"><img src="https://avatars.githubusercontent.com/u/65538839?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Ragdeap">Ragdeap</a></b><br><sub>Alex&nbsp;Drask&nbsp;Ivanov</sub> | **6** | 0 |  | Microsoft |

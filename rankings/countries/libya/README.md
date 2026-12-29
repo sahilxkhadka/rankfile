@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/AbdurahmanAlmehdi"><img src="https://avatars.githubusercontent.com/u/56024526?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/AbdurahmanAlmehdi">AbdurahmanAlmehdi</a></b><br><sub>Abdurahman&nbsp;Ibrahem</sub><br><br><b>718</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/AbdurahmanAlmehdi/x-path">x-path</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/OthmanHaba"><img src="https://avatars.githubusercontent.com/u/124089971?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/OthmanHaba">OthmanHaba</a></b><br><sub>Othman&nbsp;Haba&nbsp;&#40;ง'̀-'́&#41;ง</sub> | **695** | 1,342 | <a href="https://github.com/OthmanHaba/laravel-missing-translations">laravel-missing-t…</a><br><sub>★ 4</sub> |  |
 | 5 | <a href="https://github.com/x414i"><img src="https://avatars.githubusercontent.com/u/151848326?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/x414i">x414i</a></b><br><sub>Mohamed&nbsp;S.&nbsp;Belaid</sub> | **684** | 651 | <a href="https://github.com/x414i/DSA-Collection">DSA-Collection</a><br><sub>★ 6</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ZaaWi"><img src="https://avatars.githubusercontent.com/u/38478286?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ZaaWi">ZaaWi</a></b><br><sub>Mohamed&nbsp;Zawi</sub> | **426** | 369 | <a href="https://github.com/ZaaWi/codex-flow.nvim">codex-flow.nvim</a><br><sub>★ 1</sub> | <sub>Tripoli</sub> |
 | 52 | <a href="https://github.com/Salehahmedeus"><img src="https://avatars.githubusercontent.com/u/97753281?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Salehahmedeus">Salehahmedeus</a></b><br><sub>Ahmed&nbsp;Saleh</sub> | **424** | 308 | <a href="https://github.com/Salehahmedeus/dev-pract">dev-pract</a><br><sub>★ 2</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Hashem-Buzer"><img src="https://avatars.githubusercontent.com/u/39719490?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Hashem-Buzer">Hashem-Buzer</a></b><br><sub>Hashem&nbsp;Buzer</sub> | **320** | 299 | <a href="https://github.com/Hashem-Buzer/corona-19-stats">corona-19-stats</a><br><sub>★ 1</sub> | <sub>Benghazi</sub> |
 | 102 | <a href="https://github.com/alma3lol"><img src="https://avatars.githubusercontent.com/u/46169717?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alma3lol">alma3lol</a></b><br><sub>Omar&nbsp;Almalol</sub> | **318** | 135 | <a href="https://github.com/alma3lol/zellij-bar">zellij-bar</a><br><sub>★ 11</sub> | I'm not a founder, not…<br><sub>Tripoli</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="286" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>15%</sub> | 35 | <a href="https://github.com/almontasser"><img align="center" src="https://avatars.githubusercontent.com/u/19656179?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/almontasser">almontasser</a> | <a href="https://github.com/mosabsomaer"><img align="center" src="https://avatars.githubusercontent.com/u/50563652?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mosabsomaer">mosabsomaer</a> | <a href="https://github.com/Abdlrrahman"><img align="center" src="https://avatars.githubusercontent.com/u/56532938?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Abdlrrahman">Abdlrrahman</a> |
 | <img src="../../art/languages/php.svg" width="12" height="12" alt="">&nbsp;PHP&nbsp;<sub>13%</sub> | 30 | <a href="https://github.com/sulimanbenhalim"><img align="center" src="https://avatars.githubusercontent.com/u/44615499?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sulimanbenhalim">sulimanbenhalim</a> | <a href="https://github.com/OthmanHaba"><img align="center" src="https://avatars.githubusercontent.com/u/124089971?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/OthmanHaba">OthmanHaba</a> | <a href="https://github.com/ayagaidi"><img align="center" src="https://avatars.githubusercontent.com/u/42711252?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ayagaidi">ayagaidi</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="228" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="402" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Tripoli | 95 | <a href="https://github.com/OthmanHaba"><img align="center" src="https://avatars.githubusercontent.com/u/124089971?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/OthmanHaba">OthmanHaba</a> | <a href="https://github.com/FaysilAlshareef"><img align="center" src="https://avatars.githubusercontent.com/u/99669048?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/FaysilAlshareef">FaysilAlshareef</a> | <a href="https://github.com/Tellesy"><img align="center" src="https://avatars.githubusercontent.com/u/34318926?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Tellesy">Tellesy</a> |
 | Benghazi | 41 | <a href="https://github.com/eng-same"><img align="center" src="https://avatars.githubusercontent.com/u/178821784?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/eng-same">eng-same</a> | <a href="https://github.com/badriyahaddad"><img align="center" src="https://avatars.githubusercontent.com/u/92321855?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/badriyahaddad">badriyahaddad</a> | <a href="https://github.com/hamedelasma"><img align="center" src="https://avatars.githubusercontent.com/u/35032996?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hamedelasma">hamedelasma</a> |
@@ -305,7 +305,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="274" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="454" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/almontasser"><img align="center" src="https://avatars.githubusercontent.com/u/19656179?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/almontasser">almontasser</a><br><sub>161 days</sub> | <a href="https://github.com/ZeroGDrive"><img align="center" src="https://avatars.githubusercontent.com/u/58040995?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ZeroGDrive">ZeroGDrive</a><br><sub>152 days</sub> | <a href="https://github.com/salemaljebaly"><img align="center" src="https://avatars.githubusercontent.com/u/56629923?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/salemaljebaly">salemaljebaly</a><br><sub>132 days</sub> |
 | **Rising fastest** | <a href="https://github.com/asonni"><img align="center" src="https://avatars.githubusercontent.com/u/11818560?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/asonni">asonni</a><br><sub>+542%</sub> | <a href="https://github.com/rawaneltheni"><img align="center" src="https://avatars.githubusercontent.com/u/85959358?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rawaneltheni">rawaneltheni</a><br><sub>+184%</sub> | <a href="https://github.com/barq-al-layl"><img align="center" src="https://avatars.githubusercontent.com/u/56018170?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/barq-al-layl">barq-al-layl</a><br><sub>+102%</sub> |

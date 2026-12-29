@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/kenjinote"><img src="https://avatars.githubusercontent.com/u/2605401?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/kenjinote">kenjinote</a></b><br><sub>kenji</sub><br><br><b>23,800</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/kenjinote/cmdchat">cmdchat</a> ★ 530</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/onevcat"><img src="https://avatars.githubusercontent.com/u/1019875?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/onevcat">onevcat</a></b><br><sub>Wei&nbsp;Wang</sub> | **15,898** | 980 | <a href="https://github.com/onevcat/Kingfisher">Kingfisher</a><br><sub>★ 24k</sub> | LINE Corp.<br><sub>Yokohama</sub> |
 | 5 | <a href="https://github.com/mattn"><img src="https://avatars.githubusercontent.com/u/10111?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mattn">mattn</a></b> | **13,538** | 972 | <a href="https://github.com/mattn/go-sqlite3">go-sqlite3</a><br><sub>★ 9.3k</sub> | <sub>Osaka</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/mariotaku"><img src="https://avatars.githubusercontent.com/u/830358?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mariotaku">mariotaku</a></b><br><sub>Mariotaku</sub> | **2,315** | 703 | <a href="https://github.com/mariotaku/moonlight-tv">moonlight-tv</a><br><sub>★ 1.6k</sub> | <sub>Tokyo</sub> |
 | 52 | <a href="https://github.com/PINTO0309"><img src="https://avatars.githubusercontent.com/u/33194443?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/PINTO0309">PINTO0309</a></b><br><sub>Katsuya&nbsp;Hyodo</sub> | **2,304** | 857 | <a href="https://github.com/PINTO0309/PINTO_model_zoo">PINTO&#95;model&#95;zoo</a><br><sub>★ 4.7k</sub> | CyberAgent, Inc.<br><sub>Nagoya</sub> |

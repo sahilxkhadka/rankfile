@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/kpidiba"><img src="https://avatars.githubusercontent.com/u/61798569?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/kpidiba">kpidiba</a></b><br><sub>KaizenCoder</sub><br><br><b>145</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/kpidiba/spring_security">spring&#95;security</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Docteur-Parfait"><img src="https://avatars.githubusercontent.com/u/77333941?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Docteur-Parfait">Docteur-Parfait</a></b><br><sub>Tech&nbsp;Pastor</sub> | **136** | 526 | <a href="https://github.com/Docteur-Parfait/os228">os228</a><br><sub>★ 27</sub> | RodiumAi<br><sub>Lomé</sub> |
 | 5 | <a href="https://github.com/Agadafrancis"><img src="https://avatars.githubusercontent.com/u/57049528?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Agadafrancis">Agadafrancis</a></b><br><sub>Agada&nbsp;Francis&nbsp;Louis&nbsp;N.</sub> | **136** | 99 | <a href="https://github.com/Agadafrancis/news_app">news&#95;app</a><br><sub>★ 5</sub> | Louis Technology &#40;LT&#41; |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/bilclever"><img src="https://avatars.githubusercontent.com/u/153348076?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bilclever">bilclever</a></b><br><sub>sanoussi&nbsp;bilale</sub> | **28** | 279 | <a href="https://github.com/bilclever/CareerFlow">CareerFlow</a><br><sub>★ 1</sub> |  |
 | 52 | <a href="https://github.com/kpotia"><img src="https://avatars.githubusercontent.com/u/24486253?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kpotia">kpotia</a></b><br><sub>Kpoti&nbsp;Ametepe</sub> | **28** | 172 |  | <a href="https://github.com/Tdev228">Tdev228</a> |

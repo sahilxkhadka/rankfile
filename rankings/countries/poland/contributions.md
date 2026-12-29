@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/mgorny"><img src="https://avatars.githubusercontent.com/u/110765?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mgorny">mgorny</a></b><br><sub>Michał&nbsp;Górny</sub><br><br><b>40,230</b><br><sub>public contributions</sub><br><br><sub><a href="https://github.com/Quansight-Labs">Quansight-Labs</a></sub><br><sub><a href="https://github.com/mgorny/vpnc">vpnc</a> ★ 3</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/DanielTRZ"><img src="https://avatars.githubusercontent.com/u/71105883?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/DanielTRZ">DanielTRZ</a></b><br><sub>Daniel&nbsp;Trzeciński</sub> | **27,158** | 130 | <a href="https://github.com/DanielTRZ/Dronoid">Dronoid</a><br><sub>★ 9</sub> |  |
 | 5 | <a href="https://github.com/thymikee"><img src="https://avatars.githubusercontent.com/u/5106466?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/thymikee">thymikee</a></b><br><sub>Michał&nbsp;Pierzchała</sub> | **15,763** | 0 | <a href="https://github.com/thymikee/jest-preset-angular">jest-preset-angul…</a><br><sub>★ 916</sub> | <a href="https://github.com/callstack">callstack</a><br><sub>Krakow</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/iceener"><img src="https://avatars.githubusercontent.com/u/29215115?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/iceener">iceener</a></b><br><sub>overment</sub> | **2,084** | 14,840 | <a href="https://github.com/iceener/ai">ai</a><br><sub>★ 223</sub> | <sub>Krakow</sub> |
 | 52 | <a href="https://github.com/orestesgaolin"><img src="https://avatars.githubusercontent.com/u/16854239?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/orestesgaolin">orestesgaolin</a></b><br><sub>Dominik&nbsp;Roszkowski</sub> | **1,999** | 7,058 | <a href="https://github.com/orestesgaolin/navigator_20_example">navigator&#95;20&#95;exam…</a><br><sub>★ 147</sub> | Head of Engineering &#64;ma…<br><sub>Warsaw</sub> |

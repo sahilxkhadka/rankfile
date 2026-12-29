@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Kairatzh"><img src="https://avatars.githubusercontent.com/u/148870880?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Kairatzh">Kairatzh</a></b><br><sub>kirtzh</sub><br><br><b>2,819</b><br><sub>followers</sub><br><br><sub>K.Zhubanov university · Aktobe</sub><br><sub><a href="https://github.com/Kairatzh/Kairatzh">Kairatzh</a> ★ 15</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/henrypp"><img src="https://avatars.githubusercontent.com/u/3902025?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/henrypp">henrypp</a></b> | **1,992** | 587 | <a href="https://github.com/henrypp/memreduct">memreduct</a><br><sub>★ 12k</sub> | henrypp<br><sub>Almaty</sub> |
 | 5 | <a href="https://github.com/mikonyaa"><img src="https://avatars.githubusercontent.com/u/227049489?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mikonyaa">mikonyaa</a></b><br><sub>miko</sub> | **1,557** | 534 | <a href="https://github.com/mikonyaa/LiquidGlassTabBars">LiquidGlassTabBars</a><br><sub>★ 32</sub> | <sub>Astana</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/marse11e"><img src="https://avatars.githubusercontent.com/u/101027445?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/marse11e">marse11e</a></b><br><sub>Marselle&nbsp;Naz&nbsp;360°</sub> | **113** | 463 | <a href="https://github.com/marse11e/GitHub-Awards">GitHub-Awards</a><br><sub>★ 16</sub> | ITC Soft<br><sub>Almaty</sub> |
 | 52 | <a href="https://github.com/silvermete0r"><img src="https://avatars.githubusercontent.com/u/108217670?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/silvermete0r">silvermete0r</a></b><br><sub>Arman&nbsp;Zhalgasbayev</sub> | **113** | 332 | <a href="https://github.com/silvermete0r/QazKosuKosu">QazKosuKosu</a><br><sub>★ 19</sub> | Kaspi.kz |

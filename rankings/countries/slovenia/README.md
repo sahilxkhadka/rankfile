@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/fentas"><img src="https://avatars.githubusercontent.com/u/405182?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/fentas">fentas</a></b><br><sub>Jan&nbsp;Guth</sub><br><br><b>835</b><br><sub>points</sub><br><br><sub><a href="https://github.com/lanisce">lanisce</a></sub><br><sub><a href="https://github.com/fentas/tus-shell-client">tus-shell-client</a> ★ 39</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/stefanb"><img src="https://avatars.githubusercontent.com/u/319826?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/stefanb">stefanb</a></b><br><sub>Štefan&nbsp;Baebler</sub> | **831** | 4,825 | <a href="https://github.com/stefanb/gurs-rpe">gurs-rpe</a><br><sub>★ 64</sub> | <sub>Ljubljana</sub> |
 | 5 | <a href="https://github.com/dz0ny"><img src="https://avatars.githubusercontent.com/u/239513?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dz0ny">dz0ny</a></b><br><sub>Janez&nbsp;Troha</sub> | **826** | 2,661 | <a href="https://github.com/dz0ny/leapcast">leapcast</a><br><sub>★ 1.4k</sub> | <a href="https://github.com/teamniteo">teamniteo</a> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/poppyseedDev"><img src="https://avatars.githubusercontent.com/u/30662672?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/poppyseedDev">poppyseedDev</a></b><br><sub>Aurora&nbsp;Poppyseed</sub> | **648** | 365 | <a href="https://github.com/poppyseedDev/polkadot-fandom-page">polkadot-fandom-p…</a><br><sub>★ 4</sub> | <sub>SubWork</sub> |
 | 52 | <a href="https://github.com/mentos1386"><img src="https://avatars.githubusercontent.com/u/1910649?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mentos1386">mentos1386</a></b><br><sub>Tine&nbsp;Jozelj</sub> | **647** | 745 | <a href="https://github.com/mentos1386/nest-raven">nest-raven</a><br><sub>★ 244</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/rok-cesnovar"><img src="https://avatars.githubusercontent.com/u/28476796?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rok-cesnovar">rok-cesnovar</a></b><br><sub>Rok&nbsp;Češnovar</sub> | **477** | 10 | <a href="https://github.com/rok-cesnovar/stan-distributions">stan-distributions</a><br><sub>★ 44</sub> | <sub>Cerknica</sub> |
 | 102 | <a href="https://github.com/gabr42"><img src="https://avatars.githubusercontent.com/u/2873801?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/gabr42">gabr42</a></b><br><sub>Primož&nbsp;Gabrijelčič</sub> | **470** | 528 | <a href="https://github.com/gabr42/OmniThreadLibrary">OmniThreadLibrary</a><br><sub>★ 516</sub> |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="176" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="350" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>24%</sub> | 58 | <a href="https://github.com/garbas"><img align="center" src="https://avatars.githubusercontent.com/u/20208?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/garbas">garbas</a> | <a href="https://github.com/dz0ny"><img align="center" src="https://avatars.githubusercontent.com/u/239513?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dz0ny">dz0ny</a> | <a href="https://github.com/SkBlaz"><img align="center" src="https://avatars.githubusercontent.com/u/10035780?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/SkBlaz">SkBlaz</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>14%</sub> | 34 | <a href="https://github.com/jurgenwerk"><img align="center" src="https://avatars.githubusercontent.com/u/273660?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jurgenwerk">jurgenwerk</a> | <a href="https://github.com/itechdom"><img align="center" src="https://avatars.githubusercontent.com/u/12499719?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/itechdom">itechdom</a> | <a href="https://github.com/zmilan"><img align="center" src="https://avatars.githubusercontent.com/u/302135?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/zmilan">zmilan</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="282" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="456" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Ljubljana | 83 | <a href="https://github.com/igorpecovnik"><img align="center" src="https://avatars.githubusercontent.com/u/6281704?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/igorpecovnik">igorpecovnik</a> | <a href="https://github.com/garbas"><img align="center" src="https://avatars.githubusercontent.com/u/20208?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/garbas">garbas</a> | <a href="https://github.com/stefanb"><img align="center" src="https://avatars.githubusercontent.com/u/319826?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/stefanb">stefanb</a> |
 | Maribor | 14 | <a href="https://github.com/MatejGomboc"><img align="center" src="https://avatars.githubusercontent.com/u/13914219?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MatejGomboc">MatejGomboc</a> | <a href="https://github.com/pseudobun"><img align="center" src="https://avatars.githubusercontent.com/u/32909989?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/pseudobun">pseudobun</a> | <a href="https://github.com/zbejas"><img align="center" src="https://avatars.githubusercontent.com/u/5880434?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/zbejas">zbejas</a> |
@@ -305,7 +305,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="335" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="515" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/OBattler"><img align="center" src="https://avatars.githubusercontent.com/u/10365853?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/OBattler">OBattler</a><br><sub>211 days</sub> | <a href="https://github.com/Meemaw"><img align="center" src="https://avatars.githubusercontent.com/u/8524109?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Meemaw">Meemaw</a><br><sub>177 days</sub> | <a href="https://github.com/igorpecovnik"><img align="center" src="https://avatars.githubusercontent.com/u/6281704?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/igorpecovnik">igorpecovnik</a><br><sub>171 days</sub> |
 | **Rising fastest** | <a href="https://github.com/AtmaOVictu"><img align="center" src="https://avatars.githubusercontent.com/u/213957994?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AtmaOVictu">AtmaOVictu</a><br><sub>+348%</sub> | <a href="https://github.com/Vaskivskyi"><img align="center" src="https://avatars.githubusercontent.com/u/6554415?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Vaskivskyi">Vaskivskyi</a><br><sub>+229%</sub> | <a href="https://github.com/JanPlazovnik"><img align="center" src="https://avatars.githubusercontent.com/u/10787639?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/JanPlazovnik">JanPlazovnik</a><br><sub>+211%</sub> |

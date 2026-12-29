@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/EmoPorEmilio"><img src="https://avatars.githubusercontent.com/u/37306539?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/EmoPorEmilio">EmoPorEmilio</a></b><br><sub>Emilio&nbsp;"Emo"&nbsp;Franceschi…</sub><br><br><b>27,985</b><br><sub>contributions</sub><br><br><sub>Montevideo</sub><br><sub><a href="https://github.com/EmoPorEmilio/axum-cloudflare-workers">axum-cloudflare-w…</a> ★ 4</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/dcadenas"><img src="https://avatars.githubusercontent.com/u/18184?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dcadenas">dcadenas</a></b><br><sub>Daniel&nbsp;Cadenas</sub> | **22,027** | 6,864 | <a href="https://github.com/dcadenas/rubydeps">rubydeps</a><br><sub>★ 146</sub> | <sub>Montevideo</sub> |
 | 5 | <a href="https://github.com/pedrosgmagalhaes"><img src="https://avatars.githubusercontent.com/u/11019513?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/pedrosgmagalhaes">pedrosgmagalhaes</a></b><br><sub>Pedro&nbsp;Magalhães</sub> | **17,146** | 262 | <a href="https://github.com/pedrosgmagalhaes/drex_smartcontracts">drex&#95;smartcontrac…</a><br><sub>★ 48</sub> | Iora Labs |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/faqndo97"><img src="https://avatars.githubusercontent.com/u/16840674?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/faqndo97">faqndo97</a></b><br><sub>Facundo&nbsp;Espinosa</sub> | **3,245** | 20 | <a href="https://github.com/faqndo97/ai-skills">ai-skills</a><br><sub>★ 33</sub> | <sub>Montevideo</sub> |
 | 52 | <a href="https://github.com/devnacho"><img src="https://avatars.githubusercontent.com/u/623766?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/devnacho">devnacho</a></b><br><sub>Ignacio&nbsp;Gutierrez</sub> | **3,190** | 500 | <a href="https://github.com/devnacho/mountain_view">mountain&#95;view</a><br><sub>★ 274</sub> | CTO Timeline<br><sub>Montevideo</sub> |

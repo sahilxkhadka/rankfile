@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/kvz"><img src="https://avatars.githubusercontent.com/u/26752?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/kvz">kvz</a></b><br><sub>Kevin&nbsp;van&nbsp;Zonneveld</sub><br><br><b>51,513</b><br><sub>contributions</sub><br><br><sub>Transloadit · Amsterdam</sub><br><sub><a href="https://github.com/kvz/bash3boilerplate">bash3boilerplate</a> ★ 2.2k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/CompuIves"><img src="https://avatars.githubusercontent.com/u/587016?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/CompuIves">CompuIves</a></b><br><sub>Ives&nbsp;van&nbsp;Hoorne</sub> | **46,476** | 26 | <a href="https://github.com/CompuIves/codesandbox-bundler">codesandbox-bundl…</a><br><sub>★ 42</sub> | <a href="https://github.com/flitsinc">flitsinc</a><br><sub>Amsterdam</sub> |
 | 5 | <a href="https://github.com/tr4m0ryp"><img src="https://avatars.githubusercontent.com/u/175369445?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tr4m0ryp">tr4m0ryp</a></b> | **45,171** | 8,435 | <a href="https://github.com/tr4m0ryp/tr4mpass">tr4mpass</a><br><sub>★ 2.1k</sub> | <sub>Amsterdam</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/jfversluis"><img src="https://avatars.githubusercontent.com/u/939291?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jfversluis">jfversluis</a></b><br><sub>Gerald&nbsp;Versluis</sub> | **4,539** | 3,936 | <a href="https://github.com/jfversluis/learn-dotnet-maui">learn-dotnet-maui</a><br><sub>★ 734</sub> | <a href="https://github.com/Microsoft">Microsoft</a> |
 | 52 | <a href="https://github.com/waldekmastykarz"><img src="https://avatars.githubusercontent.com/u/11164679?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/waldekmastykarz">waldekmastykarz</a></b><br><sub>Waldek&nbsp;Mastykarz</sub> | **4,468** | 2,694 | <a href="https://github.com/waldekmastykarz/office-mygroups-react">office-mygroups-r…</a><br><sub>★ 28</sub> | <a href="https://github.com/microsoft">microsoft</a> |

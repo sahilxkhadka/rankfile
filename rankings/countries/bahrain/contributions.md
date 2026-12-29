@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/fatema-maitham"><img src="https://avatars.githubusercontent.com/u/214379854?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/fatema-maitham">fatema-maitham</a></b><br><sub>Fatema&nbsp;Maitham</sub><br><br><b>2,668</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/fatema-maitham/motion-strike">motion-strike</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ov-tron"><img src="https://avatars.githubusercontent.com/u/48655846?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ov-tron">ov-tron</a></b><br><sub>ov&nbsp;-&nbsp;Tron</sub> | **2,616** | 1,052 | <a href="https://github.com/ov-tron/altV-Manager">altV-Manager</a><br><sub>★ 11</sub> | <a href="https://github.com/ov-studio">ov-studio</a><br><sub>Amwaj</sub> |
 | 5 | <a href="https://github.com/masterde"><img src="https://avatars.githubusercontent.com/u/96039?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/masterde">masterde</a></b><br><sub>Baker</sub> | **1,815** | 0 |  | XYZ |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/AliHJMM"><img src="https://avatars.githubusercontent.com/u/139016234?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AliHJMM">AliHJMM</a></b><br><sub>Ali</sub> | **184** | 0 | <a href="https://github.com/AliHJMM/TCPChatServer">TCPChatServer</a><br><sub>★ 1</sub> |  |
 | 52 | <a href="https://github.com/ExTBH"><img src="https://avatars.githubusercontent.com/u/84900328?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ExTBH">ExTBH</a></b><br><sub>Natheer&nbsp;Radhi</sub> | **169** | 5,099 | <a href="https://github.com/ExTBH/JodelEmproved">JodelEmproved</a><br><sub>★ 57</sub> | Bahrain Polytechnic |

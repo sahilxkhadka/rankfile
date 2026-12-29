@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/quantumquirkxyz"><img src="https://avatars.githubusercontent.com/u/124087234?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/quantumquirkxyz">quantumquirkxyz</a></b><br><sub>Jhuomar&nbsp;Boskoll&nbsp;Quintero</sub><br><br><b>777</b><br><sub>points</sub><br><br><sub><a href="https://github.com/InitiumLab">InitiumLab</a></sub><br><sub>&nbsp;</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/migueltrevinom"><img src="https://avatars.githubusercontent.com/u/9138358?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/migueltrevinom">migueltrevinom</a></b><br><sub>Miguel</sub> | **769** | 3,587 | <a href="https://github.com/migueltrevinom/fingerpintreaderJava4500DigitalPersona">fingerpintreaderJ…</a><br><sub>★ 3</sub> | MAT |
 | 5 | <a href="https://github.com/neithanmo"><img src="https://avatars.githubusercontent.com/u/7524579?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/neithanmo">neithanmo</a></b><br><sub>Natanael&nbsp;Mojica</sub> | **744** | 2,104 | <a href="https://github.com/neithanmo/csound-rs">csound-rs</a><br><sub>★ 23</sub> | Semiotic AI |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/NotKirzu"><img src="https://avatars.githubusercontent.com/u/65211478?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/NotKirzu">NotKirzu</a></b><br><sub>Ricardo</sub> | **476** | 61 | <a href="https://github.com/NotKirzu/NotKirzu">NotKirzu</a><br><sub>★ 6</sub> | <a href="https://github.com/HibiscusMC">HibiscusMC</a> |
 | 52 | <a href="https://github.com/6ilberM"><img src="https://avatars.githubusercontent.com/u/17973729?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/6ilberM">6ilberM</a></b><br><sub>Gilber&nbsp;Moreno</sub> | **466** | 29 | <a href="https://github.com/6ilberM/DeltaRotor">DeltaRotor</a><br><sub>★ 1</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Roeefl"><img src="https://avatars.githubusercontent.com/u/10502198?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Roeefl">Roeefl</a></b><br><sub>Glanduin</sub> | **309** | 0 | <a href="https://github.com/Roeefl/vue-github-corners">vue-github-corners</a><br><sub>★ 14</sub> | Fortinet<br><sub>Calle Winterfell</sub> |
 | 102 | <a href="https://github.com/Wolfant"><img src="https://avatars.githubusercontent.com/u/11856221?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Wolfant">Wolfant</a></b><br><sub>Antonio&nbsp;Insuasti</sub> | **309** | 17 | <a href="https://github.com/Wolfant/ansible-jbossCli">ansible-jbossCli</a><br><sub>★ 13</sub> | Kaito Networks |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="232" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>23%</sub> | 55 | <a href="https://github.com/quantumquirkxyz"><img align="center" src="https://avatars.githubusercontent.com/u/124087234?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/quantumquirkxyz">quantumquirkxyz</a> | <a href="https://github.com/migueltrevinom"><img align="center" src="https://avatars.githubusercontent.com/u/9138358?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/migueltrevinom">migueltrevinom</a> | <a href="https://github.com/ErickAgrazal"><img align="center" src="https://avatars.githubusercontent.com/u/2469331?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ErickAgrazal">ErickAgrazal</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>17%</sub> | 41 | <a href="https://github.com/dsfaccini"><img align="center" src="https://avatars.githubusercontent.com/u/64162682?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dsfaccini">dsfaccini</a> | <a href="https://github.com/ElenaRevicheva"><img align="center" src="https://avatars.githubusercontent.com/u/112330081?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ElenaRevicheva">ElenaRevicheva</a> | <a href="https://github.com/atebites-hub"><img align="center" src="https://avatars.githubusercontent.com/u/177588422?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/atebites-hub">atebites-hub</a> |
@@ -298,7 +298,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="253" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="433" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/ElenaRevicheva"><img align="center" src="https://avatars.githubusercontent.com/u/112330081?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ElenaRevicheva">ElenaRevicheva</a><br><sub>238 days</sub> | <a href="https://github.com/migueltrevinom"><img align="center" src="https://avatars.githubusercontent.com/u/9138358?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/migueltrevinom">migueltrevinom</a><br><sub>120 days</sub> | <a href="https://github.com/ErickAgrazal"><img align="center" src="https://avatars.githubusercontent.com/u/2469331?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ErickAgrazal">ErickAgrazal</a><br><sub>107 days</sub> |
 | **Rising fastest** | <a href="https://github.com/jasoncai0"><img align="center" src="https://avatars.githubusercontent.com/u/8760914?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jasoncai0">jasoncai0</a><br><sub>+327%</sub> | <a href="https://github.com/kurai021"><img align="center" src="https://avatars.githubusercontent.com/u/1455724?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kurai021">kurai021</a><br><sub>+221%</sub> | <a href="https://github.com/jbrodriguez"><img align="center" src="https://avatars.githubusercontent.com/u/1305422?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jbrodriguez">jbrodriguez</a><br><sub>+216%</sub> |

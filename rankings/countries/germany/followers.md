@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/CelaDaniel"><img src="https://avatars.githubusercontent.com/u/13622306?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/CelaDaniel">CelaDaniel</a></b><br><sub>Daniel&nbsp;Cela</sub><br><br><b>12,822</b><br><sub>followers</sub><br><br><sub>&#64;deltatre-digital, &#64;del… · Hamburg</sub><br><sub><a href="https://github.com/CelaDaniel/free-ai-resources-x">free-ai-resources…</a> ★ 1.1k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ChristianLempa"><img src="https://avatars.githubusercontent.com/u/28359525?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ChristianLempa">ChristianLempa</a></b><br><sub>Christian&nbsp;Lempa</sub> | **11,802** | 666 | <a href="https://github.com/ChristianLempa/boilerplates">boilerplates</a><br><sub>★ 8k</sub> | CL Creative |
 | 5 | <a href="https://github.com/muan"><img src="https://avatars.githubusercontent.com/u/1153134?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/muan">muan</a></b><br><sub>Mu-An&nbsp;Chiou</sub> | **11,383** | 520 | <a href="https://github.com/muan/emoji">emoji</a><br><sub>★ 2.3k</sub> | <sub>Taipei</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/peterbourgon"><img src="https://avatars.githubusercontent.com/u/114509?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/peterbourgon">peterbourgon</a></b><br><sub>Peter&nbsp;Bourgon</sub> | **3,306** | 469 | <a href="https://github.com/peterbourgon/diskv">diskv</a><br><sub>★ 1.5k</sub> | <sub>Berlin</sub> |
 | 52 | <a href="https://github.com/dashersw"><img src="https://avatars.githubusercontent.com/u/698308?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dashersw">dashersw</a></b><br><sub>Armagan&nbsp;Amcalar</sub> | **3,290** | 867 | <a href="https://github.com/dashersw/cote">cote</a><br><sub>★ 2.4k</sub> | <a href="https://github.com/coyotiv">coyotiv</a><br><sub>Berlin</sub> |

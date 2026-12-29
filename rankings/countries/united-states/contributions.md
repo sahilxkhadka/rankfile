@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/gamemann"><img src="https://avatars.githubusercontent.com/u/6509565?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/gamemann">gamemann</a></b><br><sub>Christian&nbsp;Deacon</sub><br><br><b>32,576</b><br><sub>public contributions</sub><br><br><sub><a href="https://github.com/tek-works">tek-works</a> · Philadelphia</sub><br><sub><a href="https://github.com/gamemann/xdp-firewall">xdp-firewall</a> ★ 980</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/garrytan"><img src="https://avatars.githubusercontent.com/u/19957?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/garrytan">garrytan</a></b><br><sub>Garry&nbsp;Tan</sub> | **32,060** | 17,111 | <a href="https://github.com/garrytan/gstack">gstack</a><br><sub>★ 146k</sub> | Y Combinator<br><sub>San Francisco</sub> |
 | 5 | <a href="https://github.com/giswqs"><img src="https://avatars.githubusercontent.com/u/5016453?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/giswqs">giswqs</a></b><br><sub>Qiusheng&nbsp;Wu</sub> | **23,376** | 6,370 | <a href="https://github.com/giswqs/earthengine-py-notebooks">earthengine-py-no…</a><br><sub>★ 1.6k</sub> | University of Tennessee<br><sub>Knoxville</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/rakyll"><img src="https://avatars.githubusercontent.com/u/108380?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rakyll">rakyll</a></b><br><sub>Jaana&nbsp;Dogan</sub> | **3,063** | 3,380 | <a href="https://github.com/rakyll/hey">hey</a><br><sub>★ 21k</sub> | Google<br><sub>San Francisco</sub> |
 | 52 | <a href="https://github.com/Jarred-Sumner"><img src="https://avatars.githubusercontent.com/u/709451?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Jarred-Sumner">Jarred-Sumner</a></b><br><sub>Jarred&nbsp;Sumner</sub> | **3,015** | 2,817 | <a href="https://github.com/Jarred-Sumner/git-peek">git-peek</a><br><sub>★ 757</sub> | <sub>San Francisco</sub> |

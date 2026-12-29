@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/kouimaexecutif-hub"><img src="https://avatars.githubusercontent.com/u/256216953?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/kouimaexecutif-hub">kouimaexecutif-hub</a></b><br><sub>Michael&nbsp;KOUIMA&nbsp;M</sub><br><br><b>2,797</b><br><sub>contributions</sub><br><br><sub>Cabinet ViZé · Libreville</sub><br><sub>&nbsp;</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/therealwardell"><img src="https://avatars.githubusercontent.com/u/179863254?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/therealwardell">therealwardell</a></b><br><sub>ElieJoel</sub> | **2,280** | 11 |  | AGENCE NATIONALE DES IN…<br><sub>Libreville</sub> |
 | 5 | <a href="https://github.com/stoneC0der"><img src="https://avatars.githubusercontent.com/u/11365636?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/stoneC0der">stoneC0der</a></b><br><sub>Cedric&nbsp;Megnie&nbsp;N.</sub> | **1,741** | 37 | <a href="https://github.com/stoneC0der/ubersicht-quote-of-the-day">ubersicht-quote-o…</a><br><sub>★ 2</sub> | &#64;Reachafrika-Technicals…<br><sub>Libreville</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/bangaromaric"><img src="https://avatars.githubusercontent.com/u/16958951?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bangaromaric">bangaromaric</a></b><br><sub>BANGA</sub> | **107** | 7 | <a href="https://github.com/bangaromaric/spring-ai">spring-ai</a><br><sub>★ 5</sub> | <sub>Libreville</sub> |
 | 52 | <a href="https://github.com/El-GeorgesW"><img src="https://avatars.githubusercontent.com/u/35881726?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/El-GeorgesW">El-GeorgesW</a></b><br><sub>El&nbsp;Georges&nbsp;William</sub> | **87** | 11 |  | <a href="https://github.com/Fractal-Engines">Fractal-Engines</a><br><sub>Libreville</sub> |

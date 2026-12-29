@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/FouadRaheb"><img src="https://avatars.githubusercontent.com/u/6962327?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/FouadRaheb">FouadRaheb</a></b><br><sub>Fouad&nbsp;Raheb</sub><br><br><b>1,593</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp">Watusi-for-WhatsA…</a> ★ 2.1k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Danyseifedine"><img src="https://avatars.githubusercontent.com/u/137558448?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Danyseifedine">Danyseifedine</a></b><br><sub>Dany&nbsp;Seifeddine</sub> | **1,163** | 234 | <a href="https://github.com/Danyseifedine/danyseifedine">danyseifedine</a><br><sub>★ 5</sub> |  |
 | 5 | <a href="https://github.com/anasty17"><img src="https://avatars.githubusercontent.com/u/77075674?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/anasty17">anasty17</a></b><br><sub>Anas&nbsp;Tayyar</sub> | **685** | 381 | <a href="https://github.com/anasty17/mirror-leech-telegram-bot">mirror-leech-tele…</a><br><sub>★ 4.4k</sub> | <sub>Saida</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/tahataha005"><img src="https://avatars.githubusercontent.com/u/112478911?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tahataha005">tahataha005</a></b><br><sub>Taha&nbsp;Taha</sub> | **58** | 175 | <a href="https://github.com/tahataha005/hang-man-workshop">hang-man-workshop</a><br><sub>★ 1</sub> | <sub>Beirut</sub> |
 | 52 | <a href="https://github.com/Kaakati"><img src="https://avatars.githubusercontent.com/u/5206411?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Kaakati">Kaakati</a></b><br><sub>Mohamad&nbsp;Kaakati</sub> | **56** | 577 | <a href="https://github.com/Kaakati/VIPER-Module-Generator">VIPER-Module-Gene…</a><br><sub>★ 78</sub> | &#64;manifest &#64;barqfleet &#64;t…<br><sub>Beirut</sub> |

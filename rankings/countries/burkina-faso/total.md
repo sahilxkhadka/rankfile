@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Rafik226"><img src="https://avatars.githubusercontent.com/u/130479987?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Rafik226">Rafik226</a></b><br><sub>Oumar&nbsp;Abdoul&nbsp;Rafik&nbsp;Sawa…</sub><br><br><b>7,910</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/Rafik226/Projet-Deep-Learning-Reconnaissance-de-maladies-des-plantes">Projet-Deep-Learn…</a> ★ 3</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Y4NN777"><img src="https://avatars.githubusercontent.com/u/171065166?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Y4NN777">Y4NN777</a></b><br><sub>Ragnang-Newende&nbsp;Yanis&nbsp;A…</sub> | **7,133** | 4,129 | <a href="https://github.com/Y4NN777/7codagents-orch">7codagents-orch</a><br><sub>★ 4</sub> | <a href="https://github.com/Y7-Labs">Y7-Labs</a> |
 | 5 | <a href="https://github.com/tky0065"><img src="https://avatars.githubusercontent.com/u/90393229?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tky0065">tky0065</a></b><br><sub>Enokdev</sub> | **7,039** | 2,617 | <a href="https://github.com/tky0065/springdocs-mcp">springdocs-mcp</a><br><sub>★ 23</sub> | Enokdev |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/kiswend"><img src="https://avatars.githubusercontent.com/u/4375081?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kiswend">kiswend</a></b><br><sub>Nathan&nbsp;K.&nbsp;DELMA</sub> | **625** | 625 | <a href="https://github.com/kiswend/ml-deployment-toolkit">ml-deployment-too…</a><br><sub>★ 2</sub> | <a href="https://github.com/mojaloop">mojaloop</a> |
 | 52 | <a href="https://github.com/ALIX6S"><img src="https://avatars.githubusercontent.com/u/199744771?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ALIX6S">ALIX6S</a></b><br><sub>Alix&nbsp;Carine&nbsp;VEBAMBA</sub> | **585** | 585 |  | UJKZ |

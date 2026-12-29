@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/tky0065"><img src="https://avatars.githubusercontent.com/u/90393229?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/tky0065">tky0065</a></b><br><sub>Enokdev</sub><br><br><b>2,617</b><br><sub>public contributions</sub><br><br><sub>Enokdev</sub><br><sub><a href="https://github.com/tky0065/springdocs-mcp">springdocs-mcp</a> ★ 23</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/traoreera"><img src="https://avatars.githubusercontent.com/u/68350805?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/traoreera">traoreera</a></b><br><sub>Eliezer&nbsp;Traore</sub> | **1,973** | 1,095 | <a href="https://github.com/traoreera/xcore">xcore</a><br><sub>★ 13</sub> | Hunters |
 | 5 | <a href="https://github.com/mibienpanjoe"><img src="https://avatars.githubusercontent.com/u/221641553?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mibienpanjoe">mibienpanjoe</a></b><br><sub>PARE&nbsp;Mibienpan&nbsp;Joseph</sub> | **1,721** | 3,176 | <a href="https://github.com/mibienpanjoe/majesty-stack">majesty-stack</a><br><sub>★ 2</sub> |  |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/NANA-MARC"><img src="https://avatars.githubusercontent.com/u/238478146?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/NANA-MARC">NANA-MARC</a></b><br><sub>NANA&nbsp;MARC</sub> | **151** | 0 | <a href="https://github.com/NANA-MARC/Projet-for-Advanced-programming">Projet-for-Advanc…</a><br><sub>★ 1</sub> |  |
 | 52 | <a href="https://github.com/abdoulfataoh"><img src="https://avatars.githubusercontent.com/u/32961108?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/abdoulfataoh">abdoulfataoh</a></b><br><sub>abdoul&nbsp;fataoh&nbsp;kabore</sub> | **148** | 425 | <a href="https://github.com/abdoulfataoh/aws-solution-architect-quiz">aws-solution-arch…</a><br><sub>★ 3</sub> | <sub>France</sub> |

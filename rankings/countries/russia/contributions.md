@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Dvurechensky"><img src="https://avatars.githubusercontent.com/u/46356631?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Dvurechensky">Dvurechensky</a></b><br><sub>&nbsp;</sub><br><br><b>8,976</b><br><sub>public contributions</sub><br><br><sub>International Center fo… · Moscow</sub><br><sub><a href="https://github.com/Dvurechensky/ReverseProxyDLL">ReverseProxyDLL</a> ★ 54</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/bestdeejay-design"><img src="https://avatars.githubusercontent.com/u/243793979?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bestdeejay-design">bestdeejay-design</a></b><br><sub>Sergey&nbsp;Kuzyukov</sub> | **7,536** | 0 | <a href="https://github.com/bestdeejay-design/awesome-ai-handbook">awesome-ai-handbo…</a><br><sub>★ 49</sub> | <a href="https://github.com/axiiom-ru">axiiom-ru</a><br><sub>St. Petersburg</sub> |
 | 5 | <a href="https://github.com/T8RIN"><img src="https://avatars.githubusercontent.com/u/52178347?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/T8RIN">T8RIN</a></b><br><sub>Malik&nbsp;Mukhametzyanov</sub> | **6,377** | 23 | <a href="https://github.com/T8RIN/ImageToolbox">ImageToolbox</a><br><sub>★ 16k</sub> |  |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/petrochenkov"><img src="https://avatars.githubusercontent.com/u/5751617?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/petrochenkov">petrochenkov</a></b><br><sub>Vadim&nbsp;Petrochenkov</sub> | **524** | 0 | <a href="https://github.com/petrochenkov/classifui">classifui</a><br><sub>★ 3</sub> | <sub>Moscow</sub> |
 | 52 | <a href="https://github.com/grishka"><img src="https://avatars.githubusercontent.com/u/1478258?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/grishka">grishka</a></b><br><sub>Gregory&nbsp;K</sub> | **507** | 0 | <a href="https://github.com/grishka/NearDrop">NearDrop</a><br><sub>★ 6.4k</sub> | <sub>Saint Petersburg</sub> |

@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/quezadaesteban"><img src="https://avatars.githubusercontent.com/u/24985119?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/quezadaesteban">quezadaesteban</a></b><br><sub>Esteban&nbsp;Quezada</sub><br><br><b>20,888</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub>&nbsp;</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ErickAgrazal"><img src="https://avatars.githubusercontent.com/u/2469331?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ErickAgrazal">ErickAgrazal</a></b><br><sub>Erick&nbsp;Agrazal</sub> | **20,589** | 135 | <a href="https://github.com/ErickAgrazal/agrazal-erick-2025-1GS221">agrazal-erick-202…</a><br><sub>★ 6</sub> | peqa.ai |
 | 5 | <a href="https://github.com/captainsparrow10"><img src="https://avatars.githubusercontent.com/u/62343905?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/captainsparrow10">captainsparrow10</a></b><br><sub>Javier&nbsp;Acosta&nbsp;Tullock</sub> | **16,678** | 6 |  |  |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/nzkdevsaider"><img src="https://avatars.githubusercontent.com/u/14142484?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/nzkdevsaider">nzkdevsaider</a></b><br><sub>Sebastián&nbsp;Morales</sub> | **2,299** | 420 | <a href="https://github.com/nzkdevsaider/discordjs-bot-example">discordjs-bot-exa…</a><br><sub>★ 5</sub> | Factú |
 | 52 | <a href="https://github.com/6ilberM"><img src="https://avatars.githubusercontent.com/u/17973729?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/6ilberM">6ilberM</a></b><br><sub>Gilber&nbsp;Moreno</sub> | **2,166** | 29 | <a href="https://github.com/6ilberM/DeltaRotor">DeltaRotor</a><br><sub>★ 1</sub> |  |

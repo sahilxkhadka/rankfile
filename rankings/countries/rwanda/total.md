@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/jazzybruno"><img src="https://avatars.githubusercontent.com/u/95282931?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/jazzybruno">jazzybruno</a></b><br><sub>Jazzy&nbsp;Bruno</sub><br><br><b>22,774</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/Rwanda_Coding_Academy">Rwanda_Coding_Academy</a> · Kigali</sub><br><sub><a href="https://github.com/jazzybruno/Spring-Boot-Template">Spring-Boot-Templ…</a> ★ 20</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/NdekoCode"><img src="https://avatars.githubusercontent.com/u/85836702?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/NdekoCode">NdekoCode</a></b><br><sub>Arick&nbsp;B</sub> | **15,479** | 10,702 | <a href="https://github.com/NdekoCode/spotify-app">spotify-app</a><br><sub>★ 16</sub> | <a href="https://github.com/ever-co">ever-co</a><br><sub>Kigali</sub> |
 | 5 | <a href="https://github.com/GloireMutaliko21"><img src="https://avatars.githubusercontent.com/u/86450367?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/GloireMutaliko21">GloireMutaliko21</a></b><br><sub>Gloire&nbsp;Mutaliko&nbsp;&#40;Salva&#41;</sub> | **10,430** | 211 | <a href="https://github.com/GloireMutaliko21/complete-dashboard-react-tailwind">complete-dashboar…</a><br><sub>★ 5</sub> | <a href="https://github.com/ever-co">ever-co</a><br><sub>Kigali</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Joshua-Coded"><img src="https://avatars.githubusercontent.com/u/56293324?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Joshua-Coded">Joshua-Coded</a></b><br><sub>CodeNinja</sub> | **2,720** | 202 | <a href="https://github.com/Joshua-Coded/50Project50DAYS">50Project50DAYS</a><br><sub>★ 7</sub> | AGRA<br><sub>Kigali</sub> |
 | 52 | <a href="https://github.com/leny62"><img src="https://avatars.githubusercontent.com/u/68828382?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/leny62">leny62</a></b><br><sub>Leny&nbsp;Pascal&nbsp;IHIRWE</sub> | **2,705** | 250 | <a href="https://github.com/leny62/portfolio">portfolio</a><br><sub>★ 3</sub> |  |

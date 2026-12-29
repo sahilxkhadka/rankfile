@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/adelrodriguez"><img src="https://avatars.githubusercontent.com/u/4149180?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/adelrodriguez">adelrodriguez</a></b><br><sub>Adel&nbsp;Rodríguez</sub><br><br><b>3,276</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/adelrodriguez/adamantite">adamantite</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ricardov03"><img src="https://avatars.githubusercontent.com/u/2243870?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ricardov03">ricardov03</a></b><br><sub>Ricardo&nbsp;A.&nbsp;Vargas&nbsp;R.</sub> | **2,994** | 9,075 | <a href="https://github.com/ricardov03/awesome-laravel-professionals">awesome-laravel-p…</a><br><sub>★ 26</sub> | SEISIGMA SRL |
 | 5 | <a href="https://github.com/jesusantguerrero"><img src="https://avatars.githubusercontent.com/u/17421742?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jesusantguerrero">jesusantguerrero</a></b><br><sub>Jesus&nbsp;Guerrero&nbsp;Álvarez</sub> | **2,306** | 2,691 | <a href="https://github.com/jesusantguerrero/sunday">sunday</a><br><sub>★ 46</sub> | Insane Code<br><sub>Santo Domingo</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/felixalguzman"><img src="https://avatars.githubusercontent.com/u/17243615?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/felixalguzman">felixalguzman</a></b><br><sub>Félix&nbsp;Alejandro&nbsp;Guzmán</sub> | **262** | 3,415 | <a href="https://github.com/felixalguzman/claude-code-statusline">claude-code-statu…</a><br><sub>★ 3</sub> | <sub>Santiago De Los Caballe…</sub> |
 | 52 | <a href="https://github.com/JhozzDev"><img src="https://avatars.githubusercontent.com/u/167030296?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/JhozzDev">JhozzDev</a></b><br><sub>Cristian&nbsp;J.&nbsp;Hiciano</sub> | **254** | 125 | <a href="https://github.com/JhozzDev/AreasFigurasPractica">AreasFigurasPract…</a><br><sub>★ 1</sub> | Freelancer<br><sub>Santo domingo</sub> |

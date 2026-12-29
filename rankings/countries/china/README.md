@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/egoist">egoist</a></b><br><sub>EGOIST</sub><br><br><b>981</b><br><sub>points</sub><br><br><sub>Umida Inc.</sub><br><sub><a href="https://github.com/egoist/tsup">tsup</a> ★ 11k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yetone">yetone</a></b> | **981** | 34,202 | <a href="https://github.com/yetone/magpie">magpie</a><br><sub>★ 53k</sub> |  |
 | 5 | <a href="https://github.com/onevcat"><img src="https://avatars.githubusercontent.com/u/1019875?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/onevcat">onevcat</a></b><br><sub>Wei&nbsp;Wang</sub> | **980** | 9,108 | <a href="https://github.com/onevcat/Kingfisher">Kingfisher</a><br><sub>★ 24k</sub> | LINE Corp.<br><sub>Yokohama</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/lvy010"><img src="https://avatars.githubusercontent.com/u/175585268?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lvy010">lvy010</a></b> | **792** | 732 | <a href="https://github.com/lvy010/X-Plore">X-Plore</a><br><sub>★ 1.7k</sub> | Kimi<br><sub>Beijing</sub> |
 | 52 | <a href="https://github.com/wuchong"><img src="https://avatars.githubusercontent.com/u/5378924?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/wuchong">wuchong</a></b><br><sub>Jark&nbsp;Wu</sub> | **786** | 799 | <a href="https://github.com/wuchong/jacman">jacman</a><br><sub>★ 1k</sub> | <a href="https://github.com/alibaba">alibaba</a> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/chenjiandongx"><img src="https://avatars.githubusercontent.com/u/19553554?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/chenjiandongx">chenjiandongx</a></b><br><sub>dongdong</sub> | **563** | 1,156 | <a href="https://github.com/chenjiandongx/mzitu">mzitu</a><br><sub>★ 1.3k</sub> |  |
 | 102 | <a href="https://github.com/barretlee"><img src="https://avatars.githubusercontent.com/u/2698003?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/barretlee">barretlee</a></b><br><sub>Barret李靖</sub> | **558** | 210 | <a href="https://github.com/barretlee/performance-column">performance-column</a><br><sub>★ 1.2k</sub> | Ant Group<br><sub>Hangzhou</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="234" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="408" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>26%</sub> | 64 | <a href="https://github.com/egoist"><img align="center" src="https://avatars.githubusercontent.com/u/8784712?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/egoist">egoist</a> | <a href="https://github.com/sorrycc"><img align="center" src="https://avatars.githubusercontent.com/u/35128?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sorrycc">sorrycc</a> | <a href="https://github.com/justjavac"><img align="center" src="https://avatars.githubusercontent.com/u/359395?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/justjavac">justjavac</a> |
 | <img src="../../art/languages/java.svg" width="12" height="12" alt="">&nbsp;Java&nbsp;<sub>17%</sub> | 42 | <a href="https://github.com/yegor256"><img align="center" src="https://avatars.githubusercontent.com/u/526301?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/yegor256">yegor256</a> | <a href="https://github.com/mercyblitz"><img align="center" src="https://avatars.githubusercontent.com/u/533114?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mercyblitz">mercyblitz</a> | <a href="https://github.com/wenshao"><img align="center" src="https://avatars.githubusercontent.com/u/1166785?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/wenshao">wenshao</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="307" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="481" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Shanghai | 51 | <a href="https://github.com/madeye"><img align="center" src="https://avatars.githubusercontent.com/u/627917?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/madeye">madeye</a> | <a href="https://github.com/lexrus"><img align="center" src="https://avatars.githubusercontent.com/u/219689?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/lexrus">lexrus</a> | <a href="https://github.com/tiye"><img align="center" src="https://avatars.githubusercontent.com/u/449224?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/tiye">tiye</a> |
 | Beijing | 47 | <a href="https://github.com/xiaolai"><img align="center" src="https://avatars.githubusercontent.com/u/152970?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/xiaolai">xiaolai</a> | <a href="https://github.com/hiyouga"><img align="center" src="https://avatars.githubusercontent.com/u/16256802?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hiyouga">hiyouga</a> | <a href="https://github.com/wu-sheng"><img align="center" src="https://avatars.githubusercontent.com/u/5441976?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/wu-sheng">wu-sheng</a> |
@@ -306,7 +306,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="374" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="554" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/xiaolai"><img align="center" src="https://avatars.githubusercontent.com/u/152970?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/xiaolai">xiaolai</a><br><sub>365+ days</sub> | <a href="https://github.com/phodal"><img align="center" src="https://avatars.githubusercontent.com/u/472311?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/phodal">phodal</a><br><sub>365+ days</sub> | <a href="https://github.com/onevcat"><img align="center" src="https://avatars.githubusercontent.com/u/1019875?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/onevcat">onevcat</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/xudafeng"><img align="center" src="https://avatars.githubusercontent.com/u/1011681?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/xudafeng">xudafeng</a><br><sub>+487%</sub> | <a href="https://github.com/hax"><img align="center" src="https://avatars.githubusercontent.com/u/159840?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hax">hax</a><br><sub>+288%</sub> | <a href="https://github.com/hustcc"><img align="center" src="https://avatars.githubusercontent.com/u/7856674?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hustcc">hustcc</a><br><sub>+227%</sub> |

@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/kblok"><img src="https://avatars.githubusercontent.com/u/2198466?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/kblok">kblok</a></b><br><sub>Darío&nbsp;Kondratiuk</sub><br><br><b>14,777</b><br><sub>public contributions</sub><br><br><sub>Buenos Aires</sub><br><sub><a href="https://github.com/kblok/WhatsAppBot">WhatsAppBot</a> ★ 35</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Railly"><img src="https://avatars.githubusercontent.com/u/51397083?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Railly">Railly</a></b><br><sub>Railly&nbsp;Hugo</sub> | **9,902** | 8,504 | <a href="https://github.com/Railly/agentfiles">agentfiles</a><br><sub>★ 870</sub> | Vercel<br><sub>Peru</sub> |
 | 5 | <a href="https://github.com/arzafran"><img src="https://avatars.githubusercontent.com/u/466367?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/arzafran">arzafran</a></b><br><sub>Franco&nbsp;Arza</sub> | **8,502** | 22,658 | <a href="https://github.com/arzafran/underpants">underpants</a><br><sub>★ 3</sub> | <a href="https://github.com/darkroomengineering">darkroomengineering</a> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/waj"><img src="https://avatars.githubusercontent.com/u/22697?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/waj">waj</a></b><br><sub>Juan&nbsp;Wajnerman</sub> | **651** | 1,577 | <a href="https://github.com/waj/shell-secrets">shell-secrets</a><br><sub>★ 185</sub> | NoRedInk<br><sub>Buenos Aires</sub> |
 | 52 | <a href="https://github.com/seppo0010"><img src="https://avatars.githubusercontent.com/u/223776?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/seppo0010">seppo0010</a></b><br><sub>Sebastian&nbsp;Waisbrot</sub> | **632** | 0 | <a href="https://github.com/seppo0010/rsedis">rsedis</a><br><sub>★ 1.8k</sub> | <sub>Buenos Aires</sub> |

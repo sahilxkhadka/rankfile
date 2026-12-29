@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/WANI12"><img src="https://avatars.githubusercontent.com/u/26743344?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/WANI12">WANI12</a></b><br><sub>wani&nbsp;geoffrey</sub><br><br><b>531</b><br><sub>points</sub><br><br><sub><a href="https://github.com/open-southsudan">open-southsudan</a> · Juba</sub><br><sub><a href="https://github.com/WANI12/feno">feno</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/davelee001"><img src="https://avatars.githubusercontent.com/u/209218865?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/davelee001">davelee001</a></b><br><sub>David&nbsp;Leek</sub> | **487** | 5,750 | <a href="https://github.com/davelee001/city-cleanup-challenge">city-cleanup-chal…</a><br><sub>★ 2</sub> |  |
 | 5 | <a href="https://github.com/puoch1of1"><img src="https://avatars.githubusercontent.com/u/136756243?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/puoch1of1">puoch1of1</a></b><br><sub>Puoch&nbsp;Mabor&nbsp;Makuei</sub> | **463** | 561 | <a href="https://github.com/puoch1of1/software-construction-Git-and-Github-Audit-">software-construc…</a><br><sub>★ 4</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/LAYAGODFREYCLEMENT"><img src="https://avatars.githubusercontent.com/u/61617467?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/LAYAGODFREYCLEMENT">LAYAGODFREYCLEMENT</a></b><br><sub>LAYA&nbsp;GODFREY&nbsp;CLEMENT</sub> | **127** | 43 | <a href="https://github.com/LAYAGODFREYCLEMENT/odin-recipes">odin-recipes</a><br><sub>★ 1</sub> | <sub>Juba</sub> |
 | 52 | <a href="https://github.com/dakdiu"><img src="https://avatars.githubusercontent.com/u/70979584?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dakdiu">dakdiu</a></b><br><sub>DAK&nbsp;KUETH&nbsp;DIU</sub> | **123** | 16 |  | ACHO |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/xiotechofficial"><img src="https://avatars.githubusercontent.com/u/294917183?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/xiotechofficial">xiotechofficial</a></b> | **45** | 3 | <a href="https://github.com/xiotechofficial/xio.tech">xio.tech</a><br><sub>★ 1</sub> |  |
 | 102 | <a href="https://github.com/methcushite"><img src="https://avatars.githubusercontent.com/u/194191679?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/methcushite">methcushite</a></b><br><sub>Methcushite</sub> | **42** | 2 |  | Methcushite |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="143" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="317" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/html.svg" width="12" height="12" alt="">&nbsp;HTML&nbsp;<sub>25%</sub> | 31 | <a href="https://github.com/Agaba-derrick"><img align="center" src="https://avatars.githubusercontent.com/u/79217378?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Agaba-derrick">Agaba-derrick</a> | <a href="https://github.com/riek27"><img align="center" src="https://avatars.githubusercontent.com/u/206612708?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/riek27">riek27</a> | <a href="https://github.com/garango123"><img align="center" src="https://avatars.githubusercontent.com/u/216372077?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/garango123">garango123</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>17%</sub> | 21 | <a href="https://github.com/WANI12"><img align="center" src="https://avatars.githubusercontent.com/u/26743344?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/WANI12">WANI12</a> | <a href="https://github.com/davelee001"><img align="center" src="https://avatars.githubusercontent.com/u/209218865?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/davelee001">davelee001</a> | <a href="https://github.com/Konson22"><img align="center" src="https://avatars.githubusercontent.com/u/76453981?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Konson22">Konson22</a> |
@@ -297,13 +297,13 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="347" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="521" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Juba | 155 | <a href="https://github.com/Maiz27"><img align="center" src="https://avatars.githubusercontent.com/u/91534137?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Maiz27">Maiz27</a> | <a href="https://github.com/Agaba-derrick"><img align="center" src="https://avatars.githubusercontent.com/u/79217378?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Agaba-derrick">Agaba-derrick</a> | <a href="https://github.com/WANI12"><img align="center" src="https://avatars.githubusercontent.com/u/26743344?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/WANI12">WANI12</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="313" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="493" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/Maiz27"><img align="center" src="https://avatars.githubusercontent.com/u/91534137?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Maiz27">Maiz27</a><br><sub>3 days</sub> | <a href="https://github.com/Konson22"><img align="center" src="https://avatars.githubusercontent.com/u/76453981?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Konson22">Konson22</a><br><sub>3 days</sub> | <a href="https://github.com/riek27"><img align="center" src="https://avatars.githubusercontent.com/u/206612708?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/riek27">riek27</a><br><sub>1 day</sub> |
 | **Rising fastest** | <a href="https://github.com/stephen-morlex"><img align="center" src="https://avatars.githubusercontent.com/u/27579780?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/stephen-morlex">stephen-morlex</a><br><sub>+9%</sub> | <a href="https://github.com/WANI12"><img align="center" src="https://avatars.githubusercontent.com/u/26743344?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/WANI12">WANI12</a><br><sub>+2%</sub> |  |

@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/hathach"><img src="https://avatars.githubusercontent.com/u/249515?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/hathach">hathach</a></b><br><sub>Ha&nbsp;Thach</sub><br><br><b>3,907</b><br><sub>followers</sub><br><br><sub><a href="https://github.com/adafruit">adafruit</a></sub><br><sub><a href="https://github.com/hathach/tinyusb">tinyusb</a> ★ 7.4k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/conanak99"><img src="https://avatars.githubusercontent.com/u/6670026?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/conanak99">conanak99</a></b><br><sub>Phạm&nbsp;Huy&nbsp;Hoàng</sub> | **3,236** | 751 | <a href="https://github.com/conanak99/baucua">baucua</a><br><sub>★ 120</sub> | Wise |
 | 5 | <a href="https://github.com/zendy199x"><img src="https://avatars.githubusercontent.com/u/50132805?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/zendy199x">zendy199x</a></b><br><sub>Zendy</sub> | **3,131** | 510 | <a href="https://github.com/zendy199x/Flutter-Tips-And-Tricks">Flutter-Tips-And-…</a><br><sub>★ 132</sub> | CyberLogitec Vietnam<br><sub>Ho Chi Minh City</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/quyettranvu"><img src="https://avatars.githubusercontent.com/u/79063319?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/quyettranvu">quyettranvu</a></b><br><sub>Trần&nbsp;Vũ&nbsp;Quyết</sub> | **535** | 255 | <a href="https://github.com/quyettranvu/Task_Java_Tran_Vu_Quyet">Task&#95;Java&#95;Tran&#95;Vu…</a><br><sub>★ 5</sub> | Hitachi Digital Services<br><sub>Nha Trang City</sub> |
 | 52 | <a href="https://github.com/devat-youtuber"><img src="https://avatars.githubusercontent.com/u/66933552?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/devat-youtuber">devat-youtuber</a></b><br><sub>Tuấn&nbsp;Anh</sub> | **535** | 150 | <a href="https://github.com/devat-youtuber/mern-ecommerce">mern-ecommerce</a><br><sub>★ 188</sub> | <sub>Viet Nam</sub> |

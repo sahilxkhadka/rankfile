@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/superguigui"><img src="https://avatars.githubusercontent.com/u/400119?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/superguigui">superguigui</a></b><br><sub>Guillaume&nbsp;Gouessan</sub><br><br><b>519</b><br><sub>followers</sub><br><br><sub>Freelance</sub><br><sub><a href="https://github.com/superguigui/threejs-starter-kit">threejs-starter-k…</a> ★ 256</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/b-rodrigues"><img src="https://avatars.githubusercontent.com/u/2998834?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/b-rodrigues">b-rodrigues</a></b><br><sub>Bruno&nbsp;Rodrigues</sub> | **472** | 861 | <a href="https://github.com/b-rodrigues/rap4all">rap4all</a><br><sub>★ 114</sub> | MESR, Luxembourg |
 | 5 | <a href="https://github.com/zit0cod3z"><img src="https://avatars.githubusercontent.com/u/169397314?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/zit0cod3z">zit0cod3z</a></b><br><sub>Kizito&nbsp;Daka</sub> | **398** | 250 | <a href="https://github.com/zit0cod3z/esg">esg</a><br><sub>★ 4</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Glitchbone"><img src="https://avatars.githubusercontent.com/u/1768692?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Glitchbone">Glitchbone</a></b><br><sub>Adrien&nbsp;Glitchbone</sub> | **107** | 121 | <a href="https://github.com/Glitchbone/vscode-base16-term">vscode-base16-term</a><br><sub>★ 241</sub> | Reborn |
 | 52 | <a href="https://github.com/alaouy"><img src="https://avatars.githubusercontent.com/u/3118889?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alaouy">alaouy</a></b><br><sub>Mustapha&nbsp;Alaouy</sub> | **104** | 470 | <a href="https://github.com/alaouy/YouTube">YouTube</a><br><sub>★ 807</sub> |  |

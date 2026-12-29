@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/jesusantguerrero"><img src="https://avatars.githubusercontent.com/u/17421742?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/jesusantguerrero">jesusantguerrero</a></b><br><sub>Jesus&nbsp;Guerrero&nbsp;Álvarez</sub><br><br><b>799</b><br><sub>points</sub><br><br><sub>Insane Code · Santo Domingo</sub><br><sub><a href="https://github.com/jesusantguerrero/sunday">sunday</a> ★ 46</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/eburgos"><img src="https://avatars.githubusercontent.com/u/1979280?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/eburgos">eburgos</a></b><br><sub>Eduardo&nbsp;Burgos</sub> | **792** | 4,570 | <a href="https://github.com/eburgos/nschema">nschema</a><br><sub>★ 5</sub> | <sub>Santo Domingo</sub> |
 | 5 | <a href="https://github.com/peopleworks"><img src="https://avatars.githubusercontent.com/u/13633911?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/peopleworks">peopleworks</a></b><br><sub>Pedro&nbsp;Hernández</sub> | **773** | 1,954 | <a href="https://github.com/peopleworks/SignsofAI">SignsofAI</a><br><sub>★ 31</sub> | Peopleworks, SRL<br><sub>Santiago</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/wilmerterrero"><img src="https://avatars.githubusercontent.com/u/59232366?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/wilmerterrero">wilmerterrero</a></b><br><sub>Wilmer&nbsp;Terrero</sub> | **528** | 10 | <a href="https://github.com/wilmerterrero/Avatartion">Avatartion</a><br><sub>★ 373</sub> |  |
 | 52 | <a href="https://github.com/DannyFeliz"><img src="https://avatars.githubusercontent.com/u/5460365?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/DannyFeliz">DannyFeliz</a></b><br><sub>Danny&nbsp;Feliz</sub> | **524** | 93 | <a href="https://github.com/DannyFeliz/Datos-Rep-Dom">Datos-Rep-Dom</a><br><sub>★ 53</sub> | <sub>Santo Domingo</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/angeldelacruzdev"><img src="https://avatars.githubusercontent.com/u/8610043?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/angeldelacruzdev">angeldelacruzdev</a></b><br><sub>Ángel&nbsp;De&nbsp;La&nbsp;Cruz</sub> | **372** | 8 | <a href="https://github.com/angeldelacruzdev/nestjs-jwt-typeorm-sql">nestjs-jwt-typeor…</a><br><sub>★ 8</sub> |  |
 | 102 | <a href="https://github.com/DiogenesPolanco"><img src="https://avatars.githubusercontent.com/u/2844235?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/DiogenesPolanco">DiogenesPolanco</a></b><br><sub>Diógenes&nbsp;Polanco</sub> | **368** | 1,301 | <a href="https://github.com/DiogenesPolanco/PocoyoPlayer">PocoyoPlayer</a><br><sub>★ 6</sub> |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="186" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="360" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>31%</sub> | 76 | <a href="https://github.com/eburgos"><img align="center" src="https://avatars.githubusercontent.com/u/1979280?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/eburgos">eburgos</a> | <a href="https://github.com/GianCastle"><img align="center" src="https://avatars.githubusercontent.com/u/6842883?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/GianCastle">GianCastle</a> | <a href="https://github.com/Wadprog"><img align="center" src="https://avatars.githubusercontent.com/u/34847736?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Wadprog">Wadprog</a> |
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>18%</sub> | 44 | <a href="https://github.com/Victor1890"><img align="center" src="https://avatars.githubusercontent.com/u/46900196?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Victor1890">Victor1890</a> | <a href="https://github.com/adelrodriguez"><img align="center" src="https://avatars.githubusercontent.com/u/4149180?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/adelrodriguez">adelrodriguez</a> | <a href="https://github.com/xeno097"><img align="center" src="https://avatars.githubusercontent.com/u/42520800?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/xeno097">xeno097</a> |
@@ -297,13 +297,13 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="239" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="413" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
-| Santo Domingo | 66 | <a href="https://github.com/jesusantguerrero"><img align="center" src="https://avatars.githubusercontent.com/u/17421742?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jesusantguerrero">jesusantguerrero</a> | <a href="https://github.com/eburgos"><img align="center" src="https://avatars.githubusercontent.com/u/1979280?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/eburgos">eburgos</a> | <a href="https://github.com/xeno097"><img align="center" src="https://avatars.githubusercontent.com/u/42520800?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/xeno097">xeno097</a> |
+| Santo&nbsp;Domingo | 66 | <a href="https://github.com/jesusantguerrero"><img align="center" src="https://avatars.githubusercontent.com/u/17421742?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jesusantguerrero">jesusantguerrero</a> | <a href="https://github.com/eburgos"><img align="center" src="https://avatars.githubusercontent.com/u/1979280?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/eburgos">eburgos</a> | <a href="https://github.com/xeno097"><img align="center" src="https://avatars.githubusercontent.com/u/42520800?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/xeno097">xeno097</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="338" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="518" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/ming-tsai"><img align="center" src="https://avatars.githubusercontent.com/u/37890026?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ming-tsai">ming-tsai</a><br><sub>365+ days</sub> | <a href="https://github.com/kaioken"><img align="center" src="https://avatars.githubusercontent.com/u/118385?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kaioken">kaioken</a><br><sub>330 days</sub> | <a href="https://github.com/focux"><img align="center" src="https://avatars.githubusercontent.com/u/3316818?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/focux">focux</a><br><sub>92 days</sub> |
 | **Rising fastest** | <a href="https://github.com/kengru"><img align="center" src="https://avatars.githubusercontent.com/u/6900527?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kengru">kengru</a><br><sub>+324%</sub> | <a href="https://github.com/RivierGrullon"><img align="center" src="https://avatars.githubusercontent.com/u/45011060?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/RivierGrullon">RivierGrullon</a><br><sub>+200%</sub> | <a href="https://github.com/chrisvasqm"><img align="center" src="https://avatars.githubusercontent.com/u/8799179?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/chrisvasqm">chrisvasqm</a><br><sub>+192%</sub> |

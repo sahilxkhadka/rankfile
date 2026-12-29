@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Dioman-Keita"><img src="https://avatars.githubusercontent.com/u/179656446?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Dioman-Keita">Dioman-Keita</a></b><br><sub>Dioman&nbsp;Keïta</sub><br><br><b>1,501</b><br><sub>public contributions</sub><br><br><sub><a href="https://github.com/axiora-dev">axiora-dev</a> · Bamako</sub><br><sub><a href="https://github.com/Dioman-Keita/safets">safets</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/sudoping01"><img src="https://avatars.githubusercontent.com/u/84201601?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sudoping01">sudoping01</a></b><br><sub>sed</sub> | **1,473** | 4,903 | <a href="https://github.com/sudoping01/aws-kvs-webrtc-stream-dockerised">aws-kvs-webrtc-st…</a><br><sub>★ 10</sub> | <sub>Bamako</sub> |
 | 5 | <a href="https://github.com/Asunoke"><img src="https://avatars.githubusercontent.com/u/178122410?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Asunoke">Asunoke</a></b><br><sub>Asuno</sub> | **1,272** | 0 |  | Florynx Labs<br><sub>Bamako</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/kv5t"><img src="https://avatars.githubusercontent.com/u/123513219?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kv5t">kv5t</a></b><br><sub>Kassim&nbsp;Sinaly&nbsp;THERA</sub> | **67** | 1,929 |  | <sub>Mopti</sub> |
 | 52 | <a href="https://github.com/Ifiboys"><img src="https://avatars.githubusercontent.com/u/148552025?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Ifiboys">Ifiboys</a></b><br><sub>Ephraim&nbsp;D&nbsp;Oladokun</sub> | **64** | 3,003 | <a href="https://github.com/Ifiboys/rust-envsafe-cli">rust-envsafe-cli</a><br><sub>★ 9</sub> | <sub>Bamako</sub> |

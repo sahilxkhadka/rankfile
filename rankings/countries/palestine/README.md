@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Yosef-AlSabbah"><img src="https://avatars.githubusercontent.com/u/115791483?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Yosef-AlSabbah">Yosef-AlSabbah</a></b><br><sub>Yousef&nbsp;M.&nbsp;Y.&nbsp;Al&nbsp;Sabbah</sub><br><br><b>796</b><br><sub>points</sub><br><br><sub>OdooTec</sub><br><sub><a href="https://github.com/Yosef-AlSabbah/drf-standardized-responses">drf-standardized-…</a> ★ 11</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/izadoesdev"><img src="https://avatars.githubusercontent.com/u/59828082?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/izadoesdev">izadoesdev</a></b><br><sub>iza</sub> | **759** | 3,042 | <a href="https://github.com/izadoesdev/keypal">keypal</a><br><sub>★ 210</sub> | Databuddy |
 | 5 | <a href="https://github.com/Bamieh"><img src="https://avatars.githubusercontent.com/u/6191849?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Bamieh">Bamieh</a></b><br><sub>Ahmad&nbsp;Bamieh</sub> | **721** | 275 | <a href="https://github.com/Bamieh/jupyterlab-clipboard">jupyterlab-clipbo…</a><br><sub>★ 17</sub> | <a href="https://github.com/elastic">elastic</a> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/baraalsedih"><img src="https://avatars.githubusercontent.com/u/98843912?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/baraalsedih">baraalsedih</a></b><br><sub>Bara&nbsp;Al-Sedih</sub> | **428** | 351 | <a href="https://github.com/baraalsedih/Email-Cleaner-and-Priority-Sort-AI-Agent">Email-Cleaner-and…</a><br><sub>★ 2</sub> | https&#58;&#47;&#47;iohealth.com&#47; |
 | 52 | <a href="https://github.com/AbedulrahmanEdaily"><img src="https://avatars.githubusercontent.com/u/189037560?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AbedulrahmanEdaily">AbedulrahmanEdaily</a></b><br><sub>Abedulrahman&nbsp;Edaily</sub> | **419** | 426 | <a href="https://github.com/AbedulrahmanEdaily/Mutqan">Mutqan</a><br><sub>★ 3</sub> | Palestine Technical Uni… |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/waleedafifi90"><img src="https://avatars.githubusercontent.com/u/57403758?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/waleedafifi90">waleedafifi90</a></b><br><sub>Waleed&nbsp;A.&nbsp;Afifi</sub> | **269** | 69 | <a href="https://github.com/waleedafifi90/flow-unlock">flow-unlock</a><br><sub>★ 4</sub> | <sub>Gaza</sub> |
 | 102 | <a href="https://github.com/layanbuirat"><img src="https://avatars.githubusercontent.com/u/175045435?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/layanbuirat">layanbuirat</a></b><br><sub>Leyan&nbsp;Buirat</sub> | **268** | 226 | <a href="https://github.com/layanbuirat/Image-classification-with-TensorFlow">Image-classificat…</a><br><sub>★ 2</sub> | Birzeit University - Co…<br><sub>Ramallah</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="252" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>24%</sub> | 60 | <a href="https://github.com/Bamieh"><img align="center" src="https://avatars.githubusercontent.com/u/6191849?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Bamieh">Bamieh</a> | <a href="https://github.com/skmail"><img align="center" src="https://avatars.githubusercontent.com/u/3670810?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/skmail">skmail</a> | <a href="https://github.com/mohammedabusamra04"><img align="center" src="https://avatars.githubusercontent.com/u/239293308?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mohammedabusamra04">mohammedabusamra04</a> |
 | <img src="../../art/languages/java.svg" width="12" height="12" alt="">&nbsp;Java&nbsp;<sub>14%</sub> | 35 | <a href="https://github.com/abedmurrar"><img align="center" src="https://avatars.githubusercontent.com/u/37074425?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/abedmurrar">abedmurrar</a> | <a href="https://github.com/alaa-alsalehi"><img align="center" src="https://avatars.githubusercontent.com/u/1716129?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/alaa-alsalehi">alaa-alsalehi</a> | <a href="https://github.com/mkhoudary"><img align="center" src="https://avatars.githubusercontent.com/u/3704174?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mkhoudary">mkhoudary</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="193" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="367" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Gaza | 70 | <a href="https://github.com/Yosef-AlSabbah"><img align="center" src="https://avatars.githubusercontent.com/u/115791483?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Yosef-AlSabbah">Yosef-AlSabbah</a> | <a href="https://github.com/mhmdio"><img align="center" src="https://avatars.githubusercontent.com/u/11231023?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mhmdio">mhmdio</a> | <a href="https://github.com/AbdAlftahSalem"><img align="center" src="https://avatars.githubusercontent.com/u/67217506?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AbdAlftahSalem">AbdAlftahSalem</a> |
 | Ramallah | 25 | <a href="https://github.com/abedmurrar"><img align="center" src="https://avatars.githubusercontent.com/u/37074425?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/abedmurrar">abedmurrar</a> | <a href="https://github.com/baraalsedih"><img align="center" src="https://avatars.githubusercontent.com/u/98843912?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/baraalsedih">baraalsedih</a> | <a href="https://github.com/LaithGhnemat12302"><img align="center" src="https://avatars.githubusercontent.com/u/134155389?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/LaithGhnemat12302">LaithGhnemat12302</a> |
@@ -308,7 +308,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="286" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="466" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/TareqK"><img align="center" src="https://avatars.githubusercontent.com/u/18736962?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/TareqK">TareqK</a><br><sub>365+ days</sub> | <a href="https://github.com/saedyousef"><img align="center" src="https://avatars.githubusercontent.com/u/11349715?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/saedyousef">saedyousef</a><br><sub>238 days</sub> | <a href="https://github.com/zaqoutabed"><img align="center" src="https://avatars.githubusercontent.com/u/26047413?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/zaqoutabed">zaqoutabed</a><br><sub>88 days</sub> |
 | **Rising fastest** | <a href="https://github.com/Yosef-AlSabbah"><img align="center" src="https://avatars.githubusercontent.com/u/115791483?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Yosef-AlSabbah">Yosef-AlSabbah</a><br><sub>+228%</sub> | <a href="https://github.com/karamzomlot"><img align="center" src="https://avatars.githubusercontent.com/u/63299107?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/karamzomlot">karamzomlot</a><br><sub>+219%</sub> | <a href="https://github.com/abd-alaziz-almufti"><img align="center" src="https://avatars.githubusercontent.com/u/251867674?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/abd-alaziz-almufti">abd-alaziz-almufti</a><br><sub>+157%</sub> |

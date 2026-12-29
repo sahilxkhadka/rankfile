@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/dannote"><img src="https://avatars.githubusercontent.com/u/2206583?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/dannote">dannote</a></b><br><sub>Danila&nbsp;Poyarkov</sub><br><br><b>31,866</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/dannote/figma-use">figma-use</a> ★ 621</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/lanycrost"><img src="https://avatars.githubusercontent.com/u/13656104?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lanycrost">lanycrost</a></b><br><sub>Khachatur&nbsp;Ashotyan</sub> | **24,412** | 624 | <a href="https://github.com/lanycrost/whois-server">whois-server</a><br><sub>★ 11</sub> | Krisp<br><sub>Yerevan</sub> |
 | 5 | <a href="https://github.com/meanmail"><img src="https://avatars.githubusercontent.com/u/10301297?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/meanmail">meanmail</a></b><br><sub>Alexander&nbsp;Petrov</sub> | **18,006** | 360 | <a href="https://github.com/meanmail/java_base">java&#95;base</a><br><sub>★ 29</sub> | meanmail.dev |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/rasjonell"><img src="https://avatars.githubusercontent.com/u/100065472?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rasjonell">rasjonell</a></b><br><sub>Gurgen</sub> | **3,206** | 82 | <a href="https://github.com/rasjonell/dashbrew">dashbrew</a><br><sub>★ 286</sub> | <sub>Yerevan</sub> |
 | 52 | <a href="https://github.com/bruno-gelb"><img src="https://avatars.githubusercontent.com/u/855706?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bruno-gelb">bruno-gelb</a></b><br><sub>Bruno&nbsp;Gelb</sub> | **3,193** | 532 | <a href="https://github.com/bruno-gelb/awesome-old-games-modern-displays">awesome-old-games…</a><br><sub>★ 16</sub> |  |

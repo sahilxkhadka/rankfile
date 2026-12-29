@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/cristicretu"><img src="https://avatars.githubusercontent.com/u/45521157?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/cristicretu">cristicretu</a></b><br><sub>Cristian&nbsp;Crețu</sub><br><br><b>872</b><br><sub>points</sub><br><br><sub><a href="https://github.com/anaralabs">anaralabs</a></sub><br><sub><a href="https://github.com/cristicretu/diri">diri</a> ★ 646</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/eliandoran"><img src="https://avatars.githubusercontent.com/u/21236836?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/eliandoran">eliandoran</a></b><br><sub>Elian&nbsp;Doran</sub> | **863** | 16,434 | <a href="https://github.com/eliandoran/breeze-trilium">breeze-trilium</a><br><sub>★ 44</sub> | Esevo Tech<br><sub>Sibiu</sub> |
 | 5 | <a href="https://github.com/vycdev"><img src="https://avatars.githubusercontent.com/u/49570123?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vycdev">vycdev</a></b> | **863** | 15,769 | <a href="https://github.com/vycdev/Kromacut">Kromacut</a><br><sub>★ 379</sub> |  |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/GabrielMajeri"><img src="https://avatars.githubusercontent.com/u/3010346?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/GabrielMajeri">GabrielMajeri</a></b><br><sub>Gabriel&nbsp;Majeri</sub> | **672** | 542 | <a href="https://github.com/GabrielMajeri/d3d9-to-11">d3d9-to-11</a><br><sub>★ 91</sub> | University of Bucharest<br><sub>Bucharest</sub> |
 | 52 | <a href="https://github.com/catalinpit"><img src="https://avatars.githubusercontent.com/u/25515812?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/catalinpit">catalinpit</a></b><br><sub>Catalin&nbsp;Pit</sub> | **671** | 311 | <a href="https://github.com/catalinpit/JS-Tips-And-Tricks">JS-Tips-And-Tricks</a><br><sub>★ 182</sub> | <a href="https://github.com/documenso">documenso</a> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/DreadKnight"><img src="https://avatars.githubusercontent.com/u/587487?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/DreadKnight">DreadKnight</a></b><br><sub>Dread&nbsp;Knight</sub> | **498** | 907 | <a href="https://github.com/DreadKnight/AncientBeast-hosting">AncientBeast-host…</a><br><sub>★ 1</sub> | <a href="https://github.com/FreezingMoon">FreezingMoon</a> |
 | 102 | <a href="https://github.com/corsicanu"><img src="https://avatars.githubusercontent.com/u/6254131?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/corsicanu">corsicanu</a></b><br><sub>Razvan</sub> | **496** | 49 | <a href="https://github.com/corsicanu/goodlock_dump">goodlock&#95;dump</a><br><sub>★ 140</sub> | <sub>Bucharest</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="221" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="395" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>18%</sub> | 44 | <a href="https://github.com/alexgrozav"><img align="center" src="https://avatars.githubusercontent.com/u/6179477?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/alexgrozav">alexgrozav</a> | <a href="https://github.com/0-vortex"><img align="center" src="https://avatars.githubusercontent.com/u/237133?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/0-vortex">0-vortex</a> | <a href="https://github.com/iostpa"><img align="center" src="https://avatars.githubusercontent.com/u/69630113?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/iostpa">iostpa</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>17%</sub> | 41 | <a href="https://github.com/cleanunicorn"><img align="center" src="https://avatars.githubusercontent.com/u/547012?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/cleanunicorn">cleanunicorn</a> | <a href="https://github.com/dhongu"><img align="center" src="https://avatars.githubusercontent.com/u/8823556?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dhongu">dhongu</a> | <a href="https://github.com/danielgafni"><img align="center" src="https://avatars.githubusercontent.com/u/49863538?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/danielgafni">danielgafni</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="243" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="417" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Bucharest | 102 | <a href="https://github.com/cleanunicorn"><img align="center" src="https://avatars.githubusercontent.com/u/547012?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/cleanunicorn">cleanunicorn</a> | <a href="https://github.com/victorrentea"><img align="center" src="https://avatars.githubusercontent.com/u/12481094?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/victorrentea">victorrentea</a> | <a href="https://github.com/cristipufu"><img align="center" src="https://avatars.githubusercontent.com/u/3955285?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/cristipufu">cristipufu</a> |
 | Cluj | 26 | <a href="https://github.com/dsaltares"><img align="center" src="https://avatars.githubusercontent.com/u/570314?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dsaltares">dsaltares</a> | <a href="https://github.com/DavidHDev"><img align="center" src="https://avatars.githubusercontent.com/u/48634587?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/DavidHDev">DavidHDev</a> | <a href="https://github.com/vladmihalcea"><img align="center" src="https://avatars.githubusercontent.com/u/5571399?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/vladmihalcea">vladmihalcea</a> |
@@ -308,7 +308,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="348" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="528" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/0-vortex"><img align="center" src="https://avatars.githubusercontent.com/u/237133?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/0-vortex">0-vortex</a><br><sub>170 days</sub> | <a href="https://github.com/cristicretu"><img align="center" src="https://avatars.githubusercontent.com/u/45521157?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/cristicretu">cristicretu</a><br><sub>162 days</sub> | <a href="https://github.com/valinet"><img align="center" src="https://avatars.githubusercontent.com/u/6503598?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/valinet">valinet</a><br><sub>155 days</sub> |
 | **Rising fastest** | <a href="https://github.com/mihai209"><img align="center" src="https://avatars.githubusercontent.com/u/251850463?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mihai209">mihai209</a><br><sub>+480%</sub> | <a href="https://github.com/cristipufu"><img align="center" src="https://avatars.githubusercontent.com/u/3955285?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/cristipufu">cristipufu</a><br><sub>+390%</sub> | <a href="https://github.com/andreisilviudragnea"><img align="center" src="https://avatars.githubusercontent.com/u/8200650?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/andreisilviudragnea">andreisilviudragnea</a><br><sub>+382%</sub> |

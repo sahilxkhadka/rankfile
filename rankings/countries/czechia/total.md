@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/korczis"><img src="https://avatars.githubusercontent.com/u/373331?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/korczis">korczis</a></b><br><sub>Tomas&nbsp;Korcak</sub><br><br><b>43,673</b><br><sub>contributions</sub><br><br><sub>Brno</sub><br><sub><a href="https://github.com/korczis/foremost">foremost</a> ★ 385</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/MilosKozak"><img src="https://avatars.githubusercontent.com/u/11146458?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MilosKozak">MilosKozak</a></b><br><sub>Milos&nbsp;Kozak</sub> | **25,407** | 25,407 | <a href="https://github.com/MilosKozak/ruffy">ruffy</a><br><sub>★ 47</sub> | <sub>Prague</sub> |
 | 5 | <a href="https://github.com/LubosD"><img src="https://avatars.githubusercontent.com/u/878801?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/LubosD">LubosD</a></b><br><sub>Luboš&nbsp;Doležel</sub> | **23,955** | 23,291 | <a href="https://github.com/LubosD/twinkle">twinkle</a><br><sub>★ 203</sub> | <sub>Czech Republic</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/webknjaz"><img src="https://avatars.githubusercontent.com/u/578543?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/webknjaz">webknjaz</a></b><br><sub>🇺🇦&nbsp;Sviatoslav&nbsp;Sydorenko…</sub> | **4,216** | 2,807 | <a href="https://github.com/webknjaz/check-in">check-in</a><br><sub>★ 25</sub> | &#64;Ansible Core Engineeri…<br><sub>🇨🇿 Mikulov ↜ 🇨🇿 Brno ↜…</sub> |
 | 52 | <a href="https://github.com/gmrchk"><img src="https://avatars.githubusercontent.com/u/9338324?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/gmrchk">gmrchk</a></b><br><sub>Georgy&nbsp;Marchuk</sub> | **3,918** | 6 | <a href="https://github.com/gmrchk/blobity">blobity</a><br><sub>★ 1k</sub> | ElevenLabs<br><sub>Prague</sub> |

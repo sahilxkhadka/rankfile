@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/raimbekovm"><img src="https://avatars.githubusercontent.com/u/144048515?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/raimbekovm">raimbekovm</a></b><br><sub>Murat&nbsp;Raimbekov</sub><br><br><b>783</b><br><sub>points</sub><br><br><sub><a href="https://github.com/ultralytics">ultralytics</a> · Bishkek</sub><br><sub><a href="https://github.com/raimbekovm/cs231n-2025-notes">cs231n-2025-notes</a> ★ 51</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/alxnko"><img src="https://avatars.githubusercontent.com/u/89140687?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alxnko">alxnko</a></b><br><sub>Alex&nbsp;Neko</sub> | **751** | 2,937 | <a href="https://github.com/alxnko/alxnko.dev">alxnko.dev</a><br><sub>★ 1</sub> | AIT Solutions |
 | 5 | <a href="https://github.com/teimurjan"><img src="https://avatars.githubusercontent.com/u/17337276?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/teimurjan">teimurjan</a></b><br><sub>Teimur&nbsp;Gasanov</sub> | **748** | 1,010 | <a href="https://github.com/teimurjan/blazediff">blazediff</a><br><sub>★ 361</sub> | <a href="https://github.com/SpeechifyInc">SpeechifyInc</a><br><sub>Bishkek</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/F1ameX"><img src="https://avatars.githubusercontent.com/u/106903166?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/F1ameX">F1ameX</a></b><br><sub>Andrew&nbsp;Ivanov</sub> | **413** | 156 | <a href="https://github.com/F1ameX/NSU_LABS">NSU&#95;LABS</a><br><sub>★ 7</sub> | <sub>Bishkek</sub> |
 | 52 | <a href="https://github.com/AlmazHecker"><img src="https://avatars.githubusercontent.com/u/89141838?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AlmazHecker">AlmazHecker</a></b><br><sub>Almaz&nbsp;Altynbek&nbsp;uulu</sub> | **408** | 273 | <a href="https://github.com/AlmazHecker/undertale-souls-fight">undertale-souls-f…</a><br><sub>★ 1</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Bektur12"><img src="https://avatars.githubusercontent.com/u/109203364?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Bektur12">Bektur12</a></b><br><sub>Bekakan</sub> | **265** | 96 | <a href="https://github.com/Bektur12/test-web">test-web</a><br><sub>★ 1</sub> | PeakSoft-House<br><sub>BIshkek</sub> |
 | 102 | <a href="https://github.com/Nurisaaa"><img src="https://avatars.githubusercontent.com/u/94673147?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Nurisaaa">Nurisaaa</a></b><br><sub>Nurisa&nbsp;Mamiraim&nbsp;kyzy</sub> | **263** | 33 | <a href="https://github.com/Nurisaaa/volunteer-kg-backend">volunteer-kg-back…</a><br><sub>★ 1</sub> | <sub>Bishkek</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="206" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="380" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>23%</sub> | 55 | <a href="https://github.com/raimbekovm"><img align="center" src="https://avatars.githubusercontent.com/u/144048515?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/raimbekovm">raimbekovm</a> | <a href="https://github.com/alxnko"><img align="center" src="https://avatars.githubusercontent.com/u/89140687?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/alxnko">alxnko</a> | <a href="https://github.com/daniyarchambylov"><img align="center" src="https://avatars.githubusercontent.com/u/7006388?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/daniyarchambylov">daniyarchambylov</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>19%</sub> | 45 | <a href="https://github.com/teimurjan"><img align="center" src="https://avatars.githubusercontent.com/u/17337276?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/teimurjan">teimurjan</a> | <a href="https://github.com/qiniks"><img align="center" src="https://avatars.githubusercontent.com/u/93976667?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/qiniks">qiniks</a> | <a href="https://github.com/Nurtimax"><img align="center" src="https://avatars.githubusercontent.com/u/109609357?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Nurtimax">Nurtimax</a> |
@@ -297,14 +297,14 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="320" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="494" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Bishkek | 181 | <a href="https://github.com/toksaitov"><img align="center" src="https://avatars.githubusercontent.com/u/97272?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/toksaitov">toksaitov</a> | <a href="https://github.com/metalagman"><img align="center" src="https://avatars.githubusercontent.com/u/1983796?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/metalagman">metalagman</a> | <a href="https://github.com/raimbekovm"><img align="center" src="https://avatars.githubusercontent.com/u/144048515?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/raimbekovm">raimbekovm</a> |
 | Osh | 12 | <a href="https://github.com/ilkhom19"><img align="center" src="https://avatars.githubusercontent.com/u/70379907?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ilkhom19">ilkhom19</a> | <a href="https://github.com/Nurbolottop"><img align="center" src="https://avatars.githubusercontent.com/u/108578199?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Nurbolottop">Nurbolottop</a> | <a href="https://github.com/isko18"><img align="center" src="https://avatars.githubusercontent.com/u/72527657?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/isko18">isko18</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="305" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="485" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/SergeyBiryukov"><img align="center" src="https://avatars.githubusercontent.com/u/144512?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/SergeyBiryukov">SergeyBiryukov</a><br><sub>365+ days</sub> | <a href="https://github.com/bekishh"><img align="center" src="https://avatars.githubusercontent.com/u/139379787?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/bekishh">bekishh</a><br><sub>365+ days</sub> | <a href="https://github.com/songhee24"><img align="center" src="https://avatars.githubusercontent.com/u/44497623?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/songhee24">songhee24</a><br><sub>91 days</sub> |
 | **Rising fastest** | <a href="https://github.com/Kubatbek-A"><img align="center" src="https://avatars.githubusercontent.com/u/57436000?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Kubatbek-A">Kubatbek-A</a><br><sub>+501%</sub> | <a href="https://github.com/Rinatius"><img align="center" src="https://avatars.githubusercontent.com/u/5634227?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Rinatius">Rinatius</a><br><sub>+387%</sub> | <a href="https://github.com/soffokl"><img align="center" src="https://avatars.githubusercontent.com/u/8612618?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/soffokl">soffokl</a><br><sub>+194%</sub> |

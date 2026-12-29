@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/jaggedsoft"><img src="https://avatars.githubusercontent.com/u/4283360?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/jaggedsoft">jaggedsoft</a></b><br><sub>jagged</sub><br><br><b>466</b><br><sub>followers</sub><br><br><sub>Darkpool Liquidity</sub><br><sub><a href="https://github.com/jaggedsoft/chartaholic">chartaholic</a> ★ 25</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/trajchevska"><img src="https://avatars.githubusercontent.com/u/6437259?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/trajchevska">trajchevska</a></b><br><sub>Katerina&nbsp;Trajchevska</sub> | **460** | 114 | <a href="https://github.com/trajchevska/maintainable-code-laracasts">maintainable-code…</a><br><sub>★ 8</sub> | <a href="https://github.com/adevait">adevait</a><br><sub>Skopje Macedonia</sub> |
 | 5 | <a href="https://github.com/callibra"><img src="https://avatars.githubusercontent.com/u/16694600?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/callibra">callibra</a></b><br><sub>Ivan&nbsp;Gjorcev</sub> | **327** | 326 | <a href="https://github.com/callibra/AutoPilot-Automation-System">AutoPilot-Automat…</a><br><sub>★ 5</sub> | <sub>Sveti Nikole</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/vasilaking"><img src="https://avatars.githubusercontent.com/u/46768443?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vasilaking">vasilaking</a></b><br><sub>Vasilaki&nbsp;Totsili</sub> | **54** | 396 | <a href="https://github.com/vasilaking/Group-8-SIIS">Group-8-SIIS</a><br><sub>★ 1</sub> | <a href="https://github.com/codechem">codechem</a><br><sub>Skopje</sub> |
 | 52 | <a href="https://github.com/afilipovski"><img src="https://avatars.githubusercontent.com/u/69673676?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/afilipovski">afilipovski</a></b><br><sub>Aleksandar&nbsp;Filipovski</sub> | **54** | 142 | <a href="https://github.com/afilipovski/MKRoutes-Angular-Tourism-site-DIGIT-2023">MKRoutes-Angular-…</a><br><sub>★ 2</sub> | <a href="https://github.com/codechem">codechem</a><br><sub>Skopje</sub> |

@@ -18,7 +18,7 @@ Public commits in the past year that name Claude as co-author. We check the high
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/adoumouangnamouemmanuel"><img src="https://avatars.githubusercontent.com/u/125479958?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/adoumouangnamouemmanuel">adoumouangnamouemmanuel</a></b><br><sub>Emmanuel&nbsp;Adoum</sub><br><br><b>73</b><br><sub>commits with Claude</sub><br><br><sub>Ashesi University</sub><br><sub><a href="https://github.com/adoumouangnamouemmanuel/alx-system_engineering-devops">alx-system&#95;engine…</a> ★ 5</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Alfredtakene09"><img src="https://avatars.githubusercontent.com/u/184862113?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Alfredtakene09">Alfredtakene09</a></b> | **46** | 21.3% |  | <sub>Tchad</sub> |
 | 5 | <a href="https://github.com/Mbaigo"><img src="https://avatars.githubusercontent.com/u/16645019?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Mbaigo">Mbaigo</a></b><br><sub>Evrard</sub> | **10** | 12.7% | <a href="https://github.com/Mbaigo/Mbaigo">Mbaigo</a><br><sub>★ 1</sub> | THTC<br><sub>N'Djamena</sub> |

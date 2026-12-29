@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/baudoliver7"><img src="https://avatars.githubusercontent.com/u/7813046?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/baudoliver7">baudoliver7</a></b><br><sub>Olivier&nbsp;Baudouin&nbsp;OURA</sub><br><br><b>17,356</b><br><sub>contributions</sub><br><br><sub>&#64;endeavourmining &#64;artip… · Abidjan</sub><br><sub><a href="https://github.com/baudoliver7/lightweight-db">lightweight-db</a> ★ 7</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/agazinakou"><img src="https://avatars.githubusercontent.com/u/22053891?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/agazinakou">agazinakou</a></b><br><sub>Lamine&nbsp;AZINAKOU</sub> | **14,684** | 124 | <a href="https://github.com/agazinakou/AngularPos">AngularPos</a><br><sub>★ 89</sub> | WAZMINE<br><sub>Abidjan</sub> |
 | 5 | <a href="https://github.com/AlMoustapha01"><img src="https://avatars.githubusercontent.com/u/48105863?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AlMoustapha01">AlMoustapha01</a></b><br><sub>Al&nbsp;Moustapha</sub> | **14,474** | 785 | <a href="https://github.com/AlMoustapha01/Spring-boot-security-jwt">Spring-boot-secur…</a><br><sub>★ 1</sub> | Artefact<br><sub>Cocody</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Ultimatu"><img src="https://avatars.githubusercontent.com/u/107377439?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Ultimatu">Ultimatu</a></b><br><sub>Tonde&nbsp;Souleymane</sub> | **2,680** | 91 | <a href="https://github.com/Ultimatu/school_manager">school&#95;manager</a><br><sub>★ 4</sub> |  |
 | 52 | <a href="https://github.com/Evilafo"><img src="https://avatars.githubusercontent.com/u/36644643?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Evilafo">Evilafo</a></b><br><sub>Evilafo&nbsp;Emmanuel</sub> | **2,672** | 48 | <a href="https://github.com/Evilafo/avikam1-llm">avikam1-llm</a><br><sub>★ 1</sub> | Evilafo System<br><sub>Côte d'Ivoire</sub> |

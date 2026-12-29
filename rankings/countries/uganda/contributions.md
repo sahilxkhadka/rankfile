@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Baalmart"><img src="https://avatars.githubusercontent.com/u/1590213?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Baalmart">Baalmart</a></b><br><sub>Martin&nbsp;Bbaale</sub><br><br><b>4,332</b><br><sub>public contributions</sub><br><br><sub>Kampala</sub><br><sub><a href="https://github.com/Baalmart/ember_express">ember&#95;express</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/MUKE-coder"><img src="https://avatars.githubusercontent.com/u/64189841?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MUKE-coder">MUKE-coder</a></b><br><sub>MUKE&nbsp;JOHNBAPTIST</sub> | **4,157** | 7,998 | <a href="https://github.com/MUKE-coder/grit">grit</a><br><sub>★ 174</sub> | Deisishub Technologies |
 | 5 | <a href="https://github.com/PerezChris99"><img src="https://avatars.githubusercontent.com/u/48088622?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/PerezChris99">PerezChris99</a></b><br><sub>Perez&nbsp;Chris</sub> | **3,804** | 17,911 | <a href="https://github.com/PerezChris99/Kats-Property-Management">Kats-Property-Man…</a><br><sub>★ 2</sub> | KC<br><sub>Kampala</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/as1ndu"><img src="https://avatars.githubusercontent.com/u/4271996?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/as1ndu">as1ndu</a></b><br><sub>Asindu</sub> | **356** | 361 | <a href="https://github.com/as1ndu/minsc-vscode-extension">minsc-vscode-exte…</a><br><sub>★ 1</sub> | <a href="https://github.com/CassandraTechnology">CassandraTechnology</a><br><sub>Kampala</sub> |
 | 52 | <a href="https://github.com/AshabaJasper"><img src="https://avatars.githubusercontent.com/u/106011252?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AshabaJasper">AshabaJasper</a></b><br><sub>Ashaba&nbsp;Jasper</sub> | **355** | 2,145 | <a href="https://github.com/AshabaJasper/30_Days_Of_Python">30&#95;Days&#95;Of&#95;Python</a><br><sub>★ 3</sub> | <a href="https://github.com/Learnnovate-Africa">Learnnovate-Africa</a> |

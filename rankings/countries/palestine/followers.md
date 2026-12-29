@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/LaithGhnemat12302"><img src="https://avatars.githubusercontent.com/u/134155389?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/LaithGhnemat12302">LaithGhnemat12302</a></b><br><sub>Laith&nbsp;Ghnemat</sub><br><br><b>505</b><br><sub>followers</sub><br><br><sub>Student at BZU</sub><br><sub><a href="https://github.com/LaithGhnemat12302/Machine_Learning_Project_1">Machine&#95;Learning&#95;…</a> ★ 4</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/msafadi"><img src="https://avatars.githubusercontent.com/u/301707?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/msafadi">msafadi</a></b><br><sub>Mohammed&nbsp;Safadi</sub> | **494** | 347 | <a href="https://github.com/msafadi/laravel-eloquent-join-with">laravel-eloquent-…</a><br><sub>★ 165</sub> | <sub>Gaza</sub> |
 | 5 | <a href="https://github.com/malak-sisar"><img src="https://avatars.githubusercontent.com/u/213843759?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/malak-sisar">malak-sisar</a></b><br><sub>malak&nbsp;abu&nbsp;al&nbsp;roos&nbsp;🇵🇸</sub> | **440** | 171 | <a href="https://github.com/malak-sisar/malak-sisar">malak-sisar</a><br><sub>★ 6</sub> | University engineering…<br><sub>Gaza</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/baitcenter"><img src="https://avatars.githubusercontent.com/u/48670895?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/baitcenter">baitcenter</a></b><br><sub>Basel&nbsp;Ajarmeh</sub> | **88** | 62 |  | Baay |
 | 52 | <a href="https://github.com/AyaAbukharma"><img src="https://avatars.githubusercontent.com/u/176384238?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AyaAbukharma">AyaAbukharma</a></b><br><sub>Aya&nbsp;AbuKharma&nbsp;🔥</sub> | **86** | 146 |  |  |

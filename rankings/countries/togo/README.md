@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/omarfarouk228"><img src="https://avatars.githubusercontent.com/u/35071109?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/omarfarouk228">omarfarouk228</a></b><br><sub>Omar&nbsp;farouk&nbsp;KOUGBADA</sub><br><br><b>742</b><br><sub>points</sub><br><br><sub>KOF CORPORATION</sub><br><sub><a href="https://github.com/omarfarouk228/togolm">togolm</a> ★ 41</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Georginio-prod"><img src="https://avatars.githubusercontent.com/u/132018437?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Georginio-prod">Georginio-prod</a></b><br><sub>Georginio</sub> | **731** | 3,395 | <a href="https://github.com/Georginio-prod/PrgtDistribu-">PrgtDistribu-</a><br><sub>★ 1</sub> |  |
 | 5 | <a href="https://github.com/gausoft"><img src="https://avatars.githubusercontent.com/u/26385667?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/gausoft">gausoft</a></b><br><sub>Gauthier&nbsp;Eholoum</sub> | **725** | 696 | <a href="https://github.com/gausoft/flutter-mvc-s-riverpod-example">flutter-mvc-s-riv…</a><br><sub>★ 23</sub> | Remote<br><sub>Lomé</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Spawin"><img src="https://avatars.githubusercontent.com/u/13841203?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Spawin">Spawin</a></b><br><sub>DIFEZI&nbsp;T.&nbsp;Chissou</sub> | **427** | 194 |  |  |
 | 52 | <a href="https://github.com/KronosCodeur"><img src="https://avatars.githubusercontent.com/u/100278019?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/KronosCodeur">KronosCodeur</a></b> | **422** | 146 | <a href="https://github.com/KronosCodeur/news_pilot">news&#95;pilot</a><br><sub>★ 7</sub> | <a href="https://github.com/Dracarys-Tech">Dracarys-Tech</a><br><sub>Lomé</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/afrocodeur"><img src="https://avatars.githubusercontent.com/u/23621603?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/afrocodeur">afrocodeur</a></b><br><sub>DIARRA&nbsp;Mamadou</sub> | **285** | 89 | <a href="https://github.com/afrocodeur/native-document">native-document</a><br><sub>★ 16</sub> | <a href="https://github.com/miridoo-sarl">miridoo-sarl</a> |
 | 102 | <a href="https://github.com/dieudonne06"><img src="https://avatars.githubusercontent.com/u/210014022?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dieudonne06">dieudonne06</a></b><br><sub>AKPASSOU&nbsp;dieudonne</sub> | **281** | 153 | <a href="https://github.com/dieudonne06/application-de-quiz">application-de-qu…</a><br><sub>★ 2</sub> |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="121" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="295" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>23%</sub> | 56 | <a href="https://github.com/henocn"><img align="center" src="https://avatars.githubusercontent.com/u/147044619?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/henocn">henocn</a> | <a href="https://github.com/GYFX35"><img align="center" src="https://avatars.githubusercontent.com/u/134739293?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/GYFX35">GYFX35</a> | <a href="https://github.com/johnOfGod33"><img align="center" src="https://avatars.githubusercontent.com/u/141136058?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/johnOfGod33">johnOfGod33</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>20%</sub> | 49 | <a href="https://github.com/JOJO165556"><img align="center" src="https://avatars.githubusercontent.com/u/190205817?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/JOJO165556">JOJO165556</a> | <a href="https://github.com/toutpuissantged"><img align="center" src="https://avatars.githubusercontent.com/u/58160473?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/toutpuissantged">toutpuissantged</a> | <a href="https://github.com/KodjoTouglo"><img align="center" src="https://avatars.githubusercontent.com/u/59979604?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/KodjoTouglo">KodjoTouglo</a> |
@@ -297,13 +297,13 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="297" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="471" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Lome | 177 | <a href="https://github.com/hermannleboss"><img align="center" src="https://avatars.githubusercontent.com/u/28951070?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hermannleboss">hermannleboss</a> | <a href="https://github.com/horacioskrp"><img align="center" src="https://avatars.githubusercontent.com/u/36052706?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/horacioskrp">horacioskrp</a> | <a href="https://github.com/Georginio-prod"><img align="center" src="https://avatars.githubusercontent.com/u/132018437?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Georginio-prod">Georginio-prod</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="270" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="450" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/iamwinner422"><img align="center" src="https://avatars.githubusercontent.com/u/77149413?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/iamwinner422">iamwinner422</a><br><sub>85 days</sub> | <a href="https://github.com/hi3ris"><img align="center" src="https://avatars.githubusercontent.com/u/49023266?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hi3ris">hi3ris</a><br><sub>74 days</sub> | <a href="https://github.com/jeanclaudesoft"><img align="center" src="https://avatars.githubusercontent.com/u/35502499?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jeanclaudesoft">jeanclaudesoft</a><br><sub>51 days</sub> |
 | **Rising fastest** | <a href="https://github.com/hi3ris"><img align="center" src="https://avatars.githubusercontent.com/u/49023266?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hi3ris">hi3ris</a><br><sub>+502%</sub> | <a href="https://github.com/Godwin-creator"><img align="center" src="https://avatars.githubusercontent.com/u/191675803?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Godwin-creator">Godwin-creator</a><br><sub>+366%</sub> | <a href="https://github.com/iruzen-dono"><img align="center" src="https://avatars.githubusercontent.com/u/187991500?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/iruzen-dono">iruzen-dono</a><br><sub>+284%</sub> |

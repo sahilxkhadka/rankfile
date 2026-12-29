@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/kachaje"><img src="https://avatars.githubusercontent.com/u/215639?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/kachaje">kachaje</a></b><br><sub>Chimwemwe&nbsp;Kachaje</sub><br><br><b>8,863</b><br><sub>contributions</sub><br><br><sub>Lilongwe</sub><br><sub><a href="https://github.com/kachaje/AduinoProjects">AduinoProjects</a> ★ 4</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/CliffordMarley"><img src="https://avatars.githubusercontent.com/u/29399473?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/CliffordMarley">CliffordMarley</a></b><br><sub>Clifford&nbsp;P.&nbsp;Mwale</sub> | **6,475** | 57 | <a href="https://github.com/CliffordMarley/Multi-Merchant-Airtel-Money-Gateway">Multi-Merchant-Ai…</a><br><sub>★ 3</sub> | Maziko Financial Techno…<br><sub>Area 47</sub> |
 | 5 | <a href="https://github.com/Cod3ddy"><img src="https://avatars.githubusercontent.com/u/97362835?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Cod3ddy">Cod3ddy</a></b><br><sub>Edward&nbsp;Chirwa</sub> | **5,873** | 134 | <a href="https://github.com/Cod3ddy/sanja">sanja</a><br><sub>★ 6</sub> | NNDI |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/seanlunar"><img src="https://avatars.githubusercontent.com/u/39422161?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/seanlunar">seanlunar</a></b><br><sub>chimwemwe&nbsp;chawinga</sub> | **1,612** | 21 | <a href="https://github.com/seanlunar/charades">charades</a><br><sub>★ 1</sub> | <sub>Lilongwe</sub> |
 | 52 | <a href="https://github.com/Lacsonii"><img src="https://avatars.githubusercontent.com/u/152815763?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Lacsonii">Lacsonii</a></b><br><sub>Lacson&nbsp;Imran</sub> | **1,569** | 19 | <a href="https://github.com/Lacsonii/ElectricReg">ElectricReg</a><br><sub>★ 1</sub> | <sub>Lilongwe</sub> |

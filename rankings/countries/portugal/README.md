@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/nunomaduro"><img src="https://avatars.githubusercontent.com/u/5457236?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/nunomaduro">nunomaduro</a></b><br><sub>&nbsp;</sub><br><br><b>915</b><br><sub>points</sub><br><br><sub><a href="https://github.com/laravel">laravel</a></sub><br><sub><a href="https://github.com/nunomaduro/phpinsights">phpinsights</a> ★ 5.7k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/pirapira"><img src="https://avatars.githubusercontent.com/u/44281?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/pirapira">pirapira</a></b><br><sub>Yoichi&nbsp;Hirai</sub> | **914** | 89,058 | <a href="https://github.com/pirapira/awesome-ethereum-virtual-machine">awesome-ethereum-…</a><br><sub>★ 851</sub> | Flamingo Ponderado Unip… |
 | 5 | <a href="https://github.com/rubenmarcus"><img src="https://avatars.githubusercontent.com/u/8454267?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rubenmarcus">rubenmarcus</a></b><br><sub>Ruben</sub> | **903** | 9,077 | <a href="https://github.com/rubenmarcus/120-perguntas-frontend">120-perguntas-fro…</a><br><sub>★ 2.1k</sub> | <sub>Lisbon</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/tentone"><img src="https://avatars.githubusercontent.com/u/9158354?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tentone">tentone</a></b><br><sub>José&nbsp;Ferrão</sub> | **737** | 376 | <a href="https://github.com/tentone/nunuStudio">nunuStudio</a><br><sub>★ 2.2k</sub> | <a href="https://github.com/UNO-Digital">UNO-Digital</a> |
 | 52 | <a href="https://github.com/JoseRFJuniorLLMs"><img src="https://avatars.githubusercontent.com/u/488409?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/JoseRFJuniorLLMs">JoseRFJuniorLLMs</a></b><br><sub>Jose&nbsp;RF&nbsp;Junior</sub> | **736** | 4,224 | <a href="https://github.com/JoseRFJuniorLLMs/Google-Associate-Cloud-Engineer-Certification">Google-Associate-…</a><br><sub>★ 68</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/all-an"><img src="https://avatars.githubusercontent.com/u/68200962?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/all-an">all-an</a></b><br><sub>Allan&nbsp;Pereira&nbsp;Abrahão</sub> | **555** | 333 | <a href="https://github.com/all-an/automate-with-python">automate-with-pyt…</a><br><sub>★ 29</sub> | Aubay Portugal<br><sub>Lisbon</sub> |
 | 102 | <a href="https://github.com/TGlide"><img src="https://avatars.githubusercontent.com/u/26071571?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/TGlide">TGlide</a></b><br><sub>Thomas&nbsp;G.&nbsp;Lopes</sub> | **552** | 65 | <a href="https://github.com/TGlide/novel-svelte">novel-svelte</a><br><sub>★ 271</sub> | <a href="https://github.com/attio">attio</a> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="183" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="357" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>19%</sub> | 48 | <a href="https://github.com/nelsonic"><img align="center" src="https://avatars.githubusercontent.com/u/194400?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/nelsonic">nelsonic</a> | <a href="https://github.com/FACorreiaa"><img align="center" src="https://avatars.githubusercontent.com/u/10081850?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/FACorreiaa">FACorreiaa</a> | <a href="https://github.com/hugomrdias"><img align="center" src="https://avatars.githubusercontent.com/u/314190?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hugomrdias">hugomrdias</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>14%</sub> | 35 | <a href="https://github.com/adamchainz"><img align="center" src="https://avatars.githubusercontent.com/u/857609?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/adamchainz">adamchainz</a> | <a href="https://github.com/rcarmo"><img align="center" src="https://avatars.githubusercontent.com/u/392683?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rcarmo">rcarmo</a> | <a href="https://github.com/DiogoRibeiro7"><img align="center" src="https://avatars.githubusercontent.com/u/15965640?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/DiogoRibeiro7">DiogoRibeiro7</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="272" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="446" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Lisbon | 71 | <a href="https://github.com/adamchainz"><img align="center" src="https://avatars.githubusercontent.com/u/857609?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/adamchainz">adamchainz</a> | <a href="https://github.com/Th0rgal"><img align="center" src="https://avatars.githubusercontent.com/u/41830259?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Th0rgal">Th0rgal</a> | <a href="https://github.com/rubenmarcus"><img align="center" src="https://avatars.githubusercontent.com/u/8454267?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rubenmarcus">rubenmarcus</a> |
 | Porto | 36 | <a href="https://github.com/hugomrdias"><img align="center" src="https://avatars.githubusercontent.com/u/314190?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hugomrdias">hugomrdias</a> | <a href="https://github.com/andresilva"><img align="center" src="https://avatars.githubusercontent.com/u/123550?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/andresilva">andresilva</a> | <a href="https://github.com/dannyhw"><img align="center" src="https://avatars.githubusercontent.com/u/3481514?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dannyhw">dannyhw</a> |
@@ -307,7 +307,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="350" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="530" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/daniel3303"><img align="center" src="https://avatars.githubusercontent.com/u/36623265?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/daniel3303">daniel3303</a><br><sub>365+ days</sub> | <a href="https://github.com/rcarmo"><img align="center" src="https://avatars.githubusercontent.com/u/392683?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rcarmo">rcarmo</a><br><sub>365+ days</sub> | <a href="https://github.com/Th0rgal"><img align="center" src="https://avatars.githubusercontent.com/u/41830259?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Th0rgal">Th0rgal</a><br><sub>224 days</sub> |
 | **Rising fastest** | <a href="https://github.com/dfdx047"><img align="center" src="https://avatars.githubusercontent.com/u/58916837?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dfdx047">dfdx047</a><br><sub>+311%</sub> | <a href="https://github.com/FanJups"><img align="center" src="https://avatars.githubusercontent.com/u/25267726?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/FanJups">FanJups</a><br><sub>+261%</sub> | <a href="https://github.com/guithepc"><img align="center" src="https://avatars.githubusercontent.com/u/77997696?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/guithepc">guithepc</a><br><sub>+237%</sub> |

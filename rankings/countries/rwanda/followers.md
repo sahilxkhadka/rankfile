@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/NailTechLtd"><img src="https://avatars.githubusercontent.com/u/117844250?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/NailTechLtd">NailTechLtd</a></b><br><sub>Nail&nbsp;Tech&nbsp;Ltd</sub><br><br><b>1,587</b><br><sub>followers</sub><br><br><sub><a href="https://github.com/NailTechLtd">NailTechLtd</a></sub><br><sub><a href="https://github.com/NailTechLtd/inuma-project">inuma-project</a> ★ 14</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/thepiratehub"><img src="https://avatars.githubusercontent.com/u/166730728?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/thepiratehub">thepiratehub</a></b><br><sub>home&nbsp;of&nbsp;source&nbsp;code</sub> | **1,481** | 164 | <a href="https://github.com/thepiratehub/online-bus-ticket">online-bus-ticket</a><br><sub>★ 25</sub> | <a href="https://github.com/codewithedison">codewithedison</a> |
 | 5 | <a href="https://github.com/habibundayishimiye"><img src="https://avatars.githubusercontent.com/u/108430936?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/habibundayishimiye">habibundayishimiye</a></b><br><sub>SPM&#95;Habibu</sub> | **1,428** | 230 | <a href="https://github.com/habibundayishimiye/Digital_Electronic">Digital&#95;Electronic</a><br><sub>★ 16</sub> | UR |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/jazzybruno"><img src="https://avatars.githubusercontent.com/u/95282931?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jazzybruno">jazzybruno</a></b><br><sub>Jazzy&nbsp;Bruno</sub> | **133** | 560 | <a href="https://github.com/jazzybruno/Spring-Boot-Template">Spring-Boot-Templ…</a><br><sub>★ 20</sub> | <a href="https://github.com/Rwanda_Coding_Academy">Rwanda_Coding_Academy</a><br><sub>Kigali</sub> |
 | 52 | <a href="https://github.com/theodevrwanda"><img src="https://avatars.githubusercontent.com/u/225082050?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/theodevrwanda">theodevrwanda</a></b><br><sub>Theogene&nbsp;Iradukunda</sub> | **132** | 573 | <a href="https://github.com/theodevrwanda/theodevrwanda">theodevrwanda</a><br><sub>★ 5</sub> | Rwanda<br><sub>Kigali</sub> |

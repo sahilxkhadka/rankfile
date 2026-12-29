@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/SynoSoftware"><img src="https://avatars.githubusercontent.com/u/186799761?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/SynoSoftware">SynoSoftware</a></b><br><sub>Mario&nbsp;S.</sub><br><br><b>1,734</b><br><sub>public contributions</sub><br><br><sub>Synapse N.V. · Paramaribo</sub><br><sub><a href="https://github.com/SynoSoftware/TinyTorrent2">TinyTorrent2</a> ★ 5</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/SuriRent"><img src="https://avatars.githubusercontent.com/u/252101088?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SuriRent">SuriRent</a></b><br><sub>SuriRent&nbsp;N.V.</sub> | **1,118** | 0 | <a href="https://github.com/SuriRent/SuriRent_OS">SuriRent&#95;OS</a><br><sub>★ 1</sub> | SuriRent N.V.<br><sub>Paramaribo</sub> |
 | 5 | <a href="https://github.com/giannisanni"><img src="https://avatars.githubusercontent.com/u/115853836?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/giannisanni">giannisanni</a></b><br><sub>Gianni&nbsp;Sanrochman</sub> | **701** | 353 | <a href="https://github.com/giannisanni/pulsar">pulsar</a><br><sub>★ 245</sub> | <sub>Paramaribo</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Jampie04"><img src="https://avatars.githubusercontent.com/u/87407920?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Jampie04">Jampie04</a></b><br><sub>Jamil&nbsp;Nasio</sub> | **8** | 0 |  | Qualogy Caribbean |
 | 52 | <a href="https://github.com/navinp"><img src="https://avatars.githubusercontent.com/u/70539?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/navinp">navinp</a></b> | **7** | 0 |  |  |

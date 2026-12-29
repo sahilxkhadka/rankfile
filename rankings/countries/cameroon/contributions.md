@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/psycho237-prog"><img src="https://avatars.githubusercontent.com/u/200811241?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/psycho237-prog">psycho237-prog</a></b><br><sub>ONANA&nbsp;GREGOIRE&nbsp;LEGRAND</sub><br><br><b>6,563</b><br><sub>public contributions</sub><br><br><sub>XYBERCLAN</sub><br><sub><a href="https://github.com/psycho237-prog/Psychobot">Psychobot</a> ★ 53</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/chojuninengu"><img src="https://avatars.githubusercontent.com/u/180976849?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/chojuninengu">chojuninengu</a></b><br><sub>JU-NINE&nbsp;NGU&nbsp;CHO</sub> | **6,339** | 968 | <a href="https://github.com/chojuninengu/cameroon-developer-network">cameroon-develope…</a><br><sub>★ 8</sub> | Clemios |
 | 5 | <a href="https://github.com/Tomdieu"><img src="https://avatars.githubusercontent.com/u/77198289?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Tomdieu">Tomdieu</a></b><br><sub>ivantom</sub> | **3,274** | 10,514 | <a href="https://github.com/Tomdieu/FigmaToReact">FigmaToReact</a><br><sub>★ 7</sub> | TrixGroup |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/valerymelou"><img src="https://avatars.githubusercontent.com/u/9080102?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/valerymelou">valerymelou</a></b><br><sub>Valery&nbsp;Melou</sub> | **539** | 5,151 | <a href="https://github.com/valerymelou/django-active-link">django-active-link</a><br><sub>★ 69</sub> | Home Office<br><sub>Yaounde</sub> |
 | 52 | <a href="https://github.com/Blair2004"><img src="https://avatars.githubusercontent.com/u/5265663?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Blair2004">Blair2004</a></b><br><sub>Blair&nbsp;Jersyer</sub> | **536** | 1,526 | <a href="https://github.com/Blair2004/NexoPOS">NexoPOS</a><br><sub>★ 1.3k</sub> | NexoPOS Solutions, &#64;Ten… |

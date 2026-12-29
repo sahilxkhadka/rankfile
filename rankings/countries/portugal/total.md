@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/DiogoRibeiro7"><img src="https://avatars.githubusercontent.com/u/15965640?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/DiogoRibeiro7">DiogoRibeiro7</a></b><br><sub>Diogo&nbsp;Ribeiro</sub><br><br><b>52,066</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/DiogoRibeiro7/bmssp">bmssp</a> ★ 26</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/daniel3303"><img src="https://avatars.githubusercontent.com/u/36623265?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/daniel3303">daniel3303</a></b><br><sub>Daniel&nbsp;Oliveira</sub> | **44,349** | 16,364 | <a href="https://github.com/daniel3303/ClaudeCodeStatusLine">ClaudeCodeStatusL…</a><br><sub>★ 625</sub> | OneIQ<br><sub>Lisbon</sub> |
 | 5 | <a href="https://github.com/Correia-jpv"><img src="https://avatars.githubusercontent.com/u/16155781?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Correia-jpv">Correia-jpv</a></b><br><sub>João&nbsp;Correia</sub> | **39,040** | 31,398 | <a href="https://github.com/Correia-jpv/fucking-awesome-flipperzero">fucking-awesome-f…</a><br><sub>★ 421</sub> | valantic LCS<br><sub>Porto</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/JoseRFJuniorLLMs"><img src="https://avatars.githubusercontent.com/u/488409?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/JoseRFJuniorLLMs">JoseRFJuniorLLMs</a></b><br><sub>Jose&nbsp;RF&nbsp;Junior</sub> | **4,224** | 4,224 | <a href="https://github.com/JoseRFJuniorLLMs/Google-Associate-Cloud-Engineer-Certification">Google-Associate-…</a><br><sub>★ 68</sub> |  |
 | 52 | <a href="https://github.com/mxssl"><img src="https://avatars.githubusercontent.com/u/14476356?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mxssl">mxssl</a></b><br><sub>Max</sub> | **4,186** | 428 | <a href="https://github.com/mxssl/sre-interview-prep-guide">sre-interview-pre…</a><br><sub>★ 9.3k</sub> | dRPC |

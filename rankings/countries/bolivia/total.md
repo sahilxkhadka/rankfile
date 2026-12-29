@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/rp4ri"><img src="https://avatars.githubusercontent.com/u/29334900?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/rp4ri">rp4ri</a></b><br><sub>Toborochi</sub><br><br><b>11,695</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/Cyborg7-com">Cyborg7-com</a></sub><br><sub><a href="https://github.com/rp4ri/chatbot-thani">chatbot-thani</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/stanlee321"><img src="https://avatars.githubusercontent.com/u/7696948?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/stanlee321">stanlee321</a></b><br><sub>Stanley&nbsp;Salvatierra</sub> | **10,864** | 228 | <a href="https://github.com/stanlee321/LightFlow-TensorFlow">LightFlow-TensorF…</a><br><sub>★ 18</sub> | deepmicrosystems.com |
 | 5 | <a href="https://github.com/frank-sepulveda"><img src="https://avatars.githubusercontent.com/u/7442695?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/frank-sepulveda">frank-sepulveda</a></b><br><sub>Frank&nbsp;Sepulveda</sub> | **10,000** | 2 | <a href="https://github.com/frank-sepulveda/forum">forum</a><br><sub>★ 68</sub> | <sub>La Paz B.C.S.</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ernestomar"><img src="https://avatars.githubusercontent.com/u/373498?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ernestomar">ernestomar</a></b><br><sub>Ernesto&nbsp;Campohermoso</sub> | **1,493** | 7 | <a href="https://github.com/ernestomar/pg-security">pg-security</a><br><sub>★ 2</sub> | Cirrus IT S.R.L.<br><sub>La Paz</sub> |
 | 52 | <a href="https://github.com/notluquis"><img src="https://avatars.githubusercontent.com/u/51384279?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/notluquis">notluquis</a></b><br><sub>Lucas&nbsp;Pulgar-Escobar</sub> | **1,450** | 1,450 | <a href="https://github.com/notluquis/ASUS-S14-X411-OpenCore">ASUS-S14-X411-Ope…</a><br><sub>★ 4</sub> | Buk<br><sub>San Pedro de la Paz</sub> |

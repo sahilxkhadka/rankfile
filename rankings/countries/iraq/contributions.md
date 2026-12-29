@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/ultradevx"><img src="https://avatars.githubusercontent.com/u/77267002?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/ultradevx">ultradevx</a></b><br><sub>Mohammed&nbsp;Khalid</sub><br><br><b>1,431</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/ultradevx/Modern-OpenGL-Course">Modern-OpenGL-Cou…</a> ★ 21</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/OneAboveAll1964"><img src="https://avatars.githubusercontent.com/u/70846743?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/OneAboveAll1964">OneAboveAll1964</a></b><br><sub>Shko&nbsp;Maghdid&nbsp;Ebrahim</sub> | **1,159** | 6,678 | <a href="https://github.com/OneAboveAll1964/ft-app">ft-app</a><br><sub>★ 34</sub> | Otee.co<br><sub>Erbil</sub> |
 | 5 | <a href="https://github.com/ArinFaraj"><img src="https://avatars.githubusercontent.com/u/13029655?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ArinFaraj">ArinFaraj</a></b><br><sub>Arin&nbsp;Abdulmajeed</sub> | **1,138** | 14,633 | <a href="https://github.com/ArinFaraj/vmap">vmap</a><br><sub>★ 5</sub> | <a href="https://github.com/ditkrg">ditkrg</a><br><sub>Sulaymaniyah</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/alicompiler"><img src="https://avatars.githubusercontent.com/u/10894885?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/alicompiler">alicompiler</a></b><br><sub>Ali&nbsp;Faris</sub> | **117** | 336 | <a href="https://github.com/alicompiler/AutoCrud.NetCore">AutoCrud.NetCore</a><br><sub>★ 25</sub> | Senior Software Develop… |
 | 52 | <a href="https://github.com/smith8h"><img src="https://avatars.githubusercontent.com/u/70884742?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/smith8h">smith8h</a></b><br><sub>Hussein&nbsp;Shakir</sub> | **108** | 552 | <a href="https://github.com/smith8h/SDialogs">SDialogs</a><br><sub>★ 21</sub> | <a href="https://github.com/Dote-Team">Dote-Team</a> |

@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/cmelgarejo"><img src="https://avatars.githubusercontent.com/u/2163649?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/cmelgarejo">cmelgarejo</a></b><br><sub>Christian&nbsp;Melgarejo</sub><br><br><b>14,829</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/LoopContext">LoopContext</a></sub><br><sub><a href="https://github.com/cmelgarejo/go-gql-server">go-gql-server</a> ★ 73</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/mathiasgrimm"><img src="https://avatars.githubusercontent.com/u/450069?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mathiasgrimm">mathiasgrimm</a></b><br><sub>Mathias&nbsp;Grimm</sub> | **14,745** | 1,126 | <a href="https://github.com/mathiasgrimm/laravel-dot-env-gen">laravel-dot-env-g…</a><br><sub>★ 168</sub> | <a href="https://github.com/laravel">laravel</a><br><sub>Asunción</sub> |
 | 5 | <a href="https://github.com/apojomovsky"><img src="https://avatars.githubusercontent.com/u/5348967?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/apojomovsky">apojomovsky</a></b><br><sub>Alexis&nbsp;Pojomovsky</sub> | **12,918** | 9,871 | <a href="https://github.com/apojomovsky/ros2serial">ros2serial</a><br><sub>★ 6</sub> |  |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/reybritez"><img src="https://avatars.githubusercontent.com/u/52966852?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/reybritez">reybritez</a></b><br><sub>Steven&nbsp;Rey</sub> | **1,536** | 1 | <a href="https://github.com/reybritez/PMQ">PMQ</a><br><sub>★ 1</sub> | Club Deportivo De Puert… |
 | 52 | <a href="https://github.com/raczajko"><img src="https://avatars.githubusercontent.com/u/10097117?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/raczajko">raczajko</a></b><br><sub>Raúl&nbsp;Aguiar&nbsp;Czajkowski</sub> | **1,469** | 1,469 | <a href="https://github.com/raczajko/InfraGOVPY">InfraGOVPY</a><br><sub>★ 5</sub> | Secretaría Técnica de P… |

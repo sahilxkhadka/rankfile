@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/RMANOV"><img src="https://avatars.githubusercontent.com/u/96174405?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/RMANOV">RMANOV</a></b><br><sub>Ruslan&nbsp;Manov</sub><br><br><b>20,954</b><br><sub>contributions</sub><br><br><sub>Sofia</sub><br><sub><a href="https://github.com/RMANOV/sqlite-memory-mcp">sqlite-memory-mcp</a> ★ 20</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/hristo2612"><img src="https://avatars.githubusercontent.com/u/18407774?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hristo2612">hristo2612</a></b><br><sub>Hristo&nbsp;Bogoev</sub> | **18,381** | 5,553 | <a href="https://github.com/hristo2612/SQLNoir">SQLNoir</a><br><sub>★ 1.7k</sub> | MoveKit &#38; Pravko<br><sub>Sofia</sub> |
 | 5 | <a href="https://github.com/spantaleev"><img src="https://avatars.githubusercontent.com/u/388669?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/spantaleev">spantaleev</a></b><br><sub>Slavi&nbsp;Pantaleev</sub> | **14,940** | 9,209 | <a href="https://github.com/spantaleev/matrix-docker-ansible-deploy">matrix-docker-ans…</a><br><sub>★ 6.5k</sub> | Devture Ltd<br><sub>Sofia</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/mstoykov"><img src="https://avatars.githubusercontent.com/u/312246?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mstoykov">mstoykov</a></b><br><sub>Mihail&nbsp;Stoykov</sub> | **2,676** | 1,757 | <a href="https://github.com/mstoykov/xk6-counter">xk6-counter</a><br><sub>★ 8</sub> |  |
 | 52 | <a href="https://github.com/wqweto"><img src="https://avatars.githubusercontent.com/u/987963?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/wqweto">wqweto</a></b><br><sub>Vladimir&nbsp;Vissoultchev</sub> | **2,480** | 547 | <a href="https://github.com/wqweto/VbAsyncSocket">VbAsyncSocket</a><br><sub>★ 200</sub> | <a href="https://github.com/Unicontsoft">Unicontsoft</a><br><sub>Sofia</sub> |

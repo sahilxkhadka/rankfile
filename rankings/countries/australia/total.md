@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Hona"><img src="https://avatars.githubusercontent.com/u/10430890?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Hona">Hona</a></b><br><sub>Luke&nbsp;Parker</sub><br><br><b>37,816</b><br><sub>contributions</sub><br><br><sub>Brisbane</sub><br><sub><a href="https://github.com/Hona/opencode-ralph">opencode-ralph</a> ★ 131</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/SimonCropp"><img src="https://avatars.githubusercontent.com/u/122666?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SimonCropp">SimonCropp</a></b><br><sub>Simon&nbsp;Cropp</sub> | **37,008** | 36,725 | <a href="https://github.com/SimonCropp/Delta">Delta</a><br><sub>★ 1.5k</sub> | <sub>Canberra</sub> |
 | 5 | <a href="https://github.com/harlan-zw"><img src="https://avatars.githubusercontent.com/u/5326365?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/harlan-zw">harlan-zw</a></b><br><sub>Harlan&nbsp;Wilton</sub> | **32,402** | 17,045 | <a href="https://github.com/harlan-zw/unlighthouse">unlighthouse</a><br><sub>★ 5k</sub> | Myself |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/huonw"><img src="https://avatars.githubusercontent.com/u/1203825?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/huonw">huonw</a></b><br><sub>Huon&nbsp;Wilson</sub> | **3,747** | 48 | <a href="https://github.com/huonw/travis-cargo">travis-cargo</a><br><sub>★ 173</sub> | <a href="https://github.com/clipboard-app">clipboard-app</a><br><sub>Sydney</sub> |
 | 52 | <a href="https://github.com/SamSaffron"><img src="https://avatars.githubusercontent.com/u/5213?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SamSaffron">SamSaffron</a></b><br><sub>Sam</sub> | **3,708** | 3,708 | <a href="https://github.com/SamSaffron/memory_profiler">memory&#95;profiler</a><br><sub>★ 1.8k</sub> | <a href="https://github.com/discourse">discourse</a><br><sub>Sydney</sub> |

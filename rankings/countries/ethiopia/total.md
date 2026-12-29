@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/vernu"><img src="https://avatars.githubusercontent.com/u/7479824?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/vernu">vernu</a></b><br><sub>&nbsp;</sub><br><br><b>13,396</b><br><sub>contributions</sub><br><br><sub>Addis Ababa</sub><br><sub><a href="https://github.com/vernu/telebirrjs">telebirrjs</a> ★ 30</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/dKibru"><img src="https://avatars.githubusercontent.com/u/32495495?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dKibru">dKibru</a></b><br><sub>Kibru&nbsp;Demeke</sub> | **10,624** | 123 | <a href="https://github.com/dKibru/MakeItAQuoteBot">MakeItAQuoteBot</a><br><sub>★ 5</sub> | <a href="https://github.com/recite-labs">recite-labs</a><br><sub>Addis Ababa</sub> |
 | 5 | <a href="https://github.com/enochCodes"><img src="https://avatars.githubusercontent.com/u/112809816?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/enochCodes">enochCodes</a></b><br><sub>Henok&nbsp;Samson</sub> | **9,000** | 126 | <a href="https://github.com/enochCodes/dustoff">dustoff</a><br><sub>★ 15</sub> | <a href="https://github.com/synheart-ai">synheart-ai</a><br><sub>Addis Ababa</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/yonas44"><img src="https://avatars.githubusercontent.com/u/72081991?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yonas44">yonas44</a></b><br><sub>Yonas&nbsp;Tesfu</sub> | **2,142** | 0 | <a href="https://github.com/yonas44/Artex-conference-website">Artex-conference-…</a><br><sub>★ 7</sub> | Full-stack Developer<br><sub>Addis Ababa</sub> |
 | 52 | <a href="https://github.com/binhussen"><img src="https://avatars.githubusercontent.com/u/52010789?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/binhussen">binhussen</a></b><br><sub>Mohammed&nbsp;Hussen</sub> | **2,111** | 0 | <a href="https://github.com/binhussen/restaurant-food-ordering-and-delivery-app">restaurant-food-o…</a><br><sub>★ 7</sub> | <sub>Addis Ababa</sub> |

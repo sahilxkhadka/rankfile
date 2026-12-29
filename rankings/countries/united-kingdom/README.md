@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/chrisbanes"><img src="https://avatars.githubusercontent.com/u/227486?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/chrisbanes">chrisbanes</a></b><br><sub>Chris&nbsp;Banes</sub><br><br><b>971</b><br><sub>points</sub><br><br><sub>Software Engineer · Bath</sub><br><sub><a href="https://github.com/chrisbanes/Android-PullToRefresh">Android-PullToRef…</a> ★ 8.6k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/lissy93"><img src="https://avatars.githubusercontent.com/u/1862727?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lissy93">lissy93</a></b><br><sub>Alicia&nbsp;Sykes</sub> | **950** | 4,084 | <a href="https://github.com/lissy93/web-check">web-check</a><br><sub>★ 36k</sub> | <sub>London</sub> |
 | 5 | <a href="https://github.com/MikeMcQuaid"><img src="https://avatars.githubusercontent.com/u/125011?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MikeMcQuaid">MikeMcQuaid</a></b><br><sub>Mike&nbsp;McQuaid</sub> | **944** | 16,937 | <a href="https://github.com/MikeMcQuaid/strap">strap</a><br><sub>★ 2.4k</sub> | &#64;Administrate &#64;Homebrew<br><sub>Edinburgh</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/threepointone"><img src="https://avatars.githubusercontent.com/u/18808?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/threepointone">threepointone</a></b><br><sub>Sunil&nbsp;Pai</sub> | **831** | 1,908 | <a href="https://github.com/threepointone/glamor">glamor</a><br><sub>★ 3.7k</sub> | Cloudflare, Inc.<br><sub>Newcastle Upon Tyne</sub> |
 | 52 | <a href="https://github.com/orta"><img src="https://avatars.githubusercontent.com/u/49038?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/orta">orta</a></b><br><sub>Orta&nbsp;Therox</sub> | **829** | 935 | <a href="https://github.com/orta/ARAnalytics">ARAnalytics</a><br><sub>★ 1.8k</sub> | <sub>London</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/serengil"><img src="https://avatars.githubusercontent.com/u/18491038?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/serengil">serengil</a></b><br><sub>Sefik&nbsp;Ilkin&nbsp;Serengil</sub> | **691** | 473 | <a href="https://github.com/serengil/deepface">deepface</a><br><sub>★ 24k</sub> | <a href="https://github.com/Neo4j">Neo4j</a><br><sub>London</sub> |
 | 102 | <a href="https://github.com/Lukasa"><img src="https://avatars.githubusercontent.com/u/1382556?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Lukasa">Lukasa</a></b><br><sub>Cory&nbsp;Benfield</sub> | **687** | 531 | <a href="https://github.com/Lukasa/mkcert">mkcert</a><br><sub>★ 124</sub> | Apple<br><sub>London</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="277" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>24%</sub> | 59 | <a href="https://github.com/rohitg00"><img align="center" src="https://avatars.githubusercontent.com/u/48523873?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rohitg00">rohitg00</a> | <a href="https://github.com/andrew"><img align="center" src="https://avatars.githubusercontent.com/u/1060?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/andrew">andrew</a> | <a href="https://github.com/PaulKinlan"><img align="center" src="https://avatars.githubusercontent.com/u/45510?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/PaulKinlan">PaulKinlan</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>13%</sub> | 33 | <a href="https://github.com/maziyarpanahi"><img align="center" src="https://avatars.githubusercontent.com/u/5762953?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/maziyarpanahi">maziyarpanahi</a> | <a href="https://github.com/adamchainz"><img align="center" src="https://avatars.githubusercontent.com/u/857609?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/adamchainz">adamchainz</a> | <a href="https://github.com/bashtage"><img align="center" src="https://avatars.githubusercontent.com/u/5585221?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/bashtage">bashtage</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="246" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="420" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | London | 143 | <a href="https://github.com/steipete"><img align="center" src="https://avatars.githubusercontent.com/u/58493?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/steipete">steipete</a> | <a href="https://github.com/lissy93"><img align="center" src="https://avatars.githubusercontent.com/u/1862727?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/lissy93">lissy93</a> | <a href="https://github.com/maziyarpanahi"><img align="center" src="https://avatars.githubusercontent.com/u/5762953?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/maziyarpanahi">maziyarpanahi</a> |
 | Edinburgh | 7 | <a href="https://github.com/MikeMcQuaid"><img align="center" src="https://avatars.githubusercontent.com/u/125011?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MikeMcQuaid">MikeMcQuaid</a> | <a href="https://github.com/danielroe"><img align="center" src="https://avatars.githubusercontent.com/u/28706372?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/danielroe">danielroe</a> | <a href="https://github.com/willmcgugan"><img align="center" src="https://avatars.githubusercontent.com/u/554369?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/willmcgugan">willmcgugan</a> |
@@ -308,7 +308,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="348" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="528" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/danielroe"><img align="center" src="https://avatars.githubusercontent.com/u/28706372?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/danielroe">danielroe</a><br><sub>254 days</sub> | <a href="https://github.com/cortinico"><img align="center" src="https://avatars.githubusercontent.com/u/3001957?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/cortinico">cortinico</a><br><sub>219 days</sub> | <a href="https://github.com/NotAFlightRisk"><img align="center" src="https://avatars.githubusercontent.com/u/23277273?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NotAFlightRisk">NotAFlightRisk</a><br><sub>212 days</sub> |
 | **Rising fastest** | <a href="https://github.com/phalt"><img align="center" src="https://avatars.githubusercontent.com/u/490685?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/phalt">phalt</a><br><sub>+285%</sub> | <a href="https://github.com/jasondavies"><img align="center" src="https://avatars.githubusercontent.com/u/31223?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jasondavies">jasondavies</a><br><sub>+245%</sub> | <a href="https://github.com/spite"><img align="center" src="https://avatars.githubusercontent.com/u/731885?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/spite">spite</a><br><sub>+233%</sub> |

@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/thedavidmeister"><img src="https://avatars.githubusercontent.com/u/629710?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/thedavidmeister">thedavidmeister</a></b><br><sub>David&nbsp;Meister</sub><br><br><b>859</b><br><sub>points</sub><br><br><sub>Tbilisi</sub><br><sub><a href="https://github.com/thedavidmeister/cljs-i18n">cljs-i18n</a> ★ 32</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Komzpa"><img src="https://avatars.githubusercontent.com/u/810638?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Komzpa">Komzpa</a></b><br><sub>Darafei&nbsp;Praliaskouski</sub> | **857** | 8,138 | <a href="https://github.com/Komzpa/furry-sansa">furry-sansa</a><br><sub>★ 24</sub> | <sub>Batumi</sub> |
 | 5 | <a href="https://github.com/lexfrei"><img src="https://avatars.githubusercontent.com/u/1366514?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lexfrei">lexfrei</a></b><br><sub>Aleksei&nbsp;Sviridkin</sub> | **854** | 14,587 | <a href="https://github.com/lexfrei/cloudflare-tunnel-gateway-controller">cloudflare-tunnel…</a><br><sub>★ 51</sub> | <a href="https://github.com/aenix-io">aenix-io</a><br><sub>Tbilisi</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/veschin"><img src="https://avatars.githubusercontent.com/u/49994326?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/veschin">veschin</a></b><br><sub>Oleg&nbsp;Veschin</sub> | **646** | 1,297 | <a href="https://github.com/veschin/opencode-agents">opencode-agents</a><br><sub>★ 55</sub> |  |
 | 52 | <a href="https://github.com/bestK1ngArthur"><img src="https://avatars.githubusercontent.com/u/9194359?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bestK1ngArthur">bestK1ngArthur</a></b><br><sub>Artem&nbsp;Belkov</sub> | **643** | 145 | <a href="https://github.com/bestK1ngArthur/nothing-bar">nothing-bar</a><br><sub>★ 87</sub> | <sub>Tbilisi</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Jortsoft"><img src="https://avatars.githubusercontent.com/u/48485731?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Jortsoft">Jortsoft</a></b> | **487** | 76 | <a href="https://github.com/Jortsoft/Catch-Word-js">Catch-Word-js</a><br><sub>★ 14</sub> |  |
 | 102 | <a href="https://github.com/Chkhikvadzeg"><img src="https://avatars.githubusercontent.com/u/103277342?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Chkhikvadzeg">Chkhikvadzeg</a></b><br><sub>Giorgi&nbsp;Chkhikvadze</sub> | **486** | 33 |  | <a href="https://github.com/tetrobyte-studio">tetrobyte-studio</a><br><sub>Tbilisi</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="234" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="408" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>24%</sub> | 58 | <a href="https://github.com/Mamaduka"><img align="center" src="https://avatars.githubusercontent.com/u/240569?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Mamaduka">Mamaduka</a> | <a href="https://github.com/ttodua"><img align="center" src="https://avatars.githubusercontent.com/u/7117978?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ttodua">ttodua</a> | <a href="https://github.com/sepivip"><img align="center" src="https://avatars.githubusercontent.com/u/72915556?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sepivip">sepivip</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>14%</sub> | 34 | <a href="https://github.com/Komzpa"><img align="center" src="https://avatars.githubusercontent.com/u/810638?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Komzpa">Komzpa</a> | <a href="https://github.com/Isalia20"><img align="center" src="https://avatars.githubusercontent.com/u/65120973?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Isalia20">Isalia20</a> | <a href="https://github.com/malbiruk"><img align="center" src="https://avatars.githubusercontent.com/u/23746624?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/malbiruk">malbiruk</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="302" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="476" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Tbilisi | 222 | <a href="https://github.com/jkomyno"><img align="center" src="https://avatars.githubusercontent.com/u/12381818?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jkomyno">jkomyno</a> | <a href="https://github.com/thedavidmeister"><img align="center" src="https://avatars.githubusercontent.com/u/629710?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/thedavidmeister">thedavidmeister</a> | <a href="https://github.com/lexfrei"><img align="center" src="https://avatars.githubusercontent.com/u/1366514?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/lexfrei">lexfrei</a> |
 | Batumi | 18 | <a href="https://github.com/roxblnfk"><img align="center" src="https://avatars.githubusercontent.com/u/4152481?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/roxblnfk">roxblnfk</a> | <a href="https://github.com/Komzpa"><img align="center" src="https://avatars.githubusercontent.com/u/810638?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Komzpa">Komzpa</a> | <a href="https://github.com/DZakh"><img align="center" src="https://avatars.githubusercontent.com/u/49292466?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/DZakh">DZakh</a> |
@@ -306,7 +306,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="346" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="526" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/JEuler"><img align="center" src="https://avatars.githubusercontent.com/u/231950?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/JEuler">JEuler</a><br><sub>365+ days</sub> | <a href="https://github.com/levart"><img align="center" src="https://avatars.githubusercontent.com/u/1885278?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/levart">levart</a><br><sub>243 days</sub> | <a href="https://github.com/krios2146"><img align="center" src="https://avatars.githubusercontent.com/u/91407999?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/krios2146">krios2146</a><br><sub>227 days</sub> |
 | **Rising fastest** | <a href="https://github.com/KostaD02"><img align="center" src="https://avatars.githubusercontent.com/u/68782786?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/KostaD02">KostaD02</a><br><sub>+353%</sub> | <a href="https://github.com/gekh"><img align="center" src="https://avatars.githubusercontent.com/u/2000000?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/gekh">gekh</a><br><sub>+223%</sub> | <a href="https://github.com/ananidze"><img align="center" src="https://avatars.githubusercontent.com/u/81765003?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ananidze">ananidze</a><br><sub>+204%</sub> |

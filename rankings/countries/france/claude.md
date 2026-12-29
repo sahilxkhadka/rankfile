@@ -18,7 +18,7 @@ Public commits in the past year that name Claude as co-author. We check the high
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/gregberge"><img src="https://avatars.githubusercontent.com/u/266302?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/gregberge">gregberge</a></b><br><sub>Greg&nbsp;Bergé</sub><br><br><b>1,958</b><br><sub>commits with Claude</sub><br><br><sub>Argos · Paris</sub><br><sub><a href="https://github.com/gregberge/svgr">svgr</a> ★ 11k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/luongnv89"><img src="https://avatars.githubusercontent.com/u/3288457?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/luongnv89">luongnv89</a></b><br><sub>Luong&nbsp;NGUYEN</sub> | **343** | 2.3% | <a href="https://github.com/luongnv89/claude-howto">claude-howto</a><br><sub>★ 48k</sub> | https&#58;&#47;&#47;montimage.com<br><sub>Paris</sub> |
 | 5 | <a href="https://github.com/moul"><img src="https://avatars.githubusercontent.com/u/94029?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/moul">moul</a></b> | **214** | 5.4% | <a href="https://github.com/moul/assh">assh</a><br><sub>★ 3.2k</sub> | &#64;gnolang, &#64;berty, ... |

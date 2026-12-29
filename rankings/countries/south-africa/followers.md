@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/KabeloM13"><img src="https://avatars.githubusercontent.com/u/227147147?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/KabeloM13">KabeloM13</a></b><br><sub>Kabelo&nbsp;M.</sub><br><br><b>2,558</b><br><sub>followers</sub><br><br><sub>Freelance UX&#47;UI &#38; Front… · Johannesburg</sub><br><sub><a href="https://github.com/KabeloM13/kabeloM13">kabeloM13</a> ★ 28</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/FilledStacks"><img src="https://avatars.githubusercontent.com/u/3592170?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/FilledStacks">FilledStacks</a></b><br><sub>Dane&nbsp;Mackier</sub> | **2,122** | 539 | <a href="https://github.com/FilledStacks/flutter-tutorials">flutter-tutorials</a><br><sub>★ 4.8k</sub> | FilledStacks |
 | 5 | <a href="https://github.com/cazzwastaken"><img src="https://avatars.githubusercontent.com/u/86018767?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/cazzwastaken">cazzwastaken</a></b><br><sub>cazz</sub> | **1,544** | 542 | <a href="https://github.com/cazzwastaken/external-aimbot">external-aimbot</a><br><sub>★ 137</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/karlie-moyo"><img src="https://avatars.githubusercontent.com/u/110098940?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/karlie-moyo">karlie-moyo</a></b><br><sub>Karlie&nbsp;Moyo</sub> | **331** | 117 | <a href="https://github.com/karlie-moyo/low_level_programming">low&#95;level&#95;program…</a><br><sub>★ 9</sub> | Student |
 | 52 | <a href="https://github.com/Nkosinathi-dev1"><img src="https://avatars.githubusercontent.com/u/69791210?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Nkosinathi-dev1">Nkosinathi-dev1</a></b><br><sub>Nkosinathi&nbsp;Ngele</sub> | **330** | 137 | <a href="https://github.com/Nkosinathi-dev1/PrintPrimeNumbers">PrintPrimeNumbers</a><br><sub>★ 1</sub> |  |

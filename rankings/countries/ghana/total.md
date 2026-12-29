@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/davidselorm"><img src="https://avatars.githubusercontent.com/u/225620596?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/davidselorm">davidselorm</a></b><br><sub>David&nbsp;Selorm&nbsp;Walker</sub><br><br><b>50,035</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/davidselorm/telemetry-stream">telemetry-stream</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Joeboy77"><img src="https://avatars.githubusercontent.com/u/136011166?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Joeboy77">Joeboy77</a></b><br><sub>Joseph&nbsp;Acheampong</sub> | **34,177** | 11,870 | <a href="https://github.com/Joeboy77/dynamic-theme-switcher-react-native">dynamic-theme-swi…</a><br><sub>★ 4</sub> | <sub>Accra</sub> |
 | 5 | <a href="https://github.com/noelzappy"><img src="https://avatars.githubusercontent.com/u/38583057?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/noelzappy">noelzappy</a></b><br><sub>Emmanuel&nbsp;Yeboah</sub> | **26,206** | 1,311 | <a href="https://github.com/noelzappy/chatgpt-whatsapp">chatgpt-whatsapp</a><br><sub>★ 97</sub> | noelzappy.dev |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/emonney"><img src="https://avatars.githubusercontent.com/u/12655596?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/emonney">emonney</a></b><br><sub>Ebenezer&nbsp;Monney</sub> | **3,207** | 115 | <a href="https://github.com/emonney/QuickApp">QuickApp</a><br><sub>★ 1.4k</sub> |  |
 | 52 | <a href="https://github.com/Manuel2u"><img src="https://avatars.githubusercontent.com/u/99878100?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Manuel2u">Manuel2u</a></b><br><sub>Emmanuel&nbsp;Dodoo</sub> | **3,169** | 75 | <a href="https://github.com/Manuel2u/whatsapp-chatgpt">whatsapp-chatgpt</a><br><sub>★ 8</sub> | <sub>Accra</sub> |

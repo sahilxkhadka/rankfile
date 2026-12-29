@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/yevhen"><img src="https://avatars.githubusercontent.com/u/107726?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/yevhen">yevhen</a></b><br><sub>Yevhen&nbsp;Bobrov</sub><br><br><b>20,309</b><br><sub>contributions</sub><br><br><sub>YouScan.io · Kiev</sub><br><sub><a href="https://github.com/yevhen/Streamstone">Streamstone</a> ★ 401</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/AndrewDryga"><img src="https://avatars.githubusercontent.com/u/1877644?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AndrewDryga">AndrewDryga</a></b><br><sub>Andrew&nbsp;Dryga</sub> | **19,373** | 16,707 | <a href="https://github.com/AndrewDryga/vagrant-box-osx">vagrant-box-osx</a><br><sub>★ 976</sub> | Hire me&#33; |
 | 5 | <a href="https://github.com/Latand"><img src="https://avatars.githubusercontent.com/u/36363097?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Latand">Latand</a></b><br><sub>Kostiantyn&nbsp;Kriuchkov</sub> | **19,118** | 9,437 | <a href="https://github.com/Latand/tgbot_template_v3">tgbot&#95;template&#95;v3</a><br><sub>★ 171</sub> | Botfather.dev |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/AliievLomach-Maxim"><img src="https://avatars.githubusercontent.com/u/112661196?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AliievLomach-Maxim">AliievLomach-Maxim</a></b><br><sub>Aliiev-Lomach&nbsp;Maxim</sub> | **2,457** | 187 | <a href="https://github.com/AliievLomach-Maxim/React-66">React-66</a><br><sub>★ 32</sub> |  |
 | 52 | <a href="https://github.com/arturovt"><img src="https://avatars.githubusercontent.com/u/7337691?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/arturovt">arturovt</a></b><br><sub>Artur</sub> | **2,426** | 676 | <a href="https://github.com/arturovt/ivy-asynchronous-module">ivy-asynchronous-…</a><br><sub>★ 17</sub> | <a href="https://github.com/asi">asi</a> |

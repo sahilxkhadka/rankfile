@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/auvipy"><img src="https://avatars.githubusercontent.com/u/6212603?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/auvipy">auvipy</a></b><br><sub>Asif&nbsp;Saif&nbsp;Uddin&nbsp;{"Auvi"…</sub><br><br><b>868</b><br><sub>points</sub><br><br><sub>&#64;Celery &#64;PSF &#64;apache</sub><br><sub><a href="https://github.com/auvipy/celery-flower">celery-flower</a> ★ 175</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Mahmud0808"><img src="https://avatars.githubusercontent.com/u/29881338?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Mahmud0808">Mahmud0808</a></b><br><sub>DrDisagree</sub> | **849** | 3,083 | <a href="https://github.com/Mahmud0808/Iconify">Iconify</a><br><sub>★ 3.3k</sub> |  |
 | 5 | <a href="https://github.com/MunifTanjim"><img src="https://avatars.githubusercontent.com/u/8050659?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MunifTanjim">MunifTanjim</a></b><br><sub>Munif&nbsp;Tanjim</sub> | **826** | 2,033 | <a href="https://github.com/MunifTanjim/nui.nvim">nui.nvim</a><br><sub>★ 2.1k</sub> | Staff Software Engineer…<br><sub>Dhaka</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/FahimFBA"><img src="https://avatars.githubusercontent.com/u/64195132?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/FahimFBA">FahimFBA</a></b><br><sub>Md.&nbsp;Fahim&nbsp;Bin&nbsp;Amin</sub> | **614** | 337 | <a href="https://github.com/FahimFBA/RainyRoof_Restaurant_Website">RainyRoof&#95;Restaur…</a><br><sub>★ 73</sub> | <a href="https://github.com/taskcallapp">taskcallapp</a><br><sub>Dhaka</sub> |
 | 52 | <a href="https://github.com/sowmiksudo"><img src="https://avatars.githubusercontent.com/u/69670910?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sowmiksudo">sowmiksudo</a></b><br><sub>Shayer&nbsp;Mahmud&nbsp;Sowmik</sub> | **602** | 329 | <a href="https://github.com/sowmiksudo/GenVirus">GenVirus</a><br><sub>★ 353</sub> | BOT Engineers<br><sub>Dhaka</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/BlazeDashX"><img src="https://avatars.githubusercontent.com/u/192427958?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BlazeDashX">BlazeDashX</a></b><br><sub>Refat&nbsp;Md.&nbsp;Labbi</sub> | **446** | 449 | <a href="https://github.com/BlazeDashX/A-05-Emergency-Hotline">A-05-Emergency-Ho…</a><br><sub>★ 4</sub> | <sub>Dhaka</sub> |
 | 102 | <a href="https://github.com/md-zihad-coder"><img src="https://avatars.githubusercontent.com/u/159674523?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/md-zihad-coder">md-zihad-coder</a></b><br><sub>MD.&nbsp;Zihad&nbsp;Islam</sub> | **445** | 292 | <a href="https://github.com/md-zihad-coder/Palindrome_number.c">Palindrome&#95;number…</a><br><sub>★ 9</sub> | Code Logic AI |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="266" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>30%</sub> | 72 | <a href="https://github.com/md-abu-kayser"><img align="center" src="https://avatars.githubusercontent.com/u/67516307?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/md-abu-kayser">md-abu-kayser</a> | <a href="https://github.com/mhhridoy7907"><img align="center" src="https://avatars.githubusercontent.com/u/230638080?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mhhridoy7907">mhhridoy7907</a> | <a href="https://github.com/arifszn"><img align="center" src="https://avatars.githubusercontent.com/u/45073703?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/arifszn">arifszn</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>18%</sub> | 43 | <a href="https://github.com/NHTanvir"><img align="center" src="https://avatars.githubusercontent.com/u/36070006?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NHTanvir">NHTanvir</a> | <a href="https://github.com/auvipy"><img align="center" src="https://avatars.githubusercontent.com/u/6212603?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/auvipy">auvipy</a> | <a href="https://github.com/M-F-Tushar"><img align="center" src="https://avatars.githubusercontent.com/u/171763969?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/M-F-Tushar">M-F-Tushar</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="220" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="394" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Dhaka | 137 | <a href="https://github.com/NHTanvir"><img align="center" src="https://avatars.githubusercontent.com/u/36070006?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NHTanvir">NHTanvir</a> | <a href="https://github.com/MunifTanjim"><img align="center" src="https://avatars.githubusercontent.com/u/8050659?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MunifTanjim">MunifTanjim</a> | <a href="https://github.com/YeamimHossainSajid"><img align="center" src="https://avatars.githubusercontent.com/u/142750760?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/YeamimHossainSajid">YeamimHossainSajid</a> |
 | Khulna | 7 | <a href="https://github.com/NazmusSayad"><img align="center" src="https://avatars.githubusercontent.com/u/87106526?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NazmusSayad">NazmusSayad</a> | <a href="https://github.com/rakibhassanme"><img align="center" src="https://avatars.githubusercontent.com/u/80609225?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rakibhassanme">rakibhassanme</a> | <a href="https://github.com/masnun"><img align="center" src="https://avatars.githubusercontent.com/u/191543?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/masnun">masnun</a> |
@@ -308,7 +308,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="277" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="457" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/md-abu-kayser"><img align="center" src="https://avatars.githubusercontent.com/u/67516307?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/md-abu-kayser">md-abu-kayser</a><br><sub>365+ days</sub> | <a href="https://github.com/Munna-Scriptz"><img align="center" src="https://avatars.githubusercontent.com/u/214992980?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Munna-Scriptz">Munna-Scriptz</a><br><sub>365+ days</sub> | <a href="https://github.com/arikchakma"><img align="center" src="https://avatars.githubusercontent.com/u/54026804?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/arikchakma">arikchakma</a><br><sub>349 days</sub> |
 | **Rising fastest** | <a href="https://github.com/SahinurDEV"><img align="center" src="https://avatars.githubusercontent.com/u/68515168?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/SahinurDEV">SahinurDEV</a><br><sub>+636%</sub> | <a href="https://github.com/al-imam"><img align="center" src="https://avatars.githubusercontent.com/u/45687883?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/al-imam">al-imam</a><br><sub>+257%</sub> | <a href="https://github.com/KRTirtho"><img align="center" src="https://avatars.githubusercontent.com/u/61944859?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/KRTirtho">KRTirtho</a><br><sub>+248%</sub> |

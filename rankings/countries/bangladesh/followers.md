@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/md-abu-kayser"><img src="https://avatars.githubusercontent.com/u/67516307?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/md-abu-kayser">md-abu-kayser</a></b><br><sub>Md&nbsp;Abu&nbsp;Kayser</sub><br><br><b>8,530</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/md-abu-kayser/javascript-1111-problems">javascript-1111-p…</a> ★ 154</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/learnwithsumit"><img src="https://avatars.githubusercontent.com/u/73503432?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/learnwithsumit">learnwithsumit</a></b><br><sub>Learn&nbsp;with&nbsp;Sumit</sub> | **7,616** | 408 | <a href="https://github.com/learnwithsumit/think-in-a-react-way">think-in-a-react-…</a><br><sub>★ 393</sub> | Learn with Sumit<br><sub>Dhaka</sub> |
 | 5 | <a href="https://github.com/MdShawonForazi"><img src="https://avatars.githubusercontent.com/u/185961339?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MdShawonForazi">MdShawonForazi</a></b><br><sub>𝙈𝙙.&nbsp;𝙎𝙝𝙖𝙬𝙤𝙣&nbsp;𝙁𝙤𝙧𝙖𝙯𝙞</sub> | **7,330** | 212 | <a href="https://github.com/MdShawonForazi/MdShawonForazi">MdShawonForazi</a><br><sub>★ 30</sub> | Creative IT Institute<br><sub>Dhaka</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/CodewithShahriar"><img src="https://avatars.githubusercontent.com/u/121728537?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/CodewithShahriar">CodewithShahriar</a></b><br><sub>Abid&nbsp;Shahriar</sub> | **1,026** | 518 | <a href="https://github.com/CodewithShahriar/Skylet-Bank-Ltd">Skylet-Bank-Ltd</a><br><sub>★ 6</sub> | Web Developer - Dynamic…<br><sub>Sylhet</sub> |
 | 52 | <a href="https://github.com/M-F-Tushar"><img src="https://avatars.githubusercontent.com/u/171763969?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/M-F-Tushar">M-F-Tushar</a></b><br><sub>Mahir&nbsp;Faysal&nbsp;Tusher</sub> | **1,024** | 740 | <a href="https://github.com/M-F-Tushar/Google-Cybersecurity-Professional-Certificate">Google-Cybersecur…</a><br><sub>★ 41</sub> | <sub>Chandpur</sub> |

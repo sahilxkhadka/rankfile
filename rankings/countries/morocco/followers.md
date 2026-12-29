@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/SaadAhla"><img src="https://avatars.githubusercontent.com/u/123980007?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/SaadAhla">SaadAhla</a></b><br><sub>&nbsp;</sub><br><br><b>1,783</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/SaadAhla/FilelessPELoader">FilelessPELoader</a> ★ 1k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/aymanemehdi"><img src="https://avatars.githubusercontent.com/u/119676798?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/aymanemehdi">aymanemehdi</a></b><br><sub>Aymane&nbsp;Mehdi</sub> | **1,627** | 530 | <a href="https://github.com/aymanemehdi/Multi-Tenant-E-Commerce-Platform-Next.js-Stripe-Payload">Multi-Tenant-E-Co…</a><br><sub>★ 5</sub> | <sub>Casablanca</sub> |
 | 5 | <a href="https://github.com/ILyasZobair"><img src="https://avatars.githubusercontent.com/u/136468474?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ILyasZobair">ILyasZobair</a></b><br><sub>ILyas&nbsp;Zobair</sub> | **1,537** | 310 | <a href="https://github.com/ILyasZobair/ILyasZobair">ILyasZobair</a><br><sub>★ 52</sub> | <sub>Tangier</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Rachid-Ait-Rhoudane"><img src="https://avatars.githubusercontent.com/u/93727350?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Rachid-Ait-Rhoudane">Rachid-Ait-Rhoudane</a></b><br><sub>Rachid&nbsp;AIT&nbsp;RHOUDANE</sub> | **375** | 297 | <a href="https://github.com/Rachid-Ait-Rhoudane/Rachid-Ait-Rhoudane">Rachid-Ait-Rhouda…</a><br><sub>★ 5</sub> | <a href="https://github.com/cybernestma">cybernestma</a><br><sub>Tetouan</sub> |
 | 52 | <a href="https://github.com/ABKADRI-AMINE"><img src="https://avatars.githubusercontent.com/u/104569983?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ABKADRI-AMINE">ABKADRI-AMINE</a></b><br><sub>ABKADRI&nbsp;AMINE</sub> | **373** | 110 | <a href="https://github.com/ABKADRI-AMINE/ecommerce-project-springboot-angular">ecommerce-project…</a><br><sub>★ 7</sub> | <a href="https://github.com/ensa-tetouan">ensa-tetouan</a> |

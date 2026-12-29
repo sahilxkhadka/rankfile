@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/ralfbecher"><img src="https://avatars.githubusercontent.com/u/3512714?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/ralfbecher">ralfbecher</a></b><br><sub>Ralfo&nbsp;Becher</sub><br><br><b>850</b><br><sub>points</sub><br><br><sub>Founder, Head of R&#38;D · Veli Lošinj</sub><br><sub><a href="https://github.com/ralfbecher/QlikSense_Extension_Timeline">QlikSense&#95;Extensi…</a> ★ 42</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/AleksandarDev"><img src="https://avatars.githubusercontent.com/u/643171?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AleksandarDev">AleksandarDev</a></b><br><sub>Aleksandar&nbsp;Toplek</sub> | **840** | 15,070 | <a href="https://github.com/AleksandarDev/vscode-sequence-diagrams">vscode-sequence-d…</a><br><sub>★ 49</sub> | https&#58;&#47;&#47;enterwell.net<br><sub>Zagreb</sub> |
 | 5 | <a href="https://github.com/davidabram"><img src="https://avatars.githubusercontent.com/u/7620347?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/davidabram">davidabram</a></b><br><sub>David&nbsp;Abram</sub> | **808** | 3,798 | <a href="https://github.com/davidabram/xml-schema-cheat-sheet">xml-schema-cheat-…</a><br><sub>★ 13</sub> | crocoder.dev |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/karlomikus"><img src="https://avatars.githubusercontent.com/u/469393?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/karlomikus">karlomikus</a></b><br><sub>Karlo&nbsp;Mikus</sub> | **613** | 791 | <a href="https://github.com/karlomikus/bar-assistant">bar-assistant</a><br><sub>★ 1.1k</sub> | Dhimahi<br><sub>Zagreb</sub> |
 | 52 | <a href="https://github.com/AntonioLabinjan"><img src="https://avatars.githubusercontent.com/u/119959820?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AntonioLabinjan">AntonioLabinjan</a></b><br><sub>Antonio&nbsp;Labinjan</sub> | **608** | 700 | <a href="https://github.com/AntonioLabinjan/Statistika_demos">Statistika&#95;demos</a><br><sub>★ 1</sub> | FIPU<br><sub>Pula</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/zstanecic"><img src="https://avatars.githubusercontent.com/u/11149715?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/zstanecic">zstanecic</a></b><br><sub>Zvonimir&nbsp;Stanečić</sub> | **486** | 287 |  | <sub>Zagreb</sub> |
 | 102 | <a href="https://github.com/kost"><img src="https://avatars.githubusercontent.com/u/68575?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kost">kost</a></b> | **485** | 207 | <a href="https://github.com/kost/dvcs-ripper">dvcs-ripper</a><br><sub>★ 1.8k</sub> | Marlink Cyber<br><sub>Zagreb</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="189" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="363" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>17%</sub> | 43 | <a href="https://github.com/ralfbecher"><img align="center" src="https://avatars.githubusercontent.com/u/3512714?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ralfbecher">ralfbecher</a> | <a href="https://github.com/AleksandarDev"><img align="center" src="https://avatars.githubusercontent.com/u/643171?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AleksandarDev">AleksandarDev</a> | <a href="https://github.com/adrians5j"><img align="center" src="https://avatars.githubusercontent.com/u/5121148?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/adrians5j">adrians5j</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>16%</sub> | 40 | <a href="https://github.com/nibzard"><img align="center" src="https://avatars.githubusercontent.com/u/6250945?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/nibzard">nibzard</a> | <a href="https://github.com/vladmandic"><img align="center" src="https://avatars.githubusercontent.com/u/57876960?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/vladmandic">vladmandic</a> | <a href="https://github.com/stamparm"><img align="center" src="https://avatars.githubusercontent.com/u/921555?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/stamparm">stamparm</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="286" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="460" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Zagreb | 111 | <a href="https://github.com/AleksandarDev"><img align="center" src="https://avatars.githubusercontent.com/u/643171?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AleksandarDev">AleksandarDev</a> | <a href="https://github.com/ivicac"><img align="center" src="https://avatars.githubusercontent.com/u/969971?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ivicac">ivicac</a> | <a href="https://github.com/monorkin"><img align="center" src="https://avatars.githubusercontent.com/u/1655218?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/monorkin">monorkin</a> |
 | Osijek | 12 | <a href="https://github.com/flauc"><img align="center" src="https://avatars.githubusercontent.com/u/4489834?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/flauc">flauc</a> | <a href="https://github.com/maliMirkec"><img align="center" src="https://avatars.githubusercontent.com/u/2345786?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/maliMirkec">maliMirkec</a> | <a href="https://github.com/ivanweiler"><img align="center" src="https://avatars.githubusercontent.com/u/568785?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ivanweiler">ivanweiler</a> |
@@ -307,7 +307,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="320" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="500" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/vladmandic"><img align="center" src="https://avatars.githubusercontent.com/u/57876960?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/vladmandic">vladmandic</a><br><sub>365+ days</sub> | <a href="https://github.com/stamparm"><img align="center" src="https://avatars.githubusercontent.com/u/921555?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/stamparm">stamparm</a><br><sub>365+ days</sub> | <a href="https://github.com/ivanmeler"><img align="center" src="https://avatars.githubusercontent.com/u/4472273?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ivanmeler">ivanmeler</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/MatijaNovosel"><img align="center" src="https://avatars.githubusercontent.com/u/36193643?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/MatijaNovosel">MatijaNovosel</a><br><sub>+366%</sub> | <a href="https://github.com/dkorunic"><img align="center" src="https://avatars.githubusercontent.com/u/3041939?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dkorunic">dkorunic</a><br><sub>+306%</sub> | <a href="https://github.com/tomislav"><img align="center" src="https://avatars.githubusercontent.com/u/656?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/tomislav">tomislav</a><br><sub>+277%</sub> |

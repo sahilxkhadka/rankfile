@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/mrousavy"><img src="https://avatars.githubusercontent.com/u/15199031?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mrousavy">mrousavy</a></b><br><sub>Marc&nbsp;Rousavy</sub><br><br><b>914</b><br><sub>points</sub><br><br><sub>CEO at &#64;margelo · Vienna</sub><br><sub><a href="https://github.com/mrousavy/react-native-multithreading">react-native-mult…</a> ★ 1.2k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/mikepenz"><img src="https://avatars.githubusercontent.com/u/1476232?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mikepenz">mikepenz</a></b><br><sub>Mike&nbsp;Penz</sub> | **908** | 3,224 | <a href="https://github.com/mikepenz/MaterialDrawer">MaterialDrawer</a><br><sub>★ 12k</sub> | Mike Penz<br><sub>Linz</sub> |
 | 5 | <a href="https://github.com/martinus"><img src="https://avatars.githubusercontent.com/u/14386?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/martinus">martinus</a></b><br><sub>Martin&nbsp;Leitner-Ankerl</sub> | **901** | 6,506 | <a href="https://github.com/martinus/nanobench">nanobench</a><br><sub>★ 1.8k</sub> | <a href="https://github.com/Dynatrace">Dynatrace</a><br><sub>Altenberg bei Linz</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/regenrek"><img src="https://avatars.githubusercontent.com/u/5182020?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/regenrek">regenrek</a></b><br><sub>Kevin&nbsp;Kern</sub> | **775** | 1,249 | <a href="https://github.com/regenrek/deepwiki-mcp">deepwiki-mcp</a><br><sub>★ 1.4k</sub> |  |
 | 52 | <a href="https://github.com/tupui"><img src="https://avatars.githubusercontent.com/u/23188539?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tupui">tupui</a></b><br><sub>Pamphile&nbsp;Roy</sub> | **773** | 1,825 | <a href="https://github.com/tupui/soroban-versioning">soroban-versioning</a><br><sub>★ 30</sub> | Consulting Manao<br><sub>Graz</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/natterstefan"><img src="https://avatars.githubusercontent.com/u/1043668?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/natterstefan">natterstefan</a></b><br><sub>Stefan&nbsp;Natter</sub> | **628** | 54 | <a href="https://github.com/natterstefan/react-component-library-lerna">react-component-l…</a><br><sub>★ 58</sub> | <a href="https://github.com/silentsolutionsdigital">silentsolutionsdigital</a> |
 | 102 | <a href="https://github.com/franzenzenhofer"><img src="https://avatars.githubusercontent.com/u/323190?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/franzenzenhofer">franzenzenhofer</a></b><br><sub>Franz&nbsp;Enzenhofer</sub> | **627** | 2,206 | <a href="https://github.com/franzenzenhofer/big-arrow-on-the-screen">big-arrow-on-the-…</a><br><sub>★ 901</sub> | http&#58;&#47;&#47;www.fullstackopt…<br><sub>Vienna</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="199" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="373" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>15%</sub> | 36 | <a href="https://github.com/Classic298"><img align="center" src="https://avatars.githubusercontent.com/u/27028174?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Classic298">Classic298</a> | <a href="https://github.com/lazka"><img align="center" src="https://avatars.githubusercontent.com/u/991986?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/lazka">lazka</a> | <a href="https://github.com/clason"><img align="center" src="https://avatars.githubusercontent.com/u/2361214?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/clason">clason</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>13%</sub> | 32 | <a href="https://github.com/michaelbromley"><img align="center" src="https://avatars.githubusercontent.com/u/6275952?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/michaelbromley">michaelbromley</a> | <a href="https://github.com/davidmann4"><img align="center" src="https://avatars.githubusercontent.com/u/1736570?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/davidmann4">davidmann4</a> | <a href="https://github.com/michael"><img align="center" src="https://avatars.githubusercontent.com/u/2931?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/michael">michael</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="326" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="500" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Vienna | 134 | <a href="https://github.com/mrousavy"><img align="center" src="https://avatars.githubusercontent.com/u/15199031?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mrousavy">mrousavy</a> | <a href="https://github.com/TkDodo"><img align="center" src="https://avatars.githubusercontent.com/u/1021430?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/TkDodo">TkDodo</a> | <a href="https://github.com/odrobnik"><img align="center" src="https://avatars.githubusercontent.com/u/333270?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/odrobnik">odrobnik</a> |
 | Linz | 17 | <a href="https://github.com/mikepenz"><img align="center" src="https://avatars.githubusercontent.com/u/1476232?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mikepenz">mikepenz</a> | <a href="https://github.com/martinus"><img align="center" src="https://avatars.githubusercontent.com/u/14386?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/martinus">martinus</a> | <a href="https://github.com/michael"><img align="center" src="https://avatars.githubusercontent.com/u/2931?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/michael">michael</a> |
@@ -307,7 +307,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="315" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="495" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/mitsuhiko"><img align="center" src="https://avatars.githubusercontent.com/u/7396?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mitsuhiko">mitsuhiko</a><br><sub>365+ days</sub> | <a href="https://github.com/norbusan"><img align="center" src="https://avatars.githubusercontent.com/u/1735589?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/norbusan">norbusan</a><br><sub>365+ days</sub> | <a href="https://github.com/ich777"><img align="center" src="https://avatars.githubusercontent.com/u/28066518?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ich777">ich777</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/hannojg"><img align="center" src="https://avatars.githubusercontent.com/u/16821682?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hannojg">hannojg</a><br><sub>+276%</sub> | <a href="https://github.com/9mtm"><img align="center" src="https://avatars.githubusercontent.com/u/45152485?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/9mtm">9mtm</a><br><sub>+230%</sub> | <a href="https://github.com/LukasLechnerDev"><img align="center" src="https://avatars.githubusercontent.com/u/10398034?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/LukasLechnerDev">LukasLechnerDev</a><br><sub>+200%</sub> |

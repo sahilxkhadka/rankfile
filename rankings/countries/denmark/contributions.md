@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/davsclaus"><img src="https://avatars.githubusercontent.com/u/477100?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/davsclaus">davsclaus</a></b><br><sub>Claus&nbsp;Ibsen</sub><br><br><b>15,360</b><br><sub>public contributions</sub><br><br><sub>IBM</sub><br><sub><a href="https://github.com/davsclaus/camel-riders-in-the-cloud">camel-riders-in-t…</a> ★ 23</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/neoneye"><img src="https://avatars.githubusercontent.com/u/147971?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/neoneye">neoneye</a></b><br><sub>Simon&nbsp;Strandgaard</sub> | **13,182** | 0 | <a href="https://github.com/neoneye/SwiftyFORM">SwiftyFORM</a><br><sub>★ 1.1k</sub> |  |
 | 5 | <a href="https://github.com/lemmih"><img src="https://avatars.githubusercontent.com/u/1443107?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lemmih">lemmih</a></b><br><sub>David&nbsp;Himmelstrup</sub> | **11,847** | 69 | <a href="https://github.com/lemmih/lhc">lhc</a><br><sub>★ 201</sub> | <sub>Copenhagen</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ErikEJ"><img src="https://avatars.githubusercontent.com/u/4169187?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ErikEJ">ErikEJ</a></b><br><sub>Erik&nbsp;Ejlskov&nbsp;Jensen</sub> | **1,625** | 7 | <a href="https://github.com/ErikEJ/EFCorePowerTools">EFCorePowerTools</a><br><sub>★ 2.5k</sub> | <a href="https://github.com/context-and-oss">context-and-oss</a> |
 | 52 | <a href="https://github.com/casperstorm"><img src="https://avatars.githubusercontent.com/u/2248455?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/casperstorm">casperstorm</a></b><br><sub>Casper&nbsp;Rogild&nbsp;Storm</sub> | **1,554** | 2,610 | <a href="https://github.com/casperstorm/Bob">Bob</a><br><sub>★ 366</sub> |  |

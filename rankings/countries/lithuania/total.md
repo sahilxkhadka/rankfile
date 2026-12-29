@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Nedomas"><img src="https://avatars.githubusercontent.com/u/1877286?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Nedomas">Nedomas</a></b><br><sub>Domas&nbsp;Bitvinskas</sub><br><br><b>27,256</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/supercorp-ai">supercorp-ai</a></sub><br><sub><a href="https://github.com/Nedomas/databound">databound</a> ★ 447</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/norkunas"><img src="https://avatars.githubusercontent.com/u/2722872?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/norkunas">norkunas</a></b><br><sub>Tomas&nbsp;Norkūnas</sub> | **25,075** | 315 | <a href="https://github.com/norkunas/youtube-dl-php">youtube-dl-php</a><br><sub>★ 506</sub> | <a href="https://github.com/Aciety">Aciety</a><br><sub>Kaunas</sub> |
 | 5 | <a href="https://github.com/MekDrop"><img src="https://avatars.githubusercontent.com/u/342641?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MekDrop">MekDrop</a></b><br><sub>Raimondas&nbsp;Rimkevičius</sub> | **23,229** | 20,807 | <a href="https://github.com/MekDrop/custom-downloader">custom-downloader</a><br><sub>★ 2</sub> | <sub>Vilnius</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/edvinasbartkus"><img src="https://avatars.githubusercontent.com/u/202988?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/edvinasbartkus">edvinasbartkus</a></b><br><sub>Edvinas&nbsp;Bartkus</sub> | **2,739** | 16 | <a href="https://github.com/edvinasbartkus/react-native-detox-github-actions">react-native-deto…</a><br><sub>★ 67</sub> | comfortof.com<br><sub>Vilnius</sub> |
 | 52 | <a href="https://github.com/simonas-notcat"><img src="https://avatars.githubusercontent.com/u/16773277?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/simonas-notcat">simonas-notcat</a></b><br><sub>Simonas&nbsp;Karuzas</sub> | **2,730** | 94 | <a href="https://github.com/simonas-notcat/my-slow-news">my-slow-news</a><br><sub>★ 1</sub> | Intuition<br><sub>Vilnius</sub> |

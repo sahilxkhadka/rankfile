@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/justnardo"><img src="https://avatars.githubusercontent.com/u/32949367?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/justnardo">justnardo</a></b><br><sub>Just&#95;Nardo</sub><br><br><b>499</b><br><sub>points</sub><br><br><sub>First Glance</sub><br><sub><a href="https://github.com/justnardo/design-system-assets">design-system-ass…</a> ★ 3</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/dbraganca"><img src="https://avatars.githubusercontent.com/u/46991155?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dbraganca">dbraganca</a></b> | **488** | 22 | <a href="https://github.com/dbraganca/python-integer-powers">python-integer-po…</a><br><sub>★ 5</sub> |  |
 | 5 | <a href="https://github.com/brandanpratt"><img src="https://avatars.githubusercontent.com/u/64559404?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/brandanpratt">brandanpratt</a></b><br><sub>Brandan&nbsp;Pratt</sub> | **441** | 135 |  | Ministry of Innovation… |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/JarriqTheTechie"><img src="https://avatars.githubusercontent.com/u/36413952?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/JarriqTheTechie">JarriqTheTechie</a></b><br><sub>Jarriq&nbsp;Rolle</sub> | **133** | 3 | <a href="https://github.com/JarriqTheTechie/flask_fs_router">flask&#95;fs&#95;router</a><br><sub>★ 8</sub> | Bayside Tech Group<br><sub>Nassau</sub> |
 | 52 | <a href="https://github.com/LuckyGFans"><img src="https://avatars.githubusercontent.com/u/118645681?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/LuckyGFans">LuckyGFans</a></b><br><sub>luckygf</sub> | **130** | 10 | <a href="https://github.com/LuckyGFans/intro">intro</a><br><sub>★ 2</sub> | luckygfans |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/deepmindstech"><img src="https://avatars.githubusercontent.com/u/35752804?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/deepmindstech">deepmindstech</a></b><br><sub>Deep&nbsp;Minds</sub> | **30** | 0 |  | Deep Minds |
 | 102 | <a href="https://github.com/guachin"><img src="https://avatars.githubusercontent.com/u/11657965?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/guachin">guachin</a></b> | **30** | 0 |  | Guachin Corporation<br><sub>Paradise Island</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="205" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="379" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/html.svg" width="12" height="12" alt="">&nbsp;HTML&nbsp;<sub>16%</sub> | 23 | <a href="https://github.com/jsphpndr"><img align="center" src="https://avatars.githubusercontent.com/u/30876622?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jsphpndr">jsphpndr</a> | <a href="https://github.com/TerryJG"><img align="center" src="https://avatars.githubusercontent.com/u/149449194?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/TerryJG">TerryJG</a> | <a href="https://github.com/caynetic"><img align="center" src="https://avatars.githubusercontent.com/u/230409794?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/caynetic">caynetic</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>16%</sub> | 22 | <a href="https://github.com/dorson755"><img align="center" src="https://avatars.githubusercontent.com/u/68614535?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dorson755">dorson755</a> | <a href="https://github.com/tamarpinder"><img align="center" src="https://avatars.githubusercontent.com/u/116103464?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/tamarpinder">tamarpinder</a> | <a href="https://github.com/Clearwood"><img align="center" src="https://avatars.githubusercontent.com/u/11144110?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Clearwood">Clearwood</a> |
@@ -298,7 +298,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="325" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="505" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/gtsbahamas"><img align="center" src="https://avatars.githubusercontent.com/u/164244816?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/gtsbahamas">gtsbahamas</a><br><sub>36 days</sub> | <a href="https://github.com/evilcore29"><img align="center" src="https://avatars.githubusercontent.com/u/37900445?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/evilcore29">evilcore29</a><br><sub>25 days</sub> | <a href="https://github.com/zoejessica"><img align="center" src="https://avatars.githubusercontent.com/u/3765594?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/zoejessica">zoejessica</a><br><sub>21 days</sub> |
 | **Rising fastest** | <a href="https://github.com/brandanpratt"><img align="center" src="https://avatars.githubusercontent.com/u/64559404?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/brandanpratt">brandanpratt</a><br><sub>+197%</sub> | <a href="https://github.com/KINGH242"><img align="center" src="https://avatars.githubusercontent.com/u/876963?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/KINGH242">KINGH242</a><br><sub>+127%</sub> | <a href="https://github.com/justnardo"><img align="center" src="https://avatars.githubusercontent.com/u/32949367?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/justnardo">justnardo</a><br><sub>+91%</sub> |

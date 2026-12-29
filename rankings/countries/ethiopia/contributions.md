@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/yared2124"><img src="https://avatars.githubusercontent.com/u/219840869?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/yared2124">yared2124</a></b><br><sub>yared&nbsp;aregayehu</sub><br><br><b>2,952</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/yared2124/Nu-Engobgn">Nu-Engobgn</a> ★ 11</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/vernu"><img src="https://avatars.githubusercontent.com/u/7479824?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vernu">vernu</a></b> | **2,946** | 10,450 | <a href="https://github.com/vernu/telebirrjs">telebirrjs</a><br><sub>★ 30</sub> | <sub>Addis Ababa</sub> |
 | 5 | <a href="https://github.com/game-ale"><img src="https://avatars.githubusercontent.com/u/186712687?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/game-ale">game-ale</a></b><br><sub>Gemechu&nbsp;Alemu&nbsp;Bedasa</sub> | **2,573** | 150 | <a href="https://github.com/game-ale/game-ale">game-ale</a><br><sub>★ 7</sub> | Adama Science and Techn… |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/nahomWM"><img src="https://avatars.githubusercontent.com/u/216862887?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/nahomWM">nahomWM</a></b><br><sub>nahom&nbsp;weldemedhin</sub> | **477** | 666 | <a href="https://github.com/nahomWM/Telebirr-credit-calculator">Telebirr-credit-c…</a><br><sub>★ 7</sub> | ICOG-labs |
 | 52 | <a href="https://github.com/yadi09"><img src="https://avatars.githubusercontent.com/u/140100340?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/yadi09">yadi09</a></b><br><sub>Yadamzer&nbsp;Terefe</sub> | **476** | 1,997 | <a href="https://github.com/yadi09/coding-challenge_one">coding-challenge&#95;…</a><br><sub>★ 15</sub> | Ethiopia<br><sub>addis ababa</sub> |

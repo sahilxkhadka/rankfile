@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/shakiliitju"><img src="https://avatars.githubusercontent.com/u/84621547?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/shakiliitju">shakiliitju</a></b><br><sub>Md.&nbsp;Shakil&nbsp;Hossain</sub><br><br><b>1,383</b><br><sub>followers</sub><br><br><sub>IT at Qassim University · Buraydah</sub><br><sub><a href="https://github.com/shakiliitju/Credit-Card-Fraud-Detection-Using-Machine-Learning">Credit-Card-Fraud…</a> ★ 82</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/BotolMehedi"><img src="https://avatars.githubusercontent.com/u/64999484?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BotolMehedi">BotolMehedi</a></b><br><sub>Md.&nbsp;Mehedi&nbsp;Hasan</sub> | **1,325** | 328 | <a href="https://github.com/BotolMehedi/battack">battack</a><br><sub>★ 458</sub> | BabasLab<br><sub>Riyadh</sub> |
 | 5 | <a href="https://github.com/BandarHL"><img src="https://avatars.githubusercontent.com/u/31299470?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BandarHL">BandarHL</a></b><br><sub>Bandar&nbsp;Alruwaili</sub> | **1,317** | 426 | <a href="https://github.com/BandarHL/BHTwitter">BHTwitter</a><br><sub>★ 2.6k</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/usefksa"><img src="https://avatars.githubusercontent.com/u/2154387?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/usefksa">usefksa</a></b><br><sub>Yousef&nbsp;Alrasheedi</sub> | **197** | 457 | <a href="https://github.com/usefksa/engAraDictionaryFrom_ArabEyes">engAraDictionaryF…</a><br><sub>★ 44</sub> | Haraj |
 | 52 | <a href="https://github.com/xsoh"><img src="https://avatars.githubusercontent.com/u/871079?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/xsoh">xsoh</a></b><br><sub>Suhail</sub> | **197** | 219 | <a href="https://github.com/xsoh/moment-hijri">moment-hijri</a><br><sub>★ 231</sub> | <sub>Riyadh</sub> |

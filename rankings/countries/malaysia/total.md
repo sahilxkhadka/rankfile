@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/leoloso"><img src="https://avatars.githubusercontent.com/u/1981996?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/leoloso">leoloso</a></b><br><sub>Leonardo&nbsp;Losoviz</sub><br><br><b>27,607</b><br><sub>contributions</sub><br><br><sub>Gato GraphQL · Kuala Lumpur</sub><br><sub><a href="https://github.com/leoloso/block-metadata">block-metadata</a> ★ 12</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/MuhammadLuqman-99"><img src="https://avatars.githubusercontent.com/u/92778267?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MuhammadLuqman-99">MuhammadLuqman-99</a></b><br><sub>Muhammad&nbsp;Luqman</sub> | **22,259** | 588 | <a href="https://github.com/MuhammadLuqman-99/MuhammadLuqman-99">MuhammadLuqman-99</a><br><sub>★ 3</sub> | <a href="https://github.com/TheRedBricks">TheRedBricks</a> |
 | 5 | <a href="https://github.com/farhan-syah"><img src="https://avatars.githubusercontent.com/u/45132618?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/farhan-syah">farhan-syah</a></b><br><sub>Farhan&nbsp;Syah</sub> | **20,011** | 18,156 | <a href="https://github.com/farhan-syah/myinvois-client">myinvois-client</a><br><sub>★ 52</sub> |  |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/afrieirham"><img src="https://avatars.githubusercontent.com/u/32460534?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/afrieirham">afrieirham</a></b><br><sub>Afrie&nbsp;Irham</sub> | **2,083** | 697 | <a href="https://github.com/afrieirham/wasepje">wasepje</a><br><sub>★ 46</sub> | <a href="https://github.com/CHIPAsia">CHIPAsia</a><br><sub>Kuala Lumpur</sub> |
 | 52 | <a href="https://github.com/hollowaykeanho"><img src="https://avatars.githubusercontent.com/u/7259572?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hollowaykeanho">hollowaykeanho</a></b><br><sub>&#40;Holloway&#41;&nbsp;Chew,&nbsp;Kean&nbsp;Ho</sub> | **2,015** | 2,015 | <a href="https://github.com/hollowaykeanho/Upscaler">Upscaler</a><br><sub>★ 503</sub> | Independent |

@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/fahdi"><img src="https://avatars.githubusercontent.com/u/434134?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/fahdi">fahdi</a></b><br><sub>Fahad&nbsp;Murtaza&nbsp;aka&nbsp;iSupe…</sub><br><br><b>54,599</b><br><sub>contributions</sub><br><br><sub>Toptal · Dubai</sub><br><sub><a href="https://github.com/fahdi/resume-builder-chatgpt">resume-builder-ch…</a> ★ 14</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Mohammed-Abdelhady"><img src="https://avatars.githubusercontent.com/u/25937925?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Mohammed-Abdelhady">Mohammed-Abdelhady</a></b><br><sub>Mohammed&nbsp;Abdelhady</sub> | **49,767** | 4,855 | <a href="https://github.com/Mohammed-Abdelhady/authstack-starter">authstack-starter</a><br><sub>★ 292</sub> | Traininpink<br><sub>Abu Dhabi</sub> |
 | 5 | <a href="https://github.com/hooshyar"><img src="https://avatars.githubusercontent.com/u/1933643?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hooshyar">hooshyar</a></b><br><sub>Hooshyar</sub> | **29,712** | 458 | <a href="https://github.com/hooshyar/Flutter-Wordpress-Client">Flutter-Wordpress…</a><br><sub>★ 195</sub> | Dilacode<br><sub>Erbil</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Viktotovich"><img src="https://avatars.githubusercontent.com/u/148013724?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Viktotovich">Viktotovich</a></b><br><sub>Vladimir&nbsp;Laskin</sub> | **4,092** | 533 | <a href="https://github.com/Viktotovich/uuid-fold-er">uuid-fold-er</a><br><sub>★ 7</sub> | V and Bruno LLC.<br><sub>Dubai</sub> |
 | 52 | <a href="https://github.com/akshatcoder-hash"><img src="https://avatars.githubusercontent.com/u/69577224?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/akshatcoder-hash">akshatcoder-hash</a></b><br><sub>akshat&nbsp;sharma</sub> | **4,088** | 926 | <a href="https://github.com/akshatcoder-hash/soon-migrate">soon-migrate</a><br><sub>★ 10</sub> | <sub>Dubai</sub> |

@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/goran1010"><img src="https://avatars.githubusercontent.com/u/25707370?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/goran1010">goran1010</a></b><br><sub>Goran&nbsp;Jović</sub><br><br><b>2,857</b><br><sub>public contributions</sub><br><br><sub>Banja Luka</sub><br><sub><a href="https://github.com/goran1010/cv-guider">cv-guider</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/AleksaMCode"><img src="https://avatars.githubusercontent.com/u/23129943?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AleksaMCode">AleksaMCode</a></b><br><sub>Aleksa&nbsp;Majkić</sub> | **2,650** | 2,065 | <a href="https://github.com/AleksaMCode/WiFi-password-stealer">WiFi-password-ste…</a><br><sub>★ 612</sub> | <sub>Banja Luka</sub> |
 | 5 | <a href="https://github.com/xiprox"><img src="https://avatars.githubusercontent.com/u/2550945?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/xiprox">xiprox</a></b><br><sub>İhsan&nbsp;Işık</sub> | **2,245** | 2,803 | <a href="https://github.com/xiprox/ErrorView">ErrorView</a><br><sub>★ 558</sub> | <sub>Sarajevo</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Sulejman"><img src="https://avatars.githubusercontent.com/u/3107367?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Sulejman">Sulejman</a></b><br><sub>Sulejman&nbsp;Sarajlija</sub> | **122** | 1,832 | <a href="https://github.com/Sulejman/omarchy-stage">omarchy-stage</a><br><sub>★ 8</sub> | <sub>Sarajevo</sub> |
 | 52 | <a href="https://github.com/penumbra23"><img src="https://avatars.githubusercontent.com/u/27889599?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/penumbra23">penumbra23</a></b><br><sub>Branimir&nbsp;Malesevic</sub> | **120** | 4,521 | <a href="https://github.com/penumbra23/pura">pura</a><br><sub>★ 128</sub> | <sub>Banja Luka</sub> |

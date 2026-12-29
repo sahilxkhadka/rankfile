@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/kbtale"><img src="https://avatars.githubusercontent.com/u/36908755?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/kbtale">kbtale</a></b><br><sub>Carlos&nbsp;Bolívar</sub><br><br><b>5,514</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/kbtale/awesome-venezuela">awesome-venezuela</a> ★ 45</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/danestves"><img src="https://avatars.githubusercontent.com/u/31737273?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/danestves">danestves</a></b><br><sub>Daniel&nbsp;Esteves</sub> | **4,689** | 5,178 | <a href="https://github.com/danestves/remix-auth-auth0">remix-auth-auth0</a><br><sub>★ 131</sub> | <a href="https://github.com/ClickITDev">ClickITDev</a> |
 | 5 | <a href="https://github.com/hrodrig"><img src="https://avatars.githubusercontent.com/u/105245?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hrodrig">hrodrig</a></b><br><sub>Hermes&nbsp;Rodríguez</sub> | **4,679** | 3 | <a href="https://github.com/hrodrig/groot">groot</a><br><sub>★ 23</sub> | <sub>Caracas</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/corderogerardo"><img src="https://avatars.githubusercontent.com/u/8060450?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/corderogerardo">corderogerardo</a></b><br><sub>Gerardo&nbsp;Cordero</sub> | **431** | 93 | <a href="https://github.com/corderogerardo/netflixlocation">netflixlocation</a><br><sub>★ 2</sub> | <a href="https://github.com/NoOfficeLocation">NoOfficeLocation</a> |
 | 52 | <a href="https://github.com/aristides1000"><img src="https://avatars.githubusercontent.com/u/42152103?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/aristides1000">aristides1000</a></b><br><sub>Arístides&nbsp;José&nbsp;Molina&nbsp;P…</sub> | **417** | 0 | <a href="https://github.com/aristides1000/using-bootstrap">using-bootstrap</a><br><sub>★ 8</sub> | Freelance Full-stack De… |

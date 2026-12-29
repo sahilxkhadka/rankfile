@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/NikolasMarkou"><img src="https://avatars.githubusercontent.com/u/1175820?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/NikolasMarkou">NikolasMarkou</a></b><br><sub>Nikolas&nbsp;Markou</sub><br><br><b>10,104</b><br><sub>public contributions</sub><br><br><sub>Electi Consulting</sub><br><sub><a href="https://github.com/NikolasMarkou/iterative-planner">iterative-planner</a> ★ 73</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/AxGord"><img src="https://avatars.githubusercontent.com/u/1049395?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AxGord">AxGord</a></b><br><sub>Alexander&nbsp;Gordeyko</sub> | **6,985** | 228 | <a href="https://github.com/AxGord/Pony">Pony</a><br><sub>★ 102</sub> | <sub>Limassol</sub> |
 | 5 | <a href="https://github.com/VISTALL"><img src="https://avatars.githubusercontent.com/u/542934?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/VISTALL">VISTALL</a></b><br><sub>Valery&nbsp;Semenchuk</sub> | **4,756** | 11 | <a href="https://github.com/VISTALL/visual-studio-project-type-guids">visual-studio-pro…</a><br><sub>★ 17</sub> | <a href="https://github.com/consulo">consulo</a> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/podchasova11"><img src="https://avatars.githubusercontent.com/u/16668925?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/podchasova11">podchasova11</a></b><br><sub>Mila&nbsp;Podchasova</sub> | **455** | 0 | <a href="https://github.com/podchasova11/Testing-theory">Testing-theory</a><br><sub>★ 2</sub> |  |
 | 52 | <a href="https://github.com/thomaswitt"><img src="https://avatars.githubusercontent.com/u/46834?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/thomaswitt">thomaswitt</a></b><br><sub>Thomas&nbsp;Witt</sub> | **437** | 4,999 | <a href="https://github.com/thomaswitt/mcp-agents">mcp-agents</a><br><sub>★ 25</sub> | <a href="https://github.com/vendis-ai">vendis-ai</a> |

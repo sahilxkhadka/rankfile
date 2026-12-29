@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/w0rxbend"><img src="https://avatars.githubusercontent.com/u/8176996?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/w0rxbend">w0rxbend</a></b><br><sub>Oleksandr&nbsp;B.</sub><br><br><b>12,349</b><br><sub>public contributions</sub><br><br><sub>Kyiv</sub><br><sub><a href="https://github.com/w0rxbend/system-bootstrap">system-bootstrap</a> ★ 4</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/atherdon"><img src="https://avatars.githubusercontent.com/u/1469198?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/atherdon">atherdon</a></b><br><sub>Arthur&nbsp;Tkachenko</sub> | **9,712** | 559 | <a href="https://github.com/atherdon/fuck-ecoflow">fuck-ecoflow</a><br><sub>★ 2</sub> | <a href="https://github.com/LLazyEmail">LLazyEmail</a><br><sub>Europe</sub> |
 | 5 | <a href="https://github.com/Latand"><img src="https://avatars.githubusercontent.com/u/36363097?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Latand">Latand</a></b><br><sub>Kostiantyn&nbsp;Kriuchkov</sub> | **9,437** | 9,681 | <a href="https://github.com/Latand/tgbot_template_v3">tgbot&#95;template&#95;v3</a><br><sub>★ 171</sub> | Botfather.dev |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/arturovt"><img src="https://avatars.githubusercontent.com/u/7337691?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/arturovt">arturovt</a></b><br><sub>Artur</sub> | **676** | 1,750 | <a href="https://github.com/arturovt/ivy-asynchronous-module">ivy-asynchronous-…</a><br><sub>★ 17</sub> | <a href="https://github.com/asi">asi</a> |
 | 52 | <a href="https://github.com/slvDev"><img src="https://avatars.githubusercontent.com/u/15254847?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/slvDev">slvDev</a></b><br><sub>Slava&nbsp;S.</sub> | **670** | 4,147 | <a href="https://github.com/slvDev/esp32-ai">esp32-ai</a><br><sub>★ 4.8k</sub> |  |

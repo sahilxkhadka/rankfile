@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/omermaksutii"><img src="https://avatars.githubusercontent.com/u/48365784?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/omermaksutii">omermaksutii</a></b><br><sub>Omer&nbsp;Maksuti</sub><br><br><b>13,112</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/attributy">attributy</a></sub><br><sub><a href="https://github.com/omermaksutii/mnemo">mnemo</a> ★ 41</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/arditbe"><img src="https://avatars.githubusercontent.com/u/88629825?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/arditbe">arditbe</a></b><br><sub>ardit</sub> | **8,335** | 73 | <a href="https://github.com/arditbe/UltronAI">UltronAI</a><br><sub>★ 52</sub> | CTO at Amaro Than Platf… |
 | 5 | <a href="https://github.com/rexhepberlajolli"><img src="https://avatars.githubusercontent.com/u/21314977?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rexhepberlajolli">rexhepberlajolli</a></b><br><sub>Rexhep&nbsp;Berlajolli</sub> | **7,728** | 1 | <a href="https://github.com/rexhepberlajolli/dotfiles">dotfiles</a><br><sub>★ 1</sub> | <sub>Pristina</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/argtonzekaj"><img src="https://avatars.githubusercontent.com/u/67820485?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/argtonzekaj">argtonzekaj</a></b><br><sub>Argton&nbsp;Zekaj</sub> | **1,609** | 0 | <a href="https://github.com/argtonzekaj/eShop">eShop</a><br><sub>★ 2</sub> | <sub>Pristina</sub> |
 | 52 | <a href="https://github.com/diarqelaj"><img src="https://avatars.githubusercontent.com/u/121407196?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/diarqelaj">diarqelaj</a></b><br><sub>Dijar&nbsp;Qelaj</sub> | **1,535** | 33 | <a href="https://github.com/diarqelaj/Portfolio">Portfolio</a><br><sub>★ 1</sub> | <sub>Mitrovice</sub> |

@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Snowy7"><img src="https://avatars.githubusercontent.com/u/97126807?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Snowy7">Snowy7</a></b><br><sub>Snowy</sub><br><br><b>6,849</b><br><sub>public contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/Snowy7/Island-Generator">Island-Generator</a> ★ 4</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/aurangzaib048"><img src="https://avatars.githubusercontent.com/u/44493075?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/aurangzaib048">aurangzaib048</a></b><br><sub>Rana&nbsp;Aurangzaib</sub> | **4,549** | 846 | <a href="https://github.com/aurangzaib048/design-patterns">design-patterns</a><br><sub>★ 4</sub> | <sub>Doha</sub> |
 | 5 | <a href="https://github.com/hussain4real"><img src="https://avatars.githubusercontent.com/u/45605752?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hussain4real">hussain4real</a></b><br><sub>Hussain&nbsp;Aminu</sub> | **3,315** | 6,704 | <a href="https://github.com/hussain4real/publicify">publicify</a><br><sub>★ 2</sub> | Gethouse<br><sub>Doha</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/rasulkhanbayov"><img src="https://avatars.githubusercontent.com/u/67190693?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rasulkhanbayov">rasulkhanbayov</a></b><br><sub>Rasul&nbsp;Khanbayov</sub> | **159** | 0 | <a href="https://github.com/rasulkhanbayov/Database-I">Database-I</a><br><sub>★ 2</sub> | BMW, Ericsson<br><sub>Doha</sub> |
 | 52 | <a href="https://github.com/thm-msror"><img src="https://avatars.githubusercontent.com/u/91428847?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/thm-msror">thm-msror</a></b><br><sub>Tehreem&nbsp;Masroor</sub> | **149** | 0 | <a href="https://github.com/thm-msror/Primer_Codespaces-React-Tutorial">Primer&#95;Codespaces…</a><br><sub>★ 4</sub> | <sub>Al-Rayyan</sub> |

@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/NipunaRanasinghe"><img src="https://avatars.githubusercontent.com/u/29032600?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/NipunaRanasinghe">NipunaRanasinghe</a></b><br><sub>Nipuna&nbsp;Ranasinghe</sub><br><br><b>847</b><br><sub>points</sub><br><br><sub>Choreo Labs &#40;formerly W… · Colombo</sub><br><sub><a href="https://github.com/NipunaRanasinghe/awesome-ai-agents">awesome-ai-agents</a> ★ 74</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/s1n7ax"><img src="https://avatars.githubusercontent.com/u/18459807?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/s1n7ax">s1n7ax</a></b><br><sub>Srinesh&nbsp;Nisala</sub> | **814** | 1,741 | <a href="https://github.com/s1n7ax/nvim-window-picker">nvim-window-picker</a><br><sub>★ 461</sub> | Orli Tech |
 | 5 | <a href="https://github.com/octalpixel"><img src="https://avatars.githubusercontent.com/u/30002284?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/octalpixel">octalpixel</a></b><br><sub>Mithushan&nbsp;Jalangan</sub> | **811** | 5,258 | <a href="https://github.com/octalpixel/gdg-srilanka-26-google-adk-js">gdg-srilanka-26-g…</a><br><sub>★ 26</sub> | Asyncdot |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/dulanachathurma"><img src="https://avatars.githubusercontent.com/u/219115402?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dulanachathurma">dulanachathurma</a></b><br><sub>Dulana&nbsp;Chathurma</sub> | **597** | 2,394 | <a href="https://github.com/dulanachathurma/TravelScope-Website-Project">TravelScope-Websi…</a><br><sub>★ 5</sub> | University of Kelaniya<br><sub>Colombo</sub> |
 | 52 | <a href="https://github.com/MadhushaPrasad"><img src="https://avatars.githubusercontent.com/u/50085447?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MadhushaPrasad">MadhushaPrasad</a></b><br><sub>Madhusha&nbsp;Prasad</sub> | **596** | 379 | <a href="https://github.com/MadhushaPrasad/Diagon-Alley">Diagon-Alley</a><br><sub>★ 30</sub> | <sub>Kalutara</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/sihina3436"><img src="https://avatars.githubusercontent.com/u/140624453?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sihina3436">sihina3436</a></b><br><sub>H.K.Sihina&nbsp;Nimnada</sub> | **485** | 339 | <a href="https://github.com/sihina3436/customer-management-system">customer-manageme…</a><br><sub>★ 2</sub> | University Of Ruhuna |
 | 102 | <a href="https://github.com/charith-codex"><img src="https://avatars.githubusercontent.com/u/131009269?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/charith-codex">charith-codex</a></b><br><sub>Charith&nbsp;Wickramasinghe</sub> | **482** | 124 | <a href="https://github.com/charith-codex/Portfolio_WebSite_02">Portfolio&#95;WebSite…</a><br><sub>★ 4</sub> |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="216" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>29%</sub> | 72 | <a href="https://github.com/AshenWijesingha"><img align="center" src="https://avatars.githubusercontent.com/u/66056859?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AshenWijesingha">AshenWijesingha</a> | <a href="https://github.com/shayanmalinda"><img align="center" src="https://avatars.githubusercontent.com/u/43124765?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/shayanmalinda">shayanmalinda</a> | <a href="https://github.com/kavicastelo"><img align="center" src="https://avatars.githubusercontent.com/u/85213722?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kavicastelo">kavicastelo</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>17%</sub> | 43 | <a href="https://github.com/ravindu644"><img align="center" src="https://avatars.githubusercontent.com/u/126038496?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ravindu644">ravindu644</a> | <a href="https://github.com/shenald-dev"><img align="center" src="https://avatars.githubusercontent.com/u/245350826?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/shenald-dev">shenald-dev</a> | <a href="https://github.com/nuuuwan"><img align="center" src="https://avatars.githubusercontent.com/u/1114457?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/nuuuwan">nuuuwan</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="179" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="353" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Colombo | 78 | <a href="https://github.com/NipunaRanasinghe"><img align="center" src="https://avatars.githubusercontent.com/u/29032600?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NipunaRanasinghe">NipunaRanasinghe</a> | <a href="https://github.com/AshenWijesingha"><img align="center" src="https://avatars.githubusercontent.com/u/66056859?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AshenWijesingha">AshenWijesingha</a> | <a href="https://github.com/arunoda"><img align="center" src="https://avatars.githubusercontent.com/u/50838?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/arunoda">arunoda</a> |
 | Galle | 12 | <a href="https://github.com/shalithadev"><img align="center" src="https://avatars.githubusercontent.com/u/22878500?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/shalithadev">shalithadev</a> | <a href="https://github.com/NimeshPiyumantha"><img align="center" src="https://avatars.githubusercontent.com/u/88945963?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NimeshPiyumantha">NimeshPiyumantha</a> | <a href="https://github.com/DilshanGAM"><img align="center" src="https://avatars.githubusercontent.com/u/93402921?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/DilshanGAM">DilshanGAM</a> |
@@ -305,7 +305,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="211" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="391" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/kavicastelo"><img align="center" src="https://avatars.githubusercontent.com/u/85213722?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kavicastelo">kavicastelo</a><br><sub>365+ days</sub> | <a href="https://github.com/lahiruudayakumara"><img align="center" src="https://avatars.githubusercontent.com/u/79270918?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/lahiruudayakumara">lahiruudayakumara</a><br><sub>365+ days</sub> | <a href="https://github.com/nuuuwan"><img align="center" src="https://avatars.githubusercontent.com/u/1114457?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/nuuuwan">nuuuwan</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/InukaAsith"><img align="center" src="https://avatars.githubusercontent.com/u/70461117?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/InukaAsith">InukaAsith</a><br><sub>+499%</sub> | <a href="https://github.com/Harindulk"><img align="center" src="https://avatars.githubusercontent.com/u/61319844?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Harindulk">Harindulk</a><br><sub>+399%</sub> | <a href="https://github.com/SrilalS"><img align="center" src="https://avatars.githubusercontent.com/u/37685396?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/SrilalS">SrilalS</a><br><sub>+262%</sub> |

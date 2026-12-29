@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Doberto555"><img src="https://avatars.githubusercontent.com/u/235633378?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Doberto555">Doberto555</a></b><br><sub>DOBERTO&nbsp;MRLIT&nbsp;DEV</sub><br><br><b>1,076</b><br><sub>public contributions</sub><br><br><sub>DOBERTO MRLIT TECH</sub><br><sub><a href="https://github.com/Doberto555/QUEEN-VALENTINA-MD">QUEEN-VALENTINA-MD</a> ★ 4</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Natanael-Exe"><img src="https://avatars.githubusercontent.com/u/42002702?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Natanael-Exe">Natanael-Exe</a></b><br><sub>Exe&nbsp;Natanael</sub> | **741** | 0 | <a href="https://github.com/Natanael-Exe/crewaid">crewaid</a><br><sub>★ 1</sub> | Granualr.ai |
 | 5 | <a href="https://github.com/jun101"><img src="https://avatars.githubusercontent.com/u/40891270?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jun101">jun101</a></b><br><sub>Josué&nbsp;Junior&nbsp;Fleuridor</sub> | **472** | 0 | <a href="https://github.com/jun101/Synthetic">Synthetic</a><br><sub>★ 1</sub> | Devora<br><sub>Jacksonville</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/truedawrin"><img src="https://avatars.githubusercontent.com/u/295479190?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/truedawrin">truedawrin</a></b><br><sub>Dawrin</sub> | **40** | 12 | <a href="https://github.com/truedawrin/True-sway-dotfiles">True-sway-dotfiles</a><br><sub>★ 1</sub> |  |
 | 52 | <a href="https://github.com/rkeneith10"><img src="https://avatars.githubusercontent.com/u/44124932?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rkeneith10">rkeneith10</a></b><br><sub>Romain&nbsp;Keneith&nbsp;Salnave</sub> | **39** | 238 |  |  |

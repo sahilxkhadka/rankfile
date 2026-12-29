@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/hadpro24"><img src="https://avatars.githubusercontent.com/u/36333565?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/hadpro24">hadpro24</a></b><br><sub>Harouna&nbsp;Diallo</sub><br><br><b>616</b><br><sub>points</sub><br><br><sub>Software Engineer · Guinée</sub><br><sub><a href="https://github.com/hadpro24/django-forms-fieldset">django-forms-fiel…</a> ★ 12</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/GYOM15"><img src="https://avatars.githubusercontent.com/u/116668599?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/GYOM15">GYOM15</a></b><br><sub>Guy&nbsp;Olivier&nbsp;Millimouno</sub> | **612** | 1,269 | <a href="https://github.com/GYOM15/rag-vector-hybrid-graph">rag-vector-hybrid…</a><br><sub>★ 1</sub> |  |
 | 5 | <a href="https://github.com/DialloYoussef"><img src="https://avatars.githubusercontent.com/u/127842379?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/DialloYoussef">DialloYoussef</a></b><br><sub>Youssouf</sub> | **563** | 268 | <a href="https://github.com/DialloYoussef/Flutter_Wireframe">Flutter&#95;Wireframe</a><br><sub>★ 1</sub> | Freelancer<br><sub>Guinée</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/DialloDBA"><img src="https://avatars.githubusercontent.com/u/101409767?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/DialloDBA">DialloDBA</a></b> | **158** | 64 |  | <sub>Guinée Conakry</sub> |
 | 52 | <a href="https://github.com/nema-tech"><img src="https://avatars.githubusercontent.com/u/208859572?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/nema-tech">nema-tech</a></b><br><sub>Nema-Tech</sub> | **158** | 27 | <a href="https://github.com/nema-tech/jeux">jeux</a><br><sub>★ 1</sub> | NemaTech<br><sub>Conakry</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/m1sylla"><img src="https://avatars.githubusercontent.com/u/23587095?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/m1sylla">m1sylla</a></b><br><sub>Mohamed&nbsp;SYLLA</sub> | **89** | 7 | <a href="https://github.com/m1sylla/skills-introduction-to-github">skills-introducti…</a><br><sub>★ 1</sub> | Freelance<br><sub>Conakry</sub> |
 | 102 | <a href="https://github.com/mandecamara"><img src="https://avatars.githubusercontent.com/u/36416635?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mandecamara">mandecamara</a></b> | **87** | 13 |  | <a href="https://github.com/DadoumaGN">DadoumaGN</a><br><sub>Conakry</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="215" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/html.svg" width="12" height="12" alt="">&nbsp;HTML&nbsp;<sub>20%</sub> | 33 | <a href="https://github.com/Adbrim"><img align="center" src="https://avatars.githubusercontent.com/u/73570648?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Adbrim">Adbrim</a> | <a href="https://github.com/popytech"><img align="center" src="https://avatars.githubusercontent.com/u/76801881?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/popytech">popytech</a> | <a href="https://github.com/AlhsGdev"><img align="center" src="https://avatars.githubusercontent.com/u/168209110?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AlhsGdev">AlhsGdev</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>18%</sub> | 31 | <a href="https://github.com/korbonya"><img align="center" src="https://avatars.githubusercontent.com/u/61054482?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/korbonya">korbonya</a> | <a href="https://github.com/IbrahimaSS"><img align="center" src="https://avatars.githubusercontent.com/u/160127548?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/IbrahimaSS">IbrahimaSS</a> | <a href="https://github.com/TheBlackDude"><img align="center" src="https://avatars.githubusercontent.com/u/16118296?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/TheBlackDude">TheBlackDude</a> |
@@ -297,13 +297,13 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="282" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="456" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Conakry | 250 | <a href="https://github.com/sudomarc"><img align="center" src="https://avatars.githubusercontent.com/u/177128114?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sudomarc">sudomarc</a> | <a href="https://github.com/SouleymaneSy7"><img align="center" src="https://avatars.githubusercontent.com/u/110754587?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/SouleymaneSy7">SouleymaneSy7</a> | <a href="https://github.com/hadpro24"><img align="center" src="https://avatars.githubusercontent.com/u/36333565?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hadpro24">hadpro24</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="274" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="454" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/hadpro24"><img align="center" src="https://avatars.githubusercontent.com/u/36333565?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hadpro24">hadpro24</a><br><sub>49 days</sub> | <a href="https://github.com/Morymirco"><img align="center" src="https://avatars.githubusercontent.com/u/141506529?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Morymirco">Morymirco</a><br><sub>9 days</sub> | <a href="https://github.com/koulibalyamadou10"><img align="center" src="https://avatars.githubusercontent.com/u/175713981?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/koulibalyamadou10">koulibalyamadou10</a><br><sub>8 days</sub> |
 | **Rising fastest** | <a href="https://github.com/Cecedjibrilpricemou"><img align="center" src="https://avatars.githubusercontent.com/u/133204841?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Cecedjibrilpricemou">Cecedjibrilpricemou</a><br><sub>+404%</sub> | <a href="https://github.com/sudomarc"><img align="center" src="https://avatars.githubusercontent.com/u/177128114?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sudomarc">sudomarc</a><br><sub>+75%</sub> | <a href="https://github.com/hadpro24"><img align="center" src="https://avatars.githubusercontent.com/u/36333565?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hadpro24">hadpro24</a><br><sub>+30%</sub> |

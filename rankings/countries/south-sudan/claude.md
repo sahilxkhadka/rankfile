@@ -18,7 +18,7 @@ Public commits in the past year that name Claude as co-author. We check the high
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/kembe699"><img src="https://avatars.githubusercontent.com/u/99461838?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/kembe699">kembe699</a></b><br><sub>Levi&nbsp;Mark&nbsp;Kembe</sub><br><br><b>147</b><br><sub>commits with Claude</sub><br><br><sub>Nile Hive Concept · Juba</sub><br><sub>&nbsp;</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/joseph-akaro"><img src="https://avatars.githubusercontent.com/u/207745250?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/joseph-akaro">joseph-akaro</a></b><br><sub>Joseph&nbsp;Akaro</sub> | **61** | 21.3% | <a href="https://github.com/joseph-akaro/hopelens">hopelens</a><br><sub>★ 1</sub> | Turning Point Innovatio…<br><sub>Juba</sub> |
 | 5 | <a href="https://github.com/Konson22"><img src="https://avatars.githubusercontent.com/u/76453981?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Konson22">Konson22</a></b><br><sub>Kon&nbsp;Akech</sub> | **35** | 22.2% | <a href="https://github.com/Konson22/asaas-web">asaas-web</a><br><sub>★ 1</sub> | Miles global Link |

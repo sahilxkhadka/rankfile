@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Y4NN777"><img src="https://avatars.githubusercontent.com/u/171065166?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Y4NN777">Y4NN777</a></b><br><sub>Ragnang-Newende&nbsp;Yanis&nbsp;A…</sub><br><br><b>698</b><br><sub>points</sub><br><br><sub><a href="https://github.com/Y7-Labs">Y7-Labs</a></sub><br><sub><a href="https://github.com/Y4NN777/7codagents-orch">7codagents-orch</a> ★ 4</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/mibienpanjoe"><img src="https://avatars.githubusercontent.com/u/221641553?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mibienpanjoe">mibienpanjoe</a></b><br><sub>PARE&nbsp;Mibienpan&nbsp;Joseph</sub> | **678** | 1,721 | <a href="https://github.com/mibienpanjoe/majesty-stack">majesty-stack</a><br><sub>★ 2</sub> |  |
 | 5 | <a href="https://github.com/tky0065"><img src="https://avatars.githubusercontent.com/u/90393229?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tky0065">tky0065</a></b><br><sub>Enokdev</sub> | **666** | 2,617 | <a href="https://github.com/tky0065/springdocs-mcp">springdocs-mcp</a><br><sub>★ 23</sub> | Enokdev |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Moussier24"><img src="https://avatars.githubusercontent.com/u/58186130?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Moussier24">Moussier24</a></b><br><sub>Moussier&nbsp;Cissé</sub> | **349** | 4 |  | Le Kimbi Créatif |
 | 52 | <a href="https://github.com/christelle-dehoumon"><img src="https://avatars.githubusercontent.com/u/210102332?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/christelle-dehoumon">christelle-dehoumon</a></b><br><sub>Christelle&nbsp;DEHOUMON</sub> | **337** | 178 | <a href="https://github.com/christelle-dehoumon/CropCore-Dashboard-Mockup">CropCore-Dashboar…</a><br><sub>★ 1</sub> | <sub>Ouagadougou</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Donald179"><img src="https://avatars.githubusercontent.com/u/203954864?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Donald179">Donald179</a></b> | **209** | 131 | <a href="https://github.com/Donald179/Le-D-lice-Africain">Le-D-lice-Africain</a><br><sub>★ 1</sub> | lamiendonald-entreprise |
 | 102 | <a href="https://github.com/Salowe1"><img src="https://avatars.githubusercontent.com/u/95149239?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Salowe1">Salowe1</a></b><br><sub>Salowe&nbsp;Cedric&nbsp;Martinien…</sub> | **209** | 182 | <a href="https://github.com/Salowe1/fitness-app">fitness-app</a><br><sub>★ 3</sub> | DIGIWORLD<br><sub>Ouagadougou</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="150" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="324" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>21%</sub> | 50 | <a href="https://github.com/spwoodcock"><img align="center" src="https://avatars.githubusercontent.com/u/78538841?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/spwoodcock">spwoodcock</a> | <a href="https://github.com/traoreera"><img align="center" src="https://avatars.githubusercontent.com/u/68350805?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/traoreera">traoreera</a> | <a href="https://github.com/mibienpanjoe"><img align="center" src="https://avatars.githubusercontent.com/u/221641553?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mibienpanjoe">mibienpanjoe</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>14%</sub> | 32 | <a href="https://github.com/ao627515"><img align="center" src="https://avatars.githubusercontent.com/u/104501708?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ao627515">ao627515</a> | <a href="https://github.com/Will-create"><img align="center" src="https://avatars.githubusercontent.com/u/58294883?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Will-create">Will-create</a> | <a href="https://github.com/Zangafigue"><img align="center" src="https://avatars.githubusercontent.com/u/205786929?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Zangafigue">Zangafigue</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="221" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="395" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Ouagadougou | 134 | <a href="https://github.com/spwoodcock"><img align="center" src="https://avatars.githubusercontent.com/u/78538841?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/spwoodcock">spwoodcock</a> | <a href="https://github.com/faso-dev"><img align="center" src="https://avatars.githubusercontent.com/u/40303326?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/faso-dev">faso-dev</a> | <a href="https://github.com/serge-eric-kalaga"><img align="center" src="https://avatars.githubusercontent.com/u/73985179?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/serge-eric-kalaga">serge-eric-kalaga</a> |
 | Bobo-Dioulasso | 12 | <a href="https://github.com/nanaelie"><img align="center" src="https://avatars.githubusercontent.com/u/91574567?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/nanaelie">nanaelie</a> | <a href="https://github.com/KABORE-DEV"><img align="center" src="https://avatars.githubusercontent.com/u/125933389?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/KABORE-DEV">KABORE-DEV</a> | <a href="https://github.com/SergeAlain96"><img align="center" src="https://avatars.githubusercontent.com/u/146440120?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/SergeAlain96">SergeAlain96</a> |
@@ -305,7 +305,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="221" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="401" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/kulturman"><img align="center" src="https://avatars.githubusercontent.com/u/11850979?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kulturman">kulturman</a><br><sub>365+ days</sub> | <a href="https://github.com/adama-traore-github"><img align="center" src="https://avatars.githubusercontent.com/u/172387030?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/adama-traore-github">adama-traore-github</a><br><sub>15 days</sub> | <a href="https://github.com/Masterchief-07"><img align="center" src="https://avatars.githubusercontent.com/u/58861755?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Masterchief-07">Masterchief-07</a><br><sub>15 days</sub> |
 | **Rising fastest** | <a href="https://github.com/CSampebgo333"><img align="center" src="https://avatars.githubusercontent.com/u/125475124?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/CSampebgo333">CSampebgo333</a><br><sub>+356%</sub> | <a href="https://github.com/adama-traore-github"><img align="center" src="https://avatars.githubusercontent.com/u/172387030?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/adama-traore-github">adama-traore-github</a><br><sub>+163%</sub> | <a href="https://github.com/SABF226"><img align="center" src="https://avatars.githubusercontent.com/u/208259631?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/SABF226">SABF226</a><br><sub>+128%</sub> |

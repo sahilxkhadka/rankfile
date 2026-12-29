@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/iamngoni"><img src="https://avatars.githubusercontent.com/u/38191932?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/iamngoni">iamngoni</a></b><br><sub>Ngonidzashe&nbsp;Mangudya</sub><br><br><b>12,185</b><br><sub>contributions</sub><br><br><sub>Codecraft Solutions · Harare</sub><br><sub><a href="https://github.com/iamngoni/gitwhisper">gitwhisper</a> ★ 29</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/codewithkin"><img src="https://avatars.githubusercontent.com/u/125105023?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/codewithkin">codewithkin</a></b><br><sub>Kin&nbsp;Leon&nbsp;Zinzombe</sub> | **9,654** | 9,654 | <a href="https://github.com/codewithkin/myportfolio">myportfolio</a><br><sub>★ 3</sub> | GroundUpMVP<br><sub>Mutare</sub> |
 | 5 | <a href="https://github.com/johnmugabe"><img src="https://avatars.githubusercontent.com/u/20114282?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/johnmugabe">johnmugabe</a></b><br><sub>John&nbsp;Mugabe</sub> | **9,402** | 144 | <a href="https://github.com/johnmugabe/izambezi">izambezi</a><br><sub>★ 2</sub> | <a href="https://github.com/innfuture">innfuture</a> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/kculz"><img src="https://avatars.githubusercontent.com/u/52626263?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kculz">kculz</a></b><br><sub>Kudzai&nbsp;Munyama</sub> | **1,759** | 516 | <a href="https://github.com/kculz/greycodejs">greycodejs</a><br><sub>★ 11</sub> | Payment Facilitator &#40;Pa…<br><sub>Mutare</sub> |
 | 52 | <a href="https://github.com/TadiwanasheZvidzaRodney"><img src="https://avatars.githubusercontent.com/u/124642536?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/TadiwanasheZvidzaRodney">TadiwanasheZvidzaRodney</a></b><br><sub>Tadiwanashe&nbsp;Zvidza</sub> | **1,757** | 437 |  | ZimWorX<br><sub>Harare</sub> |

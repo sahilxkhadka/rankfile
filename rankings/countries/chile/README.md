@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/grisuno"><img src="https://avatars.githubusercontent.com/u/1097185?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/grisuno">grisuno</a></b><br><sub>Grisuno</sub><br><br><b>873</b><br><sub>points</sub><br><br><sub>Esporalibre Cl</sub><br><sub><a href="https://github.com/grisuno/LazyOwn">LazyOwn</a> ★ 315</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Axel-DaMage"><img src="https://avatars.githubusercontent.com/u/178504369?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Axel-DaMage">Axel-DaMage</a></b><br><sub>inop1a</sub> | **856** | 6,175 | <a href="https://github.com/Axel-DaMage/Axel-DaMage">Axel-DaMage</a><br><sub>★ 8</sub> | <a href="https://github.com/RedHatOfficial">RedHatOfficial</a><br><sub>Santiago</sub> |
 | 5 | <a href="https://github.com/lnds"><img src="https://avatars.githubusercontent.com/u/515492?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lnds">lnds</a></b><br><sub>Eduardo&nbsp;Díaz</sub> | **855** | 15,674 | <a href="https://github.com/lnds/kimun">kimun</a><br><sub>★ 30</sub> | <a href="https://github.com/ogu-lang">ogu-lang</a><br><sub>Santiago</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/cris-achiardi"><img src="https://avatars.githubusercontent.com/u/220779572?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/cris-achiardi">cris-achiardi</a></b><br><sub>Cristian&nbsp;Morales</sub> | **656** | 509 | <a href="https://github.com/cris-achiardi/claude-skills">claude-skills</a><br><sub>★ 74</sub> | Southleft |
 | 52 | <a href="https://github.com/sebavidal10"><img src="https://avatars.githubusercontent.com/u/16826204?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sebavidal10">sebavidal10</a></b><br><sub>Sebastián&nbsp;Vidal&nbsp;Aedo</sub> | **656** | 449 | <a href="https://github.com/sebavidal10/neonpulse-frontend">neonpulse-frontend</a><br><sub>★ 7</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/MatiasVME"><img src="https://avatars.githubusercontent.com/u/342117?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MatiasVME">MatiasVME</a></b><br><sub>Matías&nbsp;Muñoz&nbsp;Espinoza</sub> | **511** | 71 | <a href="https://github.com/MatiasVME/QuizNodes">QuizNodes</a><br><sub>★ 10</sub> | <a href="https://github.com/TheVulcoreTeam">TheVulcoreTeam</a> |
 | 102 | <a href="https://github.com/juancri"><img src="https://avatars.githubusercontent.com/u/1131070?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/juancri">juancri</a></b><br><sub>JC&nbsp;Olivares</sub> | **506** | 76 | <a href="https://github.com/juancri/covid19-animation-generator">covid19-animation…</a><br><sub>★ 31</sub> | <sub>Santiago</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="258" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>23%</sub> | 58 | <a href="https://github.com/rodyherrera"><img align="center" src="https://avatars.githubusercontent.com/u/69746956?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rodyherrera">rodyherrera</a> | <a href="https://github.com/gnapse"><img align="center" src="https://avatars.githubusercontent.com/u/15199?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/gnapse">gnapse</a> | <a href="https://github.com/blackjid"><img align="center" src="https://avatars.githubusercontent.com/u/228037?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/blackjid">blackjid</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>19%</sub> | 48 | <a href="https://github.com/montoyamoraga"><img align="center" src="https://avatars.githubusercontent.com/u/3926350?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/montoyamoraga">montoyamoraga</a> | <a href="https://github.com/Blandskron"><img align="center" src="https://avatars.githubusercontent.com/u/93203724?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Blandskron">Blandskron</a> | <a href="https://github.com/NachoOFC"><img align="center" src="https://avatars.githubusercontent.com/u/105531940?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NachoOFC">NachoOFC</a> |
@@ -297,14 +297,14 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="296" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="470" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Santiago | 109 | <a href="https://github.com/maria-rcks"><img align="center" src="https://avatars.githubusercontent.com/u/254055478?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/maria-rcks">maria-rcks</a> | <a href="https://github.com/grisuno"><img align="center" src="https://avatars.githubusercontent.com/u/1097185?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/grisuno">grisuno</a> | <a href="https://github.com/Axel-DaMage"><img align="center" src="https://avatars.githubusercontent.com/u/178504369?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Axel-DaMage">Axel-DaMage</a> |
 | Valparaíso | 5 | <a href="https://github.com/bidah"><img align="center" src="https://avatars.githubusercontent.com/u/1574028?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/bidah">bidah</a> | <a href="https://github.com/rivaquiroga"><img align="center" src="https://avatars.githubusercontent.com/u/31421616?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rivaquiroga">rivaquiroga</a> | <a href="https://github.com/figonzal1"><img align="center" src="https://avatars.githubusercontent.com/u/46515974?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/figonzal1">figonzal1</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="317" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="497" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/NachoOFC"><img align="center" src="https://avatars.githubusercontent.com/u/105531940?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NachoOFC">NachoOFC</a><br><sub>365+ days</sub> | <a href="https://github.com/felipealfonsog"><img align="center" src="https://avatars.githubusercontent.com/u/7793517?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/felipealfonsog">felipealfonsog</a><br><sub>365+ days</sub> | <a href="https://github.com/ppizarror"><img align="center" src="https://avatars.githubusercontent.com/u/12925256?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ppizarror">ppizarror</a><br><sub>99 days</sub> |
 | **Rising fastest** | <a href="https://github.com/jaabell"><img align="center" src="https://avatars.githubusercontent.com/u/5404696?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jaabell">jaabell</a><br><sub>+440%</sub> | <a href="https://github.com/EstebanKiito"><img align="center" src="https://avatars.githubusercontent.com/u/130420779?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/EstebanKiito">EstebanKiito</a><br><sub>+276%</sub> | <a href="https://github.com/DarkGhostHunter"><img align="center" src="https://avatars.githubusercontent.com/u/5141911?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/DarkGhostHunter">DarkGhostHunter</a><br><sub>+274%</sub> |

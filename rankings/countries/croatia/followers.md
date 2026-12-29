@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/stamparm"><img src="https://avatars.githubusercontent.com/u/921555?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/stamparm">stamparm</a></b><br><sub>Miroslav&nbsp;Stampar</sub><br><br><b>2,963</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/stamparm/maltrail">maltrail</a> ★ 8.7k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/sasa1977"><img src="https://avatars.githubusercontent.com/u/202498?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sasa1977">sasa1977</a></b><br><sub>Saša&nbsp;Jurić</sub> | **1,861** | 354 | <a href="https://github.com/sasa1977/elixir-in-action">elixir-in-action</a><br><sub>★ 1k</sub> | Very Big Things<br><sub>Zagreb</sub> |
 | 5 | <a href="https://github.com/vladmandic"><img src="https://avatars.githubusercontent.com/u/57876960?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vladmandic">vladmandic</a></b><br><sub>Vladimir&nbsp;Mandic</sub> | **1,199** | 860 | <a href="https://github.com/vladmandic/sdnext">sdnext</a><br><sub>★ 7.4k</sub> | <sub>Miami</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/robimarko"><img src="https://avatars.githubusercontent.com/u/1360816?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/robimarko">robimarko</a></b><br><sub>Robert&nbsp;Marko</sub> | **167** | 649 | <a href="https://github.com/robimarko/routeros-GPL">routeros-GPL</a><br><sub>★ 99</sub> | <a href="https://github.com/sartura">sartura</a> |
 | 52 | <a href="https://github.com/monorkin"><img src="https://avatars.githubusercontent.com/u/1655218?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/monorkin">monorkin</a></b><br><sub>Stanko&nbsp;Krtalić</sub> | **165** | 787 | <a href="https://github.com/monorkin/kappa">kappa</a><br><sub>★ 73</sub> | <sub>Zagreb</sub> |

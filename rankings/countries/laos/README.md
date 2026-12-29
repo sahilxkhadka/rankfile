@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/huevangxp"><img src="https://avatars.githubusercontent.com/u/58817289?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/huevangxp">huevangxp</a></b><br><sub>Hue&nbsp;Vang</sub><br><br><b>595</b><br><sub>points</sub><br><br><sub>Freelancer</sub><br><sub><a href="https://github.com/huevangxp/huevangxp">huevangxp</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Xaypanya"><img src="https://avatars.githubusercontent.com/u/67275080?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Xaypanya">Xaypanya</a></b><br><sub>Xaypanya&nbsp;Phongsa</sub> | **577** | 56 | <a href="https://github.com/Xaypanya/b1-api-cookbook">b1-api-cookbook</a><br><sub>★ 20</sub> | <a href="https://github.com/sala-daeng">sala-daeng</a><br><sub>Vientiane</sub> |
 | 5 | <a href="https://github.com/iamlex01"><img src="https://avatars.githubusercontent.com/u/159745164?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/iamlex01">iamlex01</a></b><br><sub>Alex&nbsp;Saelao</sub> | **573** | 442 |  | <sub>Vientiane</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Oudomsak5566"><img src="https://avatars.githubusercontent.com/u/24539783?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Oudomsak5566">Oudomsak5566</a></b><br><sub>Oudomsak&nbsp;PHABOUDY</sub> | **205** | 2 |  | Lao Telecomunication |
 | 52 | <a href="https://github.com/Billion101"><img src="https://avatars.githubusercontent.com/u/128774567?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Billion101">Billion101</a></b> | **204** | 110 |  |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/KETSANA-DOUANGPANYA"><img src="https://avatars.githubusercontent.com/u/79527199?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/KETSANA-DOUANGPANYA">KETSANA-DOUANGPANYA</a></b><br><sub>KSN</sub> | **108** | 11 | <a href="https://github.com/KETSANA-DOUANGPANYA/appdemo2">appdemo2</a><br><sub>★ 2</sub> |  |
 | 102 | <a href="https://github.com/PhonepaserdXsp"><img src="https://avatars.githubusercontent.com/u/250857033?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/PhonepaserdXsp">PhonepaserdXsp</a></b><br><sub>Phonepaserd&nbsp;Xsp&nbsp;✅</sub> | **108** | 20 |  | Insee Microfinance<br><sub>Vientiane</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="186" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="360" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>22%</sub> | 43 | <a href="https://github.com/huevangxp"><img align="center" src="https://avatars.githubusercontent.com/u/58817289?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/huevangxp">huevangxp</a> | <a href="https://github.com/Xaypanya"><img align="center" src="https://avatars.githubusercontent.com/u/67275080?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Xaypanya">Xaypanya</a> | <a href="https://github.com/iamlex01"><img align="center" src="https://avatars.githubusercontent.com/u/159745164?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/iamlex01">iamlex01</a> |
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>18%</sub> | 36 | <a href="https://github.com/tyecode"><img align="center" src="https://avatars.githubusercontent.com/u/102734704?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/tyecode">tyecode</a> | <a href="https://github.com/Anousack789"><img align="center" src="https://avatars.githubusercontent.com/u/64178877?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Anousack789">Anousack789</a> | <a href="https://github.com/khatthaphone"><img align="center" src="https://avatars.githubusercontent.com/u/8247636?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/khatthaphone">khatthaphone</a> |
@@ -297,13 +297,13 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="348" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="522" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Vientiane | 139 | <a href="https://github.com/hippietrail"><img align="center" src="https://avatars.githubusercontent.com/u/533619?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hippietrail">hippietrail</a> | <a href="https://github.com/jan-jao"><img align="center" src="https://avatars.githubusercontent.com/u/18229355?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jan-jao">jan-jao</a> | <a href="https://github.com/Xaypanya"><img align="center" src="https://avatars.githubusercontent.com/u/67275080?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Xaypanya">Xaypanya</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="342" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="522" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/Bee777"><img align="center" src="https://avatars.githubusercontent.com/u/25630823?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Bee777">Bee777</a><br><sub>29 days</sub> | <a href="https://github.com/vilasone455"><img align="center" src="https://avatars.githubusercontent.com/u/64119057?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/vilasone455">vilasone455</a><br><sub>25 days</sub> | <a href="https://github.com/Black13313"><img align="center" src="https://avatars.githubusercontent.com/u/156506425?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Black13313">Black13313</a><br><sub>21 days</sub> |
 | **Rising fastest** | <a href="https://github.com/iamlex01"><img align="center" src="https://avatars.githubusercontent.com/u/159745164?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/iamlex01">iamlex01</a><br><sub>+41%</sub> | <a href="https://github.com/hippietrail"><img align="center" src="https://avatars.githubusercontent.com/u/533619?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hippietrail">hippietrail</a><br><sub>+32%</sub> | <a href="https://github.com/jan-jao"><img align="center" src="https://avatars.githubusercontent.com/u/18229355?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jan-jao">jan-jao</a><br><sub>+22%</sub> |

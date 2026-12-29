@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Katumbela"><img src="https://avatars.githubusercontent.com/u/88532376?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Katumbela">Katumbela</a></b><br><sub>João&nbsp;Afonso&nbsp;Katombela</sub><br><br><b>12,859</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/R360">R360</a></sub><br><sub><a href="https://github.com/Katumbela/bankManagementApi">bankManagementApi</a> ★ 7</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/EmanuelJoseCandido"><img src="https://avatars.githubusercontent.com/u/36607296?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/EmanuelJoseCandido">EmanuelJoseCandido</a></b><br><sub>Emanuel&nbsp;Cândido</sub> | **11,063** | 0 | <a href="https://github.com/EmanuelJoseCandido/COVID-19-ANGOLA">COVID-19-ANGOLA</a><br><sub>★ 14</sub> | <sub>Luanda</sub> |
 | 5 | <a href="https://github.com/figassis"><img src="https://avatars.githubusercontent.com/u/982641?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/figassis">figassis</a></b><br><sub>Assis&nbsp;Ngolo</sub> | **8,981** | 119 | <a href="https://github.com/figassis/bankiso">bankiso</a><br><sub>★ 23</sub> | Nellcorp<br><sub>Luanda</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/jormaedes"><img src="https://avatars.githubusercontent.com/u/118800141?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jormaedes">jormaedes</a></b><br><sub>Jormaedes&nbsp;Luís</sub> | **1,561** | 1,403 | <a href="https://github.com/jormaedes/cv-app">cv-app</a><br><sub>★ 17</sub> |  |
 | 52 | <a href="https://github.com/ismaely"><img src="https://avatars.githubusercontent.com/u/14112690?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ismaely">ismaely</a></b><br><sub>Gunza&nbsp;Ismael</sub> | **1,556** | 16 | <a href="https://github.com/ismaely/sigrh_cpl">sigrh&#95;cpl</a><br><sub>★ 3</sub> | SofyNex |

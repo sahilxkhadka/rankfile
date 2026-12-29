@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Arieg419"><img src="https://avatars.githubusercontent.com/u/8246234?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Arieg419">Arieg419</a></b><br><sub>Omer&nbsp;Goldberg</sub><br><br><b>40,308</b><br><sub>contributions</sub><br><br><sub>Chaos Labs · Tel Aviv</sub><br><sub><a href="https://github.com/Arieg419/Mindflow.ai">Mindflow.ai</a> ★ 66</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/veltzer"><img src="https://avatars.githubusercontent.com/u/528278?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/veltzer">veltzer</a></b><br><sub>Mark&nbsp;Veltzer</sub> | **38,684** | 31,109 | <a href="https://github.com/veltzer/book-openbook">book-openbook</a><br><sub>★ 337</sub> | GNU<br><sub>Holon</sub> |
 | 5 | <a href="https://github.com/danielrosehill"><img src="https://avatars.githubusercontent.com/u/40233203?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/danielrosehill">danielrosehill</a></b><br><sub>Daniel&nbsp;Rosehill</sub> | **33,428** | 6,921 | <a href="https://github.com/danielrosehill/Claude-Code-Projects-Index">Claude-Code-Proje…</a><br><sub>★ 600</sub> | Carrot Cake AI<br><sub>Jerusalem Or Remote</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/tontinton"><img src="https://avatars.githubusercontent.com/u/19514176?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tontinton">tontinton</a></b><br><sub>Tony&nbsp;Solomonik</sub> | **3,862** | 3,862 | <a href="https://github.com/tontinton/maki">maki</a><br><sub>★ 1.7k</sub> |  |
 | 52 | <a href="https://github.com/iddan"><img src="https://avatars.githubusercontent.com/u/12671072?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/iddan">iddan</a></b><br><sub>Iddan&nbsp;Aaronsohn</sub> | **3,836** | 74 | <a href="https://github.com/iddan/react-spreadsheet">react-spreadsheet</a><br><sub>★ 1.6k</sub> | <sub>Tel Aviv</sub> |

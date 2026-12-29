@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/channyeintun"><img src="https://avatars.githubusercontent.com/u/29679269?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/channyeintun">channyeintun</a></b><br><sub>Chan&nbsp;Nyein&nbsp;Tun</sub><br><br><b>747</b><br><sub>points</sub><br><br><sub>Mandalay</sub><br><sub><a href="https://github.com/channyeintun/next-editor">next-editor</a> ★ 245</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/peterlianpi"><img src="https://avatars.githubusercontent.com/u/36624809?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/peterlianpi">peterlianpi</a></b><br><sub>Peter</sub> | **747** | 4,926 | <a href="https://github.com/peterlianpi/zolai-ai">zolai-ai</a><br><sub>★ 3</sub> | Global Technology Group |
 | 5 | <a href="https://github.com/thanthtooaung-coding"><img src="https://avatars.githubusercontent.com/u/148937860?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/thanthtooaung-coding">thanthtooaung-coding</a></b><br><sub>Thant&nbsp;Htoo&nbsp;Aung</sub> | **746** | 1,819 | <a href="https://github.com/thanthtooaung-coding/Cafe-Management-System-Backend">Cafe-Management-S…</a><br><sub>★ 3</sub> | Laconic<br><sub>Yangon</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Pyaesone-Khant"><img src="https://avatars.githubusercontent.com/u/115078371?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Pyaesone-Khant">Pyaesone-Khant</a></b><br><sub>Pyaesone&nbsp;Khant</sub> | **455** | 333 | <a href="https://github.com/Pyaesone-Khant/webrtc-chat">webrtc-chat</a><br><sub>★ 1</sub> | nexcode |
 | 52 | <a href="https://github.com/kirankarki"><img src="https://avatars.githubusercontent.com/u/5351916?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kirankarki">kirankarki</a></b><br><sub>Aung&nbsp;Kyaw&nbsp;Phyo</sub> | **454** | 362 | <a href="https://github.com/kirankarki/laravel-multi-stages-docker-build">laravel-multi-sta…</a><br><sub>★ 1</sub> | Binary Lab<br><sub>Yangon</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/ashein-codethedreams"><img src="https://avatars.githubusercontent.com/u/61369149?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ashein-codethedreams">ashein-codethedreams</a></b><br><sub>Ashein</sub> | **318** | 166 | <a href="https://github.com/ashein-codethedreams/My-Portfolio">My-Portfolio</a><br><sub>★ 1</sub> | <sub>Yangon</sub> |
 | 102 | <a href="https://github.com/pyaephyohein"><img src="https://avatars.githubusercontent.com/u/50148039?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/pyaephyohein">pyaephyohein</a></b><br><sub>Pyae&nbsp;Phyo&nbsp;Hein&#40;Ou&#41;</sub> | **312** | 61 | <a href="https://github.com/pyaephyohein/public-blog">public-blog</a><br><sub>★ 2</sub> |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="271" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>23%</sub> | 56 | <a href="https://github.com/channyeintun"><img align="center" src="https://avatars.githubusercontent.com/u/29679269?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/channyeintun">channyeintun</a> | <a href="https://github.com/peterlianpi"><img align="center" src="https://avatars.githubusercontent.com/u/36624809?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/peterlianpi">peterlianpi</a> | <a href="https://github.com/eimg"><img align="center" src="https://avatars.githubusercontent.com/u/339304?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/eimg">eimg</a> |
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>14%</sub> | 35 | <a href="https://github.com/arkarmin-gg"><img align="center" src="https://avatars.githubusercontent.com/u/134714087?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/arkarmin-gg">arkarmin-gg</a> | <a href="https://github.com/Oungseik"><img align="center" src="https://avatars.githubusercontent.com/u/59136796?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Oungseik">Oungseik</a> | <a href="https://github.com/nainghtetlinn"><img align="center" src="https://avatars.githubusercontent.com/u/94533903?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/nainghtetlinn">nainghtetlinn</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="204" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="378" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Yangon | 153 | <a href="https://github.com/mixin27"><img align="center" src="https://avatars.githubusercontent.com/u/12999232?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mixin27">mixin27</a> | <a href="https://github.com/sannlynnhtun-coding"><img align="center" src="https://avatars.githubusercontent.com/u/70505132?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sannlynnhtun-coding">sannlynnhtun-coding</a> | <a href="https://github.com/thanthtooaung-coding"><img align="center" src="https://avatars.githubusercontent.com/u/148937860?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/thanthtooaung-coding">thanthtooaung-coding</a> |
 | Mandalay | 18 | <a href="https://github.com/channyeintun"><img align="center" src="https://avatars.githubusercontent.com/u/29679269?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/channyeintun">channyeintun</a> | <a href="https://github.com/aungkoman"><img align="center" src="https://avatars.githubusercontent.com/u/19356481?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/aungkoman">aungkoman</a> | <a href="https://github.com/thantoeaungat"><img align="center" src="https://avatars.githubusercontent.com/u/43115040?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/thantoeaungat">thantoeaungat</a> |
@@ -305,7 +305,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="270" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="450" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/nyeinkokoaung404"><img align="center" src="https://avatars.githubusercontent.com/u/146018190?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/nyeinkokoaung404">nyeinkokoaung404</a><br><sub>365+ days</sub> | <a href="https://github.com/peterlianpi"><img align="center" src="https://avatars.githubusercontent.com/u/36624809?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/peterlianpi">peterlianpi</a><br><sub>117 days</sub> | <a href="https://github.com/sannlynnhtun-coding"><img align="center" src="https://avatars.githubusercontent.com/u/70505132?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sannlynnhtun-coding">sannlynnhtun-coding</a><br><sub>70 days</sub> |
 | **Rising fastest** | <a href="https://github.com/ROM-robotics"><img align="center" src="https://avatars.githubusercontent.com/u/26279204?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ROM-robotics">ROM-robotics</a><br><sub>+431%</sub> | <a href="https://github.com/aungkoman"><img align="center" src="https://avatars.githubusercontent.com/u/19356481?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/aungkoman">aungkoman</a><br><sub>+252%</sub> | <a href="https://github.com/yethusoe91"><img align="center" src="https://avatars.githubusercontent.com/u/487033?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/yethusoe91">yethusoe91</a><br><sub>+119%</sub> |

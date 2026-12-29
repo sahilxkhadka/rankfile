@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/khaledhosny"><img src="https://avatars.githubusercontent.com/u/93914?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/khaledhosny">khaledhosny</a></b><br><sub>Khaled&nbsp;Hosny</sub><br><br><b>7,368</b><br><sub>public contributions</sub><br><br><sub>Alif Type · Cairo</sub><br><sub><a href="https://github.com/khaledhosny/ots">ots</a> ★ 315</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/SamoTech"><img src="https://avatars.githubusercontent.com/u/5285768?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SamoTech">SamoTech</a></b><br><sub>Ossama&nbsp;Hashim</sub> | **5,947** | 0 | <a href="https://github.com/SamoTech/PolicyForge">PolicyForge</a><br><sub>★ 11</sub> | SamoTech<br><sub>Cairo</sub> |
 | 5 | <a href="https://github.com/MahmoudFayed"><img src="https://avatars.githubusercontent.com/u/9929374?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MahmoudFayed">MahmoudFayed</a></b><br><sub>Mahmoud&nbsp;Samir&nbsp;Fayed</sub> | **4,784** | 2,679 |  |  |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/mohamed-sayed-elmahdy"><img src="https://avatars.githubusercontent.com/u/117225583?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mohamed-sayed-elmahdy">mohamed-sayed-elmahdy</a></b><br><sub>Mohamed&nbsp;Sayed&nbsp;Elmahdy</sub> | **360** | 0 | <a href="https://github.com/mohamed-sayed-elmahdy/Frontend-Forge-Platform">Frontend-Forge-Pl…</a><br><sub>★ 17</sub> | <sub>Cairo</sub> |
 | 52 | <a href="https://github.com/galal-hussein"><img src="https://avatars.githubusercontent.com/u/3309968?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/galal-hussein">galal-hussein</a></b><br><sub>Hussein&nbsp;Galal</sub> | **359** | 205 | <a href="https://github.com/galal-hussein/Rancher-Ansible">Rancher-Ansible</a><br><sub>★ 69</sub> | SUSE |

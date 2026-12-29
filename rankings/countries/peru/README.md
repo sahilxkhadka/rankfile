@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/camilocbarrera"><img src="https://avatars.githubusercontent.com/u/85809276?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/camilocbarrera">camilocbarrera</a></b><br><sub>Cris</sub><br><br><b>850</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/camilocbarrera/git2026">git2026</a> ★ 67</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/UltiRequiem"><img src="https://avatars.githubusercontent.com/u/71897736?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/UltiRequiem">UltiRequiem</a></b><br><sub>Eliaz&nbsp;Bobadilla</sub> | **843** | 5,257 | <a href="https://github.com/UltiRequiem/rustico">rustico</a><br><sub>★ 45</sub> | <a href="https://github.com/bobadilla-tech">bobadilla-tech</a><br><sub>Lima</sub> |
 | 5 | <a href="https://github.com/totallynotdavid"><img src="https://avatars.githubusercontent.com/u/20960328?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/totallynotdavid">totallynotdavid</a></b><br><sub>David</sub> | **842** | 26,183 | <a href="https://github.com/totallynotdavid/megaloader">megaloader</a><br><sub>★ 21</sub> | <a href="https://github.com/risinghq">risinghq</a><br><sub>Lima</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/avallecam"><img src="https://avatars.githubusercontent.com/u/21230390?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/avallecam">avallecam</a></b><br><sub>Andree&nbsp;Valle&nbsp;Campos</sub> | **558** | 741 | <a href="https://github.com/avallecam/serosurvey">serosurvey</a><br><sub>★ 6</sub> | <a href="https://github.com/epiverse-trace">epiverse-trace</a><br><sub>Lima</sub> |
 | 52 | <a href="https://github.com/BracoZS"><img src="https://avatars.githubusercontent.com/u/100613002?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BracoZS">BracoZS</a></b> | **558** | 243 | <a href="https://github.com/BracoZS/astro-starter-portfolio">astro-starter-por…</a><br><sub>★ 31</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/zodiacfireworks"><img src="https://avatars.githubusercontent.com/u/4976355?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/zodiacfireworks">zodiacfireworks</a></b><br><sub>Martín&nbsp;Josemaría</sub> | **383** | 334 | <a href="https://github.com/zodiacfireworks/vscode-c-al">vscode-c-al</a><br><sub>★ 15</sub> | &#64;dynovaio, &#64;softbutterf… |
 | 102 | <a href="https://github.com/gcoronelc"><img src="https://avatars.githubusercontent.com/u/3131952?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/gcoronelc">gcoronelc</a></b><br><sub>Eric&nbsp;Gustavo&nbsp;Coronel&nbsp;Ca…</sub> | **382** | 195 | <a href="https://github.com/gcoronelc/PECI-Java-MAR-2015">PECI-Java-MAR-2015</a><br><sub>★ 53</sub> |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="149" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="323" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>19%</sub> | 46 | <a href="https://github.com/marcelo-earth"><img align="center" src="https://avatars.githubusercontent.com/u/47821093?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/marcelo-earth">marcelo-earth</a> | <a href="https://github.com/AngelFQC"><img align="center" src="https://avatars.githubusercontent.com/u/1697880?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AngelFQC">AngelFQC</a> | <a href="https://github.com/ivandevp"><img align="center" src="https://avatars.githubusercontent.com/u/9284690?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ivandevp">ivandevp</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>15%</sub> | 37 | <a href="https://github.com/jorgemunozl"><img align="center" src="https://avatars.githubusercontent.com/u/133463267?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jorgemunozl">jorgemunozl</a> | <a href="https://github.com/dbritto-dev"><img align="center" src="https://avatars.githubusercontent.com/u/1697714?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dbritto-dev">dbritto-dev</a> | <a href="https://github.com/joelibaceta"><img align="center" src="https://avatars.githubusercontent.com/u/864790?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/joelibaceta">joelibaceta</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="304" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="478" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Lima | 158 | <a href="https://github.com/sergiodxa"><img align="center" src="https://avatars.githubusercontent.com/u/1312018?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sergiodxa">sergiodxa</a> | <a href="https://github.com/UltiRequiem"><img align="center" src="https://avatars.githubusercontent.com/u/71897736?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/UltiRequiem">UltiRequiem</a> | <a href="https://github.com/totallynotdavid"><img align="center" src="https://avatars.githubusercontent.com/u/20960328?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/totallynotdavid">totallynotdavid</a> |
 | Arequipa | 9 | <a href="https://github.com/jmontes50"><img align="center" src="https://avatars.githubusercontent.com/u/7518464?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jmontes50">jmontes50</a> | <a href="https://github.com/eLRuLL"><img align="center" src="https://avatars.githubusercontent.com/u/1459486?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/eLRuLL">eLRuLL</a> | <a href="https://github.com/arnoldbgm"><img align="center" src="https://avatars.githubusercontent.com/u/108824074?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/arnoldbgm">arnoldbgm</a> |
@@ -307,7 +307,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="319" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="499" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/marcelo-earth"><img align="center" src="https://avatars.githubusercontent.com/u/47821093?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/marcelo-earth">marcelo-earth</a><br><sub>287 days</sub> | <a href="https://github.com/Lamk-S"><img align="center" src="https://avatars.githubusercontent.com/u/173479017?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Lamk-S">Lamk-S</a><br><sub>176 days</sub> | <a href="https://github.com/totallynotdavid"><img align="center" src="https://avatars.githubusercontent.com/u/20960328?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/totallynotdavid">totallynotdavid</a><br><sub>128 days</sub> |
 | **Rising fastest** | <a href="https://github.com/SebastianEPH"><img align="center" src="https://avatars.githubusercontent.com/u/29019923?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/SebastianEPH">SebastianEPH</a><br><sub>+323%</sub> | <a href="https://github.com/leotrs"><img align="center" src="https://avatars.githubusercontent.com/u/1096704?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/leotrs">leotrs</a><br><sub>+207%</sub> | <a href="https://github.com/dbritto-dev"><img align="center" src="https://avatars.githubusercontent.com/u/1697714?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dbritto-dev">dbritto-dev</a><br><sub>+149%</sub> |

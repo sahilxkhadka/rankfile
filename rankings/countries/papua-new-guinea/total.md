@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Emmanue707"><img src="https://avatars.githubusercontent.com/u/71161820?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Emmanue707">Emmanue707</a></b><br><sub>Emmanuel&nbsp;Kokele</sub><br><br><b>14,598</b><br><sub>contributions</sub><br><br><sub>Waghi Tech · Port Moresby</sub><br><sub><a href="https://github.com/Emmanue707/Emmanue707">Emmanue707</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/n30dyn4m1c"><img src="https://avatars.githubusercontent.com/u/29080183?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/n30dyn4m1c">n30dyn4m1c</a></b><br><sub>Neo&nbsp;Malesa</sub> | **4,225** | 2,452 | <a href="https://github.com/n30dyn4m1c/gold-pro-scalper">gold-pro-scalper</a><br><sub>★ 42</sub> | Abide Tech<br><sub>Port Moresby</sub> |
 | 5 | <a href="https://github.com/myitsolutionspg"><img src="https://avatars.githubusercontent.com/u/228201899?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/myitsolutionspg">myitsolutionspg</a></b><br><sub>Melky&nbsp;Warinak</sub> | **3,307** | 3,307 | <a href="https://github.com/myitsolutionspg/MITS-Duplicate-File-Finder">MITS-Duplicate-Fi…</a><br><sub>★ 2</sub> | My IT Solutions<br><sub>Port Moresby</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/papuamart"><img src="https://avatars.githubusercontent.com/u/8179222?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/papuamart">papuamart</a></b> | **24** | 24 |  | papuamart<br><sub>Port Moresby</sub> |
 | 52 | <a href="https://github.com/nathanpyamis"><img src="https://avatars.githubusercontent.com/u/134503553?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/nathanpyamis">nathanpyamis</a></b><br><sub>Nathaniel&nbsp;Yamis</sub> | **24** | 24 |  | Datec PNG<br><sub>Lae</sub> |

@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/fzn0x"><img src="https://avatars.githubusercontent.com/u/50759463?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/fzn0x">fzn0x</a></b><br><sub>functionx.dev</sub><br><br><b>899</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/fzn0x/mixmusic">mixmusic</a> ★ 555</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/ahmadrosid"><img src="https://avatars.githubusercontent.com/u/29406408?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ahmadrosid">ahmadrosid</a></b> | **892** | 4,818 | <a href="https://github.com/ahmadrosid/nakama">nakama</a><br><sub>★ 899</sub> | <sub>Metro</sub> |
 | 5 | <a href="https://github.com/samsonasik"><img src="https://avatars.githubusercontent.com/u/459648?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/samsonasik">samsonasik</a></b><br><sub>Abdul&nbsp;Malik&nbsp;Ikhsan</sub> | **890** | 7,533 | <a href="https://github.com/samsonasik/ci4-album">ci4-album</a><br><sub>★ 98</sub> | Sitrun Technologies<br><sub>Bandung</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/novalagung"><img src="https://avatars.githubusercontent.com/u/982868?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/novalagung">novalagung</a></b><br><sub>Noval&nbsp;Agung&nbsp;Prayogo</sub> | **700** | 320 | <a href="https://github.com/novalagung/dasarpemrogramangolang">dasarpemrogramang…</a><br><sub>★ 2.7k</sub> | CTO &#64; KangarooHealth In…<br><sub>Malang</sub> |
 | 52 | <a href="https://github.com/ccrsxx"><img src="https://avatars.githubusercontent.com/u/55032197?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ccrsxx">ccrsxx</a></b><br><sub>Ami</sub> | **692** | 1,125 | <a href="https://github.com/ccrsxx/twitter-clone">twitter-clone</a><br><sub>★ 955</sub> | Bank Rakyat Indonesia &#40;…<br><sub>Jakarta</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/ardianta"><img src="https://avatars.githubusercontent.com/u/4420029?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ardianta">ardianta</a></b><br><sub>Ahmad&nbsp;Muhardian</sub> | **548** | 86 | <a href="https://github.com/ardianta/anime-for-dev">anime-for-dev</a><br><sub>★ 340</sub> | <a href="https://github.com/petanikode">petanikode</a><br><sub>Lombok</sub> |
 | 102 | <a href="https://github.com/faisalman"><img src="https://avatars.githubusercontent.com/u/460302?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/faisalman">faisalman</a></b><br><sub>Faisal&nbsp;Salman</sub> | **547** | 215 | <a href="https://github.com/faisalman/ua-parser-js">ua-parser-js</a><br><sub>★ 10k</sub> | <sub>Bandung</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="157" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="331" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>22%</sub> | 54 | <a href="https://github.com/RamaAditya49"><img align="center" src="https://avatars.githubusercontent.com/u/213913142?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/RamaAditya49">RamaAditya49</a> | <a href="https://github.com/fdciabdul"><img align="center" src="https://avatars.githubusercontent.com/u/31664438?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/fdciabdul">fdciabdul</a> | <a href="https://github.com/GulajavaMinistudio"><img align="center" src="https://avatars.githubusercontent.com/u/11639412?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/GulajavaMinistudio">GulajavaMinistudio</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>19%</sub> | 45 | <a href="https://github.com/goFrendiAsgard"><img align="center" src="https://avatars.githubusercontent.com/u/883662?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/goFrendiAsgard">goFrendiAsgard</a> | <a href="https://github.com/sobri3195"><img align="center" src="https://avatars.githubusercontent.com/u/15849080?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sobri3195">sobri3195</a> | <a href="https://github.com/laymonage"><img align="center" src="https://avatars.githubusercontent.com/u/6379424?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/laymonage">laymonage</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="276" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="450" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Jakarta | 48 | <a href="https://github.com/dwisiswant0"><img align="center" src="https://avatars.githubusercontent.com/u/25837540?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/dwisiswant0">dwisiswant0</a> | <a href="https://github.com/naufaldi"><img align="center" src="https://avatars.githubusercontent.com/u/13159420?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/naufaldi">naufaldi</a> | <a href="https://github.com/alsyundawy"><img align="center" src="https://avatars.githubusercontent.com/u/6451849?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/alsyundawy">alsyundawy</a> |
 | Bandung | 26 | <a href="https://github.com/hendisantika"><img align="center" src="https://avatars.githubusercontent.com/u/3713580?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hendisantika">hendisantika</a> | <a href="https://github.com/samsonasik"><img align="center" src="https://avatars.githubusercontent.com/u/459648?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/samsonasik">samsonasik</a> | <a href="https://github.com/ikhsan3adi"><img align="center" src="https://avatars.githubusercontent.com/u/93766033?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ikhsan3adi">ikhsan3adi</a> |
@@ -308,7 +308,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="295" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="475" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/hendisantika"><img align="center" src="https://avatars.githubusercontent.com/u/3713580?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hendisantika">hendisantika</a><br><sub>365+ days</sub> | <a href="https://github.com/zakirkun"><img align="center" src="https://avatars.githubusercontent.com/u/61570975?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/zakirkun">zakirkun</a><br><sub>365+ days</sub> | <a href="https://github.com/zuramai"><img align="center" src="https://avatars.githubusercontent.com/u/45036724?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/zuramai">zuramai</a><br><sub>365+ days</sub> |
 | **Rising fastest** | <a href="https://github.com/rezadrian01"><img align="center" src="https://avatars.githubusercontent.com/u/160205313?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rezadrian01">rezadrian01</a><br><sub>+408%</sub> | <a href="https://github.com/AyraHikari"><img align="center" src="https://avatars.githubusercontent.com/u/36266025?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AyraHikari">AyraHikari</a><br><sub>+294%</sub> | <a href="https://github.com/Kristories"><img align="center" src="https://avatars.githubusercontent.com/u/774338?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Kristories">Kristories</a><br><sub>+234%</sub> |

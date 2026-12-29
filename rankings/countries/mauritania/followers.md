@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/hkairi"><img src="https://avatars.githubusercontent.com/u/28127?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/hkairi">hkairi</a></b><br><sub>Hassane&nbsp;Moustapha</sub><br><br><b>112</b><br><sub>followers</sub><br><br><sub>Nouakchott</sub><br><sub><a href="https://github.com/hkairi/kafkaExample">kafkaExample</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Hexendi"><img src="https://avatars.githubusercontent.com/u/223420433?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Hexendi">Hexendi</a></b><br><sub>HxND</sub> | **79** | 377 | <a href="https://github.com/Hexendi/Raddu">Raddu</a><br><sub>★ 3</sub> | 0xMR |
 | 5 | <a href="https://github.com/MamadouAlySy"><img src="https://avatars.githubusercontent.com/u/80212571?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MamadouAlySy">MamadouAlySy</a></b><br><sub>Mamadou&nbsp;Aly&nbsp;Sy</sub> | **78** | 417 | <a href="https://github.com/MamadouAlySy/query-builder">query-builder</a><br><sub>★ 3</sub> | <sub>Nouakchoot</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/medbbh"><img src="https://avatars.githubusercontent.com/u/97317844?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/medbbh">medbbh</a></b><br><sub>Mohamed&nbsp;babah</sub> | **13** | 362 | <a href="https://github.com/medbbh/vizo">vizo</a><br><sub>★ 8</sub> |  |
 | 52 | <a href="https://github.com/va0000ll"><img src="https://avatars.githubusercontent.com/u/16548209?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/va0000ll">va0000ll</a></b><br><sub>mohamedvall&nbsp;ibrahim</sub> | **13** | 318 |  | <sub>Nouakchott</sub> |

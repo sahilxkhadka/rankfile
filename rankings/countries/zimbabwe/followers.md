@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/nelsonnzou-crypt"><img src="https://avatars.githubusercontent.com/u/259183177?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/nelsonnzou-crypt">nelsonnzou-crypt</a></b><br><sub>Tapiwanashe&nbsp;Nelson&nbsp;Nzou</sub><br><br><b>590</b><br><sub>followers</sub><br><br><sub>Mutapa Continuity Syste…</sub><br><sub><a href="https://github.com/nelsonnzou-crypt/nelsonnzou-crypt">nelsonnzou-crypt</a> ★ 7</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/KnowledgeSeeker101-bit"><img src="https://avatars.githubusercontent.com/u/102947003?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/KnowledgeSeeker101-bit">KnowledgeSeeker101-bit</a></b><br><sub>Nyashadzaishe&nbsp;Masvongo</sub> | **476** | 143 | <a href="https://github.com/KnowledgeSeeker101-bit/KnowledgeSeeker101-bit">KnowledgeSeeker10…</a><br><sub>★ 6</sub> | <a href="https://github.com/seViVI-Tese">seViVI-Tese</a> |
 | 5 | <a href="https://github.com/mrxdking"><img src="https://avatars.githubusercontent.com/u/206045384?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mrxdking">mrxdking</a></b><br><sub>Malvin&nbsp;King</sub> | **258** | 437 | <a href="https://github.com/mrxdking/star-xd">star-xd</a><br><sub>★ 630</sub> | Malvin Tech |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/bzmp125"><img src="https://avatars.githubusercontent.com/u/7888243?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bzmp125">bzmp125</a></b><br><sub>Bakani&nbsp;ZM&nbsp;Pilime</sub> | **59** | 135 | <a href="https://github.com/bzmp125/fix-zimbabwe">fix-zimbabwe</a><br><sub>★ 10</sub> | <sub>Harare</sub> |
 | 52 | <a href="https://github.com/nia-cloud-official"><img src="https://avatars.githubusercontent.com/u/146335315?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/nia-cloud-official">nia-cloud-official</a></b><br><sub>Milton&nbsp;Vafana</sub> | **58** | 530 | <a href="https://github.com/nia-cloud-official/whynot">whynot</a><br><sub>★ 5</sub> | <a href="https://github.com/ghostfundcapital">ghostfundcapital</a><br><sub>Bulawayo</sub> |

@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/jrohitofficial"><img src="https://avatars.githubusercontent.com/u/84499372?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/jrohitofficial">jrohitofficial</a></b><br><sub>Rohit&nbsp;Jha</sub><br><br><b>12,372</b><br><sub>followers</sub><br><br><sub>BisKIRAN TECHNOLOGIES · Kathmandu</sub><br><sub><a href="https://github.com/jrohitofficial/jrohitofficial">jrohitofficial</a> ★ 68</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/hemantapkh"><img src="https://avatars.githubusercontent.com/u/58947310?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/hemantapkh">hemantapkh</a></b><br><sub>Hemanta&nbsp;Pokharel</sub> | **2,669** | 649 | <a href="https://github.com/hemantapkh/TorrentHunt">TorrentHunt</a><br><sub>★ 375</sub> | <sub>Kathmandu</sub> |
 | 5 | <a href="https://github.com/sunil9813"><img src="https://avatars.githubusercontent.com/u/67497228?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sunil9813">sunil9813</a></b><br><sub>Sunil&nbsp;BK</sub> | **2,288** | 217 | <a href="https://github.com/sunil9813/Bonik-Ecommerice-Website-in-React">Bonik-Ecommerice-…</a><br><sub>★ 238</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/RobusGauli"><img src="https://avatars.githubusercontent.com/u/13016078?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/RobusGauli">RobusGauli</a></b><br><sub>Robus&nbsp;Gauli</sub> | **247** | 545 | <a href="https://github.com/RobusGauli/js-immutable">js-immutable</a><br><sub>★ 28</sub> | lftechnology.com&#47;<br><sub>kathmandu</sub> |
 | 52 | <a href="https://github.com/awebisam"><img src="https://avatars.githubusercontent.com/u/64518389?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/awebisam">awebisam</a></b><br><sub>Aashish&nbsp;Bhandari</sub> | **246** | 453 | <a href="https://github.com/awebisam/deconstruction_toolkit">deconstruction&#95;to…</a><br><sub>★ 8</sub> |  |

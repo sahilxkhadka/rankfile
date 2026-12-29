@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/MohamedBechirMejri"><img src="https://avatars.githubusercontent.com/u/76930306?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/MohamedBechirMejri">MohamedBechirMejri</a></b><br><sub>Mohamed&nbsp;Bechir&nbsp;Mejri</sub><br><br><b>13,754</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/score-technologies">score-technologies</a></sub><br><sub><a href="https://github.com/MohamedBechirMejri/facebook-next">facebook-next</a> ★ 11</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/thevpc"><img src="https://avatars.githubusercontent.com/u/10106809?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/thevpc">thevpc</a></b> | **11,785** | 6,245 | <a href="https://github.com/thevpc/nuts">nuts</a><br><sub>★ 162</sub> | Core Techs Solutions |
 | 5 | <a href="https://github.com/anis-marrouchi"><img src="https://avatars.githubusercontent.com/u/3036133?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/anis-marrouchi">anis-marrouchi</a></b><br><sub>Anis&nbsp;Marrouchi</sub> | **11,062** | 7,873 | <a href="https://github.com/anis-marrouchi/chatpdf-gpt">chatpdf-gpt</a><br><sub>★ 182</sub> | <a href="https://github.com/nooqta">nooqta</a><br><sub>Tunis</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/01JAMIL"><img src="https://avatars.githubusercontent.com/u/82522763?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/01JAMIL">01JAMIL</a></b><br><sub>Jamil&nbsp;Ben&nbsp;Brahim</sub> | **1,865** | 258 | <a href="https://github.com/01JAMIL/CRUD-app-mern-stack-rtk-ts">CRUD-app-mern-sta…</a><br><sub>★ 7</sub> |  |
 | 52 | <a href="https://github.com/Loukious"><img src="https://avatars.githubusercontent.com/u/24696530?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Loukious">Loukious</a></b> | **1,836** | 1,208 | <a href="https://github.com/Loukious/StreamLabsTikTokStreamKeyGenerator">StreamLabsTikTokS…</a><br><sub>★ 466</sub> |  |

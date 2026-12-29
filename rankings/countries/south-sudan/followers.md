@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Arou355"><img src="https://avatars.githubusercontent.com/u/92853219?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Arou355">Arou355</a></b><br><sub>Isaac&nbsp;Arou&nbsp;Mayol</sub><br><br><b>85</b><br><sub>followers</sub><br><br><sub>Juba</sub><br><sub><a href="https://github.com/Arou355/polls_java_server">polls&#95;java&#95;server</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/OchudhoCham"><img src="https://avatars.githubusercontent.com/u/91796587?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/OchudhoCham">OchudhoCham</a></b><br><sub>Ochudho&nbsp;Cham</sub> | **57** | 95 | <a href="https://github.com/OchudhoCham/GraduationProject">GraduationProject</a><br><sub>★ 2</sub> | <sub>Juba</sub> |
 | 5 | <a href="https://github.com/longmaker2"><img src="https://avatars.githubusercontent.com/u/109472244?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/longmaker2">longmaker2</a></b><br><sub>Long&nbsp;Maker&nbsp;Long&nbsp;Deng</sub> | **45** | 134 | <a href="https://github.com/longmaker2/alu-webstack">alu-webstack</a><br><sub>★ 4</sub> | African Leadership Univ…<br><sub>Juba</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/jameswol-ai"><img src="https://avatars.githubusercontent.com/u/207107002?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/jameswol-ai">jameswol-ai</a></b><br><sub>James&nbsp;Wol</sub> | **5** | 402 | <a href="https://github.com/jameswol-ai/cityscout">cityscout</a><br><sub>★ 1</sub> | Creative Studios<br><sub>Juba</sub> |
 | 52 | <a href="https://github.com/SanMajur"><img src="https://avatars.githubusercontent.com/u/117206212?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SanMajur">SanMajur</a></b><br><sub>Santino&nbsp;Majur&nbsp;Malong</sub> | **5** | 247 | <a href="https://github.com/SanMajur/myjobsinsouthsudan">myjobsinsouthsudan</a><br><sub>★ 1</sub> | <sub>Juba</sub> |

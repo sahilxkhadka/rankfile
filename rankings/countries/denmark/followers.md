@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/niconielsen32"><img src="https://avatars.githubusercontent.com/u/55984156?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/niconielsen32">niconielsen32</a></b><br><sub>Nicolai&nbsp;Høirup&nbsp;Nielsen</sub><br><br><b>4,006</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/niconielsen32/ComputerVision">ComputerVision</a> ★ 1.2k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/klauspost"><img src="https://avatars.githubusercontent.com/u/5663952?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/klauspost">klauspost</a></b><br><sub>Klaus&nbsp;Post</sub> | **3,976** | 892 | <a href="https://github.com/klauspost/compress">compress</a><br><sub>★ 5.8k</sub> | <a href="https://github.com/minio">minio</a> |
 | 5 | <a href="https://github.com/SimonVT"><img src="https://avatars.githubusercontent.com/u/549365?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SimonVT">SimonVT</a></b><br><sub>Simon</sub> | **3,947** | 193 | <a href="https://github.com/SimonVT/android-menudrawer">android-menudrawer</a><br><sub>★ 2.6k</sub> |  |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/gavinsimpson"><img src="https://avatars.githubusercontent.com/u/514696?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/gavinsimpson">gavinsimpson</a></b><br><sub>Gavin&nbsp;Simpson</sub> | **575** | 665 | <a href="https://github.com/gavinsimpson/gratia">gratia</a><br><sub>★ 236</sub> | Aarhus University |
 | 52 | <a href="https://github.com/MarcSkovMadsen"><img src="https://avatars.githubusercontent.com/u/42288570?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/MarcSkovMadsen">MarcSkovMadsen</a></b><br><sub>Marc&nbsp;Skov&nbsp;Madsen</sub> | **569** | 579 | <a href="https://github.com/MarcSkovMadsen/awesome-streamlit">awesome-streamlit</a><br><sub>★ 2.3k</sub> | Helping people and reve…<br><sub>Børkop</sub> |

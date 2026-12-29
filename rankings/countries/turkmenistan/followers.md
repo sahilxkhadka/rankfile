@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/saggeldi"><img src="https://avatars.githubusercontent.com/u/64743718?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/saggeldi">saggeldi</a></b><br><sub>Shageldi&nbsp;Alyyew</sub><br><br><b>140</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/saggeldi/saggeldi">saggeldi</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/bridgecoresystems-cmd"><img src="https://avatars.githubusercontent.com/u/236211990?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bridgecoresystems-cmd">bridgecoresystems-cmd</a></b><br><sub>BridgeCore&nbsp;SYSTEMS</sub> | **118** | 532 | <a href="https://github.com/bridgecoresystems-cmd/mobile_chat">mobile&#95;chat</a><br><sub>★ 1</sub> | BridgeCore SYSTEMS |
 | 5 | <a href="https://github.com/orazchollaev"><img src="https://avatars.githubusercontent.com/u/163140593?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/orazchollaev">orazchollaev</a></b><br><sub>Oraznyýaz&nbsp;Çollaýew</sub> | **115** | 527 | <a href="https://github.com/orazchollaev/nuxt-feature-starter">nuxt-feature-star…</a><br><sub>★ 24</sub> | Sada Zehin |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/bnurgeldiyev"><img src="https://avatars.githubusercontent.com/u/51658426?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bnurgeldiyev">bnurgeldiyev</a></b><br><sub>Batyr&nbsp;Nurgeldiyev</sub> | **27** | 65 | <a href="https://github.com/bnurgeldiyev/rust-clean-architecture">rust-clean-archit…</a><br><sub>★ 4</sub> |  |
 | 52 | <a href="https://github.com/AtashkaMashadov"><img src="https://avatars.githubusercontent.com/u/113720165?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/AtashkaMashadov">AtashkaMashadov</a></b><br><sub>Mashadov&nbsp;Atadurdy</sub> | **26** | 69 | <a href="https://github.com/AtashkaMashadov/Telegram-Bot-">Telegram-Bot-</a><br><sub>★ 2</sub> | MYSELF |

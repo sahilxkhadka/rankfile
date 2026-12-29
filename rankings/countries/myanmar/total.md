@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/kyawkoko232"><img src="https://avatars.githubusercontent.com/u/79512731?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/kyawkoko232">kyawkoko232</a></b><br><sub>Kyaw&nbsp;Ko&nbsp;Ko</sub><br><br><b>7,869</b><br><sub>contributions</sub><br><br><sub>Yangon</sub><br><sub><a href="https://github.com/kyawkoko232/tailwind-may">tailwind-may</a> ★ 2</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/why-a-en"><img src="https://avatars.githubusercontent.com/u/110251622?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/why-a-en">why-a-en</a></b><br><sub>Yan&nbsp;Min&nbsp;Thwin</sub> | **6,015** | 533 | <a href="https://github.com/why-a-en/portfolio">portfolio</a><br><sub>★ 5</sub> | Message Spring<br><sub>Yangon</sub> |
 | 5 | <a href="https://github.com/sannlynnhtun-coding"><img src="https://avatars.githubusercontent.com/u/70505132?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sannlynnhtun-coding">sannlynnhtun-coding</a></b><br><sub>Sann&nbsp;Lynn&nbsp;Htun</sub> | **5,196** | 2,739 | <a href="https://github.com/sannlynnhtun-coding/burma-project-ideas">burma-project-ide…</a><br><sub>★ 111</sub> | ACE Data Systems, Tech…<br><sub>Yangon</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/TwizzyIndy"><img src="https://avatars.githubusercontent.com/u/6712795?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/TwizzyIndy">TwizzyIndy</a></b><br><sub>Aung&nbsp;Khant&nbsp;Myo</sub> | **1,228** | 20 | <a href="https://github.com/TwizzyIndy/icloud_id_info">icloud&#95;id&#95;info</a><br><sub>★ 30</sub> |  |
 | 52 | <a href="https://github.com/thanhtutzaw"><img src="https://avatars.githubusercontent.com/u/71011043?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/thanhtutzaw">thanhtutzaw</a></b><br><sub>Than&nbsp;Htut&nbsp;Zaw</sub> | **1,183** | 3 | <a href="https://github.com/thanhtutzaw/facebook-ui">facebook-ui</a><br><sub>★ 3</sub> | <a href="https://github.com/docdash-tech">docdash-tech</a><br><sub>Yangon</sub> |

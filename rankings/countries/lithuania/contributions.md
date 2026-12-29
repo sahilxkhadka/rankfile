@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Nedomas"><img src="https://avatars.githubusercontent.com/u/1877286?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Nedomas">Nedomas</a></b><br><sub>Domas&nbsp;Bitvinskas</sub><br><br><b>12,476</b><br><sub>public contributions</sub><br><br><sub><a href="https://github.com/supercorp-ai">supercorp-ai</a></sub><br><sub><a href="https://github.com/Nedomas/databound">databound</a> ★ 447</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/shenxianpeng"><img src="https://avatars.githubusercontent.com/u/3353385?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/shenxianpeng">shenxianpeng</a></b><br><sub>Xianpeng&nbsp;Shen</sub> | **9,984** | 0 | <a href="https://github.com/shenxianpeng/gitstats">gitstats</a><br><sub>★ 102</sub> |  |
 | 5 | <a href="https://github.com/YaroST12"><img src="https://avatars.githubusercontent.com/u/26440429?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/YaroST12">YaroST12</a></b><br><sub>Yaroslav&nbsp;Furman</sub> | **7,106** | 2 | <a href="https://github.com/YaroST12/Z2_Kernel">Z2&#95;Kernel</a><br><sub>★ 15</sub> | Softeq Development<br><sub>Vilnius</sub> |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/kronihias"><img src="https://avatars.githubusercontent.com/u/1053120?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kronihias">kronihias</a></b><br><sub>Matthias&nbsp;Kronlachner</sub> | **558** | 0 | <a href="https://github.com/kronihias/ambix">ambix</a><br><sub>★ 286</sub> | <sub>Vilnius</sub> |
 | 52 | <a href="https://github.com/OzymandiasTheGreat"><img src="https://avatars.githubusercontent.com/u/17731419?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/OzymandiasTheGreat">OzymandiasTheGreat</a></b><br><sub>Tomas&nbsp;Ravinskas</sub> | **521** | 904 | <a href="https://github.com/OzymandiasTheGreat/emoji-keyboard">emoji-keyboard</a><br><sub>★ 287</sub> |  |

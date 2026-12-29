@@ -18,7 +18,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/Yosef-AlSabbah"><img src="https://avatars.githubusercontent.com/u/115791483?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/Yosef-AlSabbah">Yosef-AlSabbah</a></b><br><sub>Yousef&nbsp;M.&nbsp;Y.&nbsp;Al&nbsp;Sabbah</sub><br><br><b>3,343</b><br><sub>public contributions</sub><br><br><sub>OdooTec</sub><br><sub><a href="https://github.com/Yosef-AlSabbah/drf-standardized-responses">drf-standardized-…</a> ★ 11</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/izadoesdev"><img src="https://avatars.githubusercontent.com/u/59828082?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/izadoesdev">izadoesdev</a></b><br><sub>iza</sub> | **3,042** | 15,605 | <a href="https://github.com/izadoesdev/keypal">keypal</a><br><sub>★ 210</sub> | Databuddy |
 | 5 | <a href="https://github.com/mohammedabusamra04"><img src="https://avatars.githubusercontent.com/u/239293308?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mohammedabusamra04">mohammedabusamra04</a></b><br><sub>Mohammed&nbsp;Abu&nbsp;Samra</sub> | **1,591** | 0 |  |  |
@@ -70,7 +70,7 @@ Public contributions in the past year: commits, pull requests, issues and review
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Contributions | Private | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/amjed-98"><img src="https://avatars.githubusercontent.com/u/78312641?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/amjed-98">amjed-98</a></b><br><sub>Amjad&nbsp;Yahia&nbsp;Robeen&nbsp;Hass…</sub> | **170** | 1,943 | <a href="https://github.com/amjed-98/react-ts-pagination">react-ts-paginati…</a><br><sub>★ 4</sub> | mantas.ai |
 | 52 | <a href="https://github.com/IsmaelMousa"><img src="https://avatars.githubusercontent.com/u/115008840?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/IsmaelMousa">IsmaelMousa</a></b><br><sub>Ismael</sub> | **146** | 112 | <a href="https://github.com/IsmaelMousa/TTL">TTL</a><br><sub>★ 14</sub> | Vexu |

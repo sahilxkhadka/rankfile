@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/omartood"><img src="https://avatars.githubusercontent.com/u/129175570?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/omartood">omartood</a></b><br><sub>Omar&nbsp;Tood</sub><br><br><b>709</b><br><sub>points</sub><br><br><sub>Instructor &#38; Researcher…</sub><br><sub><a href="https://github.com/omartood/python-course-dugsiiye">python-course-dug…</a> ★ 43</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Joseph-Abdullaah"><img src="https://avatars.githubusercontent.com/u/197768955?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Joseph-Abdullaah">Joseph-Abdullaah</a></b><br><sub>Joseph&nbsp;Abdullaahi</sub> | **672** | 921 | <a href="https://github.com/Joseph-Abdullaah/FX-currency-converter">FX-currency-conve…</a><br><sub>★ 71</sub> | SVA |
 | 5 | <a href="https://github.com/khalidhussein957"><img src="https://avatars.githubusercontent.com/u/54541944?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/khalidhussein957">khalidhussein957</a></b><br><sub>khalid&nbsp;Hussein</sub> | **649** | 269 | <a href="https://github.com/khalidhussein957/khalidhussein957">khalidhussein957</a><br><sub>★ 11</sub> | Impetik Ltd |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/Abdullahugaz"><img src="https://avatars.githubusercontent.com/u/218607834?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Abdullahugaz">Abdullahugaz</a></b><br><sub>Abdullah&nbsp;Ugaz</sub> | **440** | 23 |  | Yiksi LTD |
 | 52 | <a href="https://github.com/NaimaMuse"><img src="https://avatars.githubusercontent.com/u/168404670?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/NaimaMuse">NaimaMuse</a></b><br><sub>Naima&nbsp;Muse</sub> | **432** | 287 | <a href="https://github.com/NaimaMuse/Venue-Booking-Management-System">Venue-Booking-Man…</a><br><sub>★ 3</sub> | <sub>Hargeisa-Somaliland</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/faaraxcabdulaahi"><img src="https://avatars.githubusercontent.com/u/143447104?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/faaraxcabdulaahi">faaraxcabdulaahi</a></b><br><sub>faarax&#95;cabdulaahi&nbsp;💻</sub> | **254** | 51 | <a href="https://github.com/faaraxcabdulaahi/Dashboard-Project">Dashboard-Project</a><br><sub>★ 1</sub> | <a href="https://github.com/dugsiiyeinc">dugsiiyeinc</a> |
 | 102 | <a href="https://github.com/Abdullahi-abdiaziz"><img src="https://avatars.githubusercontent.com/u/91767628?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Abdullahi-abdiaziz">Abdullahi-abdiaziz</a></b><br><sub>eng&nbsp;kawte</sub> | **250** | 24 | <a href="https://github.com/Abdullahi-abdiaziz/tailwind-manage-landing">tailwind-manage-l…</a><br><sub>★ 2</sub> |  |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="148" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="322" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>34%</sub> | 83 | <a href="https://github.com/hamse122"><img align="center" src="https://avatars.githubusercontent.com/u/151635250?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hamse122">hamse122</a> | <a href="https://github.com/sadaqhassan"><img align="center" src="https://avatars.githubusercontent.com/u/190603625?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sadaqhassan">sadaqhassan</a> | <a href="https://github.com/hafsahassan23"><img align="center" src="https://avatars.githubusercontent.com/u/121978708?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hafsahassan23">hafsahassan23</a> |
 | <img src="../../art/languages/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript&nbsp;<sub>16%</sub> | 39 | <a href="https://github.com/Joseph-Abdullaah"><img align="center" src="https://avatars.githubusercontent.com/u/197768955?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Joseph-Abdullaah">Joseph-Abdullaah</a> | <a href="https://github.com/khalidhussein957"><img align="center" src="https://avatars.githubusercontent.com/u/54541944?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/khalidhussein957">khalidhussein957</a> | <a href="https://github.com/mrabukar"><img align="center" src="https://avatars.githubusercontent.com/u/119770906?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mrabukar">mrabukar</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="136" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="310" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Mogadishu | 111 | <a href="https://github.com/khalidhussein957"><img align="center" src="https://avatars.githubusercontent.com/u/54541944?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/khalidhussein957">khalidhussein957</a> | <a href="https://github.com/abdullahi4444"><img align="center" src="https://avatars.githubusercontent.com/u/173564581?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/abdullahi4444">abdullahi4444</a> | <a href="https://github.com/injineerdaacad"><img align="center" src="https://avatars.githubusercontent.com/u/197463939?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/injineerdaacad">injineerdaacad</a> |
 | Hargeisa | 43 | <a href="https://github.com/hamse122"><img align="center" src="https://avatars.githubusercontent.com/u/151635250?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hamse122">hamse122</a> | <a href="https://github.com/Eng-Shaab"><img align="center" src="https://avatars.githubusercontent.com/u/90378199?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Eng-Shaab">Eng-Shaab</a> | <a href="https://github.com/guuly05"><img align="center" src="https://avatars.githubusercontent.com/u/149082373?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/guuly05">guuly05</a> |
@@ -305,7 +305,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="305" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="485" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/hafsahassan23"><img align="center" src="https://avatars.githubusercontent.com/u/121978708?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hafsahassan23">hafsahassan23</a><br><sub>365+ days</sub> | <a href="https://github.com/saiid20k"><img align="center" src="https://avatars.githubusercontent.com/u/77093838?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/saiid20k">saiid20k</a><br><sub>365+ days</sub> | <a href="https://github.com/Eng-Mohamed-abdirahman"><img align="center" src="https://avatars.githubusercontent.com/u/174740359?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Eng-Mohamed-abdirahman">Eng-Mohamed-abdirahman</a><br><sub>110 days</sub> |
 | **Rising fastest** | <a href="https://github.com/abdullahi4444"><img align="center" src="https://avatars.githubusercontent.com/u/173564581?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/abdullahi4444">abdullahi4444</a><br><sub>+214%</sub> | <a href="https://github.com/Adam-Elmi"><img align="center" src="https://avatars.githubusercontent.com/u/121925340?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Adam-Elmi">Adam-Elmi</a><br><sub>+181%</sub> | <a href="https://github.com/abdulsalamhassan"><img align="center" src="https://avatars.githubusercontent.com/u/204730603?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/abdulsalamhassan">abdulsalamhassan</a><br><sub>+118%</sub> |

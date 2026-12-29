@@ -18,7 +18,7 @@ Public commits in the past year that name Claude as co-author. We check the high
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/planetis-m"><img src="https://avatars.githubusercontent.com/u/43617260?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/planetis-m">planetis-m</a></b><br><sub>Antonis&nbsp;Geralis</sub><br><br><b>1,007</b><br><sub>commits with Claude</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/planetis-m/naylib">naylib</a> ★ 363</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | With Claude | Of all commits | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Cranot"><img src="https://avatars.githubusercontent.com/u/44682693?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Cranot">Cranot</a></b><br><sub>Dimitris</sub> | **229** | 4.1% | <a href="https://github.com/Cranot/claude-code-guide">claude-code-guide</a><br><sub>★ 2.9k</sub> | CosmoHac |
 | 5 | <a href="https://github.com/ggozad"><img src="https://avatars.githubusercontent.com/u/183103?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ggozad">ggozad</a></b><br><sub>Yiorgis&nbsp;Gozadinos</sub> | **123** | 3.9% | <a href="https://github.com/ggozad/oterm">oterm</a><br><sub>★ 2.5k</sub> | haiku<br><sub>Athens</sub> |

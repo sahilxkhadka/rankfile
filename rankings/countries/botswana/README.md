@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/mehdiacho"><img src="https://avatars.githubusercontent.com/u/92388332?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mehdiacho">mehdiacho</a></b><br><sub>Mehdi&nbsp;Acho</sub><br><br><b>576</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/mehdiacho/AutoVision">AutoVision</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/rasali535"><img src="https://avatars.githubusercontent.com/u/222586583?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rasali535">rasali535</a></b><br><sub>Alpheaus&nbsp;Chiwaze</sub> | **568** | 3,018 |  | Ras Ali Labs |
 | 5 | <a href="https://github.com/BakangMonei"><img src="https://avatars.githubusercontent.com/u/78691569?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/BakangMonei">BakangMonei</a></b><br><sub>Monei&nbsp;Bakang</sub> | **564** | 1,238 | <a href="https://github.com/BakangMonei/MyAdminDashboard">MyAdminDashboard</a><br><sub>★ 6</sub> | <a href="https://github.com/SwiftIQ">SwiftIQ</a><br><sub>Gaborone</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/tiromodibedi"><img src="https://avatars.githubusercontent.com/u/25552978?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/tiromodibedi">tiromodibedi</a></b><br><sub>Tiro&nbsp;Modibedi</sub> | **286** | 2 |  | <sub>Gaborone</sub> |
 | 52 | <a href="https://github.com/kmneya"><img src="https://avatars.githubusercontent.com/u/171127981?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kmneya">kmneya</a></b><br><sub>Kebadiretse&nbsp;Neya</sub> | **269** | 89 |  | Botswana harvard aids P…<br><sub>Gaborone</sub> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/LuckyKatlegoChinaye"><img src="https://avatars.githubusercontent.com/u/198910658?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/LuckyKatlegoChinaye">LuckyKatlegoChinaye</a></b><br><sub>Lucky&nbsp;Katlego&nbsp;Chinaye</sub> | **171** | 60 | <a href="https://github.com/LuckyKatlegoChinaye/atom-expansion-engine">atom-expansion-en…</a><br><sub>★ 5</sub> |  |
 | 102 | <a href="https://github.com/bretantonio"><img src="https://avatars.githubusercontent.com/u/8401604?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/bretantonio">bretantonio</a></b><br><sub>Bret&nbsp;Joseph&nbsp;Antonio</sub> | **170** | 106 |  | Binc Lab<br><sub>Gaborone</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="289" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>18%</sub> | 40 | <a href="https://github.com/the-dezeray"><img align="center" src="https://avatars.githubusercontent.com/u/146452474?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/the-dezeray">the-dezeray</a> | <a href="https://github.com/kalungia"><img align="center" src="https://avatars.githubusercontent.com/u/85731451?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kalungia">kalungia</a> | <a href="https://github.com/mrdiin"><img align="center" src="https://avatars.githubusercontent.com/u/57068426?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mrdiin">mrdiin</a> |
 | <img src="../../art/languages/html.svg" width="12" height="12" alt="">&nbsp;HTML&nbsp;<sub>17%</sub> | 39 | <a href="https://github.com/Batoli19"><img align="center" src="https://avatars.githubusercontent.com/u/166249151?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Batoli19">Batoli19</a> | <a href="https://github.com/justindotdevv"><img align="center" src="https://avatars.githubusercontent.com/u/154703003?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/justindotdevv">justindotdevv</a> | <a href="https://github.com/ramokhua"><img align="center" src="https://avatars.githubusercontent.com/u/181190234?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ramokhua">ramokhua</a> |
@@ -297,14 +297,14 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="268" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="442" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Gaborone | 155 | <a href="https://github.com/darula-hpp"><img align="center" src="https://avatars.githubusercontent.com/u/24443769?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/darula-hpp">darula-hpp</a> | <a href="https://github.com/mwmiller"><img align="center" src="https://avatars.githubusercontent.com/u/6280000?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mwmiller">mwmiller</a> | <a href="https://github.com/rasali535"><img align="center" src="https://avatars.githubusercontent.com/u/222586583?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rasali535">rasali535</a> |
 | Francistown | 4 | <a href="https://github.com/lesley-cyborg"><img align="center" src="https://avatars.githubusercontent.com/u/122064840?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/lesley-cyborg">lesley-cyborg</a> | <a href="https://github.com/obmaikano"><img align="center" src="https://avatars.githubusercontent.com/u/21311513?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/obmaikano">obmaikano</a> | <a href="https://github.com/iamskottk"><img align="center" src="https://avatars.githubusercontent.com/u/326441779?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/iamskottk">iamskottk</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="302" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="482" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/BakangMonei"><img align="center" src="https://avatars.githubusercontent.com/u/78691569?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/BakangMonei">BakangMonei</a><br><sub>365+ days</sub> | <a href="https://github.com/lesley-cyborg"><img align="center" src="https://avatars.githubusercontent.com/u/122064840?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/lesley-cyborg">lesley-cyborg</a><br><sub>23 days</sub> | <a href="https://github.com/Koketso1999"><img align="center" src="https://avatars.githubusercontent.com/u/53305777?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Koketso1999">Koketso1999</a><br><sub>16 days</sub> |
 | **Rising fastest** | <a href="https://github.com/Bugitoy"><img align="center" src="https://avatars.githubusercontent.com/u/65559813?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Bugitoy">Bugitoy</a><br><sub>+289%</sub> | <a href="https://github.com/rasali535"><img align="center" src="https://avatars.githubusercontent.com/u/222586583?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rasali535">rasali535</a><br><sub>+215%</sub> | <a href="https://github.com/mehdiacho"><img align="center" src="https://avatars.githubusercontent.com/u/92388332?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mehdiacho">mehdiacho</a><br><sub>+90%</sub> |

@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/andrewheiss"><img src="https://avatars.githubusercontent.com/u/73663?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/andrewheiss">andrewheiss</a></b><br><sub>Andrew&nbsp;Heiss</sub><br><br><b>1,233</b><br><sub>followers</sub><br><br><sub>Georgetown University i… · Doha</sub><br><sub><a href="https://github.com/andrewheiss/hikmah-academic-quarto">hikmah-academic-q…</a> ★ 293</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/maljefairi"><img src="https://avatars.githubusercontent.com/u/45969744?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/maljefairi">maljefairi</a></b><br><sub>Mohammed&nbsp;Al-Jefairi</sub> | **591** | 346 | <a href="https://github.com/maljefairi/github-trending-daily">github-trending-d…</a><br><sub>★ 5</sub> | Qatar IT |
 | 5 | <a href="https://github.com/Aymen311"><img src="https://avatars.githubusercontent.com/u/59454072?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Aymen311">Aymen311</a></b><br><sub>Aymene&nbsp;Berriche</sub> | **572** | 466 | <a href="https://github.com/Aymen311/AI-DAY-WORKSHOP-NLP-TRANSFORMERS">AI-DAY-WORKSHOP-N…</a><br><sub>★ 8</sub> | QCRI<br><sub>Doha</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/lioncarnes"><img src="https://avatars.githubusercontent.com/u/201207048?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/lioncarnes">lioncarnes</a></b><br><sub>Mert&nbsp;Can&nbsp;Ozdemir</sub> | **46** | 82 | <a href="https://github.com/lioncarnes/Akakce.com">Akakce.com</a><br><sub>★ 8</sub> | Junior QA Automation Te… |
 | 52 | <a href="https://github.com/rafatahmed"><img src="https://avatars.githubusercontent.com/u/11280478?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rafatahmed">rafatahmed</a></b><br><sub>Rafat&nbsp;A.&nbsp;Al&nbsp;Khashan</sub> | **43** | 640 | <a href="https://github.com/rafatahmed/l10n_jo">l10n&#95;jo</a><br><sub>★ 2</sub> | Flaha Agri Tech |

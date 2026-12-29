@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/shenxianpeng"><img src="https://avatars.githubusercontent.com/u/3353385?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/shenxianpeng">shenxianpeng</a></b><br><sub>Xianpeng&nbsp;Shen</sub><br><br><b>853</b><br><sub>points</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/shenxianpeng/gitstats">gitstats</a> ★ 102</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/mjudeikis"><img src="https://avatars.githubusercontent.com/u/3225744?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mjudeikis">mjudeikis</a></b><br><sub>Mangirdas&nbsp;Judeikis</sub> | **836** | 4,481 | <a href="https://github.com/mjudeikis/redis-openshift">redis-openshift</a><br><sub>★ 27</sub> | &#64;synpse-hq &#64;kcp-dev &#64;ku… |
 | 5 | <a href="https://github.com/savonarola"><img src="https://avatars.githubusercontent.com/u/4236?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/savonarola">savonarola</a></b><br><sub>Ilia&nbsp;Averianov</sub> | **808** | 2,108 | <a href="https://github.com/savonarola/pulse-meter">pulse-meter</a><br><sub>★ 48</sub> | <a href="https://github.com/emqx">emqx</a><br><sub>Vilnius</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/spajus"><img src="https://avatars.githubusercontent.com/u/70706?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/spajus">spajus</a></b> | **591** | 163 | <a href="https://github.com/spajus/hubot-control">hubot-control</a><br><sub>★ 320</sub> | <a href="https://github.com/kodolinija">kodolinija</a><br><sub>Vilnius</sub> |
 | 52 | <a href="https://github.com/mistermantas"><img src="https://avatars.githubusercontent.com/u/11616378?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mistermantas">mistermantas</a></b><br><sub>Mantas&nbsp;Vilčinskas</sub> | **582** | 289 | <a href="https://github.com/mistermantas/hop-on-discord">hop-on-discord</a><br><sub>★ 26</sub> | CEO &#64;uncascade |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/ideag"><img src="https://avatars.githubusercontent.com/u/3252474?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ideag">ideag</a></b><br><sub>Arūnas&nbsp;Liuiza</sub> | **457** | 642 | <a href="https://github.com/ideag/gust">gust</a><br><sub>★ 67</sub> | Tiny Plugin Labs<br><sub>Kaunas</sub> |
 | 102 | <a href="https://github.com/cx-lukas-salkauskas-x"><img src="https://avatars.githubusercontent.com/u/524216?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/cx-lukas-salkauskas-x">cx-lukas-salkauskas-x</a></b><br><sub>Lukas&nbsp;Salkauskas</sub> | **453** | 1 | <a href="https://github.com/cx-lukas-salkauskas-x/InAppPy">InAppPy</a><br><sub>★ 217</sub> | <sub>Vilnius</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="188" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="362" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>17%</sub> | 42 | <a href="https://github.com/domasx2"><img align="center" src="https://avatars.githubusercontent.com/u/847684?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/domasx2">domasx2</a> | <a href="https://github.com/podo"><img align="center" src="https://avatars.githubusercontent.com/u/136778?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/podo">podo</a> | <a href="https://github.com/lekevicius"><img align="center" src="https://avatars.githubusercontent.com/u/218656?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/lekevicius">lekevicius</a> |
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>12%</sub> | 29 | <a href="https://github.com/shenxianpeng"><img align="center" src="https://avatars.githubusercontent.com/u/3353385?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/shenxianpeng">shenxianpeng</a> | <a href="https://github.com/usta"><img align="center" src="https://avatars.githubusercontent.com/u/112882?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/usta">usta</a> | <a href="https://github.com/kedder"><img align="center" src="https://avatars.githubusercontent.com/u/59499?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kedder">kedder</a> |
@@ -297,14 +297,14 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="332" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="506" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Vilnius | 135 | <a href="https://github.com/kibertoad"><img align="center" src="https://avatars.githubusercontent.com/u/1847934?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kibertoad">kibertoad</a> | <a href="https://github.com/savonarola"><img align="center" src="https://avatars.githubusercontent.com/u/4236?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/savonarola">savonarola</a> | <a href="https://github.com/bring-shrubbery"><img align="center" src="https://avatars.githubusercontent.com/u/29360707?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/bring-shrubbery">bring-shrubbery</a> |
 | Kaunas | 25 | <a href="https://github.com/norkunas"><img align="center" src="https://avatars.githubusercontent.com/u/2722872?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/norkunas">norkunas</a> | <a href="https://github.com/mkobuolys"><img align="center" src="https://avatars.githubusercontent.com/u/17415795?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mkobuolys">mkobuolys</a> | <a href="https://github.com/GiedriusS"><img align="center" src="https://avatars.githubusercontent.com/u/2377233?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/GiedriusS">GiedriusS</a> |
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="307" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="487" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/ekvedaras"><img align="center" src="https://avatars.githubusercontent.com/u/3586184?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ekvedaras">ekvedaras</a><br><sub>134 days</sub> | <a href="https://github.com/bring-shrubbery"><img align="center" src="https://avatars.githubusercontent.com/u/29360707?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/bring-shrubbery">bring-shrubbery</a><br><sub>128 days</sub> | <a href="https://github.com/jutaz"><img align="center" src="https://avatars.githubusercontent.com/u/1277553?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jutaz">jutaz</a><br><sub>127 days</sub> |
 | **Rising fastest** | <a href="https://github.com/YaroST12"><img align="center" src="https://avatars.githubusercontent.com/u/26440429?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/YaroST12">YaroST12</a><br><sub>+704%</sub> | <a href="https://github.com/jvitkauskas"><img align="center" src="https://avatars.githubusercontent.com/u/9928675?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/jvitkauskas">jvitkauskas</a><br><sub>+544%</sub> | <a href="https://github.com/aurimasniekis"><img align="center" src="https://avatars.githubusercontent.com/u/15481?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/aurimasniekis">aurimasniekis</a><br><sub>+360%</sub> |

@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/mrabukar"><img src="https://avatars.githubusercontent.com/u/119770906?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/mrabukar">mrabukar</a></b><br><sub>Mr&nbsp;Abukar</sub><br><br><b>11,015</b><br><sub>contributions</sub><br><br><sub><a href="https://github.com/Loranet-Technologies">Loranet-Technologies</a> · Mogadisho</sub><br><sub><a href="https://github.com/mrabukar/community">community</a> ★ 1</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/a4koshin"><img src="https://avatars.githubusercontent.com/u/136695592?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/a4koshin">a4koshin</a></b><br><sub>Abdirahman&nbsp;Kooshin</sub> | **10,411** | 4,274 | <a href="https://github.com/a4koshin/HR_backup">HR&#95;backup</a><br><sub>★ 2</sub> | Jamhuuriya university o… |
 | 5 | <a href="https://github.com/khalidhussein957"><img src="https://avatars.githubusercontent.com/u/54541944?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/khalidhussein957">khalidhussein957</a></b><br><sub>khalid&nbsp;Hussein</sub> | **8,308** | 269 | <a href="https://github.com/khalidhussein957/khalidhussein957">khalidhussein957</a><br><sub>★ 11</sub> | Impetik Ltd |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/abdullahiheart"><img src="https://avatars.githubusercontent.com/u/88888213?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/abdullahiheart">abdullahiheart</a></b><br><sub>Abdullahi&nbsp;Yusuf</sub> | **1,318** | 5 |  | Autosom |
 | 52 | <a href="https://github.com/apdufath"><img src="https://avatars.githubusercontent.com/u/221118550?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/apdufath">apdufath</a></b><br><sub>Abdifatah&nbsp;Bashe</sub> | **1,270** | 1,270 | <a href="https://github.com/apdufath/apdufath">apdufath</a><br><sub>★ 31</sub> | <sub>Hargeisa Somaliland</sub> |

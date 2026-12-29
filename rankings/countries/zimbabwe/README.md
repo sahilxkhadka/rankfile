@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/zinyando"><img src="https://avatars.githubusercontent.com/u/806774?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/zinyando">zinyando</a></b><br><sub>Lennex&nbsp;Zinyando</sub><br><br><b>775</b><br><sub>points</sub><br><br><sub>Izwi AI · Harare</sub><br><sub><a href="https://github.com/zinyando/crewai_conversational_chatbot">crewai&#95;conversati…</a> ★ 50</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/KumaloWilson"><img src="https://avatars.githubusercontent.com/u/121590986?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/KumaloWilson">KumaloWilson</a></b><br><sub>Wilson&nbsp;Kumalo</sub> | **763** | 1,532 | <a href="https://github.com/KumaloWilson/zinwa">zinwa</a><br><sub>★ 6</sub> | <a href="https://github.com/Neotree">Neotree</a> |
 | 5 | <a href="https://github.com/codewithkin"><img src="https://avatars.githubusercontent.com/u/125105023?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/codewithkin">codewithkin</a></b><br><sub>Kin&nbsp;Leon&nbsp;Zinzombe</sub> | **760** | 9,654 | <a href="https://github.com/codewithkin/myportfolio">myportfolio</a><br><sub>★ 3</sub> | GroundUpMVP<br><sub>Mutare</sub> |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/SageTendo"><img src="https://avatars.githubusercontent.com/u/39864316?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/SageTendo">SageTendo</a></b><br><sub>Nyasha</sub> | **446** | 273 | <a href="https://github.com/SageTendo/mal-stremio-addon">mal-stremio-addon</a><br><sub>★ 67</sub> | <sub>Harare</sub> |
 | 52 | <a href="https://github.com/Tadiwr"><img src="https://avatars.githubusercontent.com/u/80280920?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Tadiwr">Tadiwr</a></b><br><sub>Tadiwanashe&nbsp;Shangwa</sub> | **446** | 25 | <a href="https://github.com/Tadiwr/uncleblob">uncleblob</a><br><sub>★ 2</sub> | <a href="https://github.com/codaptdev">codaptdev</a> |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/Zawala"><img src="https://avatars.githubusercontent.com/u/87924723?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Zawala">Zawala</a></b><br><sub>Kelvin&nbsp;zawala</sub> | **314** | 157 | <a href="https://github.com/Zawala/frappe-ocr">frappe-ocr</a><br><sub>★ 3</sub> | <sub>Harare</sub> |
 | 102 | <a href="https://github.com/Jindantesparda"><img src="https://avatars.githubusercontent.com/u/72155322?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Jindantesparda">Jindantesparda</a></b> | **313** | 229 | <a href="https://github.com/Jindantesparda/Gendo">Gendo</a><br><sub>★ 3</sub> | <sub>Mutare</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="120" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="244" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>21%</sub> | 50 | <a href="https://github.com/zinyando"><img align="center" src="https://avatars.githubusercontent.com/u/806774?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/zinyando">zinyando</a> | <a href="https://github.com/xeroxzen"><img align="center" src="https://avatars.githubusercontent.com/u/40607507?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/xeroxzen">xeroxzen</a> | <a href="https://github.com/Shewart"><img align="center" src="https://avatars.githubusercontent.com/u/105489800?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Shewart">Shewart</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>17%</sub> | 41 | <a href="https://github.com/farmhutsoftwareteam"><img align="center" src="https://avatars.githubusercontent.com/u/108745208?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/farmhutsoftwareteam">farmhutsoftwareteam</a> | <a href="https://github.com/kculz"><img align="center" src="https://avatars.githubusercontent.com/u/52626263?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/kculz">kculz</a> | <a href="https://github.com/loktioncode"><img align="center" src="https://avatars.githubusercontent.com/u/34088550?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/loktioncode">loktioncode</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="247" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="421" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Harare | 129 | <a href="https://github.com/iamngoni"><img align="center" src="https://avatars.githubusercontent.com/u/38191932?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/iamngoni">iamngoni</a> | <a href="https://github.com/zinyando"><img align="center" src="https://avatars.githubusercontent.com/u/806774?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/zinyando">zinyando</a> | <a href="https://github.com/fariraimasocha"><img align="center" src="https://avatars.githubusercontent.com/u/114150009?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/fariraimasocha">fariraimasocha</a> |
 | Bulawayo | 27 | <a href="https://github.com/KumaloWilson"><img align="center" src="https://avatars.githubusercontent.com/u/121590986?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/KumaloWilson">KumaloWilson</a> | <a href="https://github.com/tonderaikawere"><img align="center" src="https://avatars.githubusercontent.com/u/176799652?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/tonderaikawere">tonderaikawere</a> | <a href="https://github.com/aurthurm"><img align="center" src="https://avatars.githubusercontent.com/u/17094364?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/aurthurm">aurthurm</a> |
@@ -305,7 +305,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="297" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="477" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/Shewart"><img align="center" src="https://avatars.githubusercontent.com/u/105489800?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/Shewart">Shewart</a><br><sub>94 days</sub> | <a href="https://github.com/zinyando"><img align="center" src="https://avatars.githubusercontent.com/u/806774?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/zinyando">zinyando</a><br><sub>20 days</sub> | <a href="https://github.com/TinevimboMusingadi"><img align="center" src="https://avatars.githubusercontent.com/u/166826266?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/TinevimboMusingadi">TinevimboMusingadi</a><br><sub>19 days</sub> |
 | **Rising fastest** | <a href="https://github.com/DonnC"><img align="center" src="https://avatars.githubusercontent.com/u/47761288?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/DonnC">DonnC</a><br><sub>+473%</sub> | <a href="https://github.com/rileyhawk1417"><img align="center" src="https://avatars.githubusercontent.com/u/42723553?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/rileyhawk1417">rileyhawk1417</a><br><sub>+236%</sub> | <a href="https://github.com/ShannonT20"><img align="center" src="https://avatars.githubusercontent.com/u/76250328?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ShannonT20">ShannonT20</a><br><sub>+160%</sub> |

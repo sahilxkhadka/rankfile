@@ -18,7 +18,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/richardsolomou"><img src="https://avatars.githubusercontent.com/u/2622273?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/richardsolomou">richardsolomou</a></b><br><sub>Richard&nbsp;Solomou</sub><br><br><b>840</b><br><sub>points</sub><br><br><sub><a href="https://github.com/PostHog">PostHog</a></sub><br><sub><a href="https://github.com/richardsolomou/next-safe-route">next-safe-route</a> ★ 36</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/siyabendoezdemir"><img src="https://avatars.githubusercontent.com/u/57148521?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/siyabendoezdemir">siyabendoezdemir</a></b><br><sub>Siya</sub> | **794** | 4,053 | <a href="https://github.com/siyabendoezdemir/appmafia-calai-clone">appmafia-calai-cl…</a><br><sub>★ 93</sub> | CIYA |
 | 5 | <a href="https://github.com/polterguy"><img src="https://avatars.githubusercontent.com/u/8466933?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/polterguy">polterguy</a></b><br><sub>Thomas&nbsp;Hansen</sub> | **792** | 2,198 | <a href="https://github.com/polterguy/magic">magic</a><br><sub>★ 1.3k</sub> | AINIRO.IO |
@@ -70,7 +70,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/rah-emil"><img src="https://avatars.githubusercontent.com/u/40515235?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/rah-emil">rah-emil</a></b><br><sub>Rah&nbsp;Emil</sub> | **598** | 91 | <a href="https://github.com/rah-emil/easy-toggler">easy-toggler</a><br><sub>★ 44</sub> | RERA PropTech OU<br><sub>Limassol</sub> |
 | 52 | <a href="https://github.com/loiclaudet"><img src="https://avatars.githubusercontent.com/u/8344874?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/loiclaudet">loiclaudet</a></b><br><sub>lodz</sub> | **590** | 101 | <a href="https://github.com/loiclaudet/block-explorer">block-explorer</a><br><sub>★ 5</sub> |  |
@@ -127,7 +127,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 <details><summary><b>101 to 250</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Score | Contributions | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 101 | <a href="https://github.com/mbg033"><img src="https://avatars.githubusercontent.com/u/411612?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/mbg033">mbg033</a></b><br><sub>Ilya&nbsp;Kitaev</sub> | **436** | 16 | <a href="https://github.com/mbg033/openvpn-openwrt-fuckrkn">openvpn-openwrt-f…</a><br><sub>★ 6</sub> |  |
 | 102 | <a href="https://github.com/kulesa"><img src="https://avatars.githubusercontent.com/u/9461?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kulesa">kulesa</a></b><br><sub>Alexey&nbsp;Kuleshov</sub> | **433** | 2 | <a href="https://github.com/kulesa/redmine_better_gantt_chart">redmine&#95;better&#95;ga…</a><br><sub>★ 194</sub> | <sub>Limassol</sub> |
@@ -284,7 +284,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Languages
 
-| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="153" height="1" alt=""> |
+| Language | People | First | Second | Third<img align="right" src="../../art/space.svg" width="327" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | <img src="../../art/languages/python.svg" width="12" height="12" alt="">&nbsp;Python&nbsp;<sub>21%</sub> | 50 | <a href="https://github.com/ei-grad"><img align="center" src="https://avatars.githubusercontent.com/u/78607?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/ei-grad">ei-grad</a> | <a href="https://github.com/NikolasMarkou"><img align="center" src="https://avatars.githubusercontent.com/u/1175820?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NikolasMarkou">NikolasMarkou</a> | <a href="https://github.com/mdevaev"><img align="center" src="https://avatars.githubusercontent.com/u/416259?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/mdevaev">mdevaev</a> |
 | <img src="../../art/languages/javascript.svg" width="12" height="12" alt="">&nbsp;JavaScript&nbsp;<sub>19%</sub> | 46 | <a href="https://github.com/zloirock"><img align="center" src="https://avatars.githubusercontent.com/u/2213682?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/zloirock">zloirock</a> | <a href="https://github.com/wakqasahmed"><img align="center" src="https://avatars.githubusercontent.com/u/4486133?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/wakqasahmed">wakqasahmed</a> | <a href="https://github.com/sakno"><img align="center" src="https://avatars.githubusercontent.com/u/1043452?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sakno">sakno</a> |
@@ -297,7 +297,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Cities
 
-| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="264" height="1" alt=""> |
+| City | People | First | Second | Third<img align="right" src="../../art/space.svg" width="438" height="1" alt=""> |
 |:--|--:|:--|:--|:--|
 | Limassol | 58 | <a href="https://github.com/FZambia"><img align="center" src="https://avatars.githubusercontent.com/u/1196565?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/FZambia">FZambia</a> | <a href="https://github.com/lisachenko"><img align="center" src="https://avatars.githubusercontent.com/u/640114?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/lisachenko">lisachenko</a> | <a href="https://github.com/AxGord"><img align="center" src="https://avatars.githubusercontent.com/u/1049395?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/AxGord">AxGord</a> |
 | Nicosia | 26 | <a href="https://github.com/sakno"><img align="center" src="https://avatars.githubusercontent.com/u/1043452?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/sakno">sakno</a> | <a href="https://github.com/NicosNicolaou16"><img align="center" src="https://avatars.githubusercontent.com/u/59845938?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/NicosNicolaou16">NicosNicolaou16</a> | <a href="https://github.com/paracycle"><img align="center" src="https://avatars.githubusercontent.com/u/224488?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/paracycle">paracycle</a> |
@@ -305,7 +305,7 @@ The score is out of 1,000: steady days, volume, teamwork, followers and stars. [
 
 ## Also leading
 
-| | First | Second | Third<img align="right" src="../../art/space.svg" width="283" height="1" alt=""> |
+| | First | Second | Third<img align="right" src="../../art/space.svg" width="463" height="1" alt=""> |
 |:--|:--|:--|:--|
 | **Longest streak** | <a href="https://github.com/andreasasprou"><img align="center" src="https://avatars.githubusercontent.com/u/8077469?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/andreasasprou">andreasasprou</a><br><sub>365+ days</sub> | <a href="https://github.com/asimcanyagiz"><img align="center" src="https://avatars.githubusercontent.com/u/89473605?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/asimcanyagiz">asimcanyagiz</a><br><sub>141 days</sub> | <a href="https://github.com/krinkin"><img align="center" src="https://avatars.githubusercontent.com/u/628699?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/krinkin">krinkin</a><br><sub>141 days</sub> |
 | **Rising fastest** | <a href="https://github.com/zloirock"><img align="center" src="https://avatars.githubusercontent.com/u/2213682?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/zloirock">zloirock</a><br><sub>+526%</sub> | <a href="https://github.com/avalur"><img align="center" src="https://avatars.githubusercontent.com/u/5484105?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/avalur">avalur</a><br><sub>+487%</sub> | <a href="https://github.com/hypnoglow"><img align="center" src="https://avatars.githubusercontent.com/u/4853075?s=48" width="24" height="24" alt=""></a>&nbsp;<a href="https://github.com/hypnoglow">hypnoglow</a><br><sub>+309%</sub> |

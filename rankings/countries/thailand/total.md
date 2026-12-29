@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/katopz"><img src="https://avatars.githubusercontent.com/u/97060?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/katopz">katopz</a></b><br><sub>Todsaporn&nbsp;Banjerdkit</sub><br><br><b>71,631</b><br><sub>contributions</sub><br><br><sub>Bangkok</sub><br><sub><a href="https://github.com/katopz/best-practices">best-practices</a> ★ 946</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/sobri909"><img src="https://avatars.githubusercontent.com/u/1203835?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/sobri909">sobri909</a></b><br><sub>Matt&nbsp;Greenfield</sub> | **37,322** | 222 | <a href="https://github.com/sobri909/MGBoxKit">MGBoxKit</a><br><sub>★ 1.8k</sub> | Big Paua<br><sub>Tokyo</sub> |
 | 5 | <a href="https://github.com/dixonsatit"><img src="https://avatars.githubusercontent.com/u/1027274?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/dixonsatit">dixonsatit</a></b><br><sub>Sathit&nbsp;Seethaphon</sub> | **36,778** | 558 | <a href="https://github.com/dixonsatit/lemp-docker-tutorial">lemp-docker-tutor…</a><br><sub>★ 21</sub> | Khon Kaen Hospital |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/anoochit"><img src="https://avatars.githubusercontent.com/u/1182518?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/anoochit">anoochit</a></b><br><sub>Anuchit&nbsp;Chalothorn</sub> | **4,574** | 1,474 | <a href="https://github.com/anoochit/arduino-quadruped-robot">arduino-quadruped…</a><br><sub>★ 128</sub> | <sub>Nakhon Ratchasima</sub> |
 | 52 | <a href="https://github.com/ezbz"><img src="https://avatars.githubusercontent.com/u/710309?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ezbz">ezbz</a></b><br><sub>Erez&nbsp;Mazor</sub> | **4,437** | 43 | <a href="https://github.com/ezbz/gitlabber">gitlabber</a><br><sub>★ 524</sub> |  |

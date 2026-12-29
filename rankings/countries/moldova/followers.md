@@ -18,7 +18,7 @@ Followers on GitHub today. These are the first 100.
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/CyberShadow"><img src="https://avatars.githubusercontent.com/u/160894?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/CyberShadow">CyberShadow</a></b><br><sub>Vladimir&nbsp;Panteleev</sub><br><br><b>521</b><br><sub>followers</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/CyberShadow/aconfmgr">aconfmgr</a> ★ 1.7k</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/messsimo"><img src="https://avatars.githubusercontent.com/u/163902601?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/messsimo">messsimo</a></b><br><sub>Daniel&nbsp;Mihai</sub> | **350** | 108 | <a href="https://github.com/messsimo/rondo_cafe">rondo&#95;cafe</a><br><sub>★ 4</sub> |  |
 | 5 | <a href="https://github.com/nickmessing"><img src="https://avatars.githubusercontent.com/u/1633826?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/nickmessing">nickmessing</a></b><br><sub>Nick&nbsp;Messing</sub> | **346** | 669 | <a href="https://github.com/nickmessing/babel-plugin-jsx-v-model">babel-plugin-jsx-…</a><br><sub>★ 155</sub> | itcare.net<br><sub>Chisinau</sub> |
@@ -70,7 +70,7 @@ Followers on GitHub today. These are the first 100.
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Followers | Score | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/PlugaruT"><img src="https://avatars.githubusercontent.com/u/6437932?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/PlugaruT">PlugaruT</a></b><br><sub>Tudor&nbsp;Plugaru</sub> | **49** | 568 | <a href="https://github.com/PlugaruT/wingpanel-indicator-sys-monitor">wingpanel-indicat…</a><br><sub>★ 85</sub> | <a href="https://github.com/gorgias">gorgias</a> |
 | 52 | <a href="https://github.com/vitaliel"><img src="https://avatars.githubusercontent.com/u/995?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/vitaliel">vitaliel</a></b><br><sub>Vitalie&nbsp;Lazu</sub> | **49** | 347 | <a href="https://github.com/vitaliel/cia_rails">cia&#95;rails</a><br><sub>★ 5</sub> |  |

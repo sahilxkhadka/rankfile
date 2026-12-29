@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/luismts"><img src="https://avatars.githubusercontent.com/u/20643876?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/luismts">luismts</a></b><br><sub>Luis&nbsp;Matos</sub><br><br><b>17,200</b><br><sub>contributions</sub><br><br><sub>&#64;lacomarcaDO &#64;xamarinun…</sub><br><sub><a href="https://github.com/luismts/ValidationRulesPlugin">ValidationRulesPl…</a> ★ 67</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/kaioken"><img src="https://avatars.githubusercontent.com/u/118385?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/kaioken">kaioken</a></b><br><sub>Max&nbsp;Castro</sub> | **13,952** | 11,759 | <a href="https://github.com/kaioken/php-sdk">php-sdk</a><br><sub>★ 1</sub> | <a href="https://github.com/mctekk">mctekk</a> |
 | 5 | <a href="https://github.com/ricardov03"><img src="https://avatars.githubusercontent.com/u/2243870?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ricardov03">ricardov03</a></b><br><sub>Ricardo&nbsp;A.&nbsp;Vargas&nbsp;R.</sub> | **12,069** | 2,994 | <a href="https://github.com/ricardov03/awesome-laravel-professionals">awesome-laravel-p…</a><br><sub>★ 26</sub> | SEISIGMA SRL |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/YesnielX"><img src="https://avatars.githubusercontent.com/u/35044004?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/YesnielX">YesnielX</a></b><br><sub>Yesniel</sub> | **2,098** | 220 | <a href="https://github.com/YesnielX/simple-password-generator-python">simple-password-g…</a><br><sub>★ 5</sub> |  |
 | 52 | <a href="https://github.com/FredPeal"><img src="https://avatars.githubusercontent.com/u/22231077?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/FredPeal">FredPeal</a></b><br><sub>Frederick&nbsp;Peñalo</sub> | **2,081** | 2,055 | <a href="https://github.com/FredPeal/PrinterFiscalPHP">PrinterFiscalPHP</a><br><sub>★ 5</sub> | McTekk SRL |

@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/agentzh"><img src="https://avatars.githubusercontent.com/u/56241?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/agentzh">agentzh</a></b><br><sub>Yichun&nbsp;Zhang</sub><br><br><b>94,965</b><br><sub>contributions</sub><br><br><sub>OpenResty Inc. · San Francisco Bay Area</sub><br><sub><a href="https://github.com/agentzh/sshbatch">sshbatch</a> ★ 115</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/t3dotgg"><img src="https://avatars.githubusercontent.com/u/6751787?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/t3dotgg">t3dotgg</a></b><br><sub>Theo&nbsp;Browne</sub> | **87,658** | 17,519 | <a href="https://github.com/t3dotgg/stripe-recommendations">stripe-recommenda…</a><br><sub>★ 6.5k</sub> | CEO &#64; Ping.gg<br><sub>San Francisco</sub> |
 | 5 | <a href="https://github.com/chiphuyen"><img src="https://avatars.githubusercontent.com/u/11997567?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/chiphuyen">chiphuyen</a></b><br><sub>Chip&nbsp;Huyen</sub> | **75,619** | 11 | <a href="https://github.com/chiphuyen/aie-book">aie-book</a><br><sub>★ 19k</sub> | <sub>San Francisco</sub> |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/felangel"><img src="https://avatars.githubusercontent.com/u/8855632?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/felangel">felangel</a></b><br><sub>Felix&nbsp;Angelov</sub> | **6,731** | 647 | <a href="https://github.com/felangel/bloc">bloc</a><br><sub>★ 12k</sub> | <sub>Chicago</sub> |
 | 52 | <a href="https://github.com/cheshire137"><img src="https://avatars.githubusercontent.com/u/82317?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/cheshire137">cheshire137</a></b><br><sub>Sarah&nbsp;Vessels</sub> | **6,646** | 104 | <a href="https://github.com/cheshire137/hubnav">hubnav</a><br><sub>★ 151</sub> | GitHub &#64;github<br><sub>Nashville</sub> |

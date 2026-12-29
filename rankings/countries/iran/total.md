@@ -18,7 +18,7 @@ Public and private contributions in the past year. The private ones show only fo
 <td align="center" valign="top" width="33%"><img src="../../art/place-3.svg" width="320" alt="Number 3"><br><br><a href="https://github.com/HamiParsa"><img src="https://avatars.githubusercontent.com/u/227557537?s=208" width="104" height="104" alt=""></a><br><b><a href="https://github.com/HamiParsa">HamiParsa</a></b><br><sub>Hami</sub><br><br><b>11,405</b><br><sub>contributions</sub><br><br><sub>&nbsp;</sub><br><sub><a href="https://github.com/HamiParsa/My-Messenger">My-Messenger</a> ★ 22</sub><br><br></td>
 </tr></table>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 4 | <a href="https://github.com/Arbabpouri"><img src="https://avatars.githubusercontent.com/u/88272644?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Arbabpouri">Arbabpouri</a></b><br><sub>MohammadMahdi&nbsp;Arbabpouri</sub> | **10,458** | 1,388 | <a href="https://github.com/Arbabpouri/InstagramUserLeecher">InstagramUserLeec…</a><br><sub>★ 24</sub> |  |
 | 5 | <a href="https://github.com/Royatvand"><img src="https://avatars.githubusercontent.com/u/211873539?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/Royatvand">Royatvand</a></b> | **8,517** | 8,361 | <a href="https://github.com/Royatvand/mql5-risk-manager">mql5-risk-manager</a><br><sub>★ 31</sub> |  |
@@ -70,7 +70,7 @@ Public and private contributions in the past year. The private ones show only fo
 
 <details><summary><b>51 to 100</b></summary>
 
-| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="165" height="1" alt=""> |
+| # | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Developer | Total | Public | Known for | Works at<img align="right" src="../../art/space.svg" width="175" height="1" alt=""> |
 |:-:|:-:|:--|--:|--:|:--|:--|
 | 51 | <a href="https://github.com/ah-nemati"><img src="https://avatars.githubusercontent.com/u/68587481?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/ah-nemati">ah-nemati</a></b><br><sub>nemati&nbsp;amirhosein</sub> | **1,052** | 179 | <a href="https://github.com/ah-nemati/Compress-Images">Compress-Images</a><br><sub>★ 5</sub> |  |
 | 52 | <a href="https://github.com/itzhoman"><img src="https://avatars.githubusercontent.com/u/141469358?s=72" width="36" height="36" alt=""></a> | <b><a href="https://github.com/itzhoman">itzhoman</a></b><br><sub>Hooman&nbsp;Hajimohamadi</sub> | **1,022** | 125 | <a href="https://github.com/itzhoman/itzhoman">itzhoman</a><br><sub>★ 8</sub> |  |
