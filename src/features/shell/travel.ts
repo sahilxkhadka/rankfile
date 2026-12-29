@@ -1,5 +1,5 @@
 import { usePathname } from 'next/navigation';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 
 let back = false;
 /** How many of our pages are behind this one. A developer's page starts the count again, so it asks the browser where the visitor came from. */
@@ -9,6 +9,15 @@ export const cameFromHere = () => depth > 0;
 
 /** The page's address, without the slash that static hosts add. */
 export const usePath = () => usePathname().replace(/(.)\/$/, '$1');
+
+const never = () => () => {};
+/** Unknown addresses all get the same ready-made page, which was built without knowing the address. */
+const unknown = typeof document !== 'undefined' && document.title.startsWith('Page not found');
+/** The address to light the menu by. It starts out as the ready-made page had it, so React finds the page it expects. */
+export function useMenuPath() {
+  const path = usePath();
+  return useSyncExternalStore(never, () => path, () => (unknown ? '/404' : path));
+}
 
 /** Which side a new page arrives from: the right when going deeper, the left when coming back. Nothing on a first visit. */
 export function useArrival(path: string) {

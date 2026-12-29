@@ -9,7 +9,7 @@ import { Button } from '@/components/ui/button';
 import { openSearch } from '@/features/search/open';
 import { toTop } from '@/lib/smooth';
 import { Theme } from './Theme';
-import { cameFromHere, usePath } from './travel';
+import { cameFromHere, useMenuPath } from './travel';
 
 type Place = { to: string; label: string; icon: LucideIcon };
 const HOME: Place = { to: '/', label: 'Home', icon: HouseIcon };
@@ -20,7 +20,7 @@ const PLACES: Place[] = [
 const MAIN = [...PLACES, { to: '/how', label: 'How it works' }];
 
 export function Nav() {
-  const path = usePath();
+  const path = useMenuPath();
   // A country is a ranking and a developer is reached through one, so Rankings stays lit there.
   const lit = (to: string) => path === to || (to === '/rankings' && /^\/(country|dev)(\/|$)/.test(path));
   const state = (to: string) => ({ className: lit(to) ? 'active' : undefined, 'aria-current': path === to ? ('page' as const) : undefined });
