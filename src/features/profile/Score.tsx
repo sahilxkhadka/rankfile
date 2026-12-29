@@ -1,5 +1,6 @@
 import { SCORE_PARTS, claudeCommits, claudeShare } from '@pipeline/metrics.mjs';
 import type { CSSProperties } from 'react';
+import { Info } from '@/components/Info';
 import { Link } from '@/components/Link';
 import { Seen } from '@/components/Seen';
 import { num, plural } from '@/lib/format';
@@ -17,7 +18,7 @@ const BEHIND: Record<string, (u: User) => string> = {
 /** The score as squares of ten points, a row for each part. The last one is as solid as the points that are left for it. */
 export const Points = ({ user: u }: { user: User }) => (
   <Seen className="points">
-    <h2>Where the {num(u.score)} comes from</h2>
+    <h2>Where the {num(u.score)} comes from{'\u00a0'}<Info label="How the score works">Five parts add up to 1,000. Each square is 10 points. <Link href="/how">How the score works</Link></Info></h2>
     <ul>
       {SCORE_PARTS.map((part, i) => {
         const points = part.of(u) * part.weight;
@@ -30,7 +31,6 @@ export const Points = ({ user: u }: { user: User }) => (
         );
       })}
     </ul>
-    <p>Each square is 10 points. <Link href="/how">How the score works</Link></p>
   </Seen>
 );
 
@@ -38,16 +38,16 @@ export const Points = ({ user: u }: { user: User }) => (
 export function WithClaude({ user: u }: { user: User }) {
   const [count, share] = [claudeCommits(u), claudeShare(u)];
   const lit = share ? Math.max(1, Math.round(share)) : 0;
-  const note = !count ? 'No public commits this year name Claude as co-author.'
-    : share === null ? 'They ship public commits with Claude, but their work is copied into so many repositories that a count would mislead.'
-      : `${num(count)} public commit${count === 1 ? '' : 's'} this year name${count === 1 ? 's' : ''} Claude as co-author. Each square is 1% of the commits GitHub search finds.`;
+  const unclear = share === null;
   return (
     <Seen className="with-claude">
-      <h2>Written with Claude</h2>
+      <h2>Written with Claude{'\u00a0'}<Info label="How this is counted">{unclear
+        ? 'They ship public commits with Claude, but their work is copied into so many repositories that a count would mislead.'
+        : 'Public commits this year that name Claude as co-author. Each square is 1% of the commits GitHub search finds.'} <Link href="/how#claude">How we count</Link></Info></h2>
       <div>
-        <div><strong>{share === null ? 'Yes' : `${share}%`}</strong><p>{note}</p>
+        <div><strong>{unclear ? 'Yes' : `${share}%`}</strong><p>{unclear ? 'Count unclear' : count ? `${plural(count, 'public commit')} this year` : 'No public commits this year'}</p>
           {count > 0 && <a href={`https://github.com/search?type=commits&q=${encodeURIComponent(`author:${u.login} "noreply@anthropic.com"`)}`}>See them on GitHub</a>}</div>
-        {share !== null && <span className="hundred" aria-hidden="true" style={{ '--share': lit } as CSSProperties} />}
+        {!unclear && <span className="hundred" aria-hidden="true" style={{ '--share': lit } as CSSProperties} />}
       </div>
     </Seen>
   );

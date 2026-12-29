@@ -10,12 +10,10 @@ export const lensOf = (key: string | null | undefined) => RANKINGS.find((lens) =
 /** The tab `step` places along from this ranking's, or undefined at either end. */
 export const nextTab = (lens: Lens, step: number) => TABS[TABS.findIndex(({ key }) => key === tabOf(lens)) + step]?.key;
 
-export const LENS_NOTES: Record<string, string> = {
-  score: 'A score out of 1,000.',
-  contributions: 'Public contributions in the past year.',
-  total: 'Public and shared private work.',
-  claude: 'Public commits in the past year that name Claude as co-author.',
-  followers: 'People following on GitHub.',
+/** What each number counts, and where that is explained in full. Followers need no explaining. */
+export const ABOUT: Record<string, { says: string; more?: string }> = {
+  score: { says: 'A score out of 1,000 for steady work, contributions, collaboration, followers and stars.', more: '/how' },
+  contributions: { says: 'Public contributions in the past year: commits, issues, pull requests and reviews.' },
+  total: { says: 'Public contributions plus the private ones people choose to share, in the past year.', more: '/how#private' },
+  claude: { says: 'Public commits in the past year that name Claude as co-author.', more: '/how#claude' },
 };
-/** Where the harder ones are explained. */
-export const LENS_HELP: Record<string, string> = { score: '/how', total: '/how#private', claude: '/how#claude' };

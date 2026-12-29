@@ -67,6 +67,7 @@
   .heat-2 { --heat: var(--heat-2); }
   .heat-3 { --heat: var(--heat-3); }
   .heat-4 { --heat: var(--heat-4); }
+  .graph p b { color: var(--clay-text); }
   .graph footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 12px; margin-top: 14px; }
   .key { display: flex; align-items: center; gap: 4px; }
   .key i { width: 13px; }

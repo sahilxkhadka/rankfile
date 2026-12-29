@@ -3,10 +3,11 @@ import { claudeShare, type Lens, type Row } from '@pipeline/metrics.mjs';
 import { AnimatePresence } from 'motion/react';
 import * as m from 'motion/react-m';
 import { FlaggedFace } from '@/components/Face';
+import { Info } from '@/components/Info';
 import { Link } from '@/components/Link';
 import { Spark } from '@/components/Spark';
 import { claudeUnclear, num, show } from '@/lib/format';
-import { tabOf } from '@/lib/lenses';
+import { ABOUT, tabOf } from '@/lib/lenses';
 import { devPath } from '@/lib/site';
 import type { Place } from '@/lib/types';
 
@@ -19,15 +20,17 @@ export type RankTableProps = {
   home: Place | Map<string, Place>;
   /** Whether to show how far people moved since the last refresh. */
   moves?: boolean;
+  /** A fact about these people, to go with what the ranking counts. */
+  note?: string;
 };
 
-export function RankTable({ users, lens, places, home, moves = false }: RankTableProps) {
+export function RankTable({ users, lens, places, home, moves = false, note }: RankTableProps) {
   const mixed = home instanceof Map;
   const claude = lens.key === 'claude';
   const counts = tabOf(lens) === 'contributions';
   return (
     <table className="ranks">
-      <thead><tr><th scope="col">Rank</th><th scope="col">Developer</th><th scope="col" className="wide roomy">Past year</th><th scope="col" className="n">{claude ? 'Commits' : lens.column}</th></tr></thead>
+      <thead><tr><th scope="col">Rank</th><th scope="col">Developer</th><th scope="col" className="wide roomy">Past year</th><th scope="col" className="n"><About lens={lens} note={note} />{claude ? 'Commits' : lens.column}</th></tr></thead>
       <tbody>
         <AnimatePresence initial={false} mode="popLayout">
           {users.map((u, i) => {
@@ -46,6 +49,12 @@ export function RankTable({ users, lens, places, home, moves = false }: RankTabl
       </tbody>
     </table>
   );
+}
+
+/** What the numbers in the last column count. */
+function About({ lens, note }: Pick<RankTableProps, 'lens' | 'note'>) {
+  const about = ABOUT[lens.key];
+  return about && <Info label="What this counts">{about.says} {note} {about.more && <Link href={about.more}>How it works</Link>}</Info>;
 }
 
 const Move = ({ by }: { by: number }) => by !== 0 && <small className={by > 0 ? 'up' : 'down'}>{by > 0 ? '▲' : '▼'}{Math.abs(by)}</small>;

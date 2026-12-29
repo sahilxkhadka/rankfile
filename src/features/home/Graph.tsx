@@ -1,6 +1,6 @@
 'use client';
 import NextLink from 'next/link';
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import { Face } from '@/components/Face';
 import { Follow, Link } from '@/components/Link';
 import { buttonVariants } from '@/components/ui/button';
@@ -25,7 +25,7 @@ function note({ commits, share }: Square) {
 }
 
 /** The world's best as a contribution graph: a square each, seven to a column, darker the more they commit with Claude. */
-export function Graph({ squares }: { squares: Square[] }) {
+export function Graph({ squares, children }: { squares: Square[]; children: ReactNode }) {
   const [picked, setPicked] = useState(() => squares.find((square) => level(square) === 4) ?? squares[0]);
   return (
     <>
@@ -42,7 +42,7 @@ export function Graph({ squares }: { squares: Square[] }) {
           </div>
         </div>
         <footer>
-          <Link href="/how#claude">How we count</Link>
+          {children}
           <span className="key" aria-hidden="true">Less {[0, 1, 2, 3, 4].map((shade) => <i key={shade} className={`heat-${shade}`} />)} More</span>
         </footer>
       </div>

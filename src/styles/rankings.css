@@ -2,11 +2,8 @@
   /* The top: where this is, who is on it, and what they write */
   .arrival { padding: 34px var(--gutter) 22px; border-bottom: 1px solid var(--stage-line); background: var(--stage); color: var(--on-stage); overflow: hidden; }
   .arrival > * { animation: rise 0.5s var(--ease) backwards; }
-  .where { display: flex; align-items: center; justify-content: space-between; gap: 14px 30px; }
-  .arrival h1 { display: flex; align-items: center; gap: 0.24em; min-width: 0; font-size: clamp(2.2rem, 4.4vw, 3.6rem); letter-spacing: -0.0375em; }
+  .arrival h1 { min-width: 0; font-size: clamp(2.2rem, 4.4vw, 3.6rem); letter-spacing: -0.0375em; }
   .arrival h1 .flag { font-size: 0.78em; line-height: 1; }
-  .arrival > p { margin-top: 10px; font-size: 1.05rem; color: var(--soft); text-wrap: pretty; }
-  .arrival > p a { color: var(--on-stage); }
 
   /* Languages, as on a GitHub repository */
   .mix { margin-top: 26px; }
@@ -18,12 +15,16 @@
   .mix li i { flex: none; width: 10px; height: 10px; border-radius: 50%; }
   .mix b { font-weight: 600; color: var(--on-stage); }
 
-  /* Ranking tabs, and the line under them */
+  /* Ranking tabs, with the filters at the end of the same line where there is room */
   .toolbar { position: sticky; z-index: 10; top: var(--bar); margin: 0 calc(-1 * var(--gutter)); background: var(--sky); }
   .toolbar .line-tabs { padding-inline: calc(var(--gutter) - 12px); overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
-  .lens-note a { white-space: nowrap; }
-  .filters { display: flex; flex: none; align-items: center; justify-content: flex-end; gap: 10px; margin-left: auto; }
+  .filters { display: flex; align-items: center; justify-content: flex-end; gap: 10px; margin: 12px 0 16px; }
   .filters .btn { height: 40px; }
+  @media (min-width: 1000px) {
+    .filters { position: sticky; z-index: 11; top: calc(var(--bar) + 5px); width: fit-content; margin: -44px 0 26px auto; }
+    .filters .btn { height: 38px; }
+    .filters .segments button { height: 34px; }
+  }
 
   /* The list, in a box like GitHub's */
   .board { --head: color-mix(in srgb, var(--key) 60%, var(--sky)); overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: var(--sky); }
@@ -41,6 +42,9 @@
   .ranks tr > :first-child { padding-left: 20px; }
   .ranks tr > :last-child { padding-right: 20px; }
   .ranks .n { text-align: right; white-space: nowrap; }
+  /* It hangs into the empty heading beside it, so the column stays as narrow as its numbers and long names keep their line. */
+  .ranks .info { margin-inline: -30px 2px; translate: none; }
+  .ranks .info svg { width: 17px; height: 17px; }
   .ranks .rank { width: 92px; color: var(--soft); font-size: 1.05rem; font-weight: var(--strong); }
   .ranks .rank small { margin-left: 6px; font-size: 0.75rem; }
   .up { color: var(--up); }
@@ -65,16 +69,12 @@
   @media (max-width: 860px) {
     .arrival { padding-block: 20px 16px; }
     .arrival h1 { font-size: clamp(1.6rem, 7.6vw, 2.4rem); }
-    .arrival > p { font-size: 1rem; }
-    .where .btn { flex: none; padding-inline: 12px; }
     .wide-only { display: none; }
-    .filters { flex-shrink: 1; flex-wrap: wrap; gap: 8px; }
+    .filters { gap: 8px; margin: 10px 0; }
     .filters .btn { padding-inline: 10px; }
     .filters .segments button { padding-inline: 10px; }
     .mix { margin-top: 18px; }
     .mix ul { gap: 2px 16px; margin-top: 10px; }
-    .lens-note:has(.filters) { flex-wrap: wrap; margin: 8px 0 14px; }
-    .lens-note:has(.filters) > p { flex: 1 1 180px; }
     /* Edge to edge, like a list in an app. */
     .board { margin-inline: calc(-1 * var(--gutter)); border-inline: 0; border-radius: 0; }
     .ranks tr > :first-child { padding-left: var(--gutter); }

@@ -1,6 +1,8 @@
 import { GlobeIcon, RefreshCwIcon, SearchIcon, UsersIcon } from 'lucide-react';
 import type { Row } from '@pipeline/metrics.mjs';
 import { claudeCommits, claudeShare } from '@pipeline/metrics.mjs';
+import { Info } from '@/components/Info';
+import { Link } from '@/components/Link';
 import { Scene } from '@/components/Scene';
 import { Graph, type Square } from '@/features/home/Graph';
 import { Headline } from '@/features/home/Headline';
@@ -37,12 +39,11 @@ export default function Home() {
         <Leaders places={places} world={world.slice(0, 10).map(({ login, id, country, score, late }) => ({ login, id, country, score, late }))} />
       </Scene>
       <Scene play="commit" className="band coders">
-        <div className="lead">
-          <h2>Who codes with Claude?</h2>
+        <h2 className="lead">Who codes with Claude?{'\u00a0'}<Info label="How to read this graph">Each square is one of the world's top developers, darker the more of their commits this year name Claude as co-author. The count leaves out anyone not checked yet. <Link href="/how#claude">How we count</Link></Info></h2>
+        <Graph squares={world.map(square)}>
           <Count top={world} className="only-wide" />
           <Count top={world.slice(0, SQUARES.narrow)} className="only-narrow" />
-        </div>
-        <Graph squares={world.map(square)} />
+        </Graph>
       </Scene>
     </main>
   );
@@ -50,7 +51,7 @@ export default function Home() {
 
 function Count({ top, className }: { top: Row[]; className: string }) {
   const [checked, lit] = [top.filter((u) => u.claude).length, top.filter(claudeCommits).length];
-  return <p className={className}>Each square is one of the world's top {top.length} developers. <b>{lit} of the {checked}</b> checked so far published a commit with Claude this year.</p>;
+  return <p className={className}><b>{lit} of {checked}</b> do</p>;
 }
 
 const square = (u: Row): Square => ({ login: u.login, id: u.id, country: u.country!, late: u.late, commits: u.claude ? claudeCommits(u) : null, share: claudeShare(u) });

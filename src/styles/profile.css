@@ -92,8 +92,6 @@
   .counted small { display: block; font-size: 0.9rem; font-weight: 500; color: var(--soft); }
   .points b { font-size: 1.35rem; font-weight: var(--heavy); line-height: 1; letter-spacing: -0.0225em; white-space: nowrap; }
   .points b small { font-size: 0.88rem; font-weight: 500; letter-spacing: 0; color: var(--soft); }
-  .points p { color: var(--soft); }
-  .points p a { color: var(--text); }
   @container (min-width: 460px) { .counted small { display: inline; margin-left: 10px; } }
   /* A row of squares in one element: the mask cuts them out. The first part covers the full squares, the second the last, partly earned one. */
   .tens { --lit: var(--tens); --one: calc(100% / var(--of)); position: relative; grid-column: 1 / -1; width: calc(var(--of) / 29.8 * 100%); aspect-ratio: calc(var(--of) * 26 / 21); background: var(--heat-0); clip-path: inset(0 1px 0 0); mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 21'%3E%3Crect width='21' height='21' rx='4.5'/%3E%3C/svg%3E") 0 0 / var(--one) 100%; transition: --lit 0.9s calc(var(--i) * 0.1s) var(--ease); }
@@ -102,7 +100,7 @@
   .with-claude { display: flex; flex-direction: column; background: var(--clay-deep); color: #fff; }
   .with-claude > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 30px clamp(30px, 4vw, 60px); align-items: center; flex: 1; margin-top: 20px; }
   .with-claude strong { display: block; font-size: clamp(4.4rem, 6vw, 6.6rem); font-weight: var(--heavy); line-height: 0.95; letter-spacing: -0.0488em; }
-  .with-claude p { max-width: 24em; margin: 14px 0; }
+  .with-claude p { max-width: 24em; margin: 14px 0; text-wrap: balance; }
   /* A hundred squares in one element: the mask cuts them out and the lit part grows square by square, row by row. */
   .hundred { --per: 10; --row: calc(var(--per) * 1%); --lit: var(--share); position: relative; width: clamp(210px, 18vw, 290px); aspect-ratio: var(--per) / calc(100 / var(--per)); background: rgb(255 255 255 / 0.2); mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='1.5' y='1.5' width='21' height='21' rx='4.5'/%3E%3C/svg%3E") 0 0 / calc(100% / var(--per)) var(--row); transition: --lit 1.1s var(--ease); }
   .hundred::before { --full: calc(round(down, var(--lit) / var(--per)) * var(--row)); --part: calc(mod(round(down, var(--lit)), var(--per)) * 100% / var(--per)); content: ''; position: absolute; inset: 0; background: #fff; clip-path: polygon(0 0, 100% 0, 100% var(--full), var(--part) var(--full), var(--part) calc(var(--full) + var(--row)), 0 calc(var(--full) + var(--row))); }

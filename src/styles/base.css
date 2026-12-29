@@ -66,6 +66,17 @@
     .btn-ghost:hover { background: color-mix(in srgb, var(--text) 8%, transparent); }
   }
 
+  /* An "i" at the end of a heading, or in front of a column's. It is as tall as the letters beside it, but takes a finger easily. */
+  .info { position: relative; display: inline-grid; place-items: center; width: 28px; height: 28px; margin: -8px 0; padding: 0; border: 0; border-radius: 50%; background: none; color: inherit; font-size: inherit; vertical-align: middle; translate: 0 -0.09em; touch-action: manipulation; transition: background 0.15s; }
+  .info::after { content: ''; position: absolute; inset: -8px; }
+  .info svg { width: 19px; height: 19px; opacity: 0.6; transition: opacity 0.15s; }
+  .info[data-popup-open] { background: color-mix(in srgb, currentColor 10%, transparent); }
+  .info[data-popup-open] svg { opacity: 1; }
+  @media (hover: hover) {
+    .info:hover { background: color-mix(in srgb, currentColor 10%, transparent); }
+    .info:hover svg { opacity: 1; }
+  }
+
   /* Tabs: a line under the current one, which slides along. */
   .line-tabs { display: flex; gap: 2px; border-bottom: 1px solid var(--line); }
   .line-tabs > * { position: relative; display: flex; flex: none; }
@@ -121,12 +132,9 @@
 
   /* Sections */
   .band { padding: clamp(60px, 8vw, 120px) var(--gutter) 0; overflow-x: clip; }
-  .lead { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px 60px; margin-bottom: clamp(22px, 3vw, 40px); }
-  .lead h2 { font-size: clamp(2.1rem, 5vw, 4.2rem); letter-spacing: -0.0338em; }
-  .lead p { max-width: 32em; font-size: 1.1rem; color: var(--soft); }
-  .lead p b { color: var(--clay-text); }
-  .lens-note { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; min-height: 38px; margin: 10px 0 20px; color: var(--soft); }
-  .lens-note p { min-width: 0; }
+  .lead { margin-bottom: clamp(18px, 2.4vw, 32px); font-size: clamp(2.1rem, 5vw, 4.2rem); letter-spacing: -0.0338em; }
+  /* A page's title with its one action on the right */
+  .where { display: flex; align-items: center; justify-content: space-between; gap: 14px 30px; min-height: 46px; }
 
   /* Footer */
   .footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 40px; padding: 30px var(--gutter) 36px; color: var(--soft); font-size: 0.92rem; }
@@ -135,11 +143,15 @@
   /* Inner pages */
   .page { min-height: 80vh; padding: 44px var(--gutter) 90px; }
   .page.flush { min-height: 0; padding-top: 14px; }
-  .page > h1 { margin-bottom: 18px; font-size: clamp(2.5rem, 6vw, 4.8rem); letter-spacing: -0.0375em; }
+  .page > h1 { margin-bottom: 18px; }
+  .page > .where { margin-bottom: clamp(16px, 2.4vw, 30px); }
+  .page > h1, .page > .where h1 { font-size: clamp(2.5rem, 6vw, 4.8rem); letter-spacing: -0.0375em; }
   .notice .actions { grid-template-columns: 1fr; }
   .notice p { max-width: 36em; margin-bottom: 24px; font-size: 1.1rem; }
   @media (max-width: 860px) {
     :root { --bar: 56px; }
+    .where { gap: 14px; }
+    .where .btn { padding-inline: 12px; }
     body { padding-bottom: calc(66px + env(safe-area-inset-bottom)); }
     .nav > nav, .crumbs { display: none; }
     .nav { justify-content: space-between; height: calc(var(--bar) + env(safe-area-inset-top)); padding-top: env(safe-area-inset-top); }

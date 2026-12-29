@@ -30,12 +30,10 @@ export function Compare({ slugs }: { slugs: string[] }) {
   });
   return (
     <>
-      {!(a && b) && (
-        <div className="lens-note">
-          <p>Put any two ranked developers side by side.</p>
-          <Button variant="secondary" onClick={surprise} disabled={picking}>{picking && <BusyIcon />}{a || b ? 'Pick someone for me' : 'Pick two for me'}</Button>
-        </div>
-      )}
+      <div className="where">
+        <h1>Compare</h1>
+        {!(a && b) && <Button variant="secondary" onClick={surprise} disabled={picking}>{picking && <BusyIcon />}Pick for me</Button>}
+      </div>
       <Suspense fallback={<Loader size={96} className="duel-wait" />}>
         <m.div key={a + b} initial={a || b ? { opacity: 0, y: 20 } : false} animate={{ opacity: 1, y: 0 }}><Sides a={a} b={b} change={change} /></m.div>
       </Suspense>

@@ -37,5 +37,5 @@ export function CountryRanking({ country, cities, rows }: Props) {
 
 function withClaude(people: Row[]) {
   const checked = people.filter((u) => u.claude);
-  return checked.length ? `${checked.filter(claudeCommits).length} of the ${checked.length} checked so far code with Claude.` : undefined;
+  return checked.length ? `Here, ${checked.filter(claudeCommits).length} of the ${checked.length} people checked so far do.` : undefined;
 }

@@ -8,7 +8,6 @@ export const metadata = describe({ title: 'Compare two GitHub developers', descr
 export default function ComparePage() {
   return (
     <main className="page">
-      <h1>Compare</h1>
       <Compare slugs={countries().map((c) => c.slug)} />
     </main>
   );
