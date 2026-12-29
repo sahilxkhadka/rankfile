@@ -8,7 +8,7 @@ export function Footer({ updatedAt }: { updatedAt: string }) {
   return (
     <footer className="footer">
       <p>Rankfile is open source and built on GitHub's public data. Last refreshed {day(refreshed)} {refreshed.getUTCFullYear()}.</p>
-      <p><Link href="/how">How it works</Link> <Link href="/how#join">Add yourself</Link> <Link href="/how#opt-out">Remove yourself</Link> <a href={REPO}>GitHub repository</a></p>
+      <p><Link href="/rankings#browse">Every country</Link> <Link href="/how">How it works</Link> <Link href="/how#join">Add yourself</Link> <Link href="/how#opt-out">Remove yourself</Link> <a href={REPO}>GitHub repository</a></p>
     </footer>
   );
 }

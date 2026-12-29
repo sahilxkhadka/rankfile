@@ -1,11 +1,11 @@
 import 'server-only';
-import { cityBoards, claudeShare, rankBy, type Row, type User } from '@pipeline/metrics.mjs';
+import { cityBoards, claudeShare, livesIn, rankBy, type Row, type User } from '@pipeline/metrics.mjs';
 import { loadAll, uniqueUsers, type StoredCountry } from '@pipeline/store.mjs';
 import colors from '../../config/language-colors.json';
 import type { Badges } from '@/lib/badge';
 import { OVERALL, RANKINGS, lensOf } from '@/lib/lenses';
 import { languagesOf } from '@/lib/tally';
-import type { City, Country, Language, SearchIndex } from '@/lib/types';
+import type { City, Country, Language, Place, SearchIndex } from '@/lib/types';
 
 // The only place that reads the collected data. Pages and data files all ask here.
 // Everything is worked out once per build worker and kept, because thousands of pages share it.
@@ -98,6 +98,48 @@ export const everyone = once(() => [...stored().values()].flatMap((c) => c.users
 
 /** The people of a country whose page isn't built ahead, by username. */
 export const latecomers = (slug: string) => Object.fromEntries((stored().get(slug)?.users ?? []).filter((u) => u.late).map((u) => [u.login, profile(slug, u.login)!]));
+
+/** Every country by the part of the world it is in. */
+export const regions = once(() => {
+  const found = new Map<string, Place[]>();
+  for (const { slug, name, iso } of countries()) { const { region } = stored().get(slug)!; found.set(region, [...(found.get(region) ?? []), { slug, name, iso }]); }
+  return [...found].sort(([a], [b]) => a.localeCompare(b));
+});
+export const regionOf = (slug: string) => regions().find(([, places]) => places.some((place) => place.slug === slug))!;
+
+/** A shorter ranking with a page of its own: everyone who mostly writes one language, or who lives in one city. */
+export type Topic = { kind: 'language' | 'city'; slug: string; name: string; count: number };
+
+const SPELLED: Record<string, string> = { '#': ' sharp', '+': ' plus' };
+export const slugOf = (name: string) => name.normalize('NFD').replace(/\p{M}/gu, '').replace(/[#+]/g, (sign) => SPELLED[sign]).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const topic = (kind: Topic['kind'], { name, count }: { name: string; count: number }): Topic => ({ kind, slug: slugOf(name), name, count });
+
+/** A list needs this many people before it gets a page of its own. */
+const LEAST = { country: 20, world: 50 };
+
+/** The languages with a page for the whole world. */
+export const worldLanguages = once(() => languagesOf(people()).map(([name, count]) => topic('language', { name, count })).filter(({ count }) => count >= LEAST.world));
+export const languagePeople = (name: string) => rankBy(people().filter((u) => u.language === name), OVERALL).map((u) => slim(u));
+
+const topics = perCountry((c): Topic[] => {
+  const found = [
+    ...languagesOf(c.users).map(([name, count]) => topic('language', { name, count })),
+    // A city that is nearly the whole country would only repeat its page.
+    ...cityBoards(c.users, c.cities).filter(({ count }) => count < c.users.length * 0.8).map((city) => topic('city', city)),
+  ].filter(({ count }) => count >= LEAST.country);
+  return found.filter(({ slug }, i) => found.findIndex((other) => other.slug === slug) === i);
+});
+export const topicsOf = (slug: string) => topics(stored().get(slug)!);
+
+export function topicPage(slug: string, name: string) {
+  const c = stored().get(slug)!;
+  const found = topics(c).find((entry) => entry.slug === name);
+  if (!found) return undefined;
+  return { topic: found, country: { slug, name: c.name, iso: c.iso }, people: rowsOf(slug).filter((u) => (found.kind === 'city' ? livesIn(u.location, found.name) : u.language === found.name)) };
+}
+
+/** Everyone, for facts about the world. */
+export const worldPeople = once(() => rankBy(people(), OVERALL).map((u) => slim(u)));
 
 /** What a country's README badges say. */
 export function badges(slug: string): Badges {

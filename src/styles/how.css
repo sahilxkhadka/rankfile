@@ -1,6 +1,7 @@
 @layer components {
   .prose > p, .prose dl { max-width: 42em; margin-bottom: 18px; }
   .prose h2 { margin: 56px 0 18px; font-size: 2.3rem; scroll-margin-top: 110px; }
+  .prose .opens { margin-top: 30px; }
   .prose dt { font-weight: var(--strong); }
   .prose dd { margin-bottom: 12px; color: var(--soft); }
   .weights { display: flex; gap: 6px; margin: 26px 0; }

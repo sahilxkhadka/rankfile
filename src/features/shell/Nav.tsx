@@ -21,8 +21,8 @@ const MAIN = [...PLACES, { to: '/how', label: 'How it works' }];
 
 export function Nav() {
   const path = useMenuPath();
-  // A country is a ranking and a developer is reached through one, so Rankings stays lit there.
-  const lit = (to: string) => path === to || (to === '/rankings' && /^\/(country|dev)(\/|$)/.test(path));
+  // A country or a language is a ranking and a developer is reached through one, so Rankings stays lit there.
+  const lit = (to: string) => path === to || (to === '/rankings' && /^\/(country|language|dev)(\/|$)/.test(path));
   const state = (to: string) => ({ className: lit(to) ? 'active' : undefined, 'aria-current': path === to ? ('page' as const) : undefined });
   return (
     <>
@@ -54,20 +54,23 @@ export function Nav() {
   );
 }
 
+/** A heading as it is seen, without the words that only screen readers get. */
+const nameOf = (heading: Element | null) => [...(heading?.childNodes ?? [])].filter((part) => !(part instanceof Element && part.matches('.sr'))).map((part) => part.textContent).join('').trim();
+
 /** On phones, pages below the main ones get a way back, and their name once the heading has scrolled away. */
 function Back({ path }: { path: string }) {
   const router = useRouter();
   const [name, setName] = useState('');
   useEffect(() => {
-    const look = () => setName(scrollY > 130 ? document.querySelector('h1')?.textContent?.trim() ?? '' : '');
+    const look = () => setName(scrollY > 130 ? nameOf(document.querySelector('h1')) : '');
     look();
     addEventListener('scroll', look, { passive: true });
     return () => removeEventListener('scroll', look);
   }, [path]);
   if (path === '/' || PLACES.some(({ to }) => to === path)) return null;
-  const [, kind, slug] = path.split('/');
+  const [, kind, slug, topic] = path.split('/');
   // Someone without a page of their own is named after the "?" instead.
-  const up = () => (kind === 'dev' ? `/country/${slug || new URLSearchParams(location.search).get('of')?.split('/')[0]}` : kind === 'country' ? '/rankings' : '/');
+  const up = () => (kind === 'dev' ? `/country/${slug || new URLSearchParams(location.search).get('of')?.split('/')[0]}` : topic ? `/country/${slug}` : kind === 'country' || kind === 'language' ? '/rankings' : '/');
   return (
     <div className="appbar">
       <Button variant="ghost" size="icon" aria-label="Back" onClick={() => (cameFromHere() ? router.back() : router.replace(up()))}><ArrowLeftIcon className="size-6" /></Button>

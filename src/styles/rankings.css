@@ -84,6 +84,26 @@
     .ranks tbody tr:hover { --under: var(--key); }
     tr:hover .spark polyline { stroke: var(--text); }
   }
+  .board.alone { margin-top: 26px; }
+
+  /* The foot: the list in a few sentences, and shelves of links to the rankings near it */
+  .browse { padding: 64px var(--gutter) 0; scroll-margin-top: var(--bar); }
+  .browse h2 { font-size: 1.5rem; line-height: 1.15; letter-spacing: -0.02em; }
+  .browse p { max-width: 46em; margin: 14px 0 24px; color: var(--soft); }
+  .browse > div { overflow: hidden; border: 1px solid var(--line); border-radius: 12px; }
+  .browse details + details { border-top: 1px solid var(--line); }
+  .browse summary { display: flex; align-items: center; gap: 10px; min-height: 52px; padding-inline: 20px; font-weight: 600; cursor: pointer; list-style: none; user-select: none; transition: background 0.2s; }
+  .browse summary::-webkit-details-marker { display: none; }
+  .browse summary:focus-visible { outline-offset: -3px; }
+  .browse summary span { margin-left: auto; color: var(--soft); font-weight: 500; }
+  .browse summary svg { width: 18px; height: 18px; color: var(--soft); transition: rotate 0.25s var(--ease); }
+  .browse [open] summary svg { rotate: 180deg; }
+  .browse ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 0 12px; padding: 4px 10px 14px; }
+  .browse li a { display: flex; align-items: center; gap: 10px; min-height: 42px; padding-inline: 10px; border-radius: 8px; text-decoration: none; transition: background 0.15s; }
+  .browse li img { flex: none; border-radius: 50%; }
+  .browse li span { min-width: 0; line-height: 1.25; }
+  .browse li small { color: var(--soft); }
+  @media (hover: hover) { .browse summary:hover, .browse li a:hover { background: var(--key); } }
   @media (max-width: 960px) { .roomy { display: none; } }
   @media (max-width: 860px) {
     .arrival { padding-block: 20px 16px; }
@@ -99,6 +119,15 @@
     .ranks tr > :first-child { padding-left: var(--gutter); }
     .ranks tr > :last-child { padding-right: var(--gutter); }
     .ranks tbody tr:active { --under: color-mix(in srgb, var(--soft) 22%, var(--card)); }
+  }
+  @media (max-width: 860px) {
+    .board.alone { margin-top: 0; border-top: 0; }
+    .browse { padding-top: 40px; }
+    .browse h2 { font-size: 1.3rem; }
+    .browse p { margin: 10px 0 18px; font-size: 0.95rem; }
+    .browse > div { margin-inline: calc(-1 * var(--gutter)); border-inline: 0; border-radius: 0; }
+    .browse summary { padding-inline: var(--gutter); }
+    .browse ul { grid-template-columns: 1fr 1fr; gap: 0 4px; padding-inline: calc(var(--gutter) - 10px); }
   }
   @media (max-width: 760px) {
     .mix, .wide { display: none; }

@@ -11,11 +11,11 @@ import { SearchButton } from '@/features/search/SearchButton';
 import { num } from '@/lib/format';
 import { countries, totals, worldBoard } from '@/server/atlas';
 import { StructuredData, at } from '@/lib/site';
-import { describe } from '@/server/seo';
+import { PUBLISHER, describe } from '@/server/seo';
 import '@/styles/home.css';
 
-const DESCRIPTION = `See where you rank on GitHub: ${num(totals().people)} developers in ${totals().countries} countries, ranked by steady work, streaks and commits with Claude.`;
-export const metadata = { ...describe({ title: 'Where do you rank on GitHub?', description: DESCRIPTION, path: '/' }), title: { absolute: 'Rankfile: where do you rank on GitHub?' } };
+const DESCRIPTION = `See where you rank on GitHub: ${num(totals().people)} developers in ${totals().countries} countries, by overall score, contributions, commits with Claude and followers. Refreshed monthly.`;
+export const metadata = { ...describe({ title: 'GitHub rankings by country: where do you rank?', description: DESCRIPTION, path: '/' }), title: { absolute: 'Rankfile: GitHub rankings by country. Where do you rank?' } };
 
 /** A year of weeks on a big screen. A phone shows fewer, big enough to tap (see `.squares`). */
 const SQUARES = { wide: 53 * 7, narrow: 12 * 7 };
@@ -25,7 +25,15 @@ export default function Home() {
   const places = countries().map(({ slug, name, iso }) => ({ slug, name, iso }));
   return (
     <main>
-      <StructuredData graph={[{ '@type': 'WebSite', name: 'Rankfile', url: at('/'), description: DESCRIPTION, inLanguage: 'en' }, { '@type': 'Dataset', name: 'GitHub developer rankings by country', description: DESCRIPTION, url: at('/'), dateModified: totals().updatedAt, isAccessibleForFree: true, creator: { '@type': 'Organization', name: 'Rankfile', url: at('/') } }]} />
+      <StructuredData graph={[
+        PUBLISHER,
+        { '@type': 'WebSite', name: 'Rankfile', url: at('/'), description: DESCRIPTION, inLanguage: 'en', publisher: { '@id': PUBLISHER['@id'] } },
+        {
+          '@type': 'Dataset', name: 'GitHub developer rankings by country', description: `${DESCRIPTION} Every person comes with their score, public contributions, active days, followers, stars and main language.`, url: at('/'),
+          dateModified: totals().updatedAt, isAccessibleForFree: true, creator: { '@id': PUBLISHER['@id'] }, keywords: ['GitHub', 'developers', 'open source', 'rankings', 'countries'],
+          distribution: [{ '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: at('/data/world/score.json') }, { '@type': 'DataDownload', encodingFormat: 'text/markdown', contentUrl: at('/lists/world.md') }],
+        },
+      ]} />
       <Scene play="lift" className="stage">
         <div className="pitch">
           <Headline />
