@@ -50,6 +50,13 @@ export function saveCountry(slug, data) {
   write(`data/countries/${slug}.json`, `${head},"users":[\n${users.map((u) => JSON.stringify(u)).join(',\n')}\n]}\n`);
 }
 
+/** The projects that ranked people work on, or null before the first collection. */
+export const loadProjects = () => read('data/projects.json', null);
+export function saveProjects({ projects, ...meta }, before) {
+  if (!projects.length || projects.length < (before?.projects.length ?? 0) / 2) throw new Error(`only ${projects.length} projects, keeping the last version`);
+  write('data/projects.json', `${JSON.stringify(meta).slice(0, -1)},"projects":[\n${projects.map((p) => JSON.stringify(p)).join(',\n')}\n]}\n`);
+}
+
 export function write(path, text) {
   const full = join(ROOT, path);
   mkdirSync(dirname(full), { recursive: true });

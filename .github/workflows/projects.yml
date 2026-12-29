@@ -1,0 +1,43 @@
+name: Refresh projects
+# Once a month, the day after the rankings: which open source projects the ranked developers work on.
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: How long it may take
+        default: '80'
+      people:
+        description: How many people to ask about. Empty for the number in config/settings.json
+        default: ''
+  schedule:
+    - cron: '17 2 2 * *'
+permissions:
+  contents: write
+concurrency:
+  # Never at the same time as the rankings, which use up the same limits.
+  group: refresh
+  cancel-in-progress: false
+jobs:
+  projects:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Collect and commit
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          MINUTES: ${{ inputs.minutes || '80' }}
+          PEOPLE: ${{ inputs.people }}
+        run: |
+          git config user.name 'Sahil Khadka'
+          git config user.email '85069355+sahilxkhadka@users.noreply.github.com'
+          node scripts/projects.mjs --minutes "$MINUTES" ${PEOPLE:+--people "$PEOPLE"}
+          git add data/projects.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "data: refresh projects $(date -u +%F)"
+          git pull --rebase -q -X theirs && git push -q

@@ -3,6 +3,12 @@
   "pageSize": 10,
   "claudeQuery": "\"noreply@anthropic.com\"",
   "searchIntervalMs": 3000,
+  "projectPeople": 12000,
+  "projects": {
+    "together": 50,
+    "alone": 500,
+    "most": 3000
+  },
   "first": [
     "united-states",
     "india",

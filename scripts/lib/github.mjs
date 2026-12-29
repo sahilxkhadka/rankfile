@@ -27,7 +27,8 @@ export class GitHub {
     await this.pause(wait);
   }
 
-  async graphql(query, variables) {
+  /** With `partial`, someone or something that is gone comes back as null instead of failing the rest. */
+  async graphql(query, variables, { partial = false } = {}) {
     for (let attempt = 1; ; attempt++) {
       let response;
       try {
@@ -46,10 +47,10 @@ export class GitHub {
       const body = await response.json().catch(() => null);
       const limited = response.status === 429 || response.status === 403 || body?.errors?.some((e) => e.type === 'RATE_LIMITED');
       if (limited) {
-        await this.waitForLimit(response, 'rankings');
+        await this.waitForLimit(response, 'GraphQL');
         continue;
       }
-      if (body?.data && !body.errors) return body.data;
+      if (body?.data && (!body.errors || (partial && body.errors.every((e) => e.type === 'NOT_FOUND' || e.type === 'FORBIDDEN')))) return body.data;
       if (attempt >= 2) throw new Error(`GraphQL ${response.status}: ${JSON.stringify(body?.errors ?? body)?.slice(0, 200)}`);
       await this.pause(3000);
     }

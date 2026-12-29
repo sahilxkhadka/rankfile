@@ -7,7 +7,7 @@ on:
   pull_request:
   workflow_run:
     # Commits made by the refresh don't trigger workflows, so listen for the refresh itself.
-    workflows: [Refresh rankings]
+    workflows: [Refresh rankings, Refresh projects]
     types: [completed]
   workflow_dispatch:
 permissions:
