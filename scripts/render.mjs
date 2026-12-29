@@ -28,8 +28,8 @@ const link = (to, inside) => `<a href="${to}">${inside}</a>`;
 const home = (u) => `https://github.com/${u.login}`;
 const face = (u, size) => link(home(u), `<img src="https://avatars.githubusercontent.com/u/${u.id}?s=${size * 2}" width="${size}" height="${size}" alt="">`);
 const flag = (c, up, size = 16) => `<img src="${posix.join(up, '../docs/flags', `${c.iso.toLowerCase()}.svg`)}" width="${size}" height="${size}" alt="">`;
-/** What the last column needs for a table to reach the page's edge (1012 px at most), from the longest text in each of the others. */
-const rest = (columns) => Math.max(120, Math.round(945 - columns.reduce((sum, texts) => sum + 27 + Math.max(...texts.map((t) => widthOf(t, 16))), 0)));
+/** What the last column needs for a table to reach the page's edge (1012 px, or 838 on the front page), from the longest text in each of the others. */
+const rest = (columns, page = 1012) => Math.max(120, Math.round(page - 67 - columns.reduce((sum, texts) => sum + 27 + Math.max(...texts.map((t) => widthOf(t, 16))), 0)));
 /** Rows of facts and the three people who lead them. HTML, because only HTML can keep a face and its name on one line. */
 const firstThree = (columns, rows, width, up) => `<table>
 <tr>${columns.map((name) => `<th align="${name === 'People' ? 'right' : 'left'}">${name}</th>`).join('')}<th align="left">First</th><th align="left">Second</th><th align="left">Third${fill(up, width)}</th></tr>
@@ -81,7 +81,7 @@ const UNIT = { score: 'points', contributions: 'public contributions', total: 'c
 function podium(ranked, lens, up, country) {
   const cells = ranked.slice(0, 3).map((u, i) => {
     const about = [!country ? `${flag(byName.get(u.country), up, 14).replace('<img', '<img align="texttop"')} ${byName.get(u.country).name}` : '', employer(u), country && town(u, country)].filter(Boolean).join(' · ') || '&nbsp;';
-    return `<td align="center" valign="top" width="33%"><img src="${up}art/place-${i + 1}.svg" width="320" alt="Number ${i + 1}"><br><br>${face(u, 104)}<br><b>${link(home(u), u.login)}</b><br><sub>${fullName(u) || '&nbsp;'}</sub><br><br><b>${show(lens, u)}</b><br><sub>${UNIT[lens.key]}</sub><br><br><sub>${about}</sub><br><sub>${u.topRepo ? `${link(`${home(u)}/${u.topRepo.name}`, safe(u.topRepo.name, 18))} ★ ${short(u.topRepo.stars)}` : '&nbsp;'}</sub><br><br></td>`;
+    return `<td align="center" valign="top" width="33%"><img src="${up}art/place-${i + 1}.svg" width="40" height="38" alt="Number ${i + 1}"><br><img src="${up}art/space.svg" width="310" height="1" alt=""><br>${face(u, 104)}<br><b>${link(home(u), u.login)}</b><br><sub>${fullName(u) || '&nbsp;'}</sub><br><br><b>${show(lens, u)}</b><br><sub>${UNIT[lens.key]}</sub><br><br><sub>${about}</sub><br><sub>${u.topRepo ? `${link(`${home(u)}/${u.topRepo.name}`, safe(u.topRepo.name, 18))} ★ ${short(u.topRepo.stars)}` : '&nbsp;'}</sub><br><br></td>`;
   });
   return `<table><tr>\n${cells.join('\n')}\n</tr></table>\n`;
 }
@@ -89,10 +89,12 @@ function podium(ranked, lens, up, country) {
 /** Everyone from `from` to `to`. */
 function rows(ranked, lens, up, country, from, to, moves) {
   const [beside, value] = BESIDE[lens.key];
+  const shown = ranked.slice(from, to), title = HEAD[lens.key] ?? lens.column;
+  const taken = [['mm'], ['mmm'], ['Developer', ...shown.map((u) => `${u.login}m`)], [title, ...shown.map((u) => show(lens, u))], [beside, 'm'], ['Known for', ...shown.map((u) => cut(u.topRepo?.name ?? '', 18))]];
   return [
-    `| # | ${'&nbsp;'.repeat(9)} | Developer | ${HEAD[lens.key] ?? lens.column} | ${beside} | Known for | ${country ? 'Works at' : 'Country'}${fill(up, up === 'rankings/' ? 100 : 175)} |`,
+    `| # | ${'&nbsp;'.repeat(9)} | Developer | ${title} | ${beside} | Known for | ${country ? 'Works at' : 'Country'}${fill(up, rest(taken, up === 'rankings/' ? 806 : 980))} |`,
     '|:-:|:-:|:--|--:|--:|:--|:--|',
-    ...ranked.slice(from, to).map((u, i) => {
+    ...shown.map((u, i) => {
       const at = byName.get(u.country);
       return `| ${from + i + 1}${moves ? move(u, from + i + 1) : ''} | ${face(u, 36)} | ${who(u)} | **${show(lens, u)}** | ${value(u)} | ${project(u)} | ${country ? based(u, country) : `${flag(at, up).replace('<img', '<img align="texttop"')} [${at.name.replace(/^(\S+) (\S+)$/, '$1&nbsp;$2')}](${up}countries/${at.slug}/README.md)`} |`;
     }),
