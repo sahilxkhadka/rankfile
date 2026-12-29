@@ -7,7 +7,7 @@ npm install
 npm run dev        # the website, with the rankings in data/
 npm test           # the ranking maths
 npm run typecheck  # types
-npm run build      # every page as a plain file, in out/ (about two minutes)
+npm run build      # every page as a plain file, in out/
 ```
 
 ## Where things are
@@ -23,6 +23,7 @@ npm run build      # every page as a plain file, in out/ (about two minutes)
 | `src/features/` | One folder per part of the site: home, rankings, profile, compare, search and the shell around them |
 | `src/components/` | Pieces that more than one feature uses |
 | `src/components/ui/` | [shadcn/ui](https://ui.shadcn.com) components (Base UI version) in the site's colours |
+| `worker/` | The function that draws README badges |
 | `src/styles/` | One stylesheet per feature, loaded only by the pages that use it. Every colour is in `themes.css` |
 
 `data/`, `rankings/` and the README's tables are generated. Change the scripts, not the files.
@@ -33,14 +34,14 @@ The site wears GitHub's own colours and typeface, in light and dark. They are tw
 
 ## How the website is built
 
-There is no server. `npm run build` writes every country and developer as its own HTML page, so search engines can read them and any static host can serve them. Two variables tell the build where it will live:
+`npm run build` writes every country and the first 100 developers of each as their own HTML pages, so search engines can read them and any static host can serve them. Everyone else opens on one shared page that looks them up.
 
-| Variable | Example | Needed when |
-|:--|:--|:--|
-| `SITE_URL` | `https://you.github.io/rankfile` | Always, for the sitemap and link previews |
-| `BASE_PATH` | `/rankfile` | The site is served from a folder |
+It is hosted on [Cloudflare](https://developers.cloudflare.com/workers/static-assets/), set up in `wrangler.jsonc`:
 
-GitHub Pages allows 1 GB, and developer pages are most of it, so check `du -sh out` after adding to them.
+- Pages, pictures and data are plain files. The free plan holds 20,000 of them, so `scripts/slim.mjs` drops the ones the site can do without, and stops the build if there are still too many.
+- `worker/index.ts` draws the README badges when they are asked for. It is the only code that runs on a server.
+
+`npm run serve` runs the built site the way Cloudflare does. Set `SITE_URL` when building for another address, such as `https://rankfile.example.com`, so that the sitemap and link previews point there.
 
 ## Refreshing one country
 
@@ -53,4 +54,4 @@ A token without any scopes is enough.
 
 ## Adding a ranking
 
-Add an entry to `LENSES` in `scripts/lib/metrics.mjs` and a sentence to `LENS_NOTES` in `src/lib/lenses.ts`. The website, the Markdown and the README pick it up.
+Add an entry to `LENSES` in `scripts/lib/metrics.mjs` and a sentence to `ABOUT` in `src/lib/lenses.ts`. The website, the Markdown and the README pick it up.

@@ -1,12 +1,13 @@
 import 'server-only';
-import { cityBoards, rankBy, type Row, type User } from '@pipeline/metrics.mjs';
+import { cityBoards, claudeShare, rankBy, type Row, type User } from '@pipeline/metrics.mjs';
 import { loadAll, uniqueUsers, type StoredCountry } from '@pipeline/store.mjs';
 import colors from '../../config/language-colors.json';
+import type { Badges } from '@/lib/badge';
 import { OVERALL, RANKINGS, lensOf } from '@/lib/lenses';
 import { languagesOf } from '@/lib/tally';
 import type { City, Country, Language, SearchIndex } from '@/lib/types';
 
-// The only place that reads the collected data. Pages, data files and badges all ask here.
+// The only place that reads the collected data. Pages and data files all ask here.
 // Everything is worked out once per build worker and kept, because thousands of pages share it.
 const once = <T,>(make: () => T) => {
   let made: { value: T } | undefined;
@@ -21,7 +22,7 @@ const perCountry = <T,>(make: (stored: StoredCountry) => T) => {
 };
 
 /**
- * How many people of each country get a page built ahead. GitHub Pages holds 1 GB, and these pages are most of it.
+ * How many people of each country get a page built ahead. Cloudflare's free plan holds 20,000 files, and these are most of them.
  * Everyone after them opens on one shared page, which looks them up.
  */
 const PAGES = 100;
@@ -97,6 +98,12 @@ export const everyone = once(() => [...stored().values()].flatMap((c) => c.users
 
 /** The people of a country whose page isn't built ahead, by username. */
 export const latecomers = (slug: string) => Object.fromEntries((stored().get(slug)?.users ?? []).filter((u) => u.late).map((u) => [u.login, profile(slug, u.login)!]));
+
+/** What a country's README badges say. */
+export function badges(slug: string): Badges {
+  const { name, users } = stored().get(slug)!;
+  return { country: name, people: Object.fromEntries(users.map((u, i) => [u.login, [i + 1, u.score, Math.round(claudeShare(u) ?? 0)]])) };
+}
 
 /** What search needs, as short rows, best first: people name their country by its position in the list. */
 export const searchIndex = once((): SearchIndex => {

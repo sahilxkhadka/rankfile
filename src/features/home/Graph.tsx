@@ -1,8 +1,7 @@
 'use client';
-import NextLink from 'next/link';
 import { useState, type ReactNode } from 'react';
 import { Face } from '@/components/Face';
-import { Follow, Link } from '@/components/Link';
+import { Link } from '@/components/Link';
 import { buttonVariants } from '@/components/ui/button';
 import { plural } from '@/lib/format';
 import { hovers } from '@/lib/media';
@@ -34,10 +33,10 @@ export function Graph({ squares, children }: { squares: Square[]; children: Reac
           <p className="ticks">{RANKS.map((rank) => <span key={rank} style={{ gridColumnStart: Math.ceil(rank / 7) }}>#{rank}</span>)}</p>
           <div className="squares">
             {squares.map((square) => (
-              <NextLink key={square.login} prefetch={false} tabIndex={-1} href={page(square)} className={`heat-${level(square)}${picked === square ? ' on' : ''}`}
+              <Link key={square.login} tabIndex={-1} href={page(square)} className={`heat-${level(square)}${picked === square ? ' on' : ''}`}
                 onPointerEnter={(e) => e.pointerType === 'mouse' && setPicked(square)}
                 // A finger can't hover, so the first tap names the person and the second opens them.
-                onClick={(e) => { if (picked !== square && !hovers()) { e.preventDefault(); setPicked(square); } }}><Follow /></NextLink>
+                onClick={(e) => { if (picked !== square && !hovers()) { e.preventDefault(); setPicked(square); } }} />
             ))}
           </div>
         </div>
@@ -47,11 +46,10 @@ export function Graph({ squares, children }: { squares: Square[]; children: Reac
         </footer>
       </div>
       <div className="commit">
-        <NextLink key={picked.login} prefetch={false} href={page(picked)}>
+        <Link key={picked.login} href={page(picked)}>
           <span className="authors"><Face id={picked.id} login={picked.login} />{!!picked.commits && <Face id={CLAUDE} login="claude" />}</span>
           <span><b>{note(picked)}</b>{picked.login}{!!picked.commits && ' and claude'} <small>World #{squares.indexOf(picked) + 1}</small></span>
-          <Follow />
-        </NextLink>
+        </Link>
         <Link className={buttonVariants({ variant: 'secondary' })} href="/rankings?by=claude">See the Claude ranking</Link>
       </div>
     </>

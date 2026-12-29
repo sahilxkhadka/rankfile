@@ -28,10 +28,13 @@ export const viewport: Viewport = {
   themeColor: [{ media: '(prefers-color-scheme: light)', color: '#ffffff' }, { media: '(prefers-color-scheme: dark)', color: '#0d1117' }],
 };
 
+/** Lets browsers that can do so fetch a developer's page while the visitor is still pointing at its link. */
+const AHEAD = JSON.stringify({ prefetch: [{ where: { href_matches: `${process.env.BASE_PATH}/dev/*/*/` }, eagerness: 'moderate' }] });
+
 export default function Layout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" data-theme="day" data-scroll-behavior="smooth" className={mona.variable} suppressHydrationWarning>
-      <head><script dangerouslySetInnerHTML={{ __html: `${DRESS};${HIDE_BROKEN}` }} /></head>
+      <head><script dangerouslySetInnerHTML={{ __html: `${DRESS};${HIDE_BROKEN}` }} /><script type="speculationrules" dangerouslySetInnerHTML={{ __html: AHEAD }} /></head>
       <body><Shell>{children}<Footer updatedAt={totals().updatedAt} /></Shell></body>
     </html>
   );

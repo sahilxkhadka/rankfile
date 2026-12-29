@@ -2,7 +2,8 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 
 let back = false;
-let depth = 0;
+/** How many of our pages are behind this one. A developer's page starts the count again, so it asks the browser where the visitor came from. */
+let depth = typeof document !== 'undefined' && document.referrer.startsWith(`${location.origin}/`) ? 1 : 0;
 /** Whether the page before this one was ours. */
 export const cameFromHere = () => depth > 0;
 
