@@ -1,0 +1,107 @@
+@layer components {
+  /* The list */
+  .faces { display: inline-flex; padding-left: 8px; }
+  .faces .face { margin-left: -8px; box-shadow: 0 0 0 2px var(--under, var(--sky)); transition: margin 0.3s var(--ease), box-shadow 0.2s; }
+  .shelf thead th { font-size: 0.85rem !important; font-weight: 600 !important; }
+  .shelf .crew { width: 180px; text-align: right; }
+  .shelf tbody th a > span:last-child { min-width: 0; }
+  .shelf tbody th b { font-size: 1.05rem; font-weight: var(--strong); }
+  .shelf tbody th b i { font-style: normal; font-weight: 500; color: var(--soft); }
+  .shelf tbody th small { display: -webkit-box; margin-top: 2px; overflow: hidden; -webkit-line-clamp: 1; -webkit-box-orient: vertical; font-size: 0.9rem; line-height: 1.35; }
+  @media (hover: hover) { .shelf tr:hover .faces .face { margin-left: -3px; } .shelf tr:hover .faces { margin-left: -20px; } }
+
+  /* A project */
+  .titled { padding-top: 24px; }
+  .titled > div { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: clamp(18px, 2.4vw, 34px); margin-top: 20px; }
+  .titled .mark { box-shadow: 0 0 0 1px var(--stage-line), 0 18px 34px -20px rgb(0 0 0 / 0.5); }
+  .titled h1 { line-height: 1; overflow-wrap: anywhere; }
+  .titled h1 small { display: block; margin-bottom: 4px; font-size: 1.1rem; font-weight: 600; letter-spacing: 0; line-height: 1.3; color: var(--soft); }
+  .titled p { max-width: 46em; margin-top: 10px; font-size: 1.1rem; line-height: 1.4; }
+  .gist { display: flex; flex-wrap: wrap; gap: 12px clamp(26px, 4vw, 60px); margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--stage-line); }
+  .gist dt { font-size: 0.85rem; color: var(--soft); line-height: 1.3; }
+  .gist dd { font-size: 1.15rem; font-weight: var(--strong); line-height: 1.3; }
+  .gist i { display: inline-block; width: 11px; height: 11px; margin-right: 7px; border-radius: 50%; }
+  .project .band { padding-top: clamp(40px, 5vw, 72px); }
+  .project .band:last-child { padding-bottom: 80px; }
+  .project .band h2 { font-size: clamp(1.5rem, 3vw, 2.4rem); line-height: 1.08; letter-spacing: -0.03em; }
+
+  .commits { display: flex; gap: 3px; height: 92px; margin-top: 24px; }
+  .commits > * { display: grid; place-items: center; flex: 0 1 0; min-width: 3px; overflow: hidden; border-radius: 6px; background: color-mix(in srgb, var(--signal) calc(100% - min(var(--i), 8) * 8%), var(--sky)); transition: flex-grow 0.9s var(--ease), background 0.2s, filter 0.2s; }
+  /* Only a part with room for a face shows one. */
+  .commits > a { container-type: inline-size; }
+  @container (max-width: 51px) { .commits .face { display: none; } }
+  .commits > :first-child { border-radius: 16px 6px 6px 16px; }
+  .commits > :last-child { border-radius: 6px 16px 16px 6px; }
+  .commits > :only-child { border-radius: 16px; }
+  .commits .face { box-shadow: 0 0 0 3px rgb(255 255 255 / 0.85); transition: scale 0.3s var(--ease); }
+  .commits .others { padding-inline: 10px; background: var(--card); color: var(--soft); font-weight: 600; white-space: nowrap; }
+  .commits em { font-style: normal; }
+  .commits .others:has(em) { grid-auto-flow: column; justify-content: center; gap: 0.35em; }
+  .commits [data-on] { filter: brightness(1.18) saturate(1.15); }
+  .commits [data-on] .face { scale: 1.12; }
+  @media (scripting: enabled) and (prefers-reduced-motion: no-preference) { .commits:not([data-seen]) > * { flex-grow: 1 !important; } }
+  .crew-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 6px 14px; margin-top: 22px; }
+  .crew-list a { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 13px; padding: 9px 12px; border-radius: 12px; text-decoration: none; transition: background 0.2s; }
+  .crew-list b, .crew-list small { display: block; overflow: hidden; line-height: 1.25; text-overflow: ellipsis; white-space: nowrap; }
+  .crew-list small { color: var(--soft); }
+  .crew-list em { font-style: normal; font-weight: var(--strong); }
+  .crew-list [data-on] a { background: var(--card); }
+  .crew-list .flagged { --under: var(--sky); }
+  .wide-more { margin-top: 14px; }
+
+  .give ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 14px; margin-top: 22px; }
+  .give li { display: grid; border: 1px solid var(--line); border-radius: 16px; background: var(--lift); transition: border-color 0.2s; }
+  .give li > a, .give .fund { position: relative; display: grid; align-content: end; justify-items: start; gap: 4px; min-height: 168px; padding: 20px; text-decoration: none; }
+  .give svg:first-child { position: absolute; top: 20px; left: 20px; width: 26px; height: 26px; color: var(--signal-ink); }
+  .give li > a > svg:last-child { position: absolute; top: 20px; right: 20px; width: 20px; height: 20px; color: var(--soft); transition: translate 0.25s var(--ease), color 0.2s; }
+  .give b { margin-top: 34px; font-size: 2.6rem; font-weight: var(--heavy); line-height: 1; letter-spacing: -0.04em; }
+  .give li > a > span, .fund > span { font-weight: 600; }
+  .give .fund svg:first-child { color: #db61a2; }
+  .fund p { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  .fund p a { display: inline-flex; align-items: center; gap: 3px; font-weight: 600; color: var(--signal-ink); }
+  .fund p svg { position: static !important; width: 16px !important; height: 16px !important; color: inherit !important; }
+  @media (hover: hover) { .give li:has(> a):hover { border-color: var(--text); } .give li > a:hover > svg:last-child { translate: 3px -3px; color: var(--text); } }
+
+  .thanks { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; gap: clamp(26px, 4vw, 64px); }
+  .thanks p { max-width: 26em; margin: 12px 0 20px; font-size: 1.1rem; color: var(--soft); }
+  .thanks input { display: block; width: 100%; max-width: 320px; height: 46px; margin-bottom: 12px; padding: 0 14px; border: 1px solid var(--line); border-radius: var(--round); outline: 0; background: var(--card); color: var(--text); font-size: 1rem; font-weight: 500; transition: border-color 0.2s, box-shadow 0.2s, background 0.2s; }
+  .thanks input:focus { border-color: var(--signal-ink); background: var(--sky); box-shadow: 0 0 0 4px color-mix(in srgb, var(--signal-ink) 18%, transparent); }
+  .card-room { display: grid; place-items: center; aspect-ratio: 1200 / 630; border-radius: 18px; overflow: hidden; background: var(--card); box-shadow: 0 30px 50px -34px rgb(0 0 0 / 0.6); }
+  .card-room img { width: 100%; height: auto; }
+
+  @media (max-width: 960px) { .shelf .crew { width: 120px; } .shelf .crew .face:nth-child(n + 4) { display: none; } }
+  @media (max-width: 860px) {
+    .titled { padding-top: 18px; }
+    .titled > div { grid-template-columns: auto minmax(0, 1fr); margin-top: 0; gap: 14px; }
+    .titled .mark { width: 72px !important; height: 72px !important; }
+    .titled h1 small { margin-bottom: 1px; font-size: 0.95rem; }
+    .titled p { margin-top: 0; }
+    .titled > div > div { display: contents; }
+    .titled h1 { font-size: clamp(1.6rem, 7.6vw, 2.2rem); }
+    .titled p { grid-column: 1 / -1; font-size: 1rem; }
+    .titled .btn { grid-column: 1 / -1; }
+    .gist > :nth-child(2) { display: none; }
+    .gist { justify-content: space-between; gap: 10px 18px; margin-top: 18px; padding-top: 14px; }
+    .thanks { grid-template-columns: minmax(0, 1fr); }
+    .thanks > * { min-width: 0; }
+    .thanks input { max-width: none; }
+    .thanks .btn { width: 100%; }
+    .wide-more { width: 100%; }
+    .give li > a, .give .fund { min-height: 0; padding: 16px 48px 16px 58px; }
+    .give svg:first-child { top: 18px; left: 18px; }
+    .give b { margin-top: 0; font-size: 1.9rem; }
+    .give ul { gap: 10px; }
+  }
+  @media (max-width: 760px) {
+    .shelf { table-layout: fixed; }
+    .shelf .crew { display: none; }
+    .shelf .rank { width: 46px !important; }
+    .shelf tbody th small { -webkit-line-clamp: 2; }
+    .shelf .mark { width: 40px !important; height: 40px !important; }
+    .shelf .value { width: 118px; }
+    .commits { height: 72px; }
+    .commits .face { width: 32px !important; height: 32px !important; }
+    .commits em { display: none; }
+    @container (min-width: 38px) { .commits .face { display: inline-grid; } }
+  }
+}

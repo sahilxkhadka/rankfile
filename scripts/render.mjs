@@ -4,7 +4,8 @@ import { readFileSync } from 'node:fs';
 import { join, posix } from 'node:path';
 import { chip, cover, dot, place, smallCover, tab, THEMES } from './lib/drawing.mjs';
 import { LENSES, cityBoards, claudeCommits, claudeShare, livesIn, rankBy, streakText, totalContributions } from './lib/metrics.mjs';
-import { ROOT, countries, loadAll, uniqueUsers, write, writeFolder } from './lib/store.mjs';
+import { PROJECT_LISTS, inList, leadOf } from './lib/projects.mjs';
+import { ROOT, countries, loadAll, loadProjects, uniqueUsers, write, writeFolder } from './lib/store.mjs';
 
 const SITE = 'https://rankfile.wanderpx.com';
 const all = loadAll();
@@ -158,7 +159,7 @@ for (const theme of Object.keys(THEMES)) {
     files.set(`art/tabs/${lens.key}-on-${theme}.svg`, tab(label, true, theme));
   }
 }
-for (const [key, label] of Object.entries({ website: 'Open Rankfile', world: 'World rankings', countries: 'Countries', guides: 'Guides', method: 'How it works' })) {
+for (const [key, label] of Object.entries({ website: 'Open Rankfile', world: 'World rankings', countries: 'Countries', projects: 'Projects', guides: 'Guides', method: 'How it works' })) {
   for (const theme of Object.keys(THEMES)) files.set(`art/links/${key}-${theme}.svg`, tab(label, key === 'website', theme));
 }
 const slugOf = (language) => language.toLowerCase().replace(/\+/g, 'p').replace(/#/g, 'sharp').replace(/[^a-z0-9]+/g, '-');
@@ -230,6 +231,52 @@ ${tabs(lens, LENSES, '../')}
 ${NOTES[lens.key]('../')}
 
 ${list(rankBy([...people], lens).slice(0, 100), lens, '../')}`);
+}
+
+// ---- Projects ----
+
+const { projects = [], updatedAt: gathered } = loadProjects() ?? {};
+const byLogin = new Map(people.map((u) => [u.login, u]));
+const shelf = projects.map((p) => ({ ...p, lead: leadOf(p), crew: p.people.flatMap(([name, commits]) => (byLogin.has(name) ? [{ ...byLogin.get(name), theirs: commits }] : [])) })).filter((p) => p.crew.length);
+const projectFile = (one) => (one === PROJECT_LISTS[0] ? 'README.md' : `${one.key}.md`);
+/** The number at the end of a project's row, and what stands under it. */
+const TELLS = {
+  people: (p) => [n(p.hands), `${short(p.stars)} stars`],
+  help: (p) => [n(p.starter + p.help), p.starter ? `${n(p.starter)} for<br>beginners` : 'help wanted'],
+  one: (p) => [`${p.lead}%`, `${short(p.stars)} stars`],
+};
+if (shelf.length) {
+  draw('projects', {
+    title: 'Projects', line: `Open source by ranked developers, ${month(gathered)}`, weeks: skyline(shelf.flatMap((p) => p.crew)),
+    facts: [[n(shelf.length), 'projects'], [n(new Set(shelf.flatMap((p) => p.crew.map((u) => u.login))).size), 'developers'], [n(inList(shelf, PROJECT_LISTS[1], gathered).length), 'want help'], [n(inList(shelf, PROJECT_LISTS[2], gathered).length), 'kept by one person']],
+  });
+  for (const one of PROJECT_LISTS) for (const theme of Object.keys(THEMES)) {
+    files.set(`art/tabs/projects-${one.key}-${theme}.svg`, tab(one.title, false, theme));
+    files.set(`art/tabs/projects-${one.key}-on-${theme}.svg`, tab(one.title, true, theme));
+  }
+  for (const one of PROJECT_LISTS) {
+    const top = inList(shelf, one, gathered).slice(0, 100);
+    files.set(`projects/${projectFile(one)}`, `<p align="center">${picture('cover', `${n(shelf.length)} open source projects`, { size: ' width="100%"', phone: true })}</p>
+
+<p align="center">
+${PROJECT_LISTS.map((other) => { const image = picture(`../art/tabs/projects-${other.key}${other === one ? '-on' : ''}`, other.title); return other === one ? image : link(projectFile(other), image); }).join('\n')}
+</p>
+
+<p align="center"><sub>${link(`${SITE}/projects/`, 'Projects on the website')} &nbsp;·&nbsp; ${link('../world/README.md', 'World rankings')} &nbsp;·&nbsp; ${link('../../README.md#countries', 'All countries')} &nbsp;·&nbsp; Updated ${day(gathered)}</sub></p>
+
+${one.says} These are the first ${n(top.length)}. [How it works](../../docs/method.md#projects)
+
+<table>
+<tr><th align="left">#${hold(12)}</th><th align="left">Project${fill('../')}</th><th align="right" nowrap>${one.column}</th></tr>
+${top.map((p, i) => {
+      const [value, note] = TELLS[one.key](p);
+      const [owner, name] = p.name.split('/');
+      const github = `https://github.com/${p.name}`;
+      return `<tr><td align="right" nowrap>${i + 1}${hold(2)}${link(github, `<img align="center" src="https://avatars.githubusercontent.com/u/${p.owner}?s=72" width="36" height="36" alt="">`)}</td><td><b>${link(github, safe(name))}</b> <sub>${safe(owner)}</sub><br><sub>${safe(p.description, 90)}</sub><br>${p.crew.slice(0, one.key === 'one' ? 1 : 3).map((u) => named(u)).join(' ')}${p.hands > 3 && one.key !== 'one' ? ` <sub>${link(`${SITE}/project/${p.name}/`, `and ${n(p.hands - 3)} more`)}</sub>` : ''}</td><td align="right" nowrap><b>${value}</b><br><sub>${note}</sub></td></tr>`;
+    }).join('\n')}
+</table>
+`);
+  }
 }
 
 // ---- README.md ----

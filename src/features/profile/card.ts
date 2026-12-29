@@ -1,41 +1,13 @@
 import { claudeShare, streakDays } from '@pipeline/metrics.mjs';
 import { avatar, inside, num } from '@/lib/format';
+import { easel, picture } from '@/lib/pen';
 import { ribbon } from '@/lib/ribbon';
 import { tone } from '@/lib/theme';
 import type { Profile } from '@/server/atlas';
 import { stampsOf } from './stamps';
-import { yearTitle } from './weeks';
+import { yearTitle } from '@/lib/weeks';
 
-const [WIDTH, HEIGHT] = [1200, 630];
 const PAGE = { top: 38, width: 562, height: 554 };
-
-const picture = (url: string) => new Promise<HTMLImageElement | null>((resolve) => {
-  const img = new Image();
-  img.crossOrigin = 'anonymous';
-  img.onload = () => resolve(img);
-  img.onerror = () => resolve(null);
-  img.src = url;
-});
-
-/** Drawing helpers that share one canvas. */
-function pen(g: CanvasRenderingContext2D, family: string) {
-  // Each typeface has its own idea of heavy, and of how tight that should sit.
-  const weights: Record<number, string> = { 900: tone('heavy'), 800: tone('strong') };
-  const font = (weight: number, size: number) => { g.font = `${weights[weight] ?? weight} ${size}px ${family}`; g.letterSpacing = weight === 900 ? `${size * -0.045 * Number(tone('tight'))}px` : '0px'; };
-  const box = (x: number, y: number, width: number, height: number, radius: number | number[]) => { g.beginPath(); g.roundRect(x, y, width, height, radius); };
-  return {
-    font, box,
-    /** Sets the biggest size, up to `size`, at which the text fits the width. */
-    fit(text: string, weight: number, size: number, width: number) { do font(weight, size--); while (g.measureText(text).width > width && size > 14); },
-    fade(from: [number, number], to: [number, number], ...stops: string[]) {
-      const f = g.createLinearGradient(...from, ...to);
-      stops.forEach((colour, i) => f.addColorStop(i / (stops.length - 1), colour));
-      return f;
-    },
-    /** Paints one page of the passport, clipped to its corners. */
-    page(x: number, corners: number[], paint: () => void) { g.save(); box(x, PAGE.top, PAGE.width, PAGE.height, corners); g.clip(); paint(); g.restore(); },
-  };
-}
 
 /** The card's words. */
 function wording({ user: u, rank, world, country, updatedAt }: Profile) {
@@ -53,12 +25,9 @@ function wording({ user: u, rank, world, country, updatedAt }: Profile) {
 /** Draws the share card at the size link previews use: the same open passport as the page, in the colours it has there. */
 export async function drawCard(profile: Profile) {
   const card = wording(profile);
-  const family = getComputedStyle(document.body).fontFamily;
-  // A font that fails to load isn't worth losing the card over: the browser's own steps in.
-  await document.fonts.load(`900 40px ${family}`, card.name + card.login).catch(() => []);
-  const canvas = Object.assign(document.createElement('canvas'), { width: WIDTH, height: HEIGHT });
-  const g = canvas.getContext('2d')!;
-  const { font, fit, fade, box, page } = pen(g, family);
+  const { g, width: WIDTH, height: HEIGHT, font, fit, fade, box, file } = await easel(card.name + card.login);
+  /** Paints one page of the passport, clipped to its corners. */
+  const page = (x: number, corners: number[], paint: () => void) => { g.save(); box(x, PAGE.top, PAGE.width, PAGE.height, corners); g.clip(); paint(); g.restore(); };
 
   // The desk and the cover.
   g.fillStyle = fade([0, 0], [900, HEIGHT], tone('desk-glow'), tone('desk')); g.fillRect(0, 0, WIDTH, HEIGHT);
@@ -121,6 +90,5 @@ export async function drawCard(profile: Profile) {
     x += width + 16;
   });
 
-  const blob = await new Promise<Blob>((resolve, reject) => canvas.toBlob((b) => (b ? resolve(b) : reject(new Error('No image'))), 'image/png'));
-  return new File([blob], `${card.login}-rankfile.png`, { type: 'image/png' });
+  return file(`${card.login}-rankfile`);
 }

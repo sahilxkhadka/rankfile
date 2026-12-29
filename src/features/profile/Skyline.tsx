@@ -1,6 +1,6 @@
 import { useMemo, useState, type CSSProperties } from 'react';
 import { month, num } from '@/lib/format';
-import { busiest, weekName, weekStarts } from './weeks';
+import { busiest, weekName, weekStarts } from '@/lib/weeks';
 
 /** Every week of the year as a skyline. Point at it, drag along it or use the arrow keys to read a week. */
 export function Skyline({ weeks, updatedAt }: { weeks: number[]; updatedAt: string }) {

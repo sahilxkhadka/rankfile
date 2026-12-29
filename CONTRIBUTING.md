@@ -14,6 +14,8 @@ npm run build      # every page as a plain file, in out/
 
 - `config/countries.json`: Countries, their search terms and cities
 - `scripts/collect.mjs`: Reads GitHub and writes `data/countries`
+- `scripts/projects.mjs`: Finds the open source projects that ranked people work on, and writes `data/projects.json`
+- `scripts/lib/projects.mjs`: Which projects get a page, and the lists they are in, shared with the website
 - `scripts/lib/metrics.mjs`: The score, streaks and rankings, shared with the website
 - `scripts/render.mjs`: Writes `rankings/` and the tables in the README
 - `scripts/lib/drawing.mjs`: Draws the headers, tabs and place marks of those pages. Text is drawn from `letters.json`, because GitHub shows an SVG without web fonts
@@ -21,7 +23,7 @@ npm run build      # every page as a plain file, in out/
 - `guides/`: The articles on the website, a Markdown file each
 - `src/app/`: The website's addresses ([Next.js](https://nextjs.org) App Router). Each page picks its data and features and does little else
 - `src/server/`: Reads `data/` at build time. Nothing here reaches the browser
-- `src/features/`: One folder per part of the site: home, rankings, profile, compare, search and the shell around them
+- `src/features/`: One folder per part of the site: home, rankings, profile, projects, compare, search and the shell around them
 - `src/components/`: Pieces that more than one feature uses
 - `src/components/ui/`: [shadcn/ui](https://ui.shadcn.com) components (Base UI version) in the site's colours
 - `functions/`: The function that draws README badges
@@ -35,7 +37,7 @@ The site wears GitHub's own colours and typeface, in light and dark. They are tw
 
 ## How the website is built
 
-`npm run build` writes every country and the first 100 developers of each as their own HTML pages, so search engines can read them and any static host can serve them. Everyone else opens on one shared page that looks them up.
+`npm run build` writes every country and the first 100 developers of each as their own HTML pages, and every project, so search engines can read them and any static host can serve them. Everyone else opens on one shared page that looks them up.
 
 It is hosted on [Cloudflare Pages](https://developers.cloudflare.com/pages/), set up in `wrangler.jsonc`:
 

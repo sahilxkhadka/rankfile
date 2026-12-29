@@ -2,6 +2,7 @@ import { num } from '@/lib/format';
 import { at } from '@/lib/site';
 import { countries, worldLanguages } from '@/server/atlas';
 import { guides } from '@/server/guides';
+import { projectRows } from '@/server/projects';
 import { introduction } from '@/server/introduction';
 
 export const dynamic = 'force-static';
@@ -13,6 +14,7 @@ export const GET = () => new Response(`${introduction()}
 
 - [World ranking](${at('/lists/world.md')}): the top developers in the world
 - [How it works](${at('/how/')}): where the data comes from, what the score counts, and what it can't see
+- [Projects](${at('/projects/')}): ${num(projectRows().length)} open source projects and the ranked developers who work on them. As JSON: ${at('/data/projects.json')}. Each has a page at ${at('/project/{owner}/{name}/')}
 - [Compare](${at('/compare/')}): two developers side by side
 
 ## Guides

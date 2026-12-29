@@ -8,7 +8,7 @@ import type { Profile } from '@/server/atlas';
 import { Booklet, Print } from './Booklet';
 import { Skyline } from './Skyline';
 import { stampsOf } from './stamps';
-import { yearTitle } from './weeks';
+import { yearTitle } from '@/lib/weeks';
 
 /** An open passport: who they are on one page, their year on the other. */
 export const Passport = (profile: Profile) => (

@@ -83,6 +83,10 @@ function Finder({ input, start = '', onClose, onPick, onGo }: Omit<Props, 'open'
     const first = foundPlaces[0] ?? foundPeople[0];
     if (first) pick(first);
   });
+  // The first result is the one that Enter takes. The results come a moment after the typing, which is too late for the menu to notice by itself.
+  const [placesTitle, peopleTitle] = [q ? 'Countries' : 'Popular countries', 'Developers'];
+  const [at, setAt] = useState('');
+  useEffect(() => { setAt(q ? (foundPlaces[0] ? `${placesTitle} ${foundPlaces[0].key}` : foundPeople[0] ? `${peopleTitle} ${foundPeople[0].key}` : '') : ''); }, [q, foundPlaces, foundPeople, placesTitle, peopleTitle]);
   const group = (heading: string, hits: Recent[]) => hits.length > 0 && (
     <CommandGroup heading={heading}>
       {hits.map((hit) => (
@@ -95,14 +99,14 @@ function Finder({ input, start = '', onClose, onPick, onGo }: Omit<Props, 'open'
   );
 
   return (
-    <Command shouldFilter={false} loop label="Search">
+    <Command shouldFilter={false} value={at} onValueChange={setAt} loop label="Search">
       <CommandInput ref={input} busy={waiting || (!index && !failed)} value={text} onValueChange={setText} onKeyDownCapture={early} placeholder={onPick ? 'GitHub username' : 'Username or country'} autoCapitalize="none" enterKeyHint="go">
         <Button variant="ghost" onClick={onClose}>Close</Button>
       </CommandInput>
       <CommandList className="max-md:max-h-none max-md:flex-1">
         {!q && !onPick && group('Recent', recent)}
-        {group(q ? 'Countries' : 'Popular countries', foundPlaces)}
-        {group('Developers', foundPeople)}
+        {group(placesTitle, foundPlaces)}
+        {group(peopleTitle, foundPeople)}
         {!index && !failed && <Loader size={72} className="py-10" />}
         {failed ? <CommandEmpty>Search didn't load. Close this and try again.</CommandEmpty>
           : index && q && <CommandEmpty>No one ranked matches “{settled.trim()}”. Rankings start from each country's most-followed developers. <Link href="/how#join" onClick={onClose}>You can add yourself</Link>.</CommandEmpty>}

@@ -5,10 +5,10 @@ import { SearchGlass } from '@/components/SearchGlass';
 import { useDebounced } from '@/lib/debounce';
 import { still } from '@/lib/media';
 
-type Props = { value: string; onChange: (value: string) => void; /** The list itself is still on its way. */ busy: boolean };
+type Props = { /** What is searched, for screen readers. */ label?: string; value: string; onChange: (value: string) => void; /** The list itself is still on its way. */ busy: boolean };
 
 /** Narrows the ranking to a username or a name. The list follows once the typing pauses. */
-export function NameFilter({ value, onChange, busy }: Props) {
+export function NameFilter({ label = 'Search this ranking', value, onChange, busy }: Props) {
   const [text, setText] = useState(value);
   const { settled, waiting, settle } = useDebounced(text);
   const input = useRef<HTMLInputElement>(null);
@@ -22,7 +22,7 @@ export function NameFilter({ value, onChange, busy }: Props) {
     <label className="sift">
       <SearchGlass busy={waiting || (busy && !!text)} />
       <input
-        ref={input} type="search" value={text} placeholder="Search" aria-label="Search this ranking"
+        ref={input} type="search" value={text} placeholder="Search" aria-label={label}
         autoCapitalize="none" autoCorrect="off" autoComplete="off" spellCheck={false} enterKeyHint="search" onFocus={rise}
         onChange={(e) => setText(e.target.value)}
         onKeyDown={(e) => { if (e.key === 'Enter') { settle(); e.currentTarget.blur(); } if (e.key === 'Escape') setText(''); }}

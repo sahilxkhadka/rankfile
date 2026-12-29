@@ -1,5 +1,5 @@
 'use client';
-import { ArrowLeftIcon, ArrowLeftRightIcon, ChartNoAxesColumnIcon, HouseIcon, SearchIcon, type LucideIcon } from 'lucide-react';
+import { ArrowLeftIcon, ArrowLeftRightIcon, ChartNoAxesColumnIcon, FolderGit2Icon, HouseIcon, SearchIcon, type LucideIcon } from 'lucide-react';
 import * as m from 'motion/react-m';
 import { useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
@@ -15,6 +15,7 @@ type Place = { to: string; label: string; icon: LucideIcon };
 const HOME: Place = { to: '/', label: 'Home', icon: HouseIcon };
 const PLACES: Place[] = [
   { to: '/rankings', label: 'Rankings', icon: ChartNoAxesColumnIcon },
+  { to: '/projects', label: 'Projects', icon: FolderGit2Icon },
   { to: '/compare', label: 'Compare', icon: ArrowLeftRightIcon },
 ];
 const MAIN = [...PLACES, { to: '/guides', label: 'Guides' }];
@@ -22,7 +23,7 @@ const MAIN = [...PLACES, { to: '/guides', label: 'Guides' }];
 export function Nav() {
   const path = useMenuPath();
   // A country or a language is a ranking and a developer is reached through one, so Rankings stays lit there. How it works is a guide too.
-  const lit = (to: string) => path === to || (to === '/rankings' && /^\/(country|language|dev)(\/|$)/.test(path)) || (to === '/guides' && /^\/(guides\/|how$)/.test(path));
+  const lit = (to: string) => path === to || (to === '/rankings' && /^\/(country|language|dev)(\/|$)/.test(path)) || (to === '/projects' && path.startsWith('/project/')) || (to === '/guides' && /^\/(guides\/|how$)/.test(path));
   const state = (to: string) => ({ className: lit(to) ? 'active' : undefined, 'aria-current': path === to ? ('page' as const) : undefined });
   return (
     <>
@@ -70,7 +71,7 @@ function Back({ path }: { path: string }) {
   if (path === '/' || PLACES.some(({ to }) => to === path)) return null;
   const [, kind, slug, topic] = path.split('/');
   // Someone without a page of their own is named after the "?" instead.
-  const up = () => (kind === 'dev' ? `/country/${slug || new URLSearchParams(location.search).get('of')?.split('/')[0]}` : topic ? `/country/${slug}` : kind === 'country' || kind === 'language' ? '/rankings' : slug || kind === 'how' ? '/guides' : '/');
+  const up = () => (kind === 'project' ? '/projects' : kind === 'dev' ? `/country/${slug || new URLSearchParams(location.search).get('of')?.split('/')[0]}` : topic ? `/country/${slug}` : kind === 'country' || kind === 'language' ? '/rankings' : slug || kind === 'how' ? '/guides' : '/');
   return (
     <div className="appbar">
       <Button variant="ghost" size="icon" aria-label="Back" onClick={() => (cameFromHere() ? router.back() : router.replace(up()))}><ArrowLeftIcon className="size-6" /></Button>

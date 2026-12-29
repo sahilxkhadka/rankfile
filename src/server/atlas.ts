@@ -5,6 +5,7 @@ import colors from '../../config/language-colors.json';
 import type { Badges } from '@/lib/badge';
 import { OVERALL, RANKINGS, lensOf } from '@/lib/lenses';
 import { languagesOf } from '@/lib/tally';
+import { workOf } from './work';
 import type { City, Country, Language, Place, SearchIndex } from '@/lib/types';
 
 // The only place that reads the collected data. Pages and data files all ask here.
@@ -34,7 +35,7 @@ const worldPlaces = once(() => new Map(rankBy(people(), OVERALL).map((u, i) => [
 const slim = (u: User, country = u.country): Row => ({
   login: u.login, id: u.id, name: u.name, country, location: u.location, language: u.language,
   weeks: u.weeks, activeDays: u.activeDays, streak: u.streak, momentum: u.momentum, contributions: u.contributions, private: u.private, commits: u.commits,
-  reviews: u.reviews, stars: u.stars, followers: u.followers, score: u.score,
+  prs: u.prs, reviews: u.reviews, issues: u.issues, stars: u.stars, followers: u.followers, score: u.score,
   claude: u.claude && { commits: u.claude.commits, total: u.claude.total }, before: u.before, late: u.late,
 });
 
@@ -55,8 +56,11 @@ export const worldBoard = (key: string, count = WORLD) => rankBy(people(), lensO
 
 export const rowsOf = (slug: string) => stored().get(slug)?.users.map((u) => slim(u, slug)) ?? [];
 
+/** A language's colour on GitHub. */
+export const colorOf = (language: string | null) => (colors as Record<string, string>)[language ?? ''] ?? '#8b949e';
+
 /** What people mostly write, most common first. */
-export const languages = (users: Row[]): Language[] => languagesOf(users).map(([name, count]) => ({ name, count, color: (colors as Record<string, string>)[name] ?? '#8b949e' }));
+export const languages = (users: Row[]): Language[] => languagesOf(users).map(([name, count]) => ({ name, count, color: colorOf(name) }));
 
 /** How many of a ranking come with the page. The rest download behind it. */
 const FIRST = 25;
@@ -81,7 +85,7 @@ export function profile(slug: string, login: string) {
   if (!c || at < 0) return undefined;
   const user = c.users[at];
   return {
-    user, rank: at + 1, world: worldPlaces().get(login)!, updatedAt: c.updatedAt,
+    user, work: workOf(login).slice(0, 6), rank: at + 1, world: worldPlaces().get(login)!, updatedAt: c.updatedAt,
     country: { slug, name: c.name, iso: c.iso },
     /** The four people closest to them in the ranking: two on each side, except at its ends. */
     near: c.users.map(({ login, id, score, late }, i) => ({ login, id, score, late, place: i + 1 }))

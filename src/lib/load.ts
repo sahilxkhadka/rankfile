@@ -1,5 +1,5 @@
 import type { Profile } from '@/server/atlas';
-import type { Row, SearchIndex } from './types';
+import type { ProjectRow, Row, SearchIndex, Work } from './types';
 
 const cache = new Map<string, Promise<unknown>>();
 
@@ -22,6 +22,9 @@ export const loadCountry = (slug: string) => load<Row[]>(`countries/${slug}`, []
 /** Whoever in a country has no page built ahead, by username. */
 export const loadLatecomers = (slug: string) => load<Record<string, Profile>>(`latecomers/${slug}`, {});
 export const loadWorld = (lens: string) => load<Row[]>(`world/${lens}`);
+/** The projects that people of a country work on, by username. */
+export const loadWork = (slug: string) => load<Record<string, Work[]>>(`work/${slug}`, {});
+export const loadProjects = () => load<ProjectRow[]>('projects');
 export const loadSearch = () => load<SearchIndex>('search');
 
 const any = <T,>(list: T[]) => list[Math.floor(Math.random() * list.length)];

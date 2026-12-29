@@ -81,6 +81,9 @@
   .figures dd { font-size: clamp(1.7rem, 2.7vw, 2.6rem); font-weight: var(--heavy); line-height: 1; letter-spacing: -0.0375em; }
   .figures dt { max-width: 7.5em; margin-top: 2px; font-size: 0.88rem; font-weight: 600; line-height: 1.2; }
 
+  .working { padding-top: 0 !important; }
+  .working h2 { margin-bottom: clamp(14px, 1.8vw, 26px); }
+
   .halves { display: grid; grid-template-columns: 1fr 1fr; }
   .halves > * { padding: clamp(40px, 5vw, 76px) var(--gutter); }
   .halves > * > h2 { font-size: clamp(1.8rem, 3vw, 2.9rem); }

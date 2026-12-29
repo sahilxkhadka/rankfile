@@ -1,5 +1,5 @@
 // Runs after every build, and makes the site small enough for Cloudflare's free plan, which holds 20,000 files.
-// Next writes extra files beside each page, for opening it without leaving the current one. For developers, languages and
+// Next writes extra files beside each page, for opening it without leaving the current one. For developers, projects, languages and
 // cities that is tens of thousands of files, so they go, and those open as whole pages instead (see src/lib/whole.ts).
 import { existsSync, readdirSync, rmSync } from 'node:fs';
 import path from 'node:path';
@@ -11,7 +11,7 @@ const files = (folder) => readdirSync(folder, { recursive: true, withFileTypes: 
 const inside = (...parts) => readdirSync(path.join(OUT, ...parts), { withFileTypes: true }).filter((entry) => entry.isDirectory()).map(({ name }) => path.join(OUT, ...parts, name)).filter((folder) => existsSync(path.join(folder, 'index.html')));
 const folders = (...parts) => readdirSync(path.join(OUT, ...parts), { withFileTypes: true }).filter((entry) => entry.isDirectory()).map(({ name }) => name);
 
-const whole = [...inside('language'), ...['dev', 'country'].flatMap((kind) => folders(kind).flatMap((country) => inside(kind, country)))];
+const whole = [...inside('language'), ...['dev', 'country', 'project'].flatMap((kind) => folders(kind).flatMap((country) => inside(kind, country)))];
 for (const file of whole.flatMap(files)) if (file.endsWith('.txt')) rmSync(file);
 
 const left = files(OUT).length;

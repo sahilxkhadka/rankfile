@@ -37,7 +37,8 @@ jobs:
           git config user.name 'Sahil Khadka'
           git config user.email '85069355+sahilxkhadka@users.noreply.github.com'
           node scripts/projects.mjs --minutes "$MINUTES" ${MOST:+--most "$MOST"}
-          git add data/projects.json
+          node scripts/render.mjs
+          git add data/projects.json rankings README.md
           git diff --cached --quiet && exit 0
           git commit -qm "data: refresh projects $(date -u +%F)"
           git pull --rebase -q -X theirs && git push -q

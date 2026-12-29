@@ -17,6 +17,8 @@
     --clay: #bc4c00; --clay-text: #bc4c00; --clay-deep: #bc4c00; --up: #1a7f37; --down: #d1242f;
     /* Someone's share of commits with Claude in five shades, from none up. */
     --heat-0: #eff2f5; --heat-1: #fecfaa; --heat-2: #f68c41; --heat-3: #b8500f; --heat-4: #70300f;
+    /* The two sides of a comparison. */
+    --side-a: #1a7f37; --side-b: #0969da;
     /* The first screen, the part of its headline that changes, and its search field. */
     --stage: #f6f8fa; --on-stage: #1f2328; --stage-line: #d1d9e0; --turn: #1a7f37; --field: #ffffff; --on-field: #59636e; --field-line: #d1d9e0;
     /* The passport: the desk under it, its cover, the page about the person and the page about their year. */
@@ -31,6 +33,7 @@
     --signal: #238636; --signal-ink: #4493f8; --mark: #f78166;
     --clay: #db6d28; --clay-text: #db6d28; --clay-deep: #9b4215; --up: #3fb950; --down: #f85149;
     --heat-0: #212830; --heat-1: #632f0d; --heat-2: #984b10; --heat-3: #ed8326; --heat-4: #fac68f;
+    --side-a: #3fb950; --side-b: #4493f8;
     --stage: #0d1117; --on-stage: #f0f6fc; --stage-line: #3d444d; --turn: #3fb950; --field: #151b23; --on-field: #9198a1; --field-line: #3d444d;
     --desk: #010409; --desk-glow: #212830; --desk-key: #212830; --on-desk: #f0f6fc; --cover-end: #212830;
     --leaf: #151b23; --leaf-end: #0d1117; --on-leaf: #f0f6fc; --leaf-soft: #9198a1; --print: #196c2e; --print-back: #1f6feb;

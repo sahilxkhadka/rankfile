@@ -38,3 +38,22 @@ export const wanted = (projects, { together, alone, most }) => projects
   .filter(({ stars, hands }) => stars >= (hands > 1 ? together : alone))
   .sort((a, b) => b.hands - a.hands || b.stars - a.stars)
   .slice(0, most);
+
+/** The share of the past year's commits by the person who made most. Unknown where GitHub couldn't count them all. */
+export const leadOf = ({ commits, people }) => (commits ? Math.min(100, Math.round((people[0][1] / commits) * 100)) : undefined);
+
+/** Without a change in this long, nobody may be there to take a contribution. */
+const QUIET = 60 * 86400_000;
+/** The ways to look at the projects, on the website and in the repository. `keep` gets the day they were collected. */
+export const PROJECT_LISTS = [
+  { key: 'people', title: 'Most developers', column: 'Developers', says: 'How many ranked developers made commits to it in the past year.', keep: () => true, of: (p) => p.hands },
+  {
+    key: 'help', title: 'Wants help', column: 'Issues', says: 'Open issues that the project marked for newcomers or for helpers. Only projects that changed in the past two months.',
+    keep: (p, now) => p.starter + p.help > 0 && Date.parse(p.pushedAt) > Date.parse(now) - QUIET, of: (p) => p.starter + p.help,
+  },
+  {
+    key: 'one', title: 'Kept by one', column: 'By one', says: 'Projects that many people use, where one person wrote at least 70% of the past year’s commits. A thank-you goes a long way here.',
+    keep: (p) => p.lead >= 70, of: (p) => p.stars,
+  },
+];
+export const inList = (projects, list, now) => projects.filter((p) => list.keep(p, now)).sort((a, b) => list.of(b) - list.of(a) || b.stars - a.stars);

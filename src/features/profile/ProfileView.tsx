@@ -1,7 +1,9 @@
 'use client';
 import { Crumbs } from '@/components/Crumbs';
+import { Info } from '@/components/Info';
+import { ProjectLinks } from '@/components/ProjectLinks';
 import { StructuredData, breadcrumbs, devPath } from '@/lib/site';
-import { avatar, inside } from '@/lib/format';
+import { avatar, inside, num } from '@/lib/format';
 import type { Profile } from '@/server/atlas';
 import { Actions } from './Actions';
 import { Beside } from './Beside';
@@ -27,6 +29,12 @@ export function ProfileView(profile: Profile) {
         <Actions profile={profile} />
       </section>
       <Ranks {...profile} />
+      {profile.work.length > 0 && (
+        <section className="band working">
+          <h2>Works on{'\u00a0'}<Info label="Which projects these are">Open source projects with a page here, and commits to their main branch in the past year.</Info></h2>
+          <ProjectLinks work={profile.work} says={([, commits]) => <><b>{num(commits)}</b> {commits === 1 ? 'commit' : 'commits'}</>} />
+        </section>
+      )}
       <div className="halves"><Points user={u} />{u.claude && <WithClaude user={u} />}<Beside {...profile} /></div>
     </main>
   );

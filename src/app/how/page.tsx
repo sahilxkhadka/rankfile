@@ -35,6 +35,8 @@ export default function How() {
       <p>Location is free text, so some people are missed and some land in the wrong country. GitHub can't list people by contributions, so someone with few followers is missing until they add themselves.</p>
       <h2 id="private">Do private contributions count?</h2>
       <p>GitHub shows how many private contributions someone made only if they chose to share that. For those who did, private days count towards active days, streaks, Rising and the yearly charts, because GitHub's calendar mixes them in. The Contributions ranking and the Volume score count public work only. On that ranking, Total adds the private work people share. Nobody else can check private work, so that list is easier to inflate, and it never touches the score.</p>
+      <h2 id="projects">Which projects are listed?</h2>
+      <p>Open source projects that ranked developers made commits to in the past year. We look at everyone's best-known project, at the most starred ones on GitHub, and at those with issues for beginners. A project gets a page when several ranked people work on it, or when one does and many people starred it. GitHub names the hundred biggest contributors of each, so someone new to a very large project can be missing.</p>
       <h2 id="join">How do I get on the list?</h2>
       <p>You don't need a following. Add your username to <code>config/guests.json</code> in <a href={REPO}>the repository</a>, make sure your GitHub location names one country, and the next monthly refresh ranks you with everyone else.</p>
       <h2 id="opt-out">How do I leave the rankings?</h2>
