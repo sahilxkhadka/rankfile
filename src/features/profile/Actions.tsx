@@ -6,7 +6,7 @@ import { BusyIcon } from '@/components/Loader';
 import { Button, buttonVariants } from '@/components/ui/button';
 import { inside } from '@/lib/format';
 import { copy, save } from '@/lib/share';
-import { devPath } from '@/lib/site';
+import { at, devPath } from '@/lib/site';
 import type { Profile } from '@/server/atlas';
 
 const never = () => () => {};
@@ -36,8 +36,8 @@ export function Actions({ profile }: { profile: Profile }) {
     } catch { toast("The picture couldn't be made in this browser."); } finally { setDrawing(false); }
   };
   const copyBadge = () => {
-    const base = `${location.origin}${process.env.BASE_PATH}`;
-    void copy(`[![Rankfile](${base}/badge/${id}.svg)](${base}${devPath(country.slug, user)})`, 'Badge copied. Paste it in your README.');
+    // Always the main address, because a README keeps it long after this visit.
+    void copy(`[![Rankfile](${at(`/badge/${id}.svg`)})](${at(devPath(country.slug, user))})`, 'Badge copied. Paste it in your README.');
   };
   return (
     <div className="actions">

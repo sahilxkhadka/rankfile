@@ -23,7 +23,7 @@ npm run build      # every page as a plain file, in out/
 | `src/features/` | One folder per part of the site: home, rankings, profile, compare, search and the shell around them |
 | `src/components/` | Pieces that more than one feature uses |
 | `src/components/ui/` | [shadcn/ui](https://ui.shadcn.com) components (Base UI version) in the site's colours |
-| `worker/` | The function that draws README badges |
+| `functions/` | The function that draws README badges |
 | `src/styles/` | One stylesheet per feature, loaded only by the pages that use it. Every colour is in `themes.css` |
 
 `data/`, `rankings/` and the README's tables are generated. Change the scripts, not the files.
@@ -36,12 +36,12 @@ The site wears GitHub's own colours and typeface, in light and dark. They are tw
 
 `npm run build` writes every country and the first 100 developers of each as their own HTML pages, so search engines can read them and any static host can serve them. Everyone else opens on one shared page that looks them up.
 
-It is hosted on [Cloudflare](https://developers.cloudflare.com/workers/static-assets/), set up in `wrangler.jsonc`:
+It is hosted on [Cloudflare Pages](https://developers.cloudflare.com/pages/), set up in `wrangler.jsonc`:
 
 - Pages, pictures and data are plain files. The free plan holds 20,000 of them, so `scripts/slim.mjs` drops the ones the site can do without, and stops the build if there are still too many.
-- `worker/index.ts` draws the README badges when they are asked for. It is the only code that runs on a server.
+- `functions/badge/` draws the README badges when they are asked for. It is the only code that runs on a server.
 
-`npm run serve` runs the built site the way Cloudflare does. Set `SITE_URL` when building for another address, such as `https://rankfile.example.com`, so that the sitemap and link previews point there.
+`npm run serve` runs the built site the way Cloudflare does. The site lives at https://rankfile.wanderpx.com. To move it, change the default of `SITE_URL` in `next.config.ts`: the sitemap, link previews and copied badges all follow it.
 
 ## Refreshing one country
 

@@ -1,13 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  // Where Rankfile lives: plain files on Cloudflare, and one small function for the README badges.
+  // Where Rankfile lives: plain files on Cloudflare Pages, and one small function in functions/ for the README badges.
   "name": "rankfile",
-  "main": "worker/index.ts",
   "compatibility_date": "2026-12-01",
-  "assets": {
-    "directory": "out",
-    "binding": "ASSETS",
-    "not_found_handling": "404-page",
-    "run_worker_first": ["/badge/*"]
-  }
+  "pages_build_output_dir": "out"
 }
