@@ -7,7 +7,7 @@ import { ShortRanking } from '@/features/rankings/ShortRanking';
 import { list, num } from '@/lib/format';
 import { StructuredData, breadcrumbs } from '@/lib/site';
 import { countries, languagePeople, topicsOf, worldLanguages } from '@/server/atlas';
-import { asOf, brief } from '@/server/brief';
+import { asOf } from '@/server/brief';
 import { describe, rankingPage } from '@/server/seo';
 import { everyLanguage } from '@/server/shelves';
 import '@/styles/rankings.css';
@@ -49,7 +49,7 @@ export default async function LanguagePage({ params }: Props) {
         The top {top.length} of {num(people.length)} ranked developers who write more {name} than anything else on GitHub.
       </Arrival>
       <ShortRanking people={top} home={places} />
-      <Browse title={`${name} developers on GitHub`} shelves={[{ title: 'Countries', links: national }, { ...everyLanguage(), title: 'Other languages', links: everyLanguage().links.filter(({ label }) => label !== name) }]}>{brief(people, `${name} developers`, { languages: false })}</Browse>
+      <Browse title="More rankings" shelves={[{ title: 'Countries', links: national }, { ...everyLanguage(), title: 'Other languages', links: everyLanguage().links.filter(({ label }) => label !== name) }]} />
     </main>
   );
 }

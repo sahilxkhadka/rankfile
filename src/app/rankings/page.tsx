@@ -3,8 +3,8 @@ import { Browse } from '@/features/rankings/Browse';
 import { WorldRanking } from '@/features/rankings/WorldRanking';
 import { num } from '@/lib/format';
 import { StructuredData } from '@/lib/site';
-import { WORLD, countries, languages, totals, worldBoard, worldPeople } from '@/server/atlas';
-import { asOf, brief } from '@/server/brief';
+import { WORLD, countries, languages, totals, worldBoard } from '@/server/atlas';
+import { asOf } from '@/server/brief';
 import { describe, rankingPage } from '@/server/seo';
 import { everyCountry, everyLanguage } from '@/server/shelves';
 import '@/styles/rankings.css';
@@ -24,7 +24,7 @@ export default function World() {
       <StructuredData graph={[rankingPage({ ...PAGE, name: PAGE.title, people: rows.slice(0, 100) })]} />
       <Arrival title="World" about="top GitHub developers" places={places} languages={languages(rows)}>The top {WORLD} of {num(totals().people)} ranked developers, from {places.length} countries.</Arrival>
       <WorldRanking rows={rows} places={places} />
-      <Browse title="GitHub rankings by country and language" shelves={[everyLanguage(), ...everyCountry()]}>{brief(worldPeople(), 'GitHub developers')}</Browse>
+      <Browse title="Every country and language" shelves={[...everyCountry(), everyLanguage()]} />
     </main>
   );
 }

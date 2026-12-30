@@ -7,7 +7,7 @@ import { ShortRanking } from '@/features/rankings/ShortRanking';
 import { inside, list } from '@/lib/format';
 import { StructuredData, breadcrumbs } from '@/lib/site';
 import { countries, topicPage, topicsOf } from '@/server/atlas';
-import { asOf, brief } from '@/server/brief';
+import { asOf } from '@/server/brief';
 import { describe, rankingPage } from '@/server/seo';
 import { aroundHere } from '@/server/shelves';
 import '@/styles/rankings.css';
@@ -22,7 +22,7 @@ function about(slug: string, name: string) {
   /** Who they are, in the words people search with. */
   const whom = city ? `GitHub developers in ${topic.name}, ${country.name}` : `${topic.name} developers ${inside(country.name)}`;
   return {
-    topic, country, people, city, whom,
+    topic, country, people, city,
     page: {
       title: `Top ${whom}${city ? '' : ' on GitHub'} (${asOf()})`,
       description: `The ${people.length} top-ranked ${whom}, led by ${list(people.slice(0, 3).map((u) => u.name || u.login))}. Scored on steady work, contributions, collaboration, stars and followers.`,
@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function TopicPage({ params }: Props) {
   const { slug, topic: name } = await params;
-  const { topic, country, people, city, whom, page } = about(slug, name);
+  const { topic, country, people, city, page } = about(slug, name);
   return (
     <main>
       <StructuredData graph={[
@@ -49,7 +49,7 @@ export default async function TopicPage({ params }: Props) {
         {city ? `Everyone ranked ${inside(country.name)} whose profile names ${topic.name}.` : `Everyone ranked ${inside(country.name)} who writes more ${topic.name} than anything else on GitHub.`}
       </Arrival>
       <ShortRanking people={people} home={country} />
-      <Browse title={`${whom[0].toUpperCase()}${whom.slice(1)}`} shelves={aroundHere(slug)}>{brief(people, whom, { languages: city })}</Browse>
+      <Browse title="More rankings" shelves={aroundHere(slug)} />
     </main>
   );
 }

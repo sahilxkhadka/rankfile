@@ -5,7 +5,7 @@ import { Browse } from '@/features/rankings/Browse';
 import { CountryRanking } from '@/features/rankings/CountryRanking';
 import { compact, inside, list, num, plural } from '@/lib/format';
 import { countries, countryPage, rowsOf } from '@/server/atlas';
-import { asOf, brief } from '@/server/brief';
+import { asOf } from '@/server/brief';
 import { StructuredData, breadcrumbs } from '@/lib/site';
 import { describe, rankingPage } from '@/server/seo';
 import { aroundHere } from '@/server/shelves';
@@ -44,7 +44,7 @@ export default async function CountryPage({ params }: Props) {
         The {num(country.ranked)} most-followed of {compact(country.developers)} developers. {plural(entryFollowers, 'follower')} {entryFollowers === 1 ? 'gets' : 'get'} you in, or <Link href="/how#join">add yourself</Link>.
       </Arrival>
       <CountryRanking country={{ slug: country.slug, name: country.name, iso: country.iso, ranked: country.ranked }} rows={rows} cities={cities} />
-      <Browse title={`GitHub developers ${inside(country.name)}`} shelves={aroundHere(country.slug)}>{brief(everyone, `GitHub developers ${inside(country.name)}`)}</Browse>
+      <Browse title="More rankings" shelves={aroundHere(country.slug)} />
     </main>
   );
 }
