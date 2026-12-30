@@ -9,6 +9,10 @@ on:
       most:
         description: How many projects to look at. Empty for all
         default: ''
+      quick:
+        description: Keep who works on what, and refresh everything else
+        type: boolean
+        default: false
   schedule:
     - cron: '17 2 2 * *'
 permissions:
@@ -33,10 +37,11 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           MINUTES: ${{ inputs.minutes || '110' }}
           MOST: ${{ inputs.most }}
+          QUICK: ${{ inputs.quick }}
         run: |
           git config user.name 'Sahil Khadka'
           git config user.email '85069355+sahilxkhadka@users.noreply.github.com'
-          node scripts/projects.mjs --minutes "$MINUTES" ${MOST:+--most "$MOST"}
+          node scripts/projects.mjs --minutes "$MINUTES" ${MOST:+--most "$MOST"} $([ "$QUICK" = true ] && echo --quick)
           node scripts/render.mjs
           git add data/projects.json rankings README.md
           git diff --cached --quiet && exit 0

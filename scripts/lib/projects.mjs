@@ -17,6 +17,7 @@ export function SEARCHES(now) {
     ...['>40000', '22000..40000', '15000..21999', '11000..14999', '8500..10999', '7000..8499'].map((stars) => `stars:${stars} ${alive}`),
     `stars:1000..6999 good-first-issues:>4 ${alive}`,
     `stars:1000..6999 help-wanted-issues:>9 ${alive}`,
+    `stars:1000..6999 forks:>2000 ${alive}`,
   ];
 }
 
@@ -46,8 +47,16 @@ export const wanted = (projects, { together, alone, most }) => projects
   .map(({ p }) => p)
   .sort((a, b) => b.hands - a.hands || b.stars - a.stars);
 
+/** How far down the rankings by stars, forks and activity go. Each project up to here is in the data, whoever works on it, so the ranks are right. */
+export const TOP = 1000;
+/** What a ranking of every project goes by. */
+export const MEASURES = { stars: (p) => p.stars, forks: (p) => p.forks, activity: (p) => p.lately ?? 0 };
+const first = (projects, of) => projects.filter((p) => of(p) > 0).sort((a, b) => of(b) - of(a) || b.stars - a.stars).slice(0, TOP);
+/** Every project that is in one of those rankings. */
+export const popular = (projects) => [...new Set(Object.values(MEASURES).flatMap((of) => first(projects, of)))];
+
 /** The share of the past year's commits by the person who made most. Unknown where GitHub couldn't count them all. */
-export const leadOf = ({ commits, people }) => (commits ? Math.min(100, Math.round((people[0][1] / commits) * 100)) : undefined);
+export const leadOf = ({ commits, people }) => (commits && people.length ? Math.min(100, Math.round((people[0][1] / commits) * 100)) : undefined);
 
 /** Without a change in this long, nobody may be there to take a contribution. */
 const QUIET = 60 * 86400_000;
