@@ -140,9 +140,11 @@
   }
 
   /* Navigation */
-  .nav { position: sticky; z-index: 30; top: 0; display: flex; align-items: center; gap: 22px; height: var(--bar); padding: 0 var(--gutter); background: var(--sky); border-bottom: 1px solid var(--line); }
-  .brand { display: flex; align-items: center; gap: 10px; font-weight: var(--heavy); text-decoration: none; letter-spacing: -0.015em; white-space: nowrap; }
-  .nav nav { display: flex; align-self: stretch; gap: 4px; margin-right: auto; }
+  /* Equal columns on both sides keep the menu in the middle of the page, whatever stands beside it. */
+  .nav { position: sticky; z-index: 30; top: 0; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 22px; height: var(--bar); padding: 0 var(--gutter); background: var(--sky); border-bottom: 1px solid var(--line); }
+  .nav > :last-child { justify-self: end; }
+  .brand { display: flex; justify-self: start; align-items: center; gap: 10px; font-weight: var(--heavy); text-decoration: none; letter-spacing: -0.015em; white-space: nowrap; }
+  .nav nav { display: flex; align-self: stretch; gap: 4px; }
   .nav nav a { position: relative; display: flex; align-items: center; padding-inline: 12px; text-decoration: none; font-weight: 600; color: var(--soft); transition: color 0.2s; }
   .nav nav a.active { color: var(--text); }
   @media (hover: hover) {
@@ -178,7 +180,7 @@
     .where .btn { padding-inline: 12px; }
     body { padding-bottom: calc(66px + env(safe-area-inset-bottom)); }
     .nav > nav, .crumbs { display: none; }
-    .nav { justify-content: space-between; height: calc(var(--bar) + env(safe-area-inset-top)); padding-top: env(safe-area-inset-top); }
+    .nav { display: flex; justify-content: space-between; height: calc(var(--bar) + env(safe-area-inset-top)); padding-top: env(safe-area-inset-top); }
     .nav:has(.appbar) { padding-left: 6px; }
     .nav:has(.appbar) .brand { display: none; }
     .appbar { display: flex; align-items: center; min-width: 0; }
