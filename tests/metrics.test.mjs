@@ -30,6 +30,8 @@ test('stray spaces in a name are tidied, and a blank name falls back to the user
   });
   assert.equal(toRow(node('Ada  Lovelace ')).name, 'Ada Lovelace');
   assert.equal(toRow(node('  ')).name, 'ada');
+  assert.equal(toRow(node('Ada ada@example.com')).name, 'Ada');
+  assert.equal(toRow(node('ada@example.com')).name, 'ada');
 });
 
 test('the score tops out at 1000 and volume alone cannot win', () => {

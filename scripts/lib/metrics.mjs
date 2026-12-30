@@ -85,6 +85,9 @@ export function parseCalendar(calendar) {
   };
 }
 
+/** Some people put their email address in a field that isn't for it. It is theirs to publish, not ours to spread. */
+const withoutMail = (text) => (text ?? '').replace(/\S*[\w.+-]+@[\w-]+(\.[\w-]+)+\S*/g, '').replace(/\s+/g, ' ').trim();
+
 /** Turns one GraphQL user node into the row stored in data/countries. */
 export function toRow(node) {
   const c = node.contributionsCollection;
@@ -99,9 +102,9 @@ export function toRow(node) {
   return derive({
     login: node.login,
     id: node.databaseId,
-    name: node.name?.replace(/\s+/g, ' ').trim() || node.login,
-    location: node.location ?? '',
-    company: node.company ?? '',
+    name: withoutMail(node.name) || node.login,
+    location: withoutMail(node.location),
+    company: withoutMail(node.company),
     since: Number(node.createdAt.slice(0, 4)),
     followers: node.followers.totalCount,
     contributions: Math.max(0, total - c.restrictedContributionsCount),
