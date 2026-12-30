@@ -1,6 +1,6 @@
 // Runs after every build, and makes the site small enough for Cloudflare's free plan, which holds 20,000 files.
 // Next writes extra files beside each page, for opening it without leaving the current one. For developers, projects, languages and
-// cities that is tens of thousands of files, so they go, and those open as whole pages instead (see src/lib/whole.ts).
+// cities that is tens of thousands of files, so they go, and the browser reads the same from the page itself (see src/lib/whole.ts).
 import { existsSync, readdirSync, rmSync } from 'node:fs';
 import path from 'node:path';
 

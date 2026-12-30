@@ -13,7 +13,7 @@ export type SearchIndex = {
 export type Work = [name: string, commits: number, owner: number];
 /** What the list of projects shows about each. */
 export type ProjectRow = {
-  name: string; owner: number; description: string; language: string | null; stars: number;
+  name: string; owner: number; language: string | null; stars: number;
   /** Issues that are open for newcomers, and ones where help is asked for. */
   starter: number; help: number;
   /** How many ranked developers work on it, and the usernames and picture numbers of the first few. */

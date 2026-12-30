@@ -14,8 +14,8 @@ const features = () => import('@/lib/motion-features').then((m) => m.default);
 const Search = dynamic(() => import('@/features/search/Search').then((m) => m.Search), { ssr: false, loading: Veil });
 const Toaster = dynamic(() => import('@/components/ui/sonner').then((m) => m.Toaster), { ssr: false });
 
-/** What stays in place while pages change: the menu, search, messages and smooth scrolling. */
-export function Shell({ children }: { children: ReactNode }) {
+/** What stays in place while pages change: the menu, the footer, search, messages and smooth scrolling. */
+export function Shell({ children, footer }: { children: ReactNode; footer: ReactNode }) {
   const path = usePath();
   const from = useArrival(path);
   useEffect(smoothWheel, []);
@@ -25,6 +25,7 @@ export function Shell({ children }: { children: ReactNode }) {
         <a className="skip" href="#content">Skip to content</a>
         <Nav />
         <div id="content" tabIndex={-1} key={path} data-from={from}>{children}</div>
+        {footer}
         <Leaving />
         <SiteSearch />
         <Toaster />

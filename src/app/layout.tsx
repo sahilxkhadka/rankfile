@@ -29,14 +29,12 @@ export const viewport: Viewport = {
   themeColor: [{ media: '(prefers-color-scheme: light)', color: '#ffffff' }, { media: '(prefers-color-scheme: dark)', color: '#0d1117' }],
 };
 
-/** Lets browsers that can do so fetch a page that opens as a whole (see lib/whole.ts) while the visitor is still pointing at its link. */
-const AHEAD = JSON.stringify({ prefetch: [{ where: { href_matches: ['/dev/*/*/', '/language/*/', '/country/*/*/'].map((path) => `${process.env.BASE_PATH}${path}`) }, eagerness: 'moderate' }] });
-
+/** The one frame around every page. It is made once, and only what is inside it changes on the way to another page. */
 export default function Layout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" data-theme="day" data-scroll-behavior="smooth" className={mona.variable} suppressHydrationWarning>
-      <head><link rel="preconnect" href="https://avatars.githubusercontent.com" /><script dangerouslySetInnerHTML={{ __html: `${DRESS};${HIDE_BROKEN}` }} /><script type="speculationrules" dangerouslySetInnerHTML={{ __html: AHEAD }} /></head>
-      <body><Shell>{children}<Footer updatedAt={totals().updatedAt} /></Shell></body>
+      <head><link rel="preconnect" href="https://avatars.githubusercontent.com" /><script dangerouslySetInnerHTML={{ __html: `${DRESS};${HIDE_BROKEN}` }} /></head>
+      <body><Shell footer={<Footer updatedAt={totals().updatedAt} />}>{children}</Shell></body>
     </html>
   );
 }

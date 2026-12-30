@@ -1,5 +1,5 @@
 'use client';
-import { useSearchParams } from 'next/navigation';
+import { useRouter, useSearchParams } from 'next/navigation';
 import { Suspense, use, useEffect, useLayoutEffect, useSyncExternalStore } from 'react';
 import { Loader } from '@/components/Loader';
 import { Missing } from '@/features/shell/Missing';
@@ -7,7 +7,6 @@ import { usePath } from '@/features/shell/travel';
 import { headline } from '@/lib/format';
 import { loadCountry, loadLatecomers } from '@/lib/load';
 import { devPath } from '@/lib/site';
-import { addressOf } from '@/lib/whole';
 import { ProfileView } from './ProfileView';
 
 const never = () => () => {};
@@ -52,6 +51,7 @@ function useTitle(title: string | undefined) {
 /** Someone who has climbed since this link was made has a page of their own now. */
 function Risen({ slug, login }: { slug: string; login: string }) {
   const has = use(loadCountry(slug)).some((u) => u.login === login);
-  useEffect(() => { if (has) location.replace(addressOf(devPath(slug, { login }))); }, [has, slug, login]);
+  const router = useRouter();
+  useEffect(() => { if (has) router.replace(devPath(slug, { login })); }, [has, slug, login, router]);
   return has ? <Wait /> : <Missing />;
 }

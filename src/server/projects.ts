@@ -17,9 +17,8 @@ const byName = once(() => new Map(projects().map((p) => [p.name.toLowerCase(), p
 export const projectsUpdatedAt = () => storedProjects().updatedAt;
 
 const FACES = 5;
-const shorten = (text: string) => (text.length > 150 ? `${text.slice(0, 149).trimEnd()}…` : text);
 export const projectRows = once((): ProjectRow[] => projects().map((p) => ({
-  name: p.name, owner: p.owner, description: shorten(p.description), language: p.language, stars: p.stars, starter: p.starter, help: p.help, hands: p.hands,
+  name: p.name, owner: p.owner, language: p.language, stars: p.stars, starter: p.starter, help: p.help, hands: p.hands,
   faces: p.people.slice(0, FACES).map(([login]) => [login, known().get(login)!.id]), lead: leadOf(p), pushedAt: p.pushedAt,
 })));
 

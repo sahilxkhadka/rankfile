@@ -6,11 +6,6 @@
 @import './themes.css';
 @import './base.css';
 
-/* Where one whole page follows another, the browser fades between them. */
-@media (prefers-reduced-motion: no-preference) {
-  @view-transition { navigation: auto; }
-}
-
 @custom-variant dark (&:is([data-theme='night'] *, [data-theme='dark'] *));
 
 /*

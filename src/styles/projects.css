@@ -6,8 +6,7 @@
   .shelf .crew { width: 180px; text-align: right; }
   .shelf tbody th a > span:last-child { min-width: 0; }
   .shelf tbody th b { font-size: 1.05rem; font-weight: var(--strong); }
-  .shelf tbody th b i { font-style: normal; font-weight: 500; color: var(--soft); }
-  .shelf tbody th small { display: -webkit-box; margin-top: 2px; overflow: hidden; -webkit-line-clamp: 1; -webkit-box-orient: vertical; font-size: 0.9rem; line-height: 1.35; }
+  .shelf tbody th small { margin-top: 1px; font-size: 0.88rem; line-height: 1.35; overflow-wrap: anywhere; }
   @media (hover: hover) { .shelf tr:hover .faces .face { margin-left: -3px; } .shelf tr:hover .faces { margin-left: -20px; } }
 
   /* A project */
@@ -93,13 +92,17 @@
     .give b { margin-top: 0; font-size: 1.9rem; }
     .give ul { gap: 10px; }
   }
+  @media (max-width: 380px) { .shelf tbody th b { font-size: 0.95rem !important; } }
   @media (max-width: 760px) {
     .shelf { table-layout: fixed; }
     .shelf .crew { display: none; }
-    .shelf .rank { width: 46px !important; }
-    .shelf tbody th small { -webkit-line-clamp: 2; }
+    /* As wide as the longest rank in sight, so that no number slides under a logo. */
+    .shelf .rank { width: calc(var(--gutter) + var(--digits) * 0.7rem + 12px); }
     .shelf .mark { width: 40px !important; height: 40px !important; }
-    .shelf .value { width: 118px; }
+    .shelf .value { width: calc(var(--gutter) + 92px); }
+    .shelf[data-list='help'] .value { width: calc(var(--gutter) + 116px); }
+    .shelf tbody th b { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 2; -webkit-box-orient: vertical; line-height: 1.2; }
+    .shelf tbody th small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .commits { height: 72px; }
     .commits .face { width: 32px !important; height: 32px !important; }
     .commits em { display: none; }
