@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { SEARCHES, active, owned, wanted, workers } from '../scripts/lib/projects.mjs';
+import { PROJECT_LISTS, SEARCHES, SORTS, TOP, active, inList, owned, popular, sortsOf, wanted, workers } from '../scripts/lib/projects.mjs';
 
 const week = (date, c) => ({ w: Date.parse(date) / 1000, c });
 
@@ -38,4 +38,17 @@ test('people bring their own best-known project', () => {
 
 test('searches only ask for projects that changed lately', () => {
   for (const q of SEARCHES(new Date('2026-12-29'))) assert.match(q, /pushed:>2026-10-30/);
+});
+
+test('the rankings by stars, forks and activity hold a thousand each, whoever works on them', () => {
+  const all = Array.from({ length: 3000 }, (_, i) => ({ name: `a/${i}`, stars: 5000 - i, forks: i, lately: i % 7 ? 0 : i, hands: 0, people: [], starter: 0, help: 0, pushedAt: '2026-12-01' }));
+  const chosen = popular(all);
+  const [every, help] = PROJECT_LISTS;
+  for (const sort of SORTS.filter(({ top }) => top)) {
+    const names = (projects) => inList(projects, every, '2026-12-02', sort).map(({ name }) => name);
+    assert.ok(names(all).length <= TOP);
+    assert.deepEqual(names(chosen), names(all), `${sort.key}: what is kept gives the same ranking as everything`);
+  }
+  assert.equal(inList(all, help, '2026-12-02').length, 0);
+  assert.ok(!sortsOf(every).some(({ key }) => key === 'issues'));
 });

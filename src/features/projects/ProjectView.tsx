@@ -1,6 +1,6 @@
 'use client';
 import { ArrowUpRightIcon, CircleDotIcon, HandHelpingIcon, HeartIcon } from 'lucide-react';
-import { useState, type CSSProperties } from 'react';
+import { useState, type CSSProperties, type ReactNode } from 'react';
 import { Crumbs } from '@/components/Crumbs';
 import { Face, FlaggedFace } from '@/components/Face';
 import { Facts } from '@/components/Facts';
@@ -22,13 +22,13 @@ const PLATFORM: Record<string, string> = { GITHUB: 'GitHub Sponsors', OPEN_COLLE
 
 /** A project's page: who writes it, and what anyone can do for them. */
 export function ProjectView(project: Project) {
-  const { name, description, language, color, stars, forks, license, since } = project;
+  const { name, description, language, color, stars, forks, lately, license, since, ranks } = project;
   const [owner, short] = name.split('/');
   return (
     <main className="project">
       <StructuredData graph={[
-        breadcrumbs([['/projects/', 'Projects'], [projectPath(name), name]]),
-        { '@type': 'SoftwareSourceCode', name, description, url: at(projectPath(name)), codeRepository: `https://github.com/${name}`, programmingLanguage: language ?? undefined, contributor: project.people.slice(0, 20).map((u) => ({ '@type': 'Person', name: u.login, url: at(devPath(u.place.slug, u)) })) },
+        breadcrumbs([['/projects/', 'Projects'], [projectPath(name, project.late), name]]),
+        { '@type': 'SoftwareSourceCode', name, description, url: at(projectPath(name, project.late)), codeRepository: `https://github.com/${name}`, programmingLanguage: language ?? undefined, contributor: project.people.slice(0, 20).map((u) => ({ '@type': 'Person', name: u.login, url: at(devPath(u.place.slug, u)) })) },
       ]} />
       <section className="arrival titled">
         <Crumbs trail={[['/projects', 'Projects']]} here={name} />
@@ -41,16 +41,20 @@ export function ProjectView(project: Project) {
           <a className={buttonVariants({ variant: 'secondary' })} href={`https://github.com/${name}`}>GitHub<ArrowUpRightIcon /></a>
         </div>
         <Facts className="gist" facts={[
-          ['Stars', compact(stars)], ['Forks', compact(forks)], ['Written in', language && <><i style={{ background: color }} />{language}</>],
+          ['Stars', <Ranked key="stars" at={ranks.stars}>{compact(stars)}</Ranked>], ['Forks', <Ranked key="forks" at={ranks.forks}>{compact(forks)}</Ranked>],
+          ['Monthly commits', lately ? <Ranked key="lately" at={ranks.activity}>{num(lately)}</Ranked> : null], ['Written in', language && <><i style={{ background: color }} />{language}</>],
           ['License', license === 'NOASSERTION' ? 'Custom' : license], ['Since', since],
         ]} />
       </section>
-      <Crew {...project} />
+      {project.people.length > 0 && <Crew {...project} />}
       <Give {...project} />
       <Thanks project={project} />
     </main>
   );
 }
+
+/** A number, and its place among all projects if it is in the ranking. */
+const Ranked = ({ at: place, children }: { at?: number; children: ReactNode }) => <>{children}{place && <small> #{place}</small>}</>;
 
 const FIRST = 8;
 

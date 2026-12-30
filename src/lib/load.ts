@@ -1,4 +1,5 @@
 import type { Profile } from '@/server/atlas';
+import type { Project } from '@/server/projects';
 import type { ProjectRow, Row, SearchIndex, Work } from './types';
 
 const cache = new Map<string, Promise<unknown>>();
@@ -24,6 +25,8 @@ export const loadLatecomers = (slug: string) => load<Record<string, Profile>>(`l
 export const loadWorld = (lens: string) => load<Row[]>(`world/${lens}`);
 /** The projects that people of a country work on, by username. */
 export const loadWork = (slug: string) => load<Record<string, Work[]>>(`work/${slug}`, {});
+/** The projects without a page built ahead, by name in small letters. */
+export const loadShelf = (letter: string) => load<Record<string, Project>>(`shelves/${letter}`, {});
 export const loadProjects = () => load<ProjectRow[]>('projects');
 export const loadSearch = () => load<SearchIndex>('search');
 

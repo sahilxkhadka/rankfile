@@ -13,8 +13,12 @@ export type StoredProject = {
   starter: number; help: number;
   /** Everyone's commits in the past year. Null where GitHub couldn't count them. */
   commits: number | null;
+  /** The same for the past 30 days. */
+  lately?: number | null;
   funding: [platform: string, url: string][];
   /** How many ranked developers made commits, and the first of them with their number. */
   hands: number; people: [login: string, commits: number][];
+  /** Here for its place in the rankings by stars, forks or activity. It has no page built ahead. */
+  late?: boolean;
 };
 export function loadProjects(): { updatedAt: string; asked: number; projects: StoredProject[] } | null;

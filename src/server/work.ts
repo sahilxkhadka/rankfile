@@ -12,7 +12,7 @@ let made: Map<string, Work[]> | undefined;
 export function works() {
   if (made) return made;
   made = new Map<string, Work[]>();
-  for (const { name, owner, people } of storedProjects().projects) for (const [login, commits] of people) made.set(login, [...(made.get(login) ?? []), [name, commits, owner]]);
+  for (const { name, owner, people, late } of storedProjects().projects) for (const [login, commits] of people) made.set(login, [...(made.get(login) ?? []), late ? [name, commits, owner, 1] : [name, commits, owner]]);
   for (const work of made.values()) work.sort((a, b) => b[1] - a[1]);
   return made;
 }

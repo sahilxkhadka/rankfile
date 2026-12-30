@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { join, posix } from 'node:path';
 import { chip, cover, dot, place, smallCover, tab, THEMES } from './lib/drawing.mjs';
 import { LENSES, cityBoards, claudeCommits, claudeShare, livesIn, rankBy, streakText, totalContributions } from './lib/metrics.mjs';
-import { PROJECT_LISTS, inList, leadOf } from './lib/projects.mjs';
+import { PROJECT_LISTS, SORTS, inList, leadOf } from './lib/projects.mjs';
 import { ROOT, countries, loadAll, loadProjects, uniqueUsers, write, writeFolder } from './lib/store.mjs';
 
 const SITE = 'https://rankfile.wanderpx.com';
@@ -237,29 +237,38 @@ ${list(rankBy([...people], lens).slice(0, 100), lens, '../')}`);
 
 const { projects = [], updatedAt: gathered } = loadProjects() ?? {};
 const byLogin = new Map(people.map((u) => [u.login, u]));
-const shelf = projects.map((p) => ({ ...p, lead: leadOf(p), crew: p.people.flatMap(([name, commits]) => (byLogin.has(name) ? [{ ...byLogin.get(name), theirs: commits }] : [])) })).filter((p) => p.crew.length);
-const projectFile = (one) => (one === PROJECT_LISTS[0] ? 'README.md' : `${one.key}.md`);
-/** The number at the end of a project's row, and what stands under it. */
-const TELLS = {
-  people: (p) => [n(p.hands), `${short(p.stars)} stars`],
-  help: (p) => [n(p.starter + p.help), p.starter ? `${n(p.starter)} for<br>beginners` : 'help wanted'],
-  one: (p) => [`${p.lead}%`, `${short(p.stars)} stars`],
-};
+const shelf = projects.map((p) => ({ ...p, lead: leadOf(p), crew: p.people.flatMap(([name, commits]) => (byLogin.has(name) ? [{ ...byLogin.get(name), theirs: commits }] : [])) }));
+const inGroup = (key, sort) => inList(shelf, PROJECT_LISTS.find((list) => list.key === key), gathered, SORTS.find((one) => one.key === sort));
+const stars = (p) => `${short(p.stars)} stars`;
+/** The project pages. `tells` gives the number at the end of a row, and what stands under it. */
+const VIEWS = [
+  { key: 'stars', title: 'Most starred', column: 'Stars', tells: (p) => [short(p.stars), `${short(p.forks)} forks`] },
+  { key: 'forks', title: 'Most forked', column: 'Forks', tells: (p) => [short(p.forks), stars(p)] },
+  { key: 'activity', title: 'Most active', column: 'Commits', tells: (p) => [n(p.lately), stars(p)] },
+  { key: 'people', title: 'Most developers', column: 'Developers', tells: (p) => [n(p.hands), stars(p)] },
+  { key: 'help', title: 'Wants help', column: 'Issues', group: 'help', sort: 'issues', tells: (p) => [n(p.starter + p.help), p.starter ? `${n(p.starter)} for<br>beginners` : 'help wanted'] },
+  { key: 'one', title: 'Kept by one', column: 'By one', group: 'one', sort: 'stars', tells: (p) => [`${p.lead}%`, stars(p)] },
+].map((view) => {
+  const { group = 'all', sort = view.key } = view;
+  const says = group === 'all' ? SORTS.find(({ key }) => key === sort).says : PROJECT_LISTS.find(({ key }) => key === group).says;
+  return { ...view, says, rows: inGroup(group, sort) };
+});
+const projectFile = (view) => (view === VIEWS[0] ? 'README.md' : `${view.key}.md`);
 if (shelf.length) {
   draw('projects', {
     title: 'Projects', line: `Open source, ${month(gathered)}`, weeks: skyline(shelf.flatMap((p) => p.crew)),
-    facts: [[n(shelf.length), 'projects'], [n(new Set(shelf.flatMap((p) => p.crew.map((u) => u.login))).size), 'developers'], [n(inList(shelf, PROJECT_LISTS[1], gathered).length), 'want help'], [n(inList(shelf, PROJECT_LISTS[2], gathered).length), 'kept by one person']],
+    facts: [[n(shelf.length), 'projects'], [n(new Set(shelf.flatMap((p) => p.crew.map((u) => u.login))).size), 'developers'], [n(inGroup('help', 'issues').length), 'want help'], [n(inGroup('one', 'stars').length), 'kept by one person']],
   });
-  for (const one of PROJECT_LISTS) for (const theme of Object.keys(THEMES)) {
+  for (const one of VIEWS) for (const theme of Object.keys(THEMES)) {
     files.set(`art/tabs/projects-${one.key}-${theme}.svg`, tab(one.title, false, theme));
     files.set(`art/tabs/projects-${one.key}-on-${theme}.svg`, tab(one.title, true, theme));
   }
-  for (const one of PROJECT_LISTS) {
-    const top = inList(shelf, one, gathered).slice(0, 100);
+  for (const one of VIEWS) {
+    const top = one.rows.slice(0, 100);
     files.set(`projects/${projectFile(one)}`, `<p align="center">${picture('cover', `${n(shelf.length)} open source projects`, { size: ' width="100%"', phone: true })}</p>
 
 <p align="center">
-${PROJECT_LISTS.map((other) => { const image = picture(`../art/tabs/projects-${other.key}${other === one ? '-on' : ''}`, other.title); return other === one ? image : link(projectFile(other), image); }).join('\n')}
+${VIEWS.map((other) => { const image = picture(`../art/tabs/projects-${other.key}${other === one ? '-on' : ''}`, other.title); return other === one ? image : link(projectFile(other), image); }).join('\n')}
 </p>
 
 <p align="center"><sub>${link(`${SITE}/projects/`, 'Projects on the website')} &nbsp;·&nbsp; ${link('../world/README.md', 'World rankings')} &nbsp;·&nbsp; ${link('../../README.md#countries', 'All countries')} &nbsp;·&nbsp; Updated ${day(gathered)}</sub></p>
@@ -269,10 +278,10 @@ ${one.says} These are the first ${n(top.length)}. [How it works](../../docs/meth
 <table>
 <tr><th align="left">#${hold(12)}</th><th align="left">Project${fill('../')}</th><th align="right" nowrap>${one.column}</th></tr>
 ${top.map((p, i) => {
-      const [value, note] = TELLS[one.key](p);
+      const [value, note] = one.tells(p);
       const [owner, name] = p.name.split('/');
       const github = `https://github.com/${p.name}`;
-      return `<tr><td align="right" nowrap>${i + 1}${hold(2)}${link(github, `<img align="center" src="https://avatars.githubusercontent.com/u/${p.owner}?s=72" width="36" height="36" alt="">`)}</td><td><b>${link(github, safe(name))}</b> <sub>${safe(owner)}</sub><br><sub>${safe(p.description, 90)}</sub><br>${p.crew.slice(0, one.key === 'one' ? 1 : 3).map((u) => named(u)).join(' ')}${p.hands > 3 && one.key !== 'one' ? ` <sub>${link(`${SITE}/project/${p.name}/`, `and ${n(p.hands - 3)} more`)}</sub>` : ''}</td><td align="right" nowrap><b>${value}</b><br><sub>${note}</sub></td></tr>`;
+      return `<tr><td align="right" nowrap>${i + 1}${hold(2)}${link(github, `<img align="center" src="https://avatars.githubusercontent.com/u/${p.owner}?s=72" width="36" height="36" alt="">`)}</td><td><b>${link(github, safe(name))}</b> <sub>${safe(owner)}</sub><br><sub>${safe(p.description, 90)}</sub>${p.crew.length ? '<br>' : ''}${p.crew.slice(0, one.key === 'one' ? 1 : 3).map((u) => named(u)).join(' ')}${p.hands > 3 && one.key !== 'one' ? ` <sub>${link(`${SITE}/project/${p.late ? `?of=${p.name}` : `${p.name}/`}`, `and ${n(p.hands - 3)} more`)}</sub>` : ''}</td><td align="right" nowrap><b>${value}</b><br><sub>${note}</sub></td></tr>`;
     }).join('\n')}
 </table>
 `);

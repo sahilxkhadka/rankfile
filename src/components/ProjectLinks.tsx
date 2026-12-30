@@ -8,9 +8,9 @@ import { Mark } from './Mark';
 export const ProjectLinks = ({ work, says }: { work: Work[]; says: (work: Work) => ReactNode }) => (
   <ul className="works">
     {work.map((project) => {
-      const [name, , owner] = project;
+      const [name, , owner, late] = project;
       const [by, short] = name.split('/');
-      return <li key={name}><Link href={projectPath(name)}><Mark owner={owner} name={name} size={42} /><span><b>{short}</b>{' '}<small>{by}</small></span>{' '}<em>{says(project)}</em></Link></li>;
+      return <li key={name}><Link href={projectPath(name, late)}><Mark owner={owner} name={name} size={42} /><span><b>{short}</b>{' '}<small>{by}</small></span>{' '}<em>{says(project)}</em></Link></li>;
     })}
   </ul>
 );

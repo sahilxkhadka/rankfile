@@ -14,7 +14,7 @@ npm run build      # every page as a plain file, in out/
 
 - `config/countries.json`: Countries, their search terms and cities
 - `scripts/collect.mjs`: Reads GitHub and writes `data/countries`
-- `scripts/projects.mjs`: Finds the open source projects that ranked people work on, and writes `data/projects.json`
+- `scripts/projects.mjs`: Finds the most starred, forked and active open source projects and the ones that ranked people work on, and writes `data/projects.json`
 - `scripts/lib/projects.mjs`: Which projects get a page, and the lists they are in, shared with the website
 - `scripts/lib/metrics.mjs`: The score, streaks and rankings, shared with the website
 - `scripts/render.mjs`: Writes `rankings/` and the tables in the README

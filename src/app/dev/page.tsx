@@ -1,5 +1,6 @@
 import { Suspense } from 'react';
-import { Person, Wait } from '@/features/profile/Person';
+import { Person } from '@/features/profile/Person';
+import { Wait } from '@/features/shell/late';
 import '@/styles/profile.css';
 
 export const metadata = { title: 'Developer', robots: { index: false } };

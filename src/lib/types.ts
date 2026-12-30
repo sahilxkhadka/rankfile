@@ -10,10 +10,13 @@ export type SearchIndex = {
   people: [login: string, name: string, country: number, id: number, late?: 1][];
 };
 /** A project someone works on, with their commits in the past year and the picture of its owner. */
-export type Work = [name: string, commits: number, owner: number];
+export type Work = [name: string, commits: number, owner: number, late?: 1];
 /** What the list of projects shows about each. */
 export type ProjectRow = {
-  name: string; owner: number; language: string | null; stars: number;
+  name: string; owner: number; language: string | null; stars: number; forks: number;
+  /** Commits in the past 30 days. */
+  lately: number;
+  late?: 1;
   /** Issues that are open for newcomers, and ones where help is asked for. */
   starter: number; help: number;
   /** How many ranked developers work on it, and the usernames and picture numbers of the first few. */

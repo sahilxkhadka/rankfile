@@ -14,7 +14,7 @@ export const GET = () => new Response(`${introduction()}
 
 - [World ranking](${at('/lists/world.md')}): the top developers in the world
 - [How it works](${at('/how/')}): where the data comes from, what the score counts, and what it can't see
-- [Projects](${at('/projects/')}): ${num(projectRows().length)} open source projects and the ranked developers who work on them. As JSON: ${at('/data/projects.json')}. Each has a page at ${at('/project/{owner}/{name}/')}
+- [Projects](${at('/projects/')}): ${num(projectRows().length)} open source projects ranked by stars, forks and commits in the past 30 days, with the ranked developers who work on them. As JSON: ${at('/data/projects.json')}. Those without "late" have a page at ${at('/project/{owner}/{name}/')}
 - [Compare](${at('/compare/')}): two developers side by side
 
 ## Guides

@@ -157,4 +157,18 @@
     .ranks .value { font-size: 1.1rem; }
     .ranks .value small { font-size: 0.74rem; }
   }
+
+  /* Where there is a Sort by menu too */
+  .sorted { display: flex; align-items: center; gap: 7px; }
+  .sorted svg { width: 17px; height: 17px; opacity: 0.65; }
+  @media (max-width: 760px) {
+    .sorting { flex-wrap: nowrap; gap: 8px; }
+    /* Beside two menus there is only room for its magnifier, so the search box takes the line once it is in use. */
+    .sorting .sift { flex: 1 1 42px; container-type: inline-size; }
+    @container (max-width: 112px) { .sorting .sift input::placeholder { opacity: 0; } }
+    .sorting:has(.sift:focus-within, .sift input:not(:placeholder-shown)) .picks { display: none; }
+    .sorting .btn { padding-inline: 10px; }
+    .sorting .picks > :first-child > :last-child:is(svg) { display: none; }
+  }
+  @media (max-width: 380px) { .sorting .picks .btn > svg:last-child { display: none; } }
 }

@@ -40,9 +40,11 @@ GitHub shows how many private contributions someone made only if they chose to s
 
 ## Projects
 
-Once a month, the day after the rankings, `scripts/projects.mjs` looks at the best-known project of every ranked person and at what GitHub's search finds: the most starred projects, and those with issues for beginners or helpers. It keeps the ones that have an open source license, had at least 12 commits in the past year, and aren't lists, courses or exercises. Then it asks GitHub who made the commits.
+Once a month, the day after the rankings, `scripts/projects.mjs` looks at what GitHub's search finds, which is the most starred projects and those with many forks or with issues for beginners or helpers, and at the best-known project of every ranked person. It keeps the ones that have an open source license, had at least 12 commits in the past year, and aren't lists, courses or exercises. Then it asks GitHub who made the commits.
 
-- A project gets a page if several ranked people work on it, which takes three commits in a year, or if one does and many people starred it. There is room for 1,500 (`config/settings.json`).
+- The rankings by stars, forks and activity go down to 1,000. All of those projects are listed, whoever works on them.
+- Activity is the number of commits to the main branch in the past 30 days. Commits by bots count too, because GitHub doesn't tell them apart.
+- Other projects are listed if several ranked people work on them, which takes three commits in a year, or if one does and many people starred them. There is room for 1,500 (`config/settings.json`).
 - "This year" is the past 52 weeks on the project's main branch. GitHub names a project's hundred biggest contributors of all time, so someone who is new to a very large project can be missing.
 - Wants help counts open issues with a label such as `good first issue` or `help wanted`, in projects that changed in the past two months.
 - Kept by one lists projects where one person wrote at least 70% of the past year's commits.

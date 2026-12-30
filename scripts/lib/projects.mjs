@@ -60,16 +60,24 @@ export const leadOf = ({ commits, people }) => (commits && people.length ? Math.
 
 /** Without a change in this long, nobody may be there to take a contribution. */
 const QUIET = 60 * 86400_000;
-/** The ways to look at the projects, on the website and in the repository. `keep` gets the day they were collected. */
-export const PROJECT_LISTS = [
-  { key: 'people', title: 'Most developers', column: 'Developers', says: 'How many ranked developers made commits to it in the past year.', keep: () => true, of: (p) => p.hands },
-  {
-    key: 'help', title: 'Wants help', column: 'Issues', says: 'Open issues that the project marked for newcomers or for helpers. Only projects that changed in the past two months.',
-    keep: (p, now) => p.starter + p.help > 0 && Date.parse(p.pushedAt) > Date.parse(now) - QUIET, of: (p) => p.starter + p.help,
-  },
-  {
-    key: 'one', title: 'Kept by one', column: 'By one', says: 'Projects that many people use, where one person wrote at least 70% of the past year’s commits. A thank-you goes a long way here.',
-    keep: (p) => p.lead >= 70, of: (p) => p.stars,
-  },
+const issues = (p) => p.starter + p.help;
+/** What the projects can be sorted by, on the website and in the repository. `note` is what stands under the number. */
+export const SORTS = [
+  { key: 'stars', title: 'Stars', column: 'Stars', says: `The ${TOP.toLocaleString('en')} most starred that are still worked on.`, of: MEASURES.stars, top: TOP },
+  { key: 'forks', title: 'Forks', column: 'Forks', says: `The ${TOP.toLocaleString('en')} most forked that are still worked on.`, of: MEASURES.forks, top: TOP },
+  { key: 'activity', title: 'Activity', column: 'Commits', says: 'Commits to the main branch in the past 30 days, bots included.', of: MEASURES.activity, top: TOP },
+  { key: 'people', title: 'Developers', column: 'Developers', says: 'How many ranked developers made commits to it in the past year.', of: (p) => p.hands },
+  { key: 'issues', title: 'Open issues', column: 'Issues', says: 'Open issues marked for newcomers or for helpers.', of: issues, only: 'help' },
 ];
-export const inList = (projects, list, now) => projects.filter((p) => list.keep(p, now)).sort((a, b) => list.of(b) - list.of(a) || b.stars - a.stars);
+/** The groups of projects, and what each is sorted by unless someone asks otherwise. `keep` gets the day they were collected. */
+export const PROJECT_LISTS = [
+  { key: 'all', title: 'All projects', sort: 'stars', keep: () => true },
+  { key: 'help', title: 'Wants help', sort: 'issues', says: 'Projects that ask for help and changed in the past two months.', keep: (p, now) => issues(p) > 0 && Date.parse(p.pushedAt) > Date.parse(now) - QUIET },
+  { key: 'one', title: 'Kept by one', sort: 'stars', says: 'Projects where one person wrote at least 70% of the past year’s commits. A thank-you goes a long way here.', keep: (p) => p.lead >= 70 },
+];
+export const sortsOf = (list) => SORTS.filter(({ only }) => !only || only === list.key);
+/** A group in order. Of all projects, only the ranks that are certain are shown: further down, a project that nobody here works on could be missing. */
+export function inList(projects, list, now, sort = SORTS.find(({ key }) => key === list.sort)) {
+  const order = projects.filter((p) => list.keep(p, now) && sort.of(p) > 0).sort((a, b) => sort.of(b) - sort.of(a) || b.stars - a.stars);
+  return list.key === 'all' && sort.top ? order.slice(0, sort.top) : order;
+}

@@ -2,14 +2,14 @@ import type { Metadata } from 'next';
 import { ProjectView } from '@/features/projects/ProjectView';
 import { avatar, list, num, plural } from '@/lib/format';
 import { projectPath } from '@/lib/site';
-import { project, projects } from '@/server/projects';
+import { project, projectPages } from '@/server/projects';
 import { describe } from '@/server/seo';
 import '@/styles/rankings.css';
 import '@/styles/projects.css';
 
 type Props = { params: Promise<{ owner: string; name: string }> };
 export const dynamicParams = false;
-export const generateStaticParams = () => projects().map((p) => { const [owner, name] = p.name.split('/'); return { owner, name }; });
+export const generateStaticParams = () => projectPages().map((p) => { const [owner, name] = p.name.split('/'); return { owner, name }; });
 
 const find = async (params: Props['params']) => { const { owner, name } = await params; return project(`${owner}/${name}`)!; };
 
