@@ -281,7 +281,7 @@ ${top.map((p, i) => {
       const [value, note] = one.tells(p);
       const [owner, name] = p.name.split('/');
       const github = `https://github.com/${p.name}`;
-      return `<tr><td align="right" nowrap>${i + 1}${hold(2)}${link(github, `<img align="center" src="https://avatars.githubusercontent.com/u/${p.owner}?s=72" width="36" height="36" alt="">`)}</td><td><b>${link(github, safe(name))}</b> <sub>${safe(owner)}</sub><br><sub>${safe(p.description, 90)}</sub>${p.crew.length ? '<br>' : ''}${p.crew.slice(0, one.key === 'one' ? 1 : 3).map((u) => named(u)).join(' ')}${p.hands > 3 && one.key !== 'one' ? ` <sub>${link(`${SITE}/project/${p.late ? `?of=${p.name}` : `${p.name}/`}`, `and ${n(p.hands - 3)} more`)}</sub>` : ''}</td><td align="right" nowrap><b>${value}</b><br><sub>${note}</sub></td></tr>`;
+      return `<tr><td align="right" nowrap>${i + 1}${hold(2)}${link(github, `<img align="center" src="https://avatars.githubusercontent.com/u/${p.owner}?s=72" width="36" height="36" alt="">`)}</td><td><b>${link(github, safe(name))}</b> <sub>${safe(owner)}</sub>${p.crew.length ? '<br>' : ''}${p.crew.slice(0, one.key === 'one' ? 1 : 3).map((u) => named(u)).join(' ')}${p.hands > 3 && one.key !== 'one' ? ` <sub>${link(`${SITE}/project/${p.late ? `?of=${p.name}` : `${p.name}/`}`, `and ${n(p.hands - 3)} more`)}</sub>` : ''}</td><td align="right" nowrap><b>${value}</b><br><sub>${note}</sub></td></tr>`;
     }).join('\n')}
 </table>
 `);

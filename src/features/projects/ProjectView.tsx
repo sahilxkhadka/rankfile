@@ -69,17 +69,19 @@ function Crew({ commits, people, hands }: Project) {
   const share = (n: number) => { const percent = (n / total) * 100; return percent >= 1 ? `${Math.round(percent)}%` : 'under 1%'; };
   const lead = people[0];
   const parts = people.filter((u) => u.commits / total > 0.004);
+  // Below a twentieth, the bar would be one long "everyone else", and a share in the title would belittle the work.
+  const telling = theirs / total >= 0.05;
   return (
     <section className="crew-band band">
-      <h2>{commits && (hands === 1 || lead.commits / total >= 0.5) ? <>{lead.login} wrote {share(lead.commits)} of this year’s commits</> : <>{plural(hands, 'ranked developer')} worked on it this year</>}{'\u00a0'}<Info label="What is counted">Commits to its main branch in the past year{commits ? `: ${num(commits)} in all` : ''}. Everyone who isn’t in a ranking here, bots included, is under “everyone else”.</Info></h2>
-      <Seen className="commits" onPointerLeave={() => setOn(null)}>
+      <h2>{commits && telling && (hands === 1 || lead.commits / total >= 0.5) ? <>{lead.login} wrote {share(lead.commits)} of this year’s commits</> : <>{plural(hands, 'ranked developer')} worked on it this year</>}{'\u00a0'}<Info label="What is counted">Commits to its main branch in the past year{commits ? `: ${num(commits)} in all` : ''}. {telling ? 'Everyone who isn’t in a ranking here, bots included, is under “everyone else”.' : 'Only people who are in a ranking here are named.'}</Info></h2>
+      {telling && <Seen className="commits" onPointerLeave={() => setOn(null)}>
         {parts.map((u, i) => (
           <Link key={u.login} href={devPath(u.place.slug, u)} aria-label={`${u.login}, ${plural(u.commits, 'commit')}`} title={`${u.login}: ${share(u.commits)}`} data-on={on === u.login || undefined} style={{ flexGrow: u.commits, '--i': i } as CSSProperties} onPointerEnter={() => setOn(u.login)}>
             {u.commits / total > 0.02 && <Face id={u.id} login={u.login} size={44} eager />}
           </Link>
         ))}
         {rest / total > 0.004 && <span className="others" title={`Everyone else: ${share(rest)}`} style={{ flexGrow: rest, '--i': parts.length } as CSSProperties}>{rest / total > 0.16 && <>{share(rest)}<em> everyone else</em></>}</span>}
-      </Seen>
+      </Seen>}
       <ul className="crew-list">
         {(all ? people : people.slice(0, FIRST)).map((u) => (
           <li key={u.login} data-on={on === u.login || undefined} onPointerEnter={() => setOn(u.login)} onPointerLeave={() => setOn(null)}>
