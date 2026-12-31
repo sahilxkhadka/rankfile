@@ -113,6 +113,8 @@
   :is([aria-busy='true'], .veil) > .loader svg { box-sizing: content-box; padding: 44px; background: radial-gradient(closest-side, var(--under-loader, var(--sky)) 55%, transparent); }
   .veil { position: fixed; z-index: 20; inset: var(--bar) 0 0; display: grid; place-items: center; background: color-mix(in srgb, var(--sky) 82%, transparent); pointer-events: none; }
   .loader, .veil { animation: appear 0.2s 0.25s backwards; }
+  /* It takes the place of the old page almost at once, but a page that is there within a blink opens without it. */
+  .next-page { background: var(--sky); pointer-events: auto; touch-action: none; animation: appear 0.1s 0.08s backwards; }
   @keyframes appear { from { opacity: 0; } }
   .climb-0 { --climb: climb-0; --i: 0; }
   .climb-1 { --climb: climb-1; --i: 2; }

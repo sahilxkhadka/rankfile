@@ -2,9 +2,9 @@
 import { LazyMotion, MotionConfig } from 'motion/react';
 import dynamic from 'next/dynamic';
 import { useEffect, type ReactNode } from 'react';
-import { Veil } from '@/components/Loader';
+import { NextPage, Veil } from '@/components/Loader';
 import { closeSearch, openSearch, searching } from '@/features/search/open';
-import { useLeaving } from '@/lib/leaving';
+import { useHeading } from '@/lib/leaving';
 import { smoothWheel } from '@/lib/smooth';
 import { Nav } from './Nav';
 import { useArrival, usePath } from './travel';
@@ -18,24 +18,22 @@ const Toaster = dynamic(() => import('@/components/ui/sonner').then((m) => m.Toa
 export function Shell({ children, footer }: { children: ReactNode; footer: ReactNode }) {
   const path = usePath();
   const from = useArrival(path);
+  const heading = useHeading();
   useEffect(smoothWheel, []);
   return (
     <LazyMotion strict features={features}>
       <MotionConfig reducedMotion="user">
         <a className="skip" href="#content">Skip to content</a>
         <Nav />
-        <div id="content" tabIndex={-1} key={path} data-from={from}>{children}</div>
+        <div id="content" tabIndex={-1} key={path} data-from={from} inert={heading !== undefined}>{children}</div>
         {footer}
-        <Leaving />
+        {heading !== undefined && <NextPage />}
         <SiteSearch />
         <Toaster />
       </MotionConfig>
     </LazyMotion>
   );
 }
-
-/** Pages are ready-made, so this only shows on a slow connection. */
-const Leaving = () => useLeaving() && <Veil />;
 
 function SiteSearch() {
   const open = searching.use();

@@ -1,5 +1,6 @@
-import { useId } from 'react';
+import { useEffect, useId } from 'react';
 import { INK, STEP, STEPS } from '@/lib/logo';
+import { holdPage } from '@/lib/smooth';
 import { cn } from '@/lib/utils';
 
 /** How far a step can climb past its own place, so its foot never leaves the floor. */
@@ -37,5 +38,11 @@ export const BusyIcon = () => (
   <svg className="busy" viewBox="0 0 256 236" aria-hidden="true">{STEPS.map(({ x, y }, i) => <rect key={x} className={`climb climb-${i}`} x={x} y={y} width={STEP.width} height={STEP.floor - y + REACH} rx="20" fill="currentColor" />)}</svg>
 );
 
-/** Covers the page below the menu while the next one is on its way. */
+/** Dims the page below the menu while a part of it downloads. */
 export const Veil = () => <div className="veil"><Loader size={104} /></div>;
+
+/** Stands in for the next page while it is on its way. The old one lies still behind it, so going back finds it where it was. */
+export function NextPage() {
+  useEffect(holdPage, []);
+  return <div className="veil next-page"><Loader size={104} /></div>;
+}
