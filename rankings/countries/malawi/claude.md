@@ -8,7 +8,7 @@
 <a href="followers.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/followers-dark.svg"><img src="../../art/tabs/followers-light.svg" alt="Followers"></picture></a>
 </p>
 
-<p align="center"><sub><a href="https://rankfile.wanderpx.com/country/malawi/">Malawi on the website</a> &nbsp;·&nbsp; <a href="../../world/README.md">World rankings</a> &nbsp;·&nbsp; <a href="../../../README.md#countries">All countries</a> &nbsp;·&nbsp; Updated 28 December 2026</sub></p>
+<p align="center"><sub><a href="https://rankfile.wanderpx.com/country/malawi/">Malawi on the website</a> &nbsp;·&nbsp; <a href="../../world/README.md">World rankings</a> &nbsp;·&nbsp; <a href="../../../README.md#countries">All countries</a> &nbsp;·&nbsp; Updated 1 January 2027</sub></p>
 
 Public commits in the past year that name Claude as co-author. We check the highest-ranked people first, so not everyone is counted yet. [How it works](../../../docs/method.md#commits-with-claude) These are the first 100.
 
@@ -25,5 +25,6 @@ Public commits in the past year that name Claude as co-author. We check the high
 <tr><td align="right" nowrap>6&nbsp;&nbsp;<a href="https://github.com/hopgausi"><img align="center" src="https://avatars.githubusercontent.com/u/57468358?s=72" width="36" height="36" alt=""></a></td><td><b><a href="https://github.com/hopgausi">hopgausi</a></b><br><sub><a href="https://github.com/hopgausi/fast-api-todo-api">fast-api-todo-api</a> ★&nbsp;1</sub></td><td align="right" nowrap><b>6</b><br><sub>1.2%</sub></td></tr>
 <tr><td align="right" nowrap>7&nbsp;&nbsp;<a href="https://github.com/zikani03"><img align="center" src="https://avatars.githubusercontent.com/u/1501387?s=72" width="36" height="36" alt=""></a></td><td><b><a href="https://github.com/zikani03">zikani03</a></b><br><sub><a href="https://github.com/zikani03/groupby">groupby</a> ★&nbsp;74 · <a href="https://github.com/nndi-tech">nndi-tech</a> · Lilongwe</sub></td><td align="right" nowrap><b>5</b><br><sub>0.5%</sub></td></tr>
 <tr><td align="right" nowrap>8&nbsp;&nbsp;<a href="https://github.com/IsaacKalambo22"><img align="center" src="https://avatars.githubusercontent.com/u/95420213?s=72" width="36" height="36" alt=""></a></td><td><b><a href="https://github.com/IsaacKalambo22">IsaacKa<wbr>lambo22</a></b><br><sub><a href="https://github.com/IsaacKalambo22/IsaacKalambo22">IsaacKa<wbr>lambo22</a> ★&nbsp;2 · <a href="https://github.com/InfinityCodeMw">Infinit<wbr>yCodeMw</a> · Lilongwe</sub></td><td align="right" nowrap><b>3</b><br><sub>0.6%</sub></td></tr>
+<tr><td align="right" nowrap>9&nbsp;&nbsp;<a href="https://github.com/nejat-njonjo"><img align="center" src="https://avatars.githubusercontent.com/u/17430132?s=72" width="36" height="36" alt=""></a></td><td><b><a href="https://github.com/nejat-njonjo">nejat-njonjo</a></b><br><sub><a href="https://github.com/nejat-njonjo/proxyserver">proxys<wbr>erver</a> ★&nbsp;2 · Tumbati · Lilongwe</sub></td><td align="right" nowrap><b>1</b><br><sub>2.2%</sub></td></tr>
 </table>
 

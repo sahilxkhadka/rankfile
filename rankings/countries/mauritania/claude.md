@@ -8,7 +8,7 @@
 <a href="followers.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../../art/tabs/followers-dark.svg"><img src="../../art/tabs/followers-light.svg" alt="Followers"></picture></a>
 </p>
 
-<p align="center"><sub><a href="https://rankfile.wanderpx.com/country/mauritania/">Mauritania on the website</a> &nbsp;·&nbsp; <a href="../../world/README.md">World rankings</a> &nbsp;·&nbsp; <a href="../../../README.md#countries">All countries</a> &nbsp;·&nbsp; Updated 28 December 2026</sub></p>
+<p align="center"><sub><a href="https://rankfile.wanderpx.com/country/mauritania/">Mauritania on the website</a> &nbsp;·&nbsp; <a href="../../world/README.md">World rankings</a> &nbsp;·&nbsp; <a href="../../../README.md#countries">All countries</a> &nbsp;·&nbsp; Updated 1 January 2027</sub></p>
 
 Public commits in the past year that name Claude as co-author. We check the highest-ranked people first, so not everyone is counted yet. [How it works](../../../docs/method.md#commits-with-claude) These are the first 100.
 
@@ -20,7 +20,7 @@ Public commits in the past year that name Claude as co-author. We check the high
 
 <table>
 <tr><th align="left">#&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th align="left">Developer<img align="right" src="../../art/space.svg" width="1000" height="1" alt=""></th><th align="right" nowrap>Commits<br><sub>Share of all</sub></th></tr>
-<tr><td align="right" nowrap>4&nbsp;&nbsp;<a href="https://github.com/LhacenMed"><img align="center" src="https://avatars.githubusercontent.com/u/134001661?s=72" width="36" height="36" alt=""></a></td><td><b><a href="https://github.com/LhacenMed">LhacenMed</a></b><br><sub><a href="https://github.com/LhacenMed/Sona">Sona</a> ★&nbsp;19 · Nouakchott</sub></td><td align="right" nowrap><b>42</b><br><sub>3%</sub></td></tr>
+<tr><td align="right" nowrap>4&nbsp;&nbsp;<a href="https://github.com/LhacenMed"><img align="center" src="https://avatars.githubusercontent.com/u/134001661?s=72" width="36" height="36" alt=""></a></td><td><b><a href="https://github.com/LhacenMed">LhacenMed</a></b><br><sub><a href="https://github.com/LhacenMed/Sona">Sona</a> ★&nbsp;25 · Nouakchott</sub></td><td align="right" nowrap><b>42</b><br><sub>3%</sub></td></tr>
 <tr><td align="right" nowrap>5&nbsp;&nbsp;<a href="https://github.com/sons-of-titus"><img align="center" src="https://avatars.githubusercontent.com/u/43900700?s=72" width="36" height="36" alt=""></a></td><td><b><a href="https://github.com/sons-of-titus">sons-of-titus</a></b><br><sub><a href="https://github.com/sons-of-titus/Zig-Data-Structures">Zig-Data-Structur…</a> ★&nbsp;1 · Cato Systems</sub></td><td align="right" nowrap><b>42</b><br><sub>3.7%</sub></td></tr>
 <tr><td align="right" nowrap>6&nbsp;&nbsp;<a href="https://github.com/BechirAhmed"><img align="center" src="https://avatars.githubusercontent.com/u/18298101?s=72" width="36" height="36" alt=""></a></td><td><b><a href="https://github.com/BechirAhmed">Bechir<wbr>Ahmed</a></b><br><sub>Nouakchott</sub></td><td align="right" nowrap><b>33</b><br><sub>66%</sub></td></tr>
 <tr><td align="right" nowrap>7&nbsp;&nbsp;<a href="https://github.com/myeljoud"><img align="center" src="https://avatars.githubusercontent.com/u/25517176?s=72" width="36" height="36" alt=""></a></td><td><b><a href="https://github.com/myeljoud">myeljoud</a></b><br><sub><a href="https://github.com/myeljoud/sellety-shared">sellety-shared</a> ★&nbsp;3 · Next Technology · Nouakchott</sub></td><td align="right" nowrap><b>11</b><br><sub>64.7%</sub></td></tr>
