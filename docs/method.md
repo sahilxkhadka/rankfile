@@ -57,7 +57,7 @@ Once a month, the day after the rankings, `scripts/projects.mjs` looks at what G
 
 ## Keeping the data fresh
 
-The [Refresh rankings](../.github/workflows/refresh.yml) workflow runs on the 1st of every month and starts with the country that has waited longest. Two days later it checks for countries that were missed. In between, everyone sees the same ready-made pages, and no visit uses GitHub's API. Only the profile photos come from GitHub.
+The [Refresh rankings](../.github/workflows/refresh.yml) workflow collects every country once a month, from the 1st, and starts with the one that has waited longest. Every day after that it looks for countries that were missed, and stops at once when there are none. In between, everyone sees the same ready-made pages, and no visit uses GitHub's API. Only the profile photos come from GitHub.
 
 - It commits every 25 minutes, so a run that stops early loses little and the next one carries on from there.
 - When a push fails, it tries again, then carries the results into the next round.

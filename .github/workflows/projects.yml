@@ -1,5 +1,5 @@
 name: Refresh projects
-# Once a month, the day after the rankings: which open source projects the ranked developers work on.
+# Once a month, after the rankings: which open source projects the ranked developers work on.
 on:
   workflow_dispatch:
     inputs:
@@ -14,7 +14,8 @@ on:
         type: boolean
         default: false
   schedule:
-    - cron: '17 2 2 * *'
+    # Every day from the 2nd, because GitHub sometimes skips a scheduled run. It stops at once when this month's is done.
+    - cron: '47 3 2-31 * *'
 permissions:
   contents: write
 concurrency:
@@ -38,9 +39,11 @@ jobs:
           MINUTES: ${{ inputs.minutes || '110' }}
           MOST: ${{ inputs.most }}
           QUICK: ${{ inputs.quick }}
+          DUE: ${{ github.event_name == 'schedule' }}
         run: |
           git config user.name 'Sahil Khadka'
           git config user.email '85069355+sahilxkhadka@users.noreply.github.com'
+          if [ "$DUE" = true ] && [ "$(node scripts/projects.mjs --waiting)" = no ]; then echo 'Already from this month.'; exit 0; fi
           node scripts/projects.mjs --minutes "$MINUTES" ${MOST:+--most "$MOST"} $([ "$QUICK" = true ] && echo --quick)
           node scripts/render.mjs
           git add data/projects.json rankings README.md

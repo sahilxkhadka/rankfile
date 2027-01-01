@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Refreshes data/countries, stalest country first, until the time budget is spent.
-//   GITHUB_TOKEN=... node scripts/collect.mjs --minutes 20 [--only japan,brazil] [--fresh 20]
-// Countries collected in the last `fresh` hours are left alone. With --waiting it only prints how many are older.
+//   GITHUB_TOKEN=... node scripts/collect.mjs --minutes 20 [--only japan,brazil] [--fresh 20 | --since 2027-01-01]
+// Countries collected in the last `fresh` hours, or since a day, are left alone. With --waiting it only prints how many are older.
 import { GitHub, OutOfTime } from './lib/github.mjs';
 import { toRow } from './lib/metrics.mjs';
 import { byScore, countries, guests, isListed, isOptedOut, loadCountry, places, saveCountry, settings } from './lib/store.mjs';
@@ -10,7 +10,8 @@ const args = Object.fromEntries(process.argv.slice(2).join(' ').split('--').filt
 const minutes = Number(args.minutes ?? 20);
 const only = args.only?.split(',');
 const github = new GitHub(process.env.GITHUB_TOKEN, Date.now() + minutes * 60_000);
-const freshFor = Number(args.fresh ?? 20) * 3600_000;
+/** Countries collected before this moment are due. */
+const due = () => (args.since ? Date.parse(args.since) : Date.now() - Number(args.fresh ?? 20) * 3600_000);
 
 const PERSON = `fragment Person on User {
   login databaseId name location company createdAt
@@ -169,7 +170,7 @@ async function collectClaude() {
 
 let collecting = true;
 const age = (c) => Date.parse(loadCountry(c.slug)?.updatedAt ?? 0);
-const waiting = () => countries.filter((c) => (only ? only.includes(c.slug) : Date.now() - age(c) > freshFor));
+const waiting = () => countries.filter((c) => (only ? only.includes(c.slug) : age(c) < due()));
 async function collectRankings() {
   const order = (c) => (settings.first.indexOf(c.slug) + 1 || 999);
   const queue = waiting().sort((a, b) => age(a) - age(b) || order(a) - order(b));

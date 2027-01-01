@@ -2,7 +2,7 @@
 # Refreshes the rankings in rounds. Each round collects, renders the Markdown and pushes,
 # so a run that is cut short loses one round at most.
 #   GITHUB_TOKEN=... ROUNDS=13 MINUTES=25 ONLY=japan,brazil scripts/refresh.sh
-# With CATCH_UP=true it only runs until no country is older than 20 days.
+# With CATCH_UP=true it only runs until every country is from this month.
 set -uo pipefail
 cd "$(dirname "$0")/.."
 
@@ -26,12 +26,13 @@ publish_with_retries() {
   return 1
 }
 
+month="$(date -u +%Y-%m-01)"
 failures=0
 unpushed=0
 for round in $(seq 1 "${ROUNDS:-13}"); do
-  if [ -n "${CATCH_UP:-}" ] && [ "$(node scripts/collect.mjs --waiting --fresh 480)" = 0 ]; then echo 'Every country is up to date.'; break; fi
+  if [ -n "${CATCH_UP:-}" ] && [ "$(node scripts/collect.mjs --waiting --since "$month")" = 0 ]; then echo 'Every country is up to date.'; break; fi
   echo "::group::Round $round of ${ROUNDS:-13}"
-  if node scripts/collect.mjs --minutes "${MINUTES:-25}" ${ONLY:+--only "$ONLY"} ${CATCH_UP:+--fresh 480}; then failures=0; else failures=$((failures + 1)); fi
+  if node scripts/collect.mjs --minutes "${MINUTES:-25}" ${ONLY:+--only "$ONLY"} ${CATCH_UP:+--since "$month"}; then failures=0; else failures=$((failures + 1)); fi
   # Countries that finished before a failure are still good.
   git add data
   git diff --cached --quiet || git commit -qm "data: refresh rankings $(date -u +%F)"

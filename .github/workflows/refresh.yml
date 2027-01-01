@@ -9,11 +9,10 @@ on:
         description: Limit to these countries (comma-separated slugs)
         default: ''
   schedule:
-    # Once a month. The website is rebuilt from the result and stays the same until the next one,
-    # so visitors never use up GitHub's API limits.
-    - cron: '17 2 1 * *'
-    # Two days later, for whatever that run missed. It stops at once when nothing is missing.
-    - cron: '17 2 3 * *'
+    # The rankings change once a month: the website is rebuilt from the result and stays the same until the next one,
+    # so visitors never use up GitHub's API limits. It looks every day all the same, because GitHub sometimes skips a
+    # scheduled run. It stops at once when every country is already from this month.
+    - cron: '17 2 * * *'
 permissions:
   contents: write
 concurrency:
@@ -36,7 +35,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           # 13 rounds are about five and a half hours, which is what every country takes. Checking commits with Claude goes on beside it.
           ROUNDS: ${{ inputs.rounds || '13' }}
-          CATCH_UP: ${{ github.event.schedule == '17 2 3 * *' && 'true' || '' }}
+          CATCH_UP: ${{ github.event_name == 'schedule' && 'true' || '' }}
           ONLY: ${{ inputs.only }}
         run: |
           git config user.name 'Sahil Khadka'

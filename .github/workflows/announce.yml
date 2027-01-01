@@ -19,3 +19,6 @@ jobs:
         with:
           node-version: 22
       - run: node scripts/announce.mjs
+        env:
+          # The refresh looks every day, but there is only something to tell when it found something.
+          SINCE: ${{ github.event.workflow_run.run_started_at }}

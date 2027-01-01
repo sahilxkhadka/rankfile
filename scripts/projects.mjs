@@ -2,12 +2,18 @@
 // Finds the open source projects that ranked developers worked on in the past year, and writes data/projects.json.
 //   GITHUB_TOKEN=... node scripts/projects.mjs --minutes 110 [--most 200] [--quick]
 // --quick keeps what was found last time about who works on what, and refreshes the rest. It takes minutes instead of an hour.
+// With --waiting it only prints whether they are still from an earlier month.
 // Asking people what they worked on takes GitHub two seconds each. Asking projects who worked on them is a hundred times faster.
 import { GitHub, OutOfTime } from './lib/github.mjs';
 import { SEARCHES, active, owned, popular, wanted, workers } from './lib/projects.mjs';
 import { loadAll, loadProjects, saveProjects, settings, uniqueUsers } from './lib/store.mjs';
 
 const args = Object.fromEntries(process.argv.slice(2).join(' ').split('--').filter(Boolean).map((a) => a.trim().split(/[ =]/)));
+if ('waiting' in args) {
+  const month = new Date().toISOString().slice(0, 7);
+  console.log(loadProjects()?.updatedAt.startsWith(month) ? 'no' : 'yes');
+  process.exit();
+}
 const start = Date.now();
 const github = new GitHub(process.env.GITHUB_TOKEN, start + Number(args.minutes ?? 110) * 60_000);
 const took = () => `after ${Math.round((Date.now() - start) / 60_000)} minutes`;

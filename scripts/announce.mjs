@@ -8,6 +8,10 @@ const KEY = '7c1f0b6e4d2a49f8a3e5d9b80c64712f';
 const WAIT = 60_000;
 
 const fresh = loadAll().map((country) => country.updatedAt).sort().at(-1);
+if (process.env.SINCE && fresh < process.env.SINCE) {
+  console.log(`Nothing new since ${fresh}.`);
+  process.exit();
+}
 const read = async () => (await fetch(`${SITE}/sitemap.xml`, { cache: 'no-store' })).text();
 
 // The host builds the new pages while this waits.
