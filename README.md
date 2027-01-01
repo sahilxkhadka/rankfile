@@ -80,7 +80,7 @@ Most GitHub rankings sort by one number, and automated commits win. Rankfile loo
 
 ## Countries
 
-**37,365 developers** in **150 countries**, refreshed on 1 January 2027. Under each country is its number one.
+**37,364 developers** in **150 countries**, refreshed on 1 January 2027. Under each country is its number one.
 
 ### Africa
 
@@ -244,7 +244,7 @@ Most GitHub rankings sort by one number, and automated commits win. Rankfile loo
 <a href="rankings/countries/slovenia/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/slovenia-dark.svg"><img src="rankings/art/countries/slovenia-light.svg" alt="Slovenia, number one: igorpecovnik"></picture></a>
 <a href="rankings/countries/spain/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/spain-dark.svg"><img src="rankings/art/countries/spain-light.svg" alt="Spain, number one: Kikobeats"></picture></a>
 <a href="rankings/countries/sweden/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/sweden-dark.svg"><img src="rankings/art/countries/sweden-light.svg" alt="Sweden, number one: hrydgard"></picture></a>
-<a href="rankings/countries/switzerland/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/switzerland-dark.svg"><img src="rankings/art/countries/switzerland-light.svg" alt="Switzerland, number one: JonnyBurger"></picture></a>
+<a href="rankings/countries/switzerland/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/switzerland-dark.svg"><img src="rankings/art/countries/switzerland-light.svg" alt="Switzerland, number one: mafintosh"></picture></a>
 <a href="rankings/countries/ukraine/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/ukraine-dark.svg"><img src="rankings/art/countries/ukraine-light.svg" alt="Ukraine, number one: web-padawan"></picture></a>
 <a href="rankings/countries/united-kingdom/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/united-kingdom-dark.svg"><img src="rankings/art/countries/united-kingdom-light.svg" alt="United Kingdom, number one: steipete"></picture></a>
 </p>
