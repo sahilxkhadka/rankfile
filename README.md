@@ -80,7 +80,7 @@ Most GitHub rankings sort by one number, and automated commits win. Rankfile loo
 
 ## Countries
 
-**37,364 developers** in **150 countries**, refreshed on 1 January 2027. Under each country is its number one.
+**37,365 developers** in **150 countries**, refreshed on 1 January 2027. Under each country is its number one.
 
 ### Africa
 
@@ -162,7 +162,7 @@ Most GitHub rankings sort by one number, and automated commits win. Rankfile loo
 <a href="rankings/countries/afghanistan/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/afghanistan-dark.svg"><img src="rankings/art/countries/afghanistan-light.svg" alt="Afghanistan, number one: Nasratullah-Shafiq"></picture></a>
 <a href="rankings/countries/armenia/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/armenia-dark.svg"><img src="rankings/art/countries/armenia-light.svg" alt="Armenia, number one: dannote"></picture></a>
 <a href="rankings/countries/azerbaijan/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/azerbaijan-dark.svg"><img src="rankings/art/countries/azerbaijan-light.svg" alt="Azerbaijan, number one: martian56"></picture></a>
-<a href="rankings/countries/bahrain/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/bahrain-dark.svg"><img src="rankings/art/countries/bahrain-light.svg" alt="Bahrain, number one: fairbird"></picture></a>
+<a href="rankings/countries/bahrain/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/bahrain-dark.svg"><img src="rankings/art/countries/bahrain-light.svg" alt="Bahrain, number one: UnbreakableMJ"></picture></a>
 <a href="rankings/countries/bangladesh/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/bangladesh-dark.svg"><img src="rankings/art/countries/bangladesh-light.svg" alt="Bangladesh, number one: NHTanvir"></picture></a>
 <a href="rankings/countries/cambodia/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/cambodia-dark.svg"><img src="rankings/art/countries/cambodia-light.svg" alt="Cambodia, number one: nirvn"></picture></a>
 <a href="rankings/countries/china/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/china-dark.svg"><img src="rankings/art/countries/china-light.svg" alt="China, number one: xiaolai"></picture></a>
