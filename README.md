@@ -80,7 +80,7 @@ Most GitHub rankings sort by one number, and automated commits win. Rankfile loo
 
 ## Countries
 
-**37,365 developers** in **150 countries**, refreshed on 1 January 2027. Under each country is its number one.
+**37,364 developers** in **150 countries**, refreshed on 1 January 2027. Under each country is its number one.
 
 ### Africa
 
@@ -198,7 +198,7 @@ Most GitHub rankings sort by one number, and automated commits win. Rankfile loo
 <a href="rankings/countries/tajikistan/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/tajikistan-dark.svg"><img src="rankings/art/countries/tajikistan-light.svg" alt="Tajikistan, number one: veyxov"></picture></a>
 <a href="rankings/countries/thailand/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/thailand-dark.svg"><img src="rankings/art/countries/thailand-light.svg" alt="Thailand, number one: heypoom"></picture></a>
 <a href="rankings/countries/turkiye/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/turkiye-dark.svg"><img src="rankings/art/countries/turkiye-light.svg" alt="Türkiye, number one: buger"></picture></a>
-<a href="rankings/countries/turkmenistan/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/turkmenistan-dark.svg"><img src="rankings/art/countries/turkmenistan-light.svg" alt="Turkmenistan, number one: Kemalstudio"></picture></a>
+<a href="rankings/countries/turkmenistan/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/turkmenistan-dark.svg"><img src="rankings/art/countries/turkmenistan-light.svg" alt="Turkmenistan, number one: kemal-atayev"></picture></a>
 <a href="rankings/countries/united-arab-emirates/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/united-arab-emirates-dark.svg"><img src="rankings/art/countries/united-arab-emirates-light.svg" alt="United Arab Emirates, number one: HavenDV"></picture></a>
 <a href="rankings/countries/uzbekistan/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/uzbekistan-dark.svg"><img src="rankings/art/countries/uzbekistan-light.svg" alt="Uzbekistan, number one: professorDeveloper"></picture></a>
 <a href="rankings/countries/vietnam/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/vietnam-dark.svg"><img src="rankings/art/countries/vietnam-light.svg" alt="Vietnam, number one: hathach"></picture></a>
