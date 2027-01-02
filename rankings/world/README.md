@@ -11,7 +11,7 @@
 <a href="followers.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../art/tabs/followers-dark.svg"><img src="../art/tabs/followers-light.svg" alt="Followers"></picture></a>
 </p>
 
-<p align="center"><sub><a href="https://rankfile.wanderpx.com/rankings/">World rankings on the website</a> &nbsp;·&nbsp; <a href="../../README.md#countries">All countries</a> &nbsp;·&nbsp; Updated 1 January 2027</sub></p>
+<p align="center"><sub><a href="https://rankfile.wanderpx.com/rankings/">World rankings on the website</a> &nbsp;·&nbsp; <a href="../../README.md#countries">All countries</a> &nbsp;·&nbsp; Updated 2 January 2027</sub></p>
 
 The score is out of 1,000: steady days, volume, teamwork, followers and stars. [How it works](../../docs/method.md)
 

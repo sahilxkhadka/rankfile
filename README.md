@@ -80,14 +80,14 @@ Most GitHub rankings sort by one number, and automated commits win. Rankfile loo
 
 ## Countries
 
-**37,364 developers** in **150 countries**, refreshed on 1 January 2027. Under each country is its number one.
+**37,364 developers** in **150 countries**, refreshed on 2 January 2027. Under each country is its number one.
 
 ### Africa
 
 <p>
 <a href="rankings/countries/algeria/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/algeria-dark.svg"><img src="rankings/art/countries/algeria-light.svg" alt="Algeria, number one: youknowriad"></picture></a>
 <a href="rankings/countries/angola/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/angola-dark.svg"><img src="rankings/art/countries/angola-light.svg" alt="Angola, number one: alberto-rj"></picture></a>
-<a href="rankings/countries/benin/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/benin-dark.svg"><img src="rankings/art/countries/benin-light.svg" alt="Benin, number one: koladev32"></picture></a>
+<a href="rankings/countries/benin/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/benin-dark.svg"><img src="rankings/art/countries/benin-light.svg" alt="Benin, number one: Ronaldo-F-dev"></picture></a>
 <a href="rankings/countries/botswana/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/botswana-dark.svg"><img src="rankings/art/countries/botswana-light.svg" alt="Botswana, number one: darula-hpp"></picture></a>
 <a href="rankings/countries/burkina-faso/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/burkina-faso-dark.svg"><img src="rankings/art/countries/burkina-faso-light.svg" alt="Burkina Faso, number one: spwoodcock"></picture></a>
 <a href="rankings/countries/burundi/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="rankings/art/countries/burundi-dark.svg"><img src="rankings/art/countries/burundi-light.svg" alt="Burundi, number one: srugano"></picture></a>
